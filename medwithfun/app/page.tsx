@@ -3,6 +3,31 @@ import React, { useState } from "react";
 import Image from "next/image";
 import { triggerEmailAction } from "./actions";
 
+// Fix: Component ko Home se bahar nikal kar define kiya hai taaki koi error na aaye
+const
+ TeamSection = () => (
+  <section id="team" className="py-20 bg-[#0a0a0a] border-t border-white/5 min-h-screen text-white">
+    <div className="max-w-4xl mx-auto text-center px-4">
+      <h2 className="text-3xl font-extrabold sm:text-4xl bg-gradient-to-r from-green-400 to-emerald-500 bg-clip-text text-transparent mb-4">Meet the Team</h2>
+      <p className="text-gray-400 text-base max-w-2xl mx-auto mb-12">Behind "Med With Fun" is a unique collaboration between medical expertise and modern technology, driven by a shared vision to make medical learning simple, engaging, and accessible for everyone.</p>
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-8 text-left">
+        <div className="bg-white/5 border border-white/10 rounded-2xl p-6 hover:border-green-500/50 transition-all group">
+          <div className="w-12 h-12 rounded-full bg-green-500/10 flex items-center justify-center mb-4 border border-green-500/20 group-hover:bg-green-500/20 transition-all"><span className="text-xl text-green-400">🩺</span></div>
+          <h3 className="text-xl font-bold text-white group-hover:text-green-400 transition-all mb-1">Munkasif Khan</h3>
+          <p className="text-green-400/80 font-medium text-xs mb-3">Founder & Medical Expert</p>
+          <p className="text-gray-400 leading-relaxed text-sm">A passionate medical student and FMGE aspirant who believes that medical education doesn't have to be boring. Munkasif is the brain behind all the high-yield notes, creative memory tricks, and E-books on this platform, aiming to help fellow students ace their exams with ease.</p>
+        </div>
+        <div className="bg-white/5 border border-white/10 rounded-2xl p-6 hover:border-green-500/50 transition-all group">
+          <div className="w-12 h-12 rounded-full bg-green-500/10 flex items-center justify-center mb-4 border border-green-500/20 group-hover:bg-green-500/20 transition-all"><span className="text-xl text-green-400">💻</span></div>
+          <h3 className="text-xl font-bold text-white group-hover:text-green-400 transition-all mb-1">Arshiya Khan</h3>
+          <p className="text-green-400/80 font-medium text-xs mb-3">Lead Developer & Tech Architect</p>
+          <p className="text-gray-400 leading-relaxed text-sm">The tech magician who brought this vision to life. Arshiya is the developer behind the seamless design, fast performance, and secure architecture of "Med With Fun." From drafting the first line of code to ensuring a smooth user experience, Arshiya handles everything under the hood.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+);
+
 export default function Home() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
@@ -70,7 +95,7 @@ export default function Home() {
             Med With <span className="text-green-400">Fun</span>
           </h1>
           <p className="text-xl md:text-2xl font-medium text-gray-300 mb-6 max-w-lg">
-            High-Yield Medical Notes & Digital E-Books. Making medical revision absolutely badass. 🔥
+            High-Yield Medical Notes & Digital E-Books. Making medical revision absolutely badass 🔥
           </p>
           <div className="flex gap-4">
             <a href="#ebooks" className="bg-green-500 hover:bg-green-600 text-black font-extrabold px-6 py-3 rounded-xl text-md transition inline-block text-center">
@@ -156,6 +181,7 @@ export default function Home() {
             <p className="text-gray-400 mt-2 text-sm">Check out the sample first. If you like it, then purchase the complete book📚✨👍</p>
           </div>
 
+          {/* Free preview */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto items-stretch">
             <div className="bg-neutral-900 border border-white/10 p-6 rounded-2xl flex flex-col justify-between hover:border-white/20 transition-all">
               <div>
@@ -174,6 +200,7 @@ export default function Home() {
               </div>
             </div>
 
+            {/* Paid complete ebook */}
             <div className="bg-gradient-to-br from-neutral-900 to-green-950/30 border border-green-500/20 p-6 rounded-2xl flex flex-col justify-between hover:border-green-500/40 transition-all shadow-xl relative overflow-hidden">
               <div className="absolute top-0 right-0 bg-green-500 text-black text-[9px] font-black uppercase px-3 py-1 rounded-bl-lg tracking-wider">BESTSELLER</div>
               <div>
@@ -196,7 +223,7 @@ export default function Home() {
                     script.src = "https://checkout.razorpay.com/v1/checkout.js";
                     script.onload = () => {
                       const options = {
-                        key: "rzp_live_SxdvyK271DgC5O",
+                        key: process.env.NEXT_PUBLIC_RAZORPAY_API_KEY,
                         amount: 14900, // ₹149.00 in paise
                         currency: "INR",
                         name: "Med With Fun Academy",
@@ -204,17 +231,29 @@ export default function Home() {
                         image: "/favicon.ico",
                         handler: async function (response: any) {
                           const emailValue = (document.getElementById('rzp-email') as HTMLInputElement)?.value;
-                          if (emailValue) {
-                            await triggerEmailAction(emailValue);
-                          } else {
-                            console.error("Email input is empty. Cannot send email.");
+                          if (!emailValue) {
+                            alert("Email missing. Please try again.");
+                            return;
                           }
-                          window.location.href = 'https://drive.google.com/file/d/1R6kRxP80LaHBWJX3jP_Nm6svQzTlq6Ok/view?usp=sharing';
-                          alert("🎉 Payment Successful! Opening complete E-Book...");
+
+                          try {
+                            //Email action ko call karo aur response ka wait karo
+                            const result = await triggerEmailAction(emailValue);
+                            // Agar email success hai, tabhi redirect karo
+                             if (result && result.success) {
+                              alert("🎉 Payment Successful! Opening complete E-Book...");
+                              window.location.href = 'https://drive.google.com/file/d/1R6kRxP80LaHBWJX3jP_Nm6svQzTlq6Ok/view?usp=sharing';
+                            } 
+                            else {
+                              alert("Payment was successful, but we couldn't send the email. Please check your email or contact support.");
+                            }
+                          } catch (error) {
+                            console.error("Payment Handler Error:", error);
+                            alert("An error occurred while processing your request. Please try again later.");
+                          }
                         }
                       };
-                      const rzp = new (window as any).Razorpay(options);
-                      rzp.open();
+                      new (window as any).Razorpay(options).open();
                     };
                     document.body.appendChild(script);
                   }}
@@ -226,8 +265,8 @@ export default function Home() {
             </div>
           </div>
         </div>
-      </section>
-
+      </section> 
+                          
       {/* BLOG SECTION */}
       <section id="blog" className="w-full py-20 px-6 max-w-5xl mx-auto border-t border-zinc-900">
         <div className="text-center mb-12">
@@ -259,31 +298,7 @@ export default function Home() {
       </section>
 
       {/* MEET THE TEAM */}
-      export default function TeamPage() 
-  return (
-    <section className="py-20 bg-[#0a0a0a] border-t border-white/5 min-h-screen text-white">
-      <div className="max-w-4xl mx-auto text-center px-4">
-        <h2 className="text-3xl font-extrabold sm:text-4xl bg-gradient-to-r from-green-400 to-emerald-500 bg-clip-text text-transparent mb-4">Meet the Team</h2>
-        <p className="text-gray-400 text-base max-w-2xl mx-auto mb-12">Behind "Med With Fun" is a unique collaboration between medical expertise and modern technology, driven by a shared vision to make medical learning simple, engaging, and accessible for everyone.</p>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 text-left">
-          <div className="bg-white/5 border border-white/10 rounded-2xl p-6 hover:border-green-500/50 transition-all group">
-            <div className="w-12 h-12 rounded-full bg-green-500/10 flex items-center justify-center mb-4 border border-green-500/20 group-hover:bg-green-500/20 transition-all"><span className="text-xl text-green-400">🩺</span></div>
-            <h3 className="text-xl font-bold text-white group-hover:text-green-400 transition-all mb-1">Munkasif Khan</h3>
-            <p className="text-green-400/80 font-medium text-xs mb-3">Founder & Medical Expert</p>
-            <p className="text-gray-400 leading-relaxed text-sm">A passionate medical student and FMGE aspirant who believes that medical education doesn't have to be boring. Munkasif is the brain behind all the high-yield notes, creative memory tricks, and E-books on this platform, aiming to help fellow students ace their exams with ease.</p>
-          </div>
-          <div className="bg-white/5 border border-white/10 rounded-2xl p-6 hover:border-green-500/50 transition-all group">
-            <div className="w-12 h-12 rounded-full bg-green-500/10 flex items-center justify-center mb-4 border border-green-500/20 group-hover:bg-green-500/20 transition-all"><span className="text-xl text-green-400">💻</span></div>
-            <h3 className="text-xl font-bold text-white group-hover:text-green-400 transition-all mb-1">Arshiya Khan</h3>
-            <p className="text-green-400/80 font-medium text-xs mb-3">Lead Developer & Tech Architect</p>
-            <p className="text-gray-400 leading-relaxed text-sm">The tech magician who brought this vision to life. Arshiya is the developer behind the seamless design, fast performance, and secure architecture of "Med With Fun." From drafting the first line of code to ensuring a smooth user experience, Arshiya handles everything under the hood.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-  );
-
-
+      <TeamSection />
       {/* CONTACT SECTION */}
       <section id="contact" className="w-full py-20 px-6 max-w-3xl mx-auto border-t border-zinc-900">
         <div className="bg-gradient-to-b from-zinc-950 to-black p-8 md:p-12 rounded-3xl border border-zinc-800/80 shadow-2xl relative overflow-hidden">

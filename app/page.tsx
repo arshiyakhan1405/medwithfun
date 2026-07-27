@@ -56,7 +56,8 @@ export default function Home() {
       
       {/* PROFESSIONAL FIXED HEADER */}
       <nav className="fixed top-0 w-full z-50 bg-black/80 backdrop-blur-md border-b border-white/10 px-4 md:px-8 py-3 flex items-center justify-between">
-        <div className="text-xl font-black tracking-wider text-green-400 uppercase flex items-center gap-2">
+      {/* LOGO AREA */}
+        <div className="text-xl font-black tracking-wider text-green-400 uppercase flex items-center gap-1.5">
           Med With Fun 🩺
         </div>
         
@@ -70,8 +71,14 @@ export default function Home() {
           <a href="#contact" className="hover:text-green-400 transition">Contact</a>
         </div>
 
-        {/* MOBILE HAMBURGER BUTTON (☰) */}
-        <div className="flex items-center gap-3 md:hidden">
+      {/* MOBILE RIGHT SECTION (Sign In Button + Hamburger Menu) */}
+        <div className="flex items-center gap-2 md:hidden">
+    <Link 
+      href="/sign-in" 
+      className="bg-green-500 hover:bg-green-600 text-black font-bold px-3 py-1.5 rounded-full text-xs whitespace-nowrap"
+    >
+      Sign In
+    </Link>
         <button 
           onClick={() => setIsMenuOpen(!isMenuOpen)}
           className="md:hidden text-white focus:outline-none p-2 z-50"
@@ -85,11 +92,7 @@ export default function Home() {
             )}
           </svg>
         </button>
-
-        <Link href="/sign-in" className="hidden md:inline-block bg-green-500 hover:bg-green-600 text-black font-extrabold px-4 py-2 rounded-full text-sm transition">
-          Sign In / Sign Up
-        </Link>
-        </div>
+        </div>.
 
         {/* OVERLAY & FLOATING MOBILE MENU (Sleek Phone Menu Design) */}
         {isMenuOpen && (
@@ -108,7 +111,7 @@ export default function Home() {
         ) : (
           <SignInButton mode="modal">
             <span className="cursor-pointer inline-fex items-center justify-center px-4 py-3 text-white bg-green-500 rounded-full font-bold hover:bg-green-400 transition">
-              Sign In / Sign Up
+              Sign In/Sign Up
             </span>
           </SignInButton>
         )}

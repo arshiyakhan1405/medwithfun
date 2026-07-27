@@ -1,6 +1,53 @@
 "use client"
 import React, { useState } from 'react';
+import Image from 'next/image';
+import { SignInButton, UserButton,useUser} from "@clerk/nextjs";
+import Link from "next/link";
+
+// Fix: Component ko Home se bahar nikal kar define kiya hai taaki koi error na aaye
+const
+ TeamSection = () => (
+  <section id="team" className="py-20 bg-[#0a0a0a] border-t border-white/5 min-h-screen text-white">
+    <div className="max-w-4xl mx-auto text-center px-4">
+      <h2 className="text-3xl font-extrabold sm:text-4xl bg-gradient-to-r from-green-400 to-emerald-500 bg-clip-text text-transparent mb-4">Meet the Team</h2>
+      <p className="text-gray-400 text-base max-w-2xl mx-auto mb-12">Behind "Med With Fun" is a unique collaboration between medical expertise and modern technology, driven by a shared vision to make medical learning simple, engaging, and accessible for everyone.</p>
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-8 text-left">
+        <div className="bg-white/5 border border-white/10 rounded-2xl p-6 hover:border-green-500/50 transition-all group">
+          <div className="w-12 h-12 rounded-full bg-green-500/10 flex items-center justify-center mb-4 border border-green-500/20 group-hover:bg-green-500/20 transition-all"><span className="text-xl text-green-400">🩺</span></div>
+          <h3 className="text-xl font-bold text-white group-hover:text-green-400 transition-all mb-1">Munkasif Khan</h3>
+          <p className="text-green-400/80 font-medium text-xs mb-3">Founder & Medical Expert</p>
+          <p className="text-gray-400 leading-relaxed text-sm">A passionate medical student and FMGE aspirant who believes that medical education doesn't have to be boring. Munkasif is the brain behind all the high-yield notes, creative memory tricks, and E-books on this platform, aiming to help fellow students ace their exams with ease.</p>
+        </div>
+        <div className="bg-white/5 border border-white/10 rounded-2xl p-6 hover:border-green-500/50 transition-all group">
+          <div className="w-12 h-12 rounded-full bg-green-500/10 flex items-center justify-center mb-4 border border-green-500/20 group-hover:bg-green-500/20 transition-all"><span className="text-xl text-green-400">💻</span></div>
+          <h3 className="text-xl font-bold text-white group-hover:text-green-400 transition-all mb-1">Arshiya Khan</h3>
+          <p className="text-green-400/80 font-medium text-xs mb-3">Lead Developer & Tech Architect</p>
+          <p className="text-gray-400 leading-relaxed text-sm">The tech magician who brought this vision to life. Arshiya is the developer behind the seamless design, fast performance, and secure architecture of "Med With Fun." From drafting the first line of code to ensuring a smooth user experience, Arshiya handles everything under the hood.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+);
+
 export default function Home() {
+  const handleCheckout = async () => {
+    try {
+      const response = await fetch('/api/save-order', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          userId: user?.id, //clerk user id agar bhejni ho
+          totalAmount: 14900, // ₹149.00 in paise
+          status: 'PENDING' // Initial status
+        }),
+      });
+    } catch (error) {
+      console.error('Error:', error);
+    }
+  };
+  const { isSignedIn, user } = useUser();
   // Mobile menu open/close karne ke liye React state
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
@@ -44,12 +91,22 @@ export default function Home() {
             <a href="#home" onClick={() => setIsMenuOpen(false)} className="text-gray-300 hover:text-green-400 transition w-full text-center py-3 border-b border-white/5">Home</a>
             <a href="#facts" onClick={() => setIsMenuOpen(false)} className="text-gray-300 hover:text-green-400 transition w-full text-center py-3 border-b border-white/5">MedFacts</a>
             <a href="#ebooks" onClick={() => setIsMenuOpen(false)} className="text-gray-300 hover:text-green-400 transition w-full text-center py-3 border-b border-white/5">E-Books Store</a>
-            <a href="#blog" onClick={() => setIsMenuOpen(false)} className="text-gray-300 hover:text-green-400 transition w-full text-center py-3 border-white/5">Blog</a>
+            <a href="#blog" onClick={() => setIsMenuOpen(false)} className="text-gray-300 hover:text-green-400 transition w-full text-center py-3 border-b border-white/5">Blog</a>
             <a href="#team" onClick={() => setIsMenuOpen(false)} className="text-gray-300 hover:text-green-400 transition w-full text-center py-3 border-b border-white/5">Meet the Team</a>
-            <a href="#contact" onClick={() => setIsMenuOpen(false)} className="text-gray-300 hover:text-green-400 transition w-full text-center py-3">Contact</a>
+            <a href="#contact" onClick={() => setIsMenuOpen(false)} className="text-gray-300 hover:text-green-400 transition w-full text-center py-3 border-b border-white/5">Contact</a>
           </div>
         )}
-      </nav>
+        {/* CLERK AUTHENTICATION BUTTONS */}
+        {useUser().isSignedIn ? (
+          <UserButton />
+        ) : (
+          <SignInButton mode="modal">
+            <span className="cursor-pointer inline-fex items-center justify-center px-6 py-2 text-white bg-green-500 rounded-full font-bold hover:bg-green-400 transition">
+              Sign In / Sign Up
+            </span>
+          </SignInButton>
+        )}
+</nav>
 
       {/* SECTION 1: CLEAN HERO AREA */}
       <section id="home" className="relative w-full h-screen overflow-hidden flex items-end p-8 md:p-20">
@@ -134,21 +191,21 @@ export default function Home() {
             </div>
 
             <div className="h-64 bg-neutral-900 rounded-2xl border border-white/5 mt-8 relative overflow-hidden group shadow-xl">
-              <img src="/histology.jpg" alt="Histology Study" className="w-full h-full object-cover group-hover:scale-105 transition duration-500"/>
+              <Image src="/histology.jpg" alt="Histology Study" fill className="w-full h-full object-cover group-hover:scale-105 transition duration-500"/>
               <div className="absolute bottom-2 left-3 bg-black/70 backdrop-blur-sm text-[10px] uppercase tracking-wider px-2 py-1 rounded text-green-400 font-bold">
                 Histology Labs 🔬
               </div>
             </div>
 
             <div className="h-64 bg-neutral-900 rounded-2xl border border-white/5 -mt-8 relative overflow-hidden group shadow-xl">
-              <img src="/surgery.jpg" alt="Surgery Room" className="w-full h-full object-cover group-hover:scale-105 transition duration-500"/>
+              <Image src="/surgery.jpg" alt="Surgery Room" fill className="w-full h-full object-cover group-hover:scale-105 transition duration-500"/>
               <div className="absolute bottom-2 left-3 bg-black/70 backdrop-blur-sm text-[10px] uppercase tracking-wider px-2 py-1 rounded text-green-400 font-bold">
                 Surgery Gear 🩺
               </div>
             </div>
 
             <div className="h-64 bg-neutral-900 rounded-2xl border border-white/5 relative overflow-hidden group shadow-xl">
-              <img src="/clinical.jpg" alt="Clinical Data" className="w-full h-full object-cover group-hover:scale-105 transition duration-500"/>
+              <Image src="/clinical.jpg" alt="Clinical Data" fill className="w-full h-full object-cover group-hover:scale-105 transition duration-500"/>
               <div className="absolute bottom-2 left-3 bg-black/70 backdrop-blur-sm text-[10px] uppercase tracking-wider px-2 py-1 rounded text-green-400 font-bold">
                 Clinical Cases 📋
               </div>
@@ -229,6 +286,13 @@ export default function Home() {
                 <span className="font-mono font-bold text-green-400 text-lg">₹149</span>
                 <button 
                   onClick={() => {
+                    //Agar user sign in nahi hai toh alert show karein
+                    if (!isSignedIn) {
+                      alert("Please sign in first to proceed with the purchase!");
+                      return;
+                    }
+                    //Agar user sign in hai toh email aur phone number check karein
+                    
                     const emailInput = (document.getElementById('rzp-email') as HTMLInputElement)?.value;
                     const phoneInput = (document.getElementById('rzp-phone') as HTMLInputElement)?.value;
                     
@@ -247,7 +311,23 @@ export default function Home() {
                         name: "Med With Fun Academy",
                         description: "FMGE SUCCESSS BLUEPRINT - Complete E-Book",
                         image: "/favicon.ico",
-                        handler: function (response: any) {
+                        handler: async function (response: any) {
+                          try {
+                            // Order ko save karne ke liye API call
+                            await fetch('/api/save-order', {
+                              method: 'POST',
+                              headers: {
+                                'Content-Type': 'application/json',
+                              },
+                              body: JSON.stringify({
+                                paymentId: response.razorpay_payment_id,
+                                amount: 14900,
+                                status: 'SUCCESS',
+                              }),
+                            });
+                          } catch (error) {
+                            console.log('Error saving order:', error);
+                          }
                           alert("🎉 Payment Successful! Opening complete E-Book...");
                           // Apni Google Drive ki COMPLETE Book Link is niche wale link ki jagah copy-paste kar dena:
                           window.location.href = 'https://drive.google.com/file/d/1R6kRxP80LaHBWJX3jP_Nm6svQzTlq6Ok/view?usp=sharing';
@@ -303,64 +383,22 @@ export default function Home() {
     </div>
 
     {/* Image Side (Takes 5 columns on desktop) */}
-    <div className="md:col-span-5 flex justify-center relative group">
+    <div className="md:col-span-5 flex justify-center relative group w-full max-w-sm aspect-[4/5]">
       {/* Decorative Glow Background */}
       <div className="absolute -inset-1 bg-gradient-to-r range from-green-500 to-yellow-500 rounded-2xl blur opacity-20 group-hover:opacity-40 transition duration-500"></div>
-      <img 
+      <Image
         src="/doctor-pic.jpg" 
         alt="Medical Student Profile" 
-        className="relative w-full max-w-sm rounded-2xl shadow-2xl border-2 border-zinc-800 object-cover aspect-[4/5] transform group-hover:scale-[1.02] transition duration-500"
-      />
+         fill 
+         className="relative w-full max-w-sm rounded-2xl shadow-2xl border-2 border-zinc-800 object-cover aspect-[4/5] transform group-hover:scale-[1.02] transition duration-500">
+         </Image>
     </div>
 
   </div>
 </section>
 
-      {/* SECTION: MEET THE TEAM */}
-<section id="team" className="py-20 bg-[#0a0a0a] border-t border-white/5">
-  <div className="max-w-4xl mx-auto text-center px-4">
-    <h2 className="text-3xl font-extrabold sm:text-4xl bg-gradient-to-r from-green-400 to-emerald-500 bg-clip-text text-transparent mb-4">
-      Meet the Team
-    </h2>
-    <p className="text-gray-400 text-base max-w-2xl mx-auto mb-12">
-      Behind "Med With Fun" is a unique collaboration between medical expertise and modern technology, driven by a shared vision to make medical learning simple, engaging, and accessible for everyone.
-    </p>
-
-    <div className="grid grid-cols-1 md:grid-cols-2 gap-8 text-left">
-      {/* Munkasif Card */}
-      <div className="bg-white/5 border border-white/10 rounded-2xl p-6 hover:border-green-500/50 transition-all group">
-        <div className="w-12 h-12 rounded-full bg-green-500/10 flex items-center justify-center mb-4 border border-green-500/20 group-hover:bg-green-500/20 transition-all">
-          <span className="text-xl text-green-400">🩺</span>
-        </div>
-        <h3 className="text-xl font-bold text-white group-hover:text-green-400 transition-all mb-1">
-          Munkasif Khan
-        </h3>
-        <p className="text-green-400/80 font-medium text-xs mb-3">
-          Founder & Medical Expert
-        </p>
-        <p className="text-gray-400 leading-relaxed text-sm">
-          A passionate medical student and FMGE aspirant who believes that medical education doesn't have to be boring. Munkasif is the brain behind all the high-yield notes, creative memory tricks, and E-books on this platform, aiming to help fellow students ace their exams with ease.
-        </p>
-      </div>
-
-      {/* Arshiya Khan Card */}
-      <div className="bg-white/5 border border-white/10 rounded-2xl p-6 hover:border-green-500/50 transition-all group">
-        <div className="w-12 h-12 rounded-full bg-green-500/10 flex items-center justify-center mb-4 border border-green-500/20 group-hover:bg-green-500/20 transition-all">
-          <span className="text-xl text-green-400">💻</span>
-        </div>
-        <h3 className="text-xl font-bold text-white group-hover:text-green-400 transition-all mb-1">
-          Arshiya Khan
-        </h3>
-        <p className="text-green-400/80 font-medium text-xs mb-3">
-          Lead Developer & Tech Architect
-        </p>
-        <p className="text-gray-400 leading-relaxed text-sm">
-          The tech magician who brought this vision to life. Arshiya is the developer behind the seamless design, fast performance, and secure architecture of "Med With Fun." From drafting the first line of code to ensuring a smooth user experience, Arshiya handles everything under the hood.
-        </p>
-      </div>
-    </div>
-  </div>
-</section>
+{/* Meet TEAM SECTION */}
+ <TeamSection/>
 
 {/* CONTACT SECTION */}
 <section id="contact" className="w-full py-20 px-6 max-w-3xl mx-auto border-t border-zinc-900">

@@ -1,0 +1,29 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url = "postgresql://neondb_owner:npg_4s5tdQprqoTh@ep-sweet-king-axi1pqlo.c-4.us-east-2.aws.neon.tech/neondb?sslmode=require"
+}
+
+model User {
+  id        String   @id @default(cuid())
+  clerkId   String   @unique
+  email     String   @unique
+  name      String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  orders    Order[]
+}
+
+model Order {
+  id        String   @id @default(cuid())
+  paymentId String? //
+  userId    String? //
+  user      User?  @relation(fields: [userId], references: [id]) //
+  bookTitle String?
+  amount    Float?
+  status    String   @default("SUCCESS")
+  createdAt DateTime @default(now())
+}

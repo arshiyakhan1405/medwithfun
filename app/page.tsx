@@ -55,7 +55,7 @@ export default function Home() {
     <main className="w-full min-h-screen bg-black text-white font-sans scroll-smooth">
       
       {/* PROFESSIONAL FIXED HEADER */}
-      <nav className="fixed top-0 w-full z-50 bg-black/80 backdrop-blur-md border-b border-white/10 px-6 md:px-12 py-4 flex items-center justify-between">
+      <nav className="fixed top-0 w-full z-50 bg-black/80 backdrop-blur-md border-b border-white/10 px-4 md:px-8 py-3 flex items-center justify-between">
         <div className="text-xl font-black tracking-wider text-green-400 uppercase flex items-center gap-2">
           Med With Fun 🩺
         </div>
@@ -71,6 +71,7 @@ export default function Home() {
         </div>
 
         {/* MOBILE HAMBURGER BUTTON (☰) */}
+        <div className="flex items-center gap-3 md:hidden">
         <button 
           onClick={() => setIsMenuOpen(!isMenuOpen)}
           className="md:hidden text-white focus:outline-none p-2 z-50"
@@ -84,6 +85,11 @@ export default function Home() {
             )}
           </svg>
         </button>
+
+        <Link href="/sign-in" className="hidden md:inline-block bg-green-500 hover:bg-green-600 text-black font-extrabold px-4 py-2 rounded-full text-sm transition">
+          Sign In / Sign Up
+        </Link>
+        </div>
 
         {/* OVERLAY & FLOATING MOBILE MENU (Sleek Phone Menu Design) */}
         {isMenuOpen && (
@@ -101,7 +107,7 @@ export default function Home() {
           <UserButton />
         ) : (
           <SignInButton mode="modal">
-            <span className="cursor-pointer inline-fex items-center justify-center px-6 py-2 text-white bg-green-500 rounded-full font-bold hover:bg-green-400 transition">
+            <span className="cursor-pointer inline-fex items-center justify-center px-4 py-3 text-white bg-green-500 rounded-full font-bold hover:bg-green-400 transition">
               Sign In / Sign Up
             </span>
           </SignInButton>

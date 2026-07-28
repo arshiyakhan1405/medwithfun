@@ -69,16 +69,20 @@ export default function Home() {
           <a href="#blog" className="hover:text-green-400 transition">Blog</a>
           <a href="#team" className="hover:text-green-400 transition">Meet the Team</a>
           <a href="#contact" className="hover:text-green-400 transition">Contact</a>
+
+          {/* Laptop Wala Sign In Button */}
+    <Link href="/sign-in" className="bg-green-500 hover:bg-green-600 text-black font-semibold px-5 py-2 rounded-full text-sm">
+      Sign In / Sign Up
+    </Link>
         </div>
 
       {/* MOBILE RIGHT SECTION (Sign In Button + Hamburger Menu) */}
         <div className="flex items-center gap-2 md:hidden">
-    <Link 
-      href="/sign-in" 
-      className="bg-green-500 hover:bg-green-600 text-black font-bold px-3 py-1.5 rounded-full text-xs whitespace-nowrap"
-    >
+
+          <Link href="/sign-in" className="bg-green-500 hover:bg-green-600 text-black font-bold px-3 py-1.5 rounded-full text-xs whitespace-nowrap">
       Sign In
     </Link>
+    
         <button 
           onClick={() => setIsMenuOpen(!isMenuOpen)}
           className="md:hidden text-white focus:outline-none p-2 z-50"

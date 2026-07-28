@@ -70,20 +70,32 @@ export default function Home() {
           <a href="#team" className="hover:text-green-400 transition">Meet the Team</a>
           <a href="#contact" className="hover:text-green-400 transition">Contact</a>
 
-          {/* Laptop Wala Sign In Button */}
-          <a href="/sign-in" className="bg-green-500 hover:bg-green-600 text-black font-semibold px-4 py-2 rounded-full text-sm transition">
-      Sign In / Sign Up
-    </a>
-    
+          {/* Clerk Authentication for Desktop */}
+    {useUser().isSignedIn ? (
+      <UserButton />
+    ) : (
+      <SignInButton mode="modal">
+        <button className="bg-green-500 hover:bg-green-600 text-black font-semibold px-5 py-2 rounded-full text-sm transition cursor-pointer">
+          Sign In / Sign Up
+        </button>
+      </SignInButton>
+    )}
         </div>
 
       {/* MOBILE RIGHT SECTION (Sign In Button + Hamburger Menu) */}
         <div className="flex items-center gap-2 md:hidden">
 
-          <Link href="/sign-in" className="bg-green-500 hover:bg-green-600 text-black font-bold px-3 py-1.5 rounded-full text-xs whitespace-nowrap">
-      Sign In
-    </Link>
-    
+          {/* Clerk Authentication for Mobile */}
+    {useUser().isSignedIn ? (
+      <UserButton />
+    ) : (
+      <SignInButton mode="modal">
+        <button className="bg-green-500 hover:bg-green-600 text-black font-bold px-3 py-1.5 rounded-full text-xs whitespace-nowrap cursor-pointer">
+          Sign In
+        </button>
+      </SignInButton>
+    )}
+         
         <button 
           onClick={() => setIsMenuOpen(!isMenuOpen)}
           className="md:hidden text-white focus:outline-none p-2 z-50"
@@ -109,16 +121,6 @@ export default function Home() {
             <a href="#team" onClick={() => setIsMenuOpen(false)} className="text-gray-300 hover:text-green-400 transition w-full text-center py-3 border-b border-white/5">Meet the Team</a>
             <a href="#contact" onClick={() => setIsMenuOpen(false)} className="text-gray-300 hover:text-green-400 transition w-full text-center py-3 border-b border-white/5">Contact</a>
           </div>
-        )}
-        {/* CLERK AUTHENTICATION BUTTONS */}
-        {useUser().isSignedIn ? (
-          <UserButton />
-        ) : (
-          <SignInButton mode="modal">
-            <span className="cursor-pointer inline-fex items-center justify-center px-4 py-3 text-white bg-green-500 rounded-full font-bold hover:bg-green-400 transition">
-              Sign In/Sign Up
-            </span>
-          </SignInButton>
         )}
 </nav>
 

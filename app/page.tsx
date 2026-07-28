@@ -71,9 +71,10 @@ export default function Home() {
           <a href="#contact" className="hover:text-green-400 transition">Contact</a>
 
           {/* Laptop Wala Sign In Button */}
-    <Link href="/sign-in" className="bg-green-500 hover:bg-green-600 text-black font-semibold px-5 py-2 rounded-full text-sm">
+          <a href="/sign-in" className="bg-green-500 hover:bg-green-600 text-black font-semibold px-4 py-2 rounded-full text-sm transition">
       Sign In / Sign Up
-    </Link>
+    </a>
+    
         </div>
 
       {/* MOBILE RIGHT SECTION (Sign In Button + Hamburger Menu) */}

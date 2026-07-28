@@ -109,7 +109,7 @@ export default function Home() {
             )}
           </svg>
         </button>
-        </div>.
+        </div>
 
         {/* OVERLAY & FLOATING MOBILE MENU (Sleek Phone Menu Design) */}
         {isMenuOpen && (

@@ -37,7 +37,7 @@ export default function RootLayout({
       <body className="min-h-full flex flex-col">
         <nav className="p-4 border-b bg-white flex items-center justify-between">
           <Link href="/library" className="text-gray-700 hover:text-blue-600 font-medium">
-            My Library
+            Med With Fun
           </Link>
           </nav>
         {children}

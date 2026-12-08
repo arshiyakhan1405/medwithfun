@@ -21,7 +21,8 @@
       "2nd order for the forward reaction & 2nd order for the reverse reaction"
     ],
     "correctAnswer": 2,
-    "explanation": "• For the forward reaction (2A -> P), the rate is proportional to [A]^2, making it a second-order reaction.\n• For the reverse reaction (P -> 2A), the rate is proportional to [P], making it a first-order reaction.\n• The kinetic order is determined by the sum of the molar ratios of the reactants in the rate equation."
+    "explanation": "• For the forward reaction (2A -> P), the rate is proportional to [A]^2, making it a second-order reaction.\n• For the reverse reaction (P -> 2A), the rate is proportional to [P], making it a first-order reaction.\n• The kinetic order is determined by the sum of the molar ratios of the reactants in the rate equation.",
+    "image": "/images/biochemistry/ch19_q2.png"
   },
   {
     "id": 3,
@@ -128,7 +129,7 @@
     ],
     "correctAnswer": 0,
     "explanation": "• The graph illustrates enzyme kinetics in the presence of inhibitors compared to normal reactions.\n• A competitive inhibitor curve shows an increased Km with an unchanged Vmax.",
-    "image": "/images/biochemistry/ch19_fig1.png"
+    "image": "/images/biochemistry/ch19_q11.png"
   },
   {
     "id": 12,
@@ -141,7 +142,7 @@
     ],
     "correctAnswer": 3,
     "explanation": "• A Lineweaver-Burk plot for a non-competitive inhibitor shows an unchanged x-intercept (-1/Km) and an increased y-intercept (1/Vmax), reflecting decreased Vmax and constant Km.",
-    "image": "/images/biochemistry/ch19_fig2.png"
+    "image": "/images/biochemistry/ch19_q12.png"
   },
   {
     "id": 13,
@@ -224,7 +225,8 @@
       "D"
     ],
     "correctAnswer": 1,
-    "explanation": "• The Gibbs free energy curve of an enzyme-catalyzed reaction is represented by graph A.\n• In an enzyme-catalyzed reaction, activation energy is lowered by forming a transition state, and the intermediate energy state cannot be lower than the product.\n• Graph A correctly depicts the energy profile with a transition state peak between the substrate and product states."
+    "explanation": "• The Gibbs free energy curve of an enzyme-catalyzed reaction is represented by graph A.\n• In an enzyme-catalyzed reaction, activation energy is lowered by forming a transition state, and the intermediate energy state cannot be lower than the product.\n• Graph A correctly depicts the energy profile with a transition state peak between the substrate and product states.",
+    "image": "/images/biochemistry/ch19_q19.png"
   },
   {
     "id": 20,

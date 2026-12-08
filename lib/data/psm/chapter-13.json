@@ -22,7 +22,7 @@
     ],
     "correctAnswer": 2,
     "explanation": "• Point A represents the entry of the infectious agent into the host.\n• Point B represents pathological and physiological changes in the subclinical phase.\n• Point C marks the onset of clinical signs and symptoms.\n• Point D is the usual time of diagnosis when signs and symptoms are well evident.",
-    "image": "/images/psm/ch13_fig1.png"
+    "image": "/images/psm/ch13_q2.png"
   },
   {
     "id": 3,
@@ -34,7 +34,8 @@
       "Generation time"
     ],
     "correctAnswer": 1,
-    "explanation": "• Lead time is the period between the first possible time of detection (Point A) and the usual time of diagnosis (Point C).\n• Screening time is the time difference between the first point of diagnosis and the critical point of diagnosis."
+    "explanation": "• Lead time is the period between the first possible time of detection (Point A) and the usual time of diagnosis (Point C).\n• Screening time is the time difference between the first point of diagnosis and the critical point of diagnosis.",
+    "image": "/images/psm/ch13_q3.png"
   },
   {
     "id": 4,
@@ -286,7 +287,8 @@
       "PPV is the same as NPV"
     ],
     "correctAnswer": 3,
-    "explanation": "• Based on standard calculations using the provided ECG findings, both positive predictive value and negative predictive value evaluate to 75%.\n• Therefore, PPV is equal to NPV in this scenario.\n• Sensitivity and specificity are calculated separately based on true disease status rather than test positivity totals."
+    "explanation": "• Based on standard calculations using the provided ECG findings, both positive predictive value and negative predictive value evaluate to 75%.\n• Therefore, PPV is equal to NPV in this scenario.\n• Sensitivity and specificity are calculated separately based on true disease status rather than test positivity totals.",
+    "image": "/images/psm/ch13_q24.png"
   },
   {
     "id": 25,
@@ -359,7 +361,7 @@
     ],
     "correctAnswer": 0,
     "explanation": "• Test A represents the best test because it yields the highest sensitivity and lowest false-positive rate.\n• On an ROC curve, a better test bows further toward the upper left corner.\n• Higher area under the curve indicates superior diagnostic accuracy.",
-    "image": "/images/psm/ch13_fig2.png"
+    "image": "/images/psm/ch13_q30.png"
   },
   {
     "id": 31,
@@ -372,7 +374,7 @@
     ],
     "correctAnswer": 2,
     "explanation": "• The shaded area represents non-diabetic individuals who have been incorrectly classified as diabetics by the test.\n• These represent false positives.\n• Cut-off points determine the boundary between positive and negative test classifications.",
-    "image": "/images/psm/ch13_fig3.png"
+    "image": "/images/psm/ch13_q31.png"
   },
   {
     "id": 32,
@@ -385,6 +387,6 @@
     ],
     "correctAnswer": 0,
     "explanation": "• Shifting from the green curve to the pink curve improves overall test performance.\n• Both sensitivity and specificity increase as the distribution curves separate further.\n• A better test reduces both false positives and false negatives simultaneously.",
-    "image": "/images/psm/ch13_fig4.png"
+    "image": "/images/psm/ch13_q32.png"
   }
 ]

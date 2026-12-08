@@ -10,7 +10,7 @@
     ],
     "correctAnswer": 3,
     "explanation": "• The ECG shows a pattern of premature ventricular contractions alternating with normal beats, characteristic of ventricular bigeminy.\n• PVCs are single ventricular beats occurring earlier than the next normal beat, arising from abnormal foci in the ventricular tissue.\n• Unifocal PVCs arise from a single focus and have identical QRS morphology.\n• Ventricular bigeminy refers to a premature beat following every normal beat.",
-    "image": "/images/medicine/ch60_fig1.png"
+    "image": "/images/medicine/ch60_q1.png"
   },
   {
     "id": 2,
@@ -23,7 +23,7 @@
     ],
     "correctAnswer": 0,
     "explanation": "• Ventricular tachycardia (VT) is characterized by wide QRS complexes, AV dissociation, fusion beats, and capture beats.\n• A fusion beat occurs when a sinus and ventricular beat coincide to produce a hybrid complex.\n• Capture beats occur when the SA node transiently captures the ventricles, producing a normal-duration QRS complex.",
-    "image": "/images/medicine/ch60_fig2.png"
+    "image": "/images/medicine/ch60_q2.png"
   },
   {
     "id": 3,
@@ -36,7 +36,7 @@
     ],
     "correctAnswer": 2,
     "explanation": "• The heart rate in the given ECG is around 188 beats/min (> 100 beats/min) with wide QRS complexes (>= 0.12 s) and abnormal morphology without P waves.\n• These features are diagnostic of ventricular tachycardia.",
-    "image": "/images/medicine/ch60_fig3.png"
+    "image": "/images/medicine/ch60_q3.png"
   },
   {
     "id": 4,
@@ -49,7 +49,7 @@
     ],
     "correctAnswer": 2,
     "explanation": "• The clinical scenario describes monomorphic ventricular tachycardia in a hemodynamically unstable patient (systolic blood pressure < 90 mm Hg).\n• The treatment of choice for hemodynamically unstable VT is synchronized DC cardioversion.",
-    "image": "/images/medicine/ch60_fig4.png"
+    "image": "/images/medicine/ch60_q4.png"
   },
   {
     "id": 5,
@@ -110,7 +110,7 @@
     ],
     "correctAnswer": 2,
     "explanation": "• The given ECG shows disordered electrical ventricular activation with no identifiable QRS complexes or P waves, indicating ventricular fibrillation.\n• Heart rate is extremely rapid and irregular with no identifiable baseline.",
-    "image": "/images/medicine/ch60_fig5.png"
+    "image": "/images/medicine/ch60_q9.png"
   },
   {
     "id": 10,
@@ -123,7 +123,7 @@
     ],
     "correctAnswer": 0,
     "explanation": "• Crohn's disease causes chronic diarrhea, which can lead to excessive gastrointestinal loss of magnesium, resulting in hypomagnesemia.\n• Hypomagnesemia can cause a prolonged QT interval and precipitate torsades de pointes.",
-    "image": "/images/medicine/ch60_fig6.png"
+    "image": "/images/medicine/ch60_q10.png"
   },
   {
     "id": 11,
@@ -136,7 +136,7 @@
     ],
     "correctAnswer": 1,
     "explanation": "• The ECG shows torsades de pointes (polymorphic VT with a prolonged QT interval).\n• In a hemodynamically stable patient, intravenous magnesium sulfate (MgSO4) is the treatment of choice.",
-    "image": "/images/medicine/ch60_fig7.png"
+    "image": "/images/medicine/ch60_q11.png"
   },
   {
     "id": 12,
@@ -197,7 +197,7 @@
     ],
     "correctAnswer": 0,
     "explanation": "• First-degree AV block is characterized by a prolonged PR interval (> 0.20 seconds) where every P wave is followed by a QRS complex, and the PR interval remains constant.",
-    "image": "/images/medicine/ch60_fig8.png"
+    "image": "/images/medicine/ch60_q16.png"
   },
   {
     "id": 17,
@@ -222,7 +222,7 @@
     ],
     "correctAnswer": 1,
     "explanation": "• Mobitz type I (Wenckebach) AV block is characterized by progressive lengthening of the PR interval with each successive cycle until a P wave fails to produce a QRS complex (dropped beat).",
-    "image": "/images/medicine/ch60_fig9.png"
+    "image": "/images/medicine/ch60_q18.png"
   },
   {
     "id": 19,
@@ -246,7 +246,8 @@
       "1st Degree AV block"
     ],
     "correctAnswer": 0,
-    "explanation": "• The clinical presentation of syncope combined with ECG findings of a constant PR interval followed by a dropped QRS complex points towards Mobitz type II heart block.\n• Mobitz type II block involves an intermittent failure of AV nodal conduction without progressive PR prolongation.\n• It carries a high risk of progression to complete heart block and Adams-Stokes attacks."
+    "explanation": "• The clinical presentation of syncope combined with ECG findings of a constant PR interval followed by a dropped QRS complex points towards Mobitz type II heart block.\n• Mobitz type II block involves an intermittent failure of AV nodal conduction without progressive PR prolongation.\n• It carries a high risk of progression to complete heart block and Adams-Stokes attacks.",
+    "image": "/images/medicine/ch60_q20.png"
   },
   {
     "id": 21,
@@ -259,7 +260,7 @@
     ],
     "correctAnswer": 2,
     "explanation": "• Complete heart block is characterized by complete AV dissociation where atria and ventricles beat independently.\n• Features include constant PP and RR intervals, more P waves than QRS complexes, and no relationship between P waves and QRS complexes.\n• Unlike second-degree blocks, there is no fixed ratio or conduction of impulses from atria to ventricles.",
-    "image": "/images/medicine/ch60_fig10.png"
+    "image": "/images/medicine/ch60_q21.png"
   },
   {
     "id": 22,
@@ -283,6 +284,7 @@
       "Hypercalcemia"
     ],
     "correctAnswer": 0,
-    "explanation": "• Hypokalemia is defined as a serum potassium concentration < 3.5 mEq/L.\n• ECG changes characteristic of hypokalemia include ST-segment depression, decreased T-wave amplitude (flattening or inversion), and prominent U waves.\n• Severe hypokalemia can lead to arrhythmias, including premature beats, AV block, and ventricular tachycardia or fibrillation."
+    "explanation": "• Hypokalemia is defined as a serum potassium concentration < 3.5 mEq/L.\n• ECG changes characteristic of hypokalemia include ST-segment depression, decreased T-wave amplitude (flattening or inversion), and prominent U waves.\n• Severe hypokalemia can lead to arrhythmias, including premature beats, AV block, and ventricular tachycardia or fibrillation.",
+    "image": "/images/medicine/ch60_q23.png"
   }
 ]

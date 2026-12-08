@@ -15,7 +15,7 @@ const TeamSection = () => (
           <div className="w-12 h-12 rounded-full bg-green-500/10 flex items-center justify-center mb-4 border border-green-500/20 group-hover:bg-green-500/20 transition-all"><span className="text-xl text-green-400">🩺</span></div>
           <h3 className="text-xl font-bold text-white group-hover:text-green-400 transition-all mb-1">Munkasif Khan</h3>
           <p className="text-green-400/80 font-medium text-xs mb-3">Founder & Medical Expert</p>
-          <p className="text-gray-400 leading-relaxed text-sm">A passionate medical student and FMGE aspirant who believes that medical education doesn't have to be boring. Munkasif is the brain behind all the high-yield notes, creative memory tricks, and E-books on this platform, aiming to help fellow students ace their exams with ease.</p>
+          <p className="text-gray-400 leading-relaxed text-sm">Meet Munkasif khan, the mind behind Med With Fun! A medical student, content creator, and medical education enthusiast, he is passionate about transforming the way students learn medicine. From high-yield notes and comprehensive question banks to creative mnemonics and educational e-books, his goal is to make exam preparation easier, more effective, and a little more fun.</p>
         </div>
         <div className="bg-white/5 border border-white/10 rounded-2xl p-6 hover:border-green-500/50 transition-all group">
           <div className="w-12 h-12 rounded-full bg-green-500/10 flex items-center justify-center mb-4 border border-green-500/20 group-hover:bg-green-500/20 transition-all"><span className="text-xl text-green-400">💻</span></div>
@@ -95,7 +95,7 @@ export default function Home() {
         {isMenuOpen && (
           <div className="md:hidden fixed inset-0 top-[60px] bg-black/95 backdrop-blur-lg flex flex-col items-center justify-start pt-10 gap-6 font-semibold text-lg z-40 h-screen">
             <a href="#home" onClick={() => setIsMenuOpen(false)} className="text-gray-300 hover:text-green-400 transition w-full text-center py-3 border-b border-white/5">Home</a>
-            <a href="#qbank-section" onClick={() => setIsMenuOpen(false)} className="text-green-400 hover:text-green-300 transition w-full text-center py-3 border-b border-white/5">🚀 MBBS Q-Bank</a>
+            <a href="#qbank-section" onClick={() => setIsMenuOpen(false)} className="text-gray-300 hover:text-green-300 transition w-full text-center py-3 border-b border-white/5">MBBS Q-Bank</a>
             <a href="#facts" onClick={() => setIsMenuOpen(false)} className="text-gray-300 hover:text-green-400 transition w-full text-center py-3 border-b border-white/5">MedFacts</a>
             <a href="#ebooks" onClick={() => setIsMenuOpen(false)} className="text-gray-300 hover:text-green-400 transition w-full text-center py-3 border-b border-white/5">E-Books Store</a>
             <a href="#blog" onClick={() => setIsMenuOpen(false)} className="text-gray-300 hover:text-green-400 transition w-full text-center py-3 border-b border-white/5">Blog</a>
@@ -121,7 +121,7 @@ export default function Home() {
           <div className="flex gap-4">
             <Link 
               href="/qbank" 
-              className= "bg-white/10 hover:bg-white/20 text-white font-extrabold px-6 py-3 rounded-xl text-md transition inline-block text-center flex items-center gap-2 shadow-lg"
+              className="bg-green-500 hover:bg-green-600 text-black font-extrabold px-6 py-3 rounded-xl text-md transition inline-block text-center flex items-center gap-2 shadow-lg"
             >
               Explore Q-Bank 🚀
             </Link>

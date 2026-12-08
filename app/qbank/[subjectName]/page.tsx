@@ -1,4 +1,4 @@
-﻿import { notFound } from 'next/navigation';
+import { notFound } from 'next/navigation';
 import { allSubjectsChapters } from '@/lib/chaptersdata';
 import chapterCounts from '@/lib/chapterCounts.json';
 import SubjectChaptersClient, { ChapterWithCount } from './SubjectChaptersClient';

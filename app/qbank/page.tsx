@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
@@ -13,26 +13,26 @@ import {
 } from '@/lib/qbankProgress';
 
 const mbbsSubjects = [
-  { id: 'anatomy', name: 'Human Anatomy', totalQ: 1531, isFree: true, icon: '🦴' },
-  { id: 'physiology', name: 'Physiology', totalQ: 956, isFree: true, icon: '🫀' },
-  { id: 'pathology', name: 'Pathology', totalQ: 1453, isFree: false, icon: '🔬' },
-  { id: 'pharmacology', name: 'Pharmacology', totalQ: 1187, isFree: false, icon: '💊' },
-  { id: 'biochemistry', name: 'Biochemistry', totalQ: 657, isFree: false, icon: '🧬' },
-  { id: 'microbiology', name: 'Microbiology', totalQ: 909, isFree: false, icon: '🦠' },
-  { id: 'forensic', name: 'Forensic Medicine', totalQ: 513, isFree: false, icon: '⚖️' },
-  { id: 'ent', name: 'ENT (Otolaryngology)', totalQ: 536, isFree: false, icon: '👂' },
-  { id: 'ophthalmology', name: 'Ophthalmology', totalQ: 592, isFree: false, icon: '👁️' },
-  { id: 'psm', name: 'Community Medicine (PSM)', totalQ: 1169, isFree: false, icon: '🌍' },
-  { id: 'medicine', name: 'General Medicine', totalQ: 2207, isFree: false, icon: '🩺' },
-  { id: 'surgery', name: 'General Surgery', totalQ: 1809, isFree: false, icon: '🔪' },
-  { id: 'pediatrics', name: 'Pediatrics', totalQ: 750, isFree: false, icon: '👶' },
-  { id: 'obgyn', name: 'Obstetrics & Gynecology', totalQ: 1420, isFree: false, icon: '🤰' },
-  { id: 'orthopaedics', name: 'Orthopaedics', totalQ: 640, isFree: false, icon: '🦴' },
-  { id: 'radiology', name: 'Radiology', totalQ: 480, isFree: false, icon: '📡' },
-  { id: 'anaesthesia', name: 'Anaesthesia', totalQ: 390, isFree: false, icon: '💉' },
-  { id: 'psychiatry', name: 'Psychiatry', totalQ: 420, isFree: false, icon: '🧠' },
-  { id: 'dermatology', name: 'Dermatology', totalQ: 380, isFree: false, icon: '🌿' },
-  { id: 'pyqs', name: 'High-Yield PYQs (All India)', totalQ: 5122, isFree: false, icon: '⭐' },
+  { id: 'anatomy', name: 'Human Anatomy', totalQ: 1531, isFree: true, icon: 'ðŸ¦´' },
+  { id: 'physiology', name: 'Physiology', totalQ: 956, isFree: true, icon: 'ðŸ«€' },
+  { id: 'pathology', name: 'Pathology', totalQ: 1453, isFree: false, icon: 'ðŸ”¬' },
+  { id: 'pharmacology', name: 'Pharmacology', totalQ: 1187, isFree: false, icon: 'ðŸ’Š' },
+  { id: 'biochemistry', name: 'Biochemistry', totalQ: 657, isFree: false, icon: 'ðŸ§¬' },
+  { id: 'microbiology', name: 'Microbiology', totalQ: 909, isFree: false, icon: 'ðŸ¦ ' },
+  { id: 'forensic', name: 'Forensic Medicine', totalQ: 513, isFree: false, icon: 'âš–ï¸' },
+  { id: 'ent', name: 'ENT (Otolaryngology)', totalQ: 536, isFree: false, icon: 'ðŸ‘‚' },
+  { id: 'ophthalmology', name: 'Ophthalmology', totalQ: 592, isFree: false, icon: 'ðŸ‘ï¸' },
+  { id: 'psm', name: 'Community Medicine (PSM)', totalQ: 1169, isFree: false, icon: 'ðŸŒ' },
+  { id: 'medicine', name: 'General Medicine', totalQ: 2207, isFree: false, icon: 'ðŸ©º' },
+  { id: 'surgery', name: 'General Surgery', totalQ: 1809, isFree: false, icon: 'ðŸ”ª' },
+  { id: 'pediatrics', name: 'Pediatrics', totalQ: 750, isFree: false, icon: 'ðŸ‘¶' },
+  { id: 'obgyn', name: 'Obstetrics & Gynecology', totalQ: 1420, isFree: false, icon: 'ðŸ¤°' },
+  { id: 'orthopaedics', name: 'Orthopaedics', totalQ: 640, isFree: false, icon: 'ðŸ¦´' },
+  { id: 'radiology', name: 'Radiology', totalQ: 480, isFree: false, icon: 'ðŸ“¡' },
+  { id: 'anaesthesia', name: 'Anaesthesia', totalQ: 390, isFree: false, icon: 'ðŸ’‰' },
+  { id: 'psychiatry', name: 'Psychiatry', totalQ: 420, isFree: false, icon: 'ðŸ§ ' },
+  { id: 'dermatology', name: 'Dermatology', totalQ: 380, isFree: false, icon: 'ðŸŒ¿' },
+  // { id: 'pyqs', name: 'High-Yield PYQs (All India)', totalQ: 5122, isFree: false, icon: 'â­' },
 ];
 
 export default function QBankDashboard() {
@@ -98,7 +98,7 @@ export default function QBankDashboard() {
             isDark ? 'text-green-400' : 'text-emerald-700'
           }`}
         >
-          Med With Fun 🩺
+          Med With Fun ðŸ©º
         </Link>
 
         <div className="flex items-center gap-3 sm:gap-5">

@@ -1,4 +1,4 @@
-import { notFound } from 'next/navigation';
+﻿import { notFound } from 'next/navigation';
 import { allSubjectsChapters } from '@/lib/chaptersdata';
 import chapterCounts from '@/lib/chapterCounts.json';
 import SubjectChaptersClient, { ChapterWithCount } from './SubjectChaptersClient';
@@ -35,7 +35,7 @@ export default async function SubjectChaptersPage({
   const slug = subjectName.toLowerCase();
   const baseChapters = allSubjectsChapters[slug];
 
-  if (!baseChapters) {
+  if (slug === 'pyqs' || !baseChapters) {
     notFound();
   }
 

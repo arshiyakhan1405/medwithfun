@@ -1,0 +1,147 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following ACE inhibitors is not a prodrug?",
+    "options": [
+      "Fosinopril",
+      "Enalapril",
+      "Ramipril",
+      "Lisinopril"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Lisinopril is not a prodrug.\n• All ACE inhibitors are prodrugs except lisinopril and captopril."
+  },
+  {
+    "id": 2,
+    "question": "A patient with BP 225/145 presents with acute pulmonary edema and is diagnosed with hypertensive emergency. The active metabolite of which ACE inhibitor is available for intravenous use in this patient?",
+    "options": [
+      "Ramipril",
+      "Perindopril",
+      "Enalapril",
+      "Fosinopril"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Enalapril is available in its active form as enalaprilat for intravenous use.\n• Enalapril is a prodrug of enalaprilat and is indicated in conditions where oral drugs cannot be used or rapid onset of action is desired like in a hypertensive emergency."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following statements regarding ACE inhibitors is true?",
+    "options": [
+      "They inhibit the conversion of angiotensinogen to angiotensin I",
+      "Omission of prior diuretic dose decreases the risk of postural hypotension",
+      "Lisinopril is shorter acting than enalapril",
+      "They are contraindicated in diabetic patients"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The omission of prior diuretic dose decreases the risk of postural hypotension.\n• ACE inhibitors cause arteriolar dilation and increase the compliance of larger arteries, increasing the risk of postural hypotension, especially in diuretic-treated patients where RAAS is more active.\n• Lisinopril is longer acting than enalapril, and ACE inhibitors are first-line agents in diabetic patients for their renoprotective effects."
+  },
+  {
+    "id": 4,
+    "question": "All of the following are indications for the use of ACE inhibitors except:",
+    "options": [
+      "Hypertensive emergency",
+      "Myocardial infarction",
+      "Left ventricular dysfunction",
+      "Pheochromocytoma"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• ACE inhibitors are avoided in pheochromocytoma because abrupt inhibition of RAAS in the setting of high renin activity can lead to severe hypotension.\n• Pheochromocytoma is managed surgically, often using phenoxybenzamine or phentolamine.\n• ACE inhibitors are indicated in hypertensive emergency, myocardial infarction, and left ventricular dysfunction."
+  },
+  {
+    "id": 5,
+    "question": "In which of the following patients are ACE inhibitors not contraindicated?",
+    "options": [
+      "1 and 3",
+      "1, 2 and 3",
+      "2, 4 and 5",
+      "3, 4 and 5"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• ACE inhibitors are teratogenic, contraindicated in bilateral renal artery stenosis (causes acute renal failure due to efferent arteriole dilation), but safe in unilateral renal artery stenosis with a functioning opposite kidney.\n• They are beneficial in systolic dysfunction and scleroderma renal crisis."
+  },
+  {
+    "id": 6,
+    "question": "A 53-year-old hypertensive patient has been on ACE inhibitors for the last 12 years. Which of the following effects would you expect to see in this patient?",
+    "options": [
+      "Rightward shift in renal pressure natriuresis curve",
+      "Reduction in filtration fraction",
+      "Significant increase in heart rate",
+      "Decrease in compliance of large arteries"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• ACE inhibitors cause a reduction in filtration fraction by increasing renal blood flow without altering GFR.\n• Dietary sodium intake and angiotensin II shift the renal pressure natriuresis curve to the right; withdrawal or blockade shifts it to the left."
+  },
+  {
+    "id": 7,
+    "question": "A patient who is started on lisinopril for hypertension is concerned about its adverse effects. Which among the following is not an adverse effect of this drug?",
+    "options": [
+      "Dysgeusia",
+      "Hypokalemia",
+      "Neutropenia",
+      "Skin rash"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• ACE inhibitors cause hyperkalemia due to the inhibition of angiotensin II-mediated aldosterone secretion, leading to decreased renal potassium excretion.\n• Common side effects include hypotension, hyperkalemia, cough, angioedema, skin rash, teratogenicity, and dysgeusia."
+  },
+  {
+    "id": 8,
+    "question": "A patient presents to the casualty with cough, difficulty in breathing, and non-indurating edema of his face and lips. He had recently been started on ramipril for hypertension. Which among the following mediates these adverse effects?",
+    "options": [
+      "Bradykinin and renin",
+      "Angiotensin II and bradykinin",
+      "Only bradykinin",
+      "Histamine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Angioedema and cough in patients taking ACE inhibitors are mediated by the accumulation of bradykinin, substance P, and prostaglandins due to the inhibition of kininase."
+  },
+  {
+    "id": 9,
+    "question": "An 18-year-old boy is brought to the casualty with complaints of swelling of his face and lips as shown in the image below. On further enquiry, it is noted that he has suffered from similar episodes in the past whenever he becomes emotional. He is prescribed icatibant. What is the likely mechanism of action of this drug?",
+    "options": [
+      "Bradykinin B2 receptor agonist",
+      "Bradykinin B2 receptor antagonist",
+      "Bradykinin B1 receptor agonist",
+      "Bradykinin B1 receptor antagonist"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario and image depict hereditary angioedema.\n• Icatibant is a selective bradykinin B2 receptor competitive antagonist indicated for the treatment of acute attacks of hereditary angioedema.",
+    "image": "/images/pharmacology/ch16_fig1.png"
+  },
+  {
+    "id": 10,
+    "question": "A 40-year-old diabetic male is on ACE inhibitors for hypertension. Which among the following is the most serious adverse effect you would expect to see in this patient?",
+    "options": [
+      "Hypotension",
+      "Hypokalemia",
+      "Hypocalcemia",
+      "Hypercalcemia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The most significant adverse effect seen with the use of ACE inhibitors is hypotension.\n• While hyperkalemia can occur in patients with renal insufficiency or diabetes, hypotension is the primary severe risk associated with initiating therapy."
+  },
+  {
+    "id": 11,
+    "question": "A 40-year-old man is diagnosed with hypertension and is prescribed losartan. Which of the following statements about the drug is incorrect?",
+    "options": [
+      "It is a competitive angiotensin receptor antagonist",
+      "It attenuates platelet aggregation",
+      "Associated with negligible cough",
+      "Causes hyperuricemia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Losartan is not associated with hyperuricemia; in fact, it is uricosuric and can be used in patients with gout.\n• Losartan is a competitive AT1 receptor antagonist and also acts as a competitive antagonist of the thromboxane A2 receptor to attenuate platelet aggregation.\n• It does not affect ACE and does not inhibit bradykinin breakdown, resulting in a negligible incidence of cough."
+  },
+  {
+    "id": 12,
+    "question": "Combined use of ACE inhibitors and ARBs are not routinely indicated primarily due to the increased risk of which of the following?",
+    "options": [
+      "Hyperkalemia",
+      "Hypokalemia",
+      "Angioedema",
+      "Heart failure"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The combined use of ACE inhibitors and ARBs is not commonly indicated because it significantly increases the risk of hyperkalemia.\n• Dual therapy also increases the risk of severe hypotension and renal injury.\n• Any concurrent use requires close specialist supervision and frequent monitoring."
+  }
+]

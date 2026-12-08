@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "question": "A young man who collapsed at a concert was suspected to have bacterial meningitis. The other attendees of the concert were administered ciprofloxacin by the medical staff on duty. What is this kind of antimicrobial therapy called?",
+    "options": [
+      "Preemptive therapy",
+      "Prophylactic therapy",
+      "Empirical therapy",
+      "Suppressive therapy"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Prophylactic therapy is given to prevent infection in individuals who are not yet infected but are at high risk of exposure.\n• Preemptive therapy targets asymptomatic patients with early evidence of infection.\n• Empirical therapy is used when a patient has symptoms of infection before the causative agent is identified."
+  },
+  {
+    "id": 2,
+    "question": "The total microbial population was found to be susceptible to antimicrobials on testing but a subset of the same population was resistant which was undetected. What is this phenomenon called?",
+    "options": [
+      "Cross resistance",
+      "Heteroresistance",
+      "Idioresistance",
+      "Alloresistance"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Heteroresistance occurs when a subpopulation within a microbial population is resistant despite the overall population testing susceptible.\n• It is commonly seen in Staphylococci and M. tuberculosis against certain antibiotics.\n• Resistant viral species below detection limits are termed quasi-species."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following drugs shows concentration-dependent killing?",
+    "options": [
+      "Penicillins",
+      "5-fluorocytosine",
+      "Aminoglycosides",
+      "Vancomycin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Aminoglycosides exhibit concentration-dependent killing, meaning their efficacy increases as the peak concentration rises above the MIC.\n• Time-dependent killing relies on the duration that drug concentration remains above the MIC, which is seen with penicillins, 5-fluorocytosine, and vancomycin."
+  },
+  {
+    "id": 4,
+    "question": "A patient having pneumococcal pneumonia could not be treated using penicillin G as the microbe was found to be resistant to it. How is this resistance mainly acquired?",
+    "options": [
+      "Conjugation",
+      "Transduction",
+      "Transformation",
+      "Lysogenic conversion"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Transformation is the molecular mechanism of resistance for penicillin G in pneumococci and meningococci.\n• It involves the uptake of naked DNA fragments from the environment."
+  },
+  {
+    "id": 5,
+    "question": "What is the extrachromosomal DNA present in bacteria that transmits drug resistance called?",
+    "options": [
+      "Cytochrome",
+      "Plasmid",
+      "Introns",
+      "Exons"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Plasmids are extrachromosomal DNA elements that frequently carry and transmit drug resistance genes horizontally among bacteria."
+  },
+  {
+    "id": 6,
+    "question": "How is multidrug resistance transferred among bacteria?",
+    "options": [
+      "Conjugation",
+      "Transformation",
+      "Transduction",
+      "Transfection"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Multidrug resistance is primarily transferred through bacterial conjugation via resistance (R) plasmids.\n• Conjugation involves direct cell-to-cell contact to transfer genetic material."
+  },
+  {
+    "id": 7,
+    "question": "An example of a bacteriostatic drug is ______",
+    "options": [
+      "Aminoglycoside",
+      "Vancomycin",
+      "Metronidazole",
+      "Linezolid"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Linezolid is primarily a bacteriostatic agent.\n• Aminoglycosides, vancomycin, and metronidazole are bactericidal agents."
+  },
+  {
+    "id": 8,
+    "question": "You want to prescribe a bactericidal drug to a patient having an infection. Which of the following drugs will you not choose?",
+    "options": [
+      "Isoniazid",
+      "Tigecycline",
+      "Daptomycin",
+      "Ciprofloxacin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Tigecycline belongs to the glycylcycline class and acts as a bacteriostatic protein synthesis inhibitor, making it non-bactericidal.\n• Isoniazid, daptomycin, and ciprofloxacin are bactericidal."
+  },
+  {
+    "id": 9,
+    "question": "A patient developed a surgical site infection with Klebsiella, which is found to be sensitive to a cell wall synthesis inhibitor. Which of the following antibiotics is this likely to be?",
+    "options": [
+      "Aminoglycosides",
+      "Cefepime",
+      "Doxycycline",
+      "Erythromycin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Cefepime is a fourth-generation cephalosporin that inhibits cell wall synthesis.\n• Aminoglycosides, doxycycline, and erythromycin are protein synthesis inhibitors."
+  },
+  {
+    "id": 10,
+    "question": "A patient has presented to your OPD complaining of vomiting and rice water stools. You decide to treat him with a protein synthesis inhibitor. Which antibiotic do you choose?",
+    "options": [
+      "Cefotetan",
+      "Doxycycline",
+      "Ciprofloxacin",
+      "Oxacillin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Doxycycline is a tetracycline that inhibits protein synthesis and is the drug of choice for cholera.\n• Cefotetan and oxacillin are beta-lactam cell wall inhibitors, while ciprofloxacin is a fluoroquinolone DNA gyrase inhibitor."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following antibacterial agents does not act by inhibiting cell wall synthesis?",
+    "options": [
+      "Carbapenems",
+      "Monobactams",
+      "Cephalosporins",
+      "Nitrofurantoin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Nitrofurantoin is an antibacterial drug that does not act by inhibiting cell wall synthesis; instead, its antibacterial activity relies on rapid intracellular conversion to highly reactive intermediates by bacterial reductases.\n• These intermediates react nonspecifically with many ribosomal proteins and disrupt the synthesis of proteins, RNA, DNA, and other metabolic processes.\n• Carbapenems, monobactams, and cephalosporins are beta-lactam antibiotics that act directly by inhibiting cell wall synthesis."
+  },
+  {
+    "id": 12,
+    "question": "You are studying the susceptibility of Streptococci to bacitracin in the lab. What is the site of action of this drug?",
+    "options": [
+      "Cell wall",
+      "Cell membrane",
+      "Nucleic acid",
+      "Ribosome"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Bacitracin acts on the cell wall by inhibiting its synthesis.\n• It specifically interferes with the dephosphorylation of bactoprenol (lipid carrier) which carries peptidoglycan subunits outside the cell membrane to the growing cell wall, and can also alter cell membrane integrity.\n• Bacitracin is mainly active against gram-positive cocci and bacilli."
+  }
+]

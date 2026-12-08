@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "question": "What is the principal post-ganglionic neurotransmitter of the parasympathetic system?",
+    "options": [
+      "Dopamine",
+      "Nor-epinephrine",
+      "Acetylcholine",
+      "GABA"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Acetylcholine is the principal post-ganglionic neurotransmitter of the parasympathetic nervous system."
+  },
+  {
+    "id": 2,
+    "question": "While conducting animal studies, a scientist is experimenting with different properties of drugs acting on the ANS. He identifies a drug that inhibits the rate-limiting step in acetylcholine synthesis in nerve terminals. What is this drug?",
+    "options": [
+      "Choline",
+      "Hemicholinium",
+      "Acetylcholine esterase",
+      "Botulinum toxin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The rate-limiting step in acetylcholine synthesis is the active uptake of choline into the nerve terminal.\n• Hemicholinium inhibits this rate-limiting step.\n• Choline acts as a precursor, acetylcholine esterase degrades acetylcholine, and botulinum toxin inhibits its release."
+  },
+  {
+    "id": 3,
+    "question": "What is the drug that acts on SNARE?",
+    "options": [
+      "Hemicholinium",
+      "Botulinum toxin",
+      "Hexamethonium",
+      "Acetylcholinesterase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Botulinum toxin acts on SNARE (Soluble N-ethylmaleimide Sensitive Factor (NSF) Attachment protein Receptor).\n• SNARE proteins are critical for vesicle fusion and exocytosis of neurotransmitters.\n• It is used therapeutically in conditions like blepharospasm, spastic cerebral palsy, torticollis, and chronic resistant migraine."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following statements regarding acetylcholine is incorrect?",
+    "options": [
+      "It has no systemic therapeutic use",
+      "It is metabolised by both acetylcholine esterase and butyrylcholine esterase",
+      "It is used topically during ophthalmic surgery",
+      "It has good CNS penetration"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Acetylcholine does not have good CNS penetration because it is a quaternary ammonium compound.\n• It has no significant systemic therapeutic use due to diffuse action and rapid hydrolysis by both cholinesterases.\n• It is used topically in ophthalmology to produce rapid miosis."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following causes an increase in ACh release from the presynaptic neuron?",
+    "options": [
+      "Potassium channel blocker",
+      "Sodium channel blocker",
+      "Calcium channel blocker",
+      "Chlorine channel blocker"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Potassium channel blockers increase ACh release by prolonging depolarization and activating voltage-gated calcium channels.\n• Aminopyridines (K+ channel blockers) are used in Lambert-Eaton myasthenic syndrome to improve muscle strength."
+  },
+  {
+    "id": 6,
+    "question": "You notice your senior performing a vagal maneuver in a stable patient with PSVT. Which of the following muscarinic receptors mediate the therapeutic effect of this maneuver?",
+    "options": [
+      "M1",
+      "M2",
+      "M3",
+      "M4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Vagal maneuvers mediate cardiac slowing primarily via M2 muscarinic receptors.\n• M2 receptors are predominantly located in the heart and couple with Gi/Go proteins to slow heart rate."
+  },
+  {
+    "id": 7,
+    "question": "What is the mechanism by which acetylcholine causes a decrease in the heart rate?",
+    "options": [
+      "Delayed diastolic depolarization",
+      "Increase in plateau",
+      "Decrease in preload",
+      "Increase in afterload"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Acetylcholine acts on M2 receptors to open potassium channels (IKAch), hyperpolarizing the SA node.\n• This slows diastolic depolarization, leading to bradycardia."
+  },
+  {
+    "id": 8,
+    "question": "A 40-year-old woman who was diagnosed with Sjogren's syndrome is on treatment with cevimeline. On which receptor does this drug mainly act for the expulsion of secretions from the salivary gland?",
+    "options": [
+      "M1",
+      "M2",
+      "M3",
+      "M4"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Cevimeline is an M3 receptor agonist used to increase salivary and lacrimal secretions.\n• M1 and M3 are Gq-coupled receptors; M3 activation specifically promotes secretion and smooth muscle contraction in exocrine glands and viscera."
+  },
+  {
+    "id": 9,
+    "question": "You are asked to prescribe a cholinergic agent to a patient suffering from Alzheimer's disease. Which of the following drugs cannot be chosen?",
+    "options": [
+      "Galantamine",
+      "Donepezil",
+      "Tacrine",
+      "Memantine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Memantine is an NMDA receptor antagonist, not a cholinergic agent, indicated for moderate to severe Alzheimer's disease.\n• Donepezil, galantamine, and tacrine are centrally acting cholinesterase inhibitors approved for Alzheimer's."
+  },
+  {
+    "id": 10,
+    "question": "In which of the following conditions should cholinomimetic drugs be avoided?",
+    "options": [
+      "Closed angle glaucoma",
+      "Bradycardia",
+      "Cobra bite",
+      "Myasthenia gravis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Cholinomimetic drugs are contraindicated in bradycardia as they decrease heart rate via M2 receptor activation.\n• They are indicated in conditions like closed angle glaucoma and myasthenia gravis."
+  },
+  {
+    "id": 11,
+    "question": "Neostigmine is administered to a post-op patient to reverse neuromuscular blockade. What is its mechanism of action?",
+    "options": [
+      "It blocks the action of acetylcholine",
+      "It interferes with the action of choline transferase",
+      "It interferes with the action of choline acetyl transferase",
+      "It interferes with the action of acetylcholinesterase"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Neostigmine is an acetylcholinesterase inhibitor used mainly to improve muscle tone in myasthenia gravis and to reverse non-depolarizing neuromuscular blockades.\n• By inhibiting acetylcholinesterase, it increases acetylcholine levels in the synapse to act on receptors over a large surface area for longer periods, reducing muscle weakness."
+  },
+  {
+    "id": 12,
+    "question": "A first-year anesthesia resident administered neostigmine to a patient who was accidentally given a slightly excessive bolus dose of suxamethonium. What is the most probable effect this is likely to produce?",
+    "options": [
+      "Complete reversal",
+      "Incomplete reversal",
+      "No effect",
+      "Enhanced relaxation"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Neostigmine prolongs muscle relaxation caused by suxamethonium instead of reversing it.\n• Depolarizing neuromuscular blockers like suxamethonium act by causing prolonged depolarization; simultaneous inhibition of plasma cholinesterase by neostigmine decreases suxamethonium degradation, potentiating neuromuscular block and resulting in prolonged muscle relaxation."
+  },
+  {
+    "id": 13,
+    "question": "A 45-year-old woman presented to the medicine OPD with complaints of muscle weakness and blurring of vision following exertion. On examination, the patient had ptosis. What is the drug that can be used in the diagnosis of this condition?",
+    "options": [
+      "Physostigmine",
+      "Edrophonium",
+      "Neostigmine",
+      "Pyridostigmine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Edrophonium is a short-acting anticholinesterase agent used in the diagnosis of myasthenia gravis via the Tensilon test.\n• An initial dose of 2 mg is given intravenously; if no improvement occurs within 45 seconds, an additional 8 mg is given.\n• Improvement of strength without lingual fasciculations is a positive test for myasthenia gravis."
+  },
+  {
+    "id": 14,
+    "question": "What is the drug used to differentiate myasthenia gravis from cholinergic crisis?",
+    "options": [
+      "Obidoxime",
+      "Edrophonium",
+      "Donepezil",
+      "Atropine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Edrophonium is used to differentiate myasthenia gravis from a cholinergic crisis (excessive anti-AChE dose).\n• Intravenous injection of edrophonium improves muscle weakness in a patient with myasthenia gravis, but worsens or has no effect in a cholinergic crisis due to increased acetylcholine excess."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following drugs would you use in the treatment of a patient with myasthenia gravis?",
+    "options": [
+      "d-Tubocurarine",
+      "Hexamethonium",
+      "Ambenonium",
+      "Gallamine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Ambenonium, pyridostigmine, and neostigmine are anti-cholinesterase drugs indicated in the treatment of myasthenia gravis.\n• They improve muscle contractions by allowing released acetylcholine to accumulate and act on receptors over a large area.\n• d-Tubocurarine and gallamine are non-depolarizing neuromuscular blockers and can exacerbate myasthenia."
+  },
+  {
+    "id": 16,
+    "question": "A patient presents to the emergency department with diarrhea, sweating, excessive lacrimation, and salivation. His pulse rate is 55/min and his plasma cholinesterase level was 50U/mL. Which of the following can be used to treat this patient?",
+    "options": [
+      "Neostigmine",
+      "Atropine",
+      "Epinephrine",
+      "Benztropine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Clinical features suggest organophosphate poisoning (inhibitor of acetylcholinesterase causing muscarinic excess).\n• The mnemonic for muscarinic excess symptoms is DUMBBELLSS (Diarrhea, Urination, Miosis, Bronchospasm, Bradycardia, Emesis, Lacrimation, Salivation, Sweating).\n• Treatment includes intravenous atropine to counteract muscarinic symptoms."
+  },
+  {
+    "id": 17,
+    "question": "What is the mechanism of action of atropine in the management of organophosphate poisoning?",
+    "options": [
+      "Reactivates acetylcholinesterase",
+      "Competes with acetylcholine release",
+      "Binds with both nicotinic and muscarinic acetylcholine receptors",
+      "Is a competitive antagonist of acetylcholine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Atropine acts as a competitive antagonist of acetylcholine at muscarinic receptors to manage organophosphate poisoning.\n• Organophosphates inhibit acetylcholinesterase, causing excessive ACh accumulation and muscarinic overactivity.\n• Atropine reverses these parasympathetic effects via competitive inhibition, while pralidoxime reactivates the inhibited enzyme."
+  },
+  {
+    "id": 18,
+    "question": "A sanitation worker presented with complaints of blurred vision, breathing difficulty and muscle weakness. He gave a history of spraying malathion this morning. You administer pralidoxime as an antidote. What is the mechanism of action of this drug?",
+    "options": [
+      "Stimulation of ACh receptors",
+      "Inhibition of breakdown of ACh",
+      "Blockade of ACh receptors",
+      "Reactivation of AChE enzyme"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Pralidoxime acts by reactivating acetylcholinesterase (AChE) enzyme that has been inactivated by phosphorylation caused by organophosphates like malathion.\n• It attaches to the anionic site of the enzyme and reacts with the phosphorus atom of the organophosphorous compound to form a phospho-oxime complex, which then dissociates to regenerate the active enzyme."
+  },
+  {
+    "id": 19,
+    "question": "A young man is brought to the ER with a history of ingestion of carbamate-based insecticide. He is agitated with excessive sweating, lacrimation, and salivation. Which of the following should not be used for treatment?",
+    "options": [
+      "Pralidoxime",
+      "Atropine",
+      "Magnesium sulfate purgative",
+      "Gastric lavage with activated charcoal"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Pralidoxime is usually contraindicated or ineffective in carbamate poisoning because carbamates reversibly bind and the anionic site required for oximes is occupied or unnecessary since spontaneous dissociation occurs rapidly.\n• Furthermore, oximes may have anti-AChE activity of their own that can worsen carbamate toxicity.\n• Atropine is the mainstay of management."
+  },
+  {
+    "id": 20,
+    "question": "A patient with diabetes and COPD developed post-operative urinary retention. Which of the following drugs can be used for short-term treatment of the condition?",
+    "options": [
+      "Tamsulosin",
+      "Bethanechol",
+      "Terazosin",
+      "Methacholine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Tamsulosin is an alpha-1 blocker used to relieve symptoms of postoperative urinary retention and benign prostatic hyperplasia (BPH) with minimal effect on blood pressure.\n• While bethanechol treats urinary retention, it causes bronchoconstriction and is contraindicated in patients with COPD.\n• Methacholine is used specifically for diagnosing bronchial hyperreactivity."
+  }
+]

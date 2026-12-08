@@ -1,0 +1,291 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is secreted from acidophilic cells of pituitary?",
+    "options": [
+      "GH",
+      "TSH",
+      "ACTH",
+      "FSH"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Acidophilic cells of the anterior pituitary secrete growth hormone (GH) and prolactin.\n• Basophilic cells secrete TSH, ACTH, FSH, and LH."
+  },
+  {
+    "id": 2,
+    "question": "A 40-year-old man is suffering from hypertension, buffalo hump and hyperpigmentation of the skin, including oral mucosa. He is diagnosed with Cushing syndrome due to pituitary cause. Which of the following is responsible for the hyperpigmentation seen in this patient?",
+    "options": [
+      "TSH",
+      "FSH",
+      "ACTH",
+      "MSH"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Cushing disease due to pituitary adenoma causes excess ACTH production.\n• ACTH is derived from POMC (Pro-opiomelanocortin), which also yields beta-lipotropin and beta-endorphin.\n• High levels of ACTH and its byproducts stimulate melanotropin-1 receptors, causing generalized hyperpigmentation.\n• A similar presentation occurs in Addison's disease due to high ACTH levels."
+  },
+  {
+    "id": 3,
+    "question": "Inhibitory control by the hypothalamus is exerted on:",
+    "options": [
+      "Prolactin only",
+      "Prolactin and growth hormone",
+      "Growth hormone only",
+      "Neither"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Hypothalamic inhibitory control is exerted primarily on prolactin (via dopamine) and growth hormone (via somatostatin/GHIH).\n• Major hypothalamic releasing hormones include TRH, CRH, GHRH, and GnRH."
+  },
+  {
+    "id": 4,
+    "question": "A patient with a known brain tumour learns that his pituitary stalk has been affected. Secretion of which of the following hormones is increased after the sectioning of the pituitary stalk?",
+    "options": [
+      "Prolactin",
+      "TSH",
+      "ACTH",
+      "FSH"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Prolactin is unique because its predominant central control mechanism is inhibitory via hypothalamic dopamine.\n• Sectioning of the pituitary stalk (due to head trauma or tumors) removes this tonic inhibition, leading to hyperprolactinemia."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following is not a cause of elevated prolactin level?",
+    "options": [
+      "Sleep",
+      "Pregnancy",
+      "Stress",
+      "L-dopa"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• L-dopa decreases prolactin secretion by increasing the synthesis of dopamine (prolactin inhibitory hormone).\n• Sleep, pregnancy, and stress are physiological or pathological conditions that elevate prolactin levels."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following is the effect of continuous GnRH administration?",
+    "options": [
+      "Stimulates hypothalamic pituitary axis",
+      "Suppresses hypothalamic pituitary axis",
+      "May suppress or stimulate",
+      "Has no effect"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Continuous GnRH administration suppresses the hypothalamic-pituitary axis.\n• Pulsatile GnRH stimulates the pulsatile release of LH and FSH.\n• Long-acting GnRH agonists are thus used therapeutically to suppress gonadotropin levels in conditions like precocious puberty and prostate cancer."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following actions of GH is mediated by IGF-1?",
+    "options": [
+      "Lipolysis",
+      "Decreased insulin sensitivity",
+      "Antilipolysis",
+      "Na+ retention"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Antilipolysis is mediated indirectly by IGF-1 (somatomedin-C).\n• Direct effects of GH include sodium retention, decreased insulin sensitivity, and lipolysis."
+  },
+  {
+    "id": 8,
+    "question": "GH has its effect on bone growth through______",
+    "options": [
+      "Directly",
+      "IGF-1",
+      "Thyroxine",
+      "Both directly and via IGF-1"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Growth hormone acts on bone growth both directly and via IGF-1.\n• GH stimulates prechondrocytes directly to differentiate into chondrocytes and also increases systemic IGF-1 levels which further promote bone growth."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following hormones demonstrates the fluctuations depicted below?",
+    "options": [
+      "ACTH",
+      "GH",
+      "TSH",
+      "Prolactin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Growth hormone (GH) is secreted in a pulsatile fashion with sharp peaks during strenuous exercise and the early period of sleep (non-REM sleep).",
+    "image": "/images/physiology/ch37_fig1.png"
+  },
+  {
+    "id": 10,
+    "question": "Growth hormone level is decreased in which of the following conditions?",
+    "options": [
+      "Hypoglycemia",
+      "Fasting",
+      "REM Sleep",
+      "Exercise"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• GH levels decrease during deep sleep (specifically during REM sleep, while they rise during non-REM slow wave sleep).\n• Hypoglycemia, fasting, and exercise stimulate and increase GH secretion."
+  },
+  {
+    "id": 11,
+    "question": "A 35 yr old man presents with hypertension, coarse facial features, frontal bossing, large hands and feet, mandibular enlargement and a large fleshy nose. His age-matched serum IGF-I levels are elevated. What is the most likely cause of his condition?",
+    "options": [
+      "Excess of GH",
+      "Deficiency of GH",
+      "Excess of somatostatin",
+      "Deficiency of somatostatin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical presentation of acromegaly is due to excessive growth hormone (GH) secretion after puberty (after epiphyseal plate closure).\n• Findings include prognathism, frontal bone hypertrophy, soft tissue acral enlargement, and visceromegaly alongside elevated IGF-1."
+  },
+  {
+    "id": 12,
+    "question": "What does the neurohypophysis release?",
+    "options": [
+      "Oxytocin",
+      "Prolactin",
+      "MSH",
+      "ACTH"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The posterior pituitary (neurohypophysis) stores and releases oxytocin and antidiuretic hormone (ADH/vasopressin), which are synthesized in the hypothalamus."
+  },
+  {
+    "id": 13,
+    "question": "Which pair of vasopressin receptors is incorrect?",
+    "options": [
+      "V1a-smooth muscles",
+      "V2-collecting ducts",
+      "V1b-anterior pituitary",
+      "V4-CNS"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Vasopressin mediates its effects through V1a, V1b, and V2 receptors.\n• There is no V4 receptor described in human physiology.\n• Therefore, the pairing of V4 with the CNS is incorrect."
+  },
+  {
+    "id": 14,
+    "question": "\"Vasopressin escape\" in SIADH results due to:",
+    "options": [
+      "Downregulation of aquaporin 2 production",
+      "Increase in urine osmolarity",
+      "Decrease in ADH secretion",
+      "Upregulation of aquaporin 2 production"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Prolonged high levels of ADH/vasopressin lead to the downregulation of aquaporin-2 water channels in the collecting ducts.\n• This prevents excessive water reabsorption despite persistently elevated ADH levels, helping to correct hyponatremia.\n• This phenomenon is known as vasopressin escape in SIADH."
+  },
+  {
+    "id": 15,
+    "question": "Sodium-iodide symport is absent in which of the following sites?",
+    "options": [
+      "Pituitary",
+      "Placenta",
+      "Parotid",
+      "Thyroid"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The Na+/I- symporter (NIS) is located in the basolateral membrane of thyroid follicular cells, salivary glands, gastric mucosa, placenta, ciliary body of the eye, choroid plexus, and mammary glands.\n• It is absent in the pituitary gland."
+  },
+  {
+    "id": 16,
+    "question": "A 35-year-old lady is diagnosed with Hashimoto thyroiditis and a positive antibody titer against thyroid peroxidase enzyme. Which of the following is not a function of the affected enzyme?",
+    "options": [
+      "Coupling",
+      "Oxidation",
+      "Organification",
+      "Iodide trapping"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Thyroid peroxidase (TPO) catalyzes oxidation of iodide, organification of thyroglobulin, and coupling reactions of iodotyrosines.\n• Iodide trapping (uptake) is an active process mediated by the sodium-iodide symporter (NIS) located on the basolateral membrane, not by TPO."
+  },
+  {
+    "id": 17,
+    "question": "A patient with hyperthyroidism is planned for thyroidectomy. In order to achieve a euthyroid status preoperatively, he is started on Lugol's iodine solution. Which of the following best describes its mechanism of action?",
+    "options": [
+      "Suppression of TSH secretion",
+      "Decreased iodination of MIT",
+      "Decreased T3 to T4 conversion",
+      "Inhibition of organification and synthesis of thyroid hormones"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Lugol's iodine solution contains exogenous high-dose iodine that acutely inhibits the organification and synthesis of thyroid hormones via the Wolff-Chaikoff effect.\n• This transiently reduces circulating thyroid hormone levels prior to thyroid surgery in hyperthyroid patients."
+  },
+  {
+    "id": 18,
+    "question": "How long is thyroxine stored in thyroid follicles?",
+    "options": [
+      "2-3 weeks",
+      "2-3 days",
+      "2-3 months",
+      "2-3 years"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Thyroid hormones are stored as part of the thyroglobulin molecule inside the follicular lumen (colloid).\n• The colloid serves as a large reservoir containing enough stored hormone to last for 2 to 3 months."
+  },
+  {
+    "id": 19,
+    "question": "The major thyroxine-binding protein is _____.",
+    "options": [
+      "Albumin",
+      "Transthyretin",
+      "Thyroxine-binding globulin",
+      "Transferrin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Thyroxine-binding globulin (TBG) has the highest affinity and is the major carrier protein for circulating thyroid hormones.\n• Other binding proteins include transthyretin (TTR) and albumin."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following is false regarding thyroid hormone?",
+    "options": [
+      "T3 is more avidly bound to nuclear receptor than T4",
+      "T4 has more plasma concentration",
+      "T3 is more active than T4",
+      "T4 has shorter half- life than T3"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• T4 actually has a significantly longer half-life (about 6-7 days) compared to T3 (about 1 day).\n• T3 is more potent, binds more avidly to nuclear receptors, and is more active than T4, while T4 circulates in higher plasma concentrations."
+  },
+  {
+    "id": 21,
+    "question": "Half-life of T4_____",
+    "options": [
+      "10 hours",
+      "6-7 days",
+      "6 weeks",
+      "2-3 months"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The half-life of thyroxine (T4) in the circulation is approximately 6 to 7 days.\n• In contrast, T3 has a much shorter half-life of about 1 day."
+  },
+  {
+    "id": 22,
+    "question": "A 35 yr old woman presents with heat intolerance and menstrual abnormalities. On examination, a diffusely enlarged thyroid gland is present. Which of the following features will not be present in her?",
+    "options": [
+      "Increased heart rate",
+      "Increased stroke volume",
+      "Decreased peripheral vascular resistance",
+      "Decreased protein breakdown"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Hyperthyroidism causes a hypermetabolic state characterized by increased heart rate, increased stroke volume, and decreased peripheral vascular resistance.\n• Rather than decreasing protein breakdown, excess thyroid hormone increases protein catabolism and muscle wasting."
+  },
+  {
+    "id": 23,
+    "question": "Prolactin level is highest during :",
+    "options": [
+      "24 hours after ovulation",
+      "24 hours after delivery",
+      "REM Sleep",
+      "After running for 1 hour"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Prolactin levels rise progressively throughout pregnancy and peak markedly at the time of delivery.\n• Following delivery, basal levels fall toward nonpregnant levels over several weeks, with ongoing episodic surges stimulated by suckling."
+  },
+  {
+    "id": 24,
+    "question": "Which of the following conditions would have the highest levels of ACTH and cortisol?",
+    "options": [
+      "Early morning",
+      "Normal individuals with dexamethasone administration",
+      "Addison's disease",
+      "Cushing's disease"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Cushing's disease involves an ACTH-secreting pituitary microadenoma leading to excessive, continuous overproduction of both ACTH and cortisol.\n• Although Addison's disease has high ACTH due to lack of negative feedback, Cushing's disease specifically features extremely high pathological levels driven by pituitary hypersecretion."
+  }
+]

@@ -1,0 +1,267 @@
+[
+  {
+    "id": 1,
+    "question": "What is the primary mechanism of action of typical antipsychotics?",
+    "options": [
+      "D2 receptor antagonism",
+      "5HT2 receptor antagonism",
+      "D2 receptor agonism",
+      "5HT2 receptor agonism"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Typical or first-generation antipsychotics primarily act by postsynaptic D2 receptor blockade.\n• Second-generation or atypical antipsychotics mainly act by blocking 5HT2A receptors along with weak D2 blockade.\n• Most first and second-generation antipsychotics also block histaminic H1 and muscarinic M1 receptors, contributing to sedation and anticholinergic side effects."
+  },
+  {
+    "id": 2,
+    "question": "A patient with psychosis was prescribed an antipsychotic medication. Which one of the following side effects cannot be explained by the antagonistic action of the drug on D2 receptors?",
+    "options": [
+      "Constipation",
+      "Hyperprolactinemia",
+      "Affective flattening",
+      "Neuroleptic malignant syndrome"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Constipation and dry mouth are side effects of antipsychotics that have potent antimuscarinic action rather than D2 receptor antagonism.\n• Hyperprolactinaemia, affective flattening, and rigidity in neuroleptic malignant syndrome occur due to D2 receptor blockade."
+  },
+  {
+    "id": 3,
+    "question": "A woman presented with sudden onset high-grade fever, muscle rigidity, and altered sensorium. She had been on antipsychotic therapy with chlorpromazine. What is the most probable diagnosis?",
+    "options": [
+      "Malignant hyperthermia",
+      "Neuroleptic malignant syndrome",
+      "Anticholinergic syndrome",
+      "Serotonin syndrome"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The features are suggestive of neuroleptic malignant syndrome (NMS) associated with typical antipsychotics like chlorpromazine.\n• NMS is characterized by extreme muscle rigidity, fever, unstable BP, and myoglobinemia, potentially leading to death.\n• Management includes immediate discontinuation of the offending drug, supportive care, dantrolene, and bromocriptine."
+  },
+  {
+    "id": 4,
+    "question": "A 28-year-old patient presents to the OPD with complaints of a brownish hue to her vision since 2 weeks. She has a history of being on antipsychotic medication for the past 10 weeks. Complete workup reveals pigmentary retinopathy in this patient. Which of the following drugs is implicated in this condition?",
+    "options": [
+      "Ziprasidone",
+      "Thioridazine",
+      "Quetiapine",
+      "Chlorpromazine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Pigmentary retinopathy is a known adverse effect of thioridazine.\n• In advanced cases, deposits may resemble retinitis pigmentosa and cause browning of vision.\n• Thioridazine is rarely used today due to its association with QTc interval prolongation."
+  },
+  {
+    "id": 5,
+    "question": "A patient having both positive and negative symptoms of schizophrenia was prescribed an atypical antipsychotic with partial D2 agonism. Identify the drug.",
+    "options": [
+      "Clozapine",
+      "Fluphenazine",
+      "Aripiprazole",
+      "Risperidone"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Aripiprazole is an atypical antipsychotic showing D2 partial agonism and higher affinity for D2 receptors than 5HT2A receptors.\n• Its dual action makes it effective in patients with both positive and negative symptoms of schizophrenia.\n• Clozapine and risperidone are atypical antipsychotics with predominant 5HT2A antagonistic activity over D2 antagonism."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following atypical antipsychotics is a preferential D3 receptor partial agonist?",
+    "options": [
+      "Aripiprazole",
+      "Cariprazine",
+      "Clozapine",
+      "Amisulpride"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Cariprazine is an atypical antipsychotic which is a preferential D3 receptor partial agonist along with D2 and 5HT2 receptor blockade.\n• Aripiprazole is a dual D2/D3 partial agonist without a specific preference for the D3 receptor.\n• Clozapine is a D2 antagonist and amisulpride is a D2/D3 receptor antagonist."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following antipsychotics should be given sublingually?",
+    "options": [
+      "Quetiapine",
+      "Asenapine",
+      "Olanzapine",
+      "Amisulpiride"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Asenapine is available as an orally disintegrating tablet administered sublingually.\n• It undergoes very high first-pass metabolism with low oral bioavailability, making sublingual administration the preferred route."
+  },
+  {
+    "id": 8,
+    "question": "A schizophrenic patient was initiated on haloperidol therapy. 2 days later he presented to the OPD with deviation of his eyes, asymmetric neck posture and inability to open his mouth completely. What is the most probable diagnosis?",
+    "options": [
+      "Acute dystonia",
+      "Tardive dyskinesia",
+      "Parkinsonism",
+      "Akathisia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The scenario describes oculogyric crisis, torticollis, and trismus, indicating acute dystonia induced by haloperidol.\n• Acute dystonia results from dopamine D2 receptor antagonism, typically occurring within 1 to 5 days of initiating high-potency typical antipsychotics.\n• Treatment involves anticholinergics like benztropine or diphenhydramine."
+  },
+  {
+    "id": 9,
+    "question": "A 50-year-old man complains of feeling restless and irritable with an irresistible urge to move. He had recently been on antipsychotic therapy with haloperidol. He appears agitated and paces up and down the room. What is the diagnosis?",
+    "options": [
+      "Ekbom disease",
+      "Magnan syndrome",
+      "Restless leg syndrome",
+      "Akathisia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The presentation is characteristic of akathisia associated with high-potency typical antipsychotics like haloperidol.\n• Akathisia is a subjective complaint of restlessness accompanied by observed movements such as pacing, rocking, or inability to sit still, occurring 5-60 days after starting the drug.\n• Treatment includes slower dose titration, dose reduction, switching antipsychotics, or using beta-blockers/benzodiazepines."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following drugs does not cause neuroleptic malignant syndrome?",
+    "options": [
+      "Amantadine",
+      "Domperidone",
+      "Quetiapine",
+      "Metoclopramide"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Amantadine does not cause neuroleptic malignant syndrome; it is actually used as a treatment for antipsychotic-induced parkinsonism.\n• NMS is caused by D2 receptor antagonists.\n• Quetiapine, domperidone, and metoclopramide have all been associated with cases of NMS."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following effects of chlorpromazine is not due to its antidopaminergic activity?",
+    "options": [
+      "Hyperprolactinemia",
+      "Extrapyramidal side effects",
+      "Antiemetic",
+      "Orthostatic hypotension"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Orthostatic hypotension is caused by alpha-receptor blocking activity of chlorpromazine.\n• Hyperprolactinemia, extrapyramidal side effects, and antiemetic effects are all due to dopamine D2 antagonism in different brain pathways."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following atypical antipsychotics has the highest risk of galactorrhea?",
+    "options": [
+      "Iloperidone",
+      "Risperidone",
+      "Clozapine",
+      "Aripiprazole"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Among atypical antipsychotics, risperidone and paliperidone have the highest risk of causing galactorrhea.\n• This adverse effect occurs due to their higher D2 blocking potency."
+  },
+  {
+    "id": 13,
+    "question": "A 24-year-old with schizophrenia has not responded to adequate treatment with two different antipsychotics. Which of the following would be the drug of choice for his condition?",
+    "options": [
+      "Olanzapine",
+      "Clozapine",
+      "Risperidone",
+      "Paliperidone"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The drug of choice for treatment-resistant schizophrenia is clozapine.\n• Treatment-resistant schizophrenia is defined as the lack of response to two different antipsychotics given at adequate dosages for a minimum duration of 4 to 6 weeks."
+  },
+  {
+    "id": 14,
+    "question": "A 50-year-old man is brought to the casualty following an episode of seizure. He says he was recently switched to a higher dose of his antipsychotic medication. Which drug is he most likely on?",
+    "options": [
+      "Olanzapine",
+      "Clozapine",
+      "Aripiprazole",
+      "Risperidone"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Clozapine has the highest risk of precipitating seizures among antipsychotics as it causes dose-dependent lowering of the seizure threshold.\n• Clozapine-associated seizures can be treated with sodium valproate."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following is not true regarding clozapine?",
+    "options": [
+      "More potently blocks D2 as compared to D1 receptors",
+      "Drug concentration is kept below 350ng/ml to avoid agranulocytosis",
+      "Should not be used along with carbamazepine",
+      "Should be discontinued if the neutrophil count is below 500/microL"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Agranulocytosis is an immune-mediated adverse effect and is not dependent on dose; therefore, maintaining concentration below 350 ng/mL does not lower the risk.\n• Clozapine is a unique atypical antipsychotic with a stronger affinity for D4 than D2 receptors.\n• Concomitant use with carbamazepine is contraindicated due to an increased risk of leukopenia."
+  },
+  {
+    "id": 16,
+    "question": "A 34-year-old woman presented to the ophthalmology OPD with complaints of diminution of vision. She has bipolar disorder and has been on antipsychotic therapy for the past 8 months. Ophthalmic examination revealed the finding seen in the below image. What drug was she most likely on?",
+    "options": [
+      "Clozapine",
+      "Quetiapine",
+      "Aripiprazole",
+      "Risperidone"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The image shows a whitish opacity in the pupillary region, characteristic of a cataract.\n• Development of cataracts is a well-known adverse effect associated with long-term quetiapine therapy.",
+    "image": "/images/pharmacology/ch21_fig1.png"
+  },
+  {
+    "id": 17,
+    "question": "Which of the following antipsychotics cause QT prolongation at therapeutic doses?",
+    "options": [
+      "1, 2, 5",
+      "3, 4",
+      "1, 3, 4",
+      "1, 2"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Haloperidol, quetiapine, and ziprasidone are well-known to cause QT interval prolongation at therapeutic doses."
+  },
+  {
+    "id": 18,
+    "question": "Patient X and patient Y are on different antipsychotics. X has gained a lot of weight and has been feeling dizzy when she stands. Y has not gained weight, but is very restless and keeps pacing around the room. The drugs they are most likely taking are:",
+    "options": [
+      "X- Haloperidol, Y- Chlorpromazine",
+      "X- Haloperidol, Y- Risperidone",
+      "X- Clozapine, Y- Quetiapine",
+      "X- Olanzapine, Y- Haloperidol"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Patient X takes olanzapine, which is associated with significant weight gain and orthostatic hypotension due to alpha-blockade.\n• Patient Y takes haloperidol, which frequently causes extrapyramidal side effects such as akathisia (restlessness and pacing)."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following is a side effect of ziprasidone?",
+    "options": [
+      "Sialorrhea",
+      "Lenticular deposits",
+      "Prolongation of QT interval",
+      "Agranulocytosis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Ziprasidone is notable among atypical antipsychotics for causing dose-related prolongation of the QT interval.\n• Sialorrhea, lenticular deposits, and agranulocytosis are adverse effects associated with clozapine or thioridazine."
+  },
+  {
+    "id": 20,
+    "question": "A 45-year-old woman suffering from Huntington's chorea is on haloperidol. Which of the following adverse drug effects is best attributed to the supersensitivity of dopamine receptors?",
+    "options": [
+      "Muscle rigidity, labile blood pressure, hyperreflexia, hyperthermia, tachycardia, tremors",
+      "Lip smacking, facial dyskinesia, protrusion and rolling of the tongue, involuntary movements of the extremities",
+      "Facial grimacing, involuntary upward eye movement, laryngeal spasm and arching of the trunk forward",
+      "Stooped posture, rigidity, shuffling gait, bradykinesia, and pill rolling tremors"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Lip-smacking, facial dyskinesia, and tongue movements are classic features of tardive dyskinesia.\n• Tardive dyskinesia results from chronic postsynaptic D2 receptor blockade leading to receptor up-regulation and supersensitivity."
+  },
+  {
+    "id": 21,
+    "question": "A 24-year-old man is brought by his family with complaints of mental instability. On questioning, he says that he sees his grandparents in the room and talks to them often but the family confirms that it's been 10 years since his grandparents passed away. He was then prescribed an antipsychotic drug following which he developed parkinsonism. Which of the following antiviral drugs can be used for treating his condition?",
+    "options": [
+      "Foscarnet",
+      "Acyclovir",
+      "Amantadine",
+      "Interferons"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Amantadine is an antiviral agent that is most commonly used for treating antipsychotic-induced parkinsonism.\n• It increases the concentration of dopamine (DA) at the synapse by enhancing dopamine release, inhibiting reuptake, providing postsynaptic DA agonism, and receptor modulation."
+  },
+  {
+    "id": 22,
+    "question": "Which of the following statement is false with respect to antipsychotics and pregnancy?",
+    "options": [
+      "Olanzapine crosses the placenta",
+      "Olanzapine is unlikely to increase the risk of birth defects",
+      "There is a high risk of gestational diabetes and neonatal seizures with clozapine",
+      "Guidelines recommend switching from clozapine to another drug during pregnancy"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Guidelines recommend continuing the same antipsychotic during pregnancy, as switching drugs can cause a higher risk of relapse.\n• Olanzapine crosses the placenta and has a low risk of birth defects above the background population risk, but can cause low birth weight and increased NICU admissions.\n• Clozapine is associated with an increased risk of gestational diabetes and neonatal seizures."
+  }
+]

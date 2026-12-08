@@ -1,0 +1,99 @@
+[
+  {
+    "id": 1,
+    "question": "While performing a caloric test, what type of nystagmus would you expect on cold water irrigation?",
+    "options": [
+      "Horizontal nystagmus towards the same side",
+      "Vertical nystagmus towards the same side",
+      "Horizontal nystagmus towards the opposite side",
+      "Vertical nystagmus towards the opposite side"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Cold water irrigation creates a temperature gradient that pulls the cupula away from the utricle.\n• This induces horizontal nystagmus directed towards the opposite ear (COWS mnemonic: Cold-Opposite, Warm-Same).\n• Most of the response originates from the horizontal semicircular canal due to its proximity to the outer ear canal."
+  },
+  {
+    "id": 2,
+    "question": "In which of the following conditions is Gelle's test negative?",
+    "options": [
+      "CSOM with cholesteatoma",
+      "Senile deafness",
+      "Meniere's disease",
+      "Otosclerosis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Gelle's test evaluates bone conduction while varying air pressure in the external auditory canal using a Seigel's speculum.\n• In normal individuals and those with sensorineural hearing loss, increased pressure decreases hearing (positive Gelle's test).\n• When the ossicular chain is fixed, such as in otosclerosis, increased air pressure causes no change in hearing, making Gelle's test negative."
+  },
+  {
+    "id": 3,
+    "question": "What is the definitive treatment of intractable vertigo due to Meniere's disease?",
+    "options": [
+      "Acetazolamide",
+      "Labyrinthectomy",
+      "Vestibular neurectomy",
+      "Intratympanic gentamicin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Labyrinthectomy provides the highest rate of vertigo control (>95%) and is considered the single definitive treatment.\n• It involves uniform destruction of both hearing and vestibular function in non-functional hearing ears.\n• Vestibular neurectomy also offers high rates of vertigo control but carries a greater risk as an intracranial procedure."
+  },
+  {
+    "id": 4,
+    "question": "A patient comes with an ulcer on the tongue with a duration of 3 months. On examination, there is a 3.5 cm x 2.5 cm lesion with induration of 8 mm. There was no lymphadenopathy. What is the stage of this lesion according to 8th AJCC guidelines?",
+    "options": [
+      "Stage I",
+      "Stage II",
+      "Stage III",
+      "Stage IV"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A tumor size between 2-4 cm and a depth of invasion <10 mm corresponds to T2.\n• Absence of regional lymph node involvement is designated as N0, and no distant metastasis as M0.\n• T2N0M0 classifies as Stage II according to the 8th AJCC guidelines for oral cancers."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following features will not be manifested in an infection of the post-styloid compartment of the parapharyngeal space?",
+    "options": [
+      "Trismus",
+      "Vocal cord palsy",
+      "Parotid swelling",
+      "Horner's syndrome"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Post-styloid parapharyngeal space infections typically feature lower cranial nerve palsies (IX, X, XI, XII) and sympathetic chain involvement (Horner's syndrome).\n• Trismus is a classic manifestation of pre-styloid compartment abscesses due to medial pterygoid muscle spasm.\n• Therefore, trismus is not a feature of post-styloid space infections."
+  },
+  {
+    "id": 6,
+    "question": "A patient presents with oral cavity findings are seen in the image below. He is a smoker. What would you choose as your next step in the management of this patient?",
+    "options": [
+      "Give corticosteroids",
+      "Cessation of smoking and do biopsy",
+      "Lifestyle modifications",
+      "Injection vitamin B12"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical presentation of a wrinkled white patch in a smoker strongly suggests leukoplakia, a premalignant lesion.\n• Confirmation requires an incisional biopsy to rule out malignancy.\n• Management includes prompt smoking cessation, regular follow-up, and potential laser ablation or excision.",
+    "image": "/images/pyqs/ch137_fig1.png"
+  },
+  {
+    "id": 7,
+    "question": "A teenager has a mass in his nasopharynx that has minimally spread into the sphenoid sinus with no lateral extension. Which stage of nasopharyngeal angiofibroma could be?",
+    "options": [
+      "Stage IA",
+      "Stage IB",
+      "Stage IIA",
+      "Stage IIB"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• According to the Radkowski classification system for juvenile nasopharyngeal angiofibroma, extension into one or more sinuses is classified as Stage IB.\n• Stage IA is limited to the nose and/or nasopharyngeal vault.\n• The Fisch system and Radkowski classification are the primary systems used for staging."
+  },
+  {
+    "id": 8,
+    "question": "A patient complains that he feels like the room is spinning when he gets up from lying down or turning his head. He has no history of loss of consciousness. Which of the following could be the probable diagnosis?",
+    "options": [
+      "Benign paroxysmal positional vertigo",
+      "Meniere's disease",
+      "Labyrinthitis",
+      "Syncope"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Brief episodes of spinning vertigo provoked specifically by changes in head position are classic for benign paroxysmal positional vertigo (BPPV).\n• It is caused by free-floating calcium carbonate crystals (otoliths) within the semicircular canals.\n• Diagnosis is confirmed using the Dix-Hallpike maneuver."
+  }
+]

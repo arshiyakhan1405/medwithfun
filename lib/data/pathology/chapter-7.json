@@ -1,0 +1,267 @@
+[
+  {
+    "id": 1,
+    "question": "A patient presented with the following finding. Which of the following can cause this condition?",
+    "options": [
+      "1 and 3",
+      "2 and 3",
+      "1 and 4",
+      "2 and 4"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The finding seen in the given image is pitting edema.\n• Edema is caused by elevated hydrostatic pressure and reduced colloid osmotic pressure.\n• Hydrostatic pressure pushes water and salts out of capillaries into the interstitial space, while plasma osmotic pressure pulls water back into vessels.",
+    "image": "/images/pathology/ch7_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "Which of the following statements is false about transudate?",
+    "options": [
+      "It is a non-inflammatory edema or effusion",
+      "It is a protein-poor and cell-poor fluid",
+      "It has a specific gravity of less than 1.012",
+      "It is caused by increased vascular permeability"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Transudate results from increased fluid pressures or diminished oncotic forces in the plasma, not from increased vascular permeability.\n• Transudates are non-inflammatory, protein-poor (less than 3 g/dl), and have a low specific gravity (less than 1.012).\n• Exudates, on the other hand, are caused by increased vascular permeability, are protein-rich, and have a high specific gravity."
+  },
+  {
+    "id": 3,
+    "question": "In which of the following conditions does edema result from decreased colloidal osmotic pressure?",
+    "options": [
+      "Congestive heart failure",
+      "Deep venous thrombosis",
+      "Nephrotic syndrome",
+      "Renal artery stenosis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• In nephrotic syndrome, edema occurs due to massive proteinuria that leads to a decrease in plasma colloid osmotic pressure.\n• Reduced plasma osmotic pressure is commonly caused by conditions resulting in inadequate synthesis or increased loss of albumin, such as protein-losing glomerulopathies, liver cirrhosis, and malnutrition.\n• Conversely, congestive heart failure, deep venous thrombosis, and renal artery stenosis cause edema through increased hydrostatic pressure from impaired venous return."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following is not true?",
+    "options": [
+      "Periorbital edema is seen in severe renal disease",
+      "Pitting edema occurs due to edema in subcutaneous tissues",
+      "Exudative effusions are typically protein-rich and cloudy",
+      "Chylous peritoneal effusion is an example of an exudate"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Chylous peritoneal effusion caused by lymphatic blockage is an example of a transudate, not an exudate.\n• Transudative effusions are typically protein-poor and translucent, though chylous effusions may be milky due to lipids absorbed from the gut.\n• Periorbital edema is a characteristic finding of severe renal disease affecting loose connective tissues."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following statements is false?",
+    "options": [
+      "Hyperemia is an active process",
+      "Congestion is a passive process",
+      "Arteriolar dilation is seen in hyperemia.",
+      "Congestion is seen in inflammation"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Hyperemia is seen in inflammation, whereas congestion is a passive process resulting from impaired venous outflow.\n• Hyperemia is an active process driven by arteriolar dilation leading to increased blood inflow and a red color of tissues.\n• Congestion leads to a blue-red color of tissues (cyanosis) due to deoxygenated hemoglobin and is seen in conditions like right heart failure."
+  },
+  {
+    "id": 6,
+    "question": "An 82-year-old man presents to the ER with fever and tachycardia since last night. On examination, he is drowsy, his BP is 92/54 mmHg and his temperature is 103 F. His wife tells you he had been diagnosed with a urinary tract infection 5 days ago for which he had been prescribed antibiotics. He is a known case of colon cancer and also has a history of myocardial infarction 6 months ago. What type of shock is he likely suffering from?",
+    "options": [
+      "Anaphylactic shock",
+      "Cardiogenic shock",
+      "Hypovolemic shock",
+      "Septic shock"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical scenario describes septic shock resulting from gram-negative sepsis originating from a urinary tract infection.\n• Gram-negative organisms contain lipopolysaccharide in their outer membrane, which triggers the release of inflammatory cytokines such as tumor necrosis factor (TNF), leading to increased capillary permeability and peripheral vasodilation.\n• Septic shock is also known as warm shock due to fever and increased peripheral perfusion."
+  },
+  {
+    "id": 7,
+    "question": "What is the first step of hemostasis?",
+    "options": [
+      "Platelet plug formation",
+      "Arteriolar vasoconstriction",
+      "Tissue factor release",
+      "Binding of platelets to exposed vWF"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The first step of hemostasis is arteriolar vasoconstriction, which occurs immediately after vascular injury via local neurohumoral factors.\n• This is followed by primary hemostasis involving platelet adhesion, activation, and aggregation to form the primary platelet plug.\n• Secondary hemostasis then activates the coagulation cascade to form a stable cross-linked fibrin meshwork."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following coagulation factors is bound and activated by tissue factor?",
+    "options": [
+      "VIII",
+      "XII",
+      "X",
+      "VII"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Tissue factor binds and activates factor VII to initiate the extrinsic pathway of secondary hemostasis.\n• Tissue factor is a membrane-bound procoagulant glycoprotein produced by subendothelial cells in the vessel wall.\n• The tissue factor-Factor VIIa complex then activates downstream factors to promote coagulation."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following is not found in alpha-granules of platelets?",
+    "options": [
+      "Fibrinogen",
+      "vWF",
+      "Factor V",
+      "Serotonin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Serotonin is found in the dense or delta granules of platelets, not in the alpha granules.\n• Alpha granules contain adhesion molecules like P-selectin, coagulation proteins like fibrinogen, factor V, and vWF, as well as wound-healing growth factors like PDGF and TGF-beta.\n• Dense granules contain ADP, ATP, ionized calcium, serotonin, and epinephrine."
+  },
+  {
+    "id": 10,
+    "question": "A patient with prolonged bleeding is found to have vitamin K deficiency. The function of which of the following clotting factors would be unaffected in this condition?",
+    "options": [
+      "II",
+      "V",
+      "IX",
+      "X"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Vitamin K deficiency does not alter the function of factor V.\n• Vitamin K is a required cofactor for the gamma-carboxylation of clotting factors II, VII, IX, and X, enabling them to bind calcium.\n• Warfarin antagonizes the action of vitamin K, similarly affecting factors II, VII, IX, and X while sparing factor V."
+  },
+  {
+    "id": 11,
+    "question": "The function of which of the following factors is not screened by the partial thromboplastin time assay?",
+    "options": [
+      "II",
+      "V",
+      "XII",
+      "VII"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The partial thromboplastin time (PTT) assay screens the function of the intrinsic pathway proteins.\n• Factor VII is a component of the extrinsic pathway and is not assessed by PTT.\n• PTT assesses factors XII, XI, IX, VIII, X, V, II, and fibrinogen."
+  },
+  {
+    "id": 12,
+    "question": "What is the function of thrombomodulin?",
+    "options": [
+      "Anticoagulant",
+      "Procoagulant",
+      "Fibrinolytic",
+      "Thrombin activator"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Thrombomodulin is an anticoagulant found on the surface of endothelial cells.\n• It binds to thrombin, shifting its specificity to activate protein C instead of clotting factors.\n• The activated protein C/protein S complex inhibits factors Va and VIIIa."
+  },
+  {
+    "id": 13,
+    "question": "Leiden mutation is of factor:",
+    "options": [
+      "V",
+      "VIII",
+      "I",
+      "X"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Leiden mutation is a single nucleotide point mutation that occurs in the factor V gene.\n• It is one of the most common inherited causes of hypercoagulability and resistance to activated protein C."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following is not a part of Virchow's triad?",
+    "options": [
+      "Endothelial injury",
+      "Turbulent blood flow",
+      "Hyperviscosity",
+      "Hypercoagulability"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Virchow's triad consists of endothelial injury, abnormal blood flow (stasis or turbulence), and hypercoagulability.\n• Hyperviscosity is not one of the three primary components, though it can cause secondary stasis."
+  },
+  {
+    "id": 15,
+    "question": "In which of the following structures are lines of Zahn seen?",
+    "options": [
+      "Thrombi",
+      "Artery",
+      "Vein",
+      "Muscle"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Lines of Zahn are alternating pale layers of platelets and fibrin with darker red cell-rich layers found in thrombi.\n• They signify that a thrombus has formed in flowing blood and help distinguish antemortem thrombi from postmortem clots."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following do chicken fat clots refer to?",
+    "options": [
+      "Post-mortem clots",
+      "Antemortem venous thrombi",
+      "Antemortem mural thrombi",
+      "Antemortem arterial thrombi"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Chicken fat clots refer to post-mortem clots that form after death.\n• They have a gelatinous, dark red dependent portion and a yellow upper portion due to plasma coagulation without lines of Zahn."
+  },
+  {
+    "id": 17,
+    "question": "Saddle embolus is seen in which of the following vessels?",
+    "options": [
+      "Pulmonary artery",
+      "Pulmonary vein",
+      "Ascending aorta",
+      "Descending aorta"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A saddle embolus refers to a large embolus located at the bifurcation of the main pulmonary artery.\n• Pulmonary emboli typically originate from deep venous thrombi in the lower extremities."
+  },
+  {
+    "id": 18,
+    "question": "Following autopsy, an H&E stained specimen of the lung was obtained which is given below. What could be the likely cause of death?",
+    "options": [
+      "Pulmonary embolism",
+      "Marrow embolism",
+      "Air embolism",
+      "Amniotic fluid embolism"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The microscopic finding of laminated swirls of squamous cells in the pulmonary arteriole is characteristic of amniotic fluid embolism (AFE).\n• AFE is a life-threatening obstetric emergency characterized by sudden cardiorespiratory collapse and DIC."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following is not seen in patients with DIC?",
+    "options": [
+      "Decreased fibrinogen",
+      "Increased activated partial thromboplastin time",
+      "Decreased prothrombin time",
+      "Increased fibrin degradation products"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Disseminated intravascular coagulation (DIC) leads to consumption of platelets, fibrin, and coagulation factors.\n• Laboratory findings include thrombocytopenia, prolonged prothrombin time (PT) and APTT, decreased fibrinogen, and increased D-dimers."
+  },
+  {
+    "id": 20,
+    "question": "Red infarcts do not occur in which of the following organs?",
+    "options": [
+      "Testes",
+      "Lung",
+      "Small intestine",
+      "Spleen"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• White infarcts typically occur in solid organs with end-arterial circulation such as the spleen, heart, and kidney.\n• Red infarcts occur in organs with dual circulation, loose tissues, or previous venous congestion."
+  },
+  {
+    "id": 21,
+    "question": "A bridge construction worker presents with generalized bone pain. He is found to have ischemic necrosis of bilateral femoral heads, left tibia, and right humerus. Caisson disease is suspected. What is this condition related to?",
+    "options": [
+      "Change in pressure",
+      "Change in viscosity",
+      "Change in blood flow",
+      "Change in coagulability"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Caisson disease is a chronic form of decompression sickness caused by a sudden decrease in atmospheric pressure.\n• Rapid decompression leads to dissolved gases, particularly nitrogen, coming out of solution and forming gas emboli in tissues and blood.\n• Gas emboli in the skeletal system cause multiple foci of ischemic necrosis, commonly affecting the femoral heads, tibia, and humeri."
+  },
+  {
+    "id": 22,
+    "question": "Chest X-ray of a 60-year-old woman with dyspnoea at rest revealed right-sided pleural effusion. A pleural fluid analysis was done. Which of the following findings would rule out a transudative cause?",
+    "options": [
+      "High plasma protein content",
+      "Little or no cellular material",
+      "Low specific gravity",
+      "Low fibrin content"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• High plasma protein content in pleural fluid indicates an exudative cause rather than a transudative cause.\n• A transudate is an ultrafiltrate of blood plasma characterized by low protein content, little to no cellular material, and low specific gravity (<1.012).\n• Transudates result from increased hydrostatic pressure or decreased oncotic pressure without an increase in vascular permeability."
+  }
+]

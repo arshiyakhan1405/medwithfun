@@ -1,0 +1,311 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following are caused by single-gene mutations?",
+    "options": [
+      "Complex multigenic disorders",
+      "Mendelian disorders",
+      "Structural chromosomal disorders",
+      "Numerical chromosomal disorders"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Mendelian disorders are caused by single-gene mutations following classic Mendelian inheritance patterns.\n• Chromosomal disorders arise from structural or numerical alterations in chromosomes.\n• Complex multigenic disorders are caused by interactions between multiple variant genes and environmental factors."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following diseases is associated with non-sense mutation?",
+    "options": [
+      "beta thalassemia",
+      "Alpha-thalassemia",
+      "Sickle-cell anemia",
+      "Hereditary spherocytosis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Nonsense mutations create a premature stop codon in a DNA sequence.\n• For example, a mutation affecting the codon for glutamine creates a stop codon (UAG) in beta-thalassemia, leading to premature termination of translation and severe beta-globin deficiency.\n• Alpha-thalassemia is typically caused by gene deletions."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following traits are examples of co-dominance inheritance?",
+    "options": [
+      "2, 3 and 4 only",
+      "1, 2 and 4 only",
+      "1 and 5 only",
+      "3, 4 and 5 only"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• In co-dominance inheritance, alleles of a gene pair in a heterozygote are fully expressed without blending.\n• This results in an offspring with a phenotype where both alleles contribute equally to the phenotype.\n• Examples include the ABO blood group system and HLA antigens."
+  },
+  {
+    "id": 4,
+    "question": "What is the term for the phenomenon where a single mutant gene leads to many end-effects?",
+    "options": [
+      "Pleiotropism",
+      "Variable expressivity",
+      "Polymorphism",
+      "Genetic heterogeneity"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Pleiotropism refers to a single mutant gene that results in multiple diverse phenotypic end-effects across different organ systems.\n• Variable expressivity refers to a trait being expressed differently among individuals carrying the same mutant gene.\n• Polymorphisms are variant forms of genes present within a population."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following is autosomal dominant?",
+    "options": [
+      "Cystic fibrosis",
+      "Duchenne muscular dystrophy",
+      "Sickle cell anemia",
+      "Achondroplasia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Achondroplasia is an autosomal dominant disorder caused by a mutation in the fibroblast growth factor receptor-3 (FGFR-3) gene.\n• It is characterized by abnormal chondrocyte proliferation at the growth plate leading to short limbs, normal trunk, and a large head.\n• Cystic fibrosis and sickle cell anemia are autosomal recessive disorders."
+  },
+  {
+    "id": 6,
+    "question": "A 46-year-old woman presents with sudden onset chorea and behavioral changes. Genetic investigation reveals CAG repeats. What is the mode of inheritance of this disease?",
+    "options": [
+      "Autosomal dominant",
+      "Autosomal recessive",
+      "X-linked dominant",
+      "X-linked recessive"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical scenario and presence of CAG repeats are characteristic of Huntington's disease, which is an autosomal dominant disorder.\n• It is associated with trinucleotide repeat expansions showing anticipation.\n• Key clinical features include involuntary movements (chorea), dementia, and behavioral changes."
+  },
+  {
+    "id": 7,
+    "question": "A 28-year-old man is being evaluated for weakness and atrophy of distal limb musculature. Physical examination showing characteristic facies is given below. What is the mode of inheritance of this disease?",
+    "options": [
+      "Autosomal dominant",
+      "Autosomal recessive",
+      "X-linked dominant",
+      "X-linked recessive"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Hatchet facies and distal limb weakness suggest myotonic dystrophy (dystrophia myotonica), which is an autosomal dominant condition.\n• DM1 is caused by a CTG repeat expansion in the DMPK gene on chromosome 19.\n• DM2 is caused by a defect in the CNBP gene on chromosome 3.",
+    "image": "/images/pathology/ch8_fig1.png"
+  },
+  {
+    "id": 8,
+    "question": "After evaluation, a patient with the given finding is diagnosed with Bourneville disease. What is the mode of inheritance of this condition?",
+    "options": [
+      "Autosomal dominant",
+      "Autosomal recessive",
+      "X-linked dominant",
+      "X-linked recessive"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Tuberous sclerosis complex (Bourneville disease) is an autosomal dominant genetic disorder.\n• It affects cellular differentiation, proliferation, and migration, leading to hamartomatous lesions in multiple organs.\n• It is caused by mutations in TSC1 (chromosome 9) or TSC2 (chromosome 16).",
+    "image": "/images/pathology/ch8_fig2.png"
+  },
+  {
+    "id": 9,
+    "question": "Which of the following diseases have autosomal recessive inheritance?",
+    "options": [
+      "Albinism",
+      "G6PD deficiency",
+      "Marfan's syndrome",
+      "Lesch-Nyhan syndrome"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Albinism is inherited in an autosomal recessive pattern.\n• G6PD deficiency and Lesch-Nyhan syndrome are X-linked recessive disorders.\n• Marfan's syndrome is an autosomal dominant connective tissue disorder."
+  },
+  {
+    "id": 10,
+    "question": "A 55-year-old man presents with a dark tan despite avoiding sun exposure. He was recently diagnosed with diabetes mellitus. Physical examination reveals hepatomegaly. His liver microscopy on Prussian blue staining is given below. What is the mode of inheritance of his disease?",
+    "options": [
+      "Autosomal dominant",
+      "Autosomal recessive",
+      "X-linked recessive",
+      "X-linked dominant"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical triad of diabetes mellitus, skin hyperpigmentation ('bronze diabetes'), and hepatomegaly with Prussian blue staining showing iron overload is classic for hereditary hemochromatosis.\n• It is an autosomal recessive disorder caused by mutations in the HFE gene.\n• It leads to excessive iron accumulation and subsequent tissue damage.",
+    "image": "/images/pathology/ch8_fig3.png"
+  },
+  {
+    "id": 11,
+    "question": "Which of the following patients has a disease showing the given mode of inheritance?",
+    "options": [
+      "A 16-year-old boy with hundreds of adenomatous polyps throughout the colon",
+      "A 15-year-old boy with ataxia, cardiomegaly, scoliosis, and pes cavus",
+      "A 2-year-old-boy with vitamin D-resistant rickets",
+      "A 1-year-old boy with micro-thrombocytopenia, eczema and recurrent infections"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The given pedigree chart indicates an autosomal recessive mode of inheritance.\n• Friedreich's ataxia presents with ataxia, cardiomegaly, scoliosis, and pes cavus, and is an autosomal recessive disorder caused by mutations in the frataxin gene (FXN) on chromosome 9.\n• Familial adenomatous polyposis (FAP) is an autosomal dominant disorder.\n• Vitamin D-resistant rickets is an X-linked dominant disorder.\n• Wiskott-Aldrich syndrome is an X-linked recessive disorder.",
+    "image": "/images/pathology/ch8_fig4.png"
+  },
+  {
+    "id": 12,
+    "question": "A newborn on routine head-to-toe examination was found to have ambiguous genitalia. Further investigations confirmed a deficiency of the 21-hydroxylase enzyme. What is the mode of inheritance of the given condition?",
+    "options": [
+      "Autosomal dominant",
+      "Autosomal recessive",
+      "X-linked dominant",
+      "X-linked recessive"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Congenital adrenal hyperplasia (CAH) typically involves autosomal recessive inheritance.\n• The most common form is caused by 21-hydroxylase deficiency, resulting from mutations or deletion of the CYP21A2 gene."
+  },
+  {
+    "id": 13,
+    "question": "A baby is brought to the OPD with a history of vomiting and poor feeding. Examination reveals a musty odor in the baby's sweat and urine. Guthrie's test is found to be positive. Which of the following is false about this condition?",
+    "options": [
+      "The mode of inheritance is autosomal recessive",
+      "It is due to mutations in the PKU gene",
+      "It is an inborn error of amino acid metabolism",
+      "Enzyme deficient is phenylalanine hydroxylase"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Phenylketonuria (PKU) is caused by mutations in the PAH gene which encodes for phenylalanine hydroxylase.\n• PKU is an inborn error of amino acid metabolism and is inherited in an autosomal recessive manner.\n• The deficient enzyme is phenylalanine hydroxylase, not phenylalanine transaminase."
+  },
+  {
+    "id": 14,
+    "question": "A 28-year old man presents to the clinic with complaints of lower back pain and passing dark red-colored urine. He was diagnosed with malaria and is on antimalarials for the past 3 days. The peripheral smear of the patient is shown below. What is the mode of inheritance of this condition?",
+    "options": [
+      "Autosomal dominant",
+      "Autosomal recessive",
+      "X-linked dominant",
+      "X-linked recessive"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical presentation and peripheral smear are suggestive of glucose-6-phosphate dehydrogenase (G6PD) deficiency.\n• G6PD deficiency is inherited in an X-linked recessive pattern, with the gene located at the Xq28 locus.\n• It is characterized by hemolytic anemia triggered by oxidative stressors like infections, drugs (e.g., antimalarials), or fava beans in deficient individuals.",
+    "image": "/images/pathology/ch8_fig5.png"
+  },
+  {
+    "id": 15,
+    "question": "A 4-year-old boy is brought to the pediatrician with delayed developmental milestones. On examination, multiple lip lacerations and the given nail findings are noted. Laboratory reports reveal hyperuricemia. What is the mode of inheritance in this condition?",
+    "options": [
+      "Autosomal dominant",
+      "Autosomal recessive",
+      "X-linked dominant",
+      "X-linked recessive"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical scenario and laboratory findings of hyperuricemia along with self-mutilation are suggestive of Lesch-Nyhan syndrome.\n• Lesch-Nyhan syndrome is an X-linked recessive inherited disorder caused by deficiency of hypoxanthine-guanine phosphoribosyltransferase (HGPRT).\n• Major clinical features include hyperuricemia, neurologic disability, and behavioral problems like self-mutilation.",
+    "image": "/images/pathology/ch8_fig6.png"
+  },
+  {
+    "id": 16,
+    "question": "A 6-foot-5-inch man undergoing a routine physical examination was found to have an early diastolic murmur. His family pedigree chart is given below. Identify the mode of inheritance of this condition.",
+    "options": [
+      "Autosomal dominant",
+      "Autosomal recessive",
+      "X-linked",
+      "Mitochondrial"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Marfan syndrome is inherited in an autosomal dominant pattern.\n• The pedigree chart confirms autosomal dominant inheritance, showing vertical transmission across generations without skipping.",
+    "image": "/images/pathology/ch8_fig7.png"
+  },
+  {
+    "id": 17,
+    "question": "A 16-year-old girl with the given physical findings develops mitral regurgitation due to mitral valve prolapse. Eye examination reveals bilateral dislocation of the lens. This condition most commonly results from an inherited defect in which of the following proteins?",
+    "options": [
+      "Fibrillin 1",
+      "Fibrillin 2",
+      "Collagen 2",
+      "Collagen 4"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Marfan syndrome is caused by inherited defects in fibrillin-1 (FBN1).\n• Fibrillin-1 is a major building block of microfibrils, acting as a structural component for suspensory ligaments of the lens and as a substrate for elastin in the aorta and other connective tissues.\n• FBN1 is mapped to chromosome 15q21.1.",
+    "image": "/images/pathology/ch8_fig8.png"
+  },
+  {
+    "id": 18,
+    "question": "The most striking abnormalities of the Marfan syndrome are seen in which of the following systems?",
+    "options": [
+      "Skeletal system",
+      "Muscular system",
+      "Ocular system",
+      "Cardiovascular system"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The skeletal abnormalities are the most striking clinical feature of Marfan syndrome.\n• Skeletal manifestations include tall stature, long extremities, spider-like fingers (arachnodactyly), joint laxity, and chest wall deformities such as pectus excavatum or pigeon breast."
+  },
+  {
+    "id": 19,
+    "question": "What is the most common cause of death in Marfan syndrome?",
+    "options": [
+      "Cardiac arrhythmias",
+      "Mitral valve prolapse",
+      "Cardiac failure",
+      "Rupture of aortic dissection"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Cardiovascular lesions, particularly aortic dissection and rupture, are the most life-threatening features of Marfan syndrome.\n• Weakening of the aortic media leads to intimal tears, intramural hematomas, and fatal aortic dissection or rupture.\n• While mitral valve prolapse is common, aortic complications carry the highest mortality."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following mode of inheritances is seen in Ehler-Danlos syndrome?",
+    "options": [
+      "1 and 4",
+      "1 only",
+      "1 and 2",
+      "3 and 5"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Ehlers-Danlos syndrome (EDS) encompasses both autosomal dominant and autosomal recessive inheritance patterns due to its genetic heterogeneity.\n• Defects can affect various structural collagen genes or enzymes required for post-translational modification of collagen."
+  },
+  {
+    "id": 21,
+    "question": "A 20-year-old woman presents with back pain and weakness. On examination, she is found to have lax skin. X-ray findings are shown below. Lab reports show a deficiency of lysyl hydroxylase. What is the most likely diagnosis?",
+    "options": [
+      "Ehlers-Danlos type III",
+      "Ehlers-Danlos type VI",
+      "Ehlers-Danlos type V",
+      "Ehlers-Danlos type IV"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario and laboratory findings of lysyl hydroxylase 1 deficiency are characteristic of the kyphoscoliotic form, which was previously known as Type VI Ehlers-Danlos syndrome (EDS).\n• It is a generalized connective tissue disorder characterized by friable hyperextensible skin, thin scars, easy bruising, and generalized joint laxity.",
+    "image": "/images/pathology/ch8_fig9.png"
+  },
+  {
+    "id": 22,
+    "question": "What type of collagen is involved in the classic Ehlers-Danlos syndrome?",
+    "options": [
+      "Type 1",
+      "Type 3",
+      "Type 5",
+      "Type 4"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Classic Ehlers-Danlos syndrome (EDS) types I and II involve defects in type V collagen caused by mutations in the COL5A1 and COL5A2 genes.\n• It exhibits an autosomal-dominant inheritance pattern and is clinically characterized by skin and joint hypermobility, atrophic scars, and easy bruising."
+  },
+  {
+    "id": 23,
+    "question": "The dermatosparaxis type of Ehlers-Danlos syndrome is classified as:",
+    "options": [
+      "EDS type VII a",
+      "EDS type VII b",
+      "EDS type VII c",
+      "EDS type IV"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The dermatosparaxis type of Ehlers-Danlos syndrome (EDS) is classified as EDS type VII c."
+  },
+  {
+    "id": 24,
+    "question": "Which of the following pair is incorrectly matched?",
+    "options": [
+      "Wilson's disease - Autosomal recessive",
+      "Vitamin D-resistant rickets - X-linked dominant",
+      "Spinal muscular atrophy - Autosomal dominant",
+      "Wiskott-Aldrich syndrome - X-linked recessive"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Spinal muscular atrophy is an autosomal recessive disorder, not autosomal dominant."
+  },
+  {
+    "id": 25,
+    "question": "A 1-month-old infant diagnosed with primary adrenal insufficiency presented with failure to thrive, recurrent emesis, and hepatosplenomegaly. Bilateral adrenal calcification was noted radiologically. Which of the following enzyme is deficient in this condition?",
+    "options": [
+      "Sphingomyelinase",
+      "Lysosomal acid phosphatase",
+      "Lysosomal glucosidase",
+      "Lysosomal acid lipase"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical presentation of failure to thrive, vomiting, hepatosplenomegaly, and bilateral adrenal calcification in an infant is characteristic of Wolman disease.\n• Wolman disease is caused by a deficiency of the lysosomal acid lipase enzyme, which leads to the accumulation of cholesterol esters and triglycerides."
+  }
+]

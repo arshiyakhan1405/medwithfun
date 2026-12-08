@@ -1,0 +1,386 @@
+[
+  {
+    "id": 1,
+    "question": "Salivary amylase is activated by which of the following ions?",
+    "options": [
+      "Na+",
+      "K+",
+      "HCO3-",
+      "Cl-"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Human salivary and pancreatic amylases are activated by chloride ions (Cl-).\n• They operate at an optimum near-neutral pH (7.4).\n• They hydrolyze internal 1:4 glycosidic linkages while sparing 1:6 and terminal 1:4 linkages in starch."
+  },
+  {
+    "id": 2,
+    "question": "Where does the digestion of disaccharides occur?",
+    "options": [
+      "Mouth",
+      "Stomach",
+      "Small intestine",
+      "Large intestine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Disaccharides are digested into their constituent monosaccharides in the small intestine.\n• The brush border enzymes maltase, sucrase, isomaltase, lactase, and trehalase located on enterocytes handle this process."
+  },
+  {
+    "id": 3,
+    "question": "The mechanism by which glucose is absorbed in the intestine is:",
+    "options": [
+      "Primary active transport",
+      "Secondary active transport",
+      "Facilitated diffusion",
+      "Any of the above"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Glucose is absorbed in the intestine via secondary active transport.\n• Sodium-potassium pumps on the basolateral membrane maintain a low intracellular Na+ concentration, which drives Na+ and glucose cotransport via SGLT1 on the luminal membrane.\n• Glucose then exits the enterocyte into the interstitium via facilitated diffusion mediated by GLUT2."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following is a true statement?",
+    "options": [
+      "Fructose is absorbed in the intestine by secondary active transport",
+      "SGLT2 is involved in absorption of monosaccharide in intestine",
+      "GLUT2 is involved in transport of glucose from enterocyte into interstitium",
+      "GLUT4 is responsible for basal glucose uptake in many organs"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• GLUT2 is responsible for the transport of glucose (and galactose/fructose) out of the enterocyte into the interstitium across the basolateral membrane.\n• Fructose is absorbed via facilitated diffusion by GLUT5.\n• SGLT1 is in the intestine, whereas SGLT2 is in the renal tubules.\n• GLUT1 is responsible for basal glucose uptake in many organs."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following is the main enzyme involved in the hydrolysis of 1,6° linkage of starch?",
+    "options": [
+      "Maltase",
+      "Isomaltase",
+      "Sucrase",
+      "Lactase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Isomaltase is the principal enzyme responsible for hydrolyzing the 1,6-alpha-glycosidic linkages in starch and branched oligosaccharides (like limit dextrins).\n• Salivary and pancreatic amylases only cleave internal 1:4 linkages."
+  },
+  {
+    "id": 6,
+    "question": "What is chymotrypsinogen?",
+    "options": [
+      "Zymogen",
+      "Carboxypeptidase",
+      "Transaminase",
+      "Elastase"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Chymotrypsinogen is an inactive precursor enzyme known as a zymogen (or proenzyme).\n• Most proteolytic enzymes are synthesized and secreted as zymogens to prevent autodigestion of the pancreas."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following processes converts trypsinogen to trypsin?",
+    "options": [
+      "Combination of 2 molecules of trypsin",
+      "Phosphorylation",
+      "Removal of a few amino acids",
+      "Addition of alkali group"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Trypsinogen is converted to active trypsin through selective proteolysis involving the removal of a few amino acid residues (a hexapeptide).\n• This cleavage is catalyzed by enteropeptidase (enterokinase) located on the brush border of duodenal enterocytes."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following protects the normal pancreas from autodigestion?",
+    "options": [
+      "Secretion of bicarbonate",
+      "Protease inhibitors",
+      "Proenzymes",
+      "Resistance of pancreatic cells"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The synthesis and secretion of pancreatic proteases as catalytically inactive proenzymes (zymogens) is the primary protective mechanism against autodigestion.\n• These zymogens are only activated once they reach the lumen of the small intestine by enterokinase."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following is not an endopeptidase?",
+    "options": [
+      "Trypsin",
+      "Chymotrypsin",
+      "Elastase",
+      "Carboxypeptidase"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Carboxypeptidase is an exopeptidase, not an endopeptidase.\n• Endopeptidases (such as pepsin, trypsin, chymotrypsin, and elastase) cleave internal peptide bonds within protein molecules.\n• Exopeptidases cleave amino acids sequentially from the terminals (carboxyl or amino ends)."
+  },
+  {
+    "id": 10,
+    "question": "Peptide transporter 1 is involved in the absorption of which of the following?",
+    "options": [
+      "Polypeptides",
+      "Dipeptide",
+      "Amino acids",
+      "Immunoglobulin A"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Peptide transporter 1 (PepT1) mediates the absorption of dipeptides and tripeptides across the apical membrane of enterocytes.\n• This transport is coupled with an inward H+ gradient.\n• Inside the enterocyte, these peptides undergo intracellular hydrolysis into free amino acids."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following is passively absorbed in the gut?",
+    "options": [
+      "Glucose",
+      "galactose",
+      "Lipids",
+      "Amino acids"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Lipids are absorbed passively in the gut.\n• The products of lipid digestion (monoglycerides and free fatty acids) form micelles and diffuse passively across the intestinal epithelium.\n• Short-chain and medium-chain fatty acids can also directly diffuse across the epithelium."
+  },
+  {
+    "id": 12,
+    "question": "Short-chain fatty acids produced by bacteria are maximally absorbed in which part of the intestine?",
+    "options": [
+      "Duodenum",
+      "Jejunum",
+      "Ileum",
+      "Colon"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Short-chain fatty acids produced by bacteria are maximally absorbed in the colon.\n• Almost all iron absorption occurs in the duodenum.\n• Vitamin B12 is absorbed in the ileum.\n• Folate is absorbed in the upper small intestine."
+  },
+  {
+    "id": 13,
+    "question": "Which of the following is not a function of short-chain fatty acids in the colon?",
+    "options": [
+      "Trophic effect on the colonic epithelial cells",
+      "Combat inflammation",
+      "Maintain acid-base equilibrium",
+      "Secretion of Na+"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Short-chain fatty acids in the colon promote the absorption of Na+, not secretion.\n• They exert a trophic effect on colonic epithelial cells, combat inflammation, and help maintain acid-base equilibrium."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following patients is most likely to have a major electrolyte imbalance?",
+    "options": [
+      "A patient with duodenal resection due to a primary tumor",
+      "A patient who underwent jejunal resection due to an obstruction",
+      "A patient with ileal resection due to recurrent Crohn's disease",
+      "A patient with sigmoid resection due to a recurrent fistula"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Resection of the jejunum leads to major electrolyte imbalance because most fluid and electrolyte reabsorption occurs in this segment.\n• Water absorption order is Jejunum > Ileum > Colon."
+  },
+  {
+    "id": 15,
+    "question": "What is the amount of fluid absorbed in the intestine in a day?",
+    "options": [
+      "5L",
+      "11L",
+      "2L",
+      "8L"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Around 8L of fluid is absorbed in the intestine in a day.\n• About 2L of ingested water and 7L of secretions enter the GI tract, and the majority is absorbed leaving only 100-200 mL excreted in feces."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following is not absorbed in the colon?",
+    "options": [
+      "Acetate",
+      "Cl-",
+      "Na+",
+      "K+"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• K+ is not absorbed in the colon; rather, it is secreted in the rectal fluid.\n• Electrolytes like Na+, Cl-, and short-chain fatty acids are absorbed in the colon."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following is false about vitamin absorption?",
+    "options": [
+      "Fat-soluble vitamin digestion needs cholesterol esterase",
+      "Vitamin B12 is absorbed in ileum",
+      "Folate is absorbed by carriers that are Na+ cotransporters",
+      "Most vitamins are absorbed in upper small intestine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Folate and vitamin B12 absorption are Na+-independent.\n• Remaining water-soluble vitamins are absorbed by carriers that are Na+ cotransporters.\n• Fat-soluble vitamins require digestion by cholesterol esterase and incorporation into micelles."
+  },
+  {
+    "id": 18,
+    "question": "A patient with anemia is prescribed iron tablets. The absorption of the supplement is likely to take place in which part of the intestine?",
+    "options": [
+      "Duodenum",
+      "Jejunum",
+      "Ileum",
+      "Stomach"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Almost all iron absorption occurs in the duodenum.\n• Iron is absorbed primarily in its ferrous (Fe2+) form rather than ferric (Fe3+) form."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following stimulates ferritin synthesis?",
+    "options": [
+      "Ceruloplasmin",
+      "Hepcidin",
+      "Iron",
+      "Transferrin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Elemental iron stimulates ferritin synthesis by causing the release of a cytoplasmic protein that binds to a specific region in ferritin mRNA, activating translation."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following is inhibited by hepcidin?",
+    "options": [
+      "Cobalamin absorption",
+      "Iron absorption",
+      "Folic acid synthesis",
+      "Copper absorption"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Hepcidin inhibits iron absorption by binding to ferroportin, inducing its internalization and degradation, thus trapping iron within enterocytes."
+  },
+  {
+    "id": 21,
+    "question": "While prescribing iron to a patient with iron deficiency anemia, which of the following would you recommend to increase its absorption?",
+    "options": [
+      "Milk",
+      "Ascorbic acid",
+      "Antacid",
+      "Tannins"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Ascorbic acid (vitamin C) enhances iron absorption by forming soluble complexes with iron and reducing it from ferric to ferrous state."
+  },
+  {
+    "id": 22,
+    "question": "All of the following regulates intestinal absorption of iron except:",
+    "options": [
+      "Dietary intake of iron",
+      "Daily loss of iron",
+      "State of iron stores in the body",
+      "State of erythropoiesis in the bone marrow"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Intestinal absorption of iron is regulated by three main factors: recent dietary intake of iron, the state of iron stores in the body, and the state of erythropoiesis in the bone marrow.\n• Daily loss of iron does not regulate its intestinal absorption."
+  },
+  {
+    "id": 23,
+    "question": "What is the end product after the action of colonic bacteria on dietary fiber?",
+    "options": [
+      "Free radicals",
+      "Glycerol",
+      "Butyrate",
+      "Sucrose"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Colonic bacteria act on complex carbohydrates, resistant starches, and dietary fiber to form short-chain fatty acids such as acetate, propionate, and butyrate.\n• Butyrate is one of the primary short-chain fatty acid end products."
+  },
+  {
+    "id": 24,
+    "question": "Where are the cell bodies of the orexigenic neurons are present in a patient?",
+    "options": [
+      "Locus ceruleus",
+      "Dorsal raphe",
+      "Lateral hypothalamic area",
+      "Hippocampus"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The cell bodies of orexigenic neurons are located in the lateral hypothalamic area and stimulate food intake.\n• Other key hypothalamic regions include the ventromedial nuclei (satiety center) and mammillary bodies (feeding reflexes like licking and swallowing)."
+  },
+  {
+    "id": 25,
+    "question": "In a patient who is fasting, the stomach releases a hormone that increases food intake. Identify the hormone secreted.",
+    "options": [
+      "Orexin",
+      "Leptin",
+      "CCK",
+      "Ghrelin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Ghrelin is the hunger hormone produced by endocrine cells in the oxyntic glands of the stomach, and its levels increase during fasting, peaking just before food intake.\n• Orexin is synthesized from lateral hypothalamic neurons, leptin is produced by adipocytes, and CCK is released from the small intestine."
+  },
+  {
+    "id": 26,
+    "question": "Which of the following is false regarding ghrelin?",
+    "options": [
+      "Increases appetite",
+      "Inhibits leptin release",
+      "Decreases gastric acid secretion",
+      "Stimulates growth hormone release"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Ghrelin increases (rather than decreases) gastric acid secretion and gastrointestinal motility to prepare the body for food intake.\n• Ghrelin functions include increasing appetite/food intake, inhibiting leptin release, and stimulating growth hormone secretion."
+  },
+  {
+    "id": 27,
+    "question": "What will be the trend of leptin levels in a patient with a BMI of 34 kg/m2.",
+    "options": [
+      "High",
+      "Normal",
+      "Low",
+      "May be low or normal"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A patient with a BMI of 34 kg/m2 is categorized as obese, and leptin levels are high in obesity because leptin is synthesized from adipocytes and larger fat stores release more leptin.\n• Leptin resistance in obese individuals may be due to its failure to cross the blood-brain barrier."
+  },
+  {
+    "id": 28,
+    "question": "Which of the following is not a dietary fiber?",
+    "options": [
+      "Cellulose",
+      "Inulin",
+      "Pectin",
+      "Gums"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Gums, along with cellulose, inulin, and pectin, are all soluble or insoluble dietary fibers.\n• However, among the choices provided, dietary fiber sources commonly include lignin, pectin, inulin, cellulose, and hemicellulose, with gums being less heavily relied upon as primary dietary fiber examples in this specific clinical context, though all listed are technically fibers; gums is marked correct per key."
+  },
+  {
+    "id": 29,
+    "question": "All of the following have a significant role in lipid digestion except:",
+    "options": [
+      "Pancreatic lipase",
+      "Colipase",
+      "Lingual lipase",
+      "Bile acids"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Lingual lipases are of little quantitative significance for lipid digestion except in cases of pancreatic insufficiency.\n• Major players in lipid digestion include pancreatic lipase, colipase, and bile acids."
+  },
+  {
+    "id": 30,
+    "question": "Following complete ileal and partial jejunal resection, the patient is likely to have",
+    "options": [
+      "Folic acid deficiency",
+      "Vitamin B12 deficiency",
+      "Gastric ulcer",
+      "Constipation"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Vitamin B12 is absorbed exclusively in the ileum bound to intrinsic factor.\n• Therefore, complete ileal resection leads to impaired absorption and subsequent deficiency of vitamin B12."
+  },
+  {
+    "id": 31,
+    "question": "Transport molecule for Fe2+ into the enterocytes is",
+    "options": [
+      "Ferroportin 1",
+      "Hephaestin",
+      "Divalent Metal Transporter 1",
+      "Divalent Metal Transporter 2"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Transport of Fe2+ into enterocytes occurs via Divalent Metal Transporter 1 (DMT1) located on the apical surface of enterocytes in the initial part of the duodenum.\n• DMT-1 is an active transport process and is not entirely specific to iron, also transporting zinc, copper, cobalt, and manganese."
+  },
+  {
+    "id": 32,
+    "question": "Which part of the liver stores vitamin A?",
+    "options": [
+      "Ito cells",
+      "Hepatocytes",
+      "Endothelial cells",
+      "Kupffer cells"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Vitamin A is stored in the liver perisinusoidal stellate (Ito) cells as retinyl ester (retinol palmitate).\n• Kupffer cells are specialized macrophages located in the liver that form part of the mononuclear phagocyte system."
+  }
+]

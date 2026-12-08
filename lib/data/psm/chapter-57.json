@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is not a measure of position?",
+    "options": [
+      "Z scores",
+      "Range",
+      "Centiles",
+      "Quantiles"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Range is not a measure of position; rather, it is a measure of dispersion or spread.\n• Measures of position include quantiles, quartiles, centiles, and z-scores (standard scores).\n• They help determine the exact location of a specific data point relative to others in the distribution."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following statements about quantiles are true?",
+    "options": [
+      "1, 4 and 5",
+      "1, 3 and 5",
+      "2, 3 and 4",
+      "1, 2, 4 and 5"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Quantiles are elements in a distribution that divide data into equal groups and are also known as fractiles.\n• They are typically used for continuous, quantitative data.\n• Quintiles are a specific type of quantile that divide data into 5 equal groups."
+  },
+  {
+    "id": 3,
+    "question": "Centiles divide data into _____ equal parts?",
+    "options": [
+      "100",
+      "4",
+      "99",
+      "10"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Centiles (or percentiles) divide a given dataset into 100 equal parts.\n• They are commonly used in growth charts and large-scale demographic distributions."
+  },
+  {
+    "id": 4,
+    "question": "During a school health camp, a group of 250 students are arranged in the ascending order of their height. Which student would have the 40th percentile value for height?",
+    "options": [
+      "80th",
+      "40th",
+      "100th",
+      "140th"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Using the rank formula R = (P/100) x (n + 1), where P is the percentile and n is the total number of variables.\n• R = (40/100) x (250 + 1) = 0.4 x 251 = 100.4.\n• Rounding to the closest whole number yields the 100th student."
+  },
+  {
+    "id": 5,
+    "question": "By calculating which of the following can we obtain the central value of a sample with 180 elements?",
+    "options": [
+      "90th percentile",
+      "2nd decile",
+      "9th decile",
+      "2nd quartile"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The central value of a distribution is represented by the median.\n• The 2nd quartile (Q2) divides the distribution into a ratio of 1:1, acting as the median.\n• Similarly, the 5th decile and 50th percentile represent the median values for deciles and percentiles respectively."
+  },
+  {
+    "id": 6,
+    "question": "Which measure of position divides the distribution in a ratio of 3:1?",
+    "options": [
+      "33rd centile",
+      "First quartile",
+      "7th decile",
+      "Third quartile"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The third quartile (Q3) divides the distribution into a ratio of 3:1 (75% below and 25% above).\n• Conversely, the first quartile (Q1) divides it in a ratio of 1:3.\n• Deciles and centiles divide distributions based on different proportional splits."
+  },
+  {
+    "id": 7,
+    "question": "You are recording the blood pressure values of 200 adults in a population. The first quartile diastolic BP is 68 mmHg and the third quartile is 105 mmHg. How many patients are there in the 3rd and 4th quarters?",
+    "options": [
+      "50",
+      "100",
+      "75",
+      "150"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Quartiles divide data into 4 equal quarters, with each quarter containing 25% of the total observations.\n• The 3rd and 4th quarters together account for 50% of the distribution.\n• For 200 total patients, 50% equals 100 patients."
+  },
+  {
+    "id": 8,
+    "question": "The forced expiratory volume (FEV) of 300 patients visiting the respiratory medicine outpatient department is recorded. The data has a median value of 2.5 litres with the first and third quartiles being 1.5 litres and 4.5 litres respectively. How many persons in the sample are expected to have an FEV between 1.5 and 4.5 litres?",
+    "options": [
+      "75",
+      "150",
+      "225",
+      "200"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Q1 (1.5 litres) marks the 25th percentile and Q3 (4.5 litres) marks the 75th percentile.\n• The range between Q1 and Q3 encompasses two middle quarters, representing 50% of the distribution.\n• For a total sample of 300 patients, 50% gives 150 patients."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following distributions is preferred for the calculation of z scores?",
+    "options": [
+      "Normal distribution",
+      "Right skewed distribution",
+      "Left skewed distribution",
+      "Bimodal distribution"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Z scores (standard scores) are fundamentally designed and most reliably applied to normally distributed data.\n• Skewed or bimodal distributions require non-parametric measures or transformations prior to standard scoring."
+  },
+  {
+    "id": 10,
+    "question": "In a study on haemoglobin levels in healthy women, the data recorded has a mean of 13.5 gm/dL and a standard deviation of 1.5 gm/dL. What is the z score for an element with a haemoglobin value of 15.0 gm/dL?",
+    "options": [
+      "1.5",
+      "10.0",
+      "2.0",
+      "1.0"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The z score formula is z = (X - μ) / σ, where X is the value, μ is the mean, and σ is the standard deviation.\n• Substituting the given values: z = (15.0 - 13.5) / 1.5 = 1.5 / 1.5 = 1.0."
+  },
+  {
+    "id": 11,
+    "question": "The diastolic BP of 125 women aged between 18 and 60 years was recorded. The mean of the data is 70 mmHg with a standard deviation of 10 mmHg. What will be the 5th percentile value?",
+    "options": [
+      "40",
+      "53.6",
+      "67.5",
+      "89.4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The critical z value corresponding to the 5th percentile is approximately -1.645.\n• Rearranging the z score formula gives X = zσ + μ.\n• Calculating yields X = (-1.645 x 10) + 70 = -16.45 + 70 = 53.55, which rounds to 53.6."
+  }
+]

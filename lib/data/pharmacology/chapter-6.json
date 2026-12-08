@@ -1,0 +1,338 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following inhibits the rate-limiting enzyme in catecholamine synthesis?",
+    "options": [
+      "Tyrosine",
+      "Metyrosine",
+      "Propranolol",
+      "Valbenazine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The rate-limiting enzyme in catecholamine synthesis is tyrosine hydroxylase, which is inhibited by metyrosine (alpha-methyl-p-tyrosine).\n• Tyrosine hydroxylase converts tyrosine to dopa, which is the rate-limiting step.\n• Metyrosine is indicated preoperatively in pheochromocytoma and in inoperable cases."
+  },
+  {
+    "id": 2,
+    "question": "An asthmatic patient has been taking a salbutamol inhaler to control his wheezing episodes. Which of the following is not an effect seen on stimulation of the receptor involved?",
+    "options": [
+      "Inhibition of lipolysis",
+      "Increased hepatic gluconeogenesis",
+      "Increased muscle glycogenolysis",
+      "Smooth muscle relaxation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Salbutamol is a short-acting, selective beta-2 adrenergic receptor agonist used in asthma and COPD.\n• Beta-2 receptor stimulation mediates the stimulation of lipolysis, not inhibition.\n• Lipolysis is stimulated by beta-1, beta-2, and beta-3 receptors, whereas alpha-2 receptors inhibit lipolysis."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following statements most appropriately describes the vasomotor reversal of Dale?",
+    "options": [
+      "Stimulation of alpha 1 followed by stimulation of beta 2",
+      "Blockade of alpha 1 followed by stimulation of beta 2",
+      "Stimulation of alpha 1 followed by blockade of beta 2",
+      "Stimulation of beta 1 followed by blockade of beta 2"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Vasomotor reversal of Dale is defined as blockade of alpha-1 receptors followed by stimulation of beta-2 receptors.\n• Normally, a high dose of epinephrine produces an alpha-1 mediated rise in blood pressure followed by a beta-2 mediated fall.\n• Administration of epinephrine after alpha-blockade abolishes the alpha-mediated pressor response, leaving only the beta-mediated depressor response, resulting in a fall in blood pressure."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following drugs when administered would lead to a biphasic reaction on blood pressure?",
+    "options": [
+      "Adrenaline",
+      "Noradrenaline",
+      "Dopamine",
+      "Dobutamine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Adrenaline administration results in a biphasic reaction where blood pressure initially rises due to alpha-1 vasoconstriction and then falls due to beta-2 vasodilation.\n• Adrenaline acts on alpha-1, alpha-2, beta-1, beta-2, and beta-3 receptors.\n• At higher concentrations, alpha action predominates (rise in BP), but due to rapid metabolism and uptake, concentration decreases, unmasking beta-2 vasodilation (fall in BP)."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following would not increase with slow IV infusion of adrenaline?",
+    "options": [
+      "Systolic blood pressure",
+      "Diastolic blood pressure",
+      "Mean blood pressure",
+      "Pulse pressure"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Slow intravenous infusion of adrenaline results in a significant increase in systolic blood pressure with minimal effect or a decrease in diastolic blood pressure.\n• Mean blood pressure and pulse pressure both increase due to increased systolic pressure coupled with decreased, unchanged, or insignificantly increased diastolic pressure.\n• At lower concentrations, vascular beta-2 receptors are more sensitive than alpha receptors, causing peripheral resistance and diastolic pressure to decrease."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following statements is incorrect?",
+    "options": [
+      "IV noradrenaline increases systolic and diastolic BP and causes tachycardia",
+      "IV adrenaline increases systolic, decreases diastolic BP and causes tachycardia",
+      "Dopamine increases peripheral resistance and improves renal perfusion",
+      "IV isoproterenol increases systolic and decreases diastolic BP and causes tachycardia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• IV noradrenaline increases both systolic and diastolic blood pressure, but it typically causes reflex bradycardia rather than tachycardia.\n• Noradrenaline acts on alpha-1, alpha-2, and beta-1 receptors to cause vasoconstriction and increase cardiac contractility/heart rate, leading to increased mean arterial pressure which triggers reflex vagal activity.\n• Dopamine at low doses improves renal perfusion via D1 receptors, while isoproterenol acts as a non-selective beta agonist to increase SBP, decrease DBP, and cause tachycardia."
+  },
+  {
+    "id": 7,
+    "question": "A patient in low output cardiogenic shock is being treated with dobutamine. Which of the following is true about the drug?",
+    "options": [
+      "Dobutamine decreases peripheral resistance",
+      "Acts on D1 and D2 receptors",
+      "Decreases renal circulation",
+      "Has no effect on coronary circulation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Dobutamine decreases peripheral resistance minimally through beta-2 receptor activity.\n• Clinically, dobutamine increases cardiac output by selectively increasing myocardial contractility and promoting coronary vasodilation.\n• It has a short half-life of 2 minutes, resembles dopamine structurally, but has no significant action on dopamine receptors."
+  },
+  {
+    "id": 8,
+    "question": "During a rotation in the acute medical ward, you observe a patient in cardiogenic shock being started on a low-dose dopamine infusion. Which of the following would you expect to increase in this patient?",
+    "options": [
+      "Cardiac output",
+      "Urine output",
+      "Heart rate",
+      "Blood pressure"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• At lower doses (< 2 µg/kg/min), dopamine primarily stimulates D1 receptors in the renal vasculature, causing renal vasodilation and increased urine output.\n• As the dose increases to 2-5 µg/kg/min, beta-1 stimulant cardiac actions occur.\n• At very high doses (5-15 µg/kg/min), alpha-1 vasoconstriction is additionally seen."
+  },
+  {
+    "id": 9,
+    "question": "A stress ECHO has to be done for a 56-year-old COPD patient with high suspicion of coronary artery disease. Which of the following drugs can be used to perform this test?",
+    "options": [
+      "Thalium",
+      "Noradrenaline",
+      "Adrenaline",
+      "Dobutamine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Dobutamine is preferred for pharmacologic stress echocardiography in patients unable to exercise due to comorbidities like COPD.\n• Dobutamine causes cardiac stress by acting on beta-1 receptors to increase heart rate and contractility, and on beta-2 receptors for peripheral vasodilation.\n• It is preferred over vasodilators like adenosine, dipyridamole, and regadenoson for stress echo tests."
+  },
+  {
+    "id": 10,
+    "question": "You notice fenoldopam mentioned on the drug chart of an elderly male patient admitted in the ICU. What condition is he most likely being treated for?",
+    "options": [
+      "Hypertensive emergency",
+      "Congestive heart failure",
+      "Uncontrolled migraine",
+      "Atrial fibrillation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Fenoldopam is a selective D1 receptor agonist used primarily in the management of hypertensive emergencies as a rapid-acting peripheral vasodilator.\n• Other drugs used in hypertensive emergencies include nitroprusside, nicardipine, labetalol, and hydralazine.\n• It causes renal vasodilation while lowering systemic blood pressure."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following is not an indirectly acting sympathomimetic?",
+    "options": [
+      "Methamphetamine",
+      "Oxymetazoline",
+      "Amphetamine",
+      "Tyramine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Oxymetazoline is a direct-acting non-selective alpha-1 and alpha-2 receptor agonist.\n• Amphetamine, methamphetamine, and tyramine are catecholamine-releasing agents and act as indirectly acting sympathomimetics."
+  },
+  {
+    "id": 12,
+    "question": "Following spinal anesthesia, the blood pressure of a patient started dropping. Your senior asks you to administer a mixed-acting sympathomimetic. Which of the following loaded syringes will you pick?",
+    "options": [
+      "Dobutamine",
+      "Isoproterenol",
+      "Ephedrine",
+      "Epinephrine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Ephedrine is a mixed-acting sympathomimetic agent that releases norepinephrine and directly activates alpha and beta receptors.\n• It is commonly used to manage hypotension following spinal anesthesia."
+  },
+  {
+    "id": 13,
+    "question": "Which of the following statements is not true about clonidine?",
+    "options": [
+      "It acts on alpha 2 adrenergic receptors",
+      "Can result in rebound hypertension on abrupt withdrawal",
+      "Can produce CNS stimulation",
+      "Inhibits salivation"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Clonidine is a centrally acting alpha-2 adrenergic agonist and is not associated with CNS stimulation; it causes sedation.\n• It reduces central sympathetic outflow and can result in rebound hypertension upon abrupt withdrawal."
+  },
+  {
+    "id": 14,
+    "question": "You are administering clonidine intravenously to a patient. Which of the following effects would you observe?",
+    "options": [
+      "Prolonged rapid fall in blood pressure",
+      "Transient rise in blood pressure followed by a prolonged fall",
+      "Transient fall in blood pressure followed by a prolonged rise",
+      "Prolonged rapid rise in blood pressure"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Intravenous administration of clonidine stimulates postsynaptic alpha-2 receptors in vascular smooth muscle, causing a transient rise in blood pressure.\n• This is followed by a prolonged fall in blood pressure due to the central sympatholytic effect."
+  },
+  {
+    "id": 15,
+    "question": "In which of the following patients is therapy with an adrenergic-agonist not useful?",
+    "options": [
+      "50-year-old woman suffering from acute decompensated heart failure",
+      "35-year-old man in septic shock with persistent hypotension",
+      "40-year-old woman with blood pressure 160/100 mmHg",
+      "55-year-old man with erectile dysfunction"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Adrenergic agonists are not useful for treating erectile dysfunction; instead, alpha-1 antagonists like phentolamine are used locally (PIPE therapy).\n• Adrenergic agonists are indicated in acute hypotensive states like septic shock and acute decompensated heart failure."
+  },
+  {
+    "id": 16,
+    "question": "A 22-week pregnant woman presents to the OPD for a routine check-up. On examination, her BP is 150/100 mmHg but she does not have a history of hypertension. You prescribe methyldopa to treat her. On which of the following receptors does this drug act?",
+    "options": [
+      "alpha 2",
+      "alpha 1",
+      "D1",
+      "beta 1"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The patient's presentation suggests gestational hypertension.\n• Methyldopa is a centrally acting alpha-2 adrenergic receptor agonist that decreases systemic vascular resistance without reducing cardiac output."
+  },
+  {
+    "id": 17,
+    "question": "The following table gives BP values before and after administration of drug 'X'. What would be the probable mechanism of action of drug 'X'?",
+    "options": [
+      "alpha 1 agonist and beta 1 agonist",
+      "M2 agonist and M3 agonist",
+      "alpha 1 antagonist and beta 2 agonist",
+      "beta 1 agonist and beta 2 agonist"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Drug X increases systolic BP and heart rate due to beta-1 agonism and decreases diastolic BP due to beta-2 agonism.\n• This dual action is characteristic of non-selective beta-agonists like isoproterenol."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following is not an alpha adrenoreceptor agonist?",
+    "options": [
+      "Clonidine",
+      "Isoproterenol",
+      "Guanabenz",
+      "Guanfacine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Isoproterenol is a non-selective beta-receptor agonist with no significant action on alpha receptors.\n• Clonidine, guanabenz, and guanfacine are central alpha-2 receptor agonists."
+  },
+  {
+    "id": 19,
+    "question": "Why is salbutamol preferred over adrenaline in the treatment of an asthmatic patient?",
+    "options": [
+      "beta 1 selectivity",
+      "beta 2 selectivity",
+      "alpha 1 selectivity",
+      "beta 3 selectivity"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Salbutamol is preferred because of its selective beta-2 agonism, producing bronchodilation without significant cardiac stimulation.\n• Non-selective agonists like adrenaline stimulate beta-1 receptors, causing adverse cardiac arrhythmias."
+  },
+  {
+    "id": 20,
+    "question": "A 56-year-old man diagnosed with chronic bronchitis was prescribed a long-acting beta-2 agonist. Identify the drug.",
+    "options": [
+      "Albuterol",
+      "Formoterol",
+      "Pirbuterol",
+      "Orciprenaline"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Formoterol is a long-acting beta-2 agonist (LABA) used in chronic obstructive pulmonary diseases and asthma.\n• Albuterol, pirbuterol, and orciprenaline are short-acting beta-2 agonists (SABA)."
+  },
+  {
+    "id": 21,
+    "question": "Which of the following beta 2 receptor agonists was developed specifically as a uterine relaxant?",
+    "options": [
+      "Salbutamol",
+      "Terbutaline",
+      "Ritodrine",
+      "Orciprenaline"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Ritodrine was specifically developed as a uterine relaxant.\n• Other beta-2 agonists like salbutamol, orciprenaline, and terbutaline can also relax the uterus but were primarily developed for asthma.\n• Beta-2 agonists are now rarely used as uterine relaxants due to associated maternal cardiovascular risks and increased mortality."
+  },
+  {
+    "id": 22,
+    "question": "A child suffering from intermittent bronchial asthma is being treated with beta 2 agonists. Which of the following side effects would you not expect?",
+    "options": [
+      "Tremors",
+      "Hypoglycemia",
+      "Hypokalemia",
+      "Tachycardia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Beta-2 agonists are associated with hyperglycemia, not hypoglycemia, due to enhanced glycogenolysis and glucagon release.\n• Common adverse effects of beta-2 agonists include tremors, hypokalemia, and tachycardia.\n• Hypokalemia results from increased K+ uptake into skeletal muscle.\n• Tachycardia occurs due to reflex sympathetic stimulation and direct cardiac beta-1 receptor stimulation at high doses."
+  },
+  {
+    "id": 23,
+    "question": "A 4-year-old child on salbutamol is brought to the hospital with complaints of tremors. Which of the following effects of the drug would explain this side effect?",
+    "options": [
+      "1, 2, and 5",
+      "2 and 4",
+      "1 and 2",
+      "3 and 5"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Tremors caused by beta-2 agonists can be due to direct action on muscle spindles and hypokalemia.\n• Initially, it was believed to be mediated purely through beta receptors enhancing muscle spindle discharge, but recent data strongly correlate it with hypokalemia.\n• Both direct action and hypokalemia contribute to beta-2 agonist-induced tremors."
+  },
+  {
+    "id": 24,
+    "question": "Which of the following is not an adverse effect of salbutamol?",
+    "options": [
+      "Tachycardia",
+      "Tolerance",
+      "Hypokalemia",
+      "Hypoglycemia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Salbutamol in large doses causes hyperglycemia, not hypoglycemia.\n• Adverse effects of beta-2 agonists include tachycardia, tolerance upon long-term use, and hypokalemia due to increased K+ uptake into skeletal muscles."
+  },
+  {
+    "id": 25,
+    "question": "A 68-year-old man with Parkinson's disease was prescribed mirabegron to control his symptoms of urinary urgency and incontinence. What is the mechanism of action of this drug?",
+    "options": [
+      "β2 agonist",
+      "β3 agonist",
+      "M3 receptor antagonist",
+      "M1 receptor antagonist"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Mirabegron is a beta-3 agonist used for overactive bladder (OAB).\n• Stimulation of beta-3 receptors in the detrusor muscle increases bladder capacity and provides symptomatic relief.\n• Antimuscarinics are the mainstay treatment for OAB, but mirabegron avoids typical anticholinergic adverse effects like dry mouth, constipation, and cognitive impairment."
+  },
+  {
+    "id": 26,
+    "question": "What dose of epinephrine is used in anaphylactic shock?",
+    "options": [
+      "1:10000 I.V. - 10 ml",
+      "1:1000 I.M. - 0.5 ml",
+      "1:1000 I.M. - 1 ml",
+      "1:1000 I.V. - 0.5 ml"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Epinephrine (1:1000 solution) 0.5 ml via intramuscular route is preferred for anaphylactic shock.\n• For intravenous use, 1:1000 adrenaline must be diluted to 1:10,000 and administered cautiously as a slow bolus.\n• IM injection is preferred over IV bolus due to faster onset in many situations and a significantly lower risk of severe cardiovascular complications like severe hypertension and ventricular arrhythmias."
+  },
+  {
+    "id": 27,
+    "question": "A patient was treated for septicemia with norepinephrine infusion. Which of the following best explains the benefit of this drug?",
+    "options": [
+      "Bradycardia",
+      "Tachycardia",
+      "Increases urine output",
+      "Increases mean arterial blood pressure"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The primary benefit of norepinephrine in septicemia is that it increases mean arterial blood pressure by acting as a powerful peripheral vasoconstrictor and inotrope.\n• It increases both systolic and diastolic BP, improving organ perfusion in patients with septic or cardiogenic shock.\n• Unlike some other inotropes, norepinephrine does so without causing problematic tachycardia."
+  },
+  {
+    "id": 28,
+    "question": "Match the following dilution of adrenaline and its use:",
+    "options": [
+      "A-1 B-2 C-3",
+      "A-2 B-1 C-3",
+      "A-3 B-2 C-1",
+      "A-1 B-3 C-2"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Epinephrine (1:1000) is used for intramuscular injection in anaphylactic shock (0.5 ml).\n• In cardiac arrest, 1:1000 adrenaline must be diluted to 1:10,000 for IV use.\n• Dilutions of 1:50,000 to 1:200,000 are added to local anesthetics to reduce systemic absorption, prolong duration of action, and provide a bloodless field for surgery."
+  }
+]

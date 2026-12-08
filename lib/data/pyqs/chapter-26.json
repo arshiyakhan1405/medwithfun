@@ -1,0 +1,77 @@
+[
+  {
+    "id": 1,
+    "question": "A person after sleeping overnight with the arm under his head now experiences paresis but no numbness in the morning. Which of the following is the best explanation for it?",
+    "options": [
+      "C fibers are more sensitive to pressure than A fibers.",
+      "A fibers are more sensitive to hypoxia than B fibers.",
+      "A fibers are more susceptible to pressure changes than C fibers.",
+      "A fibers are more susceptible to hypoxia than C fibers."
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A fibers carry motor, touch, and pressure sensations and are more susceptible to pressure/compression than C fibers which carry pain sensations.\n• Compression of large-diameter nerve fibers leads to a reversible physiological conduction block known as neurapraxia."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following mechanisms is seen in the baroreceptor reflex?",
+    "options": [
+      "Feedforward",
+      "Positive feedback",
+      "Negative feedback",
+      "Adaptive control regulation"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The baroreceptor reflex utilizes a negative feedback mechanism to maintain blood pressure homeostasis.\n• Increased blood pressure stimulates baroreceptors, sending signals via Hering's and glossopharyngeal nerves to the NTS, which inhibits the vasomotor center and excites the parasympathetic center to reduce blood pressure."
+  },
+  {
+    "id": 3,
+    "question": "The image below depicts which of the following types of cell-to-cell signaling?",
+    "options": [
+      "Paracrine",
+      "Autocrine",
+      "Endocrine",
+      "Merocrine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The diagram illustrates paracrine signaling, where signaling molecules released by a cell affect only target cells in close proximity.\n• Synaptic signaling is a specialized form of paracrine signaling between neurons and target cells.",
+    "image": "/images/pyqs/ch26_fig1.png"
+  },
+  {
+    "id": 4,
+    "question": "Which of the following statements is true regarding the given cystometrogram?",
+    "options": [
+      "Segment Ia is due to residual urine",
+      "Segment Ib is due to Laplace law",
+      "Micturition fails to happen in segment II",
+      "The dotted line represents that micturition has occurred"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A cystometrogram plots intravesical pressure against bladder volume.\n• Segment Ib is a long, nearly flat segment demonstrating the Law of Laplace, where tension increases as the bladder fills, but since the radius also increases, pressure rises only slightly until it is relatively full.",
+    "image": "/images/pyqs/ch26_fig2.png"
+  },
+  {
+    "id": 5,
+    "question": "In a patient, the hypothalamic thermostat was reset from point A to point C as shown below. Which of the following happens in stage A compared to stage B?",
+    "options": [
+      "Shivering",
+      "Sweating",
+      "Increased blood flow to skin",
+      "Inhibition of chemical thermogenesis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Stage A represents an increase in the hypothalamic temperature setpoint, triggering heat gain mechanisms such as shivering, vasoconstriction, and increased chemical thermogenesis.\n• Stage B represents a lower setpoint activating heat loss mechanisms like sweating and vasodilation.",
+    "image": "/images/pyqs/ch26_fig3.png"
+  },
+  {
+    "id": 6,
+    "question": "A 65-year-old man suffered from a stroke 2 days ago. He now presents with involuntary, violent, and flinging movements of the limbs on one side. What is the likely site of lesion in this patient?",
+    "options": [
+      "Subthalamic nuclei",
+      "Globus pallidus",
+      "Putamen",
+      "Caudate nucleus"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical presentation of sudden, violent, flinging movements (hemiballismus) contralateral to the site of injury is characteristic of a lesion in the subthalamic nucleus.\n• The subthalamic nucleus is part of the indirect pathway of the basal ganglia, and its damage leads to dopaminergic overactivity."
+  }
+]

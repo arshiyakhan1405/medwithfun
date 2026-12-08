@@ -1,0 +1,254 @@
+[
+  {
+    "id": 1,
+    "question": "What is the duration of the fourth trimester in pregnancy?",
+    "options": [
+      "6 weeks postpartum",
+      "12 weeks postpartum",
+      "4 weeks postpartum",
+      "38 to 40 weeks of pregnancy"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The duration of the fourth trimester is defined as 12 weeks postpartum.\n• This concept was introduced to address common postpartum concerns such as pain, breastfeeding difficulties, stress, depression, and newborn care.\n• Key components of postpartum care include a dedicated care team, lactation support, infant feeding plans, reproductive life planning, contraception, and mental health assessment."
+  },
+  {
+    "id": 2,
+    "question": "What is the ideal number of antenatal visits?",
+    "options": [
+      "12-14",
+      "6-8",
+      "7-9",
+      "10-11"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The ideal number of antenatal visits is 12-14.\n• Antenatal visits are ideally scheduled monthly up to 28 weeks, every two weeks between 28-36 weeks, and weekly from 36 weeks onwards.\n• This translates to a total of 12-15 visits to reduce perinatal mortality and monitor maternal-fetal health."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following statements is not true about parity?",
+    "options": [
+      "Parity refers to the number of previous pregnancies reaching viability",
+      "If a woman has twins, the parity remains one",
+      "If a woman has a stillborn child, her parity decreases",
+      "Multipara is a woman who has completed 2 or more pregnancies past the period of viability"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Parity does not decrease if a woman has a stillbirth, as long as the fetus reached the period of viability.\n• Parity is determined by the number of previous pregnancies reaching the period of viability (28 weeks in India).\n• Multifetal pregnancies (such as twins or triplets) count as one for the purpose of parity notation."
+  },
+  {
+    "id": 4,
+    "question": "A 30-year-old woman presents to the outpatient department at 10 weeks of gestation with a twin pregnancy. Her obstetric history reveals one living female child born at term and two first-trimester abortions. Which of the following correctly represents her obstetric score?",
+    "options": [
+      "G4 P2 L1 A2",
+      "G4 P1 A2 L1",
+      "G5 P0 L1 A2",
+      "G5 P1 A2 L1"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The GTPAL system summarizes past obstetric history as Gravida, Term, Preterm, Abortions, and Living children.\n• Gravida counts all total pregnancies including the current one, making her G4.\n• Parity counts pregnancies reaching viability (>= 28 weeks in India), which stands at P1 from her previous term delivery.\n• Abortions refer to pregnancy losses before viability, which are 2.\n• Living children number 1."
+  },
+  {
+    "id": 5,
+    "question": "A woman at 38 weeks of gestation visits the outpatient department for a routine checkup. She has a history of a normal twin delivery at term 4 years ago. What is her gravida and para score?",
+    "options": [
+      "G2P2",
+      "G2P1",
+      "G3P2",
+      "G3P1"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The patient has had two prior pregnancies in total (the previous twin delivery and the current pregnancy), making her Gravida 2.\n• Parity counts the number of pregnancies reaching viability; since her previous delivery was a twin delivery at term, it counts as 1 delivery crossing the viability threshold.\n• Therefore, her score is G2P1."
+  },
+  {
+    "id": 6,
+    "question": "A woman with an obstetric score of G2 P1 L1 has a last menstrual period (LMP) of January 9th, 2017. Calculate her estimated date of delivery (EDD) using Naegele's rule.",
+    "options": [
+      "September 19",
+      "October 19",
+      "October 16",
+      "September 16"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Naegele's rule calculates the EDD by adding 7 days and subtracting 3 months from the last menstrual period (LMP).\n• Adding 7 days to January 9th gives January 16th.\n• Subtracting 3 months from January gives October.\n• Therefore, the expected date of delivery is October 16, 2017."
+  },
+  {
+    "id": 7,
+    "question": "What is the recommended daily increase in calorie intake for a sedentary pregnant woman during her second trimester?",
+    "options": [
+      "600 kcal/day",
+      "520 kcal/day",
+      "450 kcal/day",
+      "350 kcal/day"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Pregnancy requires an additional total of about 80,000 kcal, mostly during the final 20 weeks.\n• The recommended caloric increase during the second trimester is approximately 350 kcal/day for a sedentary pregnant woman.\n• Caloric requirements vary across trimesters to support optimal maternal metabolism and fetal growth."
+  },
+  {
+    "id": 8,
+    "question": "A pregnant lady of 49 kg is in her first trimester. What are her additional calorie requirements in this trimester?",
+    "options": [
+      "500",
+      "300",
+      "Continue same diet",
+      "600"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• There are no additional calorie requirements during the first trimester of pregnancy.\n• Extra energy needs begin mainly in the last 20 weeks of gestation.\n• The patient can comfortably continue her usual diet during the first trimester."
+  },
+  {
+    "id": 9,
+    "question": "A 22-year-old pregnant woman at 13 weeks of gestation informs you about accidental exposure to radiation from a chest X-ray at 7 weeks of gestation. What should be the next step advised to her?",
+    "options": [
+      "Continue pregnancy",
+      "Terminate pregnancy",
+      "Pre-invasive diagnostic test",
+      "Chromosome screening"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The fetal radiation dose from a diagnostic chest X-ray is significantly below 1 mSv (typically less than 0.1 mSv).\n• Since the exposure is well below the safety threshold for fetal harm, termination is not indicated.\n• The patient should be reassured and advised to continue the pregnancy safely."
+  },
+  {
+    "id": 10,
+    "question": "You notice an obstetrics resident performing the following manoeuvres on a 37-week primigravida. Choose the correctly matched set.",
+    "options": [
+      "1-a, 2-c, 3-b, 4-d",
+      "1-a, 2-b, 3-c, 4-d",
+      "1-b, 2-a, 3-d, 4-c",
+      "1-c, 2-b, 3-a, 4-d"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Leopold's manoeuvres assess fetal lie, presentation, position, and engagement systematically.\n• First grip (Fundal grip) assesses the uterine fundus and the pole residing there.\n• Second grip (Lateral grip) determines fetal orientation and the side of the fetal back.\n• Third and fourth grips assess the presenting part and descent into the pelvis."
+  },
+  {
+    "id": 11,
+    "question": "A dusky hue of the vestibule and anterior vaginal wall visible at about 8 weeks of pregnancy is called _____.",
+    "options": [
+      "Hegar's sign",
+      "Chadwick's sign",
+      "Osiander's sign",
+      "Palmer's sign"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Chadwick's sign (also known as Jacquemier's sign) refers to the bluish or dusky discoloration of the vaginal walls, cervix, and vestibule.\n• It is caused by local vascular congestion and increased blood flow characteristic of early pregnancy.\n• It typically appears around 8 weeks of gestation."
+  },
+  {
+    "id": 12,
+    "question": "A primigravida comes for a routine ANC visit at 22 weeks of gestation. Which of the following signs would you not expect?",
+    "options": [
+      "Chloasma",
+      "Quickening",
+      "Lightening",
+      "Braxton Hick's contraction"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Lightening refers to the descent of the fetal head into the pelvic brim, usually occurring around 38 weeks in a primigravida.\n• It is accompanied by a feeling of relief from upper abdominal pressure symptoms.\n• Chloasma, quickening, and Braxton Hicks contractions are all expected findings during the second trimester."
+  },
+  {
+    "id": 13,
+    "question": "Which of the following statements is not true regarding uterine souffle?",
+    "options": [
+      "It is a soft blowing systolic murmur heard on the sides of pregnant uterus",
+      "The sound is synchronous with the maternal pulse",
+      "It is due to increased blood flow through the umbilical arteries",
+      "It can also be heard in a large fibroid"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Uterine souffle is a soft, blowing, systolic murmur caused by the passage of blood through dilated uterine vessels, not umbilical arteries.\n• It is synchronous with the maternal pulse.\n• It can also be heard in pelvic tumors or large uterine fibroids that increase local vascularity."
+  },
+  {
+    "id": 14,
+    "question": "A 32-year-old woman nearing her due date was admitted following regular contractions. You note that the head is at +1 station. Where is the exact position of the head?",
+    "options": [
+      "At the perineum",
+      "Just below ischial spine",
+      "Just above ischial spine",
+      "High up in the false pelvis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Fetal station measures the level of the fetal presenting part relative to the maternal ischial spines (station zero).\n• Negative numbers indicate positions above the ischial spines, whereas positive numbers denote positions below.\n• A +1 station signifies that the head is situated 1 cm below the level of the ischial spines."
+  },
+  {
+    "id": 15,
+    "question": "While examining a pregnant woman, you measure her fundal height to be 32 cm and the station of the fetal head is at -2. What could be the probable weight of the fetus?",
+    "options": [
+      "2.3Kg",
+      "3.5Kg",
+      "3.1Kg",
+      "4.0Kg"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Fetal weight can be estimated using Johnson's formula when the vertex presentation is engaged or unengaged.\n• When the head is above the ischial spines (such as at -2 station), the formula is: [Fundal height in cm - 12] × 155 grams.\n• Calculation: [32 - 12] × 155 = 20 × 155 = 3100 grams, which equals 3.1 kg."
+  },
+  {
+    "id": 16,
+    "question": "All of the following are components of Manning score except ________.",
+    "options": [
+      "Non stress test (NST)",
+      "Oxytocin challenge test",
+      "Fetal body movement",
+      "Respiratory activity of fetus"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The Manning score (Biophysical Profile or BPP) consists of breathing movements, amniotic fluid volume, fetal tone, fetal body movements, and Non-Stress Test (NST).\n• The oxytocin challenge test is not a component of the Manning score because it carries a risk of inducing labor and is no longer used for routine screening.\n• A normal score is 8-10, while a score less than or equal to 4 indicates the need for urgent delivery."
+  },
+  {
+    "id": 17,
+    "question": "A 28-year-old G2P1 woman presents to the antenatal clinic at 24 weeks for a routine check-up. USG shows a normal for gestational age fetus in frank breech position, with no other abnormalities. What is the next best step in management?",
+    "options": [
+      "75gm oral glucose tolerance test",
+      "Non-stress test",
+      "External cephalic version",
+      "Immediate lower segment Caesarean section"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Routine screening for gestational diabetes mellitus (GDM) using a 75g oral glucose tolerance test (OGTT) is recommended between 24-28 weeks of gestation for average-risk pregnancies.\n• Breech presentation at 24 weeks is common and often resolves spontaneously, so external cephalic version or immediate C-section is not indicated at this stage.\n• Managing the routine antenatal investigations takes priority over the transient breech presentation."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following vaccines is absolutely contraindicated in pregnancy?",
+    "options": [
+      "Hepatitis B",
+      "Cholera",
+      "Rabies",
+      "MMR"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Live attenuated vaccines, such as MMR, varicella, and live BCG, are absolutely contraindicated during pregnancy due to the theoretical risk of fetal infection.\n• Killed or inactivated vaccines (e.g., Hepatitis B, cholera, rabies) are safe to administer during pregnancy when indicated.\n• Pregnant women should be carefully counseled regarding vaccination risks and benefits in endemic areas or during outbreaks."
+  },
+  {
+    "id": 19,
+    "question": "A newly married couple planning for pregnancy has come to your clinic for preconception counselling. Which of the following drugs will you prescribe to the patient to decrease the chances of having neural tube defects in the baby?",
+    "options": [
+      "Vitamin B9",
+      "Vitamin B12",
+      "Vitamin C",
+      "Vitamin B6"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Preconception and early pregnancy supplementation with Vitamin B9 (folic acid) significantly decreases the incidence of neural tube defects like spina bifida, anencephaly, and encephalocele.\n• Women of reproductive age should receive 400 mcg of folic acid daily.\n• High-risk patients with a previous history of affected pregnancies require a higher dose of 4 mg daily beginning one month before conception."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following conditions would not cause raised beta-hCG levels in pregnancy?",
+    "options": [
+      "Down's syndrome",
+      "Multifetal pregnancy",
+      "Spontaneous abortion",
+      "Rh-incompatibility"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Human chorionic gonadotropin (hCG) levels are typically reduced in cases of spontaneous abortion and ectopic pregnancies.\n• Increased levels of beta-hCG are seen in multiple pregnancies, Down's syndrome, hydatidiform mole, choriocarcinoma, and Rh isoimmunization.\n• Beta-hCG doubles every 2 days early in normal pregnancy and peaks around 9-10 weeks before declining."
+  },
+  {
+    "id": 21,
+    "question": "Which of the following is not considered as a factor for a high-risk pregnancy?",
+    "options": [
+      "Obesity",
+      "Polyhydramnios",
+      "Anaemia",
+      "Previous manual removal of placenta"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• According to the CDC's Pregnancy Risk Assessment Monitoring System (PRAMS), a previous manual removal of the placenta is not classified as an independent indicator of high-risk pregnancy.\n• Recognized high-risk factors include extremes of maternal age, obesity, polyhydramnios, oligohydramnios, severe anaemia, and chronic systemic medical disorders.\n• High-risk pregnancies require specialized monitoring and multidisciplinary antenatal care to minimize maternal and fetal complications."
+  }
+]

@@ -1,0 +1,219 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following drugs crosses the blood-brain barrier?",
+    "options": [
+      "Dopamine",
+      "Levodopa",
+      "Both A and B",
+      "Carbidopa"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Levodopa is a naturally occurring aromatic amino acid and an immediate precursor of dopamine that crosses the blood-brain barrier via aromatic amino acid transporters.\n• Dopamine cannot cross the blood-brain barrier due to its polar nature.\n• Carbidopa is a peripheral decarboxylase inhibitor that does not cross the blood-brain barrier."
+  },
+  {
+    "id": 2,
+    "question": "A 55-year-old is diagnosed with Parkinson's disease and is started on levodopa therapy. Which of the following statements is incorrect about the drug?",
+    "options": [
+      "In parkinsonism, phenothiazines reduce its efficacy",
+      "It is a prodrug",
+      "Pyridoxine reduces effect of levodopa in parkinsonism",
+      "Domperidone reduces levodopa induced emesis and its therapeutic potential"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Domperidone is an antidopaminergic antiemetic that reverses levodopa-induced emesis without affecting therapeutic potential because it cannot cross the blood-brain barrier.\n• Its antiemetic action is mediated through the chemoreceptor trigger zone (CTZ), which lies outside the blood-brain barrier.\n• Phenothiazines reduce levodopa efficacy by blocking central D2 receptors, levodopa is a prodrug, and pyridoxine increases peripheral conversion."
+  },
+  {
+    "id": 3,
+    "question": "After initiation of levodopa therapy, a 55-year-old patient starts experiencing adverse effects. Which of these side effects is not decreased by the addition of carbidopa?",
+    "options": [
+      "Nausea and vomiting",
+      "On and off effect",
+      "Cardiac arrhythmias",
+      "Hallucinations"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Behavioral adverse effects like hallucinations, confusion, and delusions are not reduced after the addition of carbidopa because they are mediated centrally.\n• In fact, central psychiatric side effects may increase with carbidopa due to higher brain availability of dopamine.\n• Peripheral adverse effects like nausea, vomiting, and cardiac arrhythmias are successfully decreased by carbidopa."
+  },
+  {
+    "id": 4,
+    "question": "A 60-year-old male is brought to the casualty in a confused state. On examination, he has severe muscle rigidity. His son says that the patient is on treatment for Parkinson's disease but has forgotten to take his medication as they went on a holiday trip. What is the likely diagnosis in this patient?",
+    "options": [
+      "Wearing off phenomenon",
+      "On / Off phenomenon",
+      "Neuroleptic malignant syndrome",
+      "Serotonin syndrome"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Abrupt withdrawal of levodopa or dopaminergic agonists can precipitate neuroleptic malignant syndrome, characterized by extreme rigidity, confusion, and hyperthermia.\n• It is an emergency condition requiring immediate intervention.\n• Wearing off and On-Off phenomena involve long-term motor fluctuations rather than acute withdrawal rigidity and confusion."
+  },
+  {
+    "id": 5,
+    "question": "A patient on long-term treatment with levodopa and carbidopa for Parkinson's disease is diagnosed with on/off phenomenon. Which of the following drugs is used to treat this condition?",
+    "options": [
+      "Safinamide",
+      "Amantadine",
+      "Benztropine",
+      "Domperidone"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Safinamide is a reversible MAO-B inhibitor used for the management of the on/off phenomenon in Parkinson's disease.\n• Other strategies to prolong the 'on' phase include COMT inhibitors (entacapone, tolcapone) and irreversible MAO-B inhibitors (selegiline, rasagiline).\n• Injection apomorphine is used as a rescue medication from the 'off' phase."
+  },
+  {
+    "id": 6,
+    "question": "A patient who is on levodopa therapy presents with confusion, delusions of grandeur, and hallucinations. What is the most appropriate treatment for his condition?",
+    "options": [
+      "Haloperidol",
+      "Chlorpromazine",
+      "Trifluperazine",
+      "Quetiapine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Quetiapine and clozapine are atypical antipsychotics that are most effective and best tolerated for levodopa-induced psychosis.\n• Typical antipsychotics like haloperidol worsen parkinsonism due to strong D2 receptor blockade in the basal ganglia.\n• Atypical antipsychotics have a lower affinity for striatal D2 receptors, making them safer choices."
+  },
+  {
+    "id": 7,
+    "question": "While discharging a patient with Parkinson's disease, the treating physician writes a prescription of levodopa along with another drug that can increase the bioavailability of the former. Identify the drug.",
+    "options": [
+      "Entacapone",
+      "Ropinirole",
+      "Amantadine",
+      "Apomorphine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Entacapone is a peripheral COMT inhibitor that blocks the peripheral metabolism of levodopa, thereby increasing its bioavailability and half-life.\n• Ropinirole and apomorphine are dopamine receptor agonists with no significant effect on levodopa bioavailability.\n• Amantadine has diverse dopaminergic actions but does not alter levodopa pharmacokinetics."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following anti-Parkinsonism drugs is correctly matched with its mechanism of action?",
+    "options": [
+      "Tolcapone - COMT inhibition",
+      "Rasagiline - Muscarinic antagonism",
+      "Amantadine - MAO-B inhibition",
+      "Apomorphine - Inhibition of dopa"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Tolcapone and entacapone are selective, potent, and reversible COMT (catechol-O-methyltransferase) inhibitors.\n• Rasagiline is a selective MAO-B inhibitor, not a muscarinic antagonist.\n• Amantadine acts primarily via NMDA receptor antagonism.\n• Apomorphine is a dopamine agonist functioning as rescue therapy."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following statements is false regarding the use of selegiline in Parkinsonism?",
+    "options": [
+      "It acts as a selective MAO A inhibitor",
+      "Incidence of cheese reaction is minimal",
+      "May be used for on / off phenomenon",
+      "It forms amphetamines as metabolites"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Selegiline acts as a selective MAO-B inhibitor at normal doses, not MAO-A.\n• At higher doses, it loses its selectivity and can cause cheese reactions.\n• It helps manage the wearing-off and on/off phenomena in Parkinson's disease.\n• Its metabolism produces amphetamine and methamphetamine derivatives."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following dopamine agonists is an ergot derivative?",
+    "options": [
+      "3, 4 and 5",
+      "1, 2 and 3",
+      "1 and 2",
+      "4 and 5"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Ergot derivatives with dopamine agonist activity include bromocriptine, pergolide, and cabergoline.\n• Non-ergot derivatives include pramipexole, ropinirole, apomorphine, and rotigotine.\n• Bromocriptine and pergolide (options 1 and 2 usually representing ergot classes) act as potent D2 receptor agonists."
+  },
+  {
+    "id": 11,
+    "question": "A 50-year-old female patient visits the OPD with complaints of burning sensation associated with an irresistible urge to move her legs since 2 weeks. It occurs especially at night and the discomfort gets relieved on moving her legs. Which is the first-line drug that can be prescribed for this patient?",
+    "options": [
+      "Benztropine",
+      "Gabapentin",
+      "Riluzole",
+      "Clonazepam"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical presentation is characteristic of Restless Legs Syndrome (RLS).\n• Gabapentinoids (gabapentin, pregabalin) are preferred first-line treatments due to the high frequency of augmentation seen with dopamine agonists.\n• Dopamine agonists are reserved as alternatives or second-line agents."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following dopamine receptor agonists has antioxidant properties?",
+    "options": [
+      "Bromocriptine",
+      "Pergolide",
+      "Pramipexole",
+      "Ropinirole"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Pramipexole is a non-ergot dopamine agonist that possesses intrinsic antioxidant and neuroprotective properties.\n• It acts as a scavenger of hydrogen peroxide and enhances neurotrophic activity."
+  },
+  {
+    "id": 13,
+    "question": "Which of the following drugs would you prescribe as a transdermal patch to patients with Parkinson's disease?",
+    "options": [
+      "Selegiline",
+      "Rotigotine",
+      "Entacapone",
+      "Apomorphine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Rotigotine is a non-ergot dopamine agonist available as a continuous delivery transdermal patch for Parkinson's disease.\n• Transdermal administration ensures steady drug delivery and bypasses gastrointestinal issues."
+  },
+  {
+    "id": 14,
+    "question": "A 30-year-old female is on treatment with ropinirole for restless leg syndrome. Which of the following adverse effects are not expected to be seen in this patient?",
+    "options": [
+      "Drowsiness",
+      "Postural hypotension",
+      "Cardiac fibrosis",
+      "Hallucination"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Cardiac fibrosis is a characteristic adverse effect associated with ergot-derived dopamine agonists like pergolide.\n• Ropinirole is a non-ergot agonist and does not cause cardiac fibrosis.\n• Common side effects of ropinirole include nausea, drowsiness, postural hypotension, and hallucinations."
+  },
+  {
+    "id": 15,
+    "question": "Which anti-Parkinsonism drug is an NMDA-glutamate receptor antagonist?",
+    "options": [
+      "Amantadine",
+      "Rotigotine",
+      "Benzhexol",
+      "Trihexyphenidyl"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Amantadine acts as an NMDA receptor antagonist, which contributes to its antidyskinetic effects.\n• It also promotes presynaptic synthesis and release of dopamine."
+  },
+  {
+    "id": 16,
+    "question": "A 55-year-old patient presents to the dermatology OPD with findings as shown in the image below. Which of the following drugs can result in this adverse effect?",
+    "options": [
+      "Pergolide",
+      "Memantine",
+      "Amantadine",
+      "Trihexyphenidyl"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical description and image findings are typical of livedo reticularis, a known adverse effect of amantadine.\n• It appears as a lace-like purplish skin discoloration due to local catecholamine release and post-capillary vasoconstriction.",
+    "image": "/images/pharmacology/ch23_fig1.png"
+  },
+  {
+    "id": 17,
+    "question": "Which is the 5HT2A inverse agonist approved for use in psychosis associated with Parkinsonism?",
+    "options": [
+      "Lorcaserin",
+      "Pimavanserin",
+      "Pitolisant",
+      "Mianserin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Pimavanserin is a selective 5-HT2A inverse agonist approved specifically for the treatment of hallucinations and delusions associated with Parkinson's disease psychosis.\n• Unlike typical antipsychotics, it does not worsen motor symptoms of Parkinsonism."
+  },
+  {
+    "id": 18,
+    "question": "A 30-year-old male patient presented to the casualty department with bradykinesia, rigidity, and tremors. His attender reported that he had been diagnosed with schizophrenia and had recently started treatment. What is the drug of choice to treat the patient's presenting symptoms?",
+    "options": [
+      "Levodopa",
+      "Benzhexol",
+      "Amantadine",
+      "Selegiline"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The patient is experiencing drug-induced parkinsonism caused by dopamine-blocking antipsychotic drugs.\n• Centrally acting antimuscarinic agents like benzhexol (trihexyphenidyl) are the drugs of choice to restore cholinergic-dopaminergic balance."
+  }
+]

@@ -1,0 +1,279 @@
+[
+  {
+    "id": 1,
+    "question": "In neonatal resuscitation, which of the following is the most effective indicator of successful ventilatory effort?",
+    "options": [
+      "Colour change",
+      "Rise in heart rate",
+      "Air entry",
+      "Chest rise"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• An increase in heart rate is the primary and most reliable clinical indicator of successful ventilation and response during neonatal resuscitation.\n• Initial steps include warming, positioning, clearing secretions, and tactile stimulation.\n• If the heart rate remains below 100 bpm despite effective ventilation, corrective steps (MR. SOPA) or intubation should be considered."
+  },
+  {
+    "id": 2,
+    "question": "Which can be used as an alternative to mother's milk in a low birth weight (LBW) baby?",
+    "options": [
+      "Cow's milk",
+      "Preterm formula",
+      "Term formula",
+      "Human donor milk"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Human donor milk is the best alternative to mother's milk for low birth weight (LBW) babies, reducing the risk of necrotizing enterocolitis (NEC) compared to preterm formula.\n• Term formula is suitable for infants weighing over 1500 grams, while preterm formula is for very low birth weight infants.\n• Cow's milk is not preferred due to inadequate nutrients and high renal solute load."
+  },
+  {
+    "id": 3,
+    "question": "A 4-year-old male child with a body weight of 15kg and height of 100cm is admitted with renal failure. His blood urea was 100 mg/dL and serum creatinine was 1 mg/dL. What is the closest calculated eGFR in the patient?",
+    "options": [
+      "33 ml/min/1.73 m2 BSA",
+      "40 ml/min/1.73 m2 BSA",
+      "55 ml/min/1.73 m2 BSA",
+      "80 ml/min/1.73 m2 BSA"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The modified Schwartz formula is used to estimate eGFR in children: eGFR = (k × height in cm) / serum creatinine (mg/dL).\n• The empirical constant k is 0.413 for children aged 1-17 years.\n• Calculating with height = 100 cm and serum creatinine = 1 mg/dL: 0.413 × 100 / 1 = 41.3 ml/min/1.73 m2 BSA, which is closest to 40 ml/min/1.73 m2 BSA."
+  },
+  {
+    "id": 4,
+    "question": "Adrenocorticotropic hormone is the drug of choice in which of the following conditions?",
+    "options": [
+      "Juvenile myoclonic epilepsy",
+      "Rolandic epilepsy",
+      "West syndrome",
+      "Lennox Gastaut syndrome"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Adrenocorticotropic hormone (ACTH) is the drug of choice for the treatment of West syndrome (infantile spasms).\n• West syndrome is characterized by the triad of infantile spasms in clusters, developmental regression, and hypsarrhythmia on EEG.\n• Hormonal therapy like ACTH injections or oral steroids is the preferred treatment."
+  },
+  {
+    "id": 5,
+    "question": "Regarding urinary tract infection (UTI) in children, which of the following is true?",
+    "options": [
+      "1,3,4",
+      "2,4",
+      "2,3,4",
+      "1,4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Bowel and bladder dysfunction increases the risk of recurrence for urinary tract infections in children.\n• Micturating cystourethrogram (MCU) is indicated in children with a recurrence of UTI to evaluate for structural abnormalities such as vesicoureteral reflux."
+  },
+  {
+    "id": 6,
+    "question": "At what age is definite handedness typically established in a child?",
+    "options": [
+      "1 year",
+      "2 years",
+      "3 years",
+      "4 years"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Handedness usually becomes apparent and is consistently seen by the age of 3 years.\n• Forcing a child to switch hand preference before this or causing frustration can lead to developmental stress."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following cyanotic congenital heart diseases are associated with increased pulmonary blood flow?",
+    "options": [
+      "1,4",
+      "1,2",
+      "3,4",
+      "2,4"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Cyanotic congenital heart defects with increased pulmonary blood flow include Transposition of the Great Arteries (TGA) and Total Anomalous Pulmonary Venous Connection (TAPVC).\n• Tetralogy of Fallot and pulmonary atresia characteristically present with decreased pulmonary blood flow."
+  },
+  {
+    "id": 8,
+    "question": "An 11-year-old boy presents with intentional tremors, poor scholastic performance, and hepatomegaly, with similar complaints noted in his sister. Which specific physical finding or diagnosis is most characteristic of this condition?",
+    "options": [
+      "Wilson's disease",
+      "Huntington's chorea",
+      "Glutaric aciduria",
+      "Hepatitis A"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical picture of young-onset extrapyramidal symptoms, cognitive decline, sibling involvement, and Kayser-Fleischer rings (icterus/copper deposition in the eye) points directly to Wilson's disease.\n• Wilson's disease is an autosomal recessive disorder caused by ATP7B mutations leading to impaired copper excretion.",
+    "image": "/images/pyqs/ch265_fig1.png"
+  },
+  {
+    "id": 9,
+    "question": "Which alternative anthropometric parameter can be used to estimate height when standard measurement is not feasible?",
+    "options": [
+      "Head circumference",
+      "Arm span",
+      "Crown-rump length",
+      "Knee height"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Arm span changes proportionally with age and strongly correlates with standing height, making it a reliable alternative measurement.\n• Stadiometers are standard for standing height in children over 2 years, while arm span assesses overall skeletal proportionality."
+  },
+  {
+    "id": 10,
+    "question": "Which initial management steps are indicated for a child presenting with an acute, severe exacerbation of asthma?",
+    "options": [
+      "3,4",
+      "1,4",
+      "1,3,4",
+      "2,3,4"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Management of severe acute asthma exacerbations includes supplemental oxygen, repeated short-acting beta-2 agonist nebulization, and systemic corticosteroids.\n• Life-threatening signs include cyanosis, silent chest, altered sensorium, and oxygen saturation <90%."
+  },
+  {
+    "id": 11,
+    "question": "A young man presents with high-grade fever, altered consciousness, and neck rigidity. A lumbar puncture reveals neutrophilic pleocytosis, elevated protein, and a significantly low CSF-to-blood glucose ratio. What is the appropriate empirical antimicrobial regimen?",
+    "options": [
+      "Piperacillin + tazobactam",
+      "Amphotericin + flucytosine",
+      "Vancomycin + ceftriaxone",
+      "Antitubercular therapy"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical presentation and CSF findings are classic for acute bacterial meningitis.\n• Empirical coverage for suspected bacterial meningitis requires a 3rd-generation cephalosporin (such as ceftriaxone) combined with vancomycin to cover resistant Streptococcus pneumoniae and MRSA."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following increase the risk of recurrence of febrile seizures?",
+    "options": [
+      "Age <1 year, temperature of 38-39°C, and fever duration of <24 hours",
+      "Age <1 year, and fever duration of >24 hours",
+      "Age >2 years, temperature >39°C, and fever duration of <24 hours",
+      "Age >2 years, and fever duration of >24 hours"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Major risk factors for recurrence of febrile seizures include age under 1 year, temperature of 38–39°C (100.4-102.2°F), and a fever duration of <24 hours.\n• Minor risk factors include a family history of epilepsy, male gender, daycare, complex febrile seizure, family history of febrile seizures, and lower serum sodium at presentation.\n• Antipyretics do not decrease the risk of recurrence."
+  },
+  {
+    "id": 13,
+    "question": "Choose the most appropriate answer regarding phenylketonuria (PKU).",
+    "options": [
+      "Both assertion and reason are independently false statements.",
+      "The assertion is independently a true statement, but the reason is independently a false statement.",
+      "Both assertion and reason are independently true statements, but the reason is not the correct explanation for the assertion.",
+      "Both assertion and reason are independently true statements, and the reason is the correct explanation for the assertion."
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The musty or mousy odor of urine in phenylketonuria (PKU) is due to the accumulation of phenylalanine metabolites like phenylpyruvate, phenylacetate, and phenyllactate.\n• PKU causes low levels of tyrosine, leading to deficiencies in catecholamines, but this is not the reason for the musty odor."
+  },
+  {
+    "id": 14,
+    "question": "A child is brought to the casualty with a history of choking. On examination, there is decreased air entry in the left lung. What would be the correct management?",
+    "options": [
+      "1, 2, and 4",
+      "1 and 2",
+      "3 and 4",
+      "1 and 4"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A history of choking and reduced breath sounds over the left lung in a child are suggestive of a foreign body in the left bronchus.\n• Management includes obtaining a chest X-ray followed by bronchoscopic removal of the foreign body."
+  },
+  {
+    "id": 15,
+    "question": "A 9-month-old boy presents with progressive pallor and abdominal distension. The Mentzer index was found to be less than 13. What are the investigations to be done in this patient?",
+    "options": [
+      "1 and 2",
+      "1, 3, and 4",
+      "1 and 4",
+      "1, 2, 3, and 4"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Pallor, abdominal distension (hepatosplenomegaly), and a Mentzer index <13 suggest thalassemia.\n• Diagnosis is confirmed using a peripheral smear (showing hypochromic microcytic anemia) and HPLC (showing decreased HbA and increased HbA2/HbF)."
+  },
+  {
+    "id": 16,
+    "question": "A child presents with complaints of fever, rash, body ache, and throat ache. He has a history of thorn prick injury a week back. What antibiotics would you give empirically to this child?",
+    "options": [
+      "Ceftriaxone",
+      "Amoxicillin+ clavulanate",
+      "Vancomycin",
+      "Meropenem"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A child presenting with fever, rash, sore throat, and a history of wound/thorn prick injury may have scarlet fever or localized infection caused by Group A Streptococcus (GAS).\n• First-line empirical treatment is amoxicillin with clavulanate to cover beta-lactamase producers."
+  },
+  {
+    "id": 17,
+    "question": "A child with thalassemia is undergoing multiple blood transfusions. What is the best method to detect iron overload?",
+    "options": [
+      "Liver iron concentration",
+      "MRI T2 myocardium",
+      "Serum ferritin",
+      "NTBI"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The best non-invasive method to assess iron overload is quantitative liver iron concentration using T2* MRI.\n• Serum ferritin is useful as a screening tool but may not accurately reflect total quantitative iron stores.\n• Cardiac iron measurement using T2* MRI is initiated at age 10."
+  },
+  {
+    "id": 18,
+    "question": "How would you manage a child with status epilepticus?",
+    "options": [
+      "1, 2, 3, 4",
+      "2, 1, 4, 3",
+      "1, 3, 4, 2",
+      "1, 2, 4, 3"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The correct sequence of management for status epilepticus is: Airway and breathing -> IV Lorazepam -> IV Fosphenytoin -> Midazolam, Propofol, or Thiopentone.\n• Status epilepticus is defined as continuous convulsive activity or recurrent seizures without regaining consciousness."
+  },
+  {
+    "id": 19,
+    "question": "A child presents with cold feet and a history of wearing socks even in the summers. On examination, lower limb pulses are diminished as compared to the radial pulse. Prominent radio femoral delay is present. What is the underlying condition?",
+    "options": [
+      "There is hypertrophy of ductus arteriosus.",
+      "Coarctation distal to the origin of the left subclavian artery",
+      "Supply is from posterior to anterior thoracic artery.",
+      "Collaterals develop to supply upper limb."
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Clinical features of cold feet, diminished lower limb pulses, and radiofemoral delay indicate coarctation of the aorta.\n• It is typically caused by coarctation distal to the origin of the left subclavian artery at the origin of the ductus arteriosus."
+  },
+  {
+    "id": 20,
+    "question": "An unconsious child is brought to the casualty. What is the correct sequence of the management?",
+    "options": [
+      "3-1-2-4-5",
+      "1-2-3-4-5",
+      "3-1-2-5-4",
+      "1-2-4-3-5"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Basic life support sequence: ensure scene safety, check responsiveness and activate emergency response, check breathing and pulse within 10 seconds, start bag-mask ventilation, and commence CPR if needed."
+  },
+  {
+    "id": 21,
+    "question": "Which of the following statements are true regarding cytomegalovirus (CMV) infection?",
+    "options": [
+      "3, 4",
+      "1, 2",
+      "2, 4",
+      "1, 3"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Congenital CMV transmission risk is high in the third trimester, but most severe anomalies occur if infected in the first trimester.\n• Only about 10% of infected babies are symptomatic at birth; symptomatic neonates have higher chances of late sequelae.\n• Primary maternal infection has about a 30% transmission rate to the fetus.\n• Diagnostic choice is PCR or viral culture within the first 3 weeks of life."
+  },
+  {
+    "id": 22,
+    "question": "The hormone that does not play a role in the growth of the fetus is:",
+    "options": [
+      "Insulin",
+      "Growth hormone",
+      "Thyroxine",
+      "Glucocorticoids"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Growth hormone, despite being present at higher levels in the fetus, does not play a significant role in fetal growth.\n• Thyroxine, insulin, and IGF-1/IGF-2 are important regulators of fetal growth and tissue differentiation.\n• Glucocorticoids play a role in late gestation organ maturation."
+  },
+  {
+    "id": 23,
+    "question": "Which of the following statements is true regarding the tape shown in the image?",
+    "options": [
+      "1, 3",
+      "2, 4",
+      "2, 3",
+      "1, 4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The tape shown is Shakir's tape, used for measuring mid-upper arm circumference (MUAC) to screen for severe acute malnutrition (SAM) in children aged 6–59 months.\n• Red color indicates <11.5 cm (severe acute malnutrition), yellow indicates 11.5–12.5 cm (moderate acute malnutrition), and green indicates >12.5 cm."
+  }
+]

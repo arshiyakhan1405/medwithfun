@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is false about HMP shunt pathway?",
+    "options": [
+      "No ATP formation",
+      "Formation of NADPH occurs",
+      "Synthesis of ribose-5-phosphate occurs",
+      "Non-oxidative phase is irreversible"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The HMP shunt pathway consists of two phases: oxidative (irreversible) and non-oxidative (reversible).\n• No ATP is formed in this pathway.\n• It serves as a major source of NADPH for reductive biosynthesis and maintains reduced glutathione.\n• It is responsible for the synthesis of ribose-5-phosphate for nucleotide synthesis."
+  },
+  {
+    "id": 2,
+    "question": "In which of the following sites does HMP shunt occur?",
+    "options": [
+      "Golgi apparatus",
+      "Mitochondria",
+      "Endoplasmic reticulum",
+      "Cytosol"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The HMP shunt (pentose phosphate pathway) takes place in the cytosol because all the required enzymes for the pathway are located in the cytoplasm."
+  },
+  {
+    "id": 3,
+    "question": "HMP shunt can occur at all of the following sites except:",
+    "options": [
+      "Liver",
+      "Adipose tissue",
+      "Adrenal cortex",
+      "Muscles"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The HMP shunt pathway cannot occur in muscle tissue because muscle is deficient in glucose-6-phosphate dehydrogenase, which is the rate-limiting enzyme of the pathway.\n• It normally takes place in tissues active in lipid synthesis or requiring high antioxidant defense such as the liver, adipose tissue, adrenal cortex, thyroid, erythrocytes, testis, and lactating mammary glands."
+  },
+  {
+    "id": 4,
+    "question": "NADPH is used in ______.",
+    "options": [
+      "Fatty acid synthesis",
+      "Ketone synthesis",
+      "Gluconeogenesis",
+      "Glycolysis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• NADPH is an essential reducing equivalent used in reductive biosynthesis pathways such as fatty acid synthesis and steroid synthesis.\n• It is also vital for maintaining reduced glutathione for antioxidant activity."
+  },
+  {
+    "id": 5,
+    "question": "A young man with chronic bacterial prostatitis was treated with cotrimoxazole. During treatment, he developed malaise, jaundice, abdominal pain, and dark urine. His blood picture is given below. What is the most likely diagnosis?",
+    "options": [
+      "Hemolytic uremic syndrome",
+      "Autoimmune hemolytic anemia",
+      "Paroxysmal nocturnal hemoglobinuria",
+      "Glucose 6 phosphate dehydrogenase deficiency"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical presentation of acute hemolytic anemia triggered by oxidant drugs (like cotrimoxazole containing sulfamethoxazole) in a patient suggests G6PD deficiency.\n• G6PD deficiency impairs the production of NADPH in erythrocytes, leading to increased oxidative stress, hemoglobin denaturation, and formation of Heinz bodies.\n• Peripheral blood smear characteristically shows bite cells (degmacytes) due to splenic macrophage removal of Heinz bodies."
+  },
+  {
+    "id": 6,
+    "question": "All of the following are the products obtained in the uronic acid pathway in humans, except:",
+    "options": [
+      "Vitamin C",
+      "Glucuronic acid",
+      "Pentose sugars",
+      "Proteoglycans"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Vitamin C (ascorbic acid) cannot be synthesized by humans because they lack the final enzyme in the uronic acid pathway, L-gulonolactone oxidase.\n• Glucuronic acid, pentose sugars, and proteoglycans are all products or derivatives of the uronic acid pathway in humans."
+  },
+  {
+    "id": 7,
+    "question": "A 28-year-old woman was found to have excessive urinary glucose levels. However, her blood glucose levels were normal. Further investigations revealed high levels of only L-xylulose in the urine. A genetic defect in which of the following pathways is most likely?",
+    "options": [
+      "Krebs cycle",
+      "Uronic acid pathway",
+      "Ketone synthesis",
+      "HMP Shunt"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• High levels of L-xylulose in the urine with normal blood glucose levels indicate essential pentosuria, which is a benign condition caused by a defect in the uronic acid pathway (specifically xylulose reductase deficiency).\n• Essential pentosuria is a harmless autosomal recessive condition that is part of Garrod's tetrad of inborn errors of metabolism."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following is the first enzyme to act on fructose metabolism?",
+    "options": [
+      "Aldolase B",
+      "Fructokinase",
+      "Glucokinase",
+      "Hexokinase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Fructokinase is the first enzyme to act on fructose metabolism, catalyzing its phosphorylation to fructose-1-phosphate in the liver, kidneys, and intestine.\n• Unlike glucokinase, fructokinase is not affected by fasting or insulin levels.\n• Deficiency of fructokinase leads to essential fructosuria."
+  },
+  {
+    "id": 9,
+    "question": "A 10-month-old male baby is brought with vomiting, lethargy, and severe jaundice when weaning was started with fruit juice. Which of the following enzymes is most likely defective?",
+    "options": [
+      "Aldolase A",
+      "Aldolase B",
+      "Fructokinase",
+      "Hexokinase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario describes hereditary fructose intolerance (HFI), caused by a deficiency of aldolase B.\n• Ingestion of fructose or sucrose leads to accumulation of fructose-1-phosphate, causing ATP depletion, hypoglycemia, hepatomegaly, jaundice, vomiting, and convulsions.\n• Treatment involves the lifelong elimination of dietary fructose and sucrose."
+  },
+  {
+    "id": 10,
+    "question": "A patient was incidentally found to have essential fructosuria. Which of the following enzymes is deficient in this condition?",
+    "options": [
+      "Aldolase A",
+      "Aldolase B",
+      "Fructokinase",
+      "Hexokinase"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Essential fructosuria is a benign, asymptomatic condition caused by a deficiency of hepatic fructosuria-initiating fructokinase.\n• Fructose remains unphosphorylated and is either excreted unchanged in the urine or metabolized by alternative pathways such as hexokinase in adipose tissue and muscle.\n• No treatment is required for this condition."
+  },
+  {
+    "id": 11,
+    "question": "A newborn baby refuses breast milk since the 2nd day of birth but accepts glucose water. He develops vomiting and severe jaundice by the 5th day. Benedict's test was positive for urine and blood glucose was low. The most likely cause is due to the deficiency of",
+    "options": [
+      "Aldose reductase",
+      "Galactokinase",
+      "Galactose-1-phosphate uridyl transferase",
+      "UDP galactose-4-epimerase"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical features of vomiting, jaundice, and hepatomegaly upon ingestion of breast milk in a newborn indicate classical galactosemia.\n• Classical galactosemia is caused by a deficiency of galactose-1-phosphate uridyl transferase (GALT).\n• Accumulation of galactose-1-phosphate leads to liver damage, renal dysfunction, cataracts, and neurological impairment.\n• Treatment requires immediate removal of dietary galactose."
+  }
+]

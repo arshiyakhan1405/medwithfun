@@ -1,0 +1,219 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following receptors is a ligand-gated ion channel?",
+    "options": [
+      "5-HT 1 receptor",
+      "5-HT 2 receptor",
+      "5-HT 3 receptor",
+      "5-HT 4-7 receptors"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The 5-HT3 receptor is unique among 5-HT receptors as it is a ligand-gated ion channel.\n• It causes rapid depolarization by opening cation channels.\n• All other 5-HT receptors belong to the G-protein-coupled receptor (GPCR) family."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following statements is false regarding triptans?",
+    "options": [
+      "They are 5HT 1B/1D agonists",
+      "No action on adrenergic or cholinergic or dopaminergic receptors",
+      "Sumatriptan is safe in pregnancy",
+      "They are used for prophylaxis of migraine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Triptans are used for the acute termination of migraine attacks, not for prophylaxis.\n• They act as 5-HT 1B/1D agonists.\n• They lack significant activity at other autonomic receptors."
+  },
+  {
+    "id": 3,
+    "question": "A 25-year-old patient presented to the ER with an acute attack of migraine. You decide to administer a long-acting triptan. Which among the following do you choose?",
+    "options": [
+      "Sumatriptan",
+      "Rizatriptan",
+      "Frovatriptan",
+      "Zolmitriptan"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Frovatriptan and naratriptan are classified as long-acting triptans.\n• Long-acting triptans are associated with a lower rate of headache recurrence compared to short-acting agents, though their onset of action can be slower."
+  },
+  {
+    "id": 4,
+    "question": "A patient of migraine has come to the OPD for follow up. She tells you that she gets very nauseous during the attacks and is not being able to take the oral drug. You decide to prescribe an intranasal formulation instead. Which of the following antimigraine agents will you not choose?",
+    "options": [
+      "Dihydroergotamine",
+      "Sumatriptan",
+      "Zolmitriptan",
+      "Naratriptan"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Naratriptan is only available for oral administration and does not have an intranasal formulation.\n• Sumatriptan and zolmitriptan are available as intranasal sprays."
+  },
+  {
+    "id": 5,
+    "question": "After the administration of a drug for an acute attack of migraine, a patient developed nausea and vomiting. She also developed tingling and numbness at the tips of her fingers that eventually turned blue. Which of the following is the most likely drug implicated?",
+    "options": [
+      "Dihydroergotamine",
+      "Sumatriptan",
+      "Butorphanol",
+      "Aspirin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Dihydroergotamine and ergotamine are known to cause severe peripheral vasoconstriction leading to paresthesia and blue/cold digits (ergotism).\n• Untreated ergotism can progress to gangrene."
+  },
+  {
+    "id": 6,
+    "question": "A patient has just been diagnosed with migraine. Which of the following drugs can you prescribe for prophylaxis?",
+    "options": [
+      "Sumatriptan",
+      "Ergotamine",
+      "Domperidone",
+      "Topiramate"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Topiramate is an FDA-approved anticonvulsant used for the preventive (prophylactic) treatment of migraine.\n• Sumatriptan and ergotamine are abortive agents used for acute attacks.\n• Domperidone is an antiemetic adjuvant."
+  },
+  {
+    "id": 7,
+    "question": "What is the mechanism of action of colchicine?",
+    "options": [
+      "Inhibits synthesis of uric acid",
+      "Promotes excretion of uric acid",
+      "Inhibits xanthine oxidase enzyme",
+      "Binds to tubulin and inhibits granulocyte migration"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Colchicine binds intracellularly to tubulin, preventing its polymerization into microtubules.\n• This inhibits leukocyte migration, phagocytosis, and the inflammatory response in acute gout."
+  },
+  {
+    "id": 8,
+    "question": "Which one of the following drugs inhibits neutrophil recruitment?",
+    "options": [
+      "Montelukast",
+      "Sodium cromolyn",
+      "Colchicine",
+      "Febuxostat"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Colchicine prevents neutrophil recruitment to inflamed tissues by inhibiting microtubule assembly.\n• It is used primarily in gout and familial Mediterranean fever."
+  },
+  {
+    "id": 9,
+    "question": "A patient with chronic tophaceous gout was prescribed sulfinpyrazone. What is the mechanism of action of this drug?",
+    "options": [
+      "Inhibits formation of uric acid",
+      "Promotes excretion of uric acid",
+      "Inhibits xanthine oxidase enzyme",
+      "Inhibits cyclooxygenase enzyme"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Sulfinpyrazone is a uricosuric agent that promotes the renal excretion of uric acid.\n• It acts by inhibiting the organic anion transporter involved in urate reabsorption in the renal tubules."
+  },
+  {
+    "id": 10,
+    "question": "A middle-aged obese man has presented to the OPD with acute pain around his left first metatarsophalangeal joint. He has a history of similar episodes in the past. X-ray is given below. Which drug is commonly used as initial treatment for this condition?",
+    "options": [
+      "Aspirin",
+      "Indomethacin",
+      "Allopurinol",
+      "Colchicine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario and X-ray showing Martel's sign indicate acute gout.\n• NSAIDs like indomethacin are standard initial treatment for acute gouty arthritis, suppressing inflammation and urate crystal phagocytosis.",
+    "image": "/images/pharmacology/ch55_fig1.png"
+  },
+  {
+    "id": 11,
+    "question": "A patient undergoing chemotherapy was diagnosed with tumour lysis syndrome. She was administered rasburicase. Which group does this drug belong to?",
+    "options": [
+      "Recombinant xanthine oxidase",
+      "Recombinant urate oxidase",
+      "Inhibitor of xanthine oxidase",
+      "Inhibitor of uric acid acid oxidase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Rasburicase is a recombinant urate oxidase enzyme.\n• It rapidly converts insoluble uric acid into soluble and inactive allantoin, preventing acute hyperuricemia in tumor lysis syndrome."
+  },
+  {
+    "id": 12,
+    "question": "You have prescribed the first-line urate-lowering drug to a patient with chronic gout. Which of the following is true about this drug?",
+    "options": [
+      "Pyrimidine antimetabolite",
+      "Inhibitor of neutrophil recruitment",
+      "Uricosuric drug",
+      "Xanthine oxidase inhibitor"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Allopurinol is the first-line urate-lowering drug for chronic gout and functions as a xanthine oxidase inhibitor.\n• It blocks the conversion of hypoxanthine and xanthine to uric acid."
+  },
+  {
+    "id": 13,
+    "question": "A patient was on treatment with indomethacin for gout. You decide to add a non-purine xanthine oxidase inhibitor to his treatment plan. Which of the following will you prescribe?",
+    "options": [
+      "Allopurinol",
+      "Febuxostat",
+      "Either a or b",
+      "Sulfinpyrazone"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Febuxostat is a non-purine selective inhibitor of xanthine oxidase.\n• Allopurinol is structurally a purine analog/antimetabolite."
+  },
+  {
+    "id": 14,
+    "question": "A patient, who is a known case of gout on treatment with allopurinol, comes to the OPD for follow up. His serum uric acid level is 11 mg/dl. You add lesinurad to his treatment regime for adequate disease control. Which group does this drug belong to?",
+    "options": [
+      "Uric acid synthesis inhibitor",
+      "Uricosuric agent",
+      "Xanthine oxidase inhibitor",
+      "Recombinant xanthine oxidase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Lesinurad is a selective uric acid reabsorption inhibitor (URAT1 inhibitor), classifying it as a uricosuric agent."
+  },
+  {
+    "id": 15,
+    "question": "What is pegloticase used for?",
+    "options": [
+      "Chronic gout",
+      "Rheumatoid arthritis",
+      "Psoriatic arthritis",
+      "Paralytic ileus"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Pegloticase is a pegylated recombinant uricase enzyme used in severe, treatment-refractory chronic gout to lower serum urate levels."
+  },
+  {
+    "id": 16,
+    "question": "An elderly woman on treatment for migraine presents with chest pain. She has a previous history of angina/MI. Which of the following mechanism of the prescribed drug for migraine might have caused this presentation?",
+    "options": [
+      "5-HT antagonist",
+      "5-HT agonist",
+      "Calcium Channel Blocker action",
+      "Nitric oxide mediated vasodilation"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Triptans are 5-HT 1B/1D agonists that induce vasoconstriction.\n• In patients with coronary artery disease, triptans can precipitate coronary vasospasm and worsen or trigger angina."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following is correct about the drugs used in gout?",
+    "options": [
+      "1, 2 & 3",
+      "2, 3 & 4",
+      "1, 2 & 5",
+      "3 & 4"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• NSAIDs and colchicine are standard initial anti-inflammatory treatments for acute gout.\n• Allopurinol and febuxostat serve as xanthine oxidase inhibitors for lowering chronic urate levels."
+  },
+  {
+    "id": 18,
+    "question": "A patient was prescribed erenumab-aooe for the prophylaxis of migraine. What is the mechanism of action of this drug?",
+    "options": [
+      "Parathyroid hormone related protein (PTHrP) receptor agonist",
+      "Parathyroid hormone related protein (PTHrP) receptor antagonist",
+      "Calcitonin gene related protein (CGRP) receptor agonist",
+      "Calcitonin gene related protein (CGRP) receptor antagonist"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Erenumab is a monoclonal antibody that acts as a calcitonin gene-related protein (CGRP) receptor antagonist.\n• It is used for the preventive treatment of migraines by blocking CGRP-mediated vasodilation and nociceptive signaling."
+  }
+]

@@ -1,0 +1,531 @@
+[
+  {
+    "id": 1,
+    "question": "An 18-year-old girl with the diagnosis of acute promyelocytic leukemia was treated medically. She developed fever and tachypnea and a chest X-ray showed pulmonary infiltrates. What drug should she be given next?",
+    "options": [
+      "Cytarabine",
+      "Dexamethasone",
+      "Doxorubicin",
+      "Methotrexate"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario describes APL differentiation syndrome, an adverse effect of all-trans-retinoic acid (ATRA).\n• Treatment involves glucocorticoids like dexamethasone alongside supportive measures and temporary cessation of ATRA in severe cases."
+  },
+  {
+    "id": 2,
+    "question": "The definition of fever of unknown origin (FUO) includes all of the following, except:",
+    "options": [
+      "Undiagnosed after one week of investigation",
+      "Immunocompromised status should be ruled out",
+      "Temperature more than 38.3 C",
+      "Fever persisting for more than 3 weeks"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The criterion \"diagnosis uncertain, after 1 week of evaluation\" was removed from the definition of FUO.\n• Current FUO definition requires fever >38.3 C on at least two occasions, duration >=3 weeks, no known immunocompromised state, and uncertain diagnosis after thorough evaluation."
+  },
+  {
+    "id": 3,
+    "question": "A 43-year-old patient presented with spikes of fever and difficulty in breathing. Transesophageal echo revealed vegetations in the heart. The culture was positive for Burkholderia cepacia. Which of the following is the first line of management?",
+    "options": [
+      "Aminoglycosides and colistin",
+      "Cotrimoxazole with 3rd generation cephalosporin",
+      "Cefepime and tigecycline",
+      "Carbepenams and 3rd generation cephalosporins"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Burkholderia cepacia complex (BCC) infections are managed first-line with trimethoprim-sulfamethoxazole (cotrimoxazole), meropenem, minocycline, or a 3rd generation cephalosporin like ceftazidime.\n• BCC is intrinsically resistant to aminoglycosides and polymyxins."
+  },
+  {
+    "id": 4,
+    "question": "The radio-iodine uptake scan of a patient evaluated for swelling of the thyroid is shown below. Which of the following is the most likely diagnosis?",
+    "options": [
+      "Hypersecreting adenoma",
+      "Papillary Carcinoma thyroid",
+      "Graves disease",
+      "Lateral aberrant thyroid"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The scan shows localized overactivity (hot nodule) in one thyroid lobe with suppression of the rest of the gland, characteristic of a hypersecreting adenoma.\n• Graves disease demonstrates diffusely increased uptake.",
+    "image": "/images/pyqs/ch211_fig1.png"
+  },
+  {
+    "id": 5,
+    "question": "Which of the following diseases primarily involves the marked structure?",
+    "options": [
+      "Paralysis agitans",
+      "Depression",
+      "Alzheimers",
+      "Huntington chorea"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The marked structure in the transverse midbrain section is the substantia nigra, whose degeneration causes Parkinson's disease (paralysis agitans).\n• Substantia nigra contains neuromelanin and is crucial for dopamine synthesis."
+  },
+  {
+    "id": 6,
+    "question": "All are components of CURB65 except",
+    "options": [
+      "Confused state",
+      "Respiratory rate >30 /min",
+      "Blood urea nitrogen value greater than 7 mmol/L",
+      "Systolic blood pressure less than 100 mm Hg"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• CURB-65 includes: Confusion, Urea >7 mmol/L, Respiratory rate >=30/min, Blood pressure (systolic <=90 mmHg or diastolic <=60 mmHg), and Age >=65 years.\n• A systolic blood pressure less than 100 mm Hg is incorrect as the threshold is <=90 mmHg."
+  },
+  {
+    "id": 7,
+    "question": "A 22-year-old female patient came with complaints of vomiting and a decrease in movement of the right leg. In the past, she has had episodes of violent and aggressive behavior and abdominal pain. Which of the following is the most probable diagnosis?",
+    "options": [
+      "AIDP with migraine",
+      "Right side paralysis",
+      "Acute intermittent porphyria",
+      "Conversion disorder"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The constellation of neurovisceral symptoms (abdominal pain, vomiting), psychiatric manifestations (aggressive behavior), and neurological deficits (weakness/reduced movement) points to acute intermittent porphyria (AIP).\n• AIP is an autosomal dominant inherited hepatic porphyria caused by porphobilinogen deaminase deficiency."
+  },
+  {
+    "id": 8,
+    "question": "A 36 year old male came with complaints of ascending weakness in both lower limbs and upper body. There was no history of trauma. Which of the following investigations is done in the evaluation of this patient?",
+    "options": [
+      "Serum potassium",
+      "Serum magnesium",
+      "Serum sodium",
+      "Serum calcium"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Disturbances in serum potassium levels, such as hypokalemia or hyperkalemia, can present with ascending muscle weakness and paralysis.\n• Serum potassium is a primary investigation for patients presenting with acute ascending neuromuscular weakness without trauma."
+  },
+  {
+    "id": 9,
+    "question": "On thyroid function test analysis, TSH value was much higher than normal with a low free T4. What is the diagnosis?",
+    "options": [
+      "Subclinical hypothyroidism",
+      "Hyperthyroidism",
+      "Secondary hypothyroidism",
+      "Primary hypothyroidism"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• An elevated TSH level accompanied by a low free T4 is diagnostic of primary hypothyroidism.\n• Subclinical hypothyroidism shows normal free T4 with elevated TSH, whereas hyperthyroidism presents with low TSH."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following is responsible for the elevated levels of TG and VLDL in diabetes mellitus?",
+    "options": [
+      "Increased activity of lipoprotein lipase and decreased activity of hormone sensitive lipase",
+      "Increased activity of hormone sensitive lipase and decreased lipoprotein lipase activity",
+      "Increase in peripheral function of LDL receptors",
+      "Increased in activity of hepatic lipase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• In diabetes mellitus, insulin deficiency leads to increased hormone-sensitive lipase (HSL) activity, promoting lipolysis and fatty acid release.\n• Decreased lipoprotein lipase (LpL) activity fails to clear triglycerides and VLDL from the bloodstream efficiently."
+  },
+  {
+    "id": 11,
+    "question": "What is the window period for thrombolysis in case of stroke?",
+    "options": [
+      "1 ½ hours",
+      "2 ½ hours",
+      "3 ½ hours",
+      "4 ½ hours"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The standard therapeutic window period for intravenous thrombolysis in acute ischemic stroke is up to 4.5 hours from symptom onset."
+  },
+  {
+    "id": 12,
+    "question": "A 53-year-old man was admitted with a history of a cerebrovascular accident. On the second day, he becomes drowsy with minimal response. CT finding is shown in the image below. What will be your next line of management?",
+    "options": [
+      "Aspirin and clopidogrel",
+      "Mannitol",
+      "Decompressive surgery",
+      "Mechanical thrombectomy"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Clinical deterioration due to severe cerebral edema with mass effect and midline shift after a stroke requires decompressive surgery.\n• Medical therapy alone is often insufficient for large MCA territory infarcts with significant malignant edema."
+  },
+  {
+    "id": 13,
+    "question": "Disappearance of loud S1 in mitral stenosis occurs in all except:",
+    "options": [
+      "First degree heart block",
+      "AR",
+      "Calcified valve",
+      "Mild MS"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A loud S1 is characteristically heard in mild mitral stenosis.\n• S1 becomes soft or disappears in conditions such as calcified mitral valves, long PR intervals, significant aortic regurgitation (AR), and LV dysfunction."
+  },
+  {
+    "id": 14,
+    "question": "The given ECG depicts which of the following conditions:",
+    "options": [
+      "Paroxysmal supraventricular tachycardia",
+      "Ventricular bigeminy",
+      "P pulmonale",
+      "Re-entrant atrial fibrillation"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The ECG shows a repetitive pattern where every normal QRS complex is followed by a premature ventricular complex (PVC), which is characteristic of ventricular bigeminy."
+  },
+  {
+    "id": 15,
+    "question": "As an intern in the emergency ward, which of the following method would you consider as correct regarding nasogastric tube length estimation?",
+    "options": [
+      "Tip of nose to ear to xiphisternum",
+      "Tip of nose to angle of ear to umbilicus",
+      "Mouth to ear to umbilicus",
+      "Mouth to ear to midway between xiphisternum and umbilicus"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The standard NEX method for nasogastric tube length estimation measures from the tip of the nose to the earlobe and down to the xiphisternum."
+  },
+  {
+    "id": 16,
+    "question": "A morbidly obese diabetic woman is not responsive to metformin therapy. She has a history of pancreatitis and family history of bladder cancer. She does not want to take injections. Which of the following would be suitable to reduce her glucose levels?",
+    "options": [
+      "Sitagliptin",
+      "Pioglitazone",
+      "Canagliflozin",
+      "Liraglutide"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Canagliflozin is an SGLT-2 inhibitor that promotes weight loss and carries no risk of pancreatitis or bladder cancer.\n• DPP-4 inhibitors (sitagliptin) and GLP-1 agonists (liraglutide) increase pancreatitis risk, while pioglitazone is linked to bladder cancer and weight gain."
+  },
+  {
+    "id": 17,
+    "question": "A patient has a right upper limb BP of 180/95 mm Hg and a left upper limb BP of 130/90 mm Hg. He also has an early diastolic murmur in right 2nd intercostal space. Which of the following is least likely to be associated with these findings?",
+    "options": [
+      "Supravalvular aortic stenosis",
+      "Coarctation of aorta",
+      "Takayasu arteritis",
+      "Aortic dissection"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• An early diastolic murmur indicates aortic regurgitation. Supravalvular aortic stenosis affects the aorta distal to the valve and is unlikely to cause aortic regurgitation.\n• Coarctation, Takayasu arteritis, and aortic dissection frequently present with arm blood pressure discrepancies and can be associated with aortic regurgitation."
+  },
+  {
+    "id": 18,
+    "question": "A young donor came to the blood bank for the first time for platelet apheresis with platelet count of 1.9L. During the course he developed paresthesias and circumoral numbness during donation. His vitals remained stable though. ECG showed tachycardia with ST-T changes. What is the reason for his symptoms?",
+    "options": [
+      "Hypovolemic shock",
+      "Hypocalcemia",
+      "Seizures",
+      "Allergic reaction"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Paresthesias, circumoral numbness, and ECG ST-T changes during apheresis are hallmark signs of hypocalcemia.\n• This is caused by citrate, an anticoagulant used in apheresis machines, which chelates free calcium in the donor's circulation."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following anti-diabetic drugs should be stopped in a patient with a creatinine of 5.6 mg/dL?",
+    "options": [
+      "Metformin",
+      "Linagliptin",
+      "Metoprolol",
+      "Insulin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Metformin is contraindicated in significant renal impairment (creatinine >1.5 mg/dl in men or >1.4 mg/dl in women, or eGFR <30 mL/min) due to the high risk of lactic acidosis."
+  },
+  {
+    "id": 20,
+    "question": "A 53-year-old patient was admitted complains of dyspnea. On examination he has puffy face with engorged veins over the chest. SVC obstruction is suspected. Chest X-ray shows mediastinal enlargement. What is the next step?",
+    "options": [
+      "Total blood count with peripheral smear",
+      "CT thorax",
+      "Start cyclophosphamide",
+      "Urgent referral to RT"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• In suspected superior vena cava syndrome (SVCS), the immediate diagnostic step after a suggestive chest X-ray is a CT scan of the thorax to confirm obstruction and identify the underlying cause."
+  },
+  {
+    "id": 21,
+    "question": "A patient with ascites is found to have SAAG >=1.1 . All the following can be the causes except",
+    "options": [
+      "Cirrhosis",
+      "Liver failure",
+      "Metastasis to liver",
+      "TB peritonitis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A Serum-Ascites Albumin Gradient (SAAG) >=1.1 g/dL indicates portal hypertension (seen in cirrhosis, liver failure, and liver metastasis).\n• TB peritonitis is a non-portal hypertensive cause of ascites and typically presents with a low SAAG (<1.1 g/dL)."
+  },
+  {
+    "id": 22,
+    "question": "A patient on anti-tubercular therapy develops tingling sensation in the limbs. Which of the following when substituted can result in improvement of symptoms?",
+    "options": [
+      "Thiamine",
+      "Pyridoxine",
+      "Folic acid",
+      "Methylcobalamine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Tingling and peripheral neuropathy during anti-tubercular therapy are caused by isoniazid-induced pyridoxine (vitamin B6) deficiency.\n• Supplementation or substitution with pyridoxine resolves these neurological symptoms."
+  },
+  {
+    "id": 23,
+    "question": "A patient comes to ED with fever and headache. On examination he has neck stiffness. CSF analysis was done and it shows the following findings. Most likely diagnosis is:",
+    "options": [
+      "TB",
+      "Neisseria Gonorrhoea",
+      "Cryptococcus",
+      "Coxsackie"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Viral meningitis typically presents with lymphocytic pleocytosis, mildly elevated protein, and normal glucose levels.\n• Among the choices, Coxsackie virus is a common viral cause of aseptic meningitis."
+  },
+  {
+    "id": 24,
+    "question": "Metabolic acidosis with a normal anion gap is seen in all except _____.",
+    "options": [
+      "Proximal RTA",
+      "Pancreatitis",
+      "Severe diarrhoea",
+      "Salicylate poisoning"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Salicylate poisoning causes high anion gap metabolic acidosis.\n• Proximal RTA, pancreatitis, and severe diarrhea are classic etiologies of normal anion gap (hyperchloremic) metabolic acidosis."
+  },
+  {
+    "id": 25,
+    "question": "What is the drug of choice for scrub typhus?",
+    "options": [
+      "Doxycycline",
+      "Ciprofloxacin",
+      "Chloramphenicol",
+      "Azithromycin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Doxycycline is the established first-line drug of choice for treating scrub typhus (Orientia tsutsugamushi infection).\n• Azithromycin is typically reserved as an alternative, such as during pregnancy."
+  },
+  {
+    "id": 26,
+    "question": "A patient came with sudden onset palpitations. ECG showed a narrow complex, regular tachycardia without P waves, and a rate of 160 BPM. His blood pressure is 96/68 mmHg. What is the next step in management?",
+    "options": [
+      "Carotid sinus massage",
+      "Adenosine",
+      "Beta-blocker",
+      "Defibrillator"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• In a hemodynamically stable patient with paroxysmal supraventricular tachycardia (PSVT), vagal maneuvers such as carotid sinus massage are the initial recommended step."
+  },
+  {
+    "id": 27,
+    "question": "Management of hyperkalaemia includes all except",
+    "options": [
+      "Calcium gluconate",
+      "Insulin drip",
+      "Salbutamol nebulisation",
+      "Magnesium sulphate"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Management of hyperkalemia includes membrane stabilization with calcium gluconate, intracellular shifting using insulin-dextrose and beta-agonists (salbutamol), and potassium elimination.\n• Magnesium sulphate has no therapeutic role in treating hyperkalemia."
+  },
+  {
+    "id": 28,
+    "question": "Which of the following is not seen in tumor lysis syndrome?",
+    "options": [
+      "Hyperphosphatemia",
+      "Hyperuricemia",
+      "Hypercalcemia",
+      "Hyperkalemia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Tumor lysis syndrome is characterized by hyperphosphatemia, hyperuricemia, hyperkalemia, and hypocalcemia (due to calcium phosphate precipitation).\n• Hypercalcemia is therefore not seen."
+  },
+  {
+    "id": 29,
+    "question": "Which of the following is a negative acute phase reactant?",
+    "options": [
+      "Albumin",
+      "Haptoglobin",
+      "Ferritin",
+      "C reactive protein"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Albumin is a negative acute phase reactant whose serum levels decrease during systemic inflammation.\n• Haptoglobin, ferritin, and C-reactive protein are positive acute phase reactants."
+  },
+  {
+    "id": 30,
+    "question": "A 3-month-old male child was brought with a history of fever and respiratory distress. Suspecting pneumonia, a chest X-ray was ordered. Which of the following is the most likely causative organism?",
+    "options": [
+      "Klebsiella pneumoniae",
+      "Streptococcus pneumoniae",
+      "Mycoplasma pneumoniae",
+      "Staphylococcus aureus"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• In young infants, Staphylococcus aureus is a major causative agent of severe community-acquired pneumonia, characteristically associated with pneumatoceles."
+  },
+  {
+    "id": 31,
+    "question": "What does the red cell distribution width deal with?",
+    "options": [
+      "Hypochromia",
+      "Anisocytosis",
+      "Poikilocytosis",
+      "Anisochromia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Red cell distribution width (RDW) quantifies the variation in red blood cell volume and size, which is known as anisocytosis."
+  },
+  {
+    "id": 32,
+    "question": "A 25-year-old woman came to the OPD one year after the birth of her last child. She had been treated for iron deficiency anemia while pregnant. On examination, she is pale and investigations show a Hb of 5g/dl and a reticulocyte count of 9%. What is her corrected reticulocyte count? (Take normal Hb as 15g/dl)",
+    "options": [
+      "6",
+      "4.5",
+      "3",
+      "1"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Corrected Reticulocyte Count (CRC) = Reticulocyte % x (Actual Hb / Normal Hb).\n• Calculation: 9% x (5 / 15) = 3%."
+  },
+  {
+    "id": 33,
+    "question": "A 44-year-old man is referred to your center for management of severe hyperglycemia. During examination, you note that the patient has enlarged feet, coarse facial features and prognathism. You suspect acromegaly. Which of the following tests can you use as a screening method for this condition?",
+    "options": [
+      "Oral glucose challenge test with GH level",
+      "Insulin-like growth factor-1 binding protein-3 (IGFBP-3) level",
+      "Insulin like growth factor-1 levels",
+      "Random growth hormone levels"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Serum insulin-like growth factor-1 (IGF-1) level is the best and most reliable initial screening test for acromegaly, reflecting integrated growth hormone secretion."
+  },
+  {
+    "id": 34,
+    "question": "What is not a feature of myasthenia gravis among the following?",
+    "options": [
+      "Muscle fatigue",
+      "Absent deep tendon reflexes",
+      "Normal pupillary reflex",
+      "Ptosis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Deep tendon reflexes remain normal in myasthenia gravis despite prominent muscle fatigability, weakness, ptosis, and normal pupillary reflexes."
+  },
+  {
+    "id": 35,
+    "question": "Regarding the procedure done with the needle shown below, which of the following is false?",
+    "options": [
+      "To be done in lateral recumbent position",
+      "Breath holding is not necessary",
+      "The bevel should face upwards while inserting the needle",
+      "Coagulopathy is not a contraindication"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The image displays a lumbar puncture needle (Quincke type).\n• Coagulopathy is a strict contraindication for lumbar puncture due to the severe risk of spinal epidural hematoma."
+  },
+  {
+    "id": 36,
+    "question": "Pancreatic cancer has the highest association with _______.",
+    "options": [
+      "FAMMM syndrome",
+      "FAP",
+      "Hereditary pancreatitis",
+      "Peutz-Jeghers syndrome"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Peutz-Jeghers syndrome carries the highest relative risk association with pancreatic cancer among inherited genetic conditions."
+  },
+  {
+    "id": 37,
+    "question": "The flow-volume curve after spirometry in patient 1 is given below. The most likely diagnosis in this patient is:",
+    "options": [
+      "Endobronchial neoplasm",
+      "Bronchial Asthma",
+      "Myasthenia gravis",
+      "Emphysema"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A miniaturized flow-volume loop with proportionately reduced lung volumes and normal shape indicates a restrictive ventilatory defect.\n• Myasthenia gravis causes respiratory muscle weakness leading to a restrictive pattern."
+  },
+  {
+    "id": 38,
+    "question": "A 45-year-old female patient has NYHA class III heart failure with dyspnea, pedal edema and K+ levels of 5.5 mg% and creatinine 1.1 mg%. Which of the following drugs can be used in this patient?",
+    "options": [
+      "Digoxin",
+      "Spironolactone",
+      "Enalapril",
+      "Furosemide"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Furosemide is a loop diuretic that helps eliminate volume overload and can be used safely in patients with elevated potassium levels since it tends to cause hypokalemia.\n• Spironolactone and ACE inhibitors can worsen hyperkalemia."
+  },
+  {
+    "id": 39,
+    "question": "Which of the following features of stroke need not be treated?",
+    "options": [
+      "Dysphagia",
+      "Spasticity",
+      "Fever",
+      "Neglect"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• While neglect indicates a poor prognosis, most stroke patients recover from mild-to-moderate neglect spontaneously without specific medical intervention within 1-6 months.\n• Dysphagia, spasticity, and fever require active medical management to prevent complications."
+  },
+  {
+    "id": 40,
+    "question": "A 50-year-old man is brought to the emergency following an episode of syncope during his morning walk. His blood pressure is 80/60 mm Hg. He has a history of myocardial infarction 5 yrs back. His present ECG is given below. Which is the most appropriate treatment for the patient?",
+    "options": [
+      "Lignocaine",
+      "Diazoxine",
+      "DC cardioversion",
+      "Lidocaine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical scenario and ECG findings of wide complex tachycardia with hemodynamic instability (BP <90 mmHg) in a patient with prior myocardial infarction indicate ventricular tachycardia.\n• The treatment of choice for unstable ventricular tachycardia is synchronized direct current (DC) cardioversion."
+  },
+  {
+    "id": 41,
+    "question": "A patient came with complaints of high-grade fever and altered sensorium. He was diagnosed to be suffering from meningococcal meningitis. Which of the following is the most appropriate empirical treatment option?",
+    "options": [
+      "Penicillin G",
+      "Ceftriaxone",
+      "Cefotetan",
+      "Cefoxitin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Ceftriaxone or cefotaxime is the drug of choice for empirical treatment of meningococcal meningitis.\n• Penicillin G is preferred for susceptible strains.\n• Empirical treatment for community-acquired bacterial meningitis should include dexamethasone, a 3rd/4th generation cephalosporin, vancomycin, and acyclovir to cover potential resistant S. pneumoniae, N. meningitidis, and viral encephalitis."
+  },
+  {
+    "id": 42,
+    "question": "A 60-year-old man post-MI had the following lab values. Which of the following must be his treatment plan?",
+    "options": [
+      "Rosuvastatin + fenofibrate",
+      "Atorvastatin 80 mg",
+      "Fenofibrate",
+      "Rosuvastatin 10 mg"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• In patients post-myocardial infarction (atherosclerotic cardiovascular disease), high-intensity statins must be administered regardless of baseline cholesterol levels.\n• High-intensity statins include high-dose atorvastatin 40-80 mg/day or rosuvastatin 20-40 mg/day.\n• Fenofibrate is not indicated unless triglycerides are >500 mg/dL."
+  },
+  {
+    "id": 43,
+    "question": "A 40-year-old smoker who is a known case of hypertension was on enalapril and hydrochlorothiazide. He had an episode of hemoptysis and on evaluation he was found to have bronchogenic carcinoma with brain metastasis. His lab values were Na -124 mg/dl, creatinine - 2.8 mg%, blood sugar 112 mg/dl, blood urea - 24 mg/dl, serum osmolality - 255mosm, urine osmolality-350mosm, 24 hour urinary sodium 110 and BP-150/90 mmHg. Which of the following is the most probable diagnosis of the low sodium values in him",
+    "options": [
+      "SIADH",
+      "Diuretic induced hyponatremia",
+      "Cerebral salt wasting syndrome",
+      "Pseudohyponatremia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The patient presents with hyponatremia, euvolemia (normal BP 150/90), low serum osmolality (<275 mOsm/kg), high urine osmolality (>100 mOsm/kg), and high urine sodium (>40 mmol/L).\n• These findings meet the Bartter and Schwartz diagnostic criteria for SIADH (Syndrome of Inappropriate Secretion of ADH).\n• Lung cancer and thiazide diuretics are known triggers for SIADH."
+  },
+  {
+    "id": 44,
+    "question": "Non invasive test to detect hepatic fibrosis include:",
+    "options": [
+      "Aspartate aminotransferase/Platelet ratio",
+      "FibroTest",
+      "Forns index",
+      "Serum laminin and serum hyaluronidase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• FibroTest is a sensitive non-invasive multiparameter blood test (incorporating haptoglobin, bilirubin, GGT, apolipoprotein A-I, and alpha-2-macroglobulin) used to detect hepatic fibrosis.\n• AST/Platelet ratio and Forns index are used to estimate the risk or stage of fibrosis, rather than being direct diagnostic panels.\n• Serum laminin and hyaluronidase are non-specific and not preferred."
+  }
+]

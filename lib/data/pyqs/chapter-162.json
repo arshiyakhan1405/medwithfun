@@ -1,0 +1,40 @@
+[
+  {
+    "id": 1,
+    "question": "Identify the maneuver being performed in the given image.",
+    "options": [
+      "Head tilt, chin lift",
+      "Jaw thrust",
+      "Head extension",
+      "In line manual stabilization"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The maneuver shown is the head-tilt chin-lift technique, used to open the airway by relieving posterior displacement of the tongue and epiglottis.\n• It is a fundamental step in basic life support (BLS).\n• It is contraindicated in patients with suspected cervical spine injuries, where the jaw thrust or manual inline stabilization is preferred.",
+    "image": "/images/pyqs/ch162_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "Which of the following is the drug of choice for preoperative antibiotic prophylaxis in a patient undergoing cardiac surgery?",
+    "options": [
+      "Penicillin G",
+      "Erythromycin",
+      "Azithromycin",
+      "Cefazolin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• First- and second-generation cephalosporins, specifically cefazolin, are the standard drugs of choice for surgical site infection prophylaxis in cardiac procedures.\n• They effectively target common skin pathogens such as Staphylococcus aureus.\n• Administration is typically timed within 60 minutes prior to surgical incision."
+  },
+  {
+    "id": 3,
+    "question": "During resuscitation, when is the given position indicated?",
+    "options": [
+      "Unconsciousness with pulse and breathing absent",
+      "Unconsciousness with pulse present and breathing absent",
+      "Unconsciousness with pulse and breathing present",
+      "Unconsciousness with pulse absent and breathing present"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The position illustrated is the recovery position, which is indicated for unconscious patients who maintain a palpable pulse and spontaneous breathing.\n• Its primary purpose is to maintain a patent airway and prevent aspiration of saliva, vomit, or blood.\n• It is not appropriate for patients requiring active cardiopulmonary resuscitation (absent pulse) or assisted ventilation alone (absent breathing with a pulse).",
+    "image": "/images/pyqs/ch162_fig2.png"
+  }
+]

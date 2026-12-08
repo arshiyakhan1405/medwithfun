@@ -1,0 +1,158 @@
+[
+  {
+    "id": 1,
+    "question": "The statistical methods that go further than merely summarizing data are a part of:",
+    "options": [
+      "Descriptive statistics",
+      "Inferential statistics",
+      "Observational statistics",
+      "Analytical statistics"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Inferential statistics go beyond merely summarizing data by using sample statistics to draw conclusions, estimate parameters, and test hypotheses about a population."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following measures relative variation between two different units?",
+    "options": [
+      "Variance",
+      "Coefficient of variation",
+      "Standard deviation",
+      "Standard error"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The coefficient of variation (CV) measures relative variability and allows for comparing variation between different units using the mean and standard deviation."
+  },
+  {
+    "id": 3,
+    "question": "The weight of the 100 children that presented in the pediatric OPD in the last week was analyzed. The median weight was 12 kg and the standard deviation was 3. This data formed a normal distribution. What is the coefficient of variation?",
+    "options": [
+      "25%",
+      "35%",
+      "40%",
+      "45%"
+    ],
+    "correctAnswer": 0,
+    "explanation": "In a normal distribution, the mean equals the median. CV is calculated as (Standard Deviation / Mean) * 100, which is (3 / 12) * 100 = 25%."
+  },
+  {
+    "id": 4,
+    "question": "The means of all possible samples from a population are plotted on a linear graph. What is this called?",
+    "options": [
+      "Population Distribution",
+      "Parametric Distribution",
+      "Sampling distribution",
+      "Exponential distribution"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The distribution formed when all possible sample means from a population are plotted in a frequency distribution is known as the sampling distribution of means."
+  },
+  {
+    "id": 5,
+    "question": "Central limit theorem is related to:",
+    "options": [
+      "Random sampling distribution",
+      "Skewness of a distribution",
+      "Graphical representation of nominal data",
+      "Statistical tests between two groups"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The central limit theorem describes the random sampling distribution of means, stating that as sample size increases, the sampling distribution approximates a normal curve regardless of the population distribution."
+  },
+  {
+    "id": 6,
+    "question": "A researcher wanted to calculate the mean age of onset of type II diabetes mellitus in a population. He got a sample mean of 45. To measure the extent of deviation from the population mean, which of the following should he use?",
+    "options": [
+      "Geometric mean",
+      "Range",
+      "Deviation scores",
+      "Standard error"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Standard error measures the extent to which sample means deviate from the true population mean."
+  },
+  {
+    "id": 7,
+    "question": "Standard deviation of mean measures variations caused by:",
+    "options": [
+      "Non-sampling errors",
+      "Sampling errors",
+      "Random errors",
+      "Observational errors"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The standard deviation of the mean, also known as the standard error, measures variations caused specifically by sampling errors."
+  },
+  {
+    "id": 8,
+    "question": "Consider a sample of 100 women with an average Hb of 10 g% and standard deviation of 1. What is the standard error of this sample?",
+    "options": [
+      "0.01",
+      "0.1",
+      "1",
+      "10"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Standard error is calculated as Standard Deviation / sqrt(sample size). Here, SE = 1 / sqrt(100) = 1 / 10 = 0.1."
+  },
+  {
+    "id": 9,
+    "question": "All of the following are true about standard error except:",
+    "options": [
+      "It increases as the sample size increases.",
+      "It is based on a normal distribution",
+      "It depends on the standard deviation of means",
+      "It is used to estimate confidence limits"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Standard error decreases as sample size increases, because it is inversely related to the square root of the sample size."
+  },
+  {
+    "id": 10,
+    "question": "The incubation period for measles in a group of 25 children was calculated. Following findings were recorded. What is the standard error?",
+    "options": [
+      "0.4",
+      "1.0",
+      "2.0",
+      "0.5"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Using standard deviation = 2 (implied by text/solution) and sample size = 25, SE = 2 / sqrt(25) = 2 / 5 = 0.4."
+  },
+  {
+    "id": 11,
+    "question": "The uppermost and lowermost values of standard errors within which a parameter value is expected to lie are called the:",
+    "options": [
+      "Confidence interval",
+      "Precision levels",
+      "Confidence limits",
+      "Range"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Confidence limits define the uppermost and lowermost boundaries, while the range between them is the confidence interval."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following parameters are used to calculate the confidence limit?",
+    "options": [
+      "Mean and standard error",
+      "Mean and standard deviation",
+      "Median and standard deviation",
+      "Median and standard error"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Confidence limits are calculated using the sample mean and the standard error."
+  },
+  {
+    "id": 13,
+    "question": "During screening of a population, the mean cholesterol levels were found to be 230mg/dL. The standard error was 10. Calculate the 95% confidence limits.",
+    "options": [
+      "210-250",
+      "250-290",
+      "290-330",
+      "190-210"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The 95% confidence limits are calculated as Sample Mean ± (2 * Standard Error). Here, 230 ± (2 * 10) = 230 ± 20, yielding 210 - 250."
+  }
+]

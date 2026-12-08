@@ -1,0 +1,158 @@
+[
+  {
+    "id": 1,
+    "question": "During the swab collection for COVID-19 testing, the healthcare professional asks you to tilt your head approximately to what degree?",
+    "options": [
+      "30 degrees",
+      "45 degrees",
+      "70 degrees",
+      "15 degrees"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• For collecting nasal, nasopharyngeal, or oropharyngeal specimens for COVID-19 testing, the patient's head should be tilted back by 70 degrees.\n• Appropriate PPE and infection control measures must be maintained during the procedure."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following is a false statement regarding sample collection for COVID-19 testing?",
+    "options": [
+      "The nasal swab is placed in a different viral transport media tube as the throat swab.",
+      "Oropharyngeal sample is not collected using a calcium alginate swab.",
+      "Swab is rubbed over the tonsillar pillars and posterior oropharynx for oropharyngeal swab.",
+      "Swab is inserted parallel to the palate for nasopharyngeal swab."
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The nasal swab is placed in the same viral transport media tube as the throat swab, making option 'a' false.\n• Approved sample types include throat, nasal, nasopharyngeal, oropharyngeal swabs, BAL, and endotracheal aspirate.\n• Calcium alginate swabs and wooden shafts are avoided for oropharyngeal swabs due to inhibitory effects."
+  },
+  {
+    "id": 3,
+    "question": "The specimens collected for COVID-19 testing should be transported to the lab at what temperatures?",
+    "options": [
+      "-30 degree C",
+      "-4 to -8 degree C",
+      "2 to 8 degree C",
+      "12 to 16 degree C"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Specimens for COVID-19 testing should be transported at 2 to 8°C according to WHO guidelines.\n• ICMR and NIV guidelines recommend transporting at 4°C.\n• If a delay in testing or shipping is expected, specimens must be stored at -70°C or below."
+  },
+  {
+    "id": 4,
+    "question": "Which level of BSL (Biosafety level) facility is required during specimen handling for molecular testing of SARS CoV 2?",
+    "options": [
+      "BSL 1",
+      "BSL 2",
+      "BSL 3",
+      "BSL 4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Specimen handling and diagnostic testing for SARS-CoV-2 require BSL-2 or equivalent facilities.\n• Virus culture and initial characterization of viral agents recovered in cultures require minimum BSL-3 facilities.\n• Biosafety levels comprise specific work practices, safety equipment, and facility designs to minimize exposure."
+  },
+  {
+    "id": 5,
+    "question": "An elderly patient was rushed to the casualty following bouts of severe breathlessness. He reported a history of fever and cough for the past 3 days. On examination, his SpO2 was 85% and RR was 32/min. CT scan is shown below. What is the gold standard investigation for his diagnosis?",
+    "options": [
+      "CLIA",
+      "ELISA",
+      "RAT",
+      "RT-PCR"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical scenario and CT scan showing bilateral patchy consolidation and interstitial thickening are suggestive of COVID-19.\n• The gold standard for diagnosis is the identification of viral genome targets using Real-Time Polymerase Chain Reaction (RT-PCR) during the first week of symptoms.\n• Target genes include RdRp, E, N, and ORF1ab genes."
+  },
+  {
+    "id": 6,
+    "question": "Choose the correct statement regarding testing of COVID-19:",
+    "options": [
+      "All newborns must be tested.",
+      "All pregnant women must be tested for COVID-19 in the first trimester.",
+      "No individual can voluntarily subject themselves to COVID-19 test.",
+      "A single positive RT-PCR test is considered confirmatory without repeat testing."
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A single positive RT-PCR, TrueNat, CBNAAT, or RAT test is considered confirmatory without requiring repeat testing.\n• If symptoms develop following a negative RAT, a repeat RAT or RT-PCR should be performed.\n• Testing is indicated for specific high-risk groups, symptomatic individuals, international travelers, and on-demand requests."
+  },
+  {
+    "id": 7,
+    "question": "A woman, whose husband has tested positive for COVID-19, comes to the clinic with a negative report on the rapid antigen test. She is currently asymptomatic. What will be the next step?",
+    "options": [
+      "Retest with rapid antigen test after 5 days",
+      "Retest with RT-PCR after 5 days",
+      "Retest with RT-PCR immediately",
+      "Retest with RT-PCR if symptoms develop"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Asymptomatic individuals with a negative rapid antigen test (RAT) need to be retested only if they develop symptoms of COVID-19 such as cough, fever, or difficulty breathing.\n• A positive RAT is confirmatory in both symptomatic and asymptomatic patients, but a negative RAT in an asymptomatic person requires no immediate retesting unless symptoms appear."
+  },
+  {
+    "id": 8,
+    "question": "A man presents to the flu clinic with complaints of fever and sore throat for the past 4 days. COVID-19 is suspected and a paper-based test kit as shown below is used for testing. Identify the test.",
+    "options": [
+      "TRUNAT",
+      "FELUDA",
+      "COVID Kavach ELISA",
+      "Q COVID-19 Ag Test"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The paper-based COVID-19 test kit developed by CSIR and IGIB is named FELUDA.\n• FELUDA stands for FNCAS9 Editor Linked Uniform Detection Assay, utilizing CRISPR-Cas9 technology with high specificity (98%) and sensitivity (96%).\n• It provides a visual readout on a paper strip within 45 minutes."
+  },
+  {
+    "id": 9,
+    "question": "What is the name of the COVID-19 IgG antibody detection ELISA test kit developed by ICMR and NIV?",
+    "options": [
+      "COVID Nischay ELISA",
+      "COVID Aarogya ELISA",
+      "COVID Kavach ELISA",
+      "COVID Sankalp ELISA"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• COVID Kavach ELISA is an indigenous ELISA test kit for COVID-19 antibody detection developed by ICMR Delhi and NIV Pune.\n• It has a reported sensitivity of 98.7% and 100% specificity.\n• IgG antibodies appear after two weeks, making the test useful for sero-surveillance rather than acute infection diagnosis."
+  },
+  {
+    "id": 10,
+    "question": "What is least likely to be seen in a patient suspected of COVID-19?",
+    "options": [
+      "Elevated transaminases",
+      "Elevated fibrinogen",
+      "Lymphocytosis",
+      "Prolonged prothrombin time"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Lymphocytosis is least likely to be seen in COVID-19; instead, lymphopenia is a common finding.\n• Common lab abnormalities include mild thrombocytopenia, elevated aminotransferases, elevated LDH, elevated inflammatory markers, and a hypercoagulable state with high D-dimer and prolonged PT/aPTT."
+  },
+  {
+    "id": 11,
+    "question": "What is the most commonly seen pattern in chest CT of patients affected with COVID-19?",
+    "options": [
+      "Interlobular septal thickenings",
+      "Air bronchograms",
+      "Ground glass opacity",
+      "Crazy paving pattern"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Ground glass opacity (GGO) is the most commonly seen pattern in chest CT of COVID-19 patients.\n• GGO represents hazy areas of slightly increased density in the lungs without obscuring underlying vessels.\n• Other features include consolidation, air bronchograms, interlobular septal thickening, and crazy-paving pattern."
+  },
+  {
+    "id": 12,
+    "question": "Increased concentrations of all of the following are poor prognostic markers in a COVID-19 patient except:",
+    "options": [
+      "Glycosylated ferritin",
+      "C-reactive protein",
+      "N-terminal pro-BNP",
+      "Procalcitonin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Glycosylated ferritin decreases in severe COVID-19 illness, making it a sensitive biomarker that is decreased rather than increased.\n• Increased levels of D-dimer, C-reactive protein, LDH, cardiac troponin, ferritin, and CPK are associated with poorer outcomes."
+  },
+  {
+    "id": 13,
+    "question": "Which inflammatory marker is of prognostic significance in COVID-19 patients?",
+    "options": [
+      "IL-6",
+      "ESR",
+      "NLR",
+      "PCT"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Elevated pro-inflammatory cytokines like interleukin-6 (IL-6) are associated with critical and fatal COVID-19 outcomes.\n• IL-6 is specifically useful in predicting the prognosis of such patients.\n• Other inflammatory markers of severity include CRP, ferritin, LDH, cardiac troponin, PCT, ESR, WBC, LMR, HsCRP, and NLR."
+  }
+]

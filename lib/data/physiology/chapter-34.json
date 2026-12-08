@@ -1,0 +1,423 @@
+[
+  {
+    "id": 1,
+    "question": "Principal cells and intercalated cells are present in which part of the nephron?",
+    "options": [
+      "Distal collecting tubule and collecting duct",
+      "Glomerulus and proximal collecting tubule",
+      "Proximal collecting tubule and loop of Henle",
+      "Loop of Henle and distal collecting tubule"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Principal cells and intercalated cells are located in the distal collecting tubule and collecting duct.\n• Principal cells are responsible for sodium reabsorption, water reabsorption, and potassium secretion.\n• Intercalated cells are involved in acid-base regulation, with Type A cells mediating hydrogen ion secretion and bicarbonate reabsorption, and Type B cells mediating bicarbonate secretion."
+  },
+  {
+    "id": 2,
+    "question": "How does DCT differ from PCT?",
+    "options": [
+      "Brush border in luminaic membrane",
+      "Carbonic anhydrase in its luminaic membrane",
+      "‘Tight’ tight junctions",
+      "No Na+ - K+ ATPase in its basolateral membrane"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The distal convoluted tubule (DCT) has tight tight junctions, whereas the proximal convoluted tubule (PCT) has leaky tight junctions.\n• Tight junctions in the DCT maintain high electrochemical gradients for concentrated or diluted secretions.\n• PCT features a prominent brush border and carbonic anhydrase activity in both the cytoplasm and luminal membrane.\n• Na+-K+ ATPase is present in the basolateral membrane of both segments."
+  },
+  {
+    "id": 3,
+    "question": "In comparison to cortical nephron, juxtamedullary nephron______",
+    "options": [
+      "Are more in number",
+      "Has long loop of Henle",
+      "Has low filtration rate",
+      "Have no vasa recta"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Juxtamedullary nephrons possess a long loop of Henle that descends deep into the inner medulla compared to cortical nephrons.\n• This structural adaptation is essential for the urinary concentration mechanism.\n• Cortical nephrons are much more numerous in the human kidney."
+  },
+  {
+    "id": 4,
+    "question": "About what percentage of the cardiac output do the kidneys receive?",
+    "options": [
+      "5%",
+      "10%",
+      "15%",
+      "20%"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The kidneys receive approximately 20% to 25% of the total cardiac output.\n• This high blood flow, roughly 1000 to 1260 mL per minute, is primarily directed to the renal cortex to support high rates of filtration and clearance."
+  },
+  {
+    "id": 5,
+    "question": "What is the normal resting GFR?",
+    "options": [
+      "125 ml/min",
+      "90 ml/min",
+      "60 ml/min",
+      "150 ml/min"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The normal glomerular filtration rate (GFR) in a healthy adult is approximately 125 mL/min (or about 180 L/day).\n• GFR is determined by the net filtration pressure across the glomerular membrane and the glomerular capillary ultrafiltration coefficient (Kf)."
+  },
+  {
+    "id": 6,
+    "question": "What is the renal blood flow in a resting adult?",
+    "options": [
+      "1-1.5 L/min",
+      "1.5-2 L/min",
+      "2-2.5 L/min",
+      "2.5-3 L/min"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Renal blood flow in a resting adult is approximately 1.2 to 1.3 L/min, which corresponds to about 1-1.5 L/min among the given options.\n• It is calculated using the pressure gradient across the renal vasculature divided by total renal vascular resistance."
+  },
+  {
+    "id": 7,
+    "question": "What is the normal renal filtration fraction?",
+    "options": [
+      "0.3",
+      "0.4",
+      "0.2",
+      "1.5"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The filtration fraction is the ratio of GFR to renal plasma flow (RPF), averaging about 0.2 (or 20%).\n• This indicates that 20% of the plasma flowing through the glomerular capillaries is filtered into Bowman's capsule."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following does not form filtration barrier?",
+    "options": [
+      "Podocytes",
+      "Mesangium",
+      "Endothelial cell",
+      "Basement membrane"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The mesangium does not form part of the glomerular filtration barrier; it consists of mesangial cells that structurally support glomerular capillaries.\n• The filtration barrier comprises the capillary endothelium, the glomerular basement membrane (with lamina rara interna, lamina densa, and lamina rara externa), and podocytes (epithelial filtration slits)."
+  },
+  {
+    "id": 9,
+    "question": "Two particles share the same diameter. The one which will pass through the glomerular membrane has ______",
+    "options": [
+      "Positive charge",
+      "Negative charge",
+      "No charge",
+      "Filtration across GBM does not depend on charge"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Positively charged molecules are filtered much more readily than negatively charged molecules of the same molecular radius.\n• The glomerular capillary wall contains negatively charged sialoproteins that repel anions and favor the filtration of cations over anions."
+  },
+  {
+    "id": 10,
+    "question": "What size of neutral substances are permitted by the filtration barriers?",
+    "options": [
+      "8-10 nm",
+      "4-8 nm",
+      "8-10 µm",
+      "4-8 µm"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The glomerular filtration barrier permits neutral substances with a molecular diameter between 4 to 8 nm.\n• Substances smaller than 4 nm are freely filtered, while those larger than 8 nm are not filtered."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following is not a part of the juxtaglomerular apparatus?",
+    "options": [
+      "Lacis cells",
+      "Macula densa",
+      "JG cells",
+      "Glomerular mesangial cells"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Glomerular mesangial cells are not a component of the juxtaglomerular apparatus.\n• The juxtaglomerular apparatus consists of the macula densa, extraglomerular mesangial cells (Lacis cells), and granular/JG cells in the afferent arteriole."
+  },
+  {
+    "id": 12,
+    "question": "In patients with renal diseases, albumin is the first to appear in the urine. What is the reason behind this?",
+    "options": [
+      "Its high concentration in plasma",
+      "Its effective molecular diameter",
+      "Its high albumin: globulin ratio",
+      "Epithelial cells are sensitive"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• In minimal change nephropathy, negative charges on the basement membrane are lost before any histological changes are visible.\n• Loss of these negative charges allows lower molecular weight proteins, particularly albumin (effective molecular diameter of 7 nm), to be filtered and appear in the urine, leading to proteinuria or albuminuria."
+  },
+  {
+    "id": 13,
+    "question": "Calculate the net filtration pressure across the GBM for a patient with Glomerular ultrafiltration coefficient = 6 Glomerular hydrostatic pressure = 45 Glomerular capillary oncotic pressure =20 Bowman's capsule hydrostatic pressure =10 Bowman's capsule oncotic pressure =0",
+    "options": [
+      "90 mmHg",
+      "60 mmHg",
+      "30 mmHg",
+      "15 mmHg"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Net filtration pressure (NFP) = Hydrostatic pressure in glomerular capillaries - Bowman's capsule pressure - Glomerular capillary oncotic pressure + Bowman's capsule oncotic pressure.\n• NFP = [PG - PB - πG + πB] = [45 - 10 - 20 + 0] = 45 - 30 = 15 mmHg."
+  },
+  {
+    "id": 14,
+    "question": "How much is the inulin clearance?",
+    "options": [
+      "55 ml/ min",
+      "625 ml/ min",
+      "125 ml/ min",
+      "40 ml/min"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Inulin clearance is equal to the glomerular filtration rate (GFR), which is approximately 125 ml/min in a normal healthy adult.\n• Inulin is freely filtered and neither reabsorbed nor secreted, making it the gold standard for GFR measurement."
+  },
+  {
+    "id": 15,
+    "question": "In a patient, urine flow rate is 10 mL/min; plasma inulin is 2 mg/mL; and urine inulin is 25 mg/mL. Which of the following is true assuming GFR to be normal?",
+    "options": [
+      "Inulin clearance = GFR",
+      "Inulin clearance > GFR",
+      "Inulin clearance < GFR",
+      "GFR cannot be calculated"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Using the clearance formula C = (U * V) / P, where U = 25 mg/mL, V = 10 mL/min, and P = 2 mg/mL, the inulin clearance is calculated as (25 * 10) / 2 = 125 mL/min.\n• Since normal GFR is 125 mL/min, inulin clearance equals GFR."
+  },
+  {
+    "id": 16,
+    "question": "A patient's urine flow rate is 2 ml/min. What is the clearance of a substance x whose plasma concentration is 10mg/mL and in urine is 100mg/mL?",
+    "options": [
+      "0.2 ml/min",
+      "2 ml/min",
+      "20 ml/min",
+      "200 ml/min"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Clearance (C) = (U * V) / P.\n• Substituting the given values: U = 100 mg/mL, V = 2 mL/min, and P = 10 mg/mL, C = (100 * 2) / 10 = 20 mL/min."
+  },
+  {
+    "id": 17,
+    "question": "What is the effect of sympathetic stimulation on GFR?",
+    "options": [
+      "↑ GFR with afferent arteriolar dilation",
+      "↑ GFR with efferent arteriolar dilation",
+      "↓ GFR with afferent arteriolar constriction",
+      "↓ GFR with Efferent arteriolar constriction"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Sympathetic stimulation causes vasoconstriction of both afferent and efferent renal arterioles primarily through alpha-1 receptors.\n• Since afferent arterioles have far more alpha-1 receptors than efferent arterioles, their constriction predominates, leading to decreased renal blood flow and decreased GFR."
+  },
+  {
+    "id": 18,
+    "question": "If a patient is on a high protein diet, what will be the effect on the GFR?",
+    "options": [
+      "Increases GFR",
+      "Decreases GFR",
+      "Has no effect",
+      "Is unpredictable"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A high protein diet increases GFR by raising amino acid concentrations in the blood, which triggers amino acid and sodium co-transport in the proximal tubule.\n• This leads to decreased sodium delivery to the macula densa, blunting tubuloglomerular feedback and resulting in vasodilation of the afferent arteriole and increased GFR."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following would cause an increase in both GFR and RPF?",
+    "options": [
+      "Hyperproteinemia",
+      "Constriction of efferent arteriole",
+      "Dilation of efferent arteriole",
+      "Dilation of the afferent arteriole"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Dilation of the afferent arteriole decreases renal vascular resistance, thereby increasing both renal plasma flow (RPF) and glomerular capillary hydrostatic pressure, which increases GFR.\n• Filtration fraction (FF) remains normal under these conditions."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following causes relaxation of the mesangial cells?",
+    "options": [
+      "cAMP",
+      "Endothelin",
+      "PGF2",
+      "Vasopressin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• cAMP causes relaxation of the mesangial cells, leading to an increase in the filtration surface area and GFR.\n• Other agents such as endothelin, PGF2, and vasopressin cause contraction of the mesangial cells."
+  },
+  {
+    "id": 21,
+    "question": "What is the effect of prostaglandins on renal blood flow?",
+    "options": [
+      "Increase blood flow to cortex and medulla",
+      "Increase blood flow to cortex and decrease blood flow to medulla",
+      "Decrease blood flow to cortex and increase blood flow to medulla",
+      "Decrease blood flow to cortex as well as medulla"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Prostaglandins (such as PGE2) mediate vasodilation of the afferent arteriole, which increases blood flow to the renal cortex and glomerulus.\n• Concurrently, they decrease blood flow to the renal medulla. NSAIDs inhibit prostaglandin synthesis, potentially reducing GFR in vulnerable patients."
+  },
+  {
+    "id": 22,
+    "question": "Which part of the proximal tubule is most susceptible to ischemic injury?",
+    "options": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The S3 segment of the proximal tubule (along with the medullary thick ascending limb) is most susceptible to ischemic injury because these areas exist under relatively low oxygen conditions.\n• The S3 segment also has a much lower capacity for producing energy through anaerobic glycolysis compared to S1 and S2 segments."
+  },
+  {
+    "id": 23,
+    "question": "What is the effective renal plasma flow?",
+    "options": [
+      "425 mL/min",
+      "625 mL/min",
+      "525 mL/min",
+      "725 mL/min"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• In humans, the effective renal plasma flow (ERPF) averages about 625 mL/min.\n• ERPF is measured using the clearance of para-aminohippuric acid (PAH), which is freely filtered and actively secreted by the renal tubules."
+  },
+  {
+    "id": 24,
+    "question": "Which of the following formulae is correct?",
+    "options": [
+      "ERPF = RPF/ Extraction ratio",
+      "RPF = ERPF/ Extraction ratio",
+      "ERPF = Extraction ratio/ RPF",
+      "RPF = Extraction ratio/ ERPF"
+    ],
+    "correctAnswer": 1,
+    "explanation": "True renal plasma flow (RPF) is obtained by dividing the effective renal plasma flow (ERPF) by the extraction ratio.\n• ERPF represents about 90% of the true RPF because PAH is not 100% extracted in a single pass.\n• Dividing ERPF by the extraction ratio (~0.9) yields the total RPF (~700 mL/min)."
+  },
+  {
+    "id": 25,
+    "question": "In a patient with renal disease, you want to measure the filtration fraction. Which of the following substances will you use?",
+    "options": [
+      "Inulin and mannitol",
+      "Urea and diodrast",
+      "PAH and phenol red",
+      "Inulin and PAHA"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Filtration fraction requires the simultaneous measurement of GFR and RPF.\n• Inulin is the gold standard for measuring GFR.\n• Para-aminohippuric acid (PAHA) is used to measure RPF."
+  },
+  {
+    "id": 26,
+    "question": "According to myogenic hypothesis of renal autoregulation the afferent arterioles contract in response to stretch-induced by______",
+    "options": [
+      "NO",
+      "Noradrenaline",
+      "Opening of calcium channels",
+      "Adenosine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The myogenic mechanism protects renal blood flow and GFR from changes in systemic arterial pressure.\n• Stretch of the vascular smooth muscle opens voltage-gated calcium channels.\n• Calcium influx causes contraction of the afferent arteriole, preventing excessive increases in RBF and GFR."
+  },
+  {
+    "id": 27,
+    "question": "Tubuloglomerular feedback is mediated by the sensing of_____",
+    "options": [
+      "Increased Na + concentration in thick ascending loop of Henle",
+      "Increased Cl - concentration in thick ascending loop of Henle",
+      "Increased Na + concentration in macula densa",
+      "Increased Cl- concentration in macula densa"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Tubuloglomerular feedback is mediated by the macula densa sensing changes in tubular fluid composition.\n• Macula densa cells are located at the end of the thick ascending limb/start of the DCT.\n• Increased delivery of Na+ and Cl- to the macula densa triggers cellular uptake via Na+-K+-2Cl- cotransporters, leading to adenosine-mediated vasoconstriction of the afferent arteriole."
+  },
+  {
+    "id": 28,
+    "question": "Renal autoregulation is absent in which of the following cases?",
+    "options": [
+      "Denervated kidney",
+      "Isolated, perfused kidney",
+      "Paralysis of vascular smooth muscle",
+      "All of the above"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Renal autoregulation depends on intrinsic mechanisms (myogenic mechanism and tubuloglomerular feedback).\n• Paralysis of vascular smooth muscle abolishes the myogenic response and eliminates autoregulation.\n• Autoregulation remains intact in denervated kidneys and isolated, perfused kidneys because it is intrinsic."
+  },
+  {
+    "id": 29,
+    "question": "Kidney responds to shock by _______.",
+    "options": [
+      "Increasing renal blood flow",
+      "Increasing afferent arteriole resistance",
+      "Increasing GFR",
+      "Both B and C"
+    ],
+    "correctAnswer": 1,
+    "explanation": "During shock, sympathetic activation causes intense renal vasoconstriction.\n• Both afferent and efferent arterioles constrict, but afferent resistance increases more dramatically.\n• This leads to a severe decrease in renal blood flow and GFR."
+  },
+  {
+    "id": 30,
+    "question": "What is the function of tubuloglomerular feedback?",
+    "options": [
+      "Regulate GFR",
+      "Decrease plasma sodium",
+      "Increase plasma volume",
+      "Decrease tubular secretion"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Tubuloglomerular feedback acts locally to regulate and stabilize GFR.\n• Changes in distal tubular flow rate are sensed by the macula densa.\n• This feedback loop adjusts GFR to maintain stable delivery of fluid and solutes to the distal nephron."
+  },
+  {
+    "id": 31,
+    "question": "The concentration of a substance is 2 mg % in afferent arteriole and 0 mg% in the efferent arteriole of a patient. This substance is",
+    "options": [
+      "Freely filtered",
+      "Secreted",
+      "Absorbed in PCT",
+      "Impermeable to loop of henle"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A concentration of 0 mg% in the efferent arteriole indicates complete removal of the substance from the plasma entering the glomerulus.\n• This demonstrates that the substance is freely filtered and completely cleared in a single pass.\n• Afferent arteriole -> Glomerulus (filtration) -> Efferent arteriole -> Peritubular capillaries."
+  },
+  {
+    "id": 32,
+    "question": "The protein in the glomerular basement membrane responsible for charge-dependent filtration is?",
+    "options": [
+      "Fibronectin",
+      "Heparan sulfate",
+      "Collagen Type IV",
+      "Entactin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The glomerular basement membrane contains polyanionic glycosaminoglycans, primarily heparan sulfate.\n• Heparan sulfate repels negatively charged plasma proteins (like albumin) to facilitate charge-dependent filtration.\n• Collagen type IV, fibronectin, and entactin are structural components without a primary charge barrier role."
+  },
+  {
+    "id": 33,
+    "question": "Efferent arteriolar constriction causes all except:",
+    "options": [
+      "Decrease in GFR",
+      "Decreases renal blood flow",
+      "Decreases oncotic pressure in glomerular capillaries",
+      "Increases hydrostatic pressure in glomerular capillaries"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Moderate efferent arteriolar constriction increases glomerular hydrostatic pressure and GFR.\n• However, severe efferent constriction significantly reduces renal blood flow and concentrates plasma proteins.\n• This concentration of plasma proteins leads to an increase in glomerular capillary oncotic pressure."
+  },
+  {
+    "id": 34,
+    "question": "GFR is increased by all except",
+    "options": [
+      "Increased renal blood flow",
+      "Efferent arteriolar constriction",
+      "Ureteric stone",
+      "Decreased oncotic pressure"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A ureteric stone causes an obstruction, leading to increased hydrostatic pressure in Bowman's capsule.\n• Increased Bowman's capsule pressure opposes net filtration, thereby decreasing GFR.\n• Increased renal blood flow, moderate efferent arteriolar constriction, and decreased plasma oncotic pressure all increase GFR."
+  },
+  {
+    "id": 35,
+    "question": "This is the graph depicting the filterability of dextran through the kidney, 1 representing complete filtration and 0 representing no filtration. Choose the substance A, B, C respectively.",
+    "options": [
+      "Polycationic, Neutral, Polyanionic",
+      "Polyanionic, Neutral, Polycationic",
+      "Neutral, Polycationic, Polyanionic",
+      "Polyanionic, Polycationic, Neutral"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The glomerular filtration barrier has a negative charge due to polyanions like heparan sulfate.\n• Polycationic substances are filtered most easily (highest filterability).\n• Neutral substances have intermediate filterability, and polyanionic substances are repelled and filtered least.",
+    "image": "/images/physiology/ch34_fig1.png"
+  }
+]

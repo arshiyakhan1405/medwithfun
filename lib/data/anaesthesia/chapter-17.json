@@ -1,0 +1,326 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following agents does not elicit pain on injection?",
+    "options": [
+      "Ketamine",
+      "Propofol",
+      "Etomidate",
+      "Thiopentone"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Ketamine does not cause pain on injection and provides profound analgesia.\n• Propofol is formulated in lipid emulsion and frequently causes injection pain.\n• Etomidate can cause pain, though its lipid formulation reduces this incidence.\n• Thiopentone (>2.5% concentration) can cause injection pain and venous thrombosis."
+  },
+  {
+    "id": 2,
+    "question": "Which is the most epileptogenic intravenous induction agent?",
+    "options": [
+      "Thiopentone",
+      "Etomidate",
+      "Ketamine",
+      "Propofol"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Etomidate is the most epileptogenic intravenous induction agent.\n• It can cause myoclonus and increase EEG activity in epileptic foci, useful for intraoperative seizure focus mapping.\n• Thiopentone and propofol generally have anticonvulsant properties.\n• Ketamine has mixed pro-convulsant and anticonvulsant effects."
+  },
+  {
+    "id": 3,
+    "question": "Which intravenous anesthetic has the maximum incidence of postoperative nausea and vomiting?",
+    "options": [
+      "Thiopentone",
+      "Ketamine",
+      "Etomidate",
+      "Propofol"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Etomidate carries the highest incidence of postoperative nausea and vomiting (PONV).\n• Propofol has intrinsic antiemetic properties that reduce PONV.\n• Other adverse effects of etomidate include adrenocortical suppression, myoclonus, seizure precipitation, and injection pain."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following is true regarding etomidate?",
+    "options": [
+      "Reduces postoperative nausea and vomiting",
+      "Has been used to treat hypercortisolemia",
+      "Contraindicated in coronary artery disease",
+      "Avoided in neurosurgical procedures due to risk of raised ICP"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Etomidate inhibits 11beta-hydroxylase, decreasing cortisol biosynthesis, and has been used to treat endogenous hypercortisolemia (Cushing syndrome).\n• It is associated with the highest incidence of PONV, not reduction.\n• It is stable in cardiac disease and often used in neurosurgery to decrease ICP."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following drugs is the intravenous induction agent of choice in a patient with a history of myocardial infarction?",
+    "options": [
+      "Etomidate",
+      "Thiopentone",
+      "Propofol",
+      "Ketamine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Etomidate is the most cardiac-stable induction agent due to minimal autonomic effects, making it the choice in coronary artery disease, cardiomyopathy, and cerebrovascular disease.\n• Thiopentone and propofol decrease cardiac output and blood pressure.\n• Ketamine increases heart rate and blood pressure, increasing myocardial oxygen demand."
+  },
+  {
+    "id": 6,
+    "question": "Which intravenous anesthetic is associated with adreno-cortical suppression?",
+    "options": [
+      "Thiopentone",
+      "Propofol",
+      "Etomidate",
+      "Ketamine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Etomidate causes adrenocortical suppression lasting up to 72 hours by inhibiting 11beta-hydroxylase.\n• It inhibits steroid synthesis at concentrations lower than those required for sedation and hypnosis."
+  },
+  {
+    "id": 7,
+    "question": "In the immediate post-operative period, a patient has persistent hiccups and myoclonus. Which of the following intravenous anesthetic agents was most likely administered?",
+    "options": [
+      "Ketamine",
+      "Propofol",
+      "Thiopentone",
+      "Etomidate"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Etomidate has a very high incidence of myoclonus and hiccups, thought to be due to subcortical disinhibition.\n• This side effect can be minimized by premedication with benzodiazepines or opioids."
+  },
+  {
+    "id": 8,
+    "question": "The CT brain of an old man following a fall shows a massive subdural hemorrhage with midline shift. He is taken up for emergency surgery. Which one of these intravenous agents should not be administered for induction in him?",
+    "options": [
+      "Ketamine",
+      "Etomidate",
+      "Propofol",
+      "Thiopentone"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Ketamine is avoided in head injury patients because it increases cerebral metabolic rate of oxygen (CMRO2), cerebral blood flow (CBF), and intracranial pressure (ICP).\n• Etomidate, propofol, and thiopentone decrease CMRO2, CBF, and ICP."
+  },
+  {
+    "id": 9,
+    "question": "What is the main site of action of ketamine?",
+    "options": [
+      "Spinal cord",
+      "Hippocampus",
+      "Cerebellum",
+      "Thalamoneocortical projection"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Ketamine acts primarily on the thalamoneocortical projection system by functionally dissociating the thalamus from the limbic cortex.\n• It acts as an antagonist at the NMDA receptor, which is heavily expressed in the cortex, hippocampus, and brainstem."
+  },
+  {
+    "id": 10,
+    "question": "A child was administered an anesthetic for fracture reduction in the ER. He could open his eyes, was blabbering and breathing spontaneously but did not feel any pain. Which anesthetic agent was administered?",
+    "options": [
+      "Ketamine",
+      "Propofol",
+      "Etomidate",
+      "Thiopentone"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• These features describe dissociative anesthesia, which is characteristic of ketamine.\n• Ketamine produces a cataleptic state where the patient is conscious and can open eyes or swallow, but is unable to process sensory input."
+  },
+  {
+    "id": 11,
+    "question": "How does ketamine cause dissociative anesthesia?",
+    "options": [
+      "Antagonistic action at NMDA receptor",
+      "Agonistic action at NMDA receptor",
+      "Antagonistic action at GABA A receptor",
+      "Agonistic action at the GABA B receptor"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Ketamine produces dissociative anesthesia via non-competitive antagonism at the phencyclidine (PCP) site of the NMDA receptor."
+  },
+  {
+    "id": 12,
+    "question": "A young man sustained multiple fractures following an RTA. He is being taken up for damage control surgery. His pulse is 120/min, BP 80/50mmHg, and also has cold extremities. What is the intravenous agent of choice for induction in him?",
+    "options": [
+      "Propofol",
+      "Thiopentone",
+      "Ketamine",
+      "Etomidate"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• In hypovolemic or hypotensive shock, ketamine is the induction agent of choice.\n• It helps maintain arterial pressure, heart rate, and cardiac output via central sympathetic stimulation and inhibition of norepinephrine reuptake."
+  },
+  {
+    "id": 13,
+    "question": "A patient in hemorrhagic shock was shifted for emergency surgery and given ketamine for induction. Why is this drug preferred for use in this situation?",
+    "options": [
+      "Direct sympathomimetic action",
+      "Indirect sympathomimetic action",
+      "Negative inotropic action",
+      "Positive inotropic action"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Ketamine acts via indirect sympathomimetic action by inhibiting the reuptake of both central and peripheral catecholamines, elevating blood pressure and heart rate."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following is a true statement about ketamine?",
+    "options": [
+      "Produces pain on injection",
+      "Contraindicated in asthmatic patients",
+      "Safe in hyperthyroidism",
+      "Produces salivation and lacrimation"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Ketamine administration causes increased salivation and lacrimation, which can be attenuated using an anticholinergic like glycopyrrolate.\n• It does not cause pain on injection, is a bronchodilatator (good for asthma), and is avoided in hyperthyroidism due to exaggerated cardiovascular stimulation."
+  },
+  {
+    "id": 15,
+    "question": "An adolescent boy with bronchial asthma is about to undergo an emergency appendectomy. Which is the intravenous induction agent of choice for him if he has an active wheeze?",
+    "options": [
+      "Thiopentone",
+      "Propofol",
+      "Ketamine",
+      "Etomidate"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• In an actively wheezing asthmatic patient, ketamine is the agent of choice because it acts as a bronchial smooth muscle relaxant.\n• Propofol is preferred for stable asthmatics without active wheezing."
+  },
+  {
+    "id": 16,
+    "question": "Administration of which anesthetic agent is associated with a rise in the intraocular pressure?",
+    "options": [
+      "Thiopentone",
+      "Ketamine",
+      "Propofol",
+      "Desflurane"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Ketamine causes an increase in intraocular pressure (IOP).\n• Therefore, it is contraindicated in open eye injuries or other conditions where increased IOP is detrimental."
+  },
+  {
+    "id": 17,
+    "question": "Which intravenous anesthetic preserves airway reflexes the best?",
+    "options": [
+      "Etomidate",
+      "Ketamine",
+      "Propofol",
+      "Thiopentone"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Airway reflexes (corneal, cough, swallow) are best preserved with ketamine.\n• However, because protective reflexes may be incomplete against aspiration, patients at risk still require intubation."
+  },
+  {
+    "id": 18,
+    "question": "During recovery from anesthesia, a patient started experiencing hallucinations and vivid dreams. Which inducing agent is most likely responsible?",
+    "options": [
+      "Ketamine",
+      "Propofol",
+      "Thiopentone",
+      "Etomidate"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Hallucinations and vivid dreams during recovery are emergence reactions typically associated with the administration of ketamine."
+  },
+  {
+    "id": 19,
+    "question": "What drug can be used to prevent hallucinations and vivid dreams that can occur as an emergence reaction during the anesthesia recovery period?",
+    "options": [
+      "Ketamine",
+      "Atropine",
+      "Propofol",
+      "Midazolam"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Hallucinations and vivid dreams during recovery from anesthesia are manifestations of emergence reactions following ketamine administration.\n• Benzodiazepines, particularly midazolam, are the most effective group of drugs used in the prevention and treatment of these emergence reactions."
+  },
+  {
+    "id": 20,
+    "question": "In which of the following patients can you safely administer ketamine?",
+    "options": [
+      "1 & 5 only",
+      "2, 3 & 5 only",
+      "2 & 3 only",
+      "2 & 5 only"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Ketamine increases heart rate, arterial pressure, and cardiac output via central sympathetic stimulation and norepinephrine reuptake inhibition.\n• Contraindications for ketamine include raised intracranial pressure, open globe injuries, vascular aneurysm surgery, psychiatric history (schizophrenia), hyperthyroidism, and ischemic heart disease."
+  },
+  {
+    "id": 21,
+    "question": "A 36-year-old housewife is scheduled for an excision biopsy of a breast lump under general anaesthesia. The procedure is planned on an outpatient basis. Which is the intravenous induction agent of choice for her?",
+    "options": [
+      "Ketamine",
+      "Thiopentone",
+      "Propofol",
+      "Etomidate"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Propofol is the IV induction agent of choice for ambulatory or daycare anesthesia due to its rapid onset and fast, clear-headed recovery.\n• It also possesses antiemetic properties, reducing postoperative nausea and vomiting (PONV)."
+  },
+  {
+    "id": 22,
+    "question": "Which is the muscle relaxant of choice in patients posted for daycare surgery?",
+    "options": [
+      "Succinylcholine",
+      "Rocuronium",
+      "Vecuronium",
+      "Pancuronium"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Rocuronium is an intermediate-acting non-depolarizing muscle relaxant with a rapid onset (approximately 90 seconds).\n• Its action can be quickly reversed using sugammadex.\n• Succinylcholine is the shortest acting but is discouraged in daycare surgery due to a high incidence of postoperative myalgia."
+  },
+  {
+    "id": 23,
+    "question": "A 45-year-old man is posted for inguinal hernia surgery. Which is the anesthetic technique of choice in order to perform fast-track surgery on him?",
+    "options": [
+      "General anesthesia",
+      "Spinal anesthesia",
+      "Epidural anesthesia",
+      "Infiltration anesthesia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Infiltration anesthesia (such as an inguinal field block) is ideal for fast-track inguinal hernia repair.\n• It provides adequate surgical anesthesia while minimizing complications and length of hospital stay compared to regional or general anesthesia."
+  },
+  {
+    "id": 24,
+    "question": "Which effect of ambulatory anesthesia most commonly persists after the patient is discharged?",
+    "options": [
+      "Myalgia",
+      "Drowsiness",
+      "Sore throat",
+      "Headache"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Drowsiness is the most common adverse effect and side effect that persists after discharge following ambulatory or daycare anesthesia.\n• Other common lingering side effects in decreasing order include sore throat, myalgia, headache, dizziness, and nausea."
+  },
+  {
+    "id": 25,
+    "question": "Which of the following intravenous anesthetics can be used to reduce postoperative pain?",
+    "options": [
+      "Thiopentone",
+      "Propofol",
+      "Ketamine",
+      "Etomidate"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Ketamine can be used to reduce postoperative pain because it produces profound analgesia and inhibits nociceptive central hypersensitization via NMDA receptor antagonism."
+  },
+  {
+    "id": 26,
+    "question": "Which of the following intravenous anesthetics is hypertensive?",
+    "options": [
+      "Thiopentone",
+      "Ketamine",
+      "Etomidate",
+      "Propofol"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Ketamine causes hypertension and tachycardia due to central stimulation of the sympathetic nervous system and inhibition of norepinephrine reuptake.\n• Thiopentone, propofol, and etomidate all cause a fall in arterial blood pressure."
+  },
+  {
+    "id": 27,
+    "question": "Which class of compounds does ketamine belong to?",
+    "options": [
+      "Amphetamine",
+      "Barbiturates",
+      "Phencyclidines",
+      "Butyrophenones"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Ketamine is an arylcyclohexylamine, which is a congener and derivative of phencyclidine.\n• It produces dissociative anesthesia primarily through antagonistic action at the phencyclidine site of the NMDA receptor."
+  }
+]

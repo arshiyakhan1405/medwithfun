@@ -1,0 +1,341 @@
+[
+  {
+    "id": 1,
+    "question": "In an average young adult male, percentage of the bodyweight is water?",
+    "options": [
+      "40",
+      "50",
+      "60",
+      "70"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Total body water constitutes the highest proportion of body weight.\n• In an average young adult male, water accounts for approximately 60% of the body weight."
+  },
+  {
+    "id": 2,
+    "question": "If the total body water is 60% of the body weight, what are the proportions of ECF and ICF?",
+    "options": [
+      "20,40",
+      "30, 30",
+      "40, 20",
+      "10, 50"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• When expressed as a percentage of body weight, 40% is ICF (2/3 of total body water) and 20% is ECF (1/3 of total body water).\n• The standard 60-40-20 rule governs total body water, ICF, and ECF distribution."
+  },
+  {
+    "id": 3,
+    "question": "A 60 kg adult male has a haematocrit reading of 40% and a plasma volume of 3L. What is his total blood volume in L?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Total blood volume in a normal adult male is approximately 5 litres.\n• Haematocrit is 40%, which equals 0.4."
+  },
+  {
+    "id": 4,
+    "question": "What is the volume of blood in ml, in a child per kg body weight?",
+    "options": [
+      "70-80",
+      "100-150",
+      "150-200",
+      "200-150"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The total blood volume of a child is approximately 75-80 ml/kg.\n• In the neonatal period, it is about 85 ml/kg, rising to a peak of 105 ml/kg by the end of the first month before decreasing."
+  },
+  {
+    "id": 5,
+    "question": "What is the water content of lean body mass is (in mL/100g of tissue)?",
+    "options": [
+      "40",
+      "50",
+      "60",
+      "70"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The water content of lean body tissue remains constant at 71-72 mL/100 g of tissue.\n• Lean body mass equals total body mass minus adipose tissue mass, bone mass, and non-adipose tissue fat mass."
+  },
+  {
+    "id": 6,
+    "question": "How do we measure the volume of distribution of body fluid compartments?",
+    "options": [
+      "Dye dilution method",
+      "Kety method",
+      "Fick's principle",
+      "None"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The volume of a fluid compartment in the body is measured using the indicator (dye)-dilution method.\n• This method is based on the conservation of mass principle."
+  },
+  {
+    "id": 7,
+    "question": "500 mg of mannitol was injected out of which 10% is excreted. After equilibrium, plasma concentration is 3.2 mg/100 ml. Calculate ECF Volume (L).",
+    "options": [
+      "10",
+      "14",
+      "42",
+      "52"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Amount injected = 500 mg; 10% excreted = 50 mg; amount diluted in ECF = 450 mg.\n• Using the dye-dilution formula V = Amount injected / Concentration, ECF volume is calculated as approximately 14 L."
+  },
+  {
+    "id": 8,
+    "question": "10 g of inulin is injected IV and after equilibrium the concentration of inulin in plasma is 50mg/100ml. If 10% of the inulin is excreted, what is the ECF volume?",
+    "options": [
+      "1.8 L",
+      "18 L",
+      "2.4 L",
+      "24 L"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Amount injected = 10 g; 10% excreted = 1 g; amount remaining in ECF = 9 g.\n• Plasma concentration = 50 mg/100ml = 0.05 g/100ml. Volume = (9 g / 0.05 g) * 100 = 18000 ml = 18 L."
+  },
+  {
+    "id": 9,
+    "question": "Of the following compartment and indicator combinations which is true?",
+    "options": [
+      "Plasma volume-Tritium oxide",
+      "RBC volume-Evans' blue",
+      "ECF volume-Sodium thiosulphate",
+      "Total body water-Cannot be measured directly."
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Sodium thiosulfate, radioactive sodium, and inulin are standard markers used to estimate ECF volume.\n• Tritium oxide and D2O measure total body water, Evans blue measures plasma volume."
+  },
+  {
+    "id": 10,
+    "question": "A dye X which measures the plasma volume is replaced by dye Y which can diffuse out of the capillaries. Which of the following is true regarding the newly measured plasma volume?",
+    "options": [
+      "It is falsely high",
+      "It is falsely low",
+      "It remains the same",
+      "Insufficient information given"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Dye X measures plasma volume as it remains within the blood vessels.\n• Dye Y diffuses out of capillaries into the interstitial space, expanding the apparent volume of distribution.\n• Therefore, using dye Y instead of dye X yields a falsely high measurement for plasma volume."
+  },
+  {
+    "id": 11,
+    "question": "Interstitial fluid volume is best measured using a combination of which two dyes?",
+    "options": [
+      "Inulin and Evans blue",
+      "Evans blue and D2O",
+      "Tritium oxide and Inulin",
+      "D2O and Mannitol"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Interstitial fluid volume cannot be measured directly and is calculated as ECF volume minus plasma volume.\n• ECF volume is best measured using inulin.\n• Plasma volume is best measured using Evans blue (T-1824)."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following is higher in the ECF compared to ICF?",
+    "options": [
+      "K+",
+      "Proteins",
+      "Phosphate",
+      "pH"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The pH of ECF is 7.4, whereas the pH of ICF is 7.0.\n• There is continuous generation of H+ ions in the ICF due to various metabolic processes.\n• Therefore, pH is higher in the ECF compared to the ICF."
+  },
+  {
+    "id": 13,
+    "question": "Which of the following is the most abundant intracellular anion?",
+    "options": [
+      "Phosphate",
+      "Protein",
+      "Chloride",
+      "Bicarbonate"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Phosphate is the most abundant intracellular anion.\n• In ICF, major cation is K+ and major anion is phosphate.\n• In ECF, major cation is Na+ and major anion is Cl-."
+  },
+  {
+    "id": 14,
+    "question": "How many grams of NaCl make 1 mole of NaCl?",
+    "options": [
+      "58.5",
+      "56.5",
+      "57.5",
+      "50.5"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A mole is the gram-molecular weight of a substance.\n• The atomic weight of Na is 23 and Cl is 35.5.\n• Therefore, 1 mole of NaCl = 23 g + 35.5 g = 58.5 g."
+  },
+  {
+    "id": 15,
+    "question": "How much is one equivalent of calcium (molecular weight = 40)?",
+    "options": [
+      "20g",
+      "30g",
+      "40g",
+      "50g"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• One equivalent is 1 mole of an ionized substance divided by its valency.\n• For calcium, 1 mole is 40g and its valency is 2.\n• Therefore, 1 equivalent of calcium = 40 / 2 = 20g."
+  },
+  {
+    "id": 16,
+    "question": "The unit expressing the concentration of osmotically active particles is______",
+    "options": [
+      "Mole",
+      "Equivalent",
+      "Osmole",
+      "Valency"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The concentration of osmotically active particles is expressed in osmoles.\n• Normal plasma osmolality ranges from 280 to 290 mosm/kg H2O."
+  },
+  {
+    "id": 17,
+    "question": "A female patient was infused with a solution which leads to rapid lysis of the RBCs. Which solution was most likely infused?",
+    "options": [
+      "150 mmol/L NaCl",
+      "300 mmol/L mannitol",
+      "350 mmol/L mannitol",
+      "300 mmol/L urea"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Urea is a highly permeable solute; 300 mmol/L urea behaves as a hypotonic solution in terms of effective osmoles.\n• Urea diffuses rapidly into RBCs, causing water to follow and resulting in cell swelling and lysis.\n• Isotonic 150 mmol/L NaCl and hypertonic mannitol solutions do not cause rapid RBC lysis."
+  },
+  {
+    "id": 18,
+    "question": "Normal osmolarity of plasma is mainly due to ________.",
+    "options": [
+      "Na+",
+      "Glucose",
+      "Cl-",
+      "Plasma Proteins"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Normal plasma osmolarity (~290 mOsm/L) is primarily due to Na+ and its accompanying anions (Cl- and HCO3-).\n• Sodium and its associated anions account for about 94% of the ECF solutes contributing to osmolarity."
+  },
+  {
+    "id": 19,
+    "question": "Plasma proteins contribute only slightly to the total number of osmotically active particles because",
+    "options": [
+      "High molar concentration, high molecular weight",
+      "Low molar concentration, low molecular weight",
+      "Low molar concentration, high molecular weight",
+      "High molar concentration, low molecular weight"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Although plasma proteins have a very high molecular weight (e.g., ~67,000 g for albumin), their molar concentration in plasma is extremely low.\n• Since molar concentration determines the number of osmoses per liter, plasma proteins contribute minimally (about ~1 mOsm) to the total plasma osmolality."
+  },
+  {
+    "id": 20,
+    "question": "Daily water loss in sweat during normal activities is (ml)",
+    "options": [
+      "50-100",
+      "300-400",
+      "500-700",
+      "1000-1200"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Normal sweat volume under non-extreme environmental and physical activity conditions is approximately 100 ml/day.\n• In hot weather or heavy exercise, fluid loss through sweat can dramatically increase to 1 to 2 L/hour."
+  },
+  {
+    "id": 21,
+    "question": "Which type of disturbance of body fluids is observed in sweating?",
+    "options": [
+      "Isosmotic volume contraction",
+      "Hyperosmotic volume contraction",
+      "Hyposmotic volume contraction",
+      "Isosmotic volume expansion"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Sweat is hyposmotic (contains more water relative to salt), meaning sweating causes a loss of hypotonic fluid.\n• Loss of hypotonic fluid concentrates the ECF, leading to hyperosmotic volume contraction.\n• Water shifts from ICF to ECF to re-establish osmotic equilibrium, reducing ICF volume and increasing both ECF and ICF osmolality."
+  },
+  {
+    "id": 22,
+    "question": "A 73-year-old diabetic man is brought to the emergency with an altered sensorium. He is dehydrated and his blood glucose is 550mg/dl. A hyperosmolar, hyperglycemic state is suspected. Which of the given formulae can correctly evaluate his serum osmolality?",
+    "options": [
+      "2 x sodium + (BUN/18) + (glucose/2.8)",
+      "2 x sodium + (glucose/18) + (BUN/2.8)",
+      "3 x sodium + (BUN/9) + (glucose/2.8)",
+      "3 x sodium + (glucose/9) + (BUN/2.8)"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Serum osmolality is calculated using the formula: 2[Na+] + (Glucose/18) + (BUN/2.8).\n• Sodium and its accompanying anions primarily determine plasma osmolality, with contributions from glucose and blood urea nitrogen (BUN) factoring in conversion constants based on molecular weight."
+  },
+  {
+    "id": 23,
+    "question": "Addition of 500 mL of hypertonic saline to the extracellular fluid leads to",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The provided image represents Darrow-Yannet diagrams which illustrate changes in fluid volume and osmolarity across compartments.\n• Adding a hypertonic solution directly increases ECF osmolarity and volume.\n• The osmotic gradient causes water to shift out of the ICF into the ECF until osmotic equilibrium is restored, resulting in increased ECF volume/osmolarity and decreased ICF volume with increased ICF osmolarity.",
+    "image": "/images/physiology/ch5_fig1.png"
+  },
+  {
+    "id": 24,
+    "question": "The following Darrow Yannet diagram is suggestive of which condition? ( dotted line denotes the change caused by the condition)",
+    "options": [
+      "SIADH",
+      "Diarrhoea",
+      "Diabetes Insipidus",
+      "Adrenal Insufficiency"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• SIADH involves excessive ADH secretion, leading to abnormal water retention in the body.\n• This causes an increase in ECF volume and a drop in ECF osmolality (hyposmotic volume expansion).\n• Water moves into the ICF until osmotic equilibrium is restored, increasing both ICF volume and decreasing ICF osmolality.",
+    "image": "/images/physiology/ch5_fig2.png"
+  },
+  {
+    "id": 25,
+    "question": "The following Darrow Yannet diagram is suggestive of which condition? Note : The solid line is the original fluid compartment and the colour shaded compartment within the dotted line denotes the change caused by the condition.",
+    "options": [
+      "Excessive sweating",
+      "Adrenal Insufficiency",
+      "Diarrhoea",
+      "SIADH"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Adrenal insufficiency (such as Addison's disease) causes aldosterone deficiency, which leads to excessive renal sodium loss (hypo-osmotic fluid loss).\n• This condition results in hypo-osmotic volume contraction, where ECF osmolarity and volume decrease, and a shift of water into ICF leads to increased ICF volume with reduced ICF osmolarity.",
+    "image": "/images/physiology/ch5_fig3.png"
+  },
+  {
+    "id": 26,
+    "question": "Various safety factors prevent excessive fluid accumulation in the interstitial spaces. Total safety factor against edema is (mmHg)",
+    "options": [
+      "7",
+      "17",
+      "27",
+      "37"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The total safety factor against edema in normal human tissues is approximately 17 mmHg.\n• Individual safety factors include: negative interstitial fluid pressure compliance (~3 mmHg), increased lymph flow (~7 mmHg), and protein washdown from interstitial spaces (~7 mmHg)."
+  },
+  {
+    "id": 27,
+    "question": "You are an intern and want to determine the quantity of IV fluids needed for a patient. How much amount of transient loss/insensible loss per day would you account for in your calculations?",
+    "options": [
+      "150-200 ml",
+      "500-600 ml",
+      "200-350 ml",
+      "350-400 ml"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Insensible water loss through the skin and lungs occurs continuously regardless of sweating and averages about 600 to 700 ml/day (commonly cited around 500-600 ml).\n• This mandatory fluid loss must be accounted for when calculating daily maintenance IV fluids."
+  },
+  {
+    "id": 28,
+    "question": "I-125 labelled albumin is used for measurement of:",
+    "options": [
+      "Plasma volume",
+      "Interstitial fluid volume",
+      "ICF",
+      "ECF"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Radio-labelled albumin (such as I-125 or I-131 labelled albumin) binds to plasma proteins and is the most commonly used substance to directly measure plasma volume."
+  }
+]

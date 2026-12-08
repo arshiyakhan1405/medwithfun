@@ -1,0 +1,184 @@
+[
+  {
+    "id": 1,
+    "question": "What is the protein coat covering the nucleic acid in a virion known as?",
+    "options": [
+      "Capsid",
+      "Peplomer",
+      "Envelope",
+      "Tegument"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The protein coat covering the nucleic acid in a virion is called the capsid.\n• Nucleocapsid refers to the capsid enclosing the nucleic acid.\n• Tegument is a proteinaceous structure between the envelope and capsid.\n• Peplomers are virus-encoded glycoproteins on the outer surface of the envelope."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following viruses has a single-stranded DNA?",
+    "options": [
+      "Poxvirus",
+      "Parvovirus",
+      "Picornavirus",
+      "Reovirus"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Parvovirus has a single-stranded DNA genome.\n• All other major DNA viruses are double-stranded.\n• Parvovirus is the smallest DNA virus infecting humans."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following is false regarding enveloped viruses?",
+    "options": [
+      "Ether sensitive",
+      "Heat labile",
+      "Susceptible to bile salts",
+      "Lipid is viral coded"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The lipid of enveloped viruses is largely of host-cell origin, whereas proteins are virus-coded.\n• Enveloped viruses are generally ether sensitive, heat labile, and susceptible to bile salts."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following is an enveloped virus?",
+    "options": [
+      "Reovirus",
+      "Hepatitis A virus",
+      "Hepatitis C virus",
+      "Adenovirus"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Hepatitis C virus is an enveloped virus containing a linear, single-stranded RNA genome.\n• Reovirus, Hepatitis A virus, and Adenovirus are non-enveloped viruses."
+  },
+  {
+    "id": 5,
+    "question": "A patient in the ICU requires fresh frozen plasma (FFP). The FFP that arrives from the blood bank is labeled as Solvent/Detergent plasma, which destroys lipid-enveloped viruses. Which of the following viral infections is the patient still susceptible to?",
+    "options": [
+      "Human immunodeficiency virus",
+      "Hepatitis A virus",
+      "Hepatitis B virus",
+      "Hepatitis C virus"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Solvent/Detergent (SD) plasma destroys lipid-enveloped viruses like HIV, HBV, and HCV.\n• Hepatitis A virus is a non-enveloped virus and is resistant to SD treatment, leaving patients susceptible to it."
+  },
+  {
+    "id": 6,
+    "question": "In which of the following viruses is a segmented genome found?",
+    "options": [
+      "Filovirus",
+      "Orthomyxovirus",
+      "Retrovirus",
+      "Poliovirus"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A segmented genome is a hallmark of Orthomyxoviruses (e.g., Influenza virus, which has 8 segments).\n• Other examples include Arenaviruses, Rotaviruses, and Bunyaviruses."
+  },
+  {
+    "id": 7,
+    "question": "A 6-year-old with HIV is brought with complaints of the rash shown below. Where does DNA replication occur in the viruses falling in the same family as the microbe causing this rash?",
+    "options": [
+      "Host cytoplasm",
+      "Host nucleus",
+      "Viral cytoplasm",
+      "Viral nucleus"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The rash and presentation suggest molluscum contagiosum caused by Molluscum contagiosum virus, a member of the Poxviridae family.\n• Poxviruses are unique among DNA viruses in that their replication occurs entirely in the host cytoplasm.",
+    "image": "/images/microbiology/ch21_fig1.png"
+  },
+  {
+    "id": 8,
+    "question": "An epidemic involving an ss-RNA virus with 3'-5' RNA has broken out in West Africa. Which of the following enzymes do such viruses use in genome replication?",
+    "options": [
+      "DNA-dependent RNA polymerase",
+      "RNA replicase",
+      "Reverse transcriptase",
+      "Taq polymerase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• An ss-RNA virus with a 3'-5' orientation is a negative-sense single-stranded RNA virus.\n• Negative-sense RNA viruses require RNA replicase (RNA-dependent RNA polymerase) packaged within the virion for replication."
+  },
+  {
+    "id": 9,
+    "question": "The virus shown below was suspected to be the cause of a deadly hemorrhagic fever outbreak in Guinea in March 2021. How is it transmitted?",
+    "options": [
+      "Direct contact with infected body fluids",
+      "Mosquito-borne",
+      "Food-borne",
+      "Air-borne"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The image shows the Ebola virus, a filamentous negative-sense ssRNA virus belonging to Filoviridae.\n• Ebola is transmitted primarily through direct contact with infected body fluids.",
+    "image": "/images/microbiology/ch21_fig2.png"
+  },
+  {
+    "id": 10,
+    "question": "An elderly diabetic man presents with a complaints of fever, cough and difficulty in breathing for the past 3 days. He gives a history of international travel 10 days back. Laboratory reports show positive for COVID-19. What is the symmetry of the causative virus?",
+    "options": [
+      "Naked helical symmetry",
+      "Icosahedral symmetry",
+      "Enveloped helical symmetry",
+      "Complex symmetry"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• COVID-19 is caused by SARS-CoV-2 (Coronaviridae family).\n• Coronaviruses are enveloped RNA viruses characterized by an enveloped helical nucleocapsid."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following statements is false regarding symmetry of viruses?",
+    "options": [
+      "Viral symmetry is studied by heavy metals stains.",
+      "The most efficient closed shell sub-unit arrangement is icosahedral.",
+      "Icosahedral symmetry involves 12 faces and 20 vertices.",
+      "It is not possible for 'empty' helical particles to form"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Icosahedral symmetry actually consists of 20 faces and 12 vertices, not 12 faces and 20 vertices.\n• Heavy metal stains are standard for negative staining in electron microscopy of viruses."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following viruses shows an enveloped icosahedral symmetry?",
+    "options": [
+      "Rubella virus",
+      "Influenza virus",
+      "Measles virus",
+      "Poxvirus"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Rubella virus is an example of a virus that displays enveloped icosahedral symmetry."
+  },
+  {
+    "id": 13,
+    "question": "An immunologist is working on growing the influenza virus for vaccine production at the National Institute of Virology, Pune. Which of the following sites is used for the given purpose in a fertilized egg?",
+    "options": [
+      "4",
+      "1",
+      "2",
+      "3"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Allantoic cavity inoculation (site 1) is routinely used for the growth and replication of influenza virus for vaccine production in embryonated eggs."
+  },
+  {
+    "id": 14,
+    "question": "Quantitative infectivity assay of viruses is done by _______.",
+    "options": [
+      "Egg inoculation",
+      "Hemadsorption",
+      "Plaque assay",
+      "Electron microscopy"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Plaque assay is a biological method used to perform quantitative infectivity assays of viruses by measuring infectious virus particles."
+  },
+  {
+    "id": 15,
+    "question": "Which virus causes the cytopathic effect of syncytium formation?",
+    "options": [
+      "SV 40",
+      "Enteroviruses",
+      "Measles virus",
+      "Adeno virus"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Measles virus characteristically causes the cytopathic effect known as syncytium formation (multinucleated giant cells)."
+  }
+]

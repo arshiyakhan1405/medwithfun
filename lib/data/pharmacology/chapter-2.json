@@ -1,0 +1,621 @@
+[
+  {
+    "id": 1,
+    "question": "Neurotransmitters like noradrenaline, adrenaline, and dopamine act on:",
+    "options": [
+      "Single-pass transmembrane receptors",
+      "Nuclear receptors",
+      "Seven-pass transmembrane receptors",
+      "Ligand-gated receptors"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Noradrenaline, adrenaline, and dopamine act on G-protein-coupled receptors (GPCRs).\n• These are characterized by a bundle of seven alpha-helical transmembrane domains."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following statements is true about G-protein-coupled receptors?",
+    "options": [
+      "G proteins bind to hormones on the cell surface.",
+      "All the three subunits alpha, beta and gamma should bind to each other for G proteins to act.",
+      "G proteins act as inhibitory and excitatory because of differences in the alpha subunit.",
+      "G protein is bound to GTP in resting state."
+    ],
+    "correctAnswer": 2,
+    "explanation": "• G proteins act as either excitatory (Gs, Gq) or inhibitory (Gi) primarily due to differences in the alpha subunit.\n• In the resting state, the alpha subunit is bound to GDP, not GTP.\n• G-protein-coupled receptors have the hormone-binding domain on the extracellular surface, which then interacts with the G protein."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following GPCRs does not act via the K+ channel?",
+    "options": [
+      "Angiotensin 1 receptor",
+      "Muscarinic M2 receptor",
+      "Dopamine D2 receptor",
+      "Serotonin 5 HT1 receptor"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Angiotensin 1 receptor acts via Ca2+ channels, not K+ channels.\n• GPCRs that act via G-protein-coupled inwardly-rectifying potassium channels (GIRKs) include M2 muscarinic, A1 adenosine, alpha 2 adrenergic, D2 dopamine, and 5HT1 serotonin receptors."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following is an example of a GPCR?",
+    "options": [
+      "Muscarinic",
+      "Nicotinic",
+      "GABA-A",
+      "Insulin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Muscarinic receptors are G-protein-coupled receptors (M1 to M5).\n• Nicotinic and GABA-A receptors are ion channel-coupled receptors.\n• Insulin receptor is a tyrosine kinase receptor."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following is an ion channel receptor?",
+    "options": [
+      "Nicotinic cholinergic receptor",
+      "Muscarinic cholinergic receptor",
+      "Beta adrenergic receptors",
+      "Opioid receptors"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Nicotinic cholinergic receptors (both Nm and Nn) are ligand-gated ion channels.\n• Muscarinic cholinergic, beta-adrenergic, and opioid receptors are G-protein-coupled receptors."
+  },
+  {
+    "id": 6,
+    "question": "All of the following agents act by intracellular receptors except ______",
+    "options": [
+      "Thyroid hormones",
+      "Vitamin D",
+      "Insulin",
+      "Steroid"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Insulin receptors belong to transmembrane enzyme-linked receptors (receptor tyrosine kinases).\n• Thyroid hormones, Vitamin D, and steroids act via intracellular receptors."
+  },
+  {
+    "id": 7,
+    "question": "Which among the following is not a second messenger?",
+    "options": [
+      "Cyclic AMP",
+      "Guanylyl cyclase",
+      "Diacylglycerol",
+      "Inositol triphosphate"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Guanylyl cyclase is an enzyme that converts GTP to cGMP, making it an enzyme rather than a second messenger.\n• Known second messengers include cyclic AMP, cyclic GMP, calcium, diacylglycerol, and inositol triphosphate."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following hormones act through the receptor shown in the image below?",
+    "options": [
+      "Insulin",
+      "Somatostatin",
+      "Cholecystokinin",
+      "Vasopressin (V1 receptor)"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Insulin acts through tyrosine kinase signaling receptors.\n• Other hormones using tyrosine kinase signaling include growth hormone, growth factors like VEGF, PDGF, FGF, NGF, prolactin, and leptin.",
+    "image": "/images/pharmacology/ch2_fig1.png"
+  },
+  {
+    "id": 9,
+    "question": "A patient with congestive heart failure is being treated with an intravenous infusion of nesiritide. Which of the following receptors does this drug act through?",
+    "options": [
+      "G-protein coupled receptors",
+      "Tyrosine kinase receptors",
+      "JAK-STAT receptors",
+      "Ligand-gated guanylyl cyclase receptor"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Nesiritide is recombinant B-type natriuretic peptide (BNP).\n• Natriuretic peptide receptors are transmembrane ligand-gated guanylyl cyclase receptors (ANP and BNP act on NPR-A; CNP acts on NPR-B)."
+  },
+  {
+    "id": 10,
+    "question": "JAK/STAT is a signal transducer for which of the following receptors?",
+    "options": [
+      "G protein coupled receptors",
+      "Ion channels",
+      "Transmembrane receptors",
+      "Nuclear receptors"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• JAK/STAT acts as a signal transducer for transmembrane receptors lacking intrinsic enzymatic activity (such as cytokine and interleukin receptors).\n• Binding leads to receptor dimerization, association with JAK, phosphorylation, and subsequent gene regulation by STAT."
+  },
+  {
+    "id": 11,
+    "question": "Adrenaline is used to treat histamine-induced bronchoconstriction in a patient with brittle asthma. What is this type of antagonism called?",
+    "options": [
+      "Physiological antagonism",
+      "Chemical antagonism",
+      "Competitive antagonism",
+      "Uncompetitive antagonism"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Adrenaline and histamine act on bronchial muscles as physiological (functional) antagonists.\n• Histamine acts on H1 receptors causing bronchoconstriction, while adrenaline acts on beta-2 receptors causing bronchodilation.\n• Two drugs acting on different receptors to produce opposing pharmacological effects constitute physiological or functional antagonism."
+  },
+  {
+    "id": 12,
+    "question": "Diamox is given to a patient with glaucoma. It is a non-competitive inhibitor of the carbonic anhydrase enzyme. Which of the following would be the effect of this drug?",
+    "options": [
+      "Decrease in Vmax",
+      "Decrease in Km",
+      "Decrease in both Km and Vmax",
+      "No change in Vmax"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Non-competitive inhibitors bind to a site other than the active site (allosteric site) of the enzyme.\n• This binding reduces the catalytic property of the enzyme, leading to a decrease in Vmax.\n• The affinity of the enzyme for the substrate is not altered, so Km remains unchanged."
+  },
+  {
+    "id": 13,
+    "question": "Letrozole, a competitive inhibitor of the enzyme aromatase is prescribed to a patient with breast cancer. Which of the following is true about this type of antagonism?",
+    "options": [
+      "Antagonism cannot be completely reversed by increased dose of the agonist",
+      "An agonist cannot displace an antagonist from the receptor",
+      "Agonists and antagonists bind to the same receptor",
+      "Dose response curve shifts to the left in the presence of an antagonist"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• In competitive antagonism, both the agonist and antagonist compete to bind to the same active site on the receptor.\n• High concentrations of the agonist can overcome the competitive antagonism and displace the antagonist.\n• The dose-response curve in competitive antagonism shifts to the right without a change in maximum efficacy."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following statements is true regarding the dose-response curve shown in the image below?",
+    "options": [
+      "C is competitive antagonist",
+      "C is more potent than A",
+      "B is more potent than A",
+      "B is competitive antagonist"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Drug B is a competitive antagonist, which shifts the dose-response curve to the right.\n• Drug C is a non-competitive antagonist, which causes a flattening of the dose-response curve (depression of maximal efficacy).\n• Potency is determined by the position of the curve along the dose axis, where curves positioned further to the left indicate higher potency.",
+    "image": "/images/pharmacology/ch2_fig2.png"
+  },
+  {
+    "id": 15,
+    "question": "Which of the following is a true statement regarding inverse agonists?",
+    "options": [
+      "Binds to the receptor and causes maximum action",
+      "Binds to the receptor and causes opposite action to that of agonist",
+      "Binds to the receptor and causes no action",
+      "Binds to the receptor and causes submaximal action"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Inverse agonists bind to the receptor and induce a functional change that results in an action opposite to that of an agonist.\n• They have an intrinsic activity ranging from 0 to -1.\n• Unlike neutral antagonists which block constitutive activity, inverse agonists actively reduce baseline receptor activity below resting levels."
+  },
+  {
+    "id": 16,
+    "question": "A patient with symptoms of psychosis is prescribed aripiprazole. Which of the following best describes this drug?",
+    "options": [
+      "No intrinsic activity and high affinity for D2 receptor",
+      "High intrinsic activity and no affinity for D2 receptor",
+      "Low intrinsic activity and high affinity for D2 receptor",
+      "High intrinsic activity and low affinity for D2 receptor"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Aripiprazole is a partial agonist at D2 receptors, possessing low intrinsic activity and high affinity.\n• Partial agonists can act as antagonists in the presence of a full agonist by occupying the receptor and preventing maximal response.\n• This property makes aripiprazole useful in treating conditions like schizophrenia where dopamine overactivity needs to be modulated."
+  },
+  {
+    "id": 17,
+    "question": "What type of antagonism is shown by drugs A and B in the following dose-response curve?",
+    "options": [
+      "Competitive antagonism",
+      "Noncompetitive antagonism",
+      "Uncompetitive antagonism",
+      "Cannot be determined"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A parallel rightward shift of the agonist dose-response curve is characteristic of competitive antagonism.\n• Increasing the dose of the agonist can overcome a competitive antagonist to achieve the same maximal response.\n• In contrast, non-competitive antagonism results in a depression of the maximal response (flattening of the curve).",
+    "image": "/images/pharmacology/ch2_fig3.png"
+  },
+  {
+    "id": 18,
+    "question": "The graph below shows the relationship between the log(dose) and the response of three drugs, A, B, and C. Which of these drugs has the highest potency?",
+    "options": [
+      "A",
+      "B",
+      "Both A and B",
+      "C"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Potency is defined as the concentration or amount of drug required to produce a given biological response.\n• A curve positioned further to the left on a log dose-response plot represents a higher potency.\n• Therefore, Drug A has the highest potency among the evaluated options.",
+    "image": "/images/pharmacology/ch2_fig4.png"
+  },
+  {
+    "id": 19,
+    "question": "Which of the following statements is true about the given dose-response curve?",
+    "options": [
+      "Drug B is the most potent.",
+      "Drug B is the most efficacious.",
+      "Drug C is more efficacious than drug D.",
+      "Drug A is more potent than drug B."
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Potency is assessed by the position of the dose-response curve along the horizontal axis, with curves further left indicating higher potency.\n• Drug B being positioned to the left of other comparative curves signifies it requires a lower dose to achieve the target effect.\n• Efficacy, meanwhile, relates to the maximal height of the response curve.",
+    "image": "/images/pharmacology/ch2_fig5.png"
+  },
+  {
+    "id": 20,
+    "question": "Which of the following statements regarding the potency and efficacy of a drug is not true?",
+    "options": [
+      "In a clinical setup, efficacy is more important than potency",
+      "In the log dose response curve, the height of the curve corresponds with efficacy",
+      "ED50 of the drug corresponds to the efficacy",
+      "Drugs that produce a similar pharmacological effect can have different levels of efficacy"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• ED50 (median effective dose) is a measure of drug potency, not efficacy.\n• Potency relates to the dose required to produce a specific response, whereas efficacy relates to the maximum effect achievable.\n• The height of the log dose-response curve directly reflects the maximum efficacy of the drug."
+  },
+  {
+    "id": 21,
+    "question": "Which of the following shows a U-shaped dose-response curve?",
+    "options": [
+      "Vitamins",
+      "Anti-cancer drugs",
+      "Steroids",
+      "Chelators"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Vitamins and essential metals show a U-shaped dose-response curve.\n• At low doses, deficiency causes adverse effects, while very high doses lead to toxicity.\n• The optimal range maintains homeostasis between these two extremes."
+  },
+  {
+    "id": 22,
+    "question": "What does the area between the dotted lines in this graph indicate?",
+    "options": [
+      "Median effective dose",
+      "Median lethal dose",
+      "Therapeutic index",
+      "Therapeutic window"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The area between the dotted lines indicates the therapeutic window.\n• It represents the range of steady-state concentrations providing therapeutic efficacy with minimal toxicity.",
+    "image": "/images/pharmacology/ch2_fig6.png"
+  },
+  {
+    "id": 23,
+    "question": "Therapeutic index is used for assessing which of the following factors?",
+    "options": [
+      "Safety",
+      "Efficacy",
+      "Potency",
+      "Toxicity"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Therapeutic index (TI) is a measure of drug safety.\n• It is calculated as the ratio of median lethal dose (LD50) or median toxic dose (TD50) to median effective dose (ED50)."
+  },
+  {
+    "id": 24,
+    "question": "Therapeutic index is calculated with which of the following equations?",
+    "options": [
+      "ED50/LD50",
+      "LD50/ED50",
+      "ED50-LD50",
+      "ED50 X LD50"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Therapeutic index = LD50 / ED50 (or TD50 / ED50).\n• A higher LD50 compared to ED50 indicates a safer drug."
+  },
+  {
+    "id": 25,
+    "question": "Calculate the therapeutic index of a drug whose dose-response curves are plotted as shown below:",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "8"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• From the graph, LD50 = 400 and ED50 = 100.\n• Therapeutic Index = LD50 / ED50 = 400 / 100 = 4.",
+    "image": "/images/pharmacology/ch2_fig7.png"
+  },
+  {
+    "id": 26,
+    "question": "Therapeutic drug monitoring is required in all except ______.",
+    "options": [
+      "Phenytoin",
+      "Metformin",
+      "Tacrolimus",
+      "Cylcosporine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Metformin does not have a narrow therapeutic index, and its effect on blood glucose is easily measured.\n• Drugs like phenytoin, tacrolimus, and cyclosporine require strict therapeutic drug monitoring due to narrow safety margins."
+  },
+  {
+    "id": 27,
+    "question": "Which of the following statements about pharmacogenetics is correct?",
+    "options": [
+      "It refers to the effect of drugs on genetic expression",
+      "It refers to the genetic basis of variability in drug response",
+      "It is not synonymous with pharmacogenomics",
+      "Drug metabolism is not a highly heritable trait"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Pharmacogenetics refers to the study of the genetic basis for variability in drug response.\n• It explains why different patients respond differently to the same medication."
+  },
+  {
+    "id": 28,
+    "question": "A 23-year-old male is diagnosed with G6PD deficiency. Which of the following drugs is not contraindicated in his condition?",
+    "options": [
+      "Cotrimoxazole",
+      "Proguanil",
+      "Nalidixic acid",
+      "Ceftriaxone"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Ceftriaxone does not possess oxidizing properties and does not cause hemolysis in G6PD-deficient individuals.\n• Drugs like cotrimoxazole, proguanil, and nalidixic acid can precipitate hemolytic anemia in G6PD deficiency."
+  },
+  {
+    "id": 29,
+    "question": "Which of the following is an example of an irreversible antagonist?",
+    "options": [
+      "Phenoxybenzamine",
+      "Atropine",
+      "Propranolol",
+      "Naloxone"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Phenoxybenzamine forms a covalent bond with alpha receptors, making it an irreversible antagonist.\n• Irreversible antagonists decrease the maximal efficacy of agonists."
+  },
+  {
+    "id": 30,
+    "question": "Which of the following is true regarding the volume of distribution?",
+    "options": [
+      "It is a hypothetical volume needed to distribute the drug uniformly",
+      "Drugs confined to plasma have a very high volume of distribution",
+      "Lipophilic drugs generally have a low volume of distribution",
+      "It remains constant regardless of patient weight"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Volume of distribution (Vd) is the theoretical volume that would be necessary to contain the total amount of an administered drug at the same concentration as that observed in blood plasma."
+  },
+  {
+    "id": 31,
+    "question": "Neurotransmitters like noradrenaline, adrenaline, and dopamine act on:",
+    "options": [
+      "Single-pass transmembrane receptors",
+      "Nuclear receptors",
+      "Seven-pass transmembrane receptors",
+      "Ligand-gated receptors"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Noradrenaline, adrenaline, and dopamine act through a bundle of seven alpha-helical transmembrane domains.\n• These are collectively known as G-protein-coupled receptors (GPCRs)."
+  },
+  {
+    "id": 32,
+    "question": "Which of the following statements is true about G-protein-coupled receptors?",
+    "options": [
+      "G proteins bind to hormones on the cell surface.",
+      "All the three subunits alpha, beta and gamma should bind to each other for G proteins to act.",
+      "G proteins act as inhibitory and excitatory because of differences in the alpha subunit.",
+      "G protein is bound to GTP in resting state."
+    ],
+    "correctAnswer": 2,
+    "explanation": "• G proteins act as inhibitory (Gi) and excitatory (Gs, Gq) due to structural and functional differences in their alpha subunit.\n• In the resting state, the G protein is a heterotrimer with its alpha subunit bound to GDP.\n• The extracellular domain of GPCRs binds hormones, while G protein subunits do not bind hormones directly."
+  },
+  {
+    "id": 33,
+    "question": "Which of the following GPCRs does not act via the K+ channel?",
+    "options": [
+      "Angiotensin 1 receptor",
+      "Muscarinic M2 receptor",
+      "Dopamine D2 receptor",
+      "Serotonin 5 HT1 receptor"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Angiotensin 1 receptor acts via Ca2+ channels (and Gq/IP3-DAG pathway), not through K+ channels.\n• G-protein-coupled inwardly-rectifying potassium channels (GIRKs) are activated by receptors including M2 muscarinic, A1 adenosine, alpha-2 adrenergic, D2 dopamine, 5-HT1 serotonin, and somatostatin receptors."
+  },
+  {
+    "id": 34,
+    "question": "Which of the following is an example of a GPCR?",
+    "options": [
+      "Muscarinic",
+      "Nicotinic",
+      "GABA-A",
+      "Insulin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Muscarinic receptors (M1 to M5) are classic examples of G-protein-coupled receptors.\n• Nicotinic and GABA-A receptors are ion channel-coupled (ligand-gated) receptors.\n• Insulin receptor is a tyrosine kinase receptor."
+  },
+  {
+    "id": 35,
+    "question": "Which of the following is an ion channel receptor?",
+    "options": [
+      "Nicotinic cholinergic receptor",
+      "Muscarinic cholinergic receptor",
+      "Beta adrenergic receptors",
+      "Opioid receptors"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Nicotinic cholinergic receptors (both Nm and Nn) are ligand-gated ion channels that directly alter ion permeability upon ligand binding.\n• Muscarinic, beta-adrenergic, and opioid receptors are G protein-coupled receptors."
+  },
+  {
+    "id": 36,
+    "question": "All of the following agents act by intracellular receptors except ______",
+    "options": [
+      "Thyroid hormones",
+      "Vitamin D",
+      "Insulin",
+      "Steroid"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Insulin receptors belong to transmembrane enzyme-linked receptors (specifically receptor tyrosine kinases).\n• Thyroid hormones, Vitamin D, and steroids act via intracellular receptors."
+  },
+  {
+    "id": 37,
+    "question": "Which among the following is not a second messenger?",
+    "options": [
+      "Cyclic AMP",
+      "Guanylyl cyclase",
+      "Diacylglycerol",
+      "Inositol triphosphate"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Guanylyl cyclase is an enzyme that converts GTP to cGMP, making it an enzyme rather than a second messenger.\n• Recognized second messengers include diacylglycerol (DAG), inositol triphosphate (IP3), cyclic AMP (cAMP), cyclic GMP (cGMP), and calcium."
+  },
+  {
+    "id": 38,
+    "question": "Which of the following hormones act through the receptor shown in the image below?",
+    "options": [
+      "Insulin",
+      "Somatostatin",
+      "Cholecystokinin",
+      "Vasopressin (V1 receptor)"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The question features a receptor utilizing tyrosine kinase signaling, through which insulin acts.\n• Other hormones utilizing tyrosine kinase signaling include growth hormone, prolactin, leptin, and growth factors like VEGF, PDGF, FGF, and NGF."
+  },
+  {
+    "id": 39,
+    "question": "A patient with congestive heart failure is being treated with an intravenous infusion of nesiritide. Which of the following receptors does this drug act through?",
+    "options": [
+      "G-protein coupled receptors",
+      "Tyrosine kinase receptors",
+      "JAK-STAT receptors",
+      "Ligand-gated guanylyl cyclase receptor"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Nesiritide is recombinant human B-type natriuretic peptide (BNP).\n• Natriuretic peptide receptors are transmembrane ligand-gated guanylyl cyclase receptors.\n• ANP and BNP act on the NPR-A receptor, whereas CNP acts on NPR-B."
+  },
+  {
+    "id": 40,
+    "question": "JAK/STAT is a signal transducer for which of the following receptors?",
+    "options": [
+      "G protein coupled receptors",
+      "Ion channels",
+      "Transmembrane receptors",
+      "Nuclear receptors"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• JAK/STAT functions as a signal transducer for transmembrane receptors that lack intrinsic enzymatic activity (such as cytokine and interleukin receptors).\n• Upon ligand binding, receptor dimerization occurs, followed by recruitment, activation, and phosphorylation of JAK and STAT."
+  },
+  {
+    "id": 41,
+    "question": "Neurotransmitters like noradrenaline, adrenaline, and dopamine act on:",
+    "options": [
+      "Single-pass transmembrane receptors",
+      "Nuclear receptors",
+      "Seven-pass transmembrane receptors",
+      "Ligand-gated receptors"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Noradrenaline, adrenaline, and dopamine act through G-protein-coupled receptors (GPCRs).\n• These are characterized by a bundle of seven alpha-helical transmembrane domains."
+  },
+  {
+    "id": 42,
+    "question": "Which of the following statements is true about G-protein-coupled receptors?",
+    "options": [
+      "G proteins bind to hormones on the cell surface.",
+      "All the three subunits alpha, beta and gamma should bind to each other for G proteins to act.",
+      "G proteins act as inhibitory and excitatory because of differences in the alpha subunit.",
+      "G protein is bound to GTP in resting state."
+    ],
+    "correctAnswer": 2,
+    "explanation": "• G proteins mediate both excitatory (e.g., Gs, Gq) and inhibitory (e.g., Gi) effects primarily due to differences in their alpha subunits.\n• In the resting state, the alpha subunit is bound to GDP, not GTP.\n• Hormones bind to the extracellular domain of the GPCR, while G protein subunits interact with the intracellular domain."
+  },
+  {
+    "id": 43,
+    "question": "Which of the following GPCRs does not act via the K+ channel?",
+    "options": [
+      "Angiotensin 1 receptor",
+      "Muscarinic M2 receptor",
+      "Dopamine D2 receptor",
+      "Serotonin 5 HT1 receptor"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Angiotensin 1 receptor acts via Ca2+ channels and does not act through K+ channels.\n• GPCRs that activate G-protein-coupled inwardly-rectifying potassium channels (GIRKs) include M2 muscarinic, A1 adenosine, alpha 2 adrenergic, D2 dopamine, and 5HT1 serotonin receptors."
+  },
+  {
+    "id": 44,
+    "question": "Which of the following is an example of a GPCR?",
+    "options": [
+      "Muscarinic",
+      "Nicotinic",
+      "GABA-A",
+      "Insulin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Muscarinic receptors (M1 to M5) are G-protein-coupled receptors.\n• Nicotinic and GABA-A receptors are ion channel-coupled receptors.\n• Insulin receptor is a tyrosine kinase receptor."
+  },
+  {
+    "id": 45,
+    "question": "Which of the following is an ion channel receptor?",
+    "options": [
+      "Nicotinic cholinergic receptor",
+      "Muscarinic cholinergic receptor",
+      "Beta adrenergic receptors",
+      "Opioid receptors"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Nicotinic cholinergic receptors (both Nm and Nn) are ligand-gated ion channel receptors.\n• Muscarinic cholinergic, beta-adrenergic, and opioid receptors are G protein-coupled receptors."
+  },
+  {
+    "id": 46,
+    "question": "All of the following agents act by intracellular receptors except ______",
+    "options": [
+      "Thyroid hormones",
+      "Vitamin D",
+      "Insulin",
+      "Steroid"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Insulin receptors belong to transmembrane enzyme-linked receptors (receptor tyrosine kinases).\n• Thyroid hormones, vitamin D, and steroids act via intracellular receptors."
+  },
+  {
+    "id": 47,
+    "question": "Which among the following is not a second messenger?",
+    "options": [
+      "Cyclic AMP",
+      "Guanylyl cyclase",
+      "Diacylglycerol",
+      "Inositol triphosphate"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Guanylyl cyclase is an enzyme that converts GTP to cGMP, making it an enzyme rather than a second messenger.\n• Recognized second messengers include diacylglycerol, inositol trisphosphate, cyclic AMP, cyclic GMP, and calcium."
+  },
+  {
+    "id": 48,
+    "question": "Which of the following hormones act through the receptor shown in the image below?",
+    "options": [
+      "Insulin",
+      "Somatostatin",
+      "Cholecystokinin",
+      "Vasopressin (V1 receptor)"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The question references insulin and other hormones that signal via tyrosine kinase receptors, such as growth hormone, prolactin, and leptin."
+  },
+  {
+    "id": 49,
+    "question": "A patient with congestive heart failure is being treated with an intravenous infusion of nesiritide. Which of the following receptors does this drug act through?",
+    "options": [
+      "G-protein coupled receptors",
+      "Tyrosine kinase receptors",
+      "JAK-STAT receptors",
+      "Ligand-gated guanylyl cyclase receptor"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Nesiritide is recombinant B-type natriuretic peptide which acts through transmembrane ligand-gated guanylyl cyclase receptors (NPR-A)."
+  },
+  {
+    "id": 50,
+    "question": "JAK/STAT is a signal transducer for which of the following receptors?",
+    "options": [
+      "G protein coupled receptors",
+      "Ion channels",
+      "Transmembrane receptors",
+      "Nuclear receptors"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• JAK/STAT is a signal transducer for transmembrane receptors lacking intrinsic enzymatic activity, such as cytokine and interleukin receptors."
+  },
+  {
+    "id": 51,
+    "question": "Pharmacovigilance refers to:",
+    "options": [
+      "Monitoring of drug safety",
+      "Monitoring of unethical trade of drugs",
+      "Monitoring of drug potency",
+      "Monitoring of drug efficacy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Pharmacovigilance is defined as the science and activities relating to the detection, assessment, understanding, and prevention of adverse effects or any other drug-related problems, primarily focusing on continuous monitoring of drug safety."
+  }
+]

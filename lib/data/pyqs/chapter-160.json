@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "question": "Arrange the following anesthetic agents on the basis of their potency.",
+    "options": [
+      "Methoxyflurane > Halothane > Isoflurane > Nitrous oxide",
+      "Methoxyflurane > Isoflurane > Halothane > Nitrous oxide",
+      "Methoxyflurane > Nitrous oxide > Halothane > Isoflurane",
+      "Halothane > Isoflurane > Nitrous oxide > Methoxyflurane"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Potency of inhaled anesthetics is measured by Minimum Alveolar Concentration (MAC); lower MAC indicates higher potency.\n• Nitrous oxide MAC is 104% (least potent), while Methoxyflurane MAC is 0.2% (most potent).\n• The correct decreasing order of potency is Methoxyflurane > Halothane > Isoflurane > Nitrous oxide."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following local anaesthetic causes hypertension?",
+    "options": [
+      "Cocaine",
+      "Lignocaine",
+      "Bupivacaine",
+      "Prilocaine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Cocaine is unique among local anesthetics in causing vasoconstriction and hypertension at all concentrations.\n• This occurs due to the inhibition of norepinephrine reuptake at adrenergic terminals, leading to increased sympathetic stimulation.\n• All other local anesthetics typically cause vasodilation and are cardiodepressants."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following is required for the cannulation of a newborn?",
+    "options": [
+      "1,3,4,5",
+      "2,3,4,5",
+      "2,4",
+      "1,4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Cannulation in newborns generally requires a 24G needle, a 5 mL syringe, adhesive tape, and normal saline.\n• For peripherally inserted central catheters (PICC), a 24G needle is used for >1 kg neonates and a 28G needle for <1 kg neonates.\n• Avoid using 1 mL syringes for flushing to prevent catheter rupture; use 5 or 10 mL syringes with normal saline."
+  },
+  {
+    "id": 4,
+    "question": "Identify the incorrect statement in rapid sequence intubation?",
+    "options": [
+      "Preoxygenation with 100% oxygen for 3 min is done.",
+      "High-volume low-pressure cuff is used.",
+      "It is the method of choice in cardiac arrest patient.",
+      "Induction agent and muscle relaxant are given simultaneously."
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Rapid sequence intubation (RSI) is indicated for patients at high risk of gastric aspiration (e.g., full stomach, pregnancy, trauma), not as the method of choice in cardiac arrest patients.\n• RSI involves preoxygenation, rapid administration of an induction agent followed immediately by a muscle relaxant (succinylcholine or rocuronium), and intubation without bag-mask ventilation.\n• Cardiac arrest management prioritizes immediate chest compressions, defibrillation, and basic life support maneuvers rather than RSI."
+  }
+]

@@ -1,0 +1,291 @@
+[
+  {
+    "id": 1,
+    "question": "Before performing a bronchoscopy, the pulmonologist sprays a topical anesthetic solution in the patient's oral cavity and pharynx. Which of the following drugs is this spray unlikely to contain?",
+    "options": [
+      "Lidocaine",
+      "Tetracaine",
+      "Benzocaine",
+      "Bupivacaine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Bupivacaine is not used for topical anesthesia due to its high cardiotoxicity and long duration of action.\n• Lidocaine, tetracaine, benzocaine, and dibucaine are standardly used for topical mucosal anesthesia.\n• Lidocaine and tetracaine sprays are commonly utilized to blunt cardiovascular responses during endotracheal intubation and for mucosal analgesia in esophagoscopy and bronchoscopy."
+  },
+  {
+    "id": 2,
+    "question": "The anesthesia PG applies a cream with an occlusive dressing on the forearm of a baby brought for IV cannulation. 1 hour later, the baby allows him to place the cannula without crying. What is the composition of the cream that was applied?",
+    "options": [
+      "2.5 % lidocaine and 2.5 % procaine",
+      "2.5% lidocaine and 2.5 % prilocaine",
+      "5% lidocaine and 2.5% procaine",
+      "5% lidocaine and 2.5 % prilocaine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The substance is EMLA cream (Eutectic Mixture of Local Anesthetic), consisting of a 1:1 mixture of 2.5% lidocaine and 2.5% prilocaine.\n• A eutectic mixture has a lower melting point than its individual components, existing in an oil form at room temperature.\n• EMLA provides dermal analgesia for split skin graft harvesting, laser treatments, venipuncture, IV cannulation, lithotripsy, and circumcision when applied with an occlusive dressing for 45-60 minutes."
+  },
+  {
+    "id": 3,
+    "question": "A patient presents with a foreign body in the right cornea. Which would be the topical anesthetic of choice to remove it?",
+    "options": [
+      "Tetracaine",
+      "Cocaine",
+      "Bupivacaine",
+      "Prilocaine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Tetracaine is the topical anesthetic of choice for removing foreign bodies from the cornea and other superficial ophthalmic procedures.\n• Other topical agents used in ophthalmology include proparacaine eye drops, lidocaine gel, and intranasal cocaine."
+  },
+  {
+    "id": 4,
+    "question": "The drug most frequently used for intravenous regional anesthesia is ____________.",
+    "options": [
+      "Lidocaine",
+      "Bupivacaine",
+      "Mepivacaine",
+      "Procaine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Lidocaine is the most frequently used local anesthetic for intravenous regional anesthesia (IVRA) or Bier's block.\n• IVRA involves administering local anesthetic into a tourniquet-occluded limb to provide anesthesia for short surgical procedures lasting under 90 minutes.\n• Bupivacaine is strictly avoided in Bier's block due to its high cardiotoxicity if accidental premature deflation of the tourniquet occurs."
+  },
+  {
+    "id": 5,
+    "question": "A patient presents with the following finding, and excision is planned under Bier's block. Which of the following drugs will you not use for this procedure?",
+    "options": [
+      "Prilocaine",
+      "Lidocaine",
+      "Etidocaine",
+      "Bupivacaine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Bupivacaine must not be used for Bier's block (intravenous regional anesthesia).\n• It is the most cardiotoxic local anesthetic; accidental early release or deflation of the pneumatic tourniquet can lead to massive systemic absorption causing severe cardiac arrhythmias and cardiovascular collapse.",
+    "image": "/images/anaesthesia/ch19_fig1.png"
+  },
+  {
+    "id": 6,
+    "question": "Which of the following statements about lignocaine is false?",
+    "options": [
+      "It blocks active sodium channels with more affinity than resting sodium channels",
+      "It can cause cardiotoxicity",
+      "It can be given orally for cardiac arrhythmias",
+      "It's duration of action is increased by adrenaline"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Lignocaine is ineffective when administered orally due to extensive first-pass hepatic metabolism.\n• It exhibits a higher affinity for active and inactivated sodium channels compared to resting channels.\n• High doses can lead to systemic toxicity, including central nervous system and cardiac toxicity.\n• Adding a vasoconstrictor like adrenaline significantly prolongs its duration of action during infiltration anesthesia."
+  },
+  {
+    "id": 7,
+    "question": "A 24-year-old primigravida in labor requests for epidural analgesia. What is the maximum dose of lidocaine that can be given to her when epinephrine is not used?",
+    "options": [
+      "3 mg/ kg",
+      "4.5 mg/kg",
+      "7mg/kg",
+      "12mg/kg"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The maximum recommended safe dose of plain lidocaine (without epinephrine) is 4.5 mg/kg."
+  },
+  {
+    "id": 8,
+    "question": "For epidural anesthesia, what is the maximum dose of lidocaine with adrenaline that can be given to a 70kg patient?",
+    "options": [
+      "175 mg",
+      "200 mg",
+      "350 mg",
+      "500 mg"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The maximum recommended dose of lidocaine with adrenaline is 7 mg/kg, capped at an absolute maximum of 500 mg."
+  },
+  {
+    "id": 9,
+    "question": "What is the concentration of bupivacaine you use while administering spinal anesthesia to a patient?",
+    "options": [
+      "0.2%",
+      "0.5%",
+      "0.75%",
+      "5%"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• 0.5% hyperbaric preservative-free bupivacaine is the most commonly used concentration for spinal anesthesia.\n• Density is increased to make it hyperbaric relative to cerebrospinal fluid by adding 8.25% dextrose.\n• Addition of adjuvants like opioids or vasoconstrictors improves block quality and extends duration."
+  },
+  {
+    "id": 10,
+    "question": "A patient with a tibial shaft fracture is planned for tibia nailing under epidural anesthesia. What concentration of bupivacaine should be used for this purpose?",
+    "options": [
+      "1%",
+      "0.1%",
+      "5%",
+      "0.5%"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The concentration of bupivacaine used for epidural surgical anesthesia (dense sensory and motor block) is typically 0.5%.\n• Lower concentrations (0.0625% to 0.1%) are reserved for labor analgesia, while 0.1% to 0.25% are used for postoperative analgesia."
+  },
+  {
+    "id": 11,
+    "question": "A patient with a history of PSVT and type I diabetes has been posted for a femoral nailing procedure. The senior resident asks you to load ropivacaine instead of the standard bupivacaine for the spinal block. What advantage of the preferred drug?",
+    "options": [
+      "More potent",
+      "Less nephrotoxic",
+      "Less cardiotoxic",
+      "More profound motor blockade"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Ropivacaine is an S(-) enantiomer with a significantly superior safety profile and less cardiotoxicity compared to bupivacaine.\n• The R(+) isomer found in racemic mixtures is primarily responsible for cardiac toxicity.\n• Ropivacaine is slightly less potent than bupivacaine and offers greater motor-sparing properties."
+  },
+  {
+    "id": 12,
+    "question": "What is the ratio of the dose required to produce cardiovascular collapse to that required to induce seizures (CC/CNS dose ratio) for Bupivacaine?",
+    "options": [
+      "7",
+      "5",
+      "3",
+      "1"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The CC/CNS dose ratio for bupivacaine is approximately 3, whereas for lidocaine it is 7.\n• This ratio compares the dose required to cause cardiac collapse (CC) to the dose causing central nervous system signs/seizures (CNS).\n• A lower ratio indicates that cardiovascular toxicity occurs closer to or concurrently with CNS toxicity, making bupivacaine particularly dangerous in overdose."
+  },
+  {
+    "id": 13,
+    "question": "A patient in ER is administered a local anesthetic for pain relief. 10 minutes later, he turned blue and the oximeter showed an SpO2 of 82%. Methylene blue is administered for treatment immediately. Which local anesthetic was most likely administered to him?",
+    "options": [
+      "Lidocaine",
+      "Procaine",
+      "Prilocaine",
+      "Bupivacaine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical presentation describes methemoglobinemia, a classic dose-dependent side effect of prilocaine.\n• Prilocaine metabolites (O-toluidine) oxidize ferrous hemoglobin (Fe2+) into ferric hemoglobin (Fe3+), impairing oxygen transport.\n• Treatment involves intravenous administration of methylene blue (1-2 mg/kg of a 1% solution over 5 minutes)."
+  },
+  {
+    "id": 14,
+    "question": "A patient undergoing a dental extraction develops breathing difficulty, swelling of lips, and a diffuse rash following local anesthetic administration. Which of the following agents is commonly implicated?",
+    "options": [
+      "Lidocaine",
+      "Procaine",
+      "Prilocaine",
+      "Bupivacaine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Allergic reactions to local anesthetics are most commonly associated with aminoesters like procaine due to their PABA metabolite."
+  },
+  {
+    "id": 15,
+    "question": "A patient with HIV is on cotrimoxazole prophylaxis. He presents with a 4 cm laceration that requires suturing under local anesthesia. Which of the following local anesthetic agents would not be preferred in this case?",
+    "options": [
+      "Prilocaine",
+      "Procaine",
+      "Lidocaine",
+      "Bupivacaine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Procaine is metabolized into para-aminobenzoic acid (PABA), which competitively inhibits the antimicrobial action of sulfonamides like cotrimoxazole.\n• Therefore, procaine should be avoided in patients currently receiving sulfonamide therapy."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following is not a vasodilator?",
+    "options": [
+      "Procaine",
+      "Lidocaine",
+      "Cocaine",
+      "Chlorprocaine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Cocaine is unique among local anesthetics because it acts as an intrinsic vasoconstrictor by blocking norepinephrine reuptake.\n• All other local anesthetics produce varying degrees of clinical vasodilation."
+  },
+  {
+    "id": 17,
+    "question": "A middle-aged destitute is brought by the police and ambulance services to the ER. He is screaming about bugs crawling on his body but no such bugs are noted. A white powder is found in his pocket, found to be a drug. Which of the following statements is not true about this drug?",
+    "options": [
+      "Produces miosis",
+      "Strong vasoconstrictor",
+      "Has abuse potential",
+      "Metabolised mainly in liver"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Cocaine toxicity or abuse characteristically produces mydriasis (pupillary dilation), not miosis.\n• It is a potent intrinsic vasoconstrictor, exhibits high abuse potential via CNS dopamine/catecholamine reuptake inhibition, and is metabolized by the liver and plasma cholinesterases."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following drugs is an aminoester local anesthetic?",
+    "options": [
+      "Procaine",
+      "Prilocaine",
+      "Lidocaine",
+      "Bupivacaine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Procaine is classified as an aminoester local anesthetic.\n• Prilocaine, lidocaine, and bupivacaine belong to the aminoamide class."
+  },
+  {
+    "id": 19,
+    "question": "All of the following local anesthetics are metabolized by plasma esterase except ________.",
+    "options": [
+      "Procaine",
+      "Lidocaine",
+      "Articaine",
+      "Tetracaine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Lidocaine is an amino-amide local anesthetic metabolized by microsomal P-450 enzymes in the liver.\n• Procaine and tetracaine are amino esters metabolized by plasma esterases.\n• Articaine is unique as an amino-amide that is also metabolized by plasma esterases."
+  },
+  {
+    "id": 20,
+    "question": "The least potent local anesthetic is________________",
+    "options": [
+      "Bupivacaine",
+      "Chloroprocaine",
+      "Procaine",
+      "Prilocaine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Procaine is the least potent local anesthetic.\n• The potency of local anesthetics strongly correlates with their lipid solubility (hydrophobicity).\n• More hydrophobic molecules demonstrate higher potency and longer duration of action."
+  },
+  {
+    "id": 21,
+    "question": "The maximum systemic absorption of a local anesthetic is seen with ________.",
+    "options": [
+      "Tracheal injection",
+      "Intercostal nerve block",
+      "Brachial plexus block",
+      "Epidural block"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Intercostal nerve block provides the highest systemic absorption among local anesthetic injection sites.\n• Systemic absorption rate and degree depend directly on the vascularity of the exposed tissue area."
+  },
+  {
+    "id": 22,
+    "question": "The concentration of bupivacaine used for intravenous regional anesthesia is _____.",
+    "options": [
+      "0.1%",
+      "0.25%",
+      "0.5%",
+      "None of the above"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Bupivacaine is contraindicated and not used for intravenous regional anesthesia (IVRA / Bier's block) due to its high cardiotoxicity.\n• Lidocaine is the most commonly used agent for IVRA (typically 3 mg/kg of 0.5% lidocaine without epinephrine)."
+  },
+  {
+    "id": 23,
+    "question": "Which of the following statements regarding Ropivacaine is incorrect?",
+    "options": [
+      "R (+) enantiomer of bupivacaine",
+      "Higher safety profile than bupivacaine",
+      "More motor sparing than bupivacaine",
+      "Used in both spinal and epidural anesthesia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Ropivacaine is the pure S(-) enantiomer of bupivacaine, not the R(+) enantiomer.\n• The R(+) isomer is primarily responsible for cardiotoxicity, giving ropivacaine a higher safety profile.\n• Ropivacaine is more motor-sparing and has a shorter duration of action compared to bupivacaine."
+  },
+  {
+    "id": 24,
+    "question": "O-toluidine is a metabolic by product of _______.",
+    "options": [
+      "Procaine",
+      "Lidocaine",
+      "Bupivacaine",
+      "Prilocaine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• O-toluidine is a metabolite derived from the aromatic ring of prilocaine.\n• Metabolism of prilocaine to o-toluidine causes hemoglobin oxidation, leading to dose-dependent methemoglobinemia."
+  }
+]

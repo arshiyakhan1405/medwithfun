@@ -1,0 +1,338 @@
+[
+  {
+    "id": 1,
+    "question": "What is the mechanism of action of the curare group of muscle relaxants?",
+    "options": [
+      "Persistently depolarizing at neuromuscular junction",
+      "Competitively blocking the binding of ACh to its receptors",
+      "Repetitive stimulation of ACh receptors on muscle endplate",
+      "Inhibiting the calcium channels on presynaptic membrane"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The curare group consists of non-depolarizing neuromuscular blocking agents.\n• They act by competitively blocking the binding of acetylcholine (ACh) to its nicotinic receptors at the neuromuscular junction.\n• This leads to a decrease in the effect of ACh, preventing neuronal transmission to the muscle."
+  },
+  {
+    "id": 2,
+    "question": "Following administration of which of the following neuromuscular blockers, is a patient likely to recover fastest?",
+    "options": [
+      "Atracurium",
+      "Cis-atracurium",
+      "Mivacurium",
+      "Rocuronium"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Mivacurium is the shortest-acting non-depolarizing neuromuscular blocker among the given standard options.\n• Consequently, the fastest recovery occurs following its administration.\n• (Note: Gantacurium is the overall shortest acting non-depolarizing muscle relaxant)."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following non-depolarising neuromuscular blockers has the fastest onset of action?",
+    "options": [
+      "Succinylcholine",
+      "Mivacurium",
+      "Rocuronium",
+      "Vecuronium"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Rocuronium has the fastest onset of action among non-depolarising blockers (0.5-2 minutes).\n• Although succinylcholine has a very rapid onset (0.8-1.4 minutes), it is a depolarizing blocker rather than a non-depolarising blocker.\n• Mivacurium and Vecuronium have onsets of 2-3 minutes."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following is not a property of gantacurium?",
+    "options": [
+      "Mixed-onium fumarate compound",
+      "Undergoes enzymatic degradation",
+      "Adduction products formed with L-cysteine",
+      "Available as lyophilized powder"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Gantacurium is an ultra-short acting, rapid-onset, non-depolarizing muscle relaxant that undergoes non-enzymatic degradation rather than standard enzymatic degradation.\n• It belongs to the mixed-onium fumarate group.\n• L-cysteine adduction inactivates it, and it is available as a lyophilized powder requiring reconstitution."
+  },
+  {
+    "id": 5,
+    "question": "A 33-year-old lady with infertility is taken up for laparoscopic ovarian drilling in outpatient surgery. Mivacurium is administered under daycare anesthesia. Why is this drug preferred in this scenario?",
+    "options": [
+      "Rapid absorption",
+      "Rapid hydrolysis",
+      "Rapid excretion",
+      "Rapid conjugation"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Mivacurium is preferred in daycare anesthesia because it undergoes rapid hydrolysis by plasma cholinesterase (butyrylcholinesterase).\n• It is a short-acting agent with an onset of 2-3 minutes and a short duration of action.\n• Patients with atypical pseudocholinesterase experience prolonged blockade."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following is an incorrect statement regarding mivacurium?",
+    "options": [
+      "Can be used in a case of raised ICP",
+      "Metabolized by pseudocholinesterase",
+      "Causes histamine release",
+      "Elimination is kidney function dependent"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Elimination of mivacurium is independent of kidney function, as it is metabolized by pseudocholinesterase.\n• It is safe to use in patients with or at risk of intracranial hypertension (raised ICP).\n• It can cause histamine release, but in lesser quantities compared to d-tubocurarine."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following drugs is least suitable for muscle relaxation in long procedures?",
+    "options": [
+      "Doxacurium",
+      "Cis-atracurium",
+      "Pancuronium",
+      "Pipecuronium"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Cis-atracurium is an intermediate-acting muscle relaxant, making it unsuitable for prolonged surgical procedures.\n• Doxacurium, pancuronium, and pipecuronium are long-acting agents well-suited for long procedures."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following muscle relaxants can cause seizures?",
+    "options": [
+      "Atracurium",
+      "Mivacurium",
+      "Pancuronium",
+      "Rocuronium"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Atracurium can cause seizures due to the accumulation of its metabolite, laudanosine.\n• Laudanosine is a tertiary amine formed during Hofmann elimination that possesses CNS-stimulating properties.\n• Cisatracurium produces significantly lower amounts of laudanosine than atracurium."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following is incorrect regarding atracurium?",
+    "options": [
+      "Mixture of 10 optical isomers",
+      "Safe in asthmatics",
+      "Undergoes spontaneous non-enzymatic degradation",
+      "Chemically incompatible with thiopental"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Atracurium is avoided in asthmatic patients because it causes significant histamine release and bronchospasm.\n• It is a mixture of 10 optical isomers, undergoes Hofmann elimination (spontaneous non-enzymatic degradation), and precipitates in alkaline solutions like thiopental."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following drugs does not have a steroid ring in its structure?",
+    "options": [
+      "Vecuronium",
+      "Pancuronium",
+      "Atracurium",
+      "Rocuronium"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Atracurium is a benzylisoquinoline derivative, not a steroidal compound.\n• Vecuronium, pancuronium, and rocuronium are steroidal non-depolarizing muscle relaxants possessing a steroid ring structure."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following is a true statement regarding cis-atracurium?",
+    "options": [
+      "No laudanosine production",
+      "Less potent than atracurium",
+      "Contraindicated in renal failure",
+      "No histamine production"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Cis-atracurium does not cause histamine release, whereas atracurium does.\n• It produces about five times less laudanosine than atracurium, is four times more potent, and undergoes organ-independent Hofmann elimination, making it safe in renal failure."
+  },
+  {
+    "id": 12,
+    "question": "A 7-year-old child is posted for an elective tonsillectomy. Which drug will you use to facilitate his intubation?",
+    "options": [
+      "Vecuronium",
+      "Rocuronium",
+      "Suxamethonium",
+      "Pancuronium"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Rocuronium is frequently chosen in pediatric patients for routine intubation due to its rapid onset of action.\n• Succinylcholine is avoided in routine pediatric intubation due to severe side effects unless rapid sequence induction is required for a full stomach or laryngospasm."
+  },
+  {
+    "id": 13,
+    "question": "Which is the ideal muscle relaxant for a 2-day old neonate planned for surgery?",
+    "options": [
+      "Succinylcholine",
+      "Pancuronium",
+      "Rocuronium",
+      "Atracurium"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Atracurium (or cisatracurium) is the ideal muscle relaxant for neonates because they undergo Hofmann elimination.\n• Hofmann elimination is spontaneous, non-enzymatic, and non-organ dependent, bypassing immature neonatal hepatic and renal clearance pathways."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following muscle relaxants is vagolytic?",
+    "options": [
+      "Pancuronium",
+      "Atracurium",
+      "Mivacurium",
+      "d-tubocurarine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Pancuronium is vagolytic due to M2 receptor blockade, which leads to increased heart rate, blood pressure, and cardiac output.\n• This vagolytic action can counteract opioid-induced bradycardia."
+  },
+  {
+    "id": 15,
+    "question": "A 50-year-old man with a history of myocardial infarction 1 year back presented with acute abdominal pain. He is found to have a perforated peptic ulcer and is planned for an emergency laparotomy. Which muscle relaxant would you choose to use in him?",
+    "options": [
+      "Succinyl choline",
+      "d-tubocurarine",
+      "Pancuronium",
+      "Vecuronium"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Vecuronium is devoid of significant cardiovascular effects and is the most cardiostable muscle relaxant.\n• It is therefore the muscle relaxant of choice in cardiac patients or patients with significant cardiac history."
+  },
+  {
+    "id": 16,
+    "question": "While conducting a pre-anesthetic check, you note the patient's creatinine to be 2.3 mg/dl. Which muscle relaxant is to be avoided in her?",
+    "options": [
+      "Pancuronium",
+      "Atracurium",
+      "Mivacurium",
+      "Cis atracurium"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Pancuronium is predominantly eliminated by the kidneys and can accumulate dangerously in renal failure or impairment.\n• Atracurium and cisatracurium undergo Hofmann elimination, while mivacurium is metabolized by pseudocholinesterase independently of renal function."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following is an incorrect statement concerning rapacuronium?",
+    "options": [
+      "Rapid onset and short duration of action",
+      "Minimal cardiovascular side effects",
+      "Safe in asthmatics",
+      "Non-depolarising muscle relaxant"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Rapacuronium is contraindicated in asthmatics because it has a very high incidence of bronchospasm (>5%).\n• Due to this severe side effect, it has been withdrawn from the market.\n• It is otherwise a non-depolarizing muscle relaxant with rapid onset and short duration."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following drugs produces maximum ganglion blockade?",
+    "options": [
+      "Succinylcholine",
+      "Pancuronium",
+      "Vecuronium",
+      "d-Tubocurarine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• d-Tubocurarine produces the maximum ganglionic blockade among muscle relaxants, leading to pronounced hypotension.\n• It is also a potent histamine releaser, which further contributes to cardiovascular instability and clinical withdrawal."
+  },
+  {
+    "id": 19,
+    "question": "A 65-year-old woman suspected to have ovarian cancer is set to undergo a diagnostic laparotomy under general anesthesia. During the pre-op evaluation, you note that the patient has a 5-year history of diabetic nephropathy. Which of the following drugs will you prefer to use in her case?",
+    "options": [
+      "Pancuronium",
+      "Pipecuronium",
+      "Cis-atracurium",
+      "Doxacurium"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Cis-atracurium is the preferred muscle relaxant in patients with renal impairment.\n• Both atracurium and cis-atracurium undergo Hofmann elimination and do not depend on the kidneys for excretion.\n• Steroidal muscle relaxants and drugs like doxacurium, pancuronium, and pipecuronium rely on renal clearance and can have prolonged action in renal failure."
+  },
+  {
+    "id": 20,
+    "question": "A patient with chronic hepatitis B is posted for an appendectomy. His pre-op investigations show a deranged LFT. Which muscle relaxant will you choose to use in him?",
+    "options": [
+      "Vecuronium",
+      "Pancuronium",
+      "Atracurium",
+      "Pipecuronium"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Atracurium and cis-atracurium are the muscle relaxants of choice in liver disease because of non-hepatic metabolism.\n• They undergo spontaneous Hofmann elimination independently of liver or kidney function.\n• Pancuronium, rocuronium, and vecuronium are largely dependent on the liver for excretion."
+  },
+  {
+    "id": 21,
+    "question": "Following the administration of a muscle relaxant, a patient developed erythema and flushing of the face, neck, and upper body, with a drop in blood pressure. Which drug was most likely administered?",
+    "options": [
+      "Pancuronium",
+      "Atracurium",
+      "Vecuronium",
+      "Rocuronium"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario described is characteristic of histamine release.\n• Atracurium is a potent histamine releaser among the non-depolarizing agents.\n• Erythema, flushing, and hypotension are classic manifestations of histamine release."
+  },
+  {
+    "id": 22,
+    "question": "During recovery from anesthesia, which of the following drugs cannot be used for reversal of neuromuscular blockade?",
+    "options": [
+      "Neostigmine",
+      "Sugammadex",
+      "Glycopyrrolate",
+      "Pyridostigmine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Glycopyrrolate is an anticholinergic drug used to block muscarinic side effects, not to reverse neuromuscular blockade.\n• Reversal agents include cholinesterase inhibitors (Neostigmine, Pyridostigmine, Edrophonium), Sugammadex, and L-cysteine."
+  },
+  {
+    "id": 23,
+    "question": "Which of the following muscles is the last to recover from the effects of neuromuscular blockade?",
+    "options": [
+      "Orbicularis oculi",
+      "Laryngeal adductors",
+      "Diaphragm",
+      "Adductor pollicis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Adductor pollicis is the last muscle to recover from neuromuscular blockade.\n• Diaphragm and laryngeal muscles are among the first to recover and are most sensitive to blockade.\n• Monitoring recovery at the adductor pollicis ensures adequate return of airway protective reflexes."
+  },
+  {
+    "id": 24,
+    "question": "Which of the following is the best sign to assess adequate reversal of neuromuscular blockade in a patient recovering from GA?",
+    "options": [
+      "Sustained head lift > 3 seconds",
+      "Protrusion of the tongue",
+      "Sustained leg lift > 3 seconds",
+      "Train of four ratio > 0.9"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A train-of-four (TOF) ratio > 0.9 is the best quantitative indicator of adequate recovery from neuromuscular blockade.\n• TOF ratio must exceed 0.90 to reliably exclude clinically significant residual blockade.\n• Clinical tests like sustained head lift for 5 seconds are also used but TOF ratio is more objective."
+  },
+  {
+    "id": 25,
+    "question": "Neostigmine is administered following a laparoscopic procedure to reverse the neuromuscular blockade. This would result in all of the following effects in the patient except:",
+    "options": [
+      "Decreasing the breakdown of acetylcholine at the motor end plate",
+      "Preventing the potassium efflux from the cell",
+      "Increasing the release of acetylcholine at the motor end plate",
+      "Depolarization at the motor end plate"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Neostigmine is an acetylcholinesterase inhibitor that decreases the breakdown of acetylcholine, increasing its accumulation at the motor end plate.\n• It has minor actions including increased acetylcholine release and direct depolarization at postjunctional sites.\n• It does not prevent potassium efflux from the cell."
+  },
+  {
+    "id": 26,
+    "question": "Before shifting a patient to the PACU, the anesthetist administers atropine along with neostigmine. What is the purpose of doing this?",
+    "options": [
+      "Prevent metabolism of neostigmine",
+      "Block muscarinic side effects",
+      "Enhance excretion",
+      "Enhance potency"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Anticholinergic drugs like atropine or glycopyrrolate are routinely administered alongside anticholinesterases.\n• Their primary role is to attenuate undesirable muscarinic side effects such as bradycardia and excessive secretions."
+  },
+  {
+    "id": 27,
+    "question": "As you enter the OT, the senior resident asks you to administer Sugammadex to a patient being shifted to the post-op ward. Which muscle relaxant was likely to have been administered?",
+    "options": [
+      "Succinylcholine",
+      "Mivacurium",
+      "Atracurium",
+      "Rocuronium"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Sugammadex is a selective relaxant binding agent specifically designed for steroidal non-depolarizing muscle relaxants.\n• It encapsulates and inactivates rocuronium and vecuronium in a 1:1 ratio.\n• It is not effective against benzylisoquinolines or depolarizing blockers."
+  },
+  {
+    "id": 28,
+    "question": "A patient is given a nicotinic receptor antagonist as a muscle relaxant. Which drug is given postoperatively to recover from muscle weakness?",
+    "options": [
+      "Physostigmine",
+      "Neostigmine",
+      "Carbachol",
+      "Succinylcholine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Non-depolarizing muscle relaxants act as competitive antagonists at nicotinic (Nm) receptors.\n• Neostigmine is an acetylcholinesterase inhibitor commonly given postoperatively to increase acetylcholine levels and reverse the blockade."
+  }
+]

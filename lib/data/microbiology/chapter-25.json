@@ -1,0 +1,210 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following RNA viruses has an 8 segmented genome with its site of replication being the nucleus?",
+    "options": [
+      "Influenza virus",
+      "Measles virus",
+      "Rubella virus",
+      "Mumps virus"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Influenza virus belongs to the Orthomyxoviridae family and possesses an 8-segmented negative-sense RNA genome.\n• Unlike most RNA viruses that replicate in the cytoplasm, influenza virus replicates in the nucleus.\n• Other segmented RNA viruses include Arenavirus (2 segments), Rotavirus (11 segments), and Bunyavirus (3 segments)."
+  },
+  {
+    "id": 2,
+    "question": "A microbiologist working on influenza virus in a lab, observes reversal of hemagglutination. What is this phenomenon known as?",
+    "options": [
+      "Hemolysis",
+      "Precipitation",
+      "Elution",
+      "Complement fixation"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Elution is the process of reversal of hemagglutination and release of the virus from red blood cell surfaces.\n• Influenza virus has two surface antigens: Hemagglutinin (HA) which causes RBC agglutination, and Neuraminidase (NA) which is a receptor-destroying enzyme (RDE) that destroys the HA receptor and causes elution."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following statements is true regarding antigenic drift?",
+    "options": [
+      "There is a gradual sequential change in antigenic structure",
+      "It doesn't account for the periodic epidemics of influenza",
+      "The new antigens thus formed are totally unrelated to the previous antigens",
+      "Antibodies to the predecessor viruses do not neutralise the new variants"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Antigenic drift causes a gradual, sequential change in antigenic structure due to point mutations.\n• It accounts for periodic epidemics and forms the basis for annual influenza vaccines.\n• Unlike antigenic shift (which causes abrupt, drastic changes and pandemics), drift variants are neutralized to varying degrees by antibodies against predecessor strains."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following organisms is represented by the given form of replication?",
+    "options": [
+      "Hepatitis virus",
+      "Influenza virus",
+      "HIV",
+      "Herpes virus"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The question refers to the replication cycle of the influenza virus.\n• Stages include attachment and receptor-mediated endocytosis, transcription and translation in the nucleus, viral RNA genome replication via viral polymerase, and maturation by budding from the cell surface.",
+    "image": "/images/microbiology/ch25_fig1.png"
+  },
+  {
+    "id": 5,
+    "question": "You receive multiple patients from a poultry farm presenting with fever, dyspnea, cold, and cough. You suspect an outbreak of Avian flu. Which of the following virus strains causes the same?",
+    "options": [
+      "H1N1",
+      "H5N1",
+      "H3N2",
+      "H2N2"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• H5N1 is the strain responsible for avian influenza, with transmission primarily occurring from birds to humans.\n• H1N1 causes swine flu, H3N2 causes Hong Kong flu, and H2N2 caused the 1957 pandemic."
+  },
+  {
+    "id": 6,
+    "question": "A 4-year-old girl with a history of fever, rhinorrhea, sore throat, and myalgia presented with multiple episodes of vomiting and seizures. She was diagnosed with Reye's syndrome. Which of the following is incorrect about the most likely etiological agent?",
+    "options": [
+      "Virus shedding is present before symptoms begins",
+      "5-12 years is a high risk group",
+      "Aquatic birds act as reservoir",
+      "Secondary attack rate is 5-15%"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The etiological agent for influenza-associated Reye's syndrome is influenza virus.\n• Children under 5 years, especially under 2 years, are at the highest risk of serious complications, while older high-risk groups include those 60 years or older and immunocompromised individuals.\n• The virus is shed 1 day before onset and 3-4 days thereafter; birds act as reservoirs, and secondary attack rate is 5-15%."
+  },
+  {
+    "id": 7,
+    "question": "A 12-year-old boy is brought to the OPD with complaints of headache and drowsiness since 2 days. He had a history of fever, ear pain, and difficulty in swallowing for 1 week. On examination, you see the following. Brudzinski's sign is positive. What is the most likely diagnosis?",
+    "options": [
+      "Croup",
+      "Mumps",
+      "Infectious mononucleosis",
+      "Herpangina"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario describes mumps complicated by meningoencephalitis/aseptic meningitis.\n• Mumps characteristically presents with fever and bilateral or unilateral tender parotid swelling.\n• Aseptic meningitis can manifest 5 days after parotitis with headache, neck stiffness, and drowsiness."
+  },
+  {
+    "id": 8,
+    "question": "A 9-month-old child is brought to the OPD for MMR vaccine. Which strain of mumps virus is used in the same?",
+    "options": [
+      "Edmonston-Zagreb strain",
+      "Nakayama strain",
+      "Jeryl-Lynn strain",
+      "RA 27/3"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The Jeryl-Lynn strain of mumps virus is used in the MMR vaccine.\n• It is attenuated by serial passage in embryonated eggs and grown in chick embryo fibroblast culture."
+  },
+  {
+    "id": 9,
+    "question": "A mother brings her 5-month-old baby to the casualty with complaints of fast breathing and poor feeding. She also gives a history of fever, cold, and cough for 3 days. On examination, nasal flaring and expiratory wheeze are present. Which of the following statements is false about the viral etiology of the same?",
+    "options": [
+      "The cytopathic effect is syncytium formation",
+      "Ribavirin is the drug of choice",
+      "Omalizumab is given for prophylaxis",
+      "It is the most important cause of bronchiolitis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical presentation is suggestive of bronchiolitis caused by Respiratory Syncytial Virus (RSV).\n• Palivizumab (not omalizumab) is given for RSV prophylaxis in high-risk infants.\n• RSV characteristically causes syncytium formation and is the leading cause of bronchiolitis in infants aged 6 weeks to 6 months."
+  },
+  {
+    "id": 10,
+    "question": "An unimmunized man presents with fever, malaise, and an erythematous rash starting from behind the ears and progressing to the face and trunk. Given below is an image of lymphoid tissue taken from this patient. What pathological finding do you see here?",
+    "options": [
+      "Warthin-Finkeldey giant cells",
+      "Warthin-Starry stain",
+      "Langhans giant cells",
+      "Aschoff giant cells"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Warthin-Finkeldey giant cells are multinucleate giant cells found in the lymphoid tissues of patients with measles.\n• The cytopathic effect of measles consists of multinucleate syncytium formation with inclusion bodies.",
+    "image": "/images/microbiology/ch25_fig2.png"
+  },
+  {
+    "id": 11,
+    "question": "A 3-year-old boy with no prior immunization history presents with fever, cough, and coryza. On examination of the buccal mucosa, you see the following. Which stage of the disease is this finding seen in?",
+    "options": [
+      "Prodromal stage",
+      "Post measles stage",
+      "Eruptive stage",
+      "All the stages"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The image shows Koplik's spots, which are pathognomonic for measles and appear during the prodromal phase of the illness.\n• They present as small bluish-white ulcerations on the buccal mucosa opposite the lower molars.",
+    "image": "/images/microbiology/ch25_fig3.png"
+  },
+  {
+    "id": 12,
+    "question": "Which of the following disease has the highest mortality once clinically manifested?",
+    "options": [
+      "Nipah",
+      "Rabies",
+      "Ebola",
+      "Zika"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Rabies is a vaccine-preventable zoonotic viral disease that is virtually 100% fatal once clinical symptoms appear.\n• It spreads via centripetal and centrifugal axonal transport to and from the central nervous system."
+  },
+  {
+    "id": 13,
+    "question": "A 26-year-old pet-groomer was brought to the casualty with a history of breathlessness, excessive agitation, and restlessness. His bystanders give a history of progressive behavioral change and he had a fever, sore throat, and generalized weakness 1 month back. On examination, pulse was 100 bpm, SpO2 was 98% on room air. Which of the following samples will not be preferred to detect the etiological agent?",
+    "options": [
+      "Corneal impression",
+      "Cerebrospinal fluid",
+      "Saliva",
+      "Skin biopsies including hair follicles"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Corneal impression smears are no longer preferred for rabies diagnosis due to their low diagnostic yield.\n• Preferred diagnostic methods include RT-PCR, direct immunofluorescence (IF) on skin biopsies from the nape of the neck, viral isolation from saliva or CSF, and serology."
+  },
+  {
+    "id": 14,
+    "question": "An officer of the Indian Forest Services is bitten by a rabid fox while duty. Which of the following statements is true about the etiological agent?",
+    "options": [
+      "The incubation period is 4 to 5 days",
+      "It doesn't produce Negri bodies",
+      "It causes disease",
+      "It doesn't affect salivary gland"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The scenario involves street rabies virus, which causes disease in contrast to fixed laboratory strains.\n• Street rabies produces Negri bodies, affects salivary glands, and has a longer incubation period of 1 to 3 months."
+  },
+  {
+    "id": 15,
+    "question": "A 23-year-old man was brought to you with a history of fever, behavioral changes, and seizures. He is foaming at the mouth and is unable to ingest liquids. The patient was admitted to the ICU, however he died soon after. Post mortem brain samples showed the following finding. What is the diagnosis?",
+    "options": [
+      "Yellow fever virus",
+      "Rabies virus",
+      "CMV",
+      "Molluscum contagiosum"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical presentation of hydrophobia, autonomic instability, and seizures combined with Negri bodies in brain tissue is pathognomonic for rabies.\n• Negri bodies are eosinophilic cytoplasmic inclusions found primarily in Purkinje cells of the cerebellum and pyramidal neurons of the hippocampus.",
+    "image": "/images/microbiology/ch25_fig4.png"
+  },
+  {
+    "id": 16,
+    "question": "Babes nodules are seen in which of the following conditions?",
+    "options": [
+      "Polio",
+      "Rabies",
+      "Diphtheria",
+      "Herpes"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Babes nodules (microglial nodules formed by mononuclear inflammatory infiltration in the leptomeninges) are seen in rabies."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following statements is false regarding rabies vaccination?",
+    "options": [
+      "Bitten dog should be observed for a minimum of 10 days.",
+      "Four-dose regimen is given as 0.1ml intramuscularly on days 0, 3, 7 and 28.",
+      "Pre-exposure prophylaxis regimen consists of 3 doses.",
+      "The dose of human anti rabies immunoglobulin is 20 IU/kg."
+    ],
+    "correctAnswer": 1,
+    "explanation": "• According to the updated Thai Red Cross Regimen (2-2-2-0-2), intradermal rabies vaccine is administered as 0.1 ml at two sites on days 0, 3, 7, and 28 (making it intradermal, not intramuscular for that specific dose description).\n• Healthy dogs and cats are observed for 10 days, and human rabies immunoglobulin (hRIG) is dosed at 20 IU/kg."
+  }
+]

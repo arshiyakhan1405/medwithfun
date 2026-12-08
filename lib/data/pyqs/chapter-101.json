@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "question": "The average life expectancy for a woman in Japan is 87 years. Due to recent advances in testing for cervical cancer, there is an increase in life expectancy by 15 years. The healthcare utility value is 0.8. Which of the following can be calculated from the parameters given?",
+    "options": [
+      "HALE",
+      "DALY",
+      "DFLE",
+      "QALY"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• QALY (Quality-Adjusted Life Year) is a disability rate indicator that measures disease burden combining both quality and quantity of life.\n• It is calculated based on the utility value where 1.0 represents perfect health and 0 represents death.\n• HALE is health-adjusted life expectancy; DALY is disability-adjusted life years; DFLE is disability-free life expectancy."
+  },
+  {
+    "id": 2,
+    "question": "You are working in a primary health center (PHC) situated in a high seismic zone. Which of the following will you do as part of preparedness for an emergency?",
+    "options": [
+      "1, 2, 3, 4",
+      "2, 3, 4",
+      "1, 2, 3",
+      "1, 2, 4"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Emergency preparedness involves long-term development activities that strengthen the capacity to manage emergencies.\n• Key steps include ensuring financial and resource availability (disaster preparedness), increasing public awareness via campaigns and loudspeakers, conducting simulations, evaluating disaster risks, and coordinating with media.\n• Steps 1, 2, and 3 are standard preparatory measures for health centers in high-risk zones."
+  },
+  {
+    "id": 3,
+    "question": "Although many animals are implicated in the spread of rabies, dogs are the most common ones. Also, it usually affects children in developing countries. Knowing this, what is the most cost-effective and logical way to reduce the incidence of rabies?",
+    "options": [
+      "Testing all the dogs for rabies",
+      "Reduce stray dog population and vaccinate all dogs",
+      "Increase the laboratory facilities",
+      "Increase capacity of healthcare workers for surveillance"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Reducing the stray dog population and vaccinating all dogs (Animal Birth Control initiative) is the most cost-effective way to control rabies.\n• Dogs are the major reservoir; immunizing them at 3-4 months of age with boosters is essential.\n• Other methods like strengthening labs and surveillance are also part of national programs, but vector/reservoir control is primary."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following steps is not included in STEP approach of WHO?",
+    "options": [
+      "Therapeutic assessment",
+      "Physical assessment",
+      "Psychological assessment",
+      "Behavioral assessment"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• WHO'S STEP approach is a survey methodology for non-communicable disease (NCD) risk factors.\n• Step 1 involves questionnaires (behavioral risks, including optional mental health/psychological assessment).\n• Step 2 involves physical measurements (blood pressure, height, weight).\n• Step 3 involves biochemical measurements. Therapeutic assessment is not part of this framework."
+  },
+  {
+    "id": 5,
+    "question": "A male patient diagnosed with tuberculosis took complete treatment. Sputum examination was done after the completion of the intensive and the continuation phases. It was found to be negative. What is the status of the patient?",
+    "options": [
+      "Cured",
+      "Treatment completed",
+      "Lost to follow up",
+      "Treatment failed"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A TB patient whose sputum smear or culture turns negative in the last month of treatment and on at least one previous occasion is classified as 'Cured'.\n• 'Treatment completed' applies when completion occurs without failure but lacking smear records in the final month.\n• 'Treatment failed' refers to sputum remaining positive at 5 months or more."
+  },
+  {
+    "id": 6,
+    "question": "A cohort study was conducted with drinkers and non-drinkers of green tea to study its effect on diabetes mellitus. The risk ratio was found to be 0.84. Which of the following statements is correct?",
+    "options": [
+      "Green tea reduces the risk of diabetes",
+      "Green tea increases the risk of diabetes",
+      "Data insufficient to establish causal association",
+      "The value (0.85) tends to be close to 1, hence there is no effect"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Relative risk (RR) or risk ratio compares the incidence of disease among exposed versus non-exposed groups.\n• An RR of less than 1 indicates a protective effect (inverse association).\n• Since the risk ratio is 0.84 (< 1), it signifies that green tea reduces the risk of developing diabetes mellitus."
+  },
+  {
+    "id": 7,
+    "question": "Which statement refers best to the criteria for starting an urban community health center?",
+    "options": [
+      "Caters to a population of 1-1.5 lakh",
+      "Referral centre for 2-3 primary health centers",
+      "No sub-district and district hospitals present in the area",
+      "Should have a 100-bed facility in metro cities"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• An urban community health center (U-CHC) typically caters to 2,50,000 population with 30-50 beds, acting as a referral center for 4-5 urban PHCs.\n• In metro cities, however, a U-CHC is designed as a 100-bed facility catering to a population of 5,00,000.\n• It provides essential obstetric, surgical, pediatric, and medical care."
+  },
+  {
+    "id": 8,
+    "question": "How is a broken vaccine vial disposed, according to biomedical waste management?",
+    "options": [
+      "Puncture proof blue bin",
+      "White container",
+      "Yellow container",
+      "Red container"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• According to Biomedical Waste (BMW) Management rules, broken or discarded glass materials such as ampoules and vials are disposed of in puncture-proof blue boxes/bins.\n• The glass is subsequently disinfected via washing, autoclaving, or microwaving before recycling."
+  },
+  {
+    "id": 9,
+    "question": "In an urban area in the state of Madhya Pradesh, a primigravida goes for institutional delivery after being motivated by an ASHA worker. What are the benefits they will receive (in terms of money in rupees) under the Janani Suraksha Yojana?",
+    "options": [
+      "1000 for mother and 400 for ASHA",
+      "1400 for mother and 600 for ASHA",
+      "600 for mother and 400 for ASHA",
+      "400 for mother and 600 for ASHA"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Under the Janani Suraksha Yojana (JSY), states are classified into Low-Performing States (LPS) and High-Performing States (HPS).\n• Madhya Pradesh is classified as a Low-Performing State.\n• For urban areas in LPS, the mother receives Rs. 1000 and the ASHA worker receives Rs. 400 for an institutional delivery."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following agency provides seed and manure in applied nutrition programs in schools?",
+    "options": [
+      "CARE",
+      "UNDP",
+      "UNICEF",
+      "WHO"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• UNICEF assists the Applied Nutrition Program by providing implements, seeds, manure, and water supply equipment.\n• These resources are utilized to establish school gardens that support school feeding programs and nutrition education.\n• CARE focuses on food distribution and broader health projects."
+  },
+  {
+    "id": 11,
+    "question": "Many children from a particular community coming to a hospital were detected to have acute lymphoblastic leukemia (ALL). It was assumed that it is due to the presence of cytotoxic waste in the water of that community. If a case-control study has to be done to find whether the chemical and ALL are associated, what will be taken as the control?",
+    "options": [
+      "Children from the area exposed, but unaffected with the disease",
+      "Children from the area not exposed and affected with the disease",
+      "Children coming to your OPD, who do not have the disease",
+      "All children with ALL irrespective of exposure status"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Controls in a case-control study must be free from the disease under study while sharing similar baseline characteristics with the cases.\n• Children coming to the outpatient department (OPD) who do not have ALL serve as an appropriate control group.\n• Case-control studies proceed retrospectively from effect to cause."
+  },
+  {
+    "id": 12,
+    "question": "An auxiliary nurse midwife has to conduct a vaccination camp in a village. She received 2 open vials, one of which is a pentavalent vaccine and the other is an MR vaccine. What can she do regarding the utilization of these vials?",
+    "options": [
+      "Use MR vaccine and discard pentavalent vaccine",
+      "Use pentavalent vaccine and discard MR vaccine",
+      "Use both",
+      "Discard both"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Under the Universal Immunization Program's Open Vial Policy, certain partially used multidose vials can be reused for up to 28 days.\n• Pentavalent vaccine is eligible for the open vial policy and can be reused.\n• Measles and MR (Measles-Rubella) vaccines are excluded from the open vial policy and must be discarded at the end of the session/if opened."
+  }
+]

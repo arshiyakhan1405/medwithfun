@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "question": "A 58-year-old patient with coronary artery disease has a deranged lipid profile and is started on statins. Which enzyme does this drug act on?",
+    "options": [
+      "Acyl coA synthase",
+      "Acyl coA reductase",
+      "HMG coA synthetase",
+      "HMG coA reductase"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Statins act on the HMG-CoA reductase enzyme, inhibiting cholesterol synthesis.\n• Patients with anti-HMG-CoA reductase antibodies should not be given statins due to the risk of statin-induced necrotizing myopathy."
+  },
+  {
+    "id": 2,
+    "question": "Hepatic cholesterol synthesis is maximal between midnight and 2 am. So most of the statins are preferably administered in the evening for maximal effect. Which statin can be taken irrespective of the time of the day?",
+    "options": [
+      "Simvastatin",
+      "Pravastatin",
+      "Atorvastatin",
+      "Lovastatin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Atorvastatin has a longer half-life (19 ± 9 hours) and can be taken at any time of the day.\n• Other long-acting statins include Rosuvastatin (half-life 20 ± 6 hours) and Pitavastatin (half-life of 12 hours).\n• All other statins have a half-life of 4 hours or less and should be administered in the evening."
+  },
+  {
+    "id": 3,
+    "question": "A patient with hypercholesterolemia on statin therapy presents to your OPD for follow-up. You notice his cholesterol is still high and decide to add on another drug that directly inhibits the absorption of cholesterol. Which of the following will you prescribe?",
+    "options": [
+      "Ezetimibe",
+      "Orlistat",
+      "Cholestyramine",
+      "Niacin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Ezetimibe prevents hypercholesterolemia by directly inhibiting the absorption of cholesterol through interference with the NPC1L1 protein in the intestinal mucosa.\n• Orlistat inhibits pancreatic and gastric lipase.\n• Cholestyramine is a bile acid sequestrant.\n• Niacin reduces lipolysis by hormone-sensitive lipase."
+  },
+  {
+    "id": 4,
+    "question": "Which drug decreases Lipoprotein(a)?",
+    "options": [
+      "Fenofibrate",
+      "Niacin",
+      "Gemfibrozil",
+      "Colestipol"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Niacin is the only lipid-lowering agent that significantly lowers lipoprotein(a) levels alongside reductions in LDL, VLDL, and triglycerides, and an increase in HDL.\n• Cutaneous flushing and pruritus are main adverse effects, which can be mitigated with pretreatment by aspirin."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following drugs would you warn a patient taking statins against, due to the highest risk of myopathy?",
+    "options": [
+      "Fenofibrate",
+      "Gemfibrozil",
+      "Colestipol",
+      "Niacin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Gemfibrozil inhibits the hepatic uptake of statins and prevents their metabolism, increasing statin bioavailability and toxicity risk (myopathy).\n• Other drugs interacting similarly include cyclosporine, digoxin, warfarin, macrolide antibiotics, and azole antifungals."
+  },
+  {
+    "id": 6,
+    "question": "A patient who is on statin therapy asks about a new drug called evolocumab that his friend is taking for hyperlipidemia. What is the route of administration of this drug?",
+    "options": [
+      "Intramuscular",
+      "Intradermal",
+      "Subcutaneous",
+      "Intravenous"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Evolocumab and alirocumab are PCSK-9 inhibitors administered as subcutaneous injections.\n• PCSK-9 binds to LDL receptors on hepatocytes and enhances lysosomal degradation, and its inhibition increases plasma LDL receptors to reduce plasma LDL levels."
+  },
+  {
+    "id": 7,
+    "question": "Which among the following is a microsomal triglyceride transfer protein inhibitor?",
+    "options": [
+      "Ticlopidine",
+      "Gugulipid",
+      "Lomitapide",
+      "Evinacumab"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Lomitapide is a microsomal triglyceride transfer protein (MTP) inhibitor.\n• MTP adds triglycerides to nascent VLDL in the liver and chylomicrons in the intestine, and its inhibition decreases VLDL secretion and plasma LDL accumulation.\n• It is approved for homozygous familial hypercholesterolemia."
+  },
+  {
+    "id": 8,
+    "question": "A patient with hereditary hyperlipoproteinemia is prescribed a fibrate. What is the mechanism of action of this drug?",
+    "options": [
+      "Increased lipolysis of triglycerides",
+      "Inhibit lipolysis in adipose tissues",
+      "Inhibit HMG CoA synthetase",
+      "Binds bile acids and bile salts in the intestine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Fibrates increase lipoprotein lipase activity through PPAR-alpha activation, enhancing lipolysis and clearance of triglyceride-rich lipoproteins.\n• They also stimulate fatty acid oxidation and reduce the expression of apo C-III (an inhibitor of lipolysis)."
+  },
+  {
+    "id": 9,
+    "question": "A 45-year-old obese man presented to your OPD. His lipid profile showed elevated levels of cholesterol and triglycerides. On examination, you notice palmar xanthomas. What is the drug of choice for his condition?",
+    "options": [
+      "Statins",
+      "Niacin",
+      "Fibrates",
+      "Alirocumab"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Elevated cholesterol and triglycerides along with palmar xanthomas are pathognomonic for type III hyperlipoproteinemia.\n• Fibrates are the drugs of choice for this condition and are also preferred for severe hypertriglyceridemia (TG >1000 mg/dl) at risk for pancreatitis."
+  },
+  {
+    "id": 10,
+    "question": "What is the drug of choice for type IIa and IIb hyperlipoproteinemias?",
+    "options": [
+      "Statins",
+      "Fibrates",
+      "Niacin",
+      "Bile acid sequestrants"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Statins are the drugs of choice for type IIa and IIb hyperlipoproteinemias, as these conditions feature elevated LDL cholesterol with or without increased triglycerides, and statins provide the maximum LDL-lowering efficacy."
+  },
+  {
+    "id": 11,
+    "question": "A patient with homozygous familial hypercholesterolemia has mipomersen as part of his treatment regimen. By which of the following mechanisms does this drug act?",
+    "options": [
+      "Inhibition of microsomal triglyceride transfer",
+      "Inhibition of PCSK9",
+      "Inhibition of apo B-100 synthesis",
+      "Inhibition of cholesterol absorption"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Mipomersen is an antisense oligonucleotide that acts as an inhibitor of apo B-100 synthesis.\n• It binds to the mRNA of apo B-100, resulting in its degradation and a subsequent reduction in apo B-100 synthesis."
+  }
+]

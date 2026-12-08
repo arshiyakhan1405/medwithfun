@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1,
+    "question": "Identify the imaging modality given below.",
+    "options": [
+      "Cerebral blood flow scan",
+      "PET CT",
+      "Sestamibi scan",
+      "Full body MDCT"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The provided imaging represents a PET-CT scan, which is a hybrid technique combining PET and CT for targeted imaging of tumor physiology and biology.\n• It relies on the principle that tumor cells generally possess high metabolic activity compared to normal tissues.\n• A small dose of the radiopharmaceutical agent 18F-fluorodeoxyglucose (FDG) is used, which enters cells and becomes trapped as FDG 6-phosphate due to high polarity and inability to be metabolized further.\n• The main advantage of PET-CT is the identification of distant metastatic disease not visible on CT alone.",
+    "image": "/images/pyqs/ch206_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "A patient is brought to the casualty following a road traffic accident. On examination, the patient is conscious, BP is 90/60 mm Hg, respiratory rate is 40 breaths per minute, and pulse rate is 120 bpm. The X-ray is shown below. What is the next best step in management?",
+    "options": [
+      "Chest tube insertion",
+      "Pericardiocentesis",
+      "Thoracotomy",
+      "Pleurodesis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The X-ray features show a well-demarcated area devoid of lung markings on the left side with tracheal deviation and mediastinal shift to the right, suggestive of a tension pneumothorax.\n• Tension pneumothorax is a clinical diagnosis, and immediate treatment should never be delayed while waiting for radiological confirmation.\n• The next best step in management is immediate chest tube insertion (tube thoracostomy) or needle decompression.\n• Clinical characteristics include tachypnea, acute dyspnea, sudden hemodynamic compromise, neck vein distention, and decreased breath sounds on the affected side.",
+    "image": "/images/pyqs/ch206_fig2.png"
+  }
+]

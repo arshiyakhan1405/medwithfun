@@ -1,0 +1,693 @@
+[
+  {
+    "id": 1,
+    "question": "The extent of drug absorption is represented by:",
+    "options": [
+      "Tmax",
+      "Area under the curve",
+      "Cmax",
+      "t1/2"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The extent and rate of drug absorption from any route refer to the bioavailability of a drug.\n• The area under the plasma concentration-time curve (AUC) is directly proportional to the dose and extent of bioavailability.\n• Cmax and Tmax represent the peak plasma concentration and time to peak concentration, which determine the rate of absorption."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following statement is correct regarding the given graph?",
+    "options": [
+      "Drug 1 represents agonist and drug 2 represents inverse agonist",
+      "Drug 3 represents agonist and drug 4 represents inverse agonist",
+      "Drug 1 represents agonist and drug 4 represents inverse agonist",
+      "Drug 2 represents partial agonist and drug 3 represents inverse agonist"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Drug 1 represents a full agonist which initiates the normal maximal physiological response.\n• Drug 4 represents an inverse agonist which produces an effect in the opposite direction to that of the agonist.\n• Drug 2 represents a partial agonist, and Drug 3 represents a neutral antagonist."
+  },
+  {
+    "id": 3,
+    "question": "Which among the following drugs is the new FDA approved immune check point inhibitor for carcinoma endometrium?",
+    "options": [
+      "Nivolumab",
+      "Pembrolizumab",
+      "Trastuzumab",
+      "Ipilimumab"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Pembrolizumab is an immune checkpoint inhibitor targeting PD-1.\n• It is FDA-approved for advanced endometrial carcinoma that is microsatellite instability-high (MSI-H) or mismatch repair deficient (dMMR).\n• Nivolumab is primarily used in melanoma and Hodgkin lymphoma, while Trastuzumab targets HER2."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following is not an immune checkpoint inhibitor?",
+    "options": [
+      "Nivolumab",
+      "Pembrolizumab",
+      "Atezolizumab",
+      "Cetuximab"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Cetuximab is a monoclonal antibody against EGFR (Epidermal Growth Factor Receptor), used in colorectal and head and neck cancers.\n• Nivolumab, Pembrolizumab, and Atezolizumab are immune checkpoint inhibitors targeting PD-1 or PD-L1."
+  },
+  {
+    "id": 5,
+    "question": "NAPQI is the metabolite of which of the following drug toxicity?",
+    "options": [
+      "Aspirin",
+      "Paracetamol",
+      "Diclofenac",
+      "Ketorolac"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• NAPQI (N-acetyl-p-benzoquinone imine) is a toxic reactive metabolite produced during paracetamol (acetaminophen) overdose.\n• At toxic doses, glutathione stores are depleted, leading to severe hepatic necrosis.\n• N-acetylcysteine (NAC) acts as the specific antidote by replenishing glutathione stores."
+  },
+  {
+    "id": 6,
+    "question": "Identify the correct match, regarding the drug and its adverse effect.",
+    "options": [
+      "Hydralazine - heart failure",
+      "Atenolol - hemolytic anemia",
+      "Aliskiren - hypokalemia",
+      "Verapamil - constipation"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Verapamil is a calcium channel blocker commonly associated with constipation due to decreased gastrointestinal motility.\n• Hydralazine causes drug-induced lupus, not heart failure.\n• Aliskiren causes hyperkalemia, not hypokalemia."
+  },
+  {
+    "id": 7,
+    "question": "A lady who had undergone mastectomy for breast cancer is being treated with tamoxifen. How long should it be stopped for before she can conceive?",
+    "options": [
+      "1 month",
+      "3 months",
+      "No need to stop",
+      "Can be stopped and conceived soon after stopping"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Tamoxifen is a selective estrogen receptor modulator (SERM) with significant teratogenic potential.\n• Due to its long half-life, it must be discontinued at least 3 months before attempting conception.\n• It is also contraindicated during breastfeeding."
+  },
+  {
+    "id": 8,
+    "question": "A young boy with a history of multiple blood transfusions presents with bone pain for the past 6 months. A peripheral smear showed sickle-shaped RBCs. Which of the following drugs are not used in the treatment of his condition?",
+    "options": [
+      "Bebtelovimab",
+      "Voxelotor",
+      "Hydroxyurea",
+      "L-glutamine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Bebtelovimab is a monoclonal antibody used for the treatment of COVID-19, not sickle cell disease.\n• Voxelotor, Hydroxyurea, and L-glutamine are established therapeutic agents used in sickle cell disease management."
+  },
+  {
+    "id": 9,
+    "question": "The half-life of letrozole is:",
+    "options": [
+      "45 hours",
+      "70 hours",
+      "90 hours",
+      "120 hours"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Letrozole is a non-steroidal reversible aromatase inhibitor used in hormone-receptor-positive breast cancer.\n• It is rapidly absorbed with a half-life of approximately 45 hours."
+  },
+  {
+    "id": 10,
+    "question": "Identify the false statement about eicosanoids.",
+    "options": [
+      "Synthesized from arginine",
+      "Synthesized from arachidonic acid",
+      "Prostaglandins have 5 carbon ring",
+      "Synthesized in platelets"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Eicosanoids are derived from arachidonic acid released from membrane phospholipids, not arginine.\n• Prostaglandins are derivatives of prostanoic acid containing a five-carbon ring.\n• Platelets actively synthesize thromboxanes, which are eicosanoids."
+  },
+  {
+    "id": 11,
+    "question": "The given diagram shows the steps in bacterial cell wall formation. Identify the site of action of beta-lactam antibiotics.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Beta-lactam antibiotics inhibit transpeptidation, which is the final cross-linking step (Step 4) in peptidoglycan synthesis.\n• They bind to penicillin-binding proteins (PBPs) located on the bacterial cell membrane.",
+    "image": "/images/pyqs/ch55_fig1.png"
+  },
+  {
+    "id": 12,
+    "question": "Phospholipase C acts via which of the following G protein-coupled receptors?",
+    "options": [
+      "Gs",
+      "Gi",
+      "Gq",
+      "Go"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Gq protein-coupled receptors activate phospholipase C (PLC).\n• Activated PLC hydrolyzes PIP2 into IP3 and DAG, which act as secondary messengers to mobilize intracellular calcium."
+  },
+  {
+    "id": 13,
+    "question": "A patient was diagnosed with pulmonary tuberculosis and was started on first-line antitubercular drugs. Which of the following drug acts by inhibiting the synthesis of the marked layer shown in the image?",
+    "options": [
+      "Isoniazid",
+      "Rifampicin",
+      "Pyrazinamide",
+      "Ethambutol"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Isoniazid is a first-line anti-tubercular drug that inhibits mycolic acid synthesis by targeting InhA and KasA.\n• It requires activation by bacterial catalase-peroxidase (KatG).",
+    "image": "/images/pyqs/ch55_fig2.png"
+  },
+  {
+    "id": 14,
+    "question": "A man was brought to the emergency room after poisoning with an unknown substance. Muscarinic poisoning was suspected and he was treated for the same. What is the possible presenting feature which led to the diagnosis?",
+    "options": [
+      "Mydriasis",
+      "Diuresis",
+      "Muscle fasciculations",
+      "Bradycardia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Muscarinic poisoning typically presents with parasympathetic overstimulation features such as bradycardia, miosis, bronchoconstriction, and excessive secretions.\n• Muscle fasciculations are nicotinic signs."
+  },
+  {
+    "id": 15,
+    "question": "A 29-year-old lady came to psychiatry OPD with symptoms of hypomania. There is a past history of maniac episode. Now, she is planning to conceive. Which drug should be avoided for being highly teratogenic to the fetus?",
+    "options": [
+      "Valproate",
+      "Lithium",
+      "Oxcarbazepine",
+      "Olanzapine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Valproate is a potent teratogen associated with a high risk of neural tube defects (spina bifida), craniofacial anomalies, and cognitive impairment.\n• It should be strictly avoided in women planning pregnancy."
+  },
+  {
+    "id": 16,
+    "question": "True statement regarding the administration of 5 alpha-reductase inhibitors is/are:",
+    "options": [
+      "1, 2, 3",
+      "1, 3, 4",
+      "1, 4",
+      "2, 3"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• 5 alpha-reductase inhibitors (like finasteride and dutasteride) decrease dihydrotestosterone (DHT) and prostate-specific antigen (PSA) levels.\n• They reduce prostate volume while plasma testosterone levels remain unchanged."
+  },
+  {
+    "id": 17,
+    "question": "The manufacturer of a drug company labels a drug as having 500 mg paracetamol. On quantitative analysis of the drug, it actually contained only 200 mg of paracetamol. What is this type of drug called?",
+    "options": [
+      "Spurious drug",
+      "Adulterated drug",
+      "Unethical drug",
+      "Misbranded drug"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• According to the Drugs and Cosmetics Act, a misbranded drug is one whose label, container, or accompanying material bears any false, misleading, or incorrect statements regarding its strength or composition."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following anti-diabetic drugs is associated with the increased risk of fractures?",
+    "options": [
+      "Rosiglitazone",
+      "Liraglutide",
+      "Voglibose",
+      "Canagliflozin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• SGLT2 inhibitors like canagliflozin have been linked by FDA warnings to an increased risk of bone fractures and alterations in mineral metabolism.\n• TZDs (like rosiglitazone) also carry fracture risks, but canagliflozin is the prominent SGLT2 inhibitor choice here."
+  },
+  {
+    "id": 19,
+    "question": "The active metabolite of cyclophosphamide is:",
+    "options": [
+      "N - hydroxy cyclophosphamide",
+      "4 - hydroxy cyclophosphamide",
+      "4 - acetyl cyclophosphamide",
+      "N - acetyl cyclophosphamide"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Cyclophosphamide is a prodrug converted by hepatic CYP450 enzymes into its active alkylating metabolite, 4-hydroxycyclophosphamide.\n• It further breaks down into phosphoramide mustard and acrolein."
+  },
+  {
+    "id": 20,
+    "question": "Urinary alkalinization will be most useful in toxicity of which of the following drugs?",
+    "options": [
+      "Beta blockers",
+      "Calcium channel blockers",
+      "Acetaminophen",
+      "Aspirin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Urinary alkalinization with sodium bicarbonate promotes ion trapping and enhances renal elimination of weakly acidic drugs like aspirin (salicylates).\n• It converts aspirin into its ionized, impermeable form within the renal tubule."
+  },
+  {
+    "id": 21,
+    "question": "A hospital is conducting a study to check the efficacy of statins in multiple centers. There are 4-5 patients per center and half of the patients receive the drug and the other half receive the placebo. Neither the patients nor clinicians know which drug is being administered. What phase of the clinical trial describes the above scenario?",
+    "options": [
+      "Phase 1",
+      "Phase 3",
+      "Phase 2",
+      "Phase 4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Phase 3 clinical trials are large-scale, multicenter, randomized, and double-blinded trials designed to confirm therapeutic efficacy in patients with the target disease."
+  },
+  {
+    "id": 22,
+    "question": "A patient who is a known addict is brought to the hospital with the intoxication of an agent. An ocular examination shows the following finding. Which of the following is true regarding this condition?",
+    "options": [
+      "This action can be reversed by phenylephrine.",
+      "It cannot be reversed by levallorphan.",
+      "It is caused by activation of the Edinger-Westphal nucleus.",
+      "Tolerance develops due to long-term use."
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Pin-point pupils (miosis) in opioid overdose are caused by parasympathetic overactivation via the Edinger-Westphal nucleus in the midbrain.\n• Miosis does not develop tolerance even in chronic opioid addicts."
+  },
+  {
+    "id": 23,
+    "question": "Match the following drugs in Column A with their contraindications in Column B.",
+    "options": [
+      "A-1, B-3, C-2, D-4",
+      "A-4, B-1, C-3, D-2",
+      "A-2, B-4, C-1, D-3",
+      "A-3, B-2, C-4, D-1"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Morphine is contraindicated in head injury (A-4).\n• Amiodarone is contraindicated/causes QT prolongation (B-1).\n• Vigabatrin is contraindicated in pregnancy due to teratogenicity (C-3).\n• Estrogen preparations are contraindicated in thromboembolism risk (D-2)."
+  },
+  {
+    "id": 24,
+    "question": "Which of the following statements is true regarding memantine?",
+    "options": [
+      "1, 2, 3, 4",
+      "1, 2",
+      "3, 4",
+      "1, 2, 3"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Memantine is a low-affinity, non-competitive NMDA receptor antagonist used to reduce glutamate excitotoxicity in moderate-to-severe Alzheimer's disease.\n• Statements 1 and 2 correctly outline its mechanism and clinical indication."
+  },
+  {
+    "id": 25,
+    "question": "The image below shows the life cycle of a virus. Which of the following drugs acts at step 5?",
+    "options": [
+      "Raltegravir",
+      "Enfuvirtide",
+      "Tenofovir",
+      "Zidovudine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Step 5 in the HIV lifecycle corresponds to the integration of viral DNA into the host genome.\n• Raltegravir is an integrase strand transfer inhibitor that blocks this specific step.",
+    "image": "/images/pyqs/ch55_fig3.png"
+  },
+  {
+    "id": 26,
+    "question": "Which of the following statements is correct regarding clinical trials?",
+    "options": [
+      "New drug application is done after phase 4",
+      "Phase 4 is also called post-marketing surveillance",
+      "Phase 3 is always double-blinded",
+      "Phase 2 is done on healthy individuals"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Phase 4 clinical trials represent post-marketing surveillance conducted after a drug is approved for public use.\n• Phase 1 is conducted in healthy volunteers, whereas Phase 2 is the initial trial in patients."
+  },
+  {
+    "id": 27,
+    "question": "Match the following teratogenic drugs with their teratogenic effects.",
+    "options": [
+      "1-a, 2-b, 3-c, 4-d",
+      "1-c, 2-d, 3-a, 4-b",
+      "1-d, 2-a, 3-d, 4-c",
+      "1-d, 2-c, 3-b, 4-a"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Lithium causes Ebstein anomaly (1-d).\n• Chloramphenicol causes gray baby syndrome (2-c).\n• Warfarin causes nasal hypoplasia/chondrodysplasia punctata (3-b).\n• Thalidomide causes phocomelia (4-a)."
+  },
+  {
+    "id": 28,
+    "question": "A young man sustained a scorpion sting 2 hours ago. On examination, his blood pressure is 108/60 mm Hg; HR, 72 beats/minute, and respiratory rate, 32 breaths/minute. He also complains of breathlessness. How do you manage this patient?",
+    "options": [
+      "Metoprolol",
+      "Ivabradine",
+      "Prazosin",
+      "Frusemide"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Scorpion envenomation causes a massive catecholamine surge leading to severe hypertension, pulmonary edema, and cardiogenic shock.\n• Prazosin, an alpha-1 blocker, is the drug of choice to counteract this autonomic adrenergic surge."
+  },
+  {
+    "id": 29,
+    "question": "An experiment is being conducted on a cat spine to study the effect of acetylcholine. The blood pressure is recorded at each intervention and is shown below. What does phase 4 in the graph indicate?",
+    "options": [
+      "Muscarinic action of acetylcholine",
+      "Potentiation of acetylcholine",
+      "Antagonism of acetylcholine",
+      "Nicotinic action of acetylcholine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• At low doses, acetylcholine produces a fall in blood pressure via muscarinic receptors (phases 1-2).\n• When muscarinic receptors are blocked by atropine, higher doses stimulate sympathetic ganglia and adrenal medulla via nicotinic receptors, raising blood pressure (phase 4, Nicotinic reversal of Ach).",
+    "image": "/images/pyqs/ch55_fig4.png"
+  },
+  {
+    "id": 30,
+    "question": "A patient who is a known case of HIV is started on combined active antiretroviral therapy (cART). After 5 months of treatment, he develops hyperpigmentation in the palms and soles. What is the most likely drug causing this?",
+    "options": [
+      "Nelfinavir",
+      "Emtricitabine",
+      "Abacavir",
+      "Zidovudine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Emtricitabine, a nucleoside reverse transcriptase inhibitor (NRTI), is well known to cause hyperpigmentation of sun-exposed areas, palms, and soles.\n• Zidovudine typically causes nail bed hyperpigmentation."
+  },
+  {
+    "id": 31,
+    "question": "Dorzolamide is a ______.",
+    "options": [
+      "Topically applied sulfonamide antibacterial",
+      "Topical ocular carbonic anhydrase inhibitor",
+      "Second-generation sulfonylurea",
+      "Opioid receptor agonist"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Dorzolamide is a topical carbonic anhydrase inhibitor applied as eye drops to decrease aqueous humor production in open-angle glaucoma."
+  },
+  {
+    "id": 32,
+    "question": "A patient with erectile dysfunction is given sildenafil. The penile erectile function is found to be improved after the therapy. Which of the following mediates the action of sildenafil?",
+    "options": [
+      "cAMP",
+      "cGMP",
+      "Calcium",
+      "Phosphatidyl glycerol and inositol phosphate"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Sildenafil is a phosphodiesterase-5 (PDE-5) inhibitor that prevents the breakdown of cGMP in the corpus cavernosum.\n• Accumulation of cGMP leads to smooth muscle relaxation, vasodilation, and penile erection."
+  },
+  {
+    "id": 33,
+    "question": "Match the following diuretics in column A to their site of action in column B.",
+    "options": [
+      "A-2, B-3, C-1, D-4",
+      "A-3, B-4, C-2, D-1",
+      "A-1, B-2, C-4, D-3",
+      "A-4, B-1, C-3, D-2"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Acetazolamide acts on the proximal convoluted tubule (A-4).\n• Torsemide acts on the thick ascending limb of loop of Henle (B-1).\n• Chlorthalidone acts on the distal convoluted tubule (C-3).\n• Vasopressin acts on the collecting duct (D-2)."
+  },
+  {
+    "id": 34,
+    "question": "Alkalinization of urine will be helpful in the removal of _____.",
+    "options": [
+      "Weakly basic drugs",
+      "Strong electrolytes",
+      "Polar drugs",
+      "Weakly acidic drugs"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Urinary alkalinization ionizes weakly acidic drugs (like aspirin and phenobarbital), trapping them in the renal tubular lumen and preventing passive reabsorption."
+  },
+  {
+    "id": 35,
+    "question": "All of the following side effects are more commonly seen with carbamazepine than oxcarbazepine, except_____.",
+    "options": [
+      "Hypotension",
+      "Hyponatremia",
+      "Rash",
+      "Elevated levels of gamma glutamyl transpeptidases"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Hyponatremia occurs more frequently and is more severe with oxcarbazepine than with carbamazepine.\n• Conversely, skin rashes, hypersensitivity, and GGT elevation via CYP induction are more common with carbamazepine."
+  },
+  {
+    "id": 36,
+    "question": "Match the following drugs with the targets of their actions.",
+    "options": [
+      "A-2, B-3, C-1, D-4",
+      "A-4, B-3, C-1, D-2",
+      "A-3, B-4, C-2, D-1",
+      "A-4, B-3, C-2, D-1"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Trastuzumab targets HER2/neu (A-4).\n• Infliximab targets TNF-alpha (B-3).\n• Sirolimus targets mTOR (C-2).\n• Imatinib targets BCR-ABL tyrosine kinase (D-1)."
+  },
+  {
+    "id": 37,
+    "question": "A patient is brought with altered sensorium and seizures. Attender shows the laboratory report which reveals elevated transaminases. Which of the following can be used in this condition?",
+    "options": [
+      "Midazolam",
+      "Diazepam",
+      "Alprazolam",
+      "Oxazepam"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Oxazepam and lorazepam undergo phase II hepatic glucuronidation directly, avoiding oxidative metabolism.\n• Hence, they are safer alternatives in patients with hepatic impairment or elevated transaminases."
+  },
+  {
+    "id": 38,
+    "question": "The lipid profile of a patient who suffered from acute coronary syndrome is given below. What drug can be used to treat this condition?",
+    "options": [
+      "Fenofibrate 160 mg",
+      "Rosuvastatin + Fenofibrate",
+      "Rosuvastatin 10 mg",
+      "Atorvastatin 80 mg"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• High-intensity statins, such as Atorvastatin 40-80 mg or Rosuvastatin 20-40 mg, are the standard first-line therapy for patients with acute coronary syndrome (ACS) to lower cardiovascular risk."
+  },
+  {
+    "id": 39,
+    "question": "An anti-arrhythmic drug is shown to have the following effect. It is effective in both atrial and ventricular arrhythmias. Identify the drug.",
+    "options": [
+      "Tocainide",
+      "Propranolol",
+      "Quinidine",
+      "Lignocaine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Quinidine is a Class IA anti-arrhythmic agent possessing both sodium channel-blocking and potassium channel-blocking properties.\n• It is broad-spectrum, being effective against both atrial and ventricular arrhythmias."
+  },
+  {
+    "id": 40,
+    "question": "Which among the following is the false statement regarding statins?",
+    "options": [
+      "Although HMG-CoA reductase inhibitors substantially reduce the risk of cardiovascular events, there is mild increase in lipoprotein a (Lpa) levels.",
+      "These drugs should not be stopped even in severe conditions like injury, surgery, etc.",
+      "They can be given with verapamil and other enzyme inhibitors.",
+      "With the long term use, there is slight increase in the incidence of type 2 diabetes mellitus."
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Verapamil inhibits CYP3A4, which metabolizes statins like atorvastatin and simvastatin, increasing statin levels and risk of myopathy and rhabdomyolysis.\n• Therefore, giving them concurrently requires extreme caution or dose adjustments, making statement c false."
+  },
+  {
+    "id": 41,
+    "question": "Identify the drugs marked as A, B, and C.",
+    "options": [
+      "A - Aspirin, B -Vorapaxar, C - Prasugrel",
+      "A - Aspirin, B - Eptifibatide, C - Vorapaxar",
+      "A - Aspirin, B - Eptifibatide, C - Prasugrel",
+      "A - Aspirin, B - Prasugrel, C - Eptifibatide"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Aspirin is a non-selective, irreversible inhibitor of COX-1 and COX-2, inhibiting thromboxane A2 production.\n• Eptifibatide is a GP IIb/IIIa receptor blocker used in acute coronary syndrome and percutaneous coronary intervention.\n• Vorapaxar is a protease-activated receptor-1 (PAR-1) antagonist that inhibits thrombin-induced platelet aggregation.",
+    "image": "/images/pyqs/ch55_fig5.png"
+  },
+  {
+    "id": 42,
+    "question": "Which of the following is false regarding disulfiram?",
+    "options": [
+      "Only 3",
+      "1, and 3",
+      "1, 3, and 4",
+      "2, 3, and 4"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Disulfiram is an irreversible inhibitor of aldehyde dehydrogenase used as aversive conditioning in alcohol de-addiction.\n• It should only be given to highly motivated individuals after abstaining from alcohol for at least 12 hours.\n• The disulfiram-alcohol reaction may persist for up to 14 days after the last dose."
+  },
+  {
+    "id": 43,
+    "question": "G6PD can manifest with which of the following drugs?",
+    "options": [
+      "Primaquine",
+      "Chloroquine",
+      "Penicillin",
+      "Tetracycline"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• G6PD deficiency is an X-linked recessive disorder predisposing red blood cells to oxidative stress and hemolysis.\n• Primaquine is a well-known antimalarial drug that triggers acute hemolytic anemia in G6PD-deficient patients.\n• Chloroquine is generally considered safer, whereas primaquine is strictly contraindicated."
+  },
+  {
+    "id": 44,
+    "question": "Choose the correctly matched pairs regarding the drugs used in schizophrenia:",
+    "options": [
+      "1,3",
+      "1,4",
+      "1,2,4",
+      "1,2,3,4"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Typical antipsychotics primarily target positive symptoms by blocking D2 receptors (e.g., haloperidol, chlorpromazine).\n• Atypical antipsychotics act on 5-HT2A receptors and lower D2 affinity, reducing both positive and negative symptoms.\n• Muscarinic antagonists can be used to treat extrapyramidal symptoms associated with typical antipsychotics."
+  },
+  {
+    "id": 45,
+    "question": "A patient presented with a lesion, as shown in the image below. She is an immunocompromised patient currently on HAART. What are the systemic antifungal drugs that can be added along with the HAART in this patient?",
+    "options": [
+      "Inj. Amphotericin B 4-8 weeks, followed by oral itraconazole",
+      "Inj. Amphotericin B 8 weeks, followed by oral posaconazole",
+      "Inj. Fluconazole, followed by oral fluconazole",
+      "Inj. Amphotericin B, followed by flucytosine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario and lesion suggest mucormycosis, an opportunistic infection common in immunocompromised individuals.\n• Treatment involves initial induction with IV Amphotericin B for 8 weeks followed by oral posaconazole.\n• Surgical debridement and management of underlying risk factors are crucial steps in treatment.",
+    "image": "/images/pyqs/ch55_fig6.png"
+  },
+  {
+    "id": 46,
+    "question": "A patient who is on treatment for hyperlipidemia develops gallstones. What is the mechanism of action of the causative drug that was given to this patient?",
+    "options": [
+      "Inhibits HMG CoA reductase",
+      "Activates PPAR alpha",
+      "Binds to deoxycholic acid",
+      "Decreases VLDL"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Fibrates are lipid-lowering drugs that act by activating peroxisome proliferator-activated receptor alpha (PPAR-alpha).\n• Activation of PPAR-alpha stimulates lipoprotein lipase and fatty acid oxidation while reducing VLDL production and triglycerides.\n• Fibrates increase the lithogenicity of bile, thereby significantly increasing the risk of gallstone formation."
+  },
+  {
+    "id": 47,
+    "question": "The dose-response curve for three drugs in the same tissue is shown in the image below. Which of the following statements is true?",
+    "options": [
+      "Efficacy of drug A is more than that of drug B.",
+      "Potency of drug B is more than that of drug A.",
+      "Drug A & drug B are agonists.",
+      "Drug C is a non-competitive antagonist."
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Drug A and Drug B reach the same maximum response, indicating they are full agonists with identical efficacy.\n• Drug A is more potent than Drug B because its dose-response curve lies to the left.\n• Drug C does not produce a full response, acting as a partial agonist.",
+    "image": "/images/pyqs/ch55_fig7.png"
+  },
+  {
+    "id": 48,
+    "question": "Which of the following drugs is a beta 2 agonist?",
+    "options": [
+      "1, 2, 3",
+      "4, 3, 2, 1",
+      "1, 2",
+      "3, 4"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Beta-2 adrenergic receptor agonists include drugs like salbutamol, salmeterol, formoterol, and terbutaline.\n• They cause smooth muscle relaxation, particularly in bronchial airways, making them essential in asthma and COPD management."
+  },
+  {
+    "id": 49,
+    "question": "What is the mechanism of action of sildenafil?",
+    "options": [
+      "Inhibition of 5alpha-reductase",
+      "Inhibition of phosphodiesterase-5",
+      "Release of nitrous oxide radicals",
+      "Blockage of voltage-gated calcium channels"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Sildenafil is a selective phosphodiesterase-5 (PDE-5) inhibitor used primarily for erectile dysfunction and pulmonary arterial hypertension.\n• It prevents the degradation of cGMP, leading to smooth muscle relaxation in the corpus cavernosum and penile arteries."
+  },
+  {
+    "id": 50,
+    "question": "Choose the correct options regarding the route of administration and bioavailability.",
+    "options": [
+      "A,B,D",
+      "A,C,D",
+      "A and C",
+      "A and D"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Bioavailability represents the fraction of an administered drug that reaches systemic circulation unchanged.\n• Intravenous administration yields 100% bioavailability, whereas oral drugs often undergo significant first-pass metabolism.\n• Subcutaneous and intramuscular routes generally have high bioavailabilities ranging from 75% to nearly 100%."
+  },
+  {
+    "id": 51,
+    "question": "A hypertensive patient on medication presents with the lab values as shown below. Which of the following drugs should be stopped?",
+    "options": [
+      "Amlodipine",
+      "Metoprolol",
+      "Losartan",
+      "Furosemide"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Losartan is an angiotensin II receptor blocker (ARB) known to cause hyperkalemia as a major adverse effect.\n• In a patient presenting with high potassium levels (hyperkalemia), ARBs like losartan must be discontinued immediately.\n• ARBs provide renal protection in diabetic nephropathy but require careful electrolyte monitoring."
+  },
+  {
+    "id": 52,
+    "question": "Which of the following is the most effective oral drug in smoking cessation?",
+    "options": [
+      "Varenicline",
+      "Cevimeline",
+      "Muscarine",
+      "Atropine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Varenicline is a partial agonist at alpha-4 beta-2 nicotinic acetylcholine receptors and is considered the most effective oral drug for smoking cessation.\n• It reduces cravings and withdrawal symptoms by blocking nicotine's rewarding effects on the mesolimbic dopamine system."
+  },
+  {
+    "id": 53,
+    "question": "Match the following antiarrhythmic drugs with their mechanism of action:",
+    "options": [
+      "1-d, 2-b, 3-a, 4-c",
+      "1-a, 2-c, 3-d, 4-b",
+      "1-a, 2-d, 3-b, 4-c",
+      "1-d, 2-c, 3-a, 4-b"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Quinidine is a Class IA antiarrhythmic drug acting as a sodium channel blocker with potassium-blocking properties.\n• Esmolol belongs to Class II as a beta-blocker.\n• Ibutilide is a Class III antiarrhythmic agent that blocks potassium channels.\n• Digoxin inhibits Na+/K+-ATPase and increases AV node refractoriness."
+  },
+  {
+    "id": 54,
+    "question": "Which of the following drugs increases trabecular outflow?",
+    "options": [
+      "Timolol",
+      "Netarsudil",
+      "Brimonidine",
+      "Acetazolamide"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Netarsudil is a rho-kinase inhibitor that decreases intraocular pressure by relaxing the trabecular meshwork to increase aqueous humor outflow.\n• Timolol and acetazolamide primarily reduce aqueous humor production, while brimonidine decreases production and increases uveoscleral outflow."
+  },
+  {
+    "id": 55,
+    "question": "Finasteride is used to treat male-pattern baldness acts by inhibiting which of the following enzymes?",
+    "options": [
+      "Aromatase",
+      "17-hydrolase",
+      "5-alpha reductase",
+      "Phosphodiesterase"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Finasteride is a competitive inhibitor of type II 5-alpha reductase, preventing the conversion of testosterone to dihydrotestosterone (DHT).\n• Reducing DHT levels is effective in halting hair loss in male-pattern baldness and shrinking prostate volume in BPH."
+  },
+  {
+    "id": 56,
+    "question": "Rituximab is a:",
+    "options": [
+      "Polyclonal antibody which acts against CD20",
+      "Polyclonal antibody which acts against CD50",
+      "Monoclonal antibody which acts against CD20",
+      "Monoclonal antibody which acts against CD50"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Rituximab is a genetically engineered chimeric monoclonal antibody directed against the CD20 surface antigen found on B-lymphocytes.\n• It promotes B-cell apoptosis and is widely used in non-Hodgkin lymphoma, chronic lymphocytic leukemia, and autoimmune disorders."
+  },
+  {
+    "id": 57,
+    "question": "A new drug application is filed after which phase of clinical trials?",
+    "options": [
+      "4",
+      "3",
+      "2",
+      "1"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A New Drug Application (NDA) is submitted to regulatory authorities after the successful completion of Phase 3 clinical trials.\n• Phase 3 trials involve large-scale patient populations to confirm clinical efficacy and monitor safety profile before market approval."
+  }
+]

@@ -1,0 +1,123 @@
+[
+  {
+    "id": 1,
+    "question": "A patient with rheumatoid arthritis has been on treatment for the past 15 years. During an annual eye check-up, her fundus appeared as shown in the picture given. Which of the following anti-rheumatoid drugs likely led to this side effect?",
+    "options": [
+      "Cyclophosphamide",
+      "Methotrexate",
+      "Hydroxychloroquine",
+      "Leflunomide"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The fundus image demonstrates classic bull's eye maculopathy.\n• Hydroxychloroquine use is strongly associated with this ocular side effect when used long-term.",
+    "image": "/images/pharmacology/ch56_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "A middle-aged woman with rheumatoid arthritis was on DMARD therapy with a drug that increases extracellular adenosine. Which drug was she likely on?",
+    "options": [
+      "Methotrexate",
+      "Leflunomide",
+      "Sulphasalazine",
+      "Hydroxychloroquine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Methotrexate acts as a dihydrofolate reductase (DHFR) inhibitor, leading to purine synthesis inhibition and cytotoxicity to lymphocytes.\n• It also inhibits AICAR transformylase and thymidylate synthetase, leading to increased extracellular adenosine which has anti-inflammatory properties.\n• Due to its hepatotoxic potential from increased extracellular adenosine, liver function tests (LFT) should be monitored every 2-3 months."
+  },
+  {
+    "id": 3,
+    "question": "A patient with rheumatoid arthritis on treatment with methotrexate came for a follow-up visit. Her peripheral blood smear shows the following finding. What drug can be administered to alleviate this side effect?",
+    "options": [
+      "Ascorbic acid",
+      "Cyanocobalamin",
+      "Thiamine",
+      "Folinic acid"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The peripheral blood smear findings point to megaloblastic anemia, a known side effect of methotrexate due to folate deficiency.\n• Folinic acid (leucovorin calcium/citrovorum factor) is the 5-formyl derivative of tetrahydrofolic acid and is given with methotrexate to decrease folate-deficiency-related side effects."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following drugs can be used for the treatment of a patient with rheumatoid arthritis?",
+    "options": [
+      "Sulfacetamide",
+      "Sulfasalazine",
+      "Silver sulfadiazine",
+      "Mafenide"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Sulfasalazine is used as a conventional DMARD for rheumatoid arthritis and in the management of ulcerative colitis and regional enteritis.\n• It is metabolized into 5-amino salicylic acid (5-ASA) for ulcerative colitis and sulfapyridine for rheumatoid arthritis.\n• It is used as monotherapy in mild cases and as an add-on in moderate to severe cases."
+  },
+  {
+    "id": 5,
+    "question": "How does etanercept act?",
+    "options": [
+      "Interleukin 1 inhibition",
+      "Interleukin 6 inhibition",
+      "TNF alpha inhibition",
+      "Janus kinase inhibition"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Etanercept acts by inhibiting TNF alpha.\n• It is classified as a biological DMARD (disease-modifying anti-rheumatoid drug)."
+  },
+  {
+    "id": 6,
+    "question": "You are using TNF alpha inhibitors in the treatment of a patient with rheumatoid arthritis. Which of the following is not true regarding these drugs?",
+    "options": [
+      "They can also be used in the treatment of plaque psoriasis",
+      "They can be used in the treatment of psoriatic arthritis",
+      "They can be used in the treatment of lymphomas",
+      "They can be used in the treatment of ulcerative colitis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• TNF-alpha inhibitors are not used in the treatment of lymphomas; rather, malignancy (such as lymphoma) is a potential adverse effect.\n• They are approved for conditions like rheumatoid arthritis, ankylosing spondylitis, Crohn's disease, ulcerative colitis, plaque psoriasis, and psoriatic arthritis."
+  },
+  {
+    "id": 7,
+    "question": "A middle-aged man with rheumatoid arthritis on treatment with methotrexate presents to your OPD complaining of no improvement in his condition. Which of the following is an IL-1 receptor antagonist that can you prescribe for him?",
+    "options": [
+      "Anakinra",
+      "Rituximab",
+      "Tofacitinib",
+      "Golimumab"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Anakinra is an IL-1 receptor antagonist used in the treatment of rheumatoid arthritis.\n• As a biological DMARD, it downregulates the immune system and can lead to adverse effects such as opportunistic infections and reactivation of latent tuberculosis."
+  },
+  {
+    "id": 8,
+    "question": "Which is the monoclonal antibody approved for the treatment of rheumatoid arthritis?",
+    "options": [
+      "Durvalumab",
+      "Sarilumab",
+      "Nivolumab",
+      "Pembrolizumab"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Sarilumab is an IL-6 receptor antagonist approved for adults with moderate-to-severe rheumatoid arthritis who have had an inadequate response or intolerance to one or more DMARDs.\n• Durvalumab is an anti-PD-L1 antibody for metastatic urothelial cancer.\n• Nivolumab and pembrolizumab are anti-PD-1 monoclonal antibodies used in advanced melanoma."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following is a Janus kinase inhibitor approved for use in rheumatoid arthritis?",
+    "options": [
+      "Ruxolitinib",
+      "Baricitinib",
+      "Denosumab",
+      "Dasatinib"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Baricitinib is a Janus kinase (JAK) inhibitor approved for rheumatoid arthritis.\n• Ruxolitinib is a JAK inhibitor for myelofibrosis, polycythemia vera, and graft-versus-host disease.\n• Denosumab is a RANK-L inhibitor for osteoporosis.\n• Dasatinib is a BCR-ABL tyrosine kinase inhibitor for CML."
+  },
+  {
+    "id": 10,
+    "question": "Which among the following is not an indication for the use of corticosteroids in the treatment of rheumatoid arthritis?",
+    "options": [
+      "Management of acute disease flares while on therapy with DMARDs",
+      "As bridging therapy initially, till DMARDs take effect",
+      "Chronic therapy in cases that cannot be controlled with DMARDs",
+      "As monotherapy for the treatment of rheumatoid arthritis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Glucocorticoids are not used as long-term monotherapy for rheumatoid arthritis due to adverse effects.\n• They are appropriately used for managing acute flares (1-2 weeks), bridging therapy until DMARDs become effective, and low-dose chronic therapy in refractory cases."
+  }
+]

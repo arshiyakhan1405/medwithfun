@@ -1,0 +1,170 @@
+[
+  {
+    "id": 1,
+    "question": "What is the most common functioning tumor of the pituitary?",
+    "options": [
+      "GH-secreting adenoma",
+      "ACTH-secreting adenoma",
+      "Gonadotrope adenoma",
+      "PRL-secreting adenoma"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Prolactin-secreting adenoma (prolactinoma) is the single most common functioning pituitary adenoma.\n• Pituitary adenomas overall are the most common type of pituitary tumor, accounting for roughly one-third of all intracranial tumors."
+  },
+  {
+    "id": 2,
+    "question": "What are the most common cells involved in non-functioning pituitary adenoma?",
+    "options": [
+      "Prolactin-producing cells",
+      "ACTH-producing cells",
+      "Gonadotropin-producing cells",
+      "TSH-producing cells"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Non-functioning pituitary adenomas most commonly arise from gonadotropic cells (approximately 80%).\n• These adenomas are often asymptomatic initially, but can present with mass effects as they grow.\n• Common mass effect manifestations include headache, bitemporal hemianopia, diplopia, ptosis, and hyperprolactinemia due to stalk compression."
+  },
+  {
+    "id": 3,
+    "question": "A 30-year-old woman with a suspected prolactinoma is planned for a brain MRI. What size would the tumor have to be to call it a microadenoma?",
+    "options": [
+      "< 10 mm",
+      "< 20 mm",
+      "< 5 mm",
+      "< 15 mm"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Pituitary adenomas measuring less than 10 mm in diameter are classified as microadenomas.\n• Incidental pituitary tumors are frequently found on neuroimaging.\n• Contrast-enhanced MRI is the investigation of choice to detect and evaluate pituitary microadenomas and macroadenomas."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following would not occur in a patient with a pituitary macroadenoma?",
+    "options": [
+      "Increased insulin sensitivity",
+      "Pigmentation of mucous membranes",
+      "Low serum thyroxine and TSH levels",
+      "Loss of secondary sexual characteristics"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Pituitary macroadenomas do not cause pigmentation of mucous membranes because ACTH levels are typically low or deficient in panhypopituitarism.\n• Excessive mucosal pigmentation is classic for primary adrenal insufficiency (Addison's disease) due to elevated ACTH and MSH levels.\n• Panhypopituitarism can lead to secondary adrenal insufficiency, hypothyroidism, hypogonadism, and lactation failure."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following can occur in a patient with prolactinoma?",
+    "options": [
+      "Superior quadrantanopia",
+      "Inferior quadrantanopia",
+      "Priapism",
+      "Failure of lactation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Superior quadrantanopia (or bitemporal superior quadrantanopia) may be seen in patients with prolactinomas > 10 mm (macroadenomas).\n• Visual field defects occur due to the upward expansion of the tumor compressing the optic chiasm, typically starting inferiorly and resulting in bitemporal hemianopia.\n• Damage specifically to the optic radiation in the temporal lobe can cause homonymous superior quadrantanopia."
+  },
+  {
+    "id": 6,
+    "question": "What levels of prolactin are definitely suggestive of prolactinoma?",
+    "options": [
+      "> 50 µg/L",
+      "> 100 µg/L",
+      "> 150 µg/L",
+      "> 200 µg/L"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A serum prolactin level greater than 200 µg/L is highly suggestive of a prolactinoma.\n• Normal serum prolactin ranges from 5-20 µg/L.\n• Levels between 100-200 µg/L can be seen in non-functioning macroadenomas due to stalk compression or other secondary causes of hyperprolactinemia."
+  },
+  {
+    "id": 7,
+    "question": "Patients with which of the following conditions do not need to be screened for pituitary tumors?",
+    "options": [
+      "MEN1",
+      "MEN2",
+      "MEN4",
+      "Carney Complex"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• MEN2 syndrome is associated with medullary thyroid cancer and pheochromocytoma, but not pituitary tumors.\n• Genetic syndromes associated with pituitary tumors include MEN1, MEN4, Carney complex, and McCune-Albright syndrome."
+  },
+  {
+    "id": 8,
+    "question": "A 56-year-old woman presented with a gradually diminishing visual field. She was found to have a pituitary mass and underwent trans-sphenoidal hypophysectomy. Now she has low levels of ACTH, TSH, FSH, and LH. Which of the following hormone supplements is not needed in the patient postoperatively?",
+    "options": [
+      "Mineralocorticoids",
+      "Thyroid hormones",
+      "Glucocorticoids",
+      "Estradiol"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Mineralocorticoid (aldosterone) supplementation is generally not needed postoperatively because aldosterone secretion is primarily regulated by the renin-angiotensin-aldosterone system rather than ACTH.\n• In contrast, glucocorticoids, thyroid hormones, and sex steroids require replacement in panhypopituitarism following hypophysectomy."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following is the most common clinical presentation in patients with craniopharyngiomas?",
+    "options": [
+      "Growth retardation",
+      "Bitemporal hemianopia",
+      "Headache",
+      "Endocrinal disturbance"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Headache is the single most common presenting symptom of craniopharyngiomas due to raised intracranial pressure.\n• Craniopharyngiomas are benign suprasellar cystic tumors characterized by a bimodal age distribution (children and adults aged 55-65).\n• Other common features include hypopituitarism, visual field defects, and diabetes insipidus."
+  },
+  {
+    "id": 10,
+    "question": "A 10-year-old boy is referred for evaluation of progressively worsening headaches and visual field defects. An MRI brain is done and shows the following findings. Which of the following statements is incorrect about this condition?",
+    "options": [
+      "Composed of epithelial cells",
+      "Surgery is curative in most patients",
+      "Contains cholesterol crystals",
+      "Calcifications are seen in adamantinomatous type"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Surgery is often not curative by itself due to the tumor's firm adherence to critical surrounding neural and vascular structures (such as the optic chiasm and hypothalamus).\n• Craniopharyngiomas are benign epithelial tumors that typically contain cystic spaces filled with motor-oil-like fluid rich in cholesterol crystals.\n• Postoperative radiation therapy is frequently necessary to prevent recurrence."
+  },
+  {
+    "id": 11,
+    "question": "Patients with which of the following conditions are not at risk for pituitary apoplexy?",
+    "options": [
+      "Hyperthyroidism",
+      "Diabetes mellitus",
+      "Sickle cell anemia",
+      "Hypertension"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Hyperthyroidism is not a recognized risk factor for pituitary apoplexy.\n• Risk factors and predisposing conditions for pituitary apoplexy include preexisting pituitary adenomas, Sheehan syndrome, diabetes mellitus, hypertension, and sickle cell anemia."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following is seen in pituitary apoplexy?",
+    "options": [
+      "Hypertension",
+      "Shock",
+      "Unconsciousness",
+      "Fatigue"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Shock (hypotension) is a classic feature seen in pituitary apoplexy due to acute secondary adrenal insufficiency.\n• Pituitary apoplexy is a life-threatening endocrine emergency resulting from acute hemorrhage or infarction of the pituitary gland.\n• Common clinical manifestations include sudden severe headache, visual disturbances, ophthalmoplegia, and cardiovascular collapse."
+  },
+  {
+    "id": 13,
+    "question": "Which hormone is the first to fall in Sheehan syndrome?",
+    "options": [
+      "Prolactin",
+      "GH",
+      "FSH",
+      "ACTH"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Growth hormone (GH) is typically the first pituitary hormone to become deficient in Sheehan syndrome.\n• The typical order of hormone loss is GH followed by gonadotropins (LH/FSH), TSH, and finally ACTH.\n• Somatotrophs located in the lower and lateral regions of the anterior pituitary are particularly vulnerable to ischemic necrosis from severe postpartum hemorrhage."
+  },
+  {
+    "id": 14,
+    "question": "You are a first-year resident in the postpartum ward. During rounds, you see a 28-year-old woman who has been unable to breastfeed since delivery. Her baby was born by normal vaginal delivery that was complicated by severe postpartum hemorrhage. Her blood pressure is 90/50 mm Hg and her pulse is 96/min. What is the next best step in management?",
+    "options": [
+      "Estrogen",
+      "Growth hormone",
+      "Thyroxine",
+      "Cortisone"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical presentation is classic for acute Sheehan syndrome with secondary adrenal crisis.\n• Corticosteroids (cortisone/hydrocortisone) must be administered first to prevent life-threatening cardiovascular collapse from acute adrenal insufficiency.\n• Replacement of other deficient pituitary hormones like thyroid hormone and sex steroids follows glucocorticoid stabilization."
+  }
+]

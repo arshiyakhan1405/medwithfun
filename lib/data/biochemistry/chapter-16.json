@@ -1,0 +1,255 @@
+[
+  {
+    "id": 1,
+    "question": "Where does cholesterol synthesis take place?",
+    "options": [
+      "Cytosol and endoplasmic reticulum",
+      "Peroxisomes and mitochondria",
+      "Mitochondria and cytosol",
+      "Mitochondria and golgi body"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Cholesterol synthesis occurs in the cytosol and endoplasmic reticulum.\n• Cytosolic acetyl-CoA forms acetoacetyl-CoA, which condenses to form HMG-CoA.\n• HMG-CoA is reduced in the endoplasmic reticulum to mevalonic acid by HMG-CoA reductase, the rate-limiting enzyme."
+  },
+  {
+    "id": 2,
+    "question": "What is the substrate for cholesterol synthesis?",
+    "options": [
+      "3-hydroxybutyrate",
+      "Acetoacetate",
+      "Acetyl CoA",
+      "Acyl CoA"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Cholesterol is synthesized from acetyl-CoA through a multi-step pathway.\n• The key stages include the formation of mevalonate, isoprenoid units, squalene, and finally cyclization and transformation into lanosterol and cholesterol."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following is not a primary bile acid?",
+    "options": [
+      "Cholic acid",
+      "Chenodeoxycholic acid",
+      "Glycocholic acid",
+      "Deoxycholic acid"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Deoxycholic acid is a secondary bile acid formed in the intestine by bacterial deconjugation and dehydroxylation of primary bile acids.\n• Cholic and chenodeoxycholic acids are primary bile acids synthesized directly from cholesterol in the liver."
+  },
+  {
+    "id": 4,
+    "question": "Which is the first intermediate in the conversion of cholesterol to bile acids?",
+    "options": [
+      "7-dehydrocholesterol",
+      "7-hydroxycholesterol",
+      "Lanosterol",
+      "Ergosterol"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The first and rate-limiting intermediate in bile acid synthesis from cholesterol is 7-alpha-hydroxycholesterol.\n• This reaction is catalyzed by the microsomal enzyme 7-alpha-hydroxylase, which requires NADPH, oxygen, and vitamin C."
+  },
+  {
+    "id": 5,
+    "question": "A 47-year-old diabetic man comes to the OPD for a follow-up visit. In the most recent lab report, serum LDL level is high. He is therefore started on a lipid-lowering drug that acts on the rate-limiting step of cholesterol synthesis. Which of the following is the site of action of this drug?",
+    "options": [
+      "HMG CoA synthase",
+      "HMG CoA reductase",
+      "Squalene epoxidase",
+      "HMG CoA lyase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• HMG-CoA reductase is the rate-limiting enzyme of cholesterol synthesis.\n• Statins (e.g., Atorvastatin, Rosuvastatin) act by inhibiting HMG-CoA reductase to lower serum LDL levels."
+  },
+  {
+    "id": 6,
+    "question": "Which is the first hormone to be produced in cholesterol synthesis?",
+    "options": [
+      "Cholecystokinin",
+      "Epinephrine",
+      "Lanosterol",
+      "Secretin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Lanosterol is the first steroid to be synthesized in the cholesterol synthesis pathway following the cyclization of squalene.\n• Although lanosterol is not strictly a hormone, it is recognized in medical board questions as the primary steroid formed."
+  },
+  {
+    "id": 7,
+    "question": "What is the function of lipoprotein?",
+    "options": [
+      "Transport majority of nonpolar lipids",
+      "Transport majority of polar lipids",
+      "Transport only cholesterol",
+      "Transport only fatty acids"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Lipoproteins function primarily to transport nonpolar lipids (such as triglycerides and cholesterol esters) to tissues for oxidation or to adipose tissue for storage.\n• Chylomicrons transport exogenous triglycerides, while VLDL transports endogenous triglycerides."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following lipoproteins have the highest cholesterol:triglyceride ratio?",
+    "options": [
+      "Chylomicron and VLDL",
+      "LDL and HDL",
+      "HDL and VLDL",
+      "IDL and HDL"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• LDL and HDL possess the highest cholesterol-to-triglyceride ratio among lipoproteins.\n• Chylomicrons and VLDL predominantly comprise triglycerides rather than cholesterol."
+  },
+  {
+    "id": 9,
+    "question": "In a patient with lipoprotein lipase deficiency, which of the following is increased following a fatty meal?",
+    "options": [
+      "Chylomicron",
+      "LDL",
+      "HDL",
+      "Apo A"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Following a fatty meal, chylomicrons are normally degraded by lipoprotein lipase, which is activated by apo C-II.\n• In lipoprotein lipase or apo C-II deficiency, chylomicrons cannot be cleared effectively, leading to significantly elevated plasma chylomicron levels (Type I hyperlipoproteinemia)."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following lipoproteins are the major carriers of triacylglycerol?",
+    "options": [
+      "Chylomicron and VLDL",
+      "LDL and HDL",
+      "HDL and VLDL",
+      "Chylomicron and HDL"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Triacylglycerol is predominantly carried and transported by chylomicrons (exogenous) and VLDL (endogenous)."
+  },
+  {
+    "id": 11,
+    "question": "Which is the largest human plasma lipoprotein?",
+    "options": [
+      "VLDL",
+      "LDL",
+      "HDL",
+      "Chylomicron"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Chylomicrons are the largest among plasma lipoproteins and contain the highest proportion of triacylglycerols."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following statements about HDL is false?",
+    "options": [
+      "HDL act as repository for the apo C and apo E.",
+      "Class B scavenger receptor B1 (SRB-1) is HDL receptor.",
+      "HDL removes cholesterol from tissues.",
+      "HDL increases LDL oxidation."
+    ],
+    "correctAnswer": 3,
+    "explanation": "• HDL plays a protective role against atherosclerosis and does not increase LDL oxidation.\n• Major functions of HDL include acting as a reservoir for apo C and apo E, and mediating reverse cholesterol transport via SR-B1 receptors."
+  },
+  {
+    "id": 13,
+    "question": "An adolescent male with a history of recurrent abdominal pain and eruptive xanthoma is suspected to have a rare genetic condition affecting lipid metabolism. On serum lipid electrophoresis (diagram below) band 1 (origin) is found to be wider than normal. Activity of which of the following enzymes is reduced in this patient?",
+    "options": [
+      "Lipoprotein Lipase",
+      "Hormone Sensitive Lipase",
+      "LCAT",
+      "HMG Co-A reductase"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical presentation of eruptive xanthomas, abdominal pain, and an abnormally wide chylomicron band at the origin indicates familial hyperchylomicronemia.\n• This condition is caused by a deficiency in Lipoprotein Lipase (or its activator apo C-II), which impairs the breakdown of triglycerides.",
+    "image": "/images/biochemistry/ch16_fig1.png"
+  },
+  {
+    "id": 14,
+    "question": "Which of the following contains apolipoprotein A?",
+    "options": [
+      "1,2,3",
+      "1,2",
+      "3,5",
+      "2,4,5"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Apolipoprotein A is characteristically found in HDL and chylomicrons."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following has the highest electrophoretic mobility and least lipid content?",
+    "options": [
+      "Chylomicrons",
+      "HDL",
+      "LDL",
+      "VLDL"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• HDL has the highest protein content, lowest lipid content, and highest electrophoretic mobility (migrating farthest toward the anode).\n• Lipoproteins with higher protein content move faster toward the anode during electrophoresis."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following is the main apolipoprotein present in LDL ?",
+    "options": [
+      "Apo B-100",
+      "Apo E",
+      "Apo-48",
+      "Apo A-11"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The primary apolipoprotein of LDL is Apo B-100 (beta-lipoprotein), which is also found in VLDL."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following statements about LDL is false?",
+    "options": [
+      "It delivers cholesterol to cells.",
+      "It contains only one apoprotein.",
+      "It is the marker of cardiovascular disease.",
+      "It contains Apo B-48."
+    ],
+    "correctAnswer": 3,
+    "explanation": "• LDL contains Apo B-100, not Apo B-48 (which is found on nascent chylomicrons).\n• LDL functions to deliver cholesterol to peripheral tissues and serves as a primary marker for cardiovascular disease risk."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following is an activator of the key enzyme required in reverse cholesterol transport?",
+    "options": [
+      "Apo B-100",
+      "Apo B-48",
+      "Apo A-IV",
+      "Apo A-I"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Apo A-I is the activator of Lecithin:cholesterol acyltransferase (LCAT), the key enzyme responsible for esterifying free cholesterol in HDL to form cholesterol esters during reverse cholesterol transport."
+  },
+  {
+    "id": 19,
+    "question": "Which apoprotein do chylomicrons require in order to enter the lymph?",
+    "options": [
+      "Apo B-48",
+      "Apo B-100",
+      "Apo C",
+      "Apo E"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Each nascent chylomicron particle is synthesized in the intestine with one molecule of apolipoprotein B-48.\n• Apo B-48 is essential for the release of chylomicrons from intestinal mucosal cells into the lymphatic system.\n• Once in the blood, chylomicrons acquire additional apoproteins such as apo C-II and apo E from HDL."
+  },
+  {
+    "id": 20,
+    "question": "Where does IDL become LDL?",
+    "options": [
+      "Blood capillaries of the liver",
+      "Cytosol of liver",
+      "Heart",
+      "Mitochondria of liver"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Intermediate-density lipoprotein (IDL) particles are rapidly taken up by or interact within the liver's circulation.\n• In the liver's capillary beds, they undergo further triglyceride hydrolysis by hepatic lipase.\n• This conversion removes more triglycerides, transforming IDL into low-density lipoprotein (LDL)."
+  },
+  {
+    "id": 21,
+    "question": "A 56-year-old man suffering from uncontrolled diabetes mellitus came for a routine checkup. His lipid profile revealed increased TG (triacylglycerol) and VLDL (very low-density lipoprotein). What is the cause of this abnormal lipid profile?",
+    "options": [
+      "Increased activity of lipoprotein lipase and decreased activity of hormone sensitive lipase",
+      "Increased activity of hormone sensitive lipase and decreased activity of lipoprotein lipase activity",
+      "Increase in peripheral function of LDL receptors",
+      "Increased in activity of hepatic lipase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• In chronic or uncontrolled diabetes, insulin deficiency leads to increased activity of hormone-sensitive lipase (HSL) in adipose tissue.\n• Increased HSL promotes lipolysis and the release of free fatty acids and triglycerides.\n• Insulin normally induces lipoprotein lipase (LPL) activity; thus, low insulin states cause decreased LPL activity, impairing the clearance of VLDL and chylomicrons, resulting in elevated VLDL and TG."
+  }
+]

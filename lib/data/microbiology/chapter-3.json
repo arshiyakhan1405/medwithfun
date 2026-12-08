@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "question": "In which of the following areas do B lymphocytes reside?",
+    "options": [
+      "Spleen follicles",
+      "Lymph node paracortex",
+      "Periarteriolar lymphoid sheath",
+      "Thymic medulla"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Lymphocytes are part of the adaptive immune system.\n• B lymphocytes mature in the bone marrow and migrate to secondary lymphoid organs, specifically the follicles of the spleen and lymph nodes.\n• T lymphocytes mature in the thymus and reside in the periarteriolar lymphoid sheaths (PALS) of the spleen and the paracortex of lymph nodes."
+  },
+  {
+    "id": 2,
+    "question": "A mother brings her 1-year-old child to the hospital with complaints that he turns blue while breastfeeding. It resolves when he assumes a squatting position. On examination, a cleft palate is seen. Labs show hypocalcemia. Which of the following abnormalities is expected to be seen in the lymphoid organs?",
+    "options": [
+      "Decreased size of germinal centres of lymph nodes",
+      "Decreased size of paracortical areas of lymph nodes",
+      "Increased size of splenic follicles",
+      "Increased size of the peri arteriolar lymphoid sheath of spleen"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical presentation of cyanotic spells resolving with squatting indicates a congenital cardiac defect (tetralogy of Fallot).\n• Cleft palate, cardiac defects, and hypocalcemia due to parathyroid hypoplasia point towards DiGeorge syndrome.\n• DiGeorge syndrome features thymic aplasia leading to T cell deficiency and impaired cell-mediated immunity.\n• Consequently, T cell-rich zones such as the paracortical areas of lymph nodes and the periarteriolar lymphoid sheaths (PALS) of the spleen are reduced in size."
+  },
+  {
+    "id": 3,
+    "question": "Match the following specialized macrophages with the tissues they are found in.",
+    "options": [
+      "I-A; II-C; III-D; IV-E; V-B",
+      "I-C; II-B; III-D; IV-E; V-A",
+      "I-D; II-C; III-A; IV-B; V-E",
+      "I-B; II-C; III-D; IV-E; V-A"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Blood macrophages (monocytes) are the largest myeloid cells found in peripheral blood and survive for 3 days.\n• Tissue macrophages survive for months and carry out phagocytosis and antigen presentation.\n• Specific tissue macrophage pairings include: Hofbauer cells in the placenta (I-B), histiocytes in connective tissue (II-C), Kupffer cells in the liver (III-D), microglia in the brain (IV-E), and mesangial cells in the kidney (V-A)."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following is the most potent stimulator of naive T-cells?",
+    "options": [
+      "Mature dendritic cells",
+      "Follicular dendritic cells",
+      "B lymphocytes",
+      "NK cells"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Naive CD4+ T cells require two signals for activation: MHC class II with an antigen and a costimulatory molecule (such as CD28).\n• Professional antigen-presenting cells include macrophages, B cells, and mature dendritic cells.\n• Mature dendritic cells are the most potent stimulators of naive T cells.\n• Follicular dendritic cells do not activate naive T cells, and NK cells do not stimulate naive T cells."
+  },
+  {
+    "id": 5,
+    "question": "Nude mice are not resistant to xenograft due to the absence of",
+    "options": [
+      "B cell",
+      "T cell",
+      "Both B and T cell",
+      "NK cell"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A xenograft is a tissue graft or organ transplant from a donor of a different species.\n• Nude mice lack a thymus and consequently cannot generate mature T lymphocytes.\n• The absence of T cells prevents them from mounting adaptive immune responses that require helper and cytotoxic T cells.\n• This functional T cell deficiency also prevents the rejection of allografts and xenografts."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following statements about T-cell receptors is false?",
+    "options": [
+      "In 95% of T cells, the TCR consists of alpha and beta polypeptide chains.",
+      "gamma delta TCR recognize peptide antigens presented by MHC molecules.",
+      "Each TCR is non-covalently linked to six polypeptide chains, which form CD3 complex.",
+      "The linked CD3 complex and zeta chains initiate activating signals."
+    ],
+    "correctAnswer": 1,
+    "explanation": "• T cell receptors (TCRs) exist as two types: alpha-beta (95%) and gamma-delta (5%).\n• Alpha-beta TCRs recognize peptide antigens presented on the surface of antigen-presenting cells via MHC molecules.\n• Gamma-delta TCRs recognize peptides, lipids, and small molecules directly without the requirement of MHC presentation.\n• Each TCR is non-covalently bound to six polypeptide chains forming the CD3 complex and zeta dimers, which transduce activating signals."
+  },
+  {
+    "id": 7,
+    "question": "A 52-year-old requires a kidney transplant due to chronic kidney disease. Her 2 children match her HLA type 4/6 and 5/6 respectively. On what chromosome is this match protein sequence located?",
+    "options": [
+      "Chromosome 5",
+      "Chromosome 6",
+      "Chromosome 7",
+      "Chromosome 8"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Human leukocyte antigens (HLA) form the major histocompatibility complex (MHC) proteins.\n• The HLA gene complex is located on the short arm of chromosome 6 (6p21).\n• The HLA system is highly polymorphic, containing separate clusters for Class I (A, B, C), Class II (DR, DQ, DP), and Class III proteins.\n• Matching HLA types is critical prior to solid organ transplantation to reduce rejection risk."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following statements is false regarding MHC molecules?",
+    "options": [
+      "MHC class II presents peptide antigen to CD4 T cells",
+      "The action of MHC II occurs via endocytic pathway",
+      "MHC Class II presents endogenous antigens",
+      "MHC II is present on antigen presenting cells"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• MHC class II molecules present exogenous antigens processed via the endocytic pathway to CD4+ T cells.\n• MHC class I molecules present endogenous antigens to CD8+ T cells.\n• MHC class II molecules are expressed exclusively on professional antigen-presenting cells (macrophages, dendritic cells, and B cells)."
+  },
+  {
+    "id": 9,
+    "question": "You are observing flow cytometry being performed at a laboratory for MHC class 1 antigen. Identify the cells that lack this antigen.",
+    "options": [
+      "Platelets",
+      "T lymphocytes",
+      "B lymphocytes",
+      "Red blood cells"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• MHC class I antigens are present on all nucleated cells in the body as well as platelets.\n• Red blood cells (erythrocytes) are anucleated and lack MHC class I antigens.\n• MHC class I molecules present endogenous antigens to CD8+ cytotoxic T cells."
+  },
+  {
+    "id": 10,
+    "question": "A patient newly diagnosed with HIV is found to have a CD4+ count of 78 cells/microL. Which of the following is not a function of these cells?",
+    "options": [
+      "Immunogenic memory",
+      "Produce immunoglobulins",
+      "Activate macrophages",
+      "Activate cytotoxic cells"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• CD4+ T cells act as helper T cells and memory cells; they do not produce immunoglobulins.\n• Immunoglobulins are produced and secreted specifically by differentiated plasma cells derived from B cells.\n• Helper T cells function by activating and proliferating cytotoxic T cells, regulating monocyte-macrophage systems, activating B cells, and producing various interleukins."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following statements is false regarding the surface markers of T and B cells?",
+    "options": [
+      "T cells express CD 3",
+      "T cells express CD 10",
+      "B cells express CD 19",
+      "B cells express CD 21"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• T cells universally express CD3 as a pan-T cell marker.\n• CD10 is not a marker of mature T cells; rather, it is a surface marker found on pre-B cells and germinal center B cells (common acute lymphoblastic leukemia antigen).\n• CD19, CD21, and surface immunoglobulin are standard surface markers found on B cells."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following markers is used for the identification of memory T cells?",
+    "options": [
+      "CD45RA",
+      "CD45RB",
+      "CD45RC",
+      "CD45RO"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• CD45RO is widely used as a surface marker for the identification of memory T cells.\n• In contrast, CD45RA is typically expressed on naive or virgin T helper cells."
+  },
+  {
+    "id": 13,
+    "question": "In a patient with influenza, there is decreased expression of MHC proteins on the surface of the virus-infected cells. Which component of the immune system acts on such cells?",
+    "options": [
+      "Cytotoxic T cells",
+      "Macrophages",
+      "NK cells",
+      "Helper T cells"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Natural Killer (NK) cells target and destroy virus-infected or tumor cells that display reduced or absent MHC class I expression.\n• Normal cells expressing adequate MHC class I inhibit NK cell killing.\n• When viral infection downregulates MHC class I molecules, NK cells are disinhibited and subsequently eliminate the abnormal cells."
+  },
+  {
+    "id": 14,
+    "question": "A 9- year-old boy was brought with colicky pain, nausea, vomiting. Lab investigations revealed eosinophilia and stool examination shows the following egg. Which interleukin is secreted in this scenario?",
+    "options": [
+      "IL-1",
+      "IL-3",
+      "IL-6",
+      "IL-5"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Colicky abdominal pain, nausea, vomiting, and marked eosinophilia with intestinal parasite eggs suggest a helminthic infection (such as Ascaris lumbricoides).\n• Parasitic infections strongly trigger the release of IL-5 by Th2 cells.\n• IL-5 promotes the maturation and release of eosinophils from the bone marrow to combat parasite-coated organisms."
+  },
+  {
+    "id": 15,
+    "question": "Macrophages are the major source of ______.",
+    "options": [
+      "IL-1",
+      "IL-5",
+      "IL-7",
+      "IFN-gamma"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Macrophages are phagocytic cells that secrete a wide array of cytokines, enzymes, complement proteins, and reactive oxygen species.\n• Macrophages are the primary cellular source of Interleukin-1 (IL-1).\n• Interferon-gamma (IFN-gamma) is primarily secreted by activated T cells and NK cells rather than macrophages."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following mediators of inflammation is an example of a C-X-C chemokine?",
+    "options": [
+      "Lipoxin LXA- 4",
+      "Interleukin IL- 8",
+      "Lymphotactin-alpha XCL1",
+      "Fractalkine CX3CL1"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Chemokines are chemotactic cytokines that recruit leukocytes to sites of inflammation.\n• C-X-C (or alpha) chemokines feature four cysteines where the first two are separated by one intervening amino acid represented by 'X'.\n• Interleukin-8 (IL-8) is a classic example of a C-X-C chemokine."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following is not an antigen-presenting cell?",
+    "options": [
+      "Helper T cells",
+      "Macrophages",
+      "Fibroblasts",
+      "Dendritic cells"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Professional antigen-presenting cells (APCs) express MHC class II molecules and ingest pathogens to present foreign antigens to T lymphocytes.\n• Recognized APCs include dendritic cells, macrophages, B cells, glial cells, fibroblasts, thymic epithelial cells, and vascular endothelial cells.\n• Helper T cells do not function as antigen-presenting cells."
+  },
+  {
+    "id": 18,
+    "question": "A surgeon takes the following 2 images of a patient's arm 6 weeks apart. Which of the following mediators promote the process shown below?",
+    "options": [
+      "TGF-beta",
+      "IFN-alpha",
+      "TNF-alpha",
+      "IFN-beta"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The visual scenario depicts wound healing and scar formation over time.\n• Transforming growth factor-beta (TGF-beta) is a major pro-fibrogenic cytokine responsible for wound healing.\n• TGF-beta stimulates collagen, fibronectin, and proteoglycan production, acts as a fibroblast growth factor, and promotes class switching to IgA while suppressing acute inflammation."
+  },
+  {
+    "id": 19,
+    "question": "A patient's plasma has high levels of interferon beta. He most likely has an infection due to",
+    "options": [
+      "Virus",
+      "Bacteria",
+      "Fungi",
+      "Mycoplasma"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Interferon-beta is primarily secreted during viral infections.\n• Interferons are classified into alpha, beta, and gamma types, which possess antiviral, immunoregulatory, and antiproliferative properties."
+  },
+  {
+    "id": 20,
+    "question": "A newborn diagnosed with a hepatoblastoma is planned for liver transplantation. Her father is found to be an HLA match, and he donates part of his liver. What type of transplantation is described here?",
+    "options": [
+      "Autograft",
+      "Allograft",
+      "Xenograft",
+      "Isograft"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• An allograft is a tissue graft or organ transplant between genetically different individuals of the same species, such as from a parent to a child.\n• Autografts are from the same individual, isografts are between identical twins, and xenografts are between different species."
+  }
+]

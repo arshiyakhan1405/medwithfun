@@ -1,0 +1,602 @@
+[
+  {
+    "id": 1,
+    "question": "What is the most important factor influencing the focus of light rays on the retina?",
+    "options": [
+      "Anterior surface of cornea",
+      "Posterior surface of cornea",
+      "Anterior surface of lens",
+      "Posterior surface of lens"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The anterior surface of the cornea is the most important factor influencing the focus of light rays on the retina.\n• The refraction of light is the maximum at the cornea due to its curvature and the difference between the refractive index of air and tear film."
+  },
+  {
+    "id": 2,
+    "question": "The refractive index is the maximum at the ____________.",
+    "options": [
+      "Anterior surface of the lens",
+      "Posterior surface of the lens",
+      "Cornea",
+      "Centre of the lens"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The refractive index is the maximum at the center of the lens.\n• The total dioptric power of the lens is about 18 D. The lens is composed of 64% water, 35% protein, and 1% lipid/carbohydrates/trace elements, contributing to its refractive index."
+  },
+  {
+    "id": 3,
+    "question": "How many Purkinje images are formed in a normal eye?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "2"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A total of 4 Purkinje images are formed in a normal eye.\n• They are reflections of objects from the structure of the eye and are also known as Purkinje reflexes or Purkinje-Sanson images."
+  },
+  {
+    "id": 4,
+    "question": "Among the Purkinje images in the eye, which image is inverted?",
+    "options": [
+      "Image 1",
+      "Image 2",
+      "Image 3",
+      "Image 4"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Image 4, which is formed on the posterior surface of the lens, is inverted.\n• In aphakia, images 3 and 4 are absent, whereas in a mature cataract, image 4 is absent."
+  },
+  {
+    "id": 5,
+    "question": "The visual axis is the line joining the ____________.",
+    "options": [
+      "Centre of the cornea to the retina",
+      "Object to fovea",
+      "Centre of the lens to the cornea",
+      "Object to center of rotation"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The visual axis is the line joining the fixation point (object), nodal point (centre of the lens), and the fovea."
+  },
+  {
+    "id": 6,
+    "question": "What is the angle formed between the optic axis and visual axis at the nodal point?",
+    "options": [
+      "α",
+      "°",
+      "κ",
+      "γ"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Angle alpha (α) is the angle between the optical axis and visual axis at the nodal point.\n• Angle lambda is the angle between the pupillary axis and the line of sight.\n• Angle kappa (κ) is the angle between the visual axis and the pupillary line at the cornea.\n• Angle gamma (γ) is the angle between the optical axis and the fixation axis at the center of eyeball rotation."
+  },
+  {
+    "id": 7,
+    "question": "A 28-year-old man comes to get his power checked. The optometrist finds the focal length of his lens to be 0.75m; what will be its refractive power?",
+    "options": [
+      "0.75 D",
+      "1.5 D",
+      "1.25 D",
+      "1.33 D"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Refractive power (dioptre) = 1 / Focal length in metres.\n• For the given question, refractive power (D) = 1 / 0.75 = 1.33 D."
+  },
+  {
+    "id": 8,
+    "question": "What is the distance between point A and B shown below?",
+    "options": [
+      "2 DD",
+      "3 DD",
+      "1.5 DD",
+      "1 DD"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Point A is the optic disc and point B is the fovea.\n• The fovea is situated about 2 disc diameters (3-4 mm) away from the temporal margin of the optic disc.\n• The optic disc is an area of about 1.5 mm, corresponding to the blind spot/physiological scotoma.",
+    "image": "/images/ophthalmology/ch2_fig1.png"
+  },
+  {
+    "id": 9,
+    "question": "A 6-year-old child complains that she cannot see anything on the whiteboard clearly. On ophthalmological examination, she is found to have a 2 mm shortening of the axial length of the eyeball. How much eye power will this lead to?",
+    "options": [
+      "3D myopia",
+      "6D myopia",
+      "3D hypermetropia",
+      "6D hypermetropia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Shortening of 2 mm of the axial length of the eyeball will lead to 6D of hypermetropia.\n• In axial hypermetropia, 1 mm shortening of the anteroposterior diameter results in 3 dioptres of hypermetropia."
+  },
+  {
+    "id": 10,
+    "question": "You are studying the optics of a patient with regular astigmatism. Identify the point at which the clearest image is formed?",
+    "options": [
+      "C",
+      "D",
+      "E",
+      "G"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The given figure illustrates a Sturm's conoid formed by a regularly astigmatic surface.\n• The image is clearest or least confusing at point D, which represents the circle of least confusion.\n• Point B is where vertical rays come to a focus, forming a horizontal straight line.",
+    "image": "/images/ophthalmology/ch2_fig2.png"
+  },
+  {
+    "id": 11,
+    "question": "What is the Stiles-Crawford effect?",
+    "options": [
+      "Cutting off of the peripheral rays by the iris",
+      "High refractive index of the core of nucleus of the lens than that of the peripheral cortex",
+      "Low sensitivity of the peripheral retina",
+      "More sensitivity of the retina to perpendicular rays than the oblique rays"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The Stiles-Crawford effect refers to the greater sensitivity of the retina to perpendicular rays than the oblique rays.\n• It is one of the natural mechanisms that decrease aberration in the eye."
+  },
+  {
+    "id": 12,
+    "question": "What are the first-order neurons of the optic pathway?",
+    "options": [
+      "Photoreceptors",
+      "Ganglionic cells",
+      "Bipolar cells",
+      "Optic radiation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Photoreceptors (rods and cones) are the first-order neurons in the visual pathway."
+  },
+  {
+    "id": 13,
+    "question": "You are tasked with studying and mapping the photoreceptor cells in a cohort of patients. Consider the following statements and pick out the false one.",
+    "options": [
+      "There are 120 million rods in each human eye.",
+      "Rods produce a hyperpolarizing potential on activation.",
+      "Cones predominate in the extrafoveal region.",
+      "Cones produce a hyperpolarizing potential on activation."
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Cones predominate in the foveal region, not the extrafoveal region.\n• There are approximately 120 million rods and 6 million cones in each human eye.\n• Both rods and cones produce a hyperpolarizing potential on activation."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following cells are retinal glial cells?",
+    "options": [
+      "Meissner's corpuscles",
+      "Muller cells",
+      "Amacrine cells",
+      "Basket cells"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Muller cells are a type of glial cells found in the retina that help bind neuronal elements together without participating in the neurosensory pathway."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following statements is false?",
+    "options": [
+      "Rods and cones release Ach at their synapses.",
+      "Phototransduction is associated with hyperpolarization.",
+      "Amacrine cells release various neurotransmitters.",
+      "Bipolar cells show either depolarization or hyperpolarization."
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Rods and cones release glutamate (not acetylcholine) at their synapses.\n• Phototransduction is associated with hyperpolarization.\n• Amacrine cells release at least eight types of neurotransmitters."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following is responsible for inducing phototransduction?",
+    "options": [
+      "Metarhodopsin I",
+      "Metarhodopsin II",
+      "Bathorhodopsin",
+      "Lumirhodopsin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Metarhodopsin II is responsible for inducing phototransduction.\n• It activates transducin in G proteins, leading to the closure of Na+ channels and hyperpolarization."
+  },
+  {
+    "id": 17,
+    "question": "During the dark phase of the visual cycle, which form of vitamin A combines with opsin to form rhodopsin?",
+    "options": [
+      "All trans-retinal",
+      "All trans-retinol",
+      "11- cis-retinal",
+      "11- cis-retinol"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• 11-cis-retinal combines with opsin to form rhodopsin during the visual cycle."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following statements is false regarding the physiology of photoreceptors?",
+    "options": [
+      "Phototransduction results in closure of c-GMP-gated cation channels.",
+      "Chromophore regeneration occurs in the outer segment of photoreceptors.",
+      "Photon absorption induces photo-isomerisation of 11-cis-retinal to all-trans-retinal.",
+      "11-cis-Retinal is bound to opsins by covalent bonds."
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Chromophore regeneration occurs in the retinal pigment epithelial cells, not in the outer segment of photoreceptors."
+  },
+  {
+    "id": 19,
+    "question": "What signals are carried by the parvocellular pathway from the lateral geniculate body to the visual cortex?",
+    "options": [
+      "Movement, depth, and flicker",
+      "Colour vision, shape, and fine details",
+      "Temporal frequency",
+      "Luminance contrast"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The parvocellular pathway carries signals for color vision, texture, shape, and fine details.\n• They arise from layers 3, 4, 5, and 6 of the lateral geniculate body and terminate in layer 4 of the visual cortex."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following statements is false regarding \"blobs\" in the primary visual cortex?",
+    "options": [
+      "Process colour vision",
+      "Are rich in the enzyme citrate synthase",
+      "Are present in layers 2 and 3 of the visual cortex",
+      "Receive input from the interlaminar pathway"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Blobs in the primary visual cortex are rich in the enzyme cytochrome oxidase, not citrate synthase.\n• They process colour vision and are located in layers 2 and 3."
+  },
+  {
+    "id": 21,
+    "question": "What are Konio cells involved in transmitting?",
+    "options": [
+      "Motion",
+      "Stereo",
+      "Form",
+      "Color"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Koniocellular pathways are involved in the transmission of color.\n• They are located ventrally to each parvocellular and magnocellular layer of the lateral geniculate nucleus."
+  },
+  {
+    "id": 22,
+    "question": "What is the visible range of the electromagnetic spectrum of the human eye?",
+    "options": [
+      "200-370 nm",
+      "370-740 nm",
+      "740-1140 nm",
+      "800-900 nm"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The visible range of the electromagnetic spectrum for the human eye is approximately 370-740 nm (or often 400-700 nm depending on literature).\n• It forms the band of light wavelengths detected by retinal photoreceptors."
+  },
+  {
+    "id": 23,
+    "question": "What is the characteristic visual defect in deuteranomaly?",
+    "options": [
+      "Green color is not perceived.",
+      "Blue color is not perceived.",
+      "Green color perception is defective.",
+      "Blue color perception is defective."
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Deuteranomaly involves a defect in green color perception and is the most common disorder of color vision.\n• Deuteranopia is the complete absence of green color perception."
+  },
+  {
+    "id": 24,
+    "question": "Majority of the energy requirement in the lens is met by the ______________.",
+    "options": [
+      "Glycolysis",
+      "Pentose phosphate pathway",
+      "TCA cycle",
+      "Sorbitol pathway"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• About 80% to 90%+ of the glucose entering the lens is metabolized via glycolysis to meet its energy needs.\n• Energy in the lens is stored in the form of ATP."
+  },
+  {
+    "id": 25,
+    "question": "What is the angle subtended by the optotype on the second line of Snellen's chart when viewed from a distance of 6 meters?",
+    "options": [
+      "5 minutes of arc",
+      "30 minutes of arc",
+      "25 minutes of arc",
+      "6 minutes of arc"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The second line on Snellen's chart corresponds to 6/36 visual acuity.\n• The minimum angle of resolution (MAR) is 6/36 = 6 minutes of arc, and the entire letter subtends 30 minutes of arc (6 x 5). However, the specific options for individual limbs or baseline single-line standard optotype metrics are evaluated based on standard visual angle formulas."
+  },
+  {
+    "id": 26,
+    "question": "A 42-year-old man with monocular aphakia wears contact lenses. What is the approximate percentage of aniseikonia in his eyes?",
+    "options": [
+      "3%",
+      "8%",
+      "30%",
+      "1%"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Aniseikonia in monocular aphakia with contact lenses is approximately 8%.\n• Glasses cause 20-30% aniseikonia, while intraocular lenses (IOLs) reduce it to 1-3%."
+  },
+  {
+    "id": 27,
+    "question": "Which cerebellar nucleus controls the ocular saccade?",
+    "options": [
+      "Dentate",
+      "Emboliform",
+      "Flocculus",
+      "Globose"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The floccular nucleus of the cerebellum controls ocular saccades and smooth pursuit.\n• Emboliform and globose nuclei help generate vertical saccades."
+  },
+  {
+    "id": 28,
+    "question": "Purely depolarizing cells in the optic pathway are ____________.",
+    "options": [
+      "Amacrine cells",
+      "Rods and cones",
+      "Bipolar cells",
+      "Horizontal cells"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Amacrine cells produce purely depolarizing potentials and spikes.\n• Photoreceptors and horizontal cells exhibit hyperpolarizing potentials."
+  },
+  {
+    "id": 29,
+    "question": "Most afferent fibers from the lateral geniculate body terminate in the primary visual cortex in ____________.",
+    "options": [
+      "Layer 1",
+      "Layers 2 and 3",
+      "Layer 4",
+      "Layers 5 and 6"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Most afferent fibers from the lateral geniculate body (LGB) terminate in layer 4 of the primary visual cortex.\n• Only the interlaminar pathways terminate in layers 2 and 3."
+  },
+  {
+    "id": 30,
+    "question": "What is the mean value for outflow facility of the aqueous in the normal eye?",
+    "options": [
+      "2.3 µL/min/mm Hg",
+      "0.06 µL/min/mm Hg",
+      "2.8 µL/min/mm Hg",
+      "0.28 µL/min/mm Hg"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The normal aqueous outflow facility is about 0.28 µL/min/mm Hg (with a normal range between 0.22-0.28 µL/min/mm Hg).\n• It is measured clinically using tonography."
+  },
+  {
+    "id": 31,
+    "question": "The term ametropia refers to all except_____.",
+    "options": [
+      "Hypermetropia",
+      "Emmetropia",
+      "Astigmatism",
+      "Myopia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Ametropia is any optical defect that prevents light rays from coming to a single precise focus on the retina, which includes myopia, hypermetropia, and astigmatism.\n• Emmetropia represents a normal eye without refractive errors."
+  },
+  {
+    "id": 32,
+    "question": "A small kid is brought for examination due to difficulty reading from the board at school. Visual acuity was 20/60 in both eyes. His vision got corrected with concave lens spectacles. Which of the following is the most common cause of this refractive error?",
+    "options": [
+      "Increased anteroposterior diameter of the eye ball",
+      "Increased curvature of the cornea",
+      "Anterior placement of the lens",
+      "Increase in the refractive index of lens"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The patient has myopia (corrected with concave lenses).\n• The most common cause of myopia is an increased anteroposterior diameter (axial length) of the eyeball."
+  },
+  {
+    "id": 33,
+    "question": "Which of the following range defines moderate myopia?",
+    "options": [
+      "-3D and -5D",
+      "-3D and -6D",
+      "-2D and -5D",
+      "-2D and -4D"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Moderate myopia is typically classified as ranging between -3D and -5D (or up to -6D depending on classification).\n• Mild myopia is < -3D and high myopia is > -6D."
+  },
+  {
+    "id": 34,
+    "question": "Which of the following myopias is not associated with high degree of refractive error?",
+    "options": [
+      "Degenerative myopia",
+      "Congenital myopia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Congenital myopia is generally present at birth and does not typically present with progressive high refractive errors like degenerative (pathological) myopia.\n• Degenerative myopia is characterized by a high and progressively worsening refractive error."
+  },
+  {
+    "id": 35,
+    "question": "Which of the following is not a type of acquired myopia?",
+    "options": [
+      "Index myopia",
+      "Congenital myopia",
+      "Curvature myopia",
+      "Sequential myopia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Congenital myopia is present at birth, making it an inherited developmental condition rather than an acquired form of myopia.\n• Acquired myopias include index myopia, curvature myopia, and positional myopia."
+  },
+  {
+    "id": 36,
+    "question": "Night myopia is primarily caused by:",
+    "options": [
+      "Increased spherical aberration",
+      "Increased pupil size",
+      "Retinal fatigue",
+      "Ciliary muscle spasm"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Night myopia is caused by increased pupil size in low-light conditions, leading to greater peripheral optical aberrations.\n• It shifts focus forward due to increased relative power in dim light."
+  },
+  {
+    "id": 37,
+    "question": "What is the most important factor influencing the focus of light rays on the retina?",
+    "options": [
+      "Anterior surface of cornea",
+      "Posterior surface of cornea",
+      "Anterior surface of lens",
+      "Posterior surface of lens"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The anterior surface of the cornea is the most important refractive surface of the eye due to its high curvature and the large refractive index difference between air and the tear film."
+  },
+  {
+    "id": 38,
+    "question": "The refractive index is the maximum at the ____________.",
+    "options": [
+      "Anterior surface of the lens",
+      "Posterior surface of the lens",
+      "Cornea",
+      "Centre of the lens"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The refractive index increases progressively toward the center of the crystalline lens, reaching a maximum at the lens nucleus (approximately 1.406)."
+  },
+  {
+    "id": 39,
+    "question": "How many Purkinje images are formed in a normal eye?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "2"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A total of 4 Purkinje-Sanson images are formed by the reflecting surfaces of the eye: anterior cornea (erect), posterior cornea (erect), anterior lens (erect), and posterior lens (inverted)."
+  },
+  {
+    "id": 40,
+    "question": "Among the Purkinje images in the eye, which image is inverted?",
+    "options": [
+      "Image 1",
+      "Image 2",
+      "Image 3",
+      "Image 4"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Purkinje image 4, formed on the posterior surface of the lens acting as a concave mirror, is the only inverted and real image among the four."
+  },
+  {
+    "id": 41,
+    "question": "The visual axis is the line joining the ____________.",
+    "options": [
+      "Centre of the cornea to the retina",
+      "Object to fovea",
+      "Centre of the lens to the cornea",
+      "Object to center of rotation"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The visual axis is defined as the line connecting the fixation point (object), nodal point, and the fovea centralis."
+  },
+  {
+    "id": 42,
+    "question": "What is the angle formed between the optic axis and visual axis at the nodal point?",
+    "options": [
+      "α",
+      "°",
+      "κ",
+      "γ"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Angle alpha (alpha) is the angle between the optical axis and the visual axis at the nodal point. Angle kappa is between the visual axis and pupillary axis at the cornea."
+  },
+  {
+    "id": 43,
+    "question": "A 28-year-old man comes to get his power checked. The optometrist finds the focal length of his lens to be 0.75m; what will be its refractive power?",
+    "options": [
+      "0.75 D",
+      "1.5 D",
+      "1.25 D",
+      "1.33 D"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Refractive power in diopters is calculated as 1 divided by the focal length in meters (Power = 1 / 0.75 = 1.33 D)."
+  },
+  {
+    "id": 44,
+    "question": "What is the distance between point A and B shown below?",
+    "options": [
+      "2 DD",
+      "3 DD",
+      "1.5 DD",
+      "1 DD"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The fovea is located approximately 2 disc diameters (3-4 mm) away from the temporal margin of the optic disc, while the optic disc itself has a diameter of about 1.5 mm."
+  },
+  {
+    "id": 45,
+    "question": "A 6-year-old child complains that she cannot see anything on the whiteboard clearly. On ophthalmological examination, she is found to have a 2 mm shortening of the axial length of the eyeball. How much eye power will this lead to?",
+    "options": [
+      "3D myopia",
+      "6D myopia",
+      "3D hypermetropia",
+      "6D hypermetropia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "In axial hypermetropia, every 1 mm shortening of the anteroposterior diameter of the eyeball results in approximately 3 diopters of hypermetropia. Therefore, a 2 mm shortening leads to 6D of hypermetropia."
+  },
+  {
+    "id": 46,
+    "question": "You are studying the optics of a patient with regular astigmatism. Identify the point at which the clearest image is formed?",
+    "options": [
+      "C",
+      "D",
+      "E",
+      "G"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Point D on Sturm's conoid represents the circle of least confusion, which is the point where the image is clearest or least confusing in regular astigmatism."
+  },
+  {
+    "id": 47,
+    "question": "What is the Stiles-Crawford effect?",
+    "options": [
+      "Cutting off of the peripheral rays by the iris",
+      "High refractive index of the core of nucleus of the lens than that of the peripheral cortex",
+      "Low sensitivity of the peripheral retina",
+      "More sensitivity of the retina to perpendicular rays than the oblique rays"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The Stiles-Crawford effect describes the phenomenon where the cones are more sensitive to light rays striking the retina perpendicularly compared to oblique rays entering through the edge of the pupil."
+  },
+  {
+    "id": 48,
+    "question": "What are the first-order neurons of the optic pathway?",
+    "options": [
+      "Photoreceptors",
+      "Ganglionic cells",
+      "Bipolar cells",
+      "Optic radiation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Photoreceptors (rods and cones) function as the first-order neurons in the visual pathway, followed by bipolar cells as second-order neurons and ganglion cells as third-order neurons."
+  },
+  {
+    "id": 49,
+    "question": "You are tasked with studying and mapping the photoreceptor cells in a cohort of patients. Consider the following statements and pick out the false one.",
+    "options": [
+      "There are 120 million rods in each human eye.",
+      "Rods produce a hyperpolarizing potential on activation.",
+      "Cones predominate in the extrafoveal region.",
+      "Cones produce a hyperpolarizing potential on activation."
+    ],
+    "correctAnswer": 2,
+    "explanation": "Cones predominate densely in the foveal region, whereas rods are far more numerous (120 million) and predominate in the extrafoveal peripheral regions."
+  },
+  {
+    "id": 50,
+    "question": "Which of the following cells are retinal glial cells?",
+    "options": [
+      "Meissner's corpuscles",
+      "Muller cells",
+      "Amacrine cells",
+      "Basket cells"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Müller cells are specialized glial cells found in the retina that provide structural support by binding neuronal elements together, unlike neural cells such as amacrine cells."
+  }
+]

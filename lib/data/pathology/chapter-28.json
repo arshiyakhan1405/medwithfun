@@ -1,0 +1,269 @@
+[
+  {
+    "id": 1,
+    "question": "Which is the most common subtype of Hodgkin's lymphoma?",
+    "options": [
+      "Nodular sclerosis",
+      "Mixed cellularity",
+      "Lymphocyte predominant",
+      "Lymphocyte rich"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Nodular sclerosis is the most common subtype of Hodgkin's lymphoma globally and in Western countries.\n• Mixed cellularity is more common in India and developing regions.\n• Nodular sclerosis has an equal incidence in men and women, commonly affects adolescents and young adults, and has an excellent prognosis."
+  },
+  {
+    "id": 2,
+    "question": "A lymph node biopsy specimen of a patient shows giant cells with an owl-eyed appearance. Which of the following statements is incorrect with respect to the diagnosis in this case?",
+    "options": [
+      "Single axial group of lymph nodes is affected",
+      "Spleen is the first extranodal tissue to be involved",
+      "Mesenteric nodes are frequently involved",
+      "Extranodal involvement is uncommon"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The owl-eyed appearance refers to Reed-Sternberg cells, which are characteristic of Hodgkin's lymphoma.\n• Hodgkin's lymphoma typically arises in a single axial group of lymph nodes and spreads contiguously.\n• Mesenteric nodes are infrequently involved in Hodgkin's lymphoma.\n• Extranodal involvement is uncommon, but when it spreads, the spleen is usually the first site, followed by the liver and bone marrow."
+  },
+  {
+    "id": 3,
+    "question": "Activation of which of the following is a common event in classical Hodgkin's lymphoma?",
+    "options": [
+      "TNF alpha",
+      "TGF beta",
+      "NF-κB",
+      "TNFAIP3"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Activation of the transcription factor NF-κB is a hallmark event in classical Hodgkin's lymphoma.\n• NF-κB can be activated by Epstein-Barr virus (EBV) through LMP-1.\n• Mutations such as loss-of-function in TNFAIP3 can also result in constitutive NF-κB activation.\n• NF-κB activation rescues crippled germinal center B cells from apoptosis, leading to Reed-Sternberg cell formation."
+  },
+  {
+    "id": 4,
+    "question": "Copy-number gains of which proto-oncogene on chromosome 2p are common in Hodgkin lymphoma?",
+    "options": [
+      "REL",
+      "RET",
+      "MYC",
+      "RAS"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Copy-number gains in the REL proto-oncogene located on chromosome 2p are frequently observed in Hodgkin lymphoma.\n• This genetic alteration contributes to increased NF-κB activity.\n• Reed-Sternberg cells are typically aneuploid with diverse clonal chromosomal aberrations.\n• The MYC gene is commonly associated with Burkitt lymphoma and is located on chromosome 8."
+  },
+  {
+    "id": 5,
+    "question": "In which of the following lesions can we see the Reed-Sternberg-like cells?",
+    "options": [
+      "1 and 3",
+      "1 and 2",
+      "3 and 4",
+      "2 and 3"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Reed-Sternberg-like cells (RSLC) can be observed in infectious mononucleosis and large-cell non-Hodgkin lymphomas (such as immunoblastic NHL), as well as in solid tissue cancers.\n• While true diagnostic Reed-Sternberg cells are characteristic of Hodgkin's lymphoma, RSLCs can mimic their morphological features in other conditions.\n• Diagnostic RSLCs feature multiple nuclei or a single lobe with large inclusion-like nucleoli and abundant cytoplasm resembling an owl-eye appearance."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following is not a variant of the Reed-Sternberg cell?",
+    "options": [
+      "Popcorn",
+      "Classic",
+      "Mononuclear",
+      "Monomorphic"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Reed-Sternberg (RS) cells are the characteristic giant cells of Hodgkin lymphoma.\n• Known variants include lacunar, classic, L&H (popcorn), pleomorphic, and mononuclear cells.\n• Monomorphic is not a recognized variant of RS cells."
+  },
+  {
+    "id": 7,
+    "question": "A patient with generalized lymphadenopathy and Pel-Ebstein fever is diagnosed with Hodgkin's lymphoma. Which of the following is a characteristic finding seen in this condition?",
+    "options": [
+      "Pain in nodes relieved by alcohol",
+      "Pain in nodes aggravated by alcohol",
+      "Fever relieved by alcohol",
+      "Fever increased by alcohol"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Painless lymphadenopathy is the most common presentation of Hodgkin's lymphoma.\n• A unique paraneoplastic feature is pain in the affected lymph nodes following alcohol consumption.\n• This pain is attributed to capsular stretching caused by acute vasodilation after alcohol intake."
+  },
+  {
+    "id": 8,
+    "question": "A lymph node biopsy sample of a patient showed Reed-Sternberg cells that were CD15 & CD30 negative. Which of the variants of Hodgkin lymphoma is the patient most likely to have?",
+    "options": [
+      "Mixed cellularity",
+      "Lymphocyte rich",
+      "Lymphocyte depleted",
+      "Lymphocyte predominant"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Classical Hodgkin lymphoma Reed-Sternberg cells are characteristically positive for both CD15 and CD30.\n• In contrast, lymphocyte-predominant Hodgkin lymphoma (NLPHL) cells (L&H / popcorn cells) are typically negative for CD15 and CD30, but positive for CD20 and BCL-6."
+  },
+  {
+    "id": 9,
+    "question": "Which subtype of Hodgkin's lymphoma has an incidence as shown in the graph given below?",
+    "options": [
+      "Mixed cellularity",
+      "Lymphocyte predominant",
+      "Lymphocyte depleted",
+      "Nodular sclerosis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The mixed cellularity subtype of Hodgkin lymphoma typically exhibits a biphasic incidence curve (peaks in young adults and older adults >55 years).\n• It is more common in males and is frequently associated with systemic symptoms and HIV infection.",
+    "image": "/images/pathology/ch28_fig1.png"
+  },
+  {
+    "id": 10,
+    "question": "Which subtype of Hodgkin's lymphoma is associated with older age, systemic symptoms, and advanced tumor stage?",
+    "options": [
+      "Mixed cellularity",
+      "Lymphocyte predominant",
+      "Lymphocyte rich",
+      "Nodular sclerosis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Mixed-cellularity Hodgkin lymphoma is classically seen in older adults (>55 years).\n• It is strongly associated with systemic B-symptoms (such as night sweats and weight loss), advanced tumor stage, and HIV infection."
+  },
+  {
+    "id": 11,
+    "question": "The given histological findings were noted on a lymph node biopsy of a patient with lymphadenopathy. What is the likely diagnosis?",
+    "options": [
+      "Mixed cellularity Hodgkin's lymphoma",
+      "Lymphocyte depletion Hodgkin's lymphoma",
+      "Nodular sclerosis Hodgkin's lymphoma",
+      "Lymphocyte predominant Hodgkin's lymphoma"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The histological findings demonstrate lacunar variant Reed-Sternberg cells within collagen bands, characteristic of nodular sclerosis Hodgkin's lymphoma.\n• Nodular sclerosis is the most common subtype of Hodgkin's lymphoma, particularly in developed countries, and has an excellent prognosis.",
+    "image": "/images/pathology/ch28_fig2.png"
+  },
+  {
+    "id": 12,
+    "question": "Which of the following statements is false regarding the nodular sclerosis variant of Hodgkin lymphoma?",
+    "options": [
+      "Reed-Sternberg cells are positive for PAX 5",
+      "It is uncommonly associated with Epstein Barr Virus",
+      "Prognosis is excellent",
+      "Reed-Sternberg cells are positive for CD45"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Nodular sclerosis is the most common subtype of Hodgkin lymphoma.\n• It is characterized by lacunar variant RS cells and collagen bands dividing lymph nodes into nodules.\n• RS cells are positive for PAX5, CD15, and CD30, but negative for CD45.\n• It has an uncommon association with EBV and an excellent prognosis."
+  },
+  {
+    "id": 13,
+    "question": "Lymph node biopsy of which of the following variants of Hodgkin lymphoma will show the maximum area of necrosis?",
+    "options": [
+      "Mixed cellularity",
+      "Lymphocyte predominant",
+      "Lymphocyte depleted",
+      "Nodular sclerosis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Lymphocyte-depleted Hodgkin lymphoma is the least common type (<5%).\n• It is associated with older age, HIV infection, and systemic symptoms.\n• It shows a paucity of lymphocytes and an abundance of RS cells.\n• It frequently demonstrates the maximum area of necrosis and has a poor prognosis."
+  },
+  {
+    "id": 14,
+    "question": "Which subtype of Hodgkin's lymphoma is most commonly associated with HIV?",
+    "options": [
+      "Nodular sclerosis",
+      "Lymphocyte depletion",
+      "Mixed cellularity",
+      "Lymphocyte rich"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Mixed cellularity Hodgkin lymphoma is most commonly associated with HIV infection.\n• Both mixed cellularity and lymphocyte depletion can be seen in HIV patients, but mixed cellularity is the most frequent."
+  },
+  {
+    "id": 15,
+    "question": "A 15-year-old male patient came to the OPD with cervical lymph node enlargement. The biopsy was examined, which showed a variant of the Reed-Sternberg cell given in the image. Which of the following types of Hodgkin's lymphoma frequently has this cell in its histology?",
+    "options": [
+      "Mixed cellularity",
+      "Lymphocyte predominant",
+      "Lymphocyte rich",
+      "Nodular sclerosis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The image shows the lymphohistiocytic (L&H) variant of the RS cell, also known as a popcorn cell.\n• L&H/popcorn cells are characteristic of lymphocyte-predominant Hodgkin lymphoma (NLPHL).\n• NLPHL is associated with CD20 positivity and CD15/CD30 negativity.",
+    "image": "/images/pathology/ch28_fig3.png"
+  },
+  {
+    "id": 16,
+    "question": "A young male presented with cervical lymphadenopathy. The biopsy of the lymph node showed RS cells with vague nodule formation and a background of reactive T-lymphocytes. The cells were positive for CD20, LCA, EMA and negative for CD 15 and CD30. What is the diagnosis?",
+    "options": [
+      "Nodular Sclerosis - Hodgkin Lymphoma",
+      "CLL",
+      "T cell rich B cell lymphoma",
+      "Nodular Lymphocyte predominant Hodgkin Lymphoma (NLPHL)"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical and histological findings (L&H cells, vague nodular formation, CD20+, LCA+, EMA+, CD15-, CD30-) are characteristic of Nodular Lymphocyte-Predominant Hodgkin Lymphoma (NLPHL).\n• NLPHL has a favorable prognosis but can transform to DLBCL."
+  },
+  {
+    "id": 17,
+    "question": "In a patient with lymphocyte-predominant Hodgkin lymphoma, cells are found to be positive for which of the following marker?",
+    "options": [
+      "Bcl- 6",
+      "Bcl- 2",
+      "Bcl- 5",
+      "Bcl- 4"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Lymphocyte-predominant Hodgkin lymphoma neoplastic cells (L&H/popcorn cells) are typically positive for BCL-6 and CD20, while being negative for CD15 and CD30.\n• CD30 is the most sensitive marker for classical RS cells, and PAX5 is the most specific."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following is incorrect about lymphocyte-predominant Hodgkin's lymphoma?",
+    "options": [
+      "It can progress to a tumor resembling DLBCL",
+      "The prognosis is excellent",
+      "The bone marrow involvement is rare",
+      "A strong association with EBV is seen"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Lymphocyte-predominant Hodgkin lymphoma (NLPHL) is not associated with Epstein-Barr virus (EBV).\n• It has a strong tendency for late relapse, can progress to DLBCL in 3-5% of cases, and has an excellent overall prognosis."
+  },
+  {
+    "id": 19,
+    "question": "A 23-year-old man is diagnosed to have Stage II (A) Hodgkin's lymphoma. What staging system was most likely used to classify the tumor of this patient?",
+    "options": [
+      "TNM",
+      "Masaoka",
+      "Durie-Salmon",
+      "Ann-Arbor"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Clinical staging for both Hodgkin and Non-Hodgkin lymphoma is performed using the Ann-Arbor classification system.\n• Masaoka staging is used for thymoma, and Durie-Salmon is used for multiple myeloma."
+  },
+  {
+    "id": 20,
+    "question": "Who among the following patients is likely to have the best prognosis?",
+    "options": [
+      "A patient with mononuclear variant of Reed-Sternberg cells on lymph node biopsy",
+      "A patient whose lymph node biopsy showed lacunar Reed-Sternberg cells",
+      "A patient with predominant reticular variant of Reed- Sternberg cells",
+      "A patient with Reed-Sternberg cells amid mixed variety of background cells"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Nodular sclerosis Hodgkin lymphoma (characterized by lacunar variant cells) has an excellent prognosis compared to other subtypes.\n• Lymphocyte-depleted (reticular variant) and mixed cellularity have relatively less favorable or poorer prognoses."
+  },
+  {
+    "id": 21,
+    "question": "Which among the following is incorrect about Hodgkin's lymphoma?",
+    "options": [
+      "Histologic type is the most important prognostic variable.",
+      "The cure rate of patients with stages I and IIA is close to 90%.",
+      "Long-term survivors treated with radiotherapy had a much higher incidence of secondary malignancies.",
+      "It most commonly presents as painless lymphadenopathy."
+    ],
+    "correctAnswer": 0,
+    "explanation": "• With current treatment protocols, tumor stage is the most important prognostic variable, not the histologic type.\n• HL commonly presents with painless lymphadenopathy, early stages have a cure rate close to 90%, and radiotherapy increases the risk of secondary malignancies."
+  },
+  {
+    "id": 22,
+    "question": "Which of these parameters would be considered a poor prognostic factor in patients with Hodgkin's lymphoma?",
+    "options": [
+      "Serum albumin level <5g/dL",
+      "WBC count <15000 cells/cumm",
+      "Absolute lymphocyte count <600 cells/cumm",
+      "Age <45 years"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Poor prognostic factors in Hodgkin's lymphoma include: Age >45 years, male gender, hemoglobin <10.5 g/dL, total WBC count >15,000/mm3, absolute lymphocyte count <600/mm3 or <8% of leukocytes, serum albumin <4g/dL, and Stage IV disease."
+  }
+]

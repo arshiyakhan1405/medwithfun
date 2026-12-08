@@ -1,0 +1,219 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following criteria is diagnostic of acute kidney injury in a patient?",
+    "options": [
+      "Rise in creatinine 1.5 times the baseline value within 7 days",
+      "Rise in creatinine ≥ 0.3mg/dl from baseline within 7 days",
+      "Rise in creatinine ≥ 0.5 mg/dl from baseline within 48 hours",
+      "Urine volume < 0.5 mL/kg/h for 24 hours"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• KDIGO definition of acute kidney injury includes an increase in serum creatinine by ≥ 0.3 mg/dL within 48 hours, or ≥ 1.5 times baseline within 7 days, or urine volume < 0.5 mL/kg/h for 6 hours."
+  },
+  {
+    "id": 2,
+    "question": "AKIN and RIFLE criteria are used to classify",
+    "options": [
+      "Acute kidney injury",
+      "Chronic renal failure",
+      "Acute glomerulonephritis",
+      "Nephrotic syndrome"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• RIFLE, AKIN, and KDIGO are consensus criteria used for the classification and staging of acute kidney injury (AKI)."
+  },
+  {
+    "id": 3,
+    "question": "Patients with urine output below what level are said to have anuria?",
+    "options": [
+      "50 mL/day",
+      "70 mL/day",
+      "150 mL/day",
+      "100 mL/day"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Anuria is defined as a urine output of less than 100 mL/day. Oliguria is defined as urine output less than 400 mL/day."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following causes prerenal AKI?",
+    "options": [
+      "1, 3, and 4",
+      "1, 2 and 4",
+      "2, 3 and 5",
+      "3, 4 and 5"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• NSAIDs, rhabdomyolysis, and ACE inhibitors are known to cause prerenal AKI. NSAIDs reduce vasodilatory prostaglandins, and ACE inhibitors cause efferent arteriole vasoconstriction, both leading to decreased renal perfusion."
+  },
+  {
+    "id": 5,
+    "question": "A 48-year-old woman presented with severe abdominal pain, vomiting, and dark-coloured urine for the past 3 days. She has been on a combination painkiller for rheumatoid arthritis for 10 years. On examination, severe pallor was noted and BP was 180/120 mmHg. CT abdomen is shown below. What is the diagnosis?",
+    "options": [
+      "Septic acute tubular necrosis",
+      "Chronic kidney disease",
+      "NSAID-induced nephropathy",
+      "Acute interstitial nephritis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario and CT scan showing papillary calcifications and small kidneys are highly suggestive of chronic kidney disease caused by analgesic nephropathy due to chronic prolonged use of analgesics.",
+    "image": "/images/medicine/ch52_fig1.png"
+  },
+  {
+    "id": 6,
+    "question": "A 38-year-old woman presents with nausea, vomiting, fatigue, and oliguria for the past three days. On further investigation, urine osmolality was 800 mOsm/kg, urinary sodium 10 meq/L, and BUN: creatinine ratio was 20:1. What is the most likely diagnosis?",
+    "options": [
+      "Pre-renal AKI",
+      "Renal AKI",
+      "Post renal AKI",
+      "Acute cortical necrosis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Pre-renal AKI is characterized by high urine osmolality (>500 mOsm/kg), low urinary sodium (<20 mEq/L), and a BUN to creatinine ratio of >20:1."
+  },
+  {
+    "id": 7,
+    "question": "A 35-year-old man was admitted following a crush injury to his left leg. Two days later, his urine/plasma creatinine levels are < 20. What is the likely cause?",
+    "options": [
+      "Rhabdomyolysis",
+      "Congestive heart failure",
+      "Hepatorenal syndrome",
+      "Hypovolemia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A urine/plasma creatinine ratio of <20 is suggestive of renal AKI, typically caused here by rhabdomyolysis-induced acute tubular necrosis following a crush injury."
+  },
+  {
+    "id": 8,
+    "question": "A 38-year old woman presents with severe muscle pain and high-coloured urine for the past 3 days. She joined a gym 2 weeks ago and has been strenuously working out. She was diagnosed with hypothyroidism 8 years back. Work-up reveals high serum creatine kinase, uric acid, and creatinine. Which of the following is likely to be present in this patient?",
+    "options": [
+      "Hypophosphatemia",
+      "Hypomagnesemia",
+      "Hypocalcemia",
+      "Hypokalemia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical picture indicates rhabdomyolysis. Hypocalcemia is characteristically seen in rhabdomyolysis due to calcium deposition in damaged muscle tissue."
+  },
+  {
+    "id": 9,
+    "question": "A 54-year-old man presented with reduced urine output, swelling of his feet, and eyelid puffiness for 1 week. He also complains of back pain for the past 3 months, unresponsive to painkillers. Investigations reveal the following. What is the possible cause of renal failure in this patient?",
+    "options": [
+      "Hypokalemia",
+      "Hyperkalemia",
+      "Hypercalcemia",
+      "Hypocalcemia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The findings suggest multiple myeloma, which can cause acute kidney injury due to hypercalcemia leading to renal vasoconstriction and direct tubular toxicity from myeloma light chains."
+  },
+  {
+    "id": 10,
+    "question": "Non-oliguric renal failure may be seen in patients with which of the following conditions?",
+    "options": [
+      "2, 3, and 5",
+      "2 and 3",
+      "1, 3, and 5",
+      "2, 4, and 5"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Non-oliguric acute kidney injury is commonly seen in acute interstitial nephritis, aminoglycoside toxicity, and contrast-induced nephropathy."
+  },
+  {
+    "id": 11,
+    "question": "A 47-year-old electrician was rushed to the hospital following an electrical shock. Examination reveals electrical burns. During the course of treatment, he developed an arrhythmia and was managed appropriately. What arterial blood gas finding would you expect in this patient?",
+    "options": [
+      "Hyperkalemic alkalosis",
+      "Hypokalemic alkalosis",
+      "Hyperkalemic acidosis",
+      "Hypokalemic acidosis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Electrical burns can cause rhabdomyolysis, leading to the release of intracellular potassium causing hyperkalemia, and an increase in H+ ions resulting in high anion gap metabolic acidosis."
+  },
+  {
+    "id": 12,
+    "question": "A patient with acute renal failure was found to have metabolic acidosis on evaluation. What is the likely cause?",
+    "options": [
+      "Decreased excretion of ammonium",
+      "Loss of HCO3",
+      "Increased aldosterone levels",
+      "Increased production of H+"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• In acute renal failure, metabolic acidosis develops primarily due to decreased excretion of ammonium, which impairs the clearance of H+ ions."
+  },
+  {
+    "id": 13,
+    "question": "A 75-year-old obese woman, who is a known diabetic presented with chest pain. Coronary angiography was done. Her S.creatinine levels before and after the procedure are given below. Which of the following is not a risk factor for the complication she developed?",
+    "options": [
+      "Age",
+      "Diabetic nephropathy",
+      "Recent myocardial infarction",
+      "Obesity"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The patient developed contrast-induced nephropathy. Risk factors include advanced age, diabetic nephropathy, recent MI, and dehydration, whereas obesity is not an independent risk factor."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following is false regarding contrast-induced nephropathy?",
+    "options": [
+      "It resolves within a week",
+      "N-acetyl cysteine can be used",
+      "Dialysis-requiring AKI is very common",
+      "Hypoxia due to nephrotoxic agents is the cause"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Dialysis-requiring AKI is uncommon in contrast-induced nephropathy. Most cases manifest as non-oliguric renal failure and resolve spontaneously within 7-10 days."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following is not a marker of kidney injury?",
+    "options": [
+      "Osteopontin",
+      "Cystatin C",
+      "Alanine aminopeptidase",
+      "Acid phosphatase"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Acid phosphatase is not a biomarker of kidney injury. Recognized biomarkers include IL-18, Cystatin C, NGAL, and KIM-1."
+  },
+  {
+    "id": 16,
+    "question": "Which intravenous fluid is preferred for the hydration of patients with pre-renal acute kidney injury?",
+    "options": [
+      "Hydroxyethyl starch",
+      "Dextran",
+      "0.9% NaCl",
+      "Ringer's lactate"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Isotonic crystalloids like 0.9% NaCl are the preferred fluids for correcting hypovolemia in pre-renal AKI. Starches and dextrans increase the risk of AKI."
+  },
+  {
+    "id": 17,
+    "question": "Continuous renal replacement therapy is preferred in patients with which of the following features?",
+    "options": [
+      "Severe hypotension",
+      "Hyperkalemia",
+      "Metabolic acidosis",
+      "Uremic symptoms"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Continuous renal replacement therapy (CRRT) provides slow fluid removal and is the preferred dialysis modality in hemodynamically unstable patients presenting with severe hypotension."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following is not seen in tumor lysis syndrome?",
+    "options": [
+      "Hyperphosphatemia",
+      "Hyperuricemia",
+      "Hypercalcemia",
+      "Hyperkalemia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Tumor lysis syndrome is characterized by hyperphosphatemia, hyperuricemia, hyperkalemia, and hypocalcemia (not hypercalcemia), due to massive cell lysis."
+  }
+]

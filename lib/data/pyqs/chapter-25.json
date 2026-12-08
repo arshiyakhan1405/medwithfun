@@ -1,0 +1,379 @@
+[
+  {
+    "id": 1,
+    "question": "Which physiological adaptation does not happen at high altitudes?",
+    "options": [
+      "Pulmonary vasoconstriction",
+      "Polycythemia",
+      "Respiratory acidosis",
+      "Hypoxia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• High altitude exposure leads to hyperventilation due to hypoxia, resulting in respiratory alkalosis rather than respiratory acidosis.\n• Acclimatization mechanisms include increased erythropoietin secretion leading to polycythemia, pulmonary vasoconstriction to optimize ventilation-perfusion matching, and overall systemic adjustments."
+  },
+  {
+    "id": 2,
+    "question": "Countercurrent mechanism is present in which of the following parts of the body?",
+    "options": [
+      "1 and 2 are correct",
+      "1,2,3 are correct",
+      "1,2,3,4,5 are correct",
+      "2,3,4,5 are correct"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Countercurrent mechanisms operate in multiple organ systems in the human body.\n• They are prominently found in the kidney (loop of Henle and vasa recta), testis (pampiniform plexus for temperature regulation), gut (villi microcirculation), and lungs (gas exchange)."
+  },
+  {
+    "id": 3,
+    "question": "Match the following molecules with their carriers in plasma:",
+    "options": [
+      "1-b, 2-c, 3-d, 4-a",
+      "1-a, 2-b, 3-c 4-d",
+      "1-a, 2-d, 3-b 4-c",
+      "1-b, 2-c, 3-a, 4-d"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Specific plasma proteins act as carriers for various substances.\n• Thyroxine is carried by pre-albumin (transthyretin), free fatty acids by albumin, hemoglobin by haptoglobin, and free heme is bound and recycled by hemopexin."
+  },
+  {
+    "id": 4,
+    "question": "Myosin ceases to be in contact with actin filaments as a result of:",
+    "options": [
+      "Dissociation of ADP and Pi",
+      "Cessation of calcium release from sarcoplasm",
+      "Conformational change in Troponin T",
+      "Attachment of ATP to myosin head"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Muscle contraction involves cross-bridge cycling between actin and myosin.\n• Attachment of a new ATP molecule to the myosin head causes the detachment (cessation of contact) of myosin from the actin filament."
+  },
+  {
+    "id": 5,
+    "question": "Transport of iron into enterocytes is done by which of the following proteins:",
+    "options": [
+      "Transferrin",
+      "Ferroportin",
+      "Hepcidin",
+      "Divalent metal transporter - 1"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Dietary iron is absorbed primarily in the duodenum.\n• Luminal Fe3+ is reduced to Fe2+, which is then transported across the apical membrane of enterocytes by Divalent Metal Transporter 1 (DMT1)."
+  },
+  {
+    "id": 6,
+    "question": "Vessel A has a length of L and diameter of D and vessel B has 2L and 2D. Considering the flow is laminar through both the cylinders, the flow through B is how times as much as the flow through A?",
+    "options": [
+      "4 times",
+      "8 times",
+      "16 times",
+      "32 times"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• According to Poiseuille-Hagen formula, laminar flow rate (F) is directly proportional to the fourth power of radius and inversely proportional to length (F ∝ r^4 / L).\n• For vessel B with radius 2r and length 2L, the flow becomes (2r)^4 / (2L) = 16 r^4 / 2L = 8 times the flow through vessel A."
+  },
+  {
+    "id": 7,
+    "question": "If the pH is reduced from 7.4 to 7.3 with the PO2 being constant at 100 mmHg, which line would PCO2 follow?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A decrease in pH (acidosis) shifts the CO2 response curves to the left on ventilatory response graphs.\n• Maintaining a constant PO2 while reducing pH causes the ventilatory response curve to follow line 1.",
+    "image": "/images/pyqs/ch25_fig1.png"
+  },
+  {
+    "id": 8,
+    "question": "Substances and the type of transport across a membrane are given below, choose the correct combination:",
+    "options": [
+      "1 and 2 are correct",
+      "1, 2, and 4 are correct",
+      "1, 2, 3, 4, and 5 are correct",
+      "1, 2, and 5 are correct"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Oxygen diffuses directly across lipid membranes due to being non-polar.\n• Facilitated diffusion, voltage-gated channels, secondary active transport (e.g., SGLT1), and primary active transport (e.g., Ca2+-ATPase) are all correctly matched transport mechanisms."
+  },
+  {
+    "id": 9,
+    "question": "A and B in the graph below represent which of the following ions, in terms of permeability for action potential generation?",
+    "options": [
+      "A is Na+, B is K+",
+      "A is Na+, B is Ca2+",
+      "A is K+, B is Ca2+",
+      "A is Ca2+, B is K+"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• During action potential generation, the initial rapid increase in membrane permeability and inward current is due to Na+ channels (Wave A).\n• Subsequent repolarization and increased membrane permeability is mediated by K+ channels (Wave B).",
+    "image": "/images/pyqs/ch25_fig2.png"
+  },
+  {
+    "id": 10,
+    "question": "Transcutaneous electrical nerve stimulation (TENS) is used to relieve pain. What is the mechanism behind it?",
+    "options": [
+      "Gate control theory",
+      "Conditioned pain modulation",
+      "Descending inhibition",
+      "Central inhibition"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• TENS relieves pain via the gate control theory of pain modulation.\n• It activates non-nociceptive large myelinated fibers (A-alpha and A-beta), which send collaterals to the dorsal horn and inhibit the transmission of nociceptive signals from C and A-delta fibers.",
+    "image": "/images/pyqs/ch25_fig3.png"
+  },
+  {
+    "id": 11,
+    "question": "The parents notice that their child is tired and that he has shortness of breath on climbing stairs and while lying down. What is the first investigation that you would do?",
+    "options": [
+      "Echocardiogram",
+      "Chest x-ray",
+      "Spirometry",
+      "MRI to rule out enlarged heart"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A child presenting with dyspnea on exertion and orthopnea suggests possible congestive heart failure or underlying pulmonary/cardiac pathology.\n• A chest x-ray is the standard initial diagnostic investigation to evaluate for cardiomegaly, pulmonary edema, or other signs of cardiopulmonary compromise."
+  },
+  {
+    "id": 12,
+    "question": "Match the following molecules with their carriers in plasma:",
+    "options": [
+      "1-b, 2-c, 3-d, 4-a",
+      "1-a, 2-b, 3-c 4-d",
+      "1-a, 2-d, 3-b 4-c",
+      "1-b, 2-c, 3-a, 4-d"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Thyroxine binds to thyroid-binding pre-albumin (transthyretin).\n• Vitamin B12 binds to transcobalamin, hemoglobin binds to haptoglobin, and heme binds to hemopexin."
+  },
+  {
+    "id": 13,
+    "question": "Arrange the following steps of ventricular action potential in the correct order.",
+    "options": [
+      "B, A, C, D",
+      "D, C, B, A",
+      "C, D, A, B",
+      "A, B, C, D"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The ventricular action potential sequence begins with phase 0: opening of voltage-gated sodium channels (C).\n• Followed by transient outward K+ flow (D), opening of slow voltage-gated calcium channels creating the plateau phase (A), and repolarization via K+ currents (B)."
+  },
+  {
+    "id": 14,
+    "question": "What does the zero pressure indicate in the pressure-volume curve?",
+    "options": [
+      "Residual volume",
+      "Functional residual capacity",
+      "Tidal volume",
+      "Inspiratory reserve volume"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• On the pulmonary pressure-volume curve, the point where transpulmonary pressure is zero corresponds to the functional residual capacity (FRC).\n• FRC is the volume of air remaining in the lungs at the end of a normal passive expiration."
+  },
+  {
+    "id": 15,
+    "question": "How is cerebral perfusion pressure calculated?",
+    "options": [
+      "Systolic blood pressure + Intracranial pressure",
+      "Systolic blood pressure - intracranial pressure",
+      "Mean arterial pressure/intracranial pressure",
+      "Mean arterial pressure - intracranial pressure"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Cerebral perfusion pressure (CPP) represents the net pressure gradient driving blood flow to the brain.\n• It is calculated as the difference between mean arterial pressure (MAP) and intracranial pressure (ICP): CPP = MAP - ICP."
+  },
+  {
+    "id": 16,
+    "question": "Fluid leaving the proximal convoluted tubule in the absence of antidiuretic hormone is:",
+    "options": [
+      "Isotonic",
+      "Hypotonic",
+      "Hypertonic",
+      "Depends on fluid intake"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Fluid reabsorption in the proximal convoluted tubule (PCT) is isosmotic, meaning solute and water reabsorption are coupled proportionally.\n• Even in the complete absence of ADH, the fluid leaving the PCT remains isotonic to plasma."
+  },
+  {
+    "id": 17,
+    "question": "2,3-BPG causes the unloading of oxygen to tissues by _________.",
+    "options": [
+      "Increasing ATP production",
+      "Binding to beta subunit of Hb",
+      "Inhibiting taut structure",
+      "Decreasing ATP production"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• 2,3-Bisphosphoglycerate (2,3-BPG) binds selectively to the beta subunits of deoxyhemoglobin.\n• This binding stabilizes the low-affinity taut (T) conformation, promoting the unloading of oxygen to peripheral tissues."
+  },
+  {
+    "id": 18,
+    "question": "The graph below shows oxygen dissociation curves. What does the curve marked as 'A' indicate?",
+    "options": [
+      "Myoglobin",
+      "Carboxyhemoglobinemia",
+      "Methemoglobin",
+      "Fetal hemoglobin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Curve 'A' displays a hyperbolic shape characteristic of myoglobin oxygen binding.\n• Myoglobin lacks cooperative binding and possesses a much higher oxygen affinity than hemoglobin, releasing oxygen only at very low PO2 values.",
+    "image": "/images/pyqs/ch25_fig4.png"
+  },
+  {
+    "id": 19,
+    "question": "Which among the following organs has the least arteriovenous oxygen difference?",
+    "options": [
+      "Brain",
+      "Kidney",
+      "Skin",
+      "Liver"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Arteriovenous oxygen difference reflects the amount of oxygen extracted by tissues from arterial blood.\n• Due to exceptionally high renal cortical blood flow dedicated to filtration rather than high metabolic consumption, the kidney exhibits the lowest arteriovenous oxygen difference (about 14 mL/L)."
+  },
+  {
+    "id": 20,
+    "question": "The image shows changes in membrane potential during an action potential. The region marked between 4 to 5 is due to ________.",
+    "options": [
+      "Influx of Na+",
+      "Efflux of Na+",
+      "Influx of K+",
+      "Efflux of K+"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Region 4 to 5 on the standard action potential curve represents the repolarization phase.\n• Repolarization is driven predominantly by the outward movement (efflux) of potassium (K+) ions through voltage-gated potassium channels.",
+    "image": "/images/pyqs/ch25_fig5.png"
+  },
+  {
+    "id": 21,
+    "question": "What is the value of normal tissue oncotic pressure?",
+    "options": [
+      "12 mmHg",
+      "25 mmHg",
+      "32 mmHg",
+      "54 mmHg"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Tissue oncotic pressure (interstitial fluid oncotic pressure) represents the osmotic pressure exerted by small amounts of proteins present in the interstitium.\n• Its normal physiological value is approximately 12 mmHg."
+  },
+  {
+    "id": 22,
+    "question": "Where is the signaling sequence in a type 2 membrane protein located?",
+    "options": [
+      "Inside the membrane at the N-terminal end",
+      "Inside the membrane at the C-terminal end",
+      "Outside the membrane at the N-terminal end",
+      "Outside the membrane at the C-terminal end"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Type II integral membrane proteins feature a single transmembrane domain that functions as both a signal-anchor sequence and a membrane anchor.\n• This non-cleavable combined signal sequence is located within the transmembrane region inside the membrane lipid bilayer."
+  },
+  {
+    "id": 23,
+    "question": "Which of the following primary second messengers is involved in the contraction of ciliary muscles while focusing on near objects?",
+    "options": [
+      "cAMP",
+      "cGMP",
+      "Na+ inflow through a channel",
+      "IP3"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Contraction of ciliary muscles during accommodation for near vision is mediated by parasympathetic stimulation via M3 muscarinic receptors.\n• M3 receptors operate through the IP3-DAG second messenger pathway, raising intracellular calcium to trigger smooth muscle contraction."
+  },
+  {
+    "id": 24,
+    "question": "Which of the following tissues are dependent on insulin for glucose uptake?",
+    "options": [
+      "Brain",
+      "Adipose tissue",
+      "Pancreas",
+      "Muscle"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Glucose uptake in adipose tissue and skeletal muscle occurs primarily via GLUT-4 transporters, which are strictly insulin-dependent for membrane translocation.\n• Tissues like the brain and liver utilize insulin-independent glucose transporters (such as GLUT-1 and GLUT-3)."
+  },
+  {
+    "id": 25,
+    "question": "The second phase of saliva secretion involves:",
+    "options": [
+      "Active Na+ reabsorption, passive Cl- reabsorption, passive K+ secretion, active secretion of HCO3-",
+      "Passive Na+ reabsorption, active Cl- reabsorption, passive K+ secretion, active secretion of HCO3-",
+      "Passive Na+ secretion, active Cl- reabsorption, active K+ secretion, passive secretion of HCO3-",
+      "Active Na+ reabsorption, passive Cl- reabsorption, active K+ secretion, passive secretion of HCO3-"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The second (ductal) phase of salivary secretion modifies primary saliva by active reabsorption of Na+, passive reabsorption of Cl-, active secretion of K+, and passive/active secretion of bicarbonate (HCO3-)."
+  },
+  {
+    "id": 26,
+    "question": "Macula densa is made of specialized cells located at:",
+    "options": [
+      "Junction of thick descending limb and DCT",
+      "Junction of thick descending limb and PCT",
+      "Junction of thick ascending limb and DCT",
+      "Junction of DCT and collecting duct"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The macula densa is a specialized group of columnar cells situated at the transition point where the thick ascending limb of the loop of Henle becomes the distal convoluted tubule (DCT).\n• It functions as a sensor in tubuloglomerular feedback."
+  },
+  {
+    "id": 27,
+    "question": "Which of the following can be used to calculate the cardiac output?",
+    "options": [
+      "A, B, C, D",
+      "A, D",
+      "B, C, D",
+      "A, C, D"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Cardiac output can be determined using multiple indirect methodologies including Fick's principle, thermodilution methods, and echocardiography (ECHO).\n• Ventilation-perfusion scans are used for pulmonary perfusion assessment rather than cardiac output quantification."
+  },
+  {
+    "id": 28,
+    "question": "Match the given cellular components with their respective marker enzymes.",
+    "options": [
+      "1-D, 2-A, 3-C, 4-B",
+      "1-D, 2-A, 3-B, 4-C",
+      "1-C, 2-B, 3-A, 4-D",
+      "1-B, 2-C, 3-D, 4-A"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Subcellular fractionation relies on specific marker enzymes for identification.\n• Mitochondria are marked by ATP synthase, peroxisomes by catalase, Golgi complex by galactosyl transferase, and endoplasmic reticulum by glucose-6-phosphatase."
+  },
+  {
+    "id": 29,
+    "question": "Consider the following statements about sympathetic, parasympathetic, and motor nerves. Which of the following statements are true?",
+    "options": [
+      "1, 3",
+      "1, 4",
+      "2, 3",
+      "2, 4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Sympathetic efferents are widely distributed throughout the body, whereas parasympathetic distribution is localized mainly to the head, neck, and trunk regions.\n• A motor unit consists of a single motor neuron and the group of muscle fibers it innervates."
+  },
+  {
+    "id": 30,
+    "question": "What is the normal insensible water loss?",
+    "options": [
+      "100 mL/hour",
+      "150 mL/hour",
+      "50 mL/hour",
+      "200 mL/hour"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Insensible water loss occurs through continuous evaporation from the respiratory tract and skin diffusion, each contributing 300–400 mL daily.\n• This totals approximately 700–900 mL/day, which translates to roughly 50 mL/hour."
+  },
+  {
+    "id": 31,
+    "question": "A woman has vomiting whenever she eats spicy food. Arrange the sequence of events during vomiting.",
+    "options": [
+      "6, 4, 2, 5, 1, 3",
+      "6, 4, 2, 3, 1, 5",
+      "4, 6, 2, 1, 3, 5",
+      "4, 6, 2, 5, 3, 1"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The emetic sequence begins with reverse peristalsis in the small intestine, followed by relaxation of the pyloric sphincter, strong gastric contractions, deep inspiration against a closed glottis, opening of the lower esophageal sphincter (LES), and finally opening of the upper esophageal sphincter (UES)."
+  }
+]

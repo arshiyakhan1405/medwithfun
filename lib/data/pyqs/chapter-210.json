@@ -1,0 +1,172 @@
+[
+  {
+    "id": 1,
+    "question": "A patient presented with chest pain and hoarseness for one month, and on a CT angiogram, the following image is seen, what is the possible diagnosis?",
+    "options": [
+      "Stenosis of aortic arch",
+      "Aortic dissection",
+      "Saccular aneurysm of distal aorta",
+      "Coarcatation of aorta"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The CT scan demonstrates saccular aneurysm of the distal aorta.\n• Clinical symptoms like chest pain and hoarseness (due to recurrent laryngeal nerve compression) support this diagnosis.",
+    "image": "/images/pyqs/ch210_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "This is the radiograph of a child with a foreign body in the oesophagus. What is the sign seen in this?",
+    "options": [
+      "Thumb sign",
+      "Steeple sign",
+      "Double ring sign",
+      "String sign"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The halo sign or double ring sign on radiographs is pathognomonic for an ingested button battery.\n• Button batteries require urgent endoscopic removal due to the risk of rapid electrochemical and pressure necrosis.",
+    "image": "/images/pyqs/ch210_fig2.png"
+  },
+  {
+    "id": 3,
+    "question": "A patient presents with a one-month history of lethargy, headache, fever, and vomiting. Shortly after being admitted to the hospital, the patient tragically passes away. Radiological imaging reveals multiple cystic lesions in the cerebrum with invasion into the ventricles and subarachnoid space. What is the likely cause?",
+    "options": [
+      "Neurocysticercosis",
+      "Astrocytoma",
+      "AV malformation",
+      "Brain metastasis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Clinical presentation with symptoms of increased intracranial pressure, seizures, and multiple cystic lesions involving the cerebrum, ventricles, and subarachnoid space points to neurocysticercosis (Taenia solium infection).\n• Imaging characteristically shows scolex within cystic lesions, ring-enhancement, or multi-lobulated cysts."
+  },
+  {
+    "id": 4,
+    "question": "A patient complains of severe headache. NCCT and CT angiography images are as below. What is the likely etiology?",
+    "options": [
+      "AV malformation",
+      "Subarachnoid hemorrhage",
+      "Intraparenchymal hemorrhage",
+      "Subdural hemorrhage"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Severe headache combined with CT imaging showing hyperattenuating blood in the basal cisterns and around the circle of Willis is diagnostic of subarachnoid hemorrhage (SAH).\n• Ruptured saccular (berry) aneurysms are the most common cause of non-traumatic SAH."
+  },
+  {
+    "id": 5,
+    "question": "An elderly woman with a known history of Myasthenia Gravis presents with symptoms including fatigue, facial congestion, dilated neck veins, and breathlessness, which are indicative of superior vena cava (SVC) obstruction. What is the likely diagnosis?",
+    "options": [
+      "Lipoma",
+      "Ectopic thyroid",
+      "Thymoma",
+      "Germ cell tumor"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The presence of myasthenia gravis along with an anterior mediastinal mass causing SVC obstruction is strongly suggestive of a thymoma.\n• Thymoma is the most common anterior mediastinal tumor, frequently associated with myasthenia gravis."
+  },
+  {
+    "id": 6,
+    "question": "A 4-week-old infant presented to the ER with projectile vomiting. USG abdomen findings of the infant are given below. Probable diagnosis is ______________",
+    "options": [
+      "Sigmoid volvulus",
+      "Duodenal atresia",
+      "Congenital hypertrophic pyloric stenosis",
+      "Intussusception"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Non-bilious projectile vomiting in a 4-week-old infant with palpable olive-shaped mass and specific ultrasound signs ('cervix sign' and 'nipple sign') indicates congenital hypertrophic pyloric stenosis.\n• Diagnostic criteria on USG include pyloric muscle thickness of ≥4 mm and length ≥16 mm."
+  },
+  {
+    "id": 7,
+    "question": "An infant presents with respiratory distress. He has a previous history of recurrent respiratory infections. What is the diagnosis?",
+    "options": [
+      "Lung abscess",
+      "Congenital malformations of the airway",
+      "Congenital diaphragmatic hernia",
+      "Pyopneumothorax"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Recurrent respiratory infections and respiratory distress in an infant are classic features of congenital airway/pulmonary malformations such as congenital pulmonary airway malformation (CPAM).\n• CPAM involves a mixture of normal and dysplastic/hamartomatous lung tissue usually confined to one lobe."
+  },
+  {
+    "id": 8,
+    "question": "A young patient presents with nasal polyps and rhinosinusitis. X-ray and clinical images are as below. What is the diagnosis?",
+    "options": [
+      "Young's syndrome",
+      "Kartagener's syndrome",
+      "Churg Strauss syndrome",
+      "Cystic fibrosis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The combination of dextrocardia (on X-ray), chronic sinusitis, nasal polyposis, and bronchiectasis forms the classical triad of Kartagener's syndrome (Primary Ciliary Dyskinesia).\n• It is caused by structural abnormalities (such as dynein arm deficiency) affecting ciliary motility."
+  },
+  {
+    "id": 9,
+    "question": "Given below is a USG taken at approximately 8 weeks of gestation. Which anomaly can be observed here?",
+    "options": [
+      "Anencephaly",
+      "Hydranencephaly",
+      "Meningocele",
+      "Encephalocele"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Anencephaly results from incomplete neural tube closure, characterized on USG by the absence of the cranial calvaria and prominent orbits ('frog eye sign').\n• It can be detected as early as 10-11 weeks of gestation and is associated with elevated maternal serum alpha-fetoprotein (MSAFP)."
+  },
+  {
+    "id": 10,
+    "question": "Match the following using the radiological image given below:",
+    "options": [
+      "3-A, 2-B, 1-C, 4-D",
+      "2-A, 3-B, 4-C, 1-D",
+      "1-B, 2-C, 3-A, 4-D",
+      "2-A, 1-B, 3-C, 4-D"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Correctly matched radiological anatomical structures from the thorax cross-section are: 1 corresponds to Trachea (B), 2 corresponds to Esophagus (C), 3 corresponds to Arch of Aorta (A), and 4 corresponds to Superior vena cava (D)."
+  },
+  {
+    "id": 11,
+    "question": "Identify the diagnosis from the given CT scan.",
+    "options": [
+      "PUJ obstruction",
+      "Renal cyst",
+      "Renal tumour",
+      "Multicystic kidney"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The CT scan demonstrating ballooning of the renal pelvis with moderate hydronephrosis is indicative of ureteropelvic junction (UPJ) obstruction.\n• MAG3 renal scan is typically the investigation of choice to assess functional drainage and split renal function."
+  },
+  {
+    "id": 12,
+    "question": "What does this image below indicate?",
+    "options": [
+      "Choledochal cyst",
+      "Gall bladder carcinoma",
+      "Cholangiocarcinoma",
+      "Choledocholithiasis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• MRCP showing fusiform or saccular dilatation of the common bile duct confirms a choledochal cyst (classified using Todani classification).\n• Management typically involves complete surgical resection and Roux-en-Y hepaticojejunostomy due to malignancy risks."
+  },
+  {
+    "id": 13,
+    "question": "Identify the condition shown in the image:",
+    "options": [
+      "Chronic calicific pancreatitis",
+      "Mesenteric calcification",
+      "Horseshoe kidney",
+      "Jejunal fecolith"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Multiple calcifications localized in the pancreatic region are pathognomonic for chronic calcific pancreatitis.\n• It typically presents with chronic abdominal pain and steatorrhea resulting from long-standing inflammation and calcium deposition."
+  },
+  {
+    "id": 14,
+    "question": "A 6-year-old child presented with seizures which subsided with injection Midazolam. Blood investigations and lumbar puncture studies were normal. MRI is done and the image is given below. What is the next best investigation of choice for further assessment?",
+    "options": [
+      "MR spectroscopy",
+      "Ocular B scan",
+      "CBNAAT of CSF",
+      "PET scan"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Given an intra-axial ring-enhancing brain lesion in a child with seizures, MR spectroscopy is the best non-invasive next step to differentiate a tuberculoma from neurocysticercosis or malignancy.\n• Tuberculomas typically show reduced NAA and elevated lipids/lactate peaks."
+  }
+]

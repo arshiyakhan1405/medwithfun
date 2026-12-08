@@ -1,0 +1,147 @@
+[
+  {
+    "id": 1,
+    "question": "A bronchial asthma patient on inhalational steroids presented with white patchy lesions on the tongue and buccal mucosa. What is the drug that can be used to treat this condition?",
+    "options": [
+      "Clotrimazole",
+      "Griseofulvin",
+      "Terbinafine",
+      "Flucytosine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• White patchy lesions on the tongue and buccal mucosa in an inhalational steroid user indicate oral candidiasis.\n• Clotrimazole is a topical imidazole used as a troche/lozenge to treat oral candidiasis.\n• Other options like griseofulvin and terbinafine are antifungals used for dermatophytes, not Candida."
+  },
+  {
+    "id": 2,
+    "question": "A pregnant woman with a history of bronchial asthma is in the third stage of labor. Which of the following drugs should be avoided in the management of postpartum hemorrhage in this mother?",
+    "options": [
+      "Carboprost",
+      "Oxytocin",
+      "Dinoprostone",
+      "Methyl ergometrine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Carboprost is a PGF2a analog used for postpartum hemorrhage but is absolutely contraindicated in patients with bronchial asthma due to its bronchoconstrictive side effects.\n• Oxytocin is the first-line agent for PPH prevention and treatment."
+  },
+  {
+    "id": 3,
+    "question": "Name the drug that acts on both the marked areas.",
+    "options": [
+      "Sacubitril",
+      "Omapatrilat",
+      "Losartan",
+      "Nesiritide"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Omapatrilat is a dual inhibitor of neutral endopeptidase (NEP) and angiotensin-converting enzyme (ACE).\n• It decreases angiotensin II and increases natriuretic peptides, promoting vasodilation and diuresis.",
+    "image": "/images/pyqs/ch57_fig1.png"
+  },
+  {
+    "id": 4,
+    "question": "A patient with a previous history of myocardial infarction and ventricular arrhythmia is on treatment for a few months. He developed fatigue, dyspnea, and weight gain. He had also developed pulmonary fibrosis. Which of the following drugs is responsible for the above-mentioned side effects?",
+    "options": [
+      "Amiodarone",
+      "Atenolol",
+      "Aspirin",
+      "Spironolactone"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Amiodarone is a class III antiarrhythmic agent well known for causing severe and potentially fatal pulmonary fibrosis, along with thyroid and hepatic side effects."
+  },
+  {
+    "id": 5,
+    "question": "A young female comes to the emergency department after consuming 100 tablets of aspirin. What should be the next step in management?",
+    "options": [
+      "N-acetyl cysteine to replenish glutathione stores",
+      "Pralidoxime",
+      "Glucagon to control bradycardia and hypoglycemia",
+      "Give sodium bicarbonate to alkalinize urine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• In acute aspirin (salicylate) overdose, alkalinization of the urine using sodium bicarbonate enhances renal excretion via ion trapping of the weak acid.\n• N-acetylcysteine is used for paracetamol toxicity."
+  },
+  {
+    "id": 6,
+    "question": "A chronic smoker was on nicotine replacement therapy and clonidine tablets for smoking de-addiction. He stopped taking clonidine tablets and now presents with a headache. What is the reason behind this condition?",
+    "options": [
+      "Postural hypotension",
+      "Receptor upregulation",
+      "Rebound hypertension",
+      "Receptor hypersensitivity"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Abrupt cessation of clonidine, a centrally acting alpha-2 agonist, leads to sympathetic overactivity and rebound hypertension, presenting with headache, tachycardia, and nervousness."
+  },
+  {
+    "id": 7,
+    "question": "A patient with recurrent attacks of gout was started on a therapy that inhibits the synthesis of uric acid. His symptoms were reduced after therapy. Which drug was he started on?",
+    "options": [
+      "Probenecid",
+      "Colchicine",
+      "Diclofenac",
+      "Allopurinol"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Allopurinol acts as a competitive inhibitor of xanthine oxidase, thereby inhibiting the synthesis of uric acid and lowering serum urate levels."
+  },
+  {
+    "id": 8,
+    "question": "A patient with a malignancy is undergoing chemotherapy. The platelet counts were reduced after the previous cycle of chemotherapy. Which of the following drugs can be used in the treatment of this patient?",
+    "options": [
+      "Oprelvekin (IL-11)",
+      "Filgrastim",
+      "Erythropoietin",
+      "Amifostine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Oprelvekin is a recombinant IL-11 analog that stimulates megakaryocytopoiesis and increases platelet counts, used in chemotherapy-induced thrombocytopenia."
+  },
+  {
+    "id": 9,
+    "question": "The true statement among the following is _____",
+    "options": [
+      "The dose of telmisartan should be reduced in renal failure but not in hepatic failure.",
+      "The dose of irbesartan should be reduced in case of mild-moderate hepatic failure and renal failure.",
+      "The dose of candesartan should be reduced in mild-moderate liver failure but not in renal failure.",
+      "Losartan acts as thromboxane A2 antagonist and inhibits platelet aggregation."
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Losartan is a competitive angiotensin receptor blocker (ARB) that also possesses antagonistic activity at the thromboxane A2 receptor, thereby inhibiting platelet aggregation."
+  },
+  {
+    "id": 10,
+    "question": "A patient given digoxin started having side effects like nausea and vomiting. The serum concentration of digoxin was 4 mg/dL. The plasma therapeutic range is 1 mg/dL. If the half-life of digoxin is 40 hours, how long one should wait before resuming the treatment?",
+    "options": [
+      "40 hours",
+      "80 hours",
+      "120 hours",
+      "140-180 hours"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The initial concentration is 4 mg/dL. After 1 half-life (40 hours), it drops to 2 mg/dL. After a second half-life (another 40 hours, totaling 80 hours), it drops to 1 mg/dL (therapeutic range).\n• Thus, 80 hours of waiting is required."
+  },
+  {
+    "id": 11,
+    "question": "A patient comes to the casualty with organophosphate poisoning. He was started on atropine infusion and pralidoxime. After 2 hours, the patient had a sudden rise in temperature. What is the likely cause of fever?",
+    "options": [
+      "Atropine toxicity",
+      "Side effect of pralidoxime",
+      "Due to organophosphate poisoning",
+      "Idiopathic"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• High doses of atropine can cause atropine toxicity, which classically presents with hyperthermia (atropine flush/fever due to inhibition of sweating), mydriasis, and tachycardia."
+  },
+  {
+    "id": 12,
+    "question": "The mechanism of action of tissue plasminogen activator is _____",
+    "options": [
+      "Inhibit extrinsic pathway",
+      "Inhibits platelet aggregation",
+      "Enhance fibrin degradation",
+      "Inhibit clot formation"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Tissue plasminogen activators (t-PA) bind to fibrin and catalyze the conversion of bound plasminogen to plasmin, thereby enhancing fibrinolysis and degradation of the clot."
+  }
+]

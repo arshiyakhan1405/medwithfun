@@ -1,0 +1,232 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following genes is associated with Crohn's disease?",
+    "options": [
+      "NOD2",
+      "JAK2",
+      "BRAF V600E",
+      "STAT3"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The NOD2 gene on chromosome 16 is strongly associated with Crohn's disease.\n• NOD2 acts as an intracellular sensor for bacterial peptidoglycans.\n• Mutations lead to defective innate immunity, predisposing to chronic intestinal inflammation.\n• JAK2 mutations are linked to polycythemia vera, and BRAF V600E to various cancers."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following conditions are not associated with inflammatory bowel disease?",
+    "options": [
+      "Turner's syndrome",
+      "Wiskott-Aldrich syndrome",
+      "Hermansky-Pudlak syndrome",
+      "Klinefelter syndrome"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Klinefelter syndrome is not classically associated with inflammatory bowel disease.\n• Known genetic disorders associated with IBD include Wiskott-Aldrich syndrome, IPEX syndrome, Turner's syndrome, and Hermansky-Pudlak syndrome."
+  },
+  {
+    "id": 3,
+    "question": "In patients who have undergone an appendectomy, there is a lower risk for developing which of the following diseases?",
+    "options": [
+      "Ulcerative colitis",
+      "Crohn's disease",
+      "Carcinoma colon",
+      "Diverticulosis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Appendectomy is known to be protective against the development of ulcerative colitis.\n• Smoking also has a protective effect against ulcerative colitis, whereas it acts as a risk factor for Crohn's disease."
+  },
+  {
+    "id": 4,
+    "question": "Early-onset inflammatory bowel disease is associated with:",
+    "options": [
+      "JAK2 mutation",
+      "FOXP3 mutation",
+      "IL-10 deficiency",
+      "NOD 2 mutation"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Very early-onset IBD is frequently caused by mutations in the IL-10 receptor or IL-10 deficiency.\n• This leads to severe, treatment-refractory enterocolitis early in life."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following is true about immune dysregulation polyendocrinopathy enteropathy X-linked (IPEX) syndrome?",
+    "options": [
+      "B cell defect",
+      "Due to FOXP3 gene mutation",
+      "Associated with Crohn's-disease-like enteropathy",
+      "Recurrent staphylococcal skin infections"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• IPEX syndrome is caused by mutations in the FOXP3 gene.\n• This leads to a deficiency of regulatory T cells, causing severe systemic autoimmunity.\n• Manifestations often include severe autoimmune enteropathy resembling IBD."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following infections should you rule out before diagnosing a patient with IBD on the basis of clinical symptoms and biopsy findings?",
+    "options": [
+      "Mycobacterium Avium",
+      "Herpes simplex",
+      "Campylobacter jejuni",
+      "Cytomegalovirus"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Campylobacter enteritis can mimic the clinical and histological features of IBD.\n• It must be ruled out in patients with recent travel, high exposure risks, or new onset symptoms before confirming IBD."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following serological markers is positive in ulcerative colitis?",
+    "options": [
+      "Anti-pancreatic antibody",
+      "Anti-flagellin antibody",
+      "ASCA",
+      "ANCA"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Perinuclear anti-neutrophil cytoplasmic antibody (p-ANCA) positivity is a characteristic feature of ulcerative colitis.\n• Conversely, ASCA, anti-pancreatic antibodies, and anti-flagellin antibodies are typically positive in Crohn's disease."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following sites is most commonly involved in Crohn's disease?",
+    "options": [
+      "Terminal ileum",
+      "Rectosigmoid colon",
+      "Transverse colon",
+      "Proximal duodenum"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The terminal ileum is the most frequently affected site in Crohn's disease.\n• While Crohn's can involve any part of the GI tract from mouth to anus, the rectum is typically spared."
+  },
+  {
+    "id": 9,
+    "question": "A patient presented with acute severe small bowel obstruction to the ER. An emergency small bowel resection was done. The resected specimen is shown below. What could be the likely diagnosis?",
+    "options": [
+      "Ulcerative colitis",
+      "Crohn's disease",
+      "Intestinal TB",
+      "Intestinal lymphoma"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The resected small bowel specimen shows creeping fat and stricture formation, characteristic of Crohn's disease.\n• Creeping fat results from excessive fibrofatty proliferation around the inflamed bowel loops.",
+    "image": "/images/medicine/ch29_fig1.png"
+  },
+  {
+    "id": 10,
+    "question": "A 28-year-old man presented with diarrhea, bloody stools, weight loss, and intermittent fever for the past 2 months. Endoscopy revealed the following. What is the most probable diagnosis?",
+    "options": [
+      "Crohn's disease",
+      "Intestinal TB",
+      "Ulcerative colitis",
+      "Salmonella infection"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical presentation combined with endoscopy showing a cobblestone appearance indicates Crohn's disease.\n• Classic endoscopic findings include aphthous ulcers, longitudinal ulcers, and cobblestoning.",
+    "image": "/images/medicine/ch29_fig2.png"
+  },
+  {
+    "id": 11,
+    "question": "A 70-year-old chronic smoker is being evaluated for chronic diarrhea, steatorrhea, and weight loss. On examination, pallor was noted. Peripheral smear revealed macrocytes and hypersegmented neutrophils. Stool examination showed elevated calprotectin and a positive guaiac test. What is the most likely diagnosis?",
+    "options": [
+      "Ulcerative colitis",
+      "Diverticulitis",
+      "Crohn's disease",
+      "Irritable bowel syndrome"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The presentation of jejunoileitis with malabsorption, B12 deficiency, and chronic diarrhea points to Crohn's disease.\n• Smoking is a well-established risk factor for the development and progression of Crohn's disease."
+  },
+  {
+    "id": 12,
+    "question": "A 30-year-old woman presented with 7-8 episodes of bloody diarrhea. On examination, she was pale and febrile, with a pulse rate of 104 per minute. As she was not responding to broad-spectrum antibiotics, a colonoscopy was done which revealed ulcerations and pseudopolyps. What is the most probable diagnosis?",
+    "options": [
+      "Moderate Crohn's disease",
+      "Severe Crohn's disease",
+      "Moderate ulcerative colitis",
+      "Severe ulcerative colitis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Tachycardia, high fever, multiple bloody stools > 6/day, and pseudopolyps on colonoscopy meet the criteria for severe ulcerative colitis using the Truelove and Witts severity index."
+  },
+  {
+    "id": 13,
+    "question": "All of the following are features of Crohn's disease except:",
+    "options": [
+      "Transmural involvement",
+      "Lead pipe appearance",
+      "Rectal sparing",
+      "Perianal fistula"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Lead pipe appearance is a classic feature of chronic ulcerative colitis due to the loss of haustra, not Crohn's disease.\n• Crohn's disease features transmural inflammation, rectal sparing, and perianal fistulae."
+  },
+  {
+    "id": 14,
+    "question": "A young man presents to the OPD with complaints of chronic diarrhea, right lower abdominal pain, and weight loss. On examination, you note a low-grade fever and a palpable mass in the right lower quadrant. Colonoscopy revealed sparing of the rectum. The following endoscopic findings may also be seen in his condition except:",
+    "options": [
+      "Aphthous ulcer",
+      "Longitudinal ulcers",
+      "Fine granular mucosa",
+      "Stricture"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Fine granular mucosa is a characteristic finding in ulcerative colitis, not Crohn's disease.\n• Crohn's disease features aphthous ulcers, longitudinal ulcers, cobblestoning, strictures, and fistulae."
+  },
+  {
+    "id": 15,
+    "question": "What is the earliest radiographic feature of Crohn's disease?",
+    "options": [
+      "Ram's horn sign",
+      "Rose-thorn appearance",
+      "Aphthous ulcer",
+      "String sign of Kantor"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Aphthous ulcers are the earliest macroscopic and radiographic signs of Crohn's disease on small bowel follow-through studies.\n• They appear as small focal collections of barium surrounded by radiolucent halos of edema."
+  },
+  {
+    "id": 16,
+    "question": "Which among the following is the earliest radiologic change seen on barium enema in ulcerative colitis?",
+    "options": [
+      "Collar button ulcer",
+      "Fine mucosal granularity",
+      "String sign",
+      "Ram's horn sign"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Fine mucosal granularity is the earliest radiologic change seen on barium enema in ulcerative colitis.\n• Double-contrast barium enema offers high sensitivity for early mucosal changes before structural damage occurs."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following findings is seen in patients with ulcerative colitis?",
+    "options": [
+      "Rose thorn appearance",
+      "Pseudopolyps",
+      "Skip lesions",
+      "Pseudodiverticula"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Pseudopolyps are commonly seen in ulcerative colitis, formed by alternating inflammation and regeneration of the mucosal epithelium.\n• Rose thorn appearance, skip lesions, and pseudodiverticula are features of Crohn's disease."
+  },
+  {
+    "id": 18,
+    "question": "A 37-year-old man was referred to medical gastroenterology with complaints of chronic bloody diarrhea. Examination revealed blood on rectal examination. A colonoscopy was done as shown below. What is the likely diagnosis?",
+    "options": [
+      "Ulcerative colitis",
+      "Crohn's disease",
+      "Ischchemic colitis",
+      "Solitary rectal ulcer syndrome"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The colonoscopy showing continuous, diffuse erythema, loss of vascular markings, and granularity in the rectosigmoid colon is characteristic of ulcerative colitis."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following complications is unlikely to occur in a patient with ulcerative colitis?",
+    "options": [
+      "Haemorrhage",
+      "Toxic megacolon",
+      "Malignant change",
+      "Fistula"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Fistula is not a complication of ulcerative colitis, whereas it is a classic feature seen in Crohn's disease.\n• Hemorrhage, toxic megacolon, and malignant change are well-known complications of ulcerative colitis.\n• Stricture formation can occasionally occur in ulcerative colitis (in about 5-10% of patients), but it is much more common in Crohn's disease."
+  }
+]

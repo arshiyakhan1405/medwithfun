@@ -1,0 +1,158 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is the most common cause of cirrhosis in India?",
+    "options": [
+      "Non alcoholic fatty liver disease",
+      "Alcoholic liver disease",
+      "Hepatitis B infection",
+      "Hepatitis C infection"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Alcoholic liver disease is the most common cause of cirrhosis in India.\n• Worldwide, chronic viral hepatitis (Hepatitis C and B) is the most common cause of cirrhosis.\n• NAFLD is projected to overtake viral hepatitis in the near future."
+  },
+  {
+    "id": 2,
+    "question": "What is the minimum amount of ethanol a man must have consumed for him to be at increased risk for alcoholic liver disease?",
+    "options": [
+      "35 g/day",
+      "20 g /day",
+      "28g/day",
+      "14 g/day"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The minimum amount of ethanol that leads to an increased risk of developing alcoholic liver disease is 28g/day for men and 14g/day for women.\n• Risk factors include quantity of alcohol consumption (>14 drinks/week in men, >7 drinks/week in women), gender, hepatitis C infection, and PNPLA3 gene variations."
+  },
+  {
+    "id": 3,
+    "question": "A 45-year-old chronic alcoholic presents with right upper quadrant abdominal pain and nausea. His ultrasound abdomen revealed grade 2 fatty liver. Which among the following findings is unlikely to be seen in his condition?",
+    "options": [
+      "AST : ALT < 2",
+      "Prolonged prothrombin time",
+      "Low platelet counts",
+      "Elevated ALP"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Alcoholic liver disease typically presents with an AST:ALT ratio > 2 due to pyridoxal 5'-phosphate deficiency affecting ALT activity.\n• Prolonged prothrombin time indicates impaired synthetic function.\n• Low platelet counts reflect portal hypertension with hypersplenism.\n• Elevated ALP is due to enzyme induction by alcohol and mild cholestasis."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following is unlikely to be seen in patients with Zieve's syndrome?",
+    "options": [
+      "Cholestatic jaundice",
+      "Hemolytic anaemia",
+      "Transient hyperlipidemia",
+      "Thrombocytosis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Zieve's syndrome is a rare syndrome associated with severe alcoholic hepatitis characterized by cholestatic jaundice, hemolytic anemia, and transient hyperlipidemia.\n• It resolves with abstinence from alcohol and is not associated with thrombocytosis."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following is the most specific marker for alcoholism?",
+    "options": [
+      "ALT",
+      "GGT",
+      "ALP",
+      "LDH"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• GGT (Gamma Glutamyl Transferase) is the most specific marker for alcoholism among the given options.\n• High sensitivity and specificity for heavy alcohol use are found with GGT (>35 u) and CDT (carbohydrate-deficient transferrin), especially in combination.\n• ALT is elevated in hepatocellular conditions, and AST:ALT > 2:1 is indicative of alcoholic liver disease."
+  },
+  {
+    "id": 6,
+    "question": "You are using a CAGE questionnaire to screen a patient for alcohol abuse. Which of these is not the correct expansion of this questionnaire?",
+    "options": [
+      "C - drink to calm your nerves",
+      "A - criticism over drinking annoys you",
+      "G - feel guilty about drinking",
+      "E - had a drink as eye opener"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• C stands for \"Cut down\", meaning \"Have you ever felt you ought to cut down on your drinking?\"\n• A stands for Annoyed by people criticizing your drinking.\n• G stands for Guilty about drinking.\n• E stands for Eye-opener (had a drink first thing in the morning to steady nerves)."
+  },
+  {
+    "id": 7,
+    "question": "What parameters are used in calculating discriminant function?",
+    "options": [
+      "Prothrombin time and bilirubin",
+      "Bilirubin, ascites and hepatic encephalopathy",
+      "Prothrombin time, ascites and hepatic encephalopathy",
+      "Prothrombin, Bilirubin and creatinine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Discriminant function (Maddrey's score) is calculated using prothrombin time and serum bilirubin levels to assess severity and mortality risk in alcoholic hepatitis.\n• DF = 4.6 × (prothrombin time prolongation above control in seconds) + serum bilirubin (mg/dL).\n• A DF ≥ 32 indicates severe disease and warrants glucocorticoid therapy."
+  },
+  {
+    "id": 8,
+    "question": "A patient with alcoholic hepatitis has just been admitted to your ward. Prior to starting treatment, the senior doctor asks you to calculate his discriminant function. What is the cutoff value for determining severe disease?",
+    "options": [
+      "26",
+      "36",
+      "22",
+      "32"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A Discriminant Function (DF) cutoff value of 32 or greater is used to define severe alcoholic hepatitis and indicates an indication for starting glucocorticoids."
+  },
+  {
+    "id": 9,
+    "question": "Which among the following is true about alcoholic cirrhosis?",
+    "options": [
+      "Hepatocyte hyperplasia",
+      "Macronodular cirrhosis",
+      "Mixed micro and macronodular cirrhosis",
+      "Absence of Mallory Denk bodies"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Alcoholic cirrhosis is characteristically a mixed micro- and macronodular cirrhosis.\n• Alcoholic liver disease initially begins as micronodular cirrhosis, but with cessation of alcohol and regeneration, larger nodules form leading to a mixed pattern."
+  },
+  {
+    "id": 10,
+    "question": "Prednisolone therapy for alcoholic hepatitis can be started in a patient with all of the following except:",
+    "options": [
+      "Glasgow score ≥9",
+      "Serum creatinine ≥1 mg/dL",
+      "Spontaneous hepatic encephalopathy",
+      "SOFA score >2"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A SOFA score >2 indicates sepsis, which is a contraindication for glucocorticoid therapy in alcoholic hepatitis.\n• Indications for glucocorticoids include DF ≥ 32, MELD score ≥ 21, Glasgow score ≥ 9, and presence of hepatic encephalopathy."
+  },
+  {
+    "id": 11,
+    "question": "A 34-year-old man presents with yellowish discoloration of the skin, abdominal pain, and fever. He reports consuming one-quarter of whisky every day for the past 10 years. He is a known case of chronic kidney disease. His lab reports are given below. Which of the following is used in his treatment?",
+    "options": [
+      "Nutritional support alone",
+      "Prednisolone",
+      "Betamethasone",
+      "Pentoxifylline"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The calculated discriminant function is ≥ 32, indicating severe alcoholic hepatitis.\n• Since the patient has pre-existing chronic kidney disease (where glucocorticoids are avoided), pentoxifylline is the preferred alternative treatment."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following statements is not true about nonalcoholic fatty liver disease?",
+    "options": [
+      "Results from fat accumulation in more than 5% of hepatocytes",
+      "Strongly associated with obesity and insulin resistance",
+      "Associated with reduced serum ferritin levels",
+      "Diagnosis of NASH requires presence of inflammation"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Nonalcoholic fatty liver disease (NAFLD) is associated with *increased* levels of serum ferritin, not reduced levels.\n• It is defined as hepatic steatosis in >5% of hepatocytes without secondary causes, strongly linked to obesity and insulin resistance."
+  },
+  {
+    "id": 13,
+    "question": "A non-diabetic patient has been diagnosed with nonalcoholic steatohepatitis (NASH). Which of the following is the first-line therapy for it?",
+    "options": [
+      "Vitamin A",
+      "Vitamin E",
+      "Betaine",
+      "Ursodeoxycholic acid"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Vitamin E is the first-line therapy for non-diabetic patients with biopsy-proven nonalcoholic steatohepatitis (NASH).\n• Insulin sensitizers are first-line for diabetics, alongside weight loss and alcohol avoidance."
+  }
+]

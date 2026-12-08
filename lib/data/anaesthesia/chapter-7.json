@@ -1,0 +1,163 @@
+[
+  {
+    "id": 1,
+    "question": "On your first day in the operation theater, you notice the following machine. What type of machine is this?",
+    "options": [
+      "Continuous flow machine",
+      "Intermittent flow machine",
+      "Intermittent at low flows and continuous at high flows",
+      "Continuous at low flows and intermittent at high flows"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The machine shown is Boyle's machine, which operates as a continuous flow machine.\n• Continuous flow anesthesia machines deliver gas constantly during both inspiration and expiration.\n• Examples include Boyle's apparatus, Foregger, and Heidbrink.",
+    "image": "/images/anaesthesia/ch7_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "What is the most commonly used Mapleson circuit?",
+    "options": [
+      "Type B",
+      "Type A",
+      "Type F",
+      "Type D"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Mapleson circuit type D is the most commonly used Mapleson circuit system.\n• Mapleson systems are classified based on the positions of the expiratory valve, fresh gas flow inlet, and reservoir bag (Types A, B, C, D, E, and F).\n• Mapleson D is the circuit of choice for controlled ventilation, while Mapleson A is preferred for spontaneous ventilation."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following is not a co-axial circuit?",
+    "options": [
+      "Jackson Rees",
+      "Lack",
+      "Bain",
+      "Penlon"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Jackson Rees circuit (Mapleson F) is a modification of Ayre's T piece and is not a co-axial circuit.\n• Co-axial circuits contain two tubings: one inner and one outer tubing arranged co-axially.\n• Examples of co-axial circuits include Lack's circuit (co-axial modification of Mapleson A), Bain's circuit (co-axial modification of Mapleson D), and Penlon circuit."
+  },
+  {
+    "id": 4,
+    "question": "You observe the following breathing circuit being used to ventilate a brain-dead patient who is being shifted to the OT for organ procurement. Which type of Mapleson circuit does this belong to?",
+    "options": [
+      "Mapleson A",
+      "Mapleson B",
+      "Mapleson C",
+      "Mapleson D"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The circuit described and shown is the Bain's circuit, which is a coaxial modification of the Mapleson D circuit.\n• It features an inner inspiratory tubing for fresh gas flow and an outer expiratory tubing for exhaled gases.\n• Bain's circuit is considered a universal circuit suitable for both adult and pediatric patients in spontaneous and controlled ventilation.",
+    "image": "/images/anaesthesia/ch7_fig2.png"
+  },
+  {
+    "id": 5,
+    "question": "Which of the following components is not seen in a Bain circuit?",
+    "options": [
+      "Fresh gas inlet",
+      "Reservoir bag",
+      "Carbon dioxide absorber",
+      "Pressure limiting valve"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The Bain circuit belongs to Mapleson's semi-closed breathing system, which does not contain a carbon dioxide absorber.\n• Essential components of Mapleson's system include breathing tube, fresh gas inlet, APL valve, and reservoir bag.\n• Carbon dioxide absorbers are typically components of closed or circle systems."
+  },
+  {
+    "id": 6,
+    "question": "Identify the device shown below:",
+    "options": [
+      "Magill's circuit",
+      "Lack's circuit",
+      "Bain's circuit",
+      "Jackson and Rees' circuit"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The image shows Lack's circuit, which is a co-axial modification of Mapleson's A circuit.\n• Co-axial circuits consist of an inner and an outer tube.\n• In Lack's circuit, the inner expiratory tubing carries exhaust gases out through the APL valve, and the outer inspiratory tubing delivers fresh gas flow to the patient.",
+    "image": "/images/anaesthesia/ch7_fig3.png"
+  },
+  {
+    "id": 7,
+    "question": "You are an anesthesia resident posted in the pediatrics OT. A spontaneously breathing 6 year old child is set to undergo a minor elective procedure. Which of the following circuits would be the best choice for ventilating this patient?",
+    "options": [
+      "Magill's circuit",
+      "Ayre's T piece",
+      "Water's to and fro circuit",
+      "Jackson Rees circuit"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Jackson Rees modification of Ayre's T piece (Mapleson F) is the circuit of choice for spontaneously breathing children under 20 kg or under 6 years of age.\n• It is a modification of Mapleson's E system with an added reservoir bag that allows manual assisted ventilation and monitoring of respiration."
+  },
+  {
+    "id": 8,
+    "question": "What is the type of circuit shown in the image?",
+    "options": [
+      "Mapleson E",
+      "Mapleson C",
+      "Mapleson B",
+      "Mapleson F"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The image shows Ayre's T piece, which corresponds to the Mapleson E circuit.\n• It is characterized by low dead space and low resistance, making it highly suitable for neonates and pediatric patients.",
+    "image": "/images/anaesthesia/ch7_fig4.png"
+  },
+  {
+    "id": 9,
+    "question": "What is the most effective circuit for anaesthesia under spontaneous breathing?",
+    "options": [
+      "Mapleson A",
+      "Mapleson B",
+      "Mapleson C",
+      "Mapleson D"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Mapleson A (or Magill's circuit) is the most effective and efficient circuit for spontaneous breathing.\n• When used for spontaneous ventilation, its required fresh gas flow rate matches closely with the patient's physiological minute ventilation."
+  },
+  {
+    "id": 10,
+    "question": "A 25-year-old athlete with left apical primary spontaneous pneumothorax was posted for thoracoscopic bullectomy under anesthesia with spontaneous ventilation. Which of the following breathing circuits would be the most effective for this purpose?",
+    "options": [
+      "Mapleson A",
+      "Mapleson B",
+      "Mapleson C",
+      "Mapleson D"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• For spontaneous ventilation, Mapleson A (Magill's circuit) is the circuit of choice.\n• Mnemonic SMAL stands for Spontaneous, Magill's circuit, Mapleson's Type A, and Lack's co-axial circuit."
+  },
+  {
+    "id": 11,
+    "question": "For a patient with respiratory failure requiring controlled ventilation, which of the following is true about the order of efficiency of Mapleson circuits?",
+    "options": [
+      "D>E>F>A",
+      "A>D=F>C",
+      "D=F>B>A",
+      "A>B=C>D"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The order of efficiency for Mapleson circuits during controlled ventilation is D=F > B > A (or D > F > B > C > E > A).\n• Mapleson D and F circuits are most efficient for controlled ventilation because the fresh gas flow requirement matches patient minute ventilation."
+  },
+  {
+    "id": 12,
+    "question": "During an elective operation, you observe the following breathing circuit is used to provide anaesthesia. Which of the following is not true regarding this system?",
+    "options": [
+      "Unidirectional gas flow",
+      "Rebreathing of anaesthetic gases",
+      "Increased air pollution",
+      "Removal of carbon dioxide"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The circle system is associated with decreased air pollution, not increased air pollution.\n• It allows unidirectional gas flow, carbon dioxide absorption (via soda lime), and rebreathing of anesthetic gases after carbon dioxide is removed.",
+    "image": "/images/anaesthesia/ch7_fig5.png"
+  },
+  {
+    "id": 13,
+    "question": "A surgeon was performing a procedure that was going on for more time than predicted. Suddenly the automatic ventilation and scavenger systems failed. What is the maximum safety limit for the concentration of nitrous oxide in the OR after which adverse health effects may develop in those exposed?",
+    "options": [
+      "2 ppm",
+      "10 ppm",
+      "15 ppm",
+      "25 ppm"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• According to NIOSH guidelines, the maximum safety limit for nitrous oxide in the operating room environment is 25 ppm.\n• For halogenated anesthetics, the maximum recommended concentration limit is 2 ppm."
+  }
+]

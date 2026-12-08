@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "question": "A 50-year-old man was rushed to the ER with impaired consciousness following a hunger strike for a day. His wife reported, he had a head injury 1 month back and since then had complaints of polyuria. On examination, he was found to be severely dehydrated and MRI brain showed an absence of the characteristic bright spot in the pituitary. Which of the following is the drug of choice for his condition?",
+    "options": [
+      "Desmopressin",
+      "Amiloride",
+      "Thiazide diuretics",
+      "Triamterene"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical presentation of polyuria following head injury and absence of pituitary bright spot on MRI points to central diabetes insipidus (DI).\n• Desmopressin, a V2 receptor agonist, is the drug of choice as it stimulates V2 receptors in collecting tubules to increase water reabsorption.\n• Amiloride and triamterene are potassium-sparing diuretics used for lithium-induced nephrogenic DI.\n• Thiazides have a paradoxical antidiuretic effect in DI but are not first-line."
+  },
+  {
+    "id": 2,
+    "question": "A patient having polyuria and polydipsia is diagnosed with central diabetes insipidus. He is started on intranasal desmopressin. Which of the following is not a reason for choosing this over intravenous vasopressin?",
+    "options": [
+      "Higher potency",
+      "Higher selectivity for V1 receptor",
+      "Has lower vasoconstrictor activity",
+      "Longer acting"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Desmopressin is preferred for central diabetes insipidus because it is a selective V2 receptor agonist.\n• It has minimal or no action on V1 receptors, resulting in lower vasoconstrictor activity compared to vasopressin.\n• Desmopressin is longer acting due to slower enzymatic degradation.\n• Terlipressin and lypressin have higher V1 activity or different selectivity profiles."
+  },
+  {
+    "id": 3,
+    "question": "A 30-year-old woman with pituitary adenoma is non-compliant with her treatment with cabergoline. She has now presented with bitemporal hemianopia and features suggestive of diabetes insipidus. Which of the following drugs cannot be used to manage her condition?",
+    "options": [
+      "Desmopressin",
+      "Furosemide",
+      "Chlorpropamide",
+      "Carbamazepine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Furosemide is a loop diuretic that causes volume depletion and will worsen diabetes insipidus, so it cannot be used.\n• Desmopressin is a synthetic V2 receptor agonist and the drug of choice for central DI.\n• Chlorpropamide and carbamazepine both enhance the action of circulating vasopressin and reduce urine formation in central DI."
+  },
+  {
+    "id": 4,
+    "question": "Tachyphylaxis is a concern with the use of desmopressin in which of the following patients?",
+    "options": [
+      "A 50-year-old man with central DI post meningitis",
+      "A 25-year-old woman on lithium therapy with nephrogenic DI",
+      "A 17-year-old girl with von willebrand's disease",
+      "A 7-year-old child with primary nocturnal enuresis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Tachyphylaxis is the rapid development of tolerance when doses are repeated in quick succession.\n• It is a specific concern when desmopressin is used for bleeding disorders like von Willebrand's disease due to the depletion of factor VIII and vWF stores with long-term use."
+  },
+  {
+    "id": 5,
+    "question": "A 50-year-old man who is on treatment for small cell carcinoma of the lung presents with acute onset confusion, nausea, and vomiting. He appears to be euvolemic. Laboratory investigations reveal serum sodium levels to be 120 mEq/l and urine osmolality is 300 mOsm/kg. Which of the following is not used as a treatment option in his condition?",
+    "options": [
+      "Demeclocycline",
+      "Desmopressin",
+      "Restriction of free water intake",
+      "3% NaCl"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario describes Syndrome of Inappropriate ADH Secretion (SIADH) associated with small cell lung cancer.\n• Since excessive vasopressin is the cause, administering a vasopressin analog like desmopressin would worsen the patient's condition.\n• Treatment includes fluid restriction, hypertonic saline with loop diuretics for severe symptoms, vaptans, and demeclocycline."
+  },
+  {
+    "id": 6,
+    "question": "The best approach in the treatment of chronic SIADH is _______",
+    "options": [
+      "Tolvaptan",
+      "Reducing fluid intake to <500 ml per day",
+      "Demeclocycline",
+      "Fludrocortisone"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The best approach for chronic SIADH is oral administration of vaptans like tolvaptan, a selective V2 receptor antagonist.\n• Tolvaptan blocks the antidiuretic effect of AVP, promoting free water clearance.\n• While fluid restriction is used, severe restriction to <500 ml/day is burdensome and difficult for long-term patient compliance."
+  },
+  {
+    "id": 7,
+    "question": "A patient with liver cirrhosis presenting with ascites and pedal edema is administered conivaptan. Which of the following statements regarding the drug is true?",
+    "options": [
+      "Vasopressin receptor antagonist",
+      "V2 selective action",
+      "Given orally",
+      "Used in hypernatremia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Conivaptan is a non-selective vasopressin receptor antagonist blocking both V1a and V2 receptors.\n• It is administered intravenously (IV) and is used in the management of euvolemic and hypervolemic hyponatremia.\n• Tolvaptan and lixivaptan are oral options, whereas conivaptan is parenteral."
+  },
+  {
+    "id": 8,
+    "question": "A 50-year-old alcoholic with deranged liver function tests is to be started on treatment for chronic SIADH. Which of the following drugs should not be used in his treatment regimen?",
+    "options": [
+      "Conivaptan",
+      "Tolvaptan",
+      "Demeclocycline",
+      "Lixivaptan"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Tolvaptan should not be used in patients with liver disease due to its association with severe liver damage and hepatotoxicity.\n• Its administration is generally limited to a maximum of 30 days to mitigate this risk."
+  },
+  {
+    "id": 9,
+    "question": "A patient who was diagnosed with ADPKD was prescribed tolvaptan. After a few weeks, he presented with dry mouth and increased thirst. Is the likely cause?",
+    "options": [
+      "Increased free water clearance",
+      "V2 receptor agonism",
+      "Increased renal cAMP levels",
+      "Increase in urine osmolality"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Tolvaptan is a V2 receptor antagonist that prevents the action of vasopressin in the kidney collecting ducts.\n• This leads to increased urinary water excretion (free water clearance) and a decrease in urine osmolality, causing dehydration symptoms like dry mouth and thirst."
+  }
+]

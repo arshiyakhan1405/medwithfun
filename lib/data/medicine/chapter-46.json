@@ -1,0 +1,138 @@
+[
+  {
+    "id": 1,
+    "question": "On performing a pulmonary function test, reduction in FEV1/FVC is characteristic of:",
+    "options": [
+      "Restrictive disease",
+      "Obstructive disease",
+      "Normal lung function",
+      "Interstitial lung disease"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A reduction in the FEV1/FVC ratio is the hallmark finding of obstructive lung disease.\n• Forced vital capacity (FVC) is the maximum volume of air exhaled forcefully after a maximal inhalation.\n• FEV1 is the volume exhaled in the first second.\n• In obstructive diseases, expiration is slowed due to airway narrowing, causing a disproportionate drop in FEV1 and a decreased FEV1/FVC ratio."
+  },
+  {
+    "id": 2,
+    "question": "A 66-year-old smoker presented with chronic productive cough and shortness of breath. Physical examination revealed a barrel chest and an expiratory wheeze on auscultation. All of the following findings would be seen in his pulmonary function tests except?",
+    "options": [
+      "Normal residual volume",
+      "Decreased FVC",
+      "Normal vital capacity",
+      "Decreased FEV1/FVC"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical scenario and exam findings (barrel chest, wheeze in a smoker) are classic for Chronic Obstructive Pulmonary Disease (COPD).\n• COPD is characterized by air trapping, hyperinflation, and significantly increased residual volume (RV).\n• FVC and FEV1/FVC ratio are typically decreased in COPD due to airflow limitation."
+  },
+  {
+    "id": 3,
+    "question": "An 8-year-old boy presents with intermittent wheeze and cough. His mother reports that these episodes are precipitated by physical exercise. There is a history of atopic dermatitis in his mother. Pulmonary function tests are performed. Which of the following findings are least likely to be seen in him?",
+    "options": [
+      "Decreased forced expiratory volume in one second",
+      "Increased residual volume",
+      "Decreased mean expiratory flow rate",
+      "Decreased diffusion capacity"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical presentation of exercise-induced wheeze with a family history of atopy strongly suggests asthma.\n• Asthma is an obstructive airway disease.\n• Diffusing capacity of the lungs for carbon monoxide (DLCO) tends to be normal or even increased in asthma patients, making a decreased DLCO the least likely finding."
+  },
+  {
+    "id": 4,
+    "question": "Decreased maximum mid-expiratory flow rate is seen in obstruction of:",
+    "options": [
+      "Medium airways",
+      "Large airways",
+      "Small airways",
+      "Trachea"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Maximum mid-expiratory flow rate (MMFR), also known as FEF25-75%, measures the average expiratory flow during the middle 50% of the FVC.\n• It is the most sensitive spirometric measurement for detecting early airflow obstruction, particularly in small airways."
+  },
+  {
+    "id": 5,
+    "question": "Patients with which of the following conditions is likely to have pulmonary function test findings as given below:",
+    "options": [
+      "Bronchiectasis",
+      "Bronchiolitis",
+      "Pleural effusion",
+      "COPD"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Low FEV1 and FVC with a high or normal FEV1/FVC ratio are classic characteristics of restrictive lung disease.\n• Among the given options, pleural effusion is a restrictive lung condition.\n• Bronchiectasis, bronchiolitis, and COPD are all obstructive lung diseases."
+  },
+  {
+    "id": 6,
+    "question": "A 76-year-old retired worker from a granite quarry presents with progressive dyspnea and a chronic cough. He has never smoked cigarettes. His chest X-ray is shown below. Which of the following patterns would you see on his pulmonary function tests?",
+    "options": [
+      "FEV1/FVC decreases, compliance decreases",
+      "FEV1/FVC increases and compliance increases",
+      "FEV1/FVC decreases and compliance increases",
+      "FEV1/FVC increases and compliance decreases"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Occupational history in a granite quarry and progressive dyspnea point towards silicosis, a form of pneumoconiosis and restrictive lung disease.\n• Restrictive lung diseases typically present with an increased FEV1/FVC ratio and decreased lung compliance.",
+    "image": "/images/medicine/ch46_fig1.png"
+  },
+  {
+    "id": 7,
+    "question": "An elderly woman presents with breathlessness on exertion. On auscultation, bilateral basal rales are heard. A chest CT is done and is shown below. Which of the following is likely to be increased in her?",
+    "options": [
+      "Total vital capacity",
+      "Forced vital capacity",
+      "Lung compliance",
+      "A-a gradient"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Bilateral basal rales and a honeycomb pattern on CT suggest interstitial lung disease (ILD), a restrictive lung pathology.\n• In ILD, damage to the alveolar-capillary membrane impairs gas exchange, leading to an increased alveolar-arterial (A-a) oxygen gradient.\n• Lung compliance and vital capacities are typically decreased in ILD.",
+    "image": "/images/medicine/ch46_fig2.png"
+  },
+  {
+    "id": 8,
+    "question": "The diffusing capacity of the lungs for carbon monoxide is decreased in patients with:",
+    "options": [
+      "Alveolar haemorrhage",
+      "Congestive heart failure",
+      "Asthma",
+      "Emphysema"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Diffusing capacity of the lungs for carbon monoxide (DLCO) measures the transfer of gas from alveolar air to pulmonary capillary red blood cells.\n• DLCO is decreased in emphysema due to the destruction of alveolar walls and loss of surface area.\n• Conversely, DLCO is increased or normal in conditions like alveolar hemorrhage, asthma, and early congestive heart failure."
+  },
+  {
+    "id": 9,
+    "question": "A 30-year-old woman presents with shortness of breath and fatigue. She has a medical history of limited cutaneous systemic sclerosis. Her pulmonary function test results are given below. What is the most probable diagnosis?",
+    "options": [
+      "Pulmonary artery hypertension",
+      "Interstitial lung disease",
+      "Congestive heart failure",
+      "Bronchiectasis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The PFT pattern of near-normal FVC, normal-to-increased FEV1%, and markedly disproportionate decrease in DLCO strongly suggests pulmonary arterial hypertension (PAH).\n• PAH is commonly associated with limited cutaneous systemic sclerosis (CREST syndrome).\n• Interstitial lung disease typically presents with a reduced FVC (<80% predicted) and restrictive pattern."
+  },
+  {
+    "id": 10,
+    "question": "A flow-volume loop of a patient is given below. What is the likely diagnosis?",
+    "options": [
+      "Pulmonary edema",
+      "Interstitial lung disease",
+      "Tracheal stenosis",
+      "Emphysema"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The provided flow-volume loop shows flattening of both the inspiratory and expiratory curves.\n• This is the classic signature of a fixed upper-airway obstruction, such as tracheal stenosis.",
+    "image": "/images/medicine/ch46_fig3.png"
+  },
+  {
+    "id": 11,
+    "question": "The flow-volume curve after spirometry in patient 1 is given below. The most probable diagnosis in this patient is:",
+    "options": [
+      "Endobronchial neoplasm",
+      "Bronchial Asthma",
+      "Myasthenia gravis",
+      "Emphysema"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The flow-volume curve demonstrates decreased lung volumes (TLC, VC, RV) with a normal shape, representing a miniature version of a normal curve (restrictive pattern).\n• Myasthenia gravis causes ventilatory restriction due to respiratory muscle weakness.\n• Asthma, emphysema, and endobronchial neoplasms present with obstructive flow patterns.",
+    "image": "/images/medicine/ch46_fig4.png"
+  }
+]

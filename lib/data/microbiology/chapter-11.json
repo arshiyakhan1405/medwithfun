@@ -1,0 +1,148 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is a pigment-producing species of mycobacteria?",
+    "options": [
+      "M. ulcerans",
+      "M. scrofulaceum",
+      "M. avium intracellulare complex",
+      "M. xenopi"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Mycobacterium scrofulaceum is a scotochromogen that produces yellow or orange colored pigments even in the dark.\n• It belongs to group II of Runyon's classification and can cause scrofula or cervical adenitis in children.\n• M. ulcerans, M. avium intracellulare complex, and M. xenopi are group III non-photochromogens that do not form pigment upon exposure to light."
+  },
+  {
+    "id": 2,
+    "question": "A microbiologist working with mycobacteria notes moist, smooth, flat, white colonies growing on Lowenstein-Jensen media. Which species of mycobacteria is she likely studying?",
+    "options": [
+      "Mycobacterium tuberculosis",
+      "Mycobacterium bovis",
+      "Mycobacterium kansasii",
+      "Mycobacterium avium-intracellulare"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Mycobacterium bovis forms moist, smooth, flat, white colonies on Lowenstein-Jensen (LJ) medium that break up easily when touched.\n• It belongs to the Mycobacterium tuberculosis complex and causes tuberculosis-like disease in humans.\n• Lowenstein-Jensen medium contains egg (fatty acids and protein), malachite green (selective inhibitor), mineral salt solution, glycerol (favors M. tuberculosis, but not M. bovis), and L-asparagine."
+  },
+  {
+    "id": 3,
+    "question": "The following findings are obtained during biochemical testing of a mycobacterial species. Identify the organism.",
+    "options": [
+      "M. bovis",
+      "M. tuberculosis",
+      "M. simiae",
+      "M. kansasii"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The provided biochemical findings are characteristic of Mycobacterium simiae.\n• While atypical mycobacteria (NTM) are usually niacin test negative, some NTM like M. simiae and M. chelonae give a positive niacin test positive reaction.\n• Biochemical reactions help distinguish between M. tb complex and atypical mycobacteria as well as between M. tb and M. bovis."
+  },
+  {
+    "id": 4,
+    "question": "A 54-year-old male presents with an ulcer on his hand. On swab culture, growth of M. ulcerans is seen. What is the diagnosis?",
+    "options": [
+      "Hunner's ulcer",
+      "Meleney's ulcer",
+      "Buruli ulcer",
+      "Marjolin's ulcer"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Mycobacterium ulcerans produces a toxin called mycolactone which leads to the formation of Buruli ulcer.\n• Buruli ulcer is a chronic, debilitating, necrotizing disease of the skin and soft tissue characterized by ulcers that progressively enlarge over time if left untreated.\n• Hunner's ulcers are seen in interstitial cystitis, Meleney's ulcer is postoperative synergistic bacterial gangrene, and Marjolin's ulcer is an aggressive squamous cell carcinoma arising from burns or scars."
+  },
+  {
+    "id": 5,
+    "question": "A 42-year-old man who works at an aquarium and handles the fish without protective equipment presents to the OPD with the following finding. Infection with which of the following bacteria led to his condition?",
+    "options": [
+      "M. kansasi",
+      "M. marinum",
+      "M. paratuberculosis",
+      "M. gordonae"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical presentation of a single small violet papule or nodule on an extremity developing 2-3 weeks after trauma from an aquarium points to a fish tank granuloma caused by M. marinum.\n• M. marinum is a natural pathogen of fish and amphibians that spreads to humans through contaminated swimming pools or fish tanks.\n• Other non-tuberculous mycobacteria include M. kansasii (resembles pulmonary TB), M. scrofulaceum (cervical lymphadenitis), and M. avium complex (pulmonary/disseminated TB in AIDS patients)."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following statements is true about the microbiological diagnosis of the disease afflicting the patient shown below?",
+    "options": [
+      "Acid fast staining is done by Ziehl-Neelsen technique, using 25% sulphuric acid",
+      "Sample should be collected from the centre of the lesion",
+      "The number of samples to be collected is 3-4",
+      "It is cultivated in nine banded armadillos and foot pads of mice"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The patient shown has leonine facies due to leprosy (Hansen's disease) caused by Mycobacterium leprae.\n• M. leprae is cultivated in nine-banded armadillos and the foot pads of mice as it cannot be grown on cell-free artificial media.\n• Acid-fast staining for M. leprae uses 5% sulfuric acid because it is only weakly acid-fast.",
+    "image": "/images/microbiology/ch11_fig1.png"
+  },
+  {
+    "id": 7,
+    "question": "What is the generation time of lepra bacilli?",
+    "options": [
+      "12-13 days",
+      "12-13 hours",
+      "15-20 hours",
+      "1 month"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The generation time (doubling time) of Mycobacterium leprae is 12-13 days on average (may vary from 8-42 days).\n• Tubercle bacilli have a generation time of 15-20 hours.\n• Coliform bacilli have a generation time of approximately 20 minutes."
+  },
+  {
+    "id": 8,
+    "question": "What are the bacteria present in Virchow's cells?",
+    "options": [
+      "M. avium intercellulare",
+      "M. tuberculosis",
+      "M. bovis",
+      "M. leprae"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Virchow's cells (also known as lepra cells) are lipid-laden macrophages found in lepromatous leprosy lesions.\n• These cells are frequently filled with large aggregates of acid-fast bacilli called globi.\n• The causative organism inside these cells is Mycobacterium leprae."
+  },
+  {
+    "id": 9,
+    "question": "You counsel a patient with leprosy about lepra reactions before starting her on multidrug therapy. Which among these is correct regarding these reactions?",
+    "options": [
+      "1, 2 and 4",
+      "3 and 5 only",
+      "2, 4 and 5",
+      "1 and 2 only"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Type 2 lepra reactions are unrelated to drug therapy, whereas type 1 reactions may occur within a year of starting treatment.\n• New lesions typically appear in type 2 lepra reactions as tender and erythematous subcutaneous and dermal nodules.\n• Existing lesions show no changes during these acute immune-mediated episodes."
+  },
+  {
+    "id": 10,
+    "question": "A patient diagnosed with leprosy was undergoing further evaluation for classification of type and immune response. Which of the following statements is false regarding the intradermal test used in such evaluation?",
+    "options": [
+      "Negative in children <6 month age",
+      "It has no value in prognostication of leprosy",
+      "Used to classify leprosy",
+      "BCG vaccine may convert a negative test to positive"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The lepromin test (Mitsuda test) has significant value as a prognostic test for leprosy and helps classify the disease.\n• It is negative in children under 6 months of age and in lepromatous/borderline leprosy.\n• BCG vaccination is capable of converting a negative lepromin test to positive."
+  },
+  {
+    "id": 11,
+    "question": "You are performing the test shown in the image on a patient. How many days later do you ask the patient to return so that you get an accurate read on the Mitsuda reaction?",
+    "options": [
+      "3 days",
+      "10 days",
+      "20 days",
+      "30 days"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Mitsuda's reaction is read in the 3rd week, i.e., on the 21st day (20 days after the day of injection).\n• The lepromin test evaluates delayed hypersensitivity to lepra antigens using a bacillary suspension of inactivated M. leprae.\n• The early Fernandez reaction occurs in 24-48 hours, while the late meaningful Mitsuda reaction starts at 1-2 weeks and peaks in 3-4 weeks.",
+    "image": "/images/microbiology/ch11_fig2.png"
+  },
+  {
+    "id": 12,
+    "question": "A leprosy vaccine is being introduced on a pilot basis in India. Which of the following mycobacterial species is the basis for its development?",
+    "options": [
+      "M. vaccae",
+      "M. bovis Danish 1331 strain",
+      "M.leprae murium",
+      "M. indicus pranii"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Mycobacterium indicus pranii (MIP) is the basis for the development of the Indian leprosy vaccine.\n• MIP was originally called Mycobacterium W (M.w) and is administered via the intradermal route in a dose of 0.1 ml divided into two equal doses on both arms.\n• Booster doses are given to maintain immunity levels."
+  }
+]

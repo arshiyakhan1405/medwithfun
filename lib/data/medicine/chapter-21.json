@@ -1,0 +1,314 @@
+[
+  {
+    "id": 1,
+    "question": "Which among the following hepatitis viruses is a DNA virus?",
+    "options": [
+      "Hepatitis A",
+      "Hepatitis B",
+      "Hepatitis C",
+      "Hepatitis D"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Hepatitis B is a DNA virus belonging to the Hepadnaviridae family.\n• Hepatitis A, C, and D are RNA viruses."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following is the most common route of spread of hepatitis E virus?",
+    "options": [
+      "Sexual transmission",
+      "Blood transfusion",
+      "Feco-oral",
+      "IV drug use"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Hepatitis E virus is primarily transmitted via the feco-oral route, often through contaminated water supplies in endemic areas."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following statements is true regarding hepatitis E?",
+    "options": [
+      "Can be fatal in pregnant women",
+      "Can cause chronic hepatitis in immunocompetent",
+      "Most common route of spread is vertical transmission",
+      "Has a carrier state"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Hepatitis E infection can be particularly severe and fatal in pregnant women, where mortality can reach up to 20%.\n• HEV does not have a carrier state."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following is associated with the highest risk of developing fulminant hepatitis?",
+    "options": [
+      "Hepatitis A",
+      "Hepatitis B",
+      "Hepatitis E",
+      "Hepatitis D"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Hepatitis D virus infection, particularly as a superinfection, carries the highest risk of fulminant hepatitis.\n• However, fulminant hepatitis is most commonly caused by Hepatitis E due to its higher overall prevalence in endemic regions."
+  },
+  {
+    "id": 5,
+    "question": "A pregnant woman comes to your clinic for her first antenatal checkup in her 3rd trimester. Laboratory workup reveals that she is HBsAg positive and HBeAg positive. What is the chance of vertical transmission of hepatitis B to the child?",
+    "options": [
+      "25-30%",
+      "50%",
+      "10-15%",
+      ">90 %"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A pregnant woman who is both HBsAg positive and HBeAg positive has a high viral load and a >90% risk of vertical transmission of Hepatitis B to her child.\n• Prophylaxis with tenofovir and HBIG is indicated in such cases."
+  },
+  {
+    "id": 6,
+    "question": "What is the first marker to rise in a patient with acute hepatitis B?",
+    "options": [
+      "Anti-HBs",
+      "HBsAg",
+      "HBeAg",
+      "Anti-HBc"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• HBsAg (Hepatitis B surface antigen) is the first virologic marker to appear in acute hepatitis B, typically detectable within 1 to 12 weeks of infection."
+  },
+  {
+    "id": 7,
+    "question": "Which serological marker can be used to diagnose acute hepatitis B in the window period?",
+    "options": [
+      "Anti HBs",
+      "HBsAg",
+      "HBeAg",
+      "Anti HBc"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• During the window period of Hepatitis B infection, HBsAg has disappeared and Anti-HBs has not yet appeared.\n• Anti-HBc (specifically IgM anti-HBc) is the only detectable antibody during this period."
+  },
+  {
+    "id": 8,
+    "question": "A 35-year-old male patient presented with right upper quadrant abdominal pain and jaundice. His lab reports are given below. What is the likely causative organism for his condition?",
+    "options": [
+      "HBV surface mutant",
+      "HBV precore mutant",
+      "HBV escape mutatnt",
+      "Vaccine-derived HBV"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Increased viral load combined with negative HBeAg typically points toward a precore mutant variety of Hepatitis B virus, which prevents HBeAg synthesis due to a mutation in the pre-core region."
+  },
+  {
+    "id": 9,
+    "question": "The lab report of a 40-year-old man is shown below. What is the most likely cause for this serological picture?",
+    "options": [
+      "Recovering from hepatitis B",
+      "Hepatitis B in the remote past",
+      "Immunization with hepatitis B vaccine",
+      "Window period of HBV infection"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A patient with past hepatitis B infection typically presents with positive IgG anti-HBc and negative HBsAg, indicating late convalescence or remote infection."
+  },
+  {
+    "id": 10,
+    "question": "A patient with acute hepatitis B has recovered from the infection. Identify the serological marker marked in the image:",
+    "options": [
+      "Anti-HBc Ab",
+      "Anti-HBs Ab",
+      "Anti-HBe Ab",
+      "HBsAg"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Anti-HBc antibody appears early in infection and remains elevated, distinguishing recent from remote infection depending on whether it is IgM or IgG."
+  },
+  {
+    "id": 11,
+    "question": "An intern sustained a needle-prick injury while establishing an IV line on a patient in the casualty. The patient was subsequently found to be HBsAg positive. The presence of which of the following markers in the intern would reliably indicate an early infection?",
+    "options": [
+      "IgM anti HBsAg",
+      "IgM anti HBc",
+      "HBsAg",
+      "HBeAg"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• IgM anti-HBc is the most reliable early indicator of recent or acute hepatitis B infection following exposure."
+  },
+  {
+    "id": 12,
+    "question": "During your casualty rotation, you accidentally injure yourself while suturing a patient. You had taken the full schedule of hepatitis B vaccination during your first year of medical school. Which of the following markers will you get measured to determine the need for HBIG administration?",
+    "options": [
+      "Anti HBeAg",
+      "IgM Anti HBc",
+      "IgG Anti HBc",
+      "Anti HBsAg"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Anti-HBs levels are measured in previously vaccinated individuals to determine immunity status and the need for HBIG after exposure."
+  },
+  {
+    "id": 13,
+    "question": "Which of the following markers can be used to differentiate between hepatitis D superinfection and coinfection?",
+    "options": [
+      "IgM anti-HDV",
+      "IgM anti-Hbc",
+      "HBV DNA",
+      "HBsAg"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• IgM anti-HBc is present in coinfection (since both HBV and HDV are acute) but absent in HDV superinfection of a chronically infected HBV patient."
+  },
+  {
+    "id": 14,
+    "question": "A male patient presents with complaints of jaundice, loss of appetite, and weight loss for the past several months. After a full laboratory workup, a liver biopsy was performed which appeared as shown in the given image. What is the most likely diagnosis?",
+    "options": [
+      "Acute hepatitis A",
+      "Chronic hepatitis B",
+      "Chronic hepatitis C",
+      "Chronic hepatitis A"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Ground-glass hepatocytes seen on liver biopsy are a classic histologic hallmark of chronic hepatitis B infection, caused by the accumulation of HBsAg in the endoplasmic reticulum."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following pairs of viral hepatitis and its management is incorrectly matched?",
+    "options": [
+      "Acute viral hepatitis E - Supportive care",
+      "Acute viral hepatitis B - Antiviral therapy",
+      "Acute viral hepatitis A - Supportive care",
+      "Acute viral hepatitis C - Antiviral therapy"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Acute viral hepatitis B is self-limiting in the vast majority of cases and is managed with supportive care, not antiviral therapy."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following is an indication for antiviral therapy in chronic hepatitis B infection?",
+    "options": [
+      "IgG anti-HBc positive",
+      "HBeAg negative with HBV DNA <2000 IU/L",
+      "ALT > 2 times upper limit of normal",
+      "Normal Fibroscan report with ALT < 2 ULN"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• An ALT level greater than 2 times the upper limit of normal, combined with elevated HBV DNA, is a key indication for initiating antiviral therapy in chronic hepatitis B."
+  },
+  {
+    "id": 17,
+    "question": "A 32-year-old man presented with complaints of fatigue for the past 1 month. His lab reports are given below. What is the most appropriate next step in the management of this patient?",
+    "options": [
+      "Tenofovir",
+      "Lamivudine and IFN",
+      "Entecavir",
+      "Serial monitoring"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• HBeAg-negative patients with low viral load (HBV DNA <2000 IU/L) typically indicate an inactive carrier state, which requires serial monitoring rather than immediate antiviral therapy."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following is recommended as first-line therapy in a patient with chronic hepatitis B?",
+    "options": [
+      "Pegylated interferon",
+      "Telbivudine",
+      "Lamivudine",
+      "Entecavir"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• First-line oral antiviral agents recommended for the treatment of chronic hepatitis B include entecavir and tenofovir."
+  },
+  {
+    "id": 19,
+    "question": "In which of the following populations should surveillance for hepatocellular carcinoma be done?",
+    "options": [
+      "1, 3, 4, 5",
+      "2, 3, 4",
+      "1, 2, 4, 5",
+      "1, 2, 3"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Surveillance for hepatocellular carcinoma is recommended for Asian male HBV carriers over the age of 40 years.\n• The most common etiological factor for hepatocellular carcinoma in the world is the hepatitis B virus infection.\n• High-risk groups include HBV carriers with cirrhosis, patients with high serum levels of HBV DNA and ongoing liver injury, HBV carriers born in Africa and over the age of 20, Asian male HBV carriers over age 40, Asian female HBV carriers over age 50, and HBV carriers with a family history of HCC."
+  },
+  {
+    "id": 20,
+    "question": "A 35-year-old male comes to the OPD with intermittent jaundice for the past 2 months. You suspect acute viral hepatitis. Which of the following will you not evaluate in this patient?",
+    "options": [
+      "HBsAg",
+      "IgM anti HBc",
+      "Anti HCV",
+      "IgM anti HBe"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• IgM anti-HBe is not one of the markers that are evaluated in a suspected case of acute viral hepatitis.\n• Investigations done in suspected acute viral hepatitis include IgM anti-HAV to detect acute hepatitis A, HBsAg and IgM anti-HBc for hepatitis B, and Anti HCV to evaluate for acute hepatitis C."
+  },
+  {
+    "id": 21,
+    "question": "A 40-year-old male chronic smoker presents to the AIIMS OPD with fever, fatigue, yellow-colored urine, and clay-colored stools. For the past few days, he has developed an aversion to cigarette smoking. On examination icterus was present. What investigations would you advise to rule out acute viral hepatitis? Liver function test results are given below:",
+    "options": [
+      "HBsAg, IgM antiHBc, AntiHCV, AntiHEV",
+      "AntiHAV, HBsAg, IgM antiHBc, AntiHCV",
+      "HBsAg, IgM antiHBc, AntiHDV, AntiHCV, Anti HEV",
+      "AntiHAV, IgM antiHBc, AntiHCV, AntiHEV"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The given clinical scenario is suggestive of jaundice and acute viral hepatitis.\n• The tests that should be done in this patient to rule out acute viral hepatitis include Anti-HAV, HBsAg, IgM anti-Hbc, and Anti-HCV.\n• Tests for hepatitis D and E are not used routinely unless specific high-risk exposure or endemic pregnancy factors are present."
+  },
+  {
+    "id": 22,
+    "question": "Which of the following groups of individuals need not be screened for Hepatitis C infection?",
+    "options": [
+      "Patients with HIV infection",
+      "Patients with unexplained elevation of aminotransferase levels",
+      "Patients who have undergone long-term haemodialysis",
+      "Household contacts of patients with hepatitis C"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• HCV screening is not indicated for household contacts of persons with hepatitis C.\n• However, hepatitis B virus screening is recommended in household contacts of HBV-infected persons.\n• High-risk groups requiring HCV screening include persons with a history of injection drug use, HIV infection, long-term hemodialysis, unexplained elevation of aminotransferases, and children born to HCV-positive mothers."
+  },
+  {
+    "id": 23,
+    "question": "Which of the following is unlikely to be seen as an extrahepatic manifestation in patients with hepatitis C infection?",
+    "options": [
+      "Mixed cryoglobulinemia",
+      "Lichen planus",
+      "Porphyria cutanea tarda",
+      "Polyarteritis nodosa"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Polyarteritis nodosa is not characteristically associated with hepatitis C infection.\n• However, it is a common extrahepatic manifestation of hepatitis B viral infection.\n• Mixed cryoglobulinemia, lichen planus, and porphyria cutanea tarda are well-known extrahepatic manifestations of chronic hepatitis C."
+  },
+  {
+    "id": 24,
+    "question": "A 35-year-old man who presented with weight loss and abdominal discomfort is diagnosed with chronic hepatitis C . All the following factors can determine the progression of liver disease in this patient except:",
+    "options": [
+      "Age",
+      "Duration of infection",
+      "HCV RNA level",
+      "Body mass index"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• While HCV RNA is considered the gold standard for establishing a diagnosis of hepatitis C, it has no role in determining the progression of liver disease in patients with chronic hepatitis C.\n• Factors that increase the likelihood of liver disease progression include longer duration of infection, older age, obesity, diabetes mellitus, and concomitant liver disorders."
+  },
+  {
+    "id": 25,
+    "question": "A 47-year-old man presented with generalized weakness, fatigue, and fever. His lab investigations are given below. What is the preferred treatment regimen for this patient?",
+    "options": [
+      "Velpatasvir and sofosbuvir",
+      "Ribavirin and lamivudine",
+      "Telaprevir and simeprevir",
+      "α-interferon and dasabuvir"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The given clinical scenario is suggestive of hepatitis C for which the preferred treatment regimen is velpatasvir 100 mg and sofosbuvir 400 mg.\n• The goal of treatment is a sustained virologic response (SVR), defined as the absence of a virus in the blood 12 weeks after treatment completion.\n• Treatment is achieved using pan-genotypic directly acting antiviral drugs, irrespective of the disease stage."
+  },
+  {
+    "id": 26,
+    "question": "Which of the following is not a non-structural protein 5A inhibitor used in the treatment of hepatitis C infection?",
+    "options": [
+      "Sofosbuvir",
+      "Daclatasvir",
+      "Ledipasvir",
+      "Velpatasvir"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Sofosbuvir is not an NS5A inhibitor but is an NS5B nucleoside/nucleotide polymerase inhibitor.\n• Daclatasvir, ledipasvir, and velpatasvir are all non-structural protein 5A (NS5A) inhibitors used in hepatitis C treatment."
+  }
+]

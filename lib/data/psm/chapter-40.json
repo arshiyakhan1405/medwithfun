@@ -1,0 +1,230 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is incorrect about the requirements of good lighting?",
+    "options": [
+      "Colour of light should approximate daylight",
+      "Sharp shadows should be absent",
+      "Ceilings and roofs must have a 50% reflection factor",
+      "Glare should be absent"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• For good lighting in a room, ceilings and roofs must have an 80% reflection factor, not 50%.\n• Requirements of good lighting include sufficient light to prevent eye strain, uniform distribution of light, absence of glare, and absence of sharp shadows."
+  },
+  {
+    "id": 2,
+    "question": "What is the SI unit for luminous intensity?",
+    "options": [
+      "Candela",
+      "Lumen",
+      "Lux",
+      "Lambert"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The SI unit for luminous intensity is Candela.\n• Luminous flux is measured in Lumens, illumination in Lux, and luminance in Lambert."
+  },
+  {
+    "id": 3,
+    "question": "Correctly match the following variables with their SI unit.",
+    "options": [
+      "1-A, 2-B, 3-C, 4-D",
+      "1-B, 2-A, 3-D, 4-C",
+      "1-D, 2-C, 3-A, 4-B",
+      "1-B, 2-C, 3-D, 4-A"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Luminous intensity is measured in Candela (1-B).\n• Luminous flux is measured in Lumens (2-A).\n• Illumination is measured in Lux (3-D).\n• Luminance is measured in Lambert (4-C)."
+  },
+  {
+    "id": 4,
+    "question": "What is the basic minimum illumination for satisfactory vision?",
+    "options": [
+      "10 – 12 foot candles",
+      "15 – 20 foot candles",
+      "20 – 30 foot candles",
+      "30 – 40 foot candles"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The basic minimum illumination for satisfactory vision is accepted to be 15-20 foot candles.\n• Illumination requirements vary from 5 foot candles in stairways to 100 foot candles in certain industries."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following is correct about daylight factor?",
+    "options": [
+      "D.F. = Instantaneous illumination outdoors x 100/ Simultaneously occurring illumination indoors",
+      "D.F. = Instantaneous illumination indoors x 100/ Simultaneously occurring illumination outdoors",
+      "D.F. = Delayed illumination indoors x 100/ Simultaneously occurring illumination outdoors",
+      "D.F. = Delayed illumination outdoors x 100/ Simultaneously occurring illumination indoors"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Daylight factor (D.F.) is the ratio of illumination at an indoor point to illumination at a point exposed simultaneously to the whole hemisphere of the sky, expressed as a percentage."
+  },
+  {
+    "id": 6,
+    "question": "You have been requested to inspect the working conditions of an office for clerks. What is the standard illumination recommended for such a space?",
+    "options": [
+      "100 lux",
+      "1100 lux",
+      "900 lux",
+      "400 lux"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The standard illumination recommended for general office work is 400 lux according to the Illuminating Engineer Society."
+  },
+  {
+    "id": 7,
+    "question": "A watchmaker presents with symptoms of eye strain. What is the optimum illumination recommended at his workplace?",
+    "options": [
+      "2000 – 3000 lux",
+      "1300 – 2000 lux",
+      "1000 – 1200 lux",
+      "3000 – 3800 lux"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The optimum illumination recommended for watchmaking and very fine visual tasks is 2000 - 3000 lux."
+  },
+  {
+    "id": 8,
+    "question": "What is the intensity of sound produced during whispering?",
+    "options": [
+      "10 - 20 dB",
+      "30 - 40 dB",
+      "20 - 30 dB",
+      "0 - 10 dB"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Whispering produces a sound intensity of 20 - 30 dB."
+  },
+  {
+    "id": 9,
+    "question": "What is the upper limit of daily exposure to noise which people can tolerate without hearing damage?",
+    "options": [
+      "95 dB",
+      "65 dB",
+      "75 dB",
+      "85 dB"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The upper limit of daily exposure to noise without hearing damage is 85 dB, which is the maximum acceptable noise level."
+  },
+  {
+    "id": 10,
+    "question": "What is the acceptable noise level in a hospital ward?",
+    "options": [
+      "40 – 50 dBA",
+      "35 – 40 dBA",
+      "50 – 60 dBA",
+      "20 – 35 dBA"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The acceptable noise level in a hospital ward is 20 - 35 dBA."
+  },
+  {
+    "id": 11,
+    "question": "A steel plant worker presented with sudden onset of bilateral hearing loss after hearing a blast in the plant. On examination, both his tympanic membranes were ruptured. What would have been the minimum intensity of the blast to cause this injury?",
+    "options": [
+      "90 dB",
+      "110 dB",
+      "130 dB",
+      "160 dB"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A minimum intensity of 160 dB can lead to the rupture of the tympanic membrane, resulting in hearing loss."
+  },
+  {
+    "id": 12,
+    "question": "A 32-year-old patient presents with complaints of whistling and buzzing in both his ears since yesterday. He gives a history of being exposed to continuous noise due to construction near his house. At what intensity of noise do such conditions begin to occur?",
+    "options": [
+      "75 dB",
+      "80 dB",
+      "90 dB",
+      "100 dB"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Auditory fatigue and symptoms like whistling or buzzing begin to appear with exposure to noise at 90 dB."
+  },
+  {
+    "id": 13,
+    "question": "An airline ground staff officer with difficulty hearing is found to have permanent hearing loss on follow up. Continuous exposure to sound above what intensity can cause this condition?",
+    "options": [
+      "160 dB",
+      "120 dB",
+      "110 dB",
+      "100 dB"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Continuous exposure to sound above 100 dB can cause permanent hearing loss."
+  },
+  {
+    "id": 14,
+    "question": "The WHO defines disabling hearing loss in adults as a hearing loss of more than:",
+    "options": [
+      "60 dB",
+      "45 dB",
+      "35 dB",
+      "25 dB"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• According to the WHO, disabling hearing loss refers to hearing loss greater than 35 dB in the better hearing ear in adults."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following is a unit of absorbed dose of radiation?",
+    "options": [
+      "Roentgen",
+      "Rad",
+      "Rem",
+      "Sievert"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Rad is a unit of absorbed dose of radiation by tissue or material, which has been replaced by the SI unit Gray (Gy)."
+  },
+  {
+    "id": 16,
+    "question": "What is the SI unit of radiation dose equivalent?",
+    "options": [
+      "Rad",
+      "Gray",
+      "Sievert",
+      "Roentgen"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The SI unit of radiation dose equivalent is Sievert (Sv)."
+  },
+  {
+    "id": 17,
+    "question": "What is the permissible dose of manmade radiation per year?",
+    "options": [
+      "3 rads",
+      "5 rads",
+      "7 rads",
+      "4 rads"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The permissible dose of manmade radiation is 5 rads per year."
+  },
+  {
+    "id": 18,
+    "question": "A young girl who is 1 month pregnant is concerned about a chest X-ray that she had taken 3 weeks back. What is the dose of radiation below which deterministic effects on the fetus are not seen?",
+    "options": [
+      "0.5 mSv",
+      "2 mSv",
+      "3 RAD",
+      "5 RAD"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Deterministic effects on the fetus are not seen below 5 rads (50 mSv) of radiation."
+  },
+  {
+    "id": 19,
+    "question": "What was the 10 days rule in radiation related to?",
+    "options": [
+      "Occupational health",
+      "Pregnancy",
+      "Industrial radiation",
+      "Radiotherapy"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The 10-day rule in radiation was related to pregnancy to prevent unintended exposure of the embryo or fetus.\n• It stated that abdominal or pelvic radiographs in women of childbearing age should be done during the 10 days following the onset of menstruation.\n• Modern guidelines often replace this strict 10-day rule due to concerns about unnecessary restrictions, favoring clinical justification if justified throughout the cycle until a period is missed."
+  }
+]

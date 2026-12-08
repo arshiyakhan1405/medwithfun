@@ -1,0 +1,259 @@
+[
+  {
+    "id": 1,
+    "question": "The milk ring test is found to be positive for a sample of milk. Which organism has it most likely been contaminated with?",
+    "options": [
+      "Brucella",
+      "Bordetella",
+      "Bacillus",
+      "Burkholderia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Milk ring test (MRT) detects Brucella-infected animals in dairy farms.\n• Whole milk is mixed with Brucella antigen and incubated at 70 degrees Celsius.\n• Agglutinated bacilli rise with the cream to form a blue ring at the top, leaving unstained milk below if antibodies are present."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following is an intracellular pathogen?",
+    "options": [
+      "Brucella suis",
+      "Haemophilus influenzae",
+      "Pseudomonas aeruginosa",
+      "Staphylococcus aureus"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Brucella suis is primarily an intracellular pathogen affecting the reticuloendothelial system.\n• This intracellular localization accounts for its refractoriness to many standard chemotherapy regimens."
+  },
+  {
+    "id": 3,
+    "question": "A farmer was diagnosed with brucellosis. Which of the following patterns of fever will be seen in this disease?",
+    "options": [
+      "Pel-Ebstein fever",
+      "Undulant fever",
+      "Relapsing fever",
+      "Saddleback fever"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Brucellosis is a bacterial zoonosis caused by Brucella species presenting with undulant fever, characterized by a wave-like rise and fall of temperature.\n• Associated symptoms include arthralgia, myalgia, sweating, and weight loss.\n• Pel-Ebstein fever is seen in Hodgkin's lymphoma; relapsing fever in Borrelia recurrentis; saddleback fever in dengue."
+  },
+  {
+    "id": 4,
+    "question": "A 56-year-old dairy farmer presented with remittent fever and night sweats for 1 month. On examination, he was hypotensive and pallor was present. Rose Bengal card tests done on milk samples from his farm were found to be positive. Which blood culture method with a biphasic medium will be used to isolate the organism?",
+    "options": [
+      "BACTEC method",
+      "Castaneda method",
+      "Septi-check method",
+      "Oxid signal method"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical presentation and positive Rose Bengal card test suggest brucellosis.\n• Castaneda's method is a biphasic blood culture system containing both liquid and solid media in a single bottle to isolate Brucella species.\n• This method minimizes contamination risks and manual handling for laboratory workers."
+  },
+  {
+    "id": 5,
+    "question": "A 50-year-old farmer presents with fever, weight loss, and lower backache for three weeks. Blood reports show predominant lymphocytosis. What are the drugs of choice for treating this condition?",
+    "options": [
+      "Cotrimoxazole and rifampicin",
+      "Doxycycline and cotrimoxazole",
+      "Doxycycline and streptomycin",
+      "Streptomycin and rifampicin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical presentation of fever, weight loss, and back pain with lymphocytosis in a farmer points to acute brucellosis.\n• The drug of choice for adults is intramuscular streptomycin combined with oral doxycycline.\n• Rifampicin plus doxycycline is an alternative WHO regimen but carries a higher relapse rate."
+  },
+  {
+    "id": 6,
+    "question": "A 34-year-old man presents to the hospital with fever, joint pain and a rash on his hands. He gives a history of a rat bite 1 week back. Which of the following can cause this disease?",
+    "options": [
+      "1 and 3.",
+      "2 and 4.",
+      "3 and 5.",
+      "2 and 5."
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical history of a rat bite followed by fever, rash, and arthralgia points to rat-bite fever (RBF).\n• Rat-bite fever can be caused by Streptobacillus moniliformis (streptobacillary RBF) or Spirillum minus (spirillary RBF).\n• Streptobacillus moniliformis causes Haverhill fever, while Spirillum minus causes Sodoku."
+  },
+  {
+    "id": 7,
+    "question": "While evaluating the Pap smear of a patient, you come across the following finding. What is the diagnosis?",
+    "options": [
+      "Lymphogranuloma venereum",
+      "Bacterial vaginosis",
+      "Trichomoniasis",
+      "Gonorrhea"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The finding corresponds to clue cells, which are epithelial cells covered with adherent bacilli seen in bacterial vaginosis.\n• Bacterial vaginosis is diagnosed using Amsel's criteria or Nugent's score.\n• Treatment involves oral metronidazole 500 mg twice daily for 7 days.",
+    "image": "/images/microbiology/ch17_fig1.png"
+  },
+  {
+    "id": 8,
+    "question": "A patient from Kolar, Karnataka presented with fever and hemoptysis. The findings of his peripheral smear examination are given below. Which of the following is the causative organism?",
+    "options": [
+      "Yersinia pestis",
+      "Bacillus anthracis",
+      "Bordetella pertussis",
+      "Klebsiella pneumonia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical presentation and bipolar staining characteristic of safety-pin appearance on peripheral smear suggest Yersinia pestis infection.\n• Bipolar staining is also seen in Haemophilus ducreyi, Vibrio parahemolyticus, Calymmatobacterium granulomatis, Burkholderia mallei, and Burkholderia pseudomallei.",
+    "image": "/images/microbiology/ch17_fig2.png"
+  },
+  {
+    "id": 9,
+    "question": "A child from Uttarakhand suddenly developed fever with chills and malaise. He also developed a tender swelling which is shown in the image. There's a history of similar complaints in the community. What is false about the disease he's likely suffering from?",
+    "options": [
+      "Wild rodents and their infected fleas are the primary reservoir.",
+      "The septicemic form cannot be acquired directly.",
+      "The pneumonic form is far more contagious than the bubonic form.",
+      "The bubonic form may progress to the pneumonic form."
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The case suggests plague caused by Yersinia pestis, where wild rodents and infected fleas act as the primary reservoir.\n• The septicemic form can be acquired directly via infected blood transfusions.\n• Clinical forms include bubonic, pneumonic, and septicemic plague, with pneumonic being highly contagious via respiratory droplets.",
+    "image": "/images/microbiology/ch17_fig3.png"
+  },
+  {
+    "id": 10,
+    "question": "A sudden epidemic of pneumonic plague has occurred in the Beed-Latur belt of Maharashtra. The primary contact of a suspected case came to you for preventive treatment. What will you prescribe for chemoprophylaxis in this patient?",
+    "options": [
+      "Penicillin",
+      "Rifampicin",
+      "Erythromycin",
+      "Doxycycline"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Doxycycline is the drug of choice for chemoprophylaxis of plague.\n• It is prescribed for 7 days to all close contacts of a patient with pneumonic plague.\n• Ciprofloxacin, levofloxacin, and moxifloxacin are alternative first-line prophylactic drugs."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following organisms do not cause yersiniosis?",
+    "options": [
+      "Yersinia enterocolitica",
+      "Yersinia pestis",
+      "Yersinia enterocolitica and Yersinia pseudotuberculosis",
+      "Yersinia pestis and Yersinia pseudotuberculosis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Yersiniosis specifically refers to infections caused by yersiniae other than Yersinia pestis.\n• Yersiniosis includes zoonotic infections caused by Yersinia enterocolitica and Yersinia pseudotuberculosis."
+  },
+  {
+    "id": 12,
+    "question": "A 65-year-old patient presents to the OPD with high fever, chest pain, dyspnoea, and hemoptysis. The patient also complains of watery diarrhea. The direct fluorescent antibody stained film of his pleural fluid is given below. Identify the most likely etiologic agent.",
+    "options": [
+      "Chlamydia pneumoniae",
+      "Legionella pneumophila",
+      "Hemophilus influenzae",
+      "Klebsiella pneumoniae"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The presentation of high fever, atypical pneumonia, watery diarrhea, and fluorescent organisms on direct fluorescent antibody (DFA) staining points to Legionella pneumophila.\n• Legionnaires' disease presents with fever, non-productive cough, dyspnea, hyponatremia, and encephalopathy.\n• Pontiac fever is a milder, non-fatal influenza-like illness caused by the same organism.",
+    "image": "/images/microbiology/ch17_fig4.png"
+  },
+  {
+    "id": 13,
+    "question": "BCYE medium is used to culture:",
+    "options": [
+      "Leptospira",
+      "Bacillus cereus",
+      "Campylobacter",
+      "Legionella"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• BCYE (Buffered Charcoal Yeast Extract) agar is specifically used for culturing Legionella pneumophila.\n• Legionella has fastidious growth requirements and needs L-cysteine and iron supplements.\n• Charcoal acts as a detoxifying agent in the medium."
+  },
+  {
+    "id": 14,
+    "question": "A 60-year-old man is diagnosed with Legionnaires' disease. He had recently attended a conference. What is the most likely way he acquired the infection?",
+    "options": [
+      "From the air-conditioned rooms at the conference",
+      "From a chronic carrier of the disease",
+      "From sharing a towel with a fellow colleague in the conference",
+      "From drinking the water provided at the conference"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Legionnaires' disease is typically acquired through the inhalation of aerosols produced by contaminated air-conditioning cooling towers, air conditioners, or showerheads.\n• No animal reservoirs exist and human-to-human transmission does not occur."
+  },
+  {
+    "id": 15,
+    "question": "A patient presented with fever and regional lymphadenopathy, following a scratch from his pet kitten. His lymph node biopsy specimen was examined with Warthin-Starry staining; the findings are shown in the given image. What is the causative organism of this condition?",
+    "options": [
+      "Bartonella henselae",
+      "Bartonella bacilliformis",
+      "Bartonella quintana",
+      "Borrelia burgdorferi"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The history of a cat scratch followed by fever and regional lymphadenopathy, with Warthin-Starry silver staining showing black short bacilli, indicates cat scratch disease.\n• The condition is caused by Bartonella henselae.\n• The infection is generally self-limiting in immunocompetent individuals.",
+    "image": "/images/microbiology/ch17_fig5.png"
+  },
+  {
+    "id": 16,
+    "question": "Choose the correct statement regarding 5-day fever.",
+    "options": [
+      "Transmitted by Phlebotomus sandflies.",
+      "Incubation period is 5 days",
+      "No animal reservoir is known",
+      "Treatment is necessary only in the severe cases"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• 5-day fever (also known as trench fever or quintan fever) is caused by Bartonella quintana and is an exclusively human disease with no known animal reservoir.\n• It is transmitted by body lice and has an incubation period of 14-30 days, with symptoms recurring every 3-5 days."
+  },
+  {
+    "id": 17,
+    "question": "A young man presented to the ER with fever and suppurative lymphadenopathy of his left axilla a few days after he sustained a scratch from his pet cat. Which of the following will most likely be seen on biopsy of the lymph node?",
+    "options": [
+      "Foreign body granuloma",
+      "Naked granuloma",
+      "Durck granuloma",
+      "Stellate granuloma"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Cat-scratch disease caused by Bartonella henselae characteristically exhibits stellate granulomas on lymph node biopsy.\n• Stellate granulomas contain central granular debris and neutrophils, while giant cells are uncommon.\n• Foreign body granulomas contain inert materials, naked granulomas are seen in sarcoidosis, and Durck granulomas are seen in cerebral malaria."
+  },
+  {
+    "id": 18,
+    "question": "A patient who is a known case of AIDS presents to the OPD with fever, chills, weight loss and the cutaneous lesions shown below. The microscopic examination of the lesions revealed predominant neutrophilic infiltration. What is the most likely diagnosis?",
+    "options": [
+      "Kaposi sarcoma",
+      "Verruga peruana",
+      "Bacillary angiomatosis",
+      "Eczema herpeticum"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical vignette of violaceous cutaneous lesions with neutrophilic infiltration in an HIV patient indicates bacillary angiomatosis.\n• Bacillary angiomatosis is caused by Bartonella henselae or Bartonella quintana in severely immunocompromised patients.\n• It is characterized by vascular proliferative lesions containing mixed neutrophilic infiltrates and clumps of bacilli."
+  },
+  {
+    "id": 19,
+    "question": "A patient has presented with lesions on the dorsum of the hand followed by axillary lymphadenopathy. What significant history will you ask for in this case?",
+    "options": [
+      "History of exposure to rats",
+      "History of exposure to cats",
+      "History of similar complaint in family members",
+      "History of tick bite"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical presentation of lesions on the hand following a scratch, coupled with axillary lymphadenopathy, is classic for cat-scratch disease.\n• Cat-scratch disease is caused by Bartonella henselae.\n• Taking a detailed history regarding exposure or scratches from cats or kittens is crucial for diagnosis."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following is incorrectly matched?",
+    "options": [
+      "Bartonella henselae - Bacillary angiomatosis",
+      "Ehrlichia chaffeensis - Human monocytic ehrlichiosis",
+      "Ehrlichia phagocytophila - Human granulocytic ehrlichiosis",
+      "Bartonella bacilliformis - Parinaud's oculoglandular syndrome"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Parinaud's oculoglandular syndrome is an atypical manifestation of cat-scratch disease caused by Bartonella henselae, not Bartonella bacilliformis.\n• Bartonella bacilliformis causes Oroya fever or Carrion's disease.\n• Bartonella henselae causes cat-scratch disease, bacillary angiomatosis, and bacillary peliosis in immunocompromised patients.\n• Ehrlichia phagocytophila has been renamed as Anaplasma phagocytophilum."
+  },
+  {
+    "id": 21,
+    "question": "A patient with fever and hemolytic anemia developed characteristic Peruvian warts 1 month later. What is the causative organism for this disease?",
+    "options": [
+      "Bartonella henselae",
+      "Bartonella quintana",
+      "Bartonella bacilliformis",
+      "Bartonella australis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical scenario of fever and hemolytic anemia (Oroya fever) followed by verruga peruana (Peruvian warts) is characteristic of infection by Bartonella bacilliformis.\n• Bartonella bacilliformis is transmitted by the sandfly (Phlebotomus).\n• Verruga peruana represents the chronic phase of Carrion's disease characterized by vascular nodular skin lesions."
+  }
+]

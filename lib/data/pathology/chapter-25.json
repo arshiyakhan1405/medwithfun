@@ -1,0 +1,158 @@
+[
+  {
+    "id": 1,
+    "question": "Choose the correct option regarding the storage temperatures of blood components.",
+    "options": [
+      "RBC 20-22°C, Platelet 2-6°C, FFP -30°C",
+      "RBC 2-6°C, Platelet 20-22°C, FFP -30°C",
+      "RBC -30°C, FFP 2-6 °C, Platelet 20-22°C",
+      "RBC 20-22°C, FFP below -30°C, Platelet 2-6 °C"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Whole blood and red blood cells are stored at 2-6°C.\n• Fresh frozen plasma is stored at -30°C or lower.\n• Cryoprecipitate is stored below -30°C.\n• Albumin freeze-dried factor VIII is stored at 2-8°C.\n• Platelets are stored at 20-24°C."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following can be used to store blood for up to 35 days?",
+    "options": [
+      "Acid Citrate dextrose",
+      "Citrate phosphate dextrose",
+      "Citrate phosphate 2 dextrose",
+      "Citrate phosphate dextrose adenine - 1"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Citrate phosphate dextrose adenine-1 (CDPA-1) extends blood storage up to 35 days by improving ATP synthesis.\n• A major disadvantage of CDPA-1 is that it increases uric acid stone formation.\n• Shelf life of blood with acid citrate dextrose or citrate phosphate dextrose is 21 days."
+  },
+  {
+    "id": 3,
+    "question": "What is correct regarding transfusion of the blood received from blood bank?",
+    "options": [
+      "It should be started within 4 hours of receiving it from the blood bank.",
+      "It should be completed within 4 hours of receiving it from the blood bank.",
+      "No such time restraint and can be done anytime.",
+      "It should be completed within 6 hours of receiving it from the blood bank."
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Blood received from a blood bank should be completely transfused within 4 hours of receiving it.\n• Infusing a unit of red cells for longer than 4 hours is not recommended due to the high risk of bacterial proliferation at room temperature.\n• Vital signs must be recorded before transfusion, frequently during the first 15 minutes, and after transfusion."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following patients receiving blood transfusions are more prone to develop bacterial sepsis?",
+    "options": [
+      "A young women with severe anaemia",
+      "A patient with severe thrombocytopenia",
+      "A child with hemophilia A",
+      "A patient with vonWillebrand disease"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Patients with thrombocytopenia receive platelet transfusions and are at a higher risk of developing bacterial sepsis.\n• Platelets must be stored at room temperature (20-24°C), which creates a favorable environment for bacterial proliferation compared to red blood cells stored at 2-6°C.\n• Broad-spectrum antibiotics must be started while waiting for culture reports if sepsis is suspected."
+  },
+  {
+    "id": 5,
+    "question": "A patient has been brought with severe bleeding to your ER. His blood group is unknown. Fresh frozen plasma from which of the following blood groups can be given?",
+    "options": [
+      "O",
+      "AB",
+      "B",
+      "A"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Fresh Frozen Plasma (FFP) from AB blood group can be given safely as AB plasma does not contain antibodies against antigens on recipient RBCs, making it a universal plasma donor.\n• For packed red blood cells, O Rh-negative is the universal donor because it lacks A, B, and Rh antigens, preventing hemolysis by recipient antibodies."
+  },
+  {
+    "id": 6,
+    "question": "What is the most common reaction occurring in patients undergoing blood transfusions?",
+    "options": [
+      "Febrile hemolytic",
+      "Febrile non-hemolytic",
+      "Non-febrile hemolytic",
+      "Acute hemolytic"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The single most common reaction occurring in patients undergoing blood transfusions is the febrile non-hemolytic transfusion reaction (FNHTR).\n• It is typically caused by recipient antibodies directed against donor white blood cell antigens or cytokines accumulated during storage."
+  },
+  {
+    "id": 7,
+    "question": "Blood transfusion was started in a patient with severe anaemia. Within a few minutes she developed generalised pruritus, swelling of the tongue and stridor. Which antibody deficiency in the recipient most commonly causes this condition?",
+    "options": [
+      "Ig E",
+      "Ig A",
+      "Ig M",
+      "Ig G"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical presentation of generalized pruritus, swelling of the tongue, and stridor indicates a severe, potentially fatal allergic or anaphylactic reaction.\n• Such reactions most commonly occur in patients with IgA deficiency.\n• They are triggered by recipient IgG antibodies that recognize IgA present in the infused blood product."
+  },
+  {
+    "id": 8,
+    "question": "Following blood transfusion in a post-operative patient, the following finding was noted. Which of the following is responsible for this reaction?",
+    "options": [
+      "Ig E antibodies of donor",
+      "Ig E antibodies of recipient",
+      "Ig A antibodies of donor",
+      "Ig A antibodies of recipient"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario described involves urticaria (raised and erythematous lesions), indicative of an allergic transfusion reaction.\n• These mild reactions occur in approximately 1% to 3% of transfusions.\n• They are triggered by allergens present in the donated blood product recognized by IgE antibodies in the recipient."
+  },
+  {
+    "id": 9,
+    "question": "A patient with thalassemia developed pallor and dizziness 1 week following blood transfusion. His lab reports are given below. Which of the following is seen in this condition?",
+    "options": [
+      "Direct coombs test negative, IgG mediated",
+      "Direct Coombs test positive, IgG mediated",
+      "Direct coombs test negative, IgM mediated",
+      "Direct coombs test positive, IgM mediated"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario is suggestive of a delayed hemolytic transfusion reaction occurring days to a week after transfusion.\n• It is typically IgG mediated and results in a positive direct Coombs (antiglobulin) test.\n• Laboratory features include signs of hemolysis such as low haptoglobin and elevated LDH."
+  },
+  {
+    "id": 10,
+    "question": "A patient who was admitted for blood transfusion developed transfusion-related acute lung injury. Which of the following statements is false about this condition?",
+    "options": [
+      "Pre-existing lung diseases are a risk factor",
+      "Incidence with platelet transfusion is more than that with whole blood",
+      "Symptoms develop after 2 days of transfusion",
+      "Subsequent transfusions from the same donor increases the incidence"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Transfusion-related acute lung injury (TRALI) is characterized by sudden-onset respiratory failure occurring during or soon after transfusion, typically within 6 hours (not after 2 days).\n• It follows a two-hit hypothesis involving neutrophil priming and subsequent activation by donor anti-leukocyte antibodies.\n• TRALI is more commonly associated with plasma-containing blood products like fresh frozen plasma and platelets compared to red cell preparations."
+  },
+  {
+    "id": 11,
+    "question": "A 33-year-old man is receiving massive blood transfusion following a fall from height. 4 hours after transfusion, he becomes breathless and oxygen saturation decreases. Chest X-ray shows diffuse bilateral lung infiltrates. Which of the following statements is false regarding this condition?",
+    "options": [
+      "Antibodies against MHC are associated",
+      "Treatment involves discontinuation of blood transfusion",
+      "Mortality rate is 5-10%",
+      "It is mediated by macrophages in lung vasculature"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The presentation is classic for Transfusion-Related Acute Lung Injury (TRALI).\n• TRALI is mediated by neutrophils entrapped in the lung vasculature, not macrophages.\n• Treatment is primarily supportive with the discontinuation of the implicated blood transfusion, and the mortality rate ranges between 5-10%."
+  },
+  {
+    "id": 12,
+    "question": "A CKD patient had to undergo dialysis and his Hb was 5.2gm/dL. So two blood transfusions were to be given. The first bag was completed in 2 hours. The second was started and in the midway, he developed shortness of breath and hypertension. Vitals were BP - 180/120 mmHg and pulse rate - 110/min. What is the cause?",
+    "options": [
+      "Allergic",
+      "Transfusion related circulatory overload",
+      "Transfusion-related acute lung injury",
+      "Febrile non-hemolytic transfusion reaction"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The patient developed shortness of breath, severe hypertension, and tachycardia during rapid subsequent blood transfusions.\n• This clinical picture is indicative of transfusion-associated circulatory overload (TACO).\n• TACO is caused by rapid or excessive transfusion volume leading to hydrostatic pulmonary edema and systemic hypertension."
+  },
+  {
+    "id": 13,
+    "question": "A patient who receives recurrent transfusions for thalassemia develops fever and chills during this time. There is no evidence of hemolysis. Which of the following measures can decrease the rate of transfusion reactions?",
+    "options": [
+      "Leukoreduced RBCs",
+      "Antibiotics",
+      "Irradiation",
+      "Washed RBCs"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical scenario describes a Febrile Non-Hemolytic Transfusion Reaction (FNHTR) characterized by fever and chills without hemolysis.\n• These reactions are largely caused by donor white blood cells and associated cytokines accumulated during storage.\n• Using leukoreduced RBCs effectively removes leukocytes prior to storage and decreases the incidence of FNHTR."
+  }
+]

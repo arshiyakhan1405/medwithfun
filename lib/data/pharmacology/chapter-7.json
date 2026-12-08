@@ -1,0 +1,314 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is not an anticholinergic drug?",
+    "options": [
+      "Ipratropium bromide",
+      "Dicyclomine",
+      "Atropine",
+      "Amphetamine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Amphetamine is an indirectly acting sympathomimetic drug used as a CNS stimulant, not an anticholinergic (parasympatholytic) drug."
+  },
+  {
+    "id": 2,
+    "question": "What is the scientific name of this plant whose roots & leaves were historically used in the treatment of asthma?",
+    "options": [
+      "Atropa belladonna",
+      "Datura stramonium",
+      "Calotropis gigantea",
+      "Digitalis purpurea"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Datura stramonium (Jamestown or Jimsonweed) contains anticholinergic alkaloids like atropine, scopolamine, and hyoscyamine.\n• These help relieve asthma symptoms by inhibiting M3 receptors on bronchi, leading to decreased bronchospasm and secretions."
+  },
+  {
+    "id": 3,
+    "question": "On administration of atropine, which of the following effects is unlikely?",
+    "options": [
+      "Increased bowel sounds",
+      "Mydriasis",
+      "Dry mouth",
+      "Tachycardia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Atropine decreases the amplitude and frequency of peristalsis, resulting in decreased bowel sounds.\n• It causes mydriasis by blocking sphincter pupillae muscle contraction, reduces salivary and lacrimal secretions via M1/M3 blockade, causes tachycardia via M2 vagolytic activity, and inhibits sweating causing atropine fever."
+  },
+  {
+    "id": 4,
+    "question": "While treating a patient with acute myocardial infarction, an abnormal rhythm was noted on the ECG. The senior resident decides to administer atropine to control this. What was the likely rhythm observed in the patient?",
+    "options": [
+      "Sinus tachycardia",
+      "Sinus bradycardia",
+      "Ventricular arrhythmias",
+      "Atrial fibrillation"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Atropine is indicated in acute myocardial infarction when it is complicated by sinus bradycardia due to excessive vagal tone (commonly seen in inferior or posterior wall MI).\n• Dosage must be carefully adjusted; too low a dose can aggravate bradycardia via presynaptic M1 receptors, while too high a dose can cause significant tachycardia by competitive inhibition of postsynaptic M2 receptors."
+  },
+  {
+    "id": 5,
+    "question": "You administer atropine at a dose of 0.5 mg IV to a patient with symptomatic bradycardia. What would be the effect on heart rate?",
+    "options": [
+      "Transient tachycardia followed by bradycardia",
+      "Transient bradycardia followed by tachycardia",
+      "Mild tachycardia",
+      "Worsening bradycardia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Atropine at average clinical doses of 0.4-0.6 mg administered parenterally results in transient bradycardia followed by tachycardia.\n• Initially, it blocks presynaptic M1 receptors on SA node nerve terminals, increasing ACh release and causing bradycardia.\n• Subsequently, progressive increase in atropine concentration blocks postsynaptic M2 receptors on the SA node, decreasing ACh effect and causing tachycardia."
+  },
+  {
+    "id": 6,
+    "question": "A delirious child was rushed to the ER with a history of ingestion of an unknown plant. On examination, his pulse rate was 150 beats per minute, and his skin was warm and dry. Pupils were dilated and bowel sounds were sluggish. Which of the following toxidromes is likely to be responsible for the symptoms in this child?",
+    "options": [
+      "Anticholinergic",
+      "Sympathomimetic",
+      "Opioid",
+      "Sedative-Hypnotic"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Mydriasis, tachycardia, dry mouth, atropine fever (warm, dry skin), and delirium are classical symptoms of anticholinergic overdose from plants containing belladonna alkaloids.\n• Physostigmine is the drug of choice for atropine and belladonna poisoning."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following would you use in the treatment of atropine toxicity?",
+    "options": [
+      "Pralidoxime",
+      "Naloxone",
+      "Flumazenil",
+      "Physostigmine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Atropine toxicity is treated with physostigmine, a reversible anticholinesterase agent.\n• Physostigmine decreases acetylcholine breakdown and overcomes the competitive blockade of atropine at all muscarinic receptors."
+  },
+  {
+    "id": 8,
+    "question": "You are monitoring a patient being treated with atropine for alleged consumption of an organophosphate compound. Suddenly he develops marked excitement and claims to see his late wife sitting next to him. All of the following can be used in the management of this patient except?",
+    "options": [
+      "Physostigmine",
+      "Lorazepam",
+      "Chlorpromazine",
+      "Diazepam"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Marked excitement and hallucinations are clinical features of atropine toxicity.\n• Chlorpromazine is a low-potency typical antipsychotic with high anticholinergic activity and will worsen atropine toxicity.\n• Physostigmine is used for first-line therapy, and benzodiazepines (lorazepam, diazepam) can calm down patients with marked excitement."
+  },
+  {
+    "id": 9,
+    "question": "Atropine is indicated in all of the following poisonings except _____.",
+    "options": [
+      "Baygon",
+      "TIK 20",
+      "Parathion",
+      "Endrin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Endrin is an organochloride pesticide causing neurotoxicity; no specific antidote is available and management is purely symptomatic.\n• Parathion and TIK 20 are organophosphates, and Baygon is an organophosphate-carbamate combination, all of which use atropine as the drug of choice."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following describes the mechanism of mydriasis due to the instillation of a muscarinic antagonist?",
+    "options": [
+      "Contraction of the sphincter pupillae of the iris",
+      "Paralysis of the dilator pupillae muscles of the iris",
+      "Contraction of the dilator pupillae muscles of the iris",
+      "Paralysis of the sphincter pupillae of the iris"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Mydriatic action of a muscarinic antagonist is due to the paralysis of the circular sphincter pupillae muscle of the iris.\n• Miosis occurs due to constriction of the pupillar sphincter via parasympathetic supply, while mydriasis occurs due to contraction of radial dilator pupillae via sympathetic supply. Muscarinic antagonists paralyze the sphincter muscle, leaving sympathetic tone unopposed."
+  },
+  {
+    "id": 11,
+    "question": "To achieve which of the following states will you use phenylephrine instead of atropine?",
+    "options": [
+      "Mydriasis without cycloplegia",
+      "Only cycloplegia",
+      "Both mydriasis and cycloplegia",
+      "Mydriasis and controlled cycloplegia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Phenylephrine acts on alpha-1 receptors on the radial muscle (dilator pupillae) of the iris to produce mydriasis without cycloplegia.\n• Atropine produces both mydriasis and cycloplegia, which interferes with accommodation testing like refraction.\n• Phenylephrine is preferred in situations like fundoscopy where isolated mydriasis is needed without affecting the ciliary body."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following is a short-acting mydriatic that you can use for performing a fundoscopy?",
+    "options": [
+      "Atropine",
+      "Homatropine",
+      "Cyclopentolate",
+      "Tropicamide"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Tropicamide is a short-acting mydriatic with a rapid onset (20-40 minutes) and a brief duration of action (3-6 hours).\n• It is ideal for fundoscopy and brief examinations in adults.\n• Atropine has prolonged cycloplegia lasting days, making it unsuitable for rapid, routine fundoscopic screening in adults."
+  },
+  {
+    "id": 13,
+    "question": "A 70-year-old diabetic patient presents to the OPD for diabetic retinopathy screening. Why would you prefer phenylephrine over other anticholinergic drugs as a mydriatic agent before performing fundoscopy?",
+    "options": [
+      "High ciliary tone in elderly patients",
+      "Anticholinergics can precipitate glaucoma",
+      "Phenylephrine can decrease ciliary tone in elderly patients",
+      "All of the above"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Elderly individuals often have low ciliary tone and are at higher risk for closed-angle glaucoma.\n• Anticholinergics cause relaxation of the ciliary body and alter forces on the trabecular meshwork, potentially precipitating or aggravating acute angle-closure glaucoma.\n• Phenylephrine does not alter ciliary tone or aqueous humor outflow dynamics in the same manner, making it safer."
+  },
+  {
+    "id": 14,
+    "question": "A young man with a history of motion sickness presents to your OPD with upcoming plans for a road trip. What is the most appropriate treatment for this condition?",
+    "options": [
+      "Scopolamine patch one night before",
+      "Ondansetron one night before and also before trip",
+      "Domperidone on the previous night",
+      "Dimenhydrinate 1 hour before"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Scopolamine transdermal patch is the drug of choice for motion sickness.\n• It should be applied behind the ear 5-6 hours before travel to ensure effective prevention for up to 72 hours.\n• Antihistamines like dimenhydrinate are alternatives but are associated with more sedation."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following conditions can be treated with pirenzepine?",
+    "options": [
+      "Asthma",
+      "Peptic ulcer disease",
+      "Glaucoma",
+      "Hypertension"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Pirenzepine is a selective M1 muscarinic receptor antagonist.\n• It decreases gastric acid secretion at doses that have minimal effects on heart rate or salivation, making it useful in peptic ulcer disease."
+  },
+  {
+    "id": 16,
+    "question": "A 32-year-old woman diagnosed with diarrhoea-predominant irritable bowel syndrome presented to the casualty with severe abdominal pain. She was prescribed a drug that exerts a direct spasmolytic effect on the smooth muscles of the gastrointestinal tract. Which drug could it be?",
+    "options": [
+      "Dicyclomine",
+      "Scopolamine",
+      "Galantamine",
+      "Rivastigmine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Dicyclomine is a muscarinic antagonist that also possesses non-specific direct spasmolytic activity on gastrointestinal smooth muscle.\n• It is effective for relief of smooth muscle spasms in irritable bowel syndrome.\n• Scopolamine lacks the prominent direct muscle relaxant properties seen with dicyclomine."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following agents shows M3 receptor selectivity?",
+    "options": [
+      "Oxybutynin",
+      "Trospium",
+      "Tolterodine",
+      "Solifenacin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Solifenacin and darifenacin demonstrate relative selectivity for M3 muscarinic receptors.\n• M3 receptors predominate in the urinary bladder and smooth muscles.\n• Oxybutynin and trospium are non-selective among muscarinic receptor subtypes."
+  },
+  {
+    "id": 18,
+    "question": "Among the following antimuscarinic drugs used in the treatment of overactive bladder, which one shows direct spasmolytic activity on smooth muscles?",
+    "options": [
+      "Tolterodine",
+      "Darifenacin",
+      "Oxybutynin",
+      "Solifenacin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Oxybutynin is unique among antimuscarinics for overactive bladder because it exerts both competitive antimuscarinic antagonism and direct smooth muscle relaxation.\n• This dual mechanism helps reduce bladder spasms effectively.\n• Other agents like tolterodine and solifenacin rely solely on competitive receptor blockade."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following is not true regarding the effects of muscarinic antagonists on the urinary bladder?",
+    "options": [
+      "Lowers intravesicular pressure",
+      "Lowers bladder capacity",
+      "Lowers the frequency of bladder contractions",
+      "Alters bladder sensation during filling"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Muscarinic antagonists block M3 receptors on the detrusor muscle, leading to bladder relaxation.\n• This therapeutic effect increases (rather than lowers) bladder capacity.\n• They also decrease intravesicular pressure, reduce contraction frequency, and alter sensations during filling."
+  },
+  {
+    "id": 20,
+    "question": "After suffering from a stroke, a middle-aged patient was diagnosed with overactive bladder due to detrusor instability. Which of the following drugs is not useful in this condition?",
+    "options": [
+      "Solifenacin",
+      "Tolterodine",
+      "Flavoxate",
+      "Duloxetine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Duloxetine is a serotonin-norepinephrine reuptake inhibitor (SNRI) indicated for stress urinary incontinence, not detrusor instability.\n• Muscarinic antagonists like solifenacin, tolterodine, and direct antispasmodics like flavoxate are used for overactive bladder/detrusor instability."
+  },
+  {
+    "id": 21,
+    "question": "In a patient with overactive bladder, what is the most common reason for him to discontinue treatment with muscarinic antagonists?",
+    "options": [
+      "Xerostomia",
+      "Blurred vision",
+      "Constipation",
+      "Dyspepsia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Xerostomia (dry mouth) is the most frequent adverse effect and primary reason patients discontinue muscarinic antagonist therapy for overactive bladder.\n• Other common anticholinergic side effects include blurred vision, constipation, and dyspepsia due to M1, M2, and M3 receptor blockade."
+  },
+  {
+    "id": 22,
+    "question": "Which of the following has selective action on M1 and M3 receptors?",
+    "options": [
+      "Ipratropium",
+      "Tiotropium",
+      "Atropine methonitrate",
+      "Umeclidinium"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Tiotropium binds to M1, M2, and M3 receptors but dissociates much slower from M1 and M3 receptors compared to M2, demonstrating kinetic selectivity.\n• Ipratropium and atropine methonitrate lack significant muscarinic receptor subtype selectivity."
+  },
+  {
+    "id": 23,
+    "question": "In which of the following patients is the use of trospium contraindicated?",
+    "options": [
+      "10-year-old boy with bronchial asthma",
+      "45-year-old woman with hypertension",
+      "60-year-old man with urinary retention",
+      "50-year-old woman with peptic ulcer disease"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Trospium is an antimuscarinic agent and is strictly contraindicated in patients with urinary retention as it can worsen the condition.\n• Conditions such as bronchial asthma, hypertension, and peptic ulcer disease are not contraindications for trospium use."
+  },
+  {
+    "id": 24,
+    "question": "Which of the following does not produce central anticholinergic syndrome?",
+    "options": [
+      "Glycopyrrolate",
+      "Atropine",
+      "Antih。lemingics",
+      "Tricyclic antidepressants"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Glycopyrrolate is a quaternary amine compound and is lipid insoluble, preventing it from crossing the blood-brain barrier.\n• Because it does not enter the central nervous system, glycopyrrolate does not produce central anticholinergic syndrome."
+  },
+  {
+    "id": 25,
+    "question": "Which of the following is most commonly used for narcoanalysis?",
+    "options": [
+      "Atropine sulfate",
+      "Pentothal sodium",
+      "Phenobarbitone",
+      "Scopolamine hydrochloride"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Pentothal sodium (thiopentone) is the drug most commonly used for narcoanalysis.\n• Other agents historically used or associated with narcoanalysis or amnesia include sodium amytal, secobarbital, and scopolamine."
+  },
+  {
+    "id": 26,
+    "question": "Inhibitory effect on mucociliary clearance is minimal with which of the following drugs?",
+    "options": [
+      "Atropine",
+      "Tiotropium",
+      "Ipratropium",
+      "Both b and c"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Both tiotropium and ipratropium have a much more minimal inhibitory effect on mucociliary clearance compared to atropine.\n• Inhibition of mucociliary clearance leads to the accumulation of lower airway secretions and the formation of mucus plugs."
+  }
+]

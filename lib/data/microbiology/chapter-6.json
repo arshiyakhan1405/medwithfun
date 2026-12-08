@@ -1,0 +1,246 @@
+[
+  {
+    "id": 1,
+    "question": "What is the Lancefield grouping of β-hemolytic-streptococci based on?",
+    "options": [
+      "T antigen",
+      "M protein",
+      "Group-specific cell wall polypeptide",
+      "Group-specific C carbohydrate antigen"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Lancefield grouping of beta-hemolytic streptococci is based on the group-specific carbohydrate C antigen present on the cell wall.\n• It classifies them into 20 serological types from Group A to Group V (excluding I and J).\n• Group A beta-hemolytic streptococci (Streptococcus pyogenes) are further classified by Griffith typing based on protein antigens (M, T, R) on the cell surface."
+  },
+  {
+    "id": 2,
+    "question": "An elderly diabetic lady presented with swelling and pain of her right leg following a skin biopsy. She was febrile at the time of examination and hemorrhagic bullae with necrosis of the surrounding skin were noted on her leg. Gram staining of the pus collected from the bullae is shown below. Which of the following is the most likely organism causing this condition?",
+    "options": [
+      "Clostridium histolyticum",
+      "Streptococcus pyogenes",
+      "Staphylococcus aureus",
+      "Clostridium perfringens"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical vignette describes necrotizing fasciitis, which is most commonly caused by Streptococcus pyogenes (Group A beta-hemolytic streptococcus).\n• Necrotizing fasciitis is a rapidly progressive inflammatory infection of the fascia with secondary necrosis of subcutaneous tissues, severe pain, and toxic appearance.\n• Treatment includes urgent surgical debridement and broad-spectrum antibiotics such as penicillin plus clindamycin.",
+    "image": "/images/microbiology/ch6_fig1.png"
+  },
+  {
+    "id": 3,
+    "question": "A 7-year-old child was brought in by her mother to the OPD with complaints of fever, sore throat, and a scarlatiniform rash. A throat swab was taken and sent to the lab for culture on blood agar. Which of the following factors is responsible for the zones of hemolysis seen in the culture below?",
+    "options": [
+      "Lipoteichoic acid",
+      "Streptolysin S",
+      "Streptokinase",
+      "Hyaluronidase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Fever, sore throat, and scarlatiniform rash are typical of scarlet fever caused by Streptococcus pyogenes.\n• Streptolysin S is responsible for the zones of beta-hemolysis seen around streptococcal colonies on blood agar.\n• Streptolysin S is oxygen-stable, serum-soluble, and non-antigenic, whereas Streptolysin O is oxygen-labile, heat-labile, and antigenic.",
+    "image": "/images/microbiology/ch6_fig2.png"
+  },
+  {
+    "id": 4,
+    "question": "Which of the following organisms produces superantigen?",
+    "options": [
+      "Staphylococcus epidermidis",
+      "Streptococcus pyogenes",
+      "Clostridium perfringens",
+      "Vibrio cholera"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Streptococcus pyogenes produces streptococcal pyrogenic exotoxin (SPE), which acts as a superantigen.\n• Superantigens stimulate a massive nonspecific proliferation of T cells by binding to class II MHC outside the peptide-binding groove and the V-beta region of the TCR, causing cytokine release syndrome."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following types of streptococcal pyrogenic exotoxins is bacteriophage mediated?",
+    "options": [
+      "type A & type B",
+      "type C & type D",
+      "type B & type D",
+      "type A & type C"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Streptococcal pyrogenic exotoxins type A and type C are bacteriophage-mediated toxins.\n• Streptococcal pyrogenic exotoxins (SPE) induce fever and are responsible for the erythematous rash in scarlet fever (Dick test).\n• Type A and Type C are phage-mediated, while Type B is chromosome-mediated."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following is a streptococcal toxin responsible for connective tissue breakdown?",
+    "options": [
+      "Hyaluronidase",
+      "Streptococcal Pyrogenic Exotoxin (SPE)",
+      "Streptolysin O",
+      "Serum opacity factor"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Hyaluronidase is the streptococcal toxin responsible for connective tissue breakdown.\n• Also known as spreading factor, it is expressed by non-capsulated strains of Streptococcus pyogenes (such as M types 4 and 22).\n• It cleaves hyaluronic acid present in connective, epithelial, and neural tissues, facilitating the spread of infection."
+  },
+  {
+    "id": 7,
+    "question": "Which streptococcal antigen cross reacts with myocardium?",
+    "options": [
+      "Peptidoglycan",
+      "Cell wall M protein",
+      "Hyaluronic acid",
+      "Cell wall C carbohydrate"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Antibodies to the cell wall M protein present on Streptococcus pyogenes cross-react with a similar myocardial antigen.\n• This molecular mimicry and cross-reaction with myocardial tissue is the underlying cause of acute rheumatic fever."
+  },
+  {
+    "id": 8,
+    "question": "A 12-year-old child presented with a sore throat for 3 days. Which of the following medium is used to culture the throat swab?",
+    "options": [
+      "Blood Agar",
+      "Lowenstein-Jensen medium",
+      "Stewart medium",
+      "Chocolate Agar"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Blood agar is the preferred culture medium for the isolation of Streptococcus pyogenes, the most common bacterial cause of sore throat.\n• Crystal violet blood agar is the selective medium, and Pikes medium is the transport medium for this organism."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following organisms show beta-hemolysis on blood agar, resistance to bacitracin, and a positive CAMP test?",
+    "options": [
+      "Streptococcus pyogenes",
+      "Streptococcus agalactiae",
+      "Pneumococcus",
+      "Enterococcus"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Streptococcus agalactiae (Group B Streptococcus) is beta-hemolytic, resistant to bacitracin, and gives a positive CAMP test.\n• The CAMP test demonstrates synergistic hemolysis between the CAMP factor of Group B streptococci and beta-hemolysin of Staphylococcus aureus, creating an arrowhead-shaped zone of hemolysis."
+  },
+  {
+    "id": 10,
+    "question": "A child presents to the OPD with an infective skin lesion over his leg. On microscopic examination of the pus from the lesion, gram-positive cocci in chains are visualized and pus culture shows beta-hemolytic colonies on blood agar. Which of the following tests can be performed to identify the causative organism?",
+    "options": [
+      "Bile solubility",
+      "Optochin sensitivity",
+      "Bacitracin sensitivity",
+      "Catalase positive"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Beta-hemolytic colonies with Gram-positive cocci in chains suggest Group A or Group B beta-hemolytic streptococci.\n• Bacitracin sensitivity is used to differentiate Group A (sensitive, S. pyogenes) from Group B (resistant, S. agalactiae).\n• Bile solubility and optochin are for S. pneumoniae; catalase is for differentiating staphylococci from streptococci."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following bacteria is associated with the causation of colorectal carcinoma, rectal polyp, endocarditis and septicaemia and is pyrrolidonyl arylamidase test negative?",
+    "options": [
+      "Streptococcus equisimilis",
+      "Streptococcus gallolyticus",
+      "Enterococcus",
+      "Streptococcus pyogenes"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Streptococcus gallolyticus (formerly Streptococcus bovis) is associated with colorectal carcinoma, rectal polyps, endocarditis, and septicemia.\n• It is a non-enterococcal Group D streptococcus, bile-insoluble, esculin hydrolysis positive, PYR negative, and does not grow in 6.5% NaCl."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following organisms can survive up to 60°C, is PYR positive, and can grow on media with 6.5% NaCl?",
+    "options": [
+      "Streptococcus pyogenes",
+      "Streptococcus agalactiae",
+      "Enterococcus feacalis",
+      "Streptococcus pneumoniae"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Enterococcus faecalis can survive heating at 60°C for 30 minutes, is PYR test positive, and grows in the presence of 6.5% NaCl and 40% bile.\n• Enterococci form tiny deep pink colonies on MacConkey agar and usually show gamma hemolysis (can be alpha or beta hemolytic)."
+  },
+  {
+    "id": 13,
+    "question": "A patient admitted to an ICU spiked a fever and his blood culture was positive for gram-positive cocci in chains, which are catalase-negative. He was being given ceftazidime and amikacin via a central venous line for the past week. Following this, you started him on vancomycin but his blood culture remained positive for the same organism even after 2 weeks of therapy. Which of the following is the most likely organism causing the infection?",
+    "options": [
+      "Streptococcus pyogenes",
+      "Viridans streptococci",
+      "Enterococcus faecium",
+      "Coagulase-negative Staphylococcus"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Persistence of bacteremia despite vancomycin therapy indicates vancomycin-resistant enterococci (VRE), commonly Enterococcus faecium.\n• Enterococci are catalase-negative Gram-positive cocci in chains that can cause catheter-related healthcare-associated infections and exhibit resistance to vancomycin."
+  },
+  {
+    "id": 14,
+    "question": "Oral examination of a young patient shows the following finding. Which bacteria belonging to viridans group is most commonly implicated in this condition?",
+    "options": [
+      "Streptococcus mutans",
+      "Streptococcus mitis",
+      "Streptococcus sanguis",
+      "Streptococcus salivarius"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Dental caries are commonly caused by Streptococcus mutans, which belongs to the viridans group (alpha-hemolytic streptococci).\n• S. mutans breaks down dietary sucrose to produce acid and adhesive dextrans, which damage dentine and trap food debris and bacteria to form dental plaque.",
+    "image": "/images/microbiology/ch6_fig3.png"
+  },
+  {
+    "id": 15,
+    "question": "A 49-year-old man presented with high-grade fever, cough and shortness of breath. On examination, he was febrile, tachypneic and tachycardic. A chest X-ray was performed which is shown in the image. What is the single most likely causative organism?",
+    "options": [
+      "Staphylococcus aureus",
+      "Streptococcus pyogenes",
+      "Streptococcus pneumoniae",
+      "Haemophilus influenzae"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical presentation and chest X-ray showing right lower lobe consolidation are classic for lobar pneumonia, most commonly caused by Streptococcus pneumoniae (>95% of cases).\n• Lobar pneumonia is an acute exudative inflammation of an entire pulmonary lobe.",
+    "image": "/images/microbiology/ch6_fig4.png"
+  },
+  {
+    "id": 16,
+    "question": "A 70-year-old male presented with fever, chills and cough associated with chest pain. His sputum sample was sent for culture on blood agar which showed the presence of alpha-hemolytic colonies the following day. Which of the following best describes the organism likely implicated here?",
+    "options": [
+      "Gram-positive cocci in short chains, catalase negative and bile resistant",
+      "Gram-positive cocci in pairs, catalase negative and bile soluble",
+      "Gram-positive cocci in clusters, catalase positive and coagulase positive",
+      "Gram-positive cocci in clusters, catalase positive and coagulase negative"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Growth of alpha-hemolytic colonies from sputum in a patient with pneumonia suggests Streptococcus pneumoniae.\n• Pneumococci are Gram-positive lancet-shaped diplococci (or in short chains), catalase-negative, and bile-soluble."
+  },
+  {
+    "id": 17,
+    "question": "Quelling reaction is used to demonstrate___________.",
+    "options": [
+      "Capsule",
+      "Cell wall",
+      "Cell membrane",
+      "Pilli"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The Quellung reaction (capsular swelling test) is used to demonstrate the capsule of bacteria such as Streptococcus pneumoniae.\n• Mixing a suspension of bacteria with type-specific antiserum and methylene blue causes the capsule to appear prominently swollen, sharply delineated, and refractile under microscopy."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following factors is responsible for the draughtsman appearance of pneumococcal colonies?",
+    "options": [
+      "Pneumolysin",
+      "Autolysin",
+      "Capsular polysaccharide",
+      "Pneumotoxin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The draughtsman (or carrom coin) appearance of pneumococcal colonies on prolonged incubation is caused by autolysin.\n• Autolysin is an amidase enzyme produced by pneumococci that cleaves peptidoglycan, leading to central autolysis and depression of the colonies, which also causes bile solubility."
+  },
+  {
+    "id": 19,
+    "question": "In a splenectomized patient, there is an increased risk of infection by all capsulated organisms. Which of the following is least likely to cause an infection in such patients?",
+    "options": [
+      "Streptococcus pneumoniae",
+      "Klebsiella pneumoniae",
+      "Haemophilus influenzae",
+      "Staphylococcus aureus"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Splenectomized patients have a significantly increased risk of severe infections from encapsulated organisms such as Streptococcus pneumoniae, Neisseria meningitidis, and Haemophilus influenzae.\n• The spleen acts as the primary site for clearing opsonized encapsulated bacteria through splenic macrophages.\n• Staphylococcus aureus is not a capsulated organism and does not pose an increased risk specifically in asplenic individuals compared to the general population."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following statements is true about the pneumococcal vaccine?",
+    "options": [
+      "Pneumococcal polyvalent vaccine PPSV23 is indicated in splenectomized patients.",
+      "Pneumococcal polyvalent vaccine PCV13 is contraindicated in children less than 2 years.",
+      "Pneumococcal polyvalent vaccine PPV 23 gives protection for 10 years.",
+      "Pneumococcal polyvalent vaccine is contraindicated if age > 65 years."
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Pneumococcal polysaccharide vaccine (PPSV23) is indicated for splenectomized patients, sickle cell disease, immunocompromised patients, and adults over 65 years of age.\n• PCV13 is a conjugate vaccine specifically indicated in children less than 2 years of age.\n• CDC currently recommends a booster dose of PPSV23 at least 5 years after the initial dose for high-risk patients.\n• PPSV23 is not recommended for children under 2 years old due to poor immune response to polysaccharide antigens."
+  }
+]

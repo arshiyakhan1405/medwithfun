@@ -1,0 +1,410 @@
+[
+  {
+    "id": 1,
+    "question": "A patient underwent a hysterectomy and was given morphine in the post-operative period and in the ward for pain. She now presents with respiratory depression and pin point pupils. What is the drug used to treat this condition?",
+    "options": [
+      "Naloxone",
+      "Pethidine",
+      "Atropine",
+      "Buprenorphine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Naloxone is a competitive opioid antagonist at mu-opioid receptors and reverses opioid-induced respiratory depression and miosis.\n• It is the drug of choice for acute opioid overdose.\n• Pethidine and Buprenorphine are agonists/partial agonists, and atropine is an anticholinergic."
+  },
+  {
+    "id": 2,
+    "question": "Drug used for trastuzumab-resistant her 2 positive breast cancer is:",
+    "options": [
+      "Vismodegib",
+      "Lapatinib",
+      "Vemurafenib",
+      "Erlotinib"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Lapatinib is a small-molecule dual tyrosine kinase inhibitor of EGFR and HER2, used in trastuzumab-resistant HER2-positive breast cancer.\n• Vismodegib is a hedgehog pathway inhibitor for basal cell carcinoma.\n• Vemurafenib targets BRAF V600E mutation.\n• Erlotinib targets EGFR mutations in NSCLC."
+  },
+  {
+    "id": 3,
+    "question": "Nomogram used for vancomycin dosing is?",
+    "options": [
+      "Salazar",
+      "Halsted",
+      "Rummack-mathew",
+      "Matzke"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The Matzke nomogram is used to guide initial empirical dosing and intervals of intravenous vancomycin based on creatinine clearance.\n• The Rumack-Matthew nomogram assesses hepatotoxicity risk following acetaminophen overdose."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following is true statement regarding lithium?",
+    "options": [
+      "It is not absorbed from the stomach",
+      "It can cause fine tremors in the therapeutic range",
+      "Approved for the treatment of absent seizures",
+      "It is not teratogenic"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Lithium has a narrow therapeutic index and commonly causes fine hand tremors at therapeutic doses.\n• It is almost completely absorbed from the GI tract.\n• It is teratogenic (associated with Ebstein anomaly) and used for bipolar disorder, not absence seizures."
+  },
+  {
+    "id": 5,
+    "question": "Match the following",
+    "options": [
+      "A-2, B-3, C-4, D-1",
+      "A-3, B-4, C-1, D-2",
+      "A-4, B-2, C-3, D-1",
+      "A-1, B-2, C-3, D-4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Mirabegron is a beta-3 adrenergic agonist.\n• Indacaterol is a very long-acting beta-2 agonist (V-LABA).\n• Betaxolol is a selective beta-1 blocker.\n• Isoproterenol is a non-selective beta agonist."
+  },
+  {
+    "id": 6,
+    "question": "True about therapeutic index of a drug is:",
+    "options": [
+      "Denotes safety and efficacy after experiments on humans",
+      "Denotes safety and efficacy in the population",
+      "Denotes safety and efficacy in an individual",
+      "Ratio of median lethal dose in 50% of population to median effective dose in 50% of population"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The therapeutic index (TI) denotes the relative safety and efficacy of a drug in a population.\n• It is calculated as LD50/ED50 (or TD50/ED50), comparing doses causing toxic or lethal effects to those producing therapeutic effects."
+  },
+  {
+    "id": 7,
+    "question": "Osimertinib is used in NSCLC with which of the following mutation?",
+    "options": [
+      "T790M mutation",
+      "L858R mutation",
+      "T890M mutation",
+      "M790T mutation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Osimertinib is a third-generation irreversible EGFR TKI specifically designed to target the T790M resistance mutation in NSCLC.\n• It is also active against common sensitizing EGFR mutations like exon 19 deletions and L858R, but T790M defines its primary unique resistance indication."
+  },
+  {
+    "id": 8,
+    "question": "A patient was started on a drug for mood disorder and he developed priapism. The causative drug is:",
+    "options": [
+      "Trazodone",
+      "Venlafaxine",
+      "Bupropion",
+      "Mirtazapine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Trazodone is an atypical antidepressant and serotonin antagonist known to rarely cause priapism due to alpha-1 adrenergic receptor blockade.\n• Intracavernosal injection of phenylephrine is used in management."
+  },
+  {
+    "id": 9,
+    "question": "Cyclosporine-induced cholestasis is due to which receptor?",
+    "options": [
+      "MDR 1",
+      "BRCA",
+      "MRP 1",
+      "OAT1B1"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Cyclosporine-induced cholestasis is mediated by inhibition of the MDR1 (P-glycoprotein/ABCB1) transporter in the bile canalicular membrane of hepatocytes.\n• This impairs biliary excretion of bile acids and xenobiotics."
+  },
+  {
+    "id": 10,
+    "question": "A diabetic patient was started on a drug that decreased her HbA1C from 7.6 to 6.7. She started complaining of itching around vulvovaginal area . What was the most likely drug she was started on?",
+    "options": [
+      "Acarbose",
+      "Canagliflozin",
+      "Linagliptin",
+      "Liraglutide"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Canagliflozin is an SGLT2 inhibitor that increases urinary glucose excretion, predisposing patients to vulvovaginal candidiasis and urinary tract infections."
+  },
+  {
+    "id": 11,
+    "question": "An anti-diabetic drug causes a decrease in HbA1C by causing an increase in GIP and GLP-1 levels and a decrease in glucagon levels. It is an oral drug causing a reduction in both pre and post-prandial glucose. The drug is:",
+    "options": [
+      "Pramlintide",
+      "Alogliptin",
+      "Liraglutide",
+      "Metformin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Alogliptin is a DPP-4 inhibitor, which prevents the breakdown of incretins (GLP-1 and GIP), thereby increasing insulin release, suppressing glucagon, and lowering blood glucose."
+  },
+  {
+    "id": 12,
+    "question": "What is true about keynote 189 trial?",
+    "options": [
+      "Pembrolizumab plus chemotherapy used in NSCLC",
+      "Pembrolizumab used in NSCLC",
+      "Nivolumab plus chemotherapy used in NSCLC",
+      "Nivolumab is used in NSCLC"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The KEYNOTE-189 trial evaluated the efficacy and safety of adding pembrolizumab to standard pemetrexed and platinum-based chemotherapy in metastatic nonsquamous NSCLC."
+  },
+  {
+    "id": 13,
+    "question": "Which of the following is not a mechanism for thalidomide teratogenicity?",
+    "options": [
+      "Release of reactive oxygen species and free radicals",
+      "Supression of angiogenesis",
+      "Cereblon binding",
+      "Inhibition of IL2, IL4, IL5"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Thalidomide teratogenicity involves oxidative stress, anti-angiogenesis, and binding to the cereblon (CRBN) protein.\n• Inhibition of interleukins like IL-2, IL-4, or IL-5 is not a recognized mechanism of its teratogenic action."
+  },
+  {
+    "id": 14,
+    "question": "Which is a rare but very severe side effect of clozapine that requires regular monitoring?",
+    "options": [
+      "Suicidal tendency",
+      "Agranulocytosis",
+      "Myocarditis",
+      "Cerebral bleeding"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Clozapine can cause dose-independent agranulocytosis, necessitating mandatory and regular absolute neutrophil count (ANC) monitoring."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following newly approved anti-diabetic drugs can be given for heart failure with reduced ejection fraction and impaired renal function?",
+    "options": [
+      "Empaglifozin",
+      "Degludec",
+      "Linagliptin",
+      "Rosiglitazone"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Empagliflozin (an SGLT2 inhibitor) is approved for heart failure with reduced ejection fraction and shows cardiorenal protective properties, and can be initiated even in chronic kidney disease with appropriate eGFR thresholds."
+  },
+  {
+    "id": 16,
+    "question": "A patient diagnosed with ulcerative colitis presents with 2-3 episodes of bloody stools per day. What should be given to manage this patient ?",
+    "options": [
+      "Budesonide",
+      "Azathioprine",
+      "6-mercaptopurine",
+      "5-aminosalicylic acid"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• 5-Aminosalicylic acid (5-ASA / Mesalamine) or sulfasalazine is the first-line treatment for inducing and maintaining remission in mild-to-moderate ulcerative colitis."
+  },
+  {
+    "id": 17,
+    "question": "A 25 year old male patient presents with several purpuric skin lesions and is diagnosed with idiopathic thrombocytopenic purpura. Which of the following tyrosine kinase inhibitors can be used in his condition?",
+    "options": [
+      "Eltrombopag",
+      "Romiplostim",
+      "Bosutinib",
+      "Fostamatinib"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Fostamatinib is a spleen tyrosine kinase (SYK) inhibitor used for chronic ITP to reduce antibody-mediated platelet destruction.\n• Eltrombopag and romiplostim are TPO receptor agonists, not tyrosine kinase inhibitors."
+  },
+  {
+    "id": 18,
+    "question": "A 40-year-old woman with multidrug-resistant tuberculosis presents with fatigue, constipation, weight gain, and neck swelling. Which of the following drugs is implicated in this case?",
+    "options": [
+      "Pyrazinamide",
+      "Ethionamide",
+      "Cycloserine",
+      "Streptomycin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Ethionamide is a second-line anti-TB drug structurally related to thionamides that can inhibit thyroid hormone synthesis and cause hypothyroidism with goiter."
+  },
+  {
+    "id": 19,
+    "question": "A patient on amitriptyline was found in an unconscious state. Which of the following does not suggest amitriptyline toxicity?",
+    "options": [
+      "Arrhythmias",
+      "Confusion",
+      "Hypothermia",
+      "Mydriasis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Tricyclic antidepressant (TCA) toxicity typically causes hyperthermia, not hypothermia.\n• Other classic signs include arrhythmias, QTc prolongation, confusion/coma, and anticholinergic manifestations like mydriasis."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following is beneficial in reducing the painful crisis of sickle cell anemia?",
+    "options": [
+      "Hydroxyurea",
+      "Methotrexate + leukovorin",
+      "Methionine",
+      "Eltrombopag"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Hydroxyurea increases fetal hemoglobin (HbF) levels, reduces leukocyte count, and decreases the frequency of painful vaso-occlusive crises in sickle cell anemia."
+  },
+  {
+    "id": 21,
+    "question": "What is the most useful drug to treat doxorubicin induced cardiotoxicity?",
+    "options": [
+      "Dexrazoxane",
+      "Dexamethasone",
+      "Aprepitant",
+      "Amifostine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Dexrazoxane is an iron-chelating cardioprotective agent used to prevent or reduce anthracycline-induced cardiotoxicity (such as doxorubicin-induced cardiomyopathy)."
+  },
+  {
+    "id": 22,
+    "question": "An elderly patient with dementia is not compliant with oral medications. Which of the following will be beneficial in this case?",
+    "options": [
+      "Donepezil",
+      "Rivastigmine",
+      "Galantamine",
+      "Memantine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Rivastigmine is available as a transdermal patch formulation, making it useful for patients with dementia who are non-compliant with oral medications."
+  },
+  {
+    "id": 23,
+    "question": "Sodium valproate has an inhibitory action at which of the following sites?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Sodium valproate inhibits the catabolism/degradation of GABA and enhances its synthesis, acting as an anticonvulsant and mood stabilizer."
+  },
+  {
+    "id": 24,
+    "question": "Which of the following drugs acts via the ATP-binding cassette transporter?",
+    "options": [
+      "Verapamil",
+      "Diltiazem",
+      "Nifedipine",
+      "Amlodipine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Verapamil acts as a potent inhibitor of P-glycoprotein (MDR1), an ABC (ATP-binding cassette) transporter."
+  },
+  {
+    "id": 25,
+    "question": "A 12 year old boy presents with complaints of profuse watery stools and an elevated WBC count of 16000 cells/mm3. He has been on treatment with amoxicillin for the past 1 week. What is the treatment of choice for his condition?",
+    "options": [
+      "Fidaxomicin",
+      "Clindamycin",
+      "Zanamivir",
+      "Cilastatin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Antibiotic use (such as amoxicillin) can lead to Clostridioides difficile infection, presenting with watery diarrhea and leukocytosis.\n• Oral fidaxomicin or vancomycin are treatments of choice."
+  },
+  {
+    "id": 26,
+    "question": "Which of the following mood stabilisers causes hepatotoxicity and hyperammonemia?",
+    "options": [
+      "Lithium",
+      "Valproate",
+      "Carbamazepine",
+      "Topiramate"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Valproate is a mood stabilizer known to cause idiosyncratic hepatotoxicity and hyperammonemia (interfering with the urea cycle)."
+  },
+  {
+    "id": 27,
+    "question": "Which of the following pathogens is correctly matched with its intrinsic drug resistance?",
+    "options": [
+      "Aspergillus niger - Voriconazole",
+      "Candida krusei - Fluconazole",
+      "Candida Glabrata - Amphotericin B",
+      "Sporothrix - Itraconazole"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Candida krusei exhibits intrinsic resistance to fluconazole."
+  },
+  {
+    "id": 28,
+    "question": "A child was receiving a blood transfusion. At what serum iron level will desferrioxamine be administered to him?",
+    "options": [
+      "350 mcg/dL",
+      "400 mcg/dL",
+      "450 mcg/dL",
+      "500 mcg/dL"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Intravenous desferrioxamine (deferoxamine) is indicated for iron toxicity or severe iron overload when serum iron levels exceed 500 mcg/dL (>90 µmol/L)."
+  },
+  {
+    "id": 29,
+    "question": "A patient on fluoxetine was started on a pain control drug for neuropathic pain. He developed an episode of syncope after 2 weeks. ECG reveals QT interval of 477 ms. Which of the following is the causative drug?",
+    "options": [
+      "Methadone",
+      "Morphine",
+      "Meperidine",
+      "Propoxyphene"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Methadone is well known to cause QT interval prolongation and can precipitate torsades de pointes, especially when combined with other QT-prolonging drugs like fluoxetine."
+  },
+  {
+    "id": 30,
+    "question": "All of the following side effects are more commonly seen with carbamazepine than oxcarbazepine except",
+    "options": [
+      "Rashes",
+      "Hyponatremia",
+      "Blood dyscrasia",
+      "Hepatitis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Hyponatremia occurs more frequently with oxcarbazepine compared to carbamazepine due to its prominent renal water-retaining effect.\n• Rashes, blood dyscrasias, and hepatotoxicity are more common with carbamazepine."
+  },
+  {
+    "id": 31,
+    "question": "A patient with hemophilia on antiretroviral therapy is brought in altered mental status following complaints of nausea, vomiting and headache. Which of the following medications was he taking?",
+    "options": [
+      "Lopinavir",
+      "Tipranavir",
+      "Darunavir",
+      "Ritonavir"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Tipranavir is a protease inhibitor associated with an increased risk of intracranial hemorrhage and hepatotoxicity, making it contraindicated in patients with bleeding disorders like hemophilia."
+  },
+  {
+    "id": 32,
+    "question": "A 60-year-old patient with chronic kidney disease suddenly develops chest pain and palpitations. He had previously complained about feeling weak for the past week. Serum potassium was found to be 6.5mEq/L. Which of the following is likely to be found in this patients ECG?",
+    "options": [
+      "Tall peaked T waves",
+      "Flat T waves",
+      "Tall QRS complexes",
+      "Prolonged PR intervals"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Severe hyperkalemia (K+ > 5.5 mEq/L, here 6.5 mEq/L) classically presents on ECG with tall, peaked T waves, followed by widening QRS complexes and loss of P waves."
+  },
+  {
+    "id": 33,
+    "question": "Which of the following drugs can be used in diabetic neuropathy, post herpetic neuralgia and spinal cord injury?",
+    "options": [
+      "Amitriptyline",
+      "Phenytoin",
+      "Carbamazepine",
+      "Pregabalin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Pregabalin (and duloxetine) are FDA-approved first-line agents for painful diabetic neuropathy, post-herpetic neuralgia, and neuropathic pain associated with spinal cord injury."
+  },
+  {
+    "id": 34,
+    "question": "Which of the following antibiotics acts by inhibiting the 50s ribosome?",
+    "options": [
+      "Aztreonam",
+      "Daptomycin",
+      "Linezolid",
+      "Rifampicin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Linezolid is an oxazolidinone antibiotic that inhibits bacterial protein synthesis by binding to the 50S ribosomal subunit.\n• Aztreonam inhibits cell wall synthesis, daptomycin depolarizes membranes, and rifampicin inhibits RNA polymerase."
+  }
+]

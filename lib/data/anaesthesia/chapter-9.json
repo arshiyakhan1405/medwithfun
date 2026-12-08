@@ -1,0 +1,243 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is the correct sequence?",
+    "options": [
+      "Assess the patient's response, Activate ERS, check carotid pulse, Start CPR",
+      "Check carotid pulse, Start CPR, Call for help and activate ERS, Defibrillate",
+      "Defibrillate, Assess response, Check carotid pulse, Maintain airway",
+      "Start CPR, Activate ERS, Defibrillate, Check pulse"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• BLS sequence starts with assessing safety, then checking responsiveness.\n• If unresponsive, shout for help/activate ERS.\n• Assess breathing and carotid pulse simultaneously for no more than 10 seconds."
+  },
+  {
+    "id": 2,
+    "question": "On your morning walk in the park, you notice an unconscious man lying on the ground. Which of the following options would be the next best step?",
+    "options": [
+      "Check carotid pulse, start CPR, and call for help; Defibrillate if no pulse.",
+      "Call for help, check pulse, do CPR, defibrillate if no pulse",
+      "Observe",
+      "Ignore and continue to walk"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Since scene safety is assumed in a park and responsiveness has been assessed, the immediate next step is to call for help and start CPR."
+  },
+  {
+    "id": 3,
+    "question": "On witnessing a cardiac arrest, what is the first thing you would do?",
+    "options": [
+      "Check for victim's responsiveness",
+      "Check for a pulse",
+      "Check for breathing",
+      "Check for scene safety"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The first step in any cardiac arrest or emergency is to ensure scene safety before approaching the victim."
+  },
+  {
+    "id": 4,
+    "question": "What does the cardiopulmonary resuscitation sequence start with?",
+    "options": [
+      "Airway",
+      "Breathing",
+      "Circulation",
+      "Drugs"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The CPR sequence starts with circulation (chest compressions), followed by airway and breathing."
+  },
+  {
+    "id": 5,
+    "question": "A 50-year-old man presented to the ER with complaints of chest pain. He suddenly collapsed and became unresponsive. His pulse was not recordable so you started chest compressions. Which of the following steps would you not perform according to the BLS algorithm?",
+    "options": [
+      "Defibrillation using Automated external defibrillator",
+      "Intubation using Laryngeal mask airway",
+      "Performing Head tilt – chin lift",
+      "Bag and mask ventilation"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Advanced airway management like laryngeal mask airways belong to ACLS rather than basic life support (BLS)."
+  },
+  {
+    "id": 6,
+    "question": "You witness a 40-year-old man suddenly collapse near the ER. He is unresponsive and you start chest compressions as his pulse is also not recordable. For maximum effectiveness, what should be the depth of your compressions?",
+    "options": [
+      "1 cm",
+      "2 cm",
+      "3 cm",
+      "5 cm"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• High-quality CPR in adults requires a compression depth of at least 5 cm (and up to 6 cm if using a feedback device)."
+  },
+  {
+    "id": 7,
+    "question": "In order to provide high-quality CPR, what should the rate of chest compressions per minute be?",
+    "options": [
+      "60-80",
+      "80-100",
+      "100-120",
+      "120-140"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Chest compressions for high-quality CPR should be performed at a rate of 100-120/minute."
+  },
+  {
+    "id": 8,
+    "question": "When providing CPR to an adult, what ratio of chest compressions to rescue breaths would you provide if there were 2 rescuers?",
+    "options": [
+      "15:1",
+      "15:2",
+      "30:1",
+      "30:2"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Adult CPR ratio is always 30:2 regardless of whether there are 1 or 2 rescuers. Pediatric ratios differ."
+  },
+  {
+    "id": 9,
+    "question": "For effective chest compression during CPR, where should the hands of the healthcare provider ideally be placed?",
+    "options": [
+      "Upper half of sternum",
+      "Middle third of sternum",
+      "Lower half of sternum",
+      "Upper third of sternum"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Hands should be placed on the lower half of the sternum (just above the xiphoid process) during chest compressions."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following can be considered as effective CPR?",
+    "options": [
+      "1, 2, 3, and 4",
+      "1, 2, and 4",
+      "2, 3, and 4",
+      "1 and 2 only"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Statement 1 incorrectly specifies rescue breath rate for adults as 10 breaths/min in relation to unspecified age context; statements 2, 3, and 4 correctly describe effective adult and pediatric CPR parameters."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following is not included in high-quality CPR?",
+    "options": [
+      "Compression depth of at least 5 cm",
+      "Rotate chest compressor every 3 mins",
+      "Avoid excessive ventilation",
+      "Compression – ventilation ratio of 30:2"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Chest compressors should be rotated every 2 minutes (or earlier if fatigued), not every 3 minutes."
+  },
+  {
+    "id": 12,
+    "question": "A 3-year-old child is brought to the casualty with a history of choking over a peanut. The child suddenly becomes unresponsive. What would you do as the next step of management?",
+    "options": [
+      "Give 5 back slaps",
+      "Give abdominal thrusts",
+      "Endotracheal intubation",
+      "Chest compressions"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• If a choking victim becomes unresponsive, call for help and immediately start CPR beginning with chest compressions."
+  },
+  {
+    "id": 13,
+    "question": "Identify the device shown in the image below.",
+    "options": [
+      "Automated External Desynchonizer",
+      "Automated External Defibrillator",
+      "Automated Electronic Defibrillator",
+      "Automated External decompressor"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The device is an Automated External Defibrillator (AED) used to detect and treat shockable cardiac rhythms.",
+    "image": "/images/anaesthesia/ch9_fig1.png"
+  },
+  {
+    "id": 14,
+    "question": "In a cardiac arrest patient, if intravenous access cannot be obtained, what is the next best way to administer epinephrine?",
+    "options": [
+      "Endotracheal route",
+      "Intramuscular",
+      "Intraosseous",
+      "Wait till intravenous access is made"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The intraosseous (IO) route is recommended by the AHA as the preferred alternative when IV access cannot be established."
+  },
+  {
+    "id": 15,
+    "question": "An unconscious 4-year-old child is brought to the ER. On examination, she is gasping but her pulse is not recordable. You start chest compressions and rescue breaths. As the child is not responding you want to start IV epinephrine, but you cannot obtain IV access. Which of the following sites is preferred for intraosseous access in this situation?",
+    "options": [
+      "Proximal Tibia",
+      "Sternum",
+      "Iliac crest",
+      "Proximal femur"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The proximal tibia is the preferred site of choice for intraosseous access in pediatric patients."
+  },
+  {
+    "id": 16,
+    "question": "According to the AHA 2020 guidelines for the Pediatric Basic and Advanced Life Support, which of the following statements is incorrect?",
+    "options": [
+      "Administer the initial dose of epinephrine within 5 minutes from the start of chest compressions",
+      "Cuffed endotracheal tubes are preferred for intubating infants and children",
+      "Routine use of cricoid pressure is recommended during endotracheal intubation",
+      "In infants the respiratory rate should be 20-30 breaths/minute"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Routine use of cricoid pressure is NOT recommended during endotracheal intubation of pediatric patients according to AHA 2020 guidelines."
+  },
+  {
+    "id": 17,
+    "question": "A 6-year-old girl is admitted to the pediatric ward for severe pneumonia. She suddenly becomes unresponsive. On examination, her pulse is not detectable. You immediately start cardiopulmonary resuscitation. What is the ratio of chest compressions to ventilation to be provided if there are 2 rescuers?",
+    "options": [
+      "15:1",
+      "15:2",
+      "30:1",
+      "30:2"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• For pediatric CPR with 2 or more rescuers, the compression-to-ventilation ratio is 15:2."
+  },
+  {
+    "id": 18,
+    "question": "An unresponsive child is brought to the ER. His BP is not recordable, pulse rate is 40 per minute. CPR is initiated but his SpO2 is 70% despite proper oxygenation and ventilation, and pulse rate is not improving. What is the next best step of management?",
+    "options": [
+      "IV atropine",
+      "IV epinephrine",
+      "IV dopamine",
+      "IV adenosine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Epinephrine is the drug of choice for treating symptomatic bradycardia in infants and children when ventilation and oxygenation fail to improve heart rate."
+  },
+  {
+    "id": 19,
+    "question": "A 5-year-old child is brought to the casualty after having suddenly collapsed while playing. Pulse is not recordable and CPR is started. After 2 minutes of CPR, the monitor shows ventricular fibrillation rhythm. What is the energy to be set for defibrillation?",
+    "options": [
+      "1 J/kg",
+      "2 J/kg",
+      "4 J/kg",
+      "6 J/kg"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• In a pediatric cardiac arrest, the initial energy dose for defibrillation is set at 2 J/kg for both monophasic and biphasic waveforms.\n• If a second shock is required, the energy is increased to 4 J/kg.\n• For adult defibrillation, monophasic defibrillators use 360 J and biphasic defibrillators use 120-200 J."
+  },
+  {
+    "id": 20,
+    "question": "You are providing basic resuscitative care to a newborn. After the initial management of airway, oxygenation, and IV access, you perform a 12 lead ECG as the heart rate is 190/minute. What is the cut-off value to determine increased QRS duration according to the AHA 2020 Guidelines for Pediatric Management of tachycardia with a pulse?",
+    "options": [
+      ">0.11 sec",
+      ">0.10 sec",
+      ">0.09 sec",
+      ">0.12 sec"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• According to AHA 2020 guidelines for pediatric tachycardia with a pulse, the cut-off value for an increased QRS duration is >0.09 seconds.\n• A narrow QRS duration (<=0.09 seconds) indicates a probable supraventricular tachycardia (SVT).\n• A wide QRS duration (>0.09 seconds) indicates possible ventricular tachycardia (VT).\n• Treatment depends on the presence or absence of cardiopulmonary compromise."
+  }
+]

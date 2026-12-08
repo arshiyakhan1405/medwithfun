@@ -1,0 +1,350 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is not a feature of diabetic ketoacidosis?",
+    "options": [
+      "Low serum sodium",
+      "High anion gap",
+      "Serum pH is < 7.4",
+      "Serum bicarbonate < 15 meq/L"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• In diabetic ketoacidosis (DKA), serum bicarbonate is usually < 15 meq/L.\n• Hyponatremia occurs as a result of osmotic fluid shift.\n• Normal sodium levels on admission indicate severe dehydration.\n• Serum pH is typically < 7.3."
+  },
+  {
+    "id": 2,
+    "question": "A 19-year-old woman with a history of type 1 diabetes is brought to the ER with confusion, vomiting, and abdominal pain. Investigations show blood glucose of 520 mg/dl and urine positive for ketone bodies. Which of the following is the drug of choice?",
+    "options": [
+      "Regular insulin",
+      "Lente insulin",
+      "Insulin glargine",
+      "70/30 insulin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Short-acting insulin, specifically regular insulin, is the drug of choice for controlling hyperglycemia in DKA.\n• Intermediate, long-acting insulins, and oral hypoglycemic agents are never used in initial management.\n• IV regular insulin helps correct hyperglycemia and metabolic acidosis while monitoring potassium levels."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following is the leading cause of death in children with diabetic ketoacidosis?",
+    "options": [
+      "Acute respiratory distress syndrome",
+      "Cardiac arrhythmia",
+      "Cerebral edema",
+      "Acute kidney injury"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Cerebral edema is the leading cause of mortality in children with DKA.\n• It results from rapid reduction in effective osmolarity and fluid shifts from the extracellular to intracellular space during treatment.\n• Other complications of DKA include cardiac arrhythmias, ARDS, and acute kidney injury."
+  },
+  {
+    "id": 4,
+    "question": "A patient with diabetic ketoacidosis has severe abdominal pain. Which of the following is recommended test to rule out acute pancreatitis?",
+    "options": [
+      "Lipase",
+      "Elastase",
+      "Amylase",
+      "Trypsinogen"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Severe abdominal pain in DKA can mimic acute pancreatitis.\n• Serum lipase is the best test to rule out acute pancreatitis and must be confirmed by imaging.\n• Serum amylase is an unreliable indicator due to associated hyperamylasemia of salivary origin."
+  },
+  {
+    "id": 5,
+    "question": "A 15-year-old boy presents with persistent vomiting for one day. Laboratory investigations reveal the following. What is the best sequence of management?",
+    "options": [
+      "Start IV fluids, administer IV regular insulin, and then correct hypokalemia",
+      "Start IV fluids, administer subcutaneous bolus of insulin and correct hypokalemia concurrently",
+      "Start IV fluids and correct hypokalemia first, then administer IV regular insulin",
+      "Administer IV regular insulin with KCl first , then start IV fluids once the K+ level is corrected"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• This clinical scenario is suggestive of diabetic ketoacidosis (DKA).\n• IV fluids must be started first upon confirmation.\n• If initial serum potassium is < 3.3 mEq/L, insulin should only be administered after potassium correction to prevent severe worsening of hypokalemia."
+  },
+  {
+    "id": 6,
+    "question": "Distinguishing features between hyperglycemic hyperosmolar state and diabetic ketoacidosis include all of the following except:",
+    "options": [
+      "Ketosis",
+      "Anion gap",
+      "Hypotension",
+      "Arterial pCO2"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Hypotension and tachycardia are common features of both HHS and DKA.\n• In DKA, insulin deficiency leads to increased free fatty acids and ketone body formation, resulting in ketosis and high anion gap metabolic acidosis.\n• In HHS, some insulin is available, preventing significant ketogenesis and keeping pH and pCO2 normal."
+  },
+  {
+    "id": 7,
+    "question": "An elderly man is brought to the hospital with confusion and drowsiness. His son says that he has been urinating more frequently than normal and eating very little over the past 1 week. Capillary blood glucose is 800 mg/dl. Which of the following would not be seen in this patient?",
+    "options": [
+      "Serum osmolality > 350 mOsm/L",
+      "Normal pH",
+      "Kussmaul breathing",
+      "Prerenal azotemia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical scenario describes Hyperglycemic Hyperosmolar State (HHS).\n• Kussmaul breathing is a feature of DKA due to metabolic acidosis, not HHS.\n• Features of HHS include severe hyperglycemia (> 600 mg/dl), high serum osmolality, normal pH and ketones, and prerenal azotemia."
+  },
+  {
+    "id": 8,
+    "question": "What is the most common pattern of dyslipidemia associated with diabetes mellitus?",
+    "options": [
+      "Increased triglycerides and decreased HDL",
+      "Increased LDL and decreased HDL",
+      "Increased VLDL and decreased HDL",
+      "Increased triglycerides and increased VLDL"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Dyslipidemia commonly occurs in type 2 diabetes mellitus.\n• The classic pattern is increased triglycerides due to increased VLDL production and decreased HDL levels.\n• Although LDL levels are not markedly increased, existing LDL molecules are more atherogenic due to glycation and oxidation."
+  },
+  {
+    "id": 9,
+    "question": "Dyslipidemia is more commonly associated with which of the following?",
+    "options": [
+      "Type 2 diabetes mellitus",
+      "Type 1 diabetes mellitus",
+      "Maturity onset diabetes of the young",
+      "Gestational diabetes mellitus"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Dyslipidemia is most frequently associated with type 2 diabetes mellitus.\n• It is less common in type 1 and gestational diabetes, and typically not associated with MODY.\n• Saroglitazar is an advanced dual PPAR-alpha and gamma agonist used to manage diabetic dyslipidemia and hyperglycemia."
+  },
+  {
+    "id": 10,
+    "question": "You have started a 40-year-old man on treatment for type 2 diabetes mellitus and dyslipidemia. Which of the following is not an appropriate target for this patient?",
+    "options": [
+      "HbA1c < 7 %",
+      "Blood pressure < 130 / 80 mmHg",
+      "Triglycerides < 150 mg/dL",
+      "Postprandial plasma glucose < 200 mg/dL"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• According to ADA guidelines, the postprandial plasma glucose target is < 180 mg/dL in adults with diabetes.\n• Target HbA1c is < 7% and blood pressure target is < 130/80 mm Hg for younger or high-risk patients.\n• Target triglyceride level is recommended to be < 150 mg/dL."
+  },
+  {
+    "id": 11,
+    "question": "A middle-aged patient with type 2 diabetes is diagnosed with essential hypertension. What is the antihypertensive drug of choice?",
+    "options": [
+      "Losartan",
+      "Hydrochlorothiazide",
+      "Atenolol",
+      "Amlodipine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• ACE inhibitors or ARBs (such as Losartan) are the first-line antihypertensive agents in diabetic patients.\n• They provide nephroprotection and reduce both macrovascular and microvascular complications.\n• They are contraindicated in chronic kidney disease if they cause a further significant decline in GFR."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following is the earliest manifestation of diabetic nephropathy?",
+    "options": [
+      "Microalbuminuria",
+      "Increased glomerular filtration rate",
+      "Decreased glomerular filtration rate",
+      "Increased urine PCR"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The earliest functional manifestation of diabetic nephropathy is an increase in the glomerular filtration rate (GFR).\n• This occurs due to glomerular hyperperfusion and renal hypertrophy.\n• Subsequent stages include microalbuminuria, macroalbuminuria, and eventually end-stage renal disease."
+  },
+  {
+    "id": 13,
+    "question": "A 15-year-old boy has been treated for type 1 diabetes mellitus since the age of 10 years. His physician decides to begin screening for diabetic nephropathy. Which of the following is not always a reliable indicator of this condition?",
+    "options": [
+      "Long duration of diabetes",
+      "Albuminuria of 30-300 mg/day",
+      "Presence of diabetic retinopathy",
+      "Reduced glomerular filtration rate"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Albuminuria of 30-300 mg/day (microalbuminuria) can be variable and unreliable for diagnosis.\n• Non-albuminuric diabetic nephropathy can occur, and albuminuria can regress in type 1 diabetics.\n• Nephropathy diagnosis relies on persistent micro/macroalbuminuria, reduced GFR, and long duration of diabetes."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following statements about diabetic nephropathy is true?",
+    "options": [
+      "Pancreatic transplantation can improve proteinuria at an early stage",
+      "Strict glycemic control is unlikely to prevent microalbuminuria",
+      "Dietary protein restriction can benefit diabetic patients with albuminuria",
+      "Microalbuminuria is not an indicator of long-term cardiovascular morbidity"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Pancreatic transplantation can improve proteinuria and reverse early-stage diabetic nephropathy lesions.\n• Strict glycemic control significantly prevents or reverses microalbuminuria.\n• Microalbuminuria is a strong indicator of long-term cardiovascular morbidity."
+  },
+  {
+    "id": 15,
+    "question": "A 50-year-old man with type 2 diabetes mellitus is found to have a 24-hour urinary albumin of 250 mg. Which of the following drugs may be prescribed to reduce the progression of this condition?",
+    "options": [
+      "Hydrochlorothiazide",
+      "Enalapril",
+      "Amiloride",
+      "Eplerenone"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• ACE inhibitors (such as Enalapril) or ARBs are recommended to reduce the progression of diabetic nephropathy.\n• They reduce albuminuria and mitigate the associated decline in GFR.\n• Management includes control of blood sugar, blood pressure, and RAAS system inhibition."
+  },
+  {
+    "id": 16,
+    "question": "A pathologist is studying a renal biopsy sample from a patient with suspected diabetic nephropathy. Which of the following biopsy findings is pathognomonic for this condition?",
+    "options": [
+      "Diffuse glomerulosclerosis",
+      "Nodular glomerulosclerosis",
+      "Armani-Ebstein reaction",
+      "Basement membrane thickening"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The characteristic and pathognomonic lesion of diabetic nephropathy is nodular glomerulosclerosis, also known as Kimmelstiel-Wilson nodules.\n• Other non-specific findings include GBM thickening, diffuse glomerulosclerosis, fibrin caps, and capsular drops."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following types of renal tubular acidosis can develop in individuals with diabetes mellitus?",
+    "options": [
+      "Type I RTA",
+      "Type II RTA",
+      "Type III RTA",
+      "Type IV RTA"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Type IV renal tubular acidosis (RTA) can occur in patients with diabetes mellitus types 1 and 2.\n• Type IV RTA is caused by hyporeninemic hypoaldosteronism due to impaired prorenin conversion and volume expansion.\n• It leads to hyperkalemia and acidemia, which can be exacerbated by ACEIs and ARBs."
+  },
+  {
+    "id": 18,
+    "question": "A 45-year-old man has been diagnosed with type 2 diabetes mellitus. When should you refer him to an ophthalmologist?",
+    "options": [
+      "Within one year of diagnosis",
+      "Immediately at the time of diagnosis",
+      "Within five years of diagnosis",
+      "Within three years of diagnosis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Patients with type 2 diabetes should undergo a comprehensive ophthalmological examination for diabetic retinopathy immediately at the time of diagnosis.\n• In type 1 diabetes, screening is recommended within 3 to 5 years after diagnosis.\n• Annual follow-up fundal examinations are recommended thereafter for both types."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following patients would you screen for diabetic retinopathy?",
+    "options": [
+      "2, 4, 5",
+      "1, 4, 5",
+      "2, 3, 5",
+      "1, 2, 4"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Screening for diabetic retinopathy should be initiated at the time of diagnosis in patients with type 2 diabetes because of the long asymptomatic latent period.\n• In type 1 diabetes mellitus, retinopathy screening is typically recommended starting 3 to 5 years after diagnosis.\n• Retinopathy correlates strongly with nephropathy and develops in approximately 50-80% of patients within 20 years of onset."
+  },
+  {
+    "id": 20,
+    "question": "What is the most common clinical presentation of diabetic neuropathy?",
+    "options": [
+      "Autonomic neuropathy",
+      "Mononeuropathy",
+      "Distal polyneuropathy",
+      "Polyradiculopathy"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Distal symmetric polyneuropathy is the most common presentation of diabetic neuropathy.\n• It classically manifests with bilateral sensory loss, paresthesias, and pain in a stocking-and-glove distribution.\n• It serves as a major contributing factor to the development of diabetic foot ulcers."
+  },
+  {
+    "id": 21,
+    "question": "Which of the following findings in a diabetic patient is self-limiting?",
+    "options": [
+      "Macular edema",
+      "Peripheral neuropathy",
+      "Amyotrophy",
+      "Macroalbuminuria"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Diabetic amyotrophy (diabetic lumbosacral radiculoplexus neuropathy) presents with severe asymmetric proximal leg pain followed by weakness of the hip flexors and quadriceps.\n• It is characteristically a self-limiting condition that typically resolves spontaneously over 6 to 12 months.\n• Macular edema, macroalbuminuria, and peripheral sensory neuropathy do not spontaneously regress and require directed therapy."
+  },
+  {
+    "id": 22,
+    "question": "You are evaluating a 65-year-old diabetic woman who has been admitted following a seizure. On admission, she was unconscious, and random blood glucose at admission was 37 mg/dl. The hypoglycemia was corrected and she regained consciousness. The woman says that she had felt normal and had no other symptoms prior to the onset of seizures. What is the likely cause of this presentation?",
+    "options": [
+      "Medication change from metformin to insulin",
+      "Insulin resistance",
+      "Autonomic neuropathy",
+      "Concurrent use of thiazide diuretics"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Diabetic autonomic neuropathy causes hypoglycemia unawareness by blunting the sympathoadrenal surge that typically generates adrenergic warning signs (tremor, palpitations, diaphoresis).\n• Without these warning signs, patients progress directly to neuroglycopenic symptoms, such as confusion, loss of consciousness, or seizures.\n• Beta-blocker therapy can also mask adrenergic signs and produce a similar picture."
+  },
+  {
+    "id": 23,
+    "question": "You are counselling a patient with longstanding, poorly-controlled diabetes mellitus. Advising tight glycemic control in this patient would not improve which of the following?",
+    "options": [
+      "Neuropathy",
+      "Retinopathy",
+      "Peripheral vascular disease",
+      "Nephropathy"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Tight glycemic control significantly reduces the onset and progression of microvascular complications (retinopathy, nephropathy, and neuropathy).\n• In contrast, strict glycemic control has little to no significant impact on reversing or improving established macrovascular complications, such as peripheral vascular disease, myocardial infarction, or stroke."
+  },
+  {
+    "id": 24,
+    "question": "Which among the following statements explains Legacy effect and metabolic memory?",
+    "options": [
+      "1 and 5",
+      "1 and 2",
+      "2 and 3",
+      "4 and 5"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The legacy effect (metabolic memory) describes how early, intensive glycemic control provides sustained protection against long-term microvascular and macrovascular complications, even if subsequent control is suboptimal.\n• Similarly, an initial period of poor glycemic control leaves a lasting imprint that elevates the future risk of chronic complications despite later intervention."
+  },
+  {
+    "id": 25,
+    "question": "A patient with chronic diabetes presents to the OPD for his annual checkup. A small painless ulcer is noted over his right foot. His BMI is 33 kg/m2. All of the following factors can be implicated in the causation of his foot ulcer except:",
+    "options": [
+      "Venous stasis",
+      "Neuropathy",
+      "Immunosuppression",
+      "Ischemia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Diabetic foot ulcers develop primarily via a triad of peripheral neuropathy (loss of protective sensation), peripheral ischemia (arterial disease), and impaired immune defense/healing.\n• Venous stasis causes venous ulcers (classically near the medial malleolus) and is not directly implicated in the pathogenesis of classic diabetic neuropathic or neuroischemic foot ulcers."
+  },
+  {
+    "id": 26,
+    "question": "A 25-year-old diabetic woman presents to the OPD with the following skin lesions. What is the likely diagnosis?",
+    "options": [
+      "Necrolytic migratory erythema",
+      "Diabetic dermopathy",
+      "Necrobiosis lipoidica",
+      "Granuloma annulare"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Necrobiosis lipoidica diabeticorum is a chronic granulomatous disorder that classically affects the pretibial regions of young females with diabetes.\n• Lesions begin as erythematous papules that expand into well-demarcated plaques with yellowish, atrophic, waxy centers and prominent telangiectasias.\n• Necrolytic migratory erythema is associated with glucagonoma, while diabetic dermopathy manifests as hyperpigmented atrophic macules ('shin spots')."
+  },
+  {
+    "id": 27,
+    "question": "Patients with diabetes mellitus are at a higher risk of developing all of the following infections except:",
+    "options": [
+      "Malignant otitis externa",
+      "Rhinocerebral mucormycosis",
+      "Emphysematous pyelonephritis",
+      "Emphysematous appendicitis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Patients with diabetes mellitus have an increased susceptibility to specific severe infections, including malignant external otitis (often due to Pseudomonas aeruginosa), rhinocerebral mucormycosis, emphysematous cholecystitis, and emphysematous pyelonephritis.\n• Emphysematous appendicitis is extremely uncommon and is not considered a characteristic diabetic-associated infection."
+  },
+  {
+    "id": 28,
+    "question": "A morbidly obese diabetic woman is not responsive to metformin therapy. She has a history of pancreatitis and family history of bladder cancer. She does not want to take injections. Which of the following would be suitable to reduce her glucose levels?",
+    "options": [
+      "Sitagliptin",
+      "Pioglitazone",
+      "Canagliflozin",
+      "Liraglutide"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Canagliflozin is an oral SGLT-2 inhibitor that promotes glycemic control and weight reduction without increasing the risk of pancreatitis or bladder cancer.\n• DPP-4 inhibitors (sitagliptin) and GLP-1 receptor agonists (liraglutide) carry warnings or contraindications in patients with a history of pancreatitis; liraglutide is also an injectable.\n• Pioglitazone is linked to weight gain, fluid retention, and an increased risk of bladder cancer."
+  },
+  {
+    "id": 29,
+    "question": "Which of the following anti-diabetic drugs should be stopped in a patient with a creatinine of 5.6 mg/dL?",
+    "options": [
+      "Metformin",
+      "Linagliptin",
+      "Metoprolol",
+      "Insulin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Metformin is strictly contraindicated in severe renal impairment (eGFR < 30 mL/min or serum creatinine > 1.4-1.5 mg/dL) due to the high risk of metformin-associated lactic acidosis.\n• Linagliptin is primarily eliminated by the enterohepatic route and does not require dose adjustments or discontinuation in renal failure.\n• Insulin remains safe and effective in renal failure, though dosages must be titrated downward due to decreased renal clearance."
+  }
+]

@@ -1,0 +1,208 @@
+[
+  {
+    "id": 1,
+    "question": "What is the most common cause of secondary Sjogren's syndrome?",
+    "options": [
+      "Systemic lupus erythematosus",
+      "Rheumatoid arthritis",
+      "Scleroderma",
+      "Primary biliary cirrhosis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Rheumatoid arthritis is the most common cause of secondary Sjogren's syndrome. Other associations include systemic lupus erythematosus, scleroderma, mixed connective tissue disease, primary biliary cirrhosis, vasculitis, and chronic active hepatitis C."
+  },
+  {
+    "id": 2,
+    "question": "Which is the most common extraglandular manifestation seen in patients diagnosed with Sjogren's syndrome?",
+    "options": [
+      "Primary biliary cirrhosis",
+      "Vasculitis",
+      "Arthritis",
+      "Renal tubular acidosis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Arthralgia or arthritis is the most common extraglandular manifestation of Sjogren's syndrome, typically non-erosive and can lead to Jaccoud's arthropathy. Other features include Raynaud's phenomenon, interstitial lung disease (NSIP), type 1 renal tubular acidosis, primary biliary cirrhosis, and MALT lymphoma."
+  },
+  {
+    "id": 3,
+    "question": "A middle-aged woman presented with complaints of persistent dry eyes and dry mouth since past few months. On examination, dry mucous membranes, bilateral parotid region swelling, and conjunctivitis were noted. This condition is associated with which of the following?",
+    "options": [
+      "HLA-DR2",
+      "HLA-DR4",
+      "HLA-DR3",
+      "HLA-B27"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The clinical presentation of dry eyes, dry mouth, parotid swelling, and conjunctivitis points to Sjogren's syndrome, which is strongly associated with the HLA-DR3 allele."
+  },
+  {
+    "id": 4,
+    "question": "A software engineer presented with complaints of dryness and itching of eyes on staring at his laptop screen. On examination, parotid swelling was noted and the test shown below was positive. The serology of this patient is likely to be positive for which of the following antibodies?",
+    "options": [
+      "Anti topoisomerase",
+      "Anti centromere",
+      "Anti U1-RNP",
+      "Anti Ro/SS-A"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The presentation of dry eyes, parotid swelling, and a positive Schirmer test indicates Sjogren's syndrome, which is associated with Anti-Ro/SS-A and Anti-La/SS-B antibodies. The presence of these antibodies indicates extraglandular involvement and poor prognosis.",
+    "image": "/images/medicine/ch36_fig1.png"
+  },
+  {
+    "id": 5,
+    "question": "A 55-year-old woman presents with dry mouth, and difficulty swallowing solid food. Physical examination finds enlargement of her parotid glands along with marked dryness of her buccal mucosa. Laboratory examination finds the presence of both SS-A and SS-B antibodies. Which of the following statements is not true about this condition?",
+    "options": [
+      "About 75% of patients have rheumatoid factor",
+      "Patients are at high risk for development of B-cell lymphomas",
+      "Glomerular lesions are common",
+      "Lacrimal gland is a major target for this disease"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Glomerular lesions are extremely rare in Sjogren's syndrome. The disease predominantly affects lacrimal and salivary glands via lymphocytic infiltration (primarily activated CD4+ helper T cells). Rheumatoid factor is seen in about 75% of patients, and there is a high risk of B-cell lymphomas (MALToma)."
+  },
+  {
+    "id": 6,
+    "question": "A 35-year-old woman presented with complaints of thickening of her skin and the finding shown below. On workup, ANA was positive and immunofluorescence showed nucleolar pattern. What is the most common extracutaneous manifestation associated with her condition?",
+    "options": [
+      "Pulmonary fibrosis",
+      "Myositis",
+      "Scleroderma renal crisis",
+      "Raynaud's phenomenon"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The clinical presentation and image suggest microstomia and systemic sclerosis (scleroderma). Raynaud's phenomenon is the most common extracutaneous manifestation of systemic sclerosis, typically preceding other symptoms in a significant majority of cases.",
+    "image": "/images/medicine/ch36_fig2.png"
+  },
+  {
+    "id": 7,
+    "question": "A 14-year-old girl has the pallor of extremities followed by pain and cyanosis on exposure to cold. Which of the following diseases is she likely to develop in the later stages of life?",
+    "options": [
+      "Myasthenia gravis",
+      "Scleroderma",
+      "Mikulicz syndrome",
+      "Dermatomyositis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The patient has Raynaud's phenomenon, which is seen in virtually all patients with systemic sclerosis (scleroderma) and often precedes other symptoms by years, pointing to a high risk of developing scleroderma later in life."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following statements is false about Raynaud's phenomenon?",
+    "options": [
+      "Secondary Raynaud's is associated with more severe symptoms",
+      "Secondary Raynaud's develops predominantly after the age of 30 years",
+      "Primary Raynaud's is usually ANA negative",
+      "Primary Raynaud's is associated with digital tissue necrosis and ulcers"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Digital tissue necrosis, ulcers, and gangrene are associated with secondary Raynaud's phenomenon, not primary Raynaud's. Primary Raynaud's occurs in young women (<30 years), has no underlying cause, is usually ANA negative, and has less severe symptoms without tissue necrosis."
+  },
+  {
+    "id": 9,
+    "question": "What is the most common histological pattern of interstitial lung disease seen in patients with systemic sclerosis?",
+    "options": [
+      "Non specific interstitial pneumonia",
+      "Usual interstitial pneumonia",
+      "Desquamative interstitial pneumonia",
+      "Cryptogenic organizing pneumonia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The most common histological pattern of interstitial lung disease in systemic sclerosis (scleroderma) is non-specific interstitial pneumonia (NSIP), which commonly affects the lower lobes and presents with ground-glass opacities."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following drugs are implicated in systemic sclerosis-like illness?",
+    "options": [
+      "1, 3, and 4",
+      "2, 3, and 5",
+      "1, 4, and 5",
+      "2, 4, and 5"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Drugs and chemicals implicated in systemic sclerosis-like illness include bleomycin, pentazocine, cocaine, L-tryptophan-containing dietary supplements, heavy metals, polyvinyl chloride (PVC), toluene, and trichloroethylene."
+  },
+  {
+    "id": 11,
+    "question": "A 38-year-old woman presents with ulceration over her fingers. She has history of Raynaud's phenomenon and GERD since 3 years. Which of the following can be used as a screening test for her condition?",
+    "options": [
+      "Antinuclear antibody (ANA)",
+      "Anti centromere antibody",
+      "Anti topoisomerase I (Scl-70)",
+      "Anti-cardiolipin antibody"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Digital ulcers, Raynaud's phenomenon, and GERD strongly suggest systemic sclerosis. Antinuclear antibody (ANA) is the preferred screening test due to its highest sensitivity across both limited and diffuse variants."
+  },
+  {
+    "id": 12,
+    "question": "A 47-year-old woman presents with complaints of swollen fingers, heartburn, and occasional joint pains. She gives a history suggestive of Raynaud's phenomenon. Physical examination reveals taut, thickened skin over her hands and fingers with limited mobility. The presence of which of the following antibodies will confirm her diagnosis?",
+    "options": [
+      "Antinuclear antibody",
+      "Anticentromere antibody",
+      "Anti-topoisomerase I antibody",
+      "Anti-RNA polymerase III antibody"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The presentation of sclerodactyly, Raynaud's phenomenon, GERD, and arthralgia suggests limited cutaneous systemic sclerosis (lcSSc). Anticentromere antibody (ACA) is highly specific and confirms this diagnosis."
+  },
+  {
+    "id": 13,
+    "question": "A 53-year-old woman presented with thickening of skin over the trunk and proximal parts of the limbs. On workup, her serology was found to be positive for anti-topoisomerase I. Which of the following features is not likely to be associated with her condition?",
+    "options": [
+      "Severe arthralgia",
+      "Critical limb ischemia",
+      "Interstitial lung disease",
+      "Carpal tunnel syndrome"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Skin thickening over the trunk and proximal limbs along with anti-topoisomerase I antibodies is indicative of diffuse cutaneous systemic sclerosis (dcSSc). Critical limb ischemia is commonly associated with limited cutaneous systemic sclerosis (lcSSc), not dcSSc."
+  },
+  {
+    "id": 14,
+    "question": "Which among the following is more common in limited cutaneous systemic sclerosis when compared to diffuse cutaneous systemic sclerosis?",
+    "options": [
+      "Esophageal dysmotility",
+      "Myopathy",
+      "Interstitial lung disease",
+      "Scleroderma renal crisis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Esophageal dysmotility is more commonly seen in limited cutaneous systemic sclerosis (lcSSc) compared to diffuse cutaneous systemic sclerosis (dcSSc). Conversely, myopathy, interstitial lung disease, and scleroderma renal crisis are more common in dcSSc."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following is not a component of CREST syndrome?",
+    "options": [
+      "Calcinosis cutis",
+      "Renal failure",
+      "Esophageal dysmotility",
+      "Sclerodactyly"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Renal failure (specifically scleroderma renal crisis) is not a component of CREST syndrome. CREST syndrome includes calcinosis cutis, Raynaud's phenomenon, esophageal dysmotility, sclerodactyly, and telangiectasia."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following antibodies is likely to be positive in patients who develop scleroderma renal crisis?",
+    "options": [
+      "Anti centromere",
+      "Anti Ku",
+      "Anti U1-RNP",
+      "Anti RNA polymerase III"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Anti-RNA polymerase III antibody is strongly associated with scleroderma renal crisis, a medical emergency characterized by accelerated hypertension, acute kidney injury, and renal failure."
+  },
+  {
+    "id": 17,
+    "question": "An elderly man presents to the ER with severe headache, blurring of vision, and oliguria. Examination reveals BP of 200/100mmHg and papilledema. Skin thickening is noted over his hands, with contractures in the wrist and fingers. Investigations reveal serum creatinine of 3mg/dL and peripheral smear shows schistocytes. What is the drug of choice?",
+    "options": [
+      "Direct renin inhibitors",
+      "ACE inhibitors",
+      "Steroids",
+      "Calcium channel blockers"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The clinical scenario is classic for scleroderma renal crisis, presenting with accelerated hypertension, acute renal failure, and microangiopathic hemolytic anemia. The drug of choice is ACE inhibitors. Steroids should be avoided as they increase the risk of this complication."
+  }
+]

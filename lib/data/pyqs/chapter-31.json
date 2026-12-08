@@ -1,0 +1,230 @@
+[
+  {
+    "id": 1,
+    "question": "Identify the anaplerotic reaction among the following?",
+    "options": [
+      "Conversion of pyruvate to Acetyl CoA",
+      "Conversion of pyruvate to Oxaloacetate",
+      "Conversion of pyruvate to Acetaldehyde",
+      "Conversion of pyruvate to Lactic acid"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The conversion of pyruvate to oxaloacetate is an anaplerotic reaction catalyzed by pyruvate carboxylase.\n• It forms intermediates of metabolic pathways and maintains adequate oxaloacetate concentration for condensation with Acetyl-CoA."
+  },
+  {
+    "id": 2,
+    "question": "True regarding mitochondrial DNA is:",
+    "options": [
+      "One set from each parents",
+      "It has a higher mutation rate than nuclear DNA",
+      "It codes for more than 25% of oxidative phosphorylation proteins",
+      "It has 3 X 10^9 base pairs"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Mitochondrial DNA is circular, double-stranded, and has a mutation rate 5-10 times higher than nuclear DNA.\n• It has 16,569 base pairs and codes for about 20% of oxidative phosphorylation proteins."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following is Thermogenic food",
+    "options": [
+      "High fat diet",
+      "It does not depend on the macronutrients",
+      "High protein diet",
+      "High carbohydrate diet"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A high protein diet leads to a higher rate of protein turnover, which is ATP expensive and increases diet-induced thermogenesis."
+  },
+  {
+    "id": 4,
+    "question": "Klenow fragment lacks the activity of",
+    "options": [
+      "3'->5' Exonuclease",
+      "5'->3' Exonuclease",
+      "5'->3' DNA polymerase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "DNA polymerase I has polymerase activity along with both 3'->5' and 5'->3' exonuclease activities.\n• When the 5'->3' exonuclease domain is removed, the remaining fragment is called the Klenow fragment, which lacks 5'->3' exonuclease activity."
+  },
+  {
+    "id": 5,
+    "question": "In SCID, what type of DNA repair is defective:",
+    "options": [
+      "Base excision repair",
+      "Nucleotide excision repair",
+      "Mismatch Repair",
+      "Non-homologous end joining repair"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Severe combined immunodeficiency (SCID) is caused by a defect in non-homologous end joining repair."
+  },
+  {
+    "id": 6,
+    "question": "A 10-year-old boy rapidly develops hypoglycemia after moderate activity. Blood examination reveals raised levels of ketone bodies, lactic acid, and triglycerides. On examination, the liver and kidneys are found to be enlarged. Histopathology of the liver shows deposits of glycogen in an excess amount. What is the diagnosis?",
+    "options": [
+      "von Gierke's disease",
+      "Pompe's disease",
+      "McArdle's disease",
+      "Cori's disease"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Von Gierke's disease (Type I glycogen storage disease) is caused by a deficiency of glucose-6-phosphatase.\n• It presents with hypoglycemia, lactic acidosis, hyperuricemia, hyperlipidemia, and hepatorenomegaly."
+  },
+  {
+    "id": 7,
+    "question": "Which one of the following is not involved in iron metabolism:",
+    "options": [
+      "Ceruloplasmin",
+      "Hepcidin",
+      "Transthyretin",
+      "Transferrin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Transthyretin transports thyroxine and retinol-binding protein and has no role in iron metabolism.\n• Hepcidin, ceruloplasmin, and transferrin are all involved in iron homeostasis and transport."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following amino acids is not formed after post-translational modification?",
+    "options": [
+      "Selenocysteine",
+      "Triiodothyronine",
+      "Hydroxy proline",
+      "Hydroxylysine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Selenocysteine is formed by co-translational modification, being coded by the UGA stop codon via a SECIS element.\n• Hydroxyproline, hydroxylysine, and triiodothyronine are formed by true post-translational modifications."
+  },
+  {
+    "id": 9,
+    "question": "Which test will be positive in starvation state in urine?",
+    "options": [
+      "Benedict test and heat coagulation test",
+      "Heat coagulation test",
+      "Rothera's test",
+      "Heat coagulation test and Rothera's test"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Starvation leads to increased ketogenesis, resulting in ketonuria which is detected in urine using Rothera's test."
+  },
+  {
+    "id": 10,
+    "question": "Identify the marked bond:",
+    "options": [
+      "Ionic bond",
+      "Covalent bond",
+      "Hydrogen bond",
+      "Phosphodiester Bond"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The complementary nitrogenous bases in a DNA double helix are linked by hydrogen bonds (e.g., A=T and C≡G).",
+    "image": "/images/pyqs/ch31_fig1.png"
+  },
+  {
+    "id": 11,
+    "question": "Which among the following serves as cofactor for Glycogen phosphorylase:",
+    "options": [
+      "Thiamine",
+      "Niacin",
+      "Pyridoxal Phosphate",
+      "Biotin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Pyridoxal phosphate (PLP) serves as a catalytically important cofactor for glycogen phosphorylase."
+  },
+  {
+    "id": 12,
+    "question": "Glucosamines are used in which of the following conditions:",
+    "options": [
+      "Arthritis",
+      "Niemann Pick disease",
+      "Alzheimer's disease",
+      "Cancer"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Glucosamines are amino sugars that form a major component of glycosaminoglycans and proteoglycans like aggrecan in cartilage, making them protective against arthritis."
+  },
+  {
+    "id": 13,
+    "question": "Which of the following site does the restriction enzyme act when RFLP is used in-order to identify the five different species of staphylococci in a surgical ICU?",
+    "options": [
+      "ATGGAC-TACGTG",
+      "GATATC- CTATAG",
+      "TAGATA-ATCTCT",
+      "AATATA-TATAAT"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Restriction endonucleases act at specific palindromic sequences.\n• GATATC-CTATAG is a palindromic sequence and serves as the restriction site."
+  },
+  {
+    "id": 14,
+    "question": "Thiamine deficiency results in decreased energy production, because TPP _______",
+    "options": [
+      "Interferes with alcohol metabolism",
+      "Interferes with transketolase activity",
+      "Is coenzyme for pyruvate and alpha ketoglutarate dehydrogenase",
+      "Interferes with energy production from amino acids"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Thiamine pyrophosphate (TPP) is an essential coenzyme for pyruvate dehydrogenase and alpha-ketoglutarate dehydrogenase, which generate NADH for ATP production."
+  },
+  {
+    "id": 15,
+    "question": "A young patient came with complaints of acute abdominal pain on and off and tingling sensation of limbs and at times weakness of limbs. She had a history of eating paint from the wall of a newly built house. Which of the following enzyme defect will be the cause of her condition?",
+    "options": [
+      "ALA synthase",
+      "ALA dehydratase",
+      "Heme synthase",
+      "Coproporphyrinogen oxidase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Eating paint from newly built houses suggests lead poisoning, which potently inhibits ALA dehydratase and ferrochelatase, most severely affecting ALA dehydratase."
+  },
+  {
+    "id": 16,
+    "question": "Under anaerobic metabolism which of the following substrates yields 3 molecules of ATP?",
+    "options": [
+      "Glycogen",
+      "Amino acid",
+      "Glucose",
+      "Galactose"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Glycogen breakdown yields glucose-6-phosphate directly, bypassing the hexokinase step and saving one ATP.\n• Anaerobic glycolysis of glycogen thus yields a net of 3 ATPs compared to 2 ATPs from free glucose."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following is the reason for using phenylbutyrate in urea cycle disorders?",
+    "options": [
+      "It maintains renal output",
+      "It scavenges nitrogen",
+      "It maintains energy production",
+      "It activates enzymes"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Phenylbutyrate acts as a nitrogen scavenger by combining with glutamine to form phenylacetylglutamine, which is easily excreted by the kidneys."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following can alter the gene expression by methylation and acetylation but not change the gene sequence?",
+    "options": [
+      "Mutation",
+      "Epigenetics",
+      "Translocation",
+      "Inversion"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Epigenetics refers to heritable changes in gene expression that regulate transcription without altering the underlying DNA sequence."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following is not seen in low insulin-glucagon ratio?",
+    "options": [
+      "Glycogen breakdown",
+      "Ketogenesis",
+      "Glycogen storage",
+      "Gluconeogenesis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A low insulin/glucagon ratio is characteristic of the fasting state, where glycogen breakdown, gluconeogenesis, and ketogenesis are increased, while glycogen storage is decreased."
+  }
+]

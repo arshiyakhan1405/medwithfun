@@ -1,0 +1,183 @@
+[
+  {
+    "id": 1,
+    "question": "Oxygen comes from alveoli to blood by ______.",
+    "options": [
+      "Osmosis",
+      "Active transport",
+      "Diffusion",
+      "Receptor mediated"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Oxygen diffuses from the alveoli into the pulmonary capillary blood down its partial pressure/concentration gradient.\n• This is a passive process that does not require ATP.\n• Gas exchange across the respiratory membrane is governed by Fick's law of diffusion."
+  },
+  {
+    "id": 2,
+    "question": "What is the time taken (in seconds) for blood to traverse the pulmonary capillaries at rest?",
+    "options": [
+      "1.0",
+      "0.1",
+      "0.3",
+      "0.75"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The transit time for a red blood cell through the pulmonary capillaries is approximately 0.75 seconds at rest.\n• During strenuous exercise, this transit time decreases to 0.3 seconds or less due to increased cardiac output and capillary recruitment."
+  },
+  {
+    "id": 3,
+    "question": "What is the percentage of systemic cardiac output which bypasses the pulmonary circulation (physiological shunt)?",
+    "options": [
+      "5",
+      "2",
+      "10",
+      "15"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The physiological shunt normally accounts for about 2% of the total cardiac output.\n• It represents the fraction of mixed venous blood that bypasses ventilated alveoli and enters the arterial system without being fully oxygenated.\n• Causes include bronchial venous drainage, the thebesian veins, and small areas of atelectasis or low V/Q matching."
+  },
+  {
+    "id": 4,
+    "question": "A 35-year-old man with shortness of breath is undergoing tests to assess lung function. Which of the following is used to measure lung diffusion capacity?",
+    "options": [
+      "CO",
+      "N2O",
+      "CO2",
+      "O2 (under normal condition)"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Carbon monoxide (CO) is used to measure the diffusing capacity of the lung for carbon monoxide (DLCO).\n• CO uptake is diffusion-limited rather than perfusion-limited, making it an ideal index to assess the alveolar-capillary membrane's surface area and thickness."
+  },
+  {
+    "id": 5,
+    "question": "The partial pressure of H2O at the body temperature (37° C) is (in mm Hg)______",
+    "options": [
+      "21",
+      "47",
+      "40",
+      "100"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Water vapor pressure depends entirely on temperature and is independent of barometric pressure.\n• At normal body temperature (37°C), water vapor pressure in the respiratory tract is 47 mm Hg.\n• When dry atmospheric air enters the upper respiratory tract, it is fully humidified by the warm mucosal surfaces."
+  },
+  {
+    "id": 6,
+    "question": "What is the partial pressure of O2 in the alveolus?",
+    "options": [
+      "100 mmHg",
+      "45 mmHg",
+      "60 mmHg",
+      "40 mmHg"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The normal alveolar partial pressure of oxygen (PAO2) is approximately 100 mmHg.\n• It is determined by the balance between alveolar ventilation and the rate of oxygen uptake into the pulmonary capillary blood."
+  },
+  {
+    "id": 7,
+    "question": "If the tidal volume is 500 mL, PeCO2 is 30 mmHg and PaCO2 is 45 mmHg, calculate the dead space?",
+    "options": [
+      "150 mL",
+      "160 mL",
+      "166 mL",
+      "145 mL"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The Bohr-Enghoff equation is used to calculate physiological dead space: Vd = VT × [(PaCO2 - PeCO2) / PaCO2].\n• Substituting the given values: Vd = 500 × [(45 - 30) / 45] = 500 × (15 / 45) = 500 × (1/3) = 166.66 mL."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following is true regarding dead space volume in a healthy individual?",
+    "options": [
+      "Anatomical dead space > physiologic dead space",
+      "Anatomical dead space < physiological dead space",
+      "Anatomical dead space and physiologic dead space are almost equivalent",
+      "Anatomical dead space is not related to physiologic dead space"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• In healthy individuals, anatomical dead space and physiologic dead space are nearly equivalent and can be estimated by body weight.\n• Anatomical dead space is roughly 150 mL, while alveolar dead space is normally close to zero in healthy lungs.\n• Total physiologic dead space equals anatomical dead space plus alveolar dead space."
+  },
+  {
+    "id": 9,
+    "question": "From base to the apex of the lung during standing, all the following decrease except ______",
+    "options": [
+      "Pulmonary blood flow",
+      "Ventilation per unit volume",
+      "V/Q ratio",
+      "Intrapleural pressure (with respect to atmospheric pressure)"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• From base to apex of the lung, both ventilation and perfusion decrease, but perfusion decreases to a greater extent.\n• Consequently, the V/Q ratio increases from base to apex.\n• Intrapleural pressure becomes progressively more negative (decreases) from base to apex."
+  },
+  {
+    "id": 10,
+    "question": "Waterfall effect is seen in _____",
+    "options": [
+      "Lower and middle portions of the lung",
+      "Upper portion of the lung",
+      "Middle portion of the lung",
+      "Lower portion of the lung"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The waterfall effect (Starling resistor effect) describes blood flow in zone 2 (middle portion of the lung).\n• In this zone, alveolar pressure exceeds venous pressure, causing blood to flow in pulses determined by the arterial-alveolar pressure difference."
+  },
+  {
+    "id": 11,
+    "question": "V/Q = infinity holds true in which of the following conditions?",
+    "options": [
+      "Foreign body obstruction in the bronchus",
+      "Equal to dead space",
+      "When O2 and CO2 ratio is equal",
+      "The PO2 of alveolar air is 159 mmHg and PCO2 is 40 mmHg"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A V/Q ratio of infinity occurs when perfusion is zero (e.g., pulmonary embolism), meaning ventilation goes entirely to dead space.\n• It signifies that ventilation is adequate while pulmonary blood flow is completely absent."
+  },
+  {
+    "id": 12,
+    "question": "The O2-CO2 diagram shown below shows a ventilation-perfusion ratio curve for the normal lung. Which of the following options best describes the effect of decreasing the ventilation-perfusion ratio on the alveolar Po2 and Pco2?",
+    "options": [
+      "↓ O2 tension, ↓CO2 tension",
+      "↑ O2 tension, ↓CO2 tension",
+      "O2 tension no change , ↓CO2 tension",
+      "↓ O2 tension, ↑CO2 tension"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Decreasing the ventilation-perfusion (V/Q) ratio implies decreased ventilation relative to perfusion.\n• This leads to inadequate oxygenation and reduced gas exchange, causing alveolar PO2 to decrease and alveolar PCO2 to increase.",
+    "image": "/images/physiology/ch21_fig1.png"
+  },
+  {
+    "id": 13,
+    "question": "A person with normal lung at sea level (760 mm Hg) is breathing 50% oxygen. With a normal respiratory quotient of 0.8, what is the approximate alveolar Po2 (in mmHg)?",
+    "options": [
+      "713",
+      "159",
+      "306",
+      "365"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Using the alveolar gas equation: PAO2 = PIO2 - (PACO2 / R).\n• Inspired PO2 (PIO2) = 0.5 * (760 - 47) = 356.5 mmHg.\n• PAO2 = 356.5 - (40 / 0.8) = 356.5 - 50 = 306.5 mmHg."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following decreases in a patient with emphysema?",
+    "options": [
+      "Alveolar Pco2",
+      "Cardiac output",
+      "Diffusion area",
+      "Pulmonary artery pressure"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• In emphysema, the destruction of alveolar walls leads to a significant decrease in the surface area available for gas exchange (diffusion area).\n• Diffusion capacity for carbon monoxide (DLCO) is characteristically reduced."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following best describes the mean arterial oxygen tension (pO2), carbon dioxide tension (pCO2) and pH in a healthy athlete during moderate exercise?",
+    "options": [
+      "↓ Arterial pO2, ↓ Arterial pCO2, ↓ Arterial pH",
+      "↓ Arterial pO2, ↑ Arterial pCO2, ↓ Arterial pH",
+      "↑ Arterial pO2, ↓ Arterial pCO2, ↑ Arterial pH",
+      "No change in Arterial pO2, Arterial pCO2 or Arterial pH"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• During moderate exercise, alveolar ventilation increases proportionally to metabolic rate to maintain normal blood gas homeostasis.\n• As a result, arterial pO2, arterial pCO2, and arterial pH remain essentially unchanged."
+  }
+]

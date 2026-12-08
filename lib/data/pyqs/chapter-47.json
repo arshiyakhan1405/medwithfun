@@ -1,0 +1,422 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is not a side effect of salbutamol?",
+    "options": [
+      "Hypoglycemia",
+      "Hypokalemia",
+      "Tremors",
+      "Tachycardia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Salbutamol is a beta-2 agonist that causes hyperglycemia, not hypoglycemia.\n• Common side effects include muscle tremors, tachycardia, hypokalemia, restlessness, and hypoxemia."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following drugs should be sold only on prescription from a registered medical practitioner?",
+    "options": [
+      "Schedule M drugs",
+      "Schedule H drugs",
+      "Schedule J drugs",
+      "Schedule X drugs"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Schedule H drugs must be sold only on prescription from a registered medical practitioner (RMP).\n• Schedule M relates to Good Manufacturing Practices (GMP), Schedule J to diseases/ailments that cannot be cured, and Schedule X to psychotropic substances."
+  },
+  {
+    "id": 3,
+    "question": "The loading dose of a drug is governed primarily by:",
+    "options": [
+      "Clearance",
+      "Volume of distribution",
+      "Plasma half life",
+      "Bioavailability"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Loading Dose = Volume of Distribution (Vd) x Desired steady-state plasma concentration.\n• Clearance is used to determine the maintenance dose, while half-life determines dosing frequency and bioavailability determines absorption/route."
+  },
+  {
+    "id": 4,
+    "question": "Therapeutic index is used for assessing which of the following factors?",
+    "options": [
+      "Safety",
+      "Efficacy",
+      "Potency",
+      "Toxicity"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Therapeutic Index (TI = TD50/ED50) is a measure of the safety of a drug.\n• It compares the median toxic dose to the median effective dose."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following drugs causes flagellate pigmentation?",
+    "options": [
+      "Bleomycin",
+      "Doxorubicin",
+      "Vincristine",
+      "Minocycline"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Flagellate hyperpigmentation or erythema is a classic characteristic cutaneous side effect of bleomycin therapy.\n• It typically presents as linear streaks at sites of trauma or generalized pruritus."
+  },
+  {
+    "id": 6,
+    "question": "Which is the anticoagulant of choice for the management of cancer-associated thromboembolism?",
+    "options": [
+      "Unfractionated Heparin",
+      "Warfarin",
+      "Low molecular weight heparin",
+      "Dabigatran"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Low-molecular-weight heparin (LMWH) is the preferred anticoagulant of choice for cancer-associated thrombosis due to higher bioavailability and better outcomes.\n• Unfractionated heparin is reserved for renal failure settings."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following new drugs has been approved for the treatment of amyotrophic lateral sclerosis?",
+    "options": [
+      "Edaravone",
+      "Piracetam",
+      "Dabrafenib",
+      "Trametinib"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Edaravone is a free radical scavenger approved by the FDA for the treatment of amyotrophic lateral sclerosis (ALS).\n• It is administered via IV infusion to reduce oxidative stress."
+  },
+  {
+    "id": 8,
+    "question": "What is the drug of choice for scrub typhus during pregnancy and otherwise respectively?",
+    "options": [
+      "Chloramphenicol, doxycycline",
+      "Doxycycline, doxycycline",
+      "Doxycycline, azithromycin",
+      "Azithromycin, doxycycline"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Azithromycin is the drug of choice for treating scrub typhus during pregnancy to avoid tetracycline-induced dental staining and bone growth issues.\n• Doxycycline is the standard drug of choice for non-pregnant patients."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following is an example of a GPCR?",
+    "options": [
+      "Muscarinic",
+      "Nicotinic",
+      "GABA-A",
+      "Insulin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Muscarinic receptors are G-protein coupled receptors (GPCRs).\n• Nicotinic and GABA-A receptors are ion channel-linked receptors, and the insulin receptor is a tyrosine kinase receptor."
+  },
+  {
+    "id": 10,
+    "question": "The package description of a drug states that 500mg of paracetamol is present in each unit of the tablet formulation, but in reality, each unit contains only 200mg. What is the terminology used to refer to these kinds of drugs?",
+    "options": [
+      "Misbranded drug",
+      "Adulterated drugs",
+      "Spurious drugs",
+      "Counterfeit drugs"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• According to the Drugs and Cosmetics Act and CDSCO, a drug containing a false statement regarding its active content or failing labeling requirements is considered a misbranded drug."
+  },
+  {
+    "id": 11,
+    "question": "A patient presented to the casualty with signs of dehydration due to severe vomiting. The intern gave the patient a parenteral medication, following which the patient developed grimacing and abnormal posturing. What could have been the inciting drug for this reaction?",
+    "options": [
+      "Atropine",
+      "Ranitidine",
+      "Metoclopramide",
+      "Domperidone"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Metoclopramide crosses the blood-brain barrier and blocks central D2 receptors, frequently causing extrapyramidal symptoms such as acute dystonia, akinesia, and abnormal posturing/grimacing."
+  },
+  {
+    "id": 12,
+    "question": "Identify the wrongly matched pair of antifungals with its mechanism of action:",
+    "options": [
+      "Ketoconazole : Lanosterol-14-demethylase inhibition",
+      "Flucytosine : Inhibits microtubule synthesis and thus hinders mitosis",
+      "Terbinafine : Squalene epoxidase inhibition",
+      "Amphotericin B : Sequesters ergosterol"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Flucytosine acts by inhibiting fungal DNA and RNA synthesis (via conversion to 5-fluorouracil), not by inhibiting microtubule synthesis.\n• Griseofulvin is the antifungal that disrupts microtubule function and mitosis."
+  },
+  {
+    "id": 13,
+    "question": "Which of the following parameters is used to assess the extent of drug absorption in a plasma concentration vs. time graph?",
+    "options": [
+      "Tmax",
+      "Cmax",
+      "T1/2",
+      "Area under the curve"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The Area Under the Curve (AUC) on a plasma concentration vs. time graph represents the total systemic exposure and extent of drug absorption."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following routes of administration will not bypass hepatic first-pass metabolism?",
+    "options": [
+      "Sublingual",
+      "Oral",
+      "Intravenous",
+      "Transdermal"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The oral route is subject to significant hepatic first-pass metabolism as drugs pass through the portal circulation.\n• Sublingual, intravenous, and transdermal routes bypass first-pass metabolism."
+  },
+  {
+    "id": 15,
+    "question": "For the action of heparin as an anticoagulant, availability of which of the following chemical substances is mandatory?",
+    "options": [
+      "Thrombin",
+      "Plasmin",
+      "Antithrombin-III",
+      "Thrombomodulin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Heparin acts indirectly by binding to and activating Antithrombin-III, which then inactivates clotting factors such as thrombin and Factor Xa."
+  },
+  {
+    "id": 16,
+    "question": "What is the bioavailability of a drug administered intravenously?",
+    "options": [
+      "10%",
+      "100%",
+      "50%",
+      "Variable"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• By definition, intravenous (I.V.) administration delivers the drug directly into the systemic circulation, providing 100% bioavailability."
+  },
+  {
+    "id": 17,
+    "question": "A drug solution containing 500 mg/5 ml of the drug is given to you. You are provided with a 2 ml syringe (having 10 divisions for each ml). How many divisions of the 2 ml syringe need to be administered to deliver 180 mg of the drug to a patient?",
+    "options": [
+      "1.8",
+      "10",
+      "14",
+      "18"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Concentration = 500 mg / 5 ml = 100 mg/ml. To deliver 180 mg, volume needed = 180 / 100 = 1.8 ml.\n• Since each ml has 10 divisions (0.1 ml per division), 1.8 ml corresponds to 1.8 / 0.1 = 18 divisions."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following is gametocidal to all the species causing malaria?",
+    "options": [
+      "Primaquine",
+      "Chloroquine",
+      "Quinine",
+      "None"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Primaquine is active against gametocytes of all human malaria species (including P. falciparum), thus preventing transmission."
+  },
+  {
+    "id": 19,
+    "question": "A drug label suggests storage in a 'cool' place. What is the temperature at which this drug is to be stored?",
+    "options": [
+      "- 2 degree Celsius",
+      "o degree Celsius",
+      "2-6 degree Celsius",
+      "8-15 degree Celsius"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• According to standard pharmaceutical labeling definitions, a 'cool' place refers to a temperature between 8°C and 15°C."
+  },
+  {
+    "id": 20,
+    "question": "A patient with AIDS was treated with zidovudine, lamivudine, indinavir, ketoconazole and cotrimoxazole. He developed nephrolithiasis, central obesity, hyperlipidemia and insulin resistance. Which of the drugs could have been the cause?",
+    "options": [
+      "Ketoconazole",
+      "Indinavir",
+      "Lamivudine",
+      "Zidovudine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Indinavir is a protease inhibitor commonly associated with adverse effects like nephrolithiasis and HAART-associated lipodystrophy syndrome (central obesity, hyperlipidemia, insulin resistance)."
+  },
+  {
+    "id": 21,
+    "question": "If carbamazepine is added to ongoing valproate therapy, what adverse effect is risked?",
+    "options": [
+      "Pancreatitis",
+      "Thrombocytopenia",
+      "Hepatotoxicity",
+      "Hyperammonemia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Combining valproate and carbamazepine increases the risk of hepatotoxicity because valproic acid can inhibit the metabolism and clearance of carbamazepine, raising blood levels."
+  },
+  {
+    "id": 22,
+    "question": "What is the mechanism of action of dapsone, considering that it is used in the treatment of leprosy, fungal infections and, also for immunomodulatory actions?",
+    "options": [
+      "Cell wall synthesis inhibitor",
+      "Folic acid synthesis inhibitor",
+      "Protein synthesis inhibitor",
+      "Cell membrane inhibitor"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Dapsone is a structural analog of PABA and acts as a competitive inhibitor of dihydropteroate synthase in the folate synthesis pathway."
+  },
+  {
+    "id": 23,
+    "question": "What is the mechanism of action of sodium nitroprusside?",
+    "options": [
+      "Increased cAMP",
+      "Stimulation of guanylyl cyclase",
+      "Calcium channel blockage",
+      "K+ channel opener"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Sodium nitroprusside releases nitric oxide, which stimulates intracellular guanylyl cyclase to increase cGMP levels, causing smooth muscle relaxation and vasodilation."
+  },
+  {
+    "id": 24,
+    "question": "Levothyroxine/liothyronine acts by binding to thyroid receptors. Thyroid hormone receptors belong to which of the following class of receptors?",
+    "options": [
+      "Transmembrane receptor linked to tyrosine kinase",
+      "Nuclear receptor",
+      "Ion channel receptor",
+      "G protein coupled receptor"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Thyroid hormone receptors are intracellular nuclear receptors that act as ligand-regulated transcription factors regulating gene expression."
+  },
+  {
+    "id": 25,
+    "question": "The Nobel Prize in Physiology or Medicine, 2018 was awarded to James P. Allison and Tasuku Honjo for which of the following discoveries?",
+    "options": [
+      "Discovery of mechanisms of autophagy",
+      "Discoveries of molecular mechanisms controlling the circadian rhythm",
+      "Discovery of cancer therapy by inhibition of negative immune regulation",
+      "Discovery that mature cells can be reprogrammed to become pluripotent"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The 2018 Nobel Prize was awarded for the discovery of cancer therapy through immune checkpoint inhibition (inhibition of negative immune regulation like CTLA-4 and PD-1)."
+  },
+  {
+    "id": 26,
+    "question": "Which of the following drugs does not require dose reduction in patients with renal failure?",
+    "options": [
+      "Gentamicin",
+      "Vancomycin",
+      "Amphotericin B",
+      "Doxycycline"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Doxycycline is primarily eliminated via the biliary-fecal route rather than the kidneys, so it does not require dose adjustment in renal failure."
+  },
+  {
+    "id": 27,
+    "question": "Which of the following drugs does not increase the risk of bleeding in patients undergoing warfarin therapy?",
+    "options": [
+      "Cimetidine",
+      "Carbamazepine",
+      "Isoniazid",
+      "Amiodarone"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Carbamazepine is a CYP enzyme inducer that can decrease warfarin levels and reduce bleeding risk.\n• Cimetidine, isoniazid, and amiodarone are CYP inhibitors that enhance warfarin toxicity and bleeding risk."
+  },
+  {
+    "id": 28,
+    "question": "Which of the following is used in acute mountain sickness?",
+    "options": [
+      "Dexamethasone",
+      "Digoxin",
+      "Diltiazem",
+      "Acetazolamide"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Acetazolamide (a carbonic anhydrase inhibitor) is widely used for the prophylaxis and symptomatic treatment of acute mountain sickness."
+  },
+  {
+    "id": 29,
+    "question": "Which of the following anti-tubercular drugs is associated with ophthalmic toxicity?",
+    "options": [
+      "Ethambutol",
+      "Isoniazid",
+      "Kanamycin",
+      "Rifampin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Ethambutol can cause dose-dependent optic neuritis, leading to loss of visual acuity and impaired red-green color discrimination."
+  },
+  {
+    "id": 30,
+    "question": "A patient with diabetic macular edema developed glaucoma. Which of the following drugs would you consider giving last?",
+    "options": [
+      "Beta blocker",
+      "Alpha agonist",
+      "Pilocarpine",
+      "Prostaglandin analogues"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Prostaglandin analogues are typically avoided or considered last in patients with diabetic macular edema because a known side effect is exacerbating macular edema."
+  },
+  {
+    "id": 31,
+    "question": "What is the mechanism by which acetylcholine causes a decrease in the heart rate?",
+    "options": [
+      "Delayed diastolic depolarization",
+      "Increase in plateau",
+      "Decrease in preload",
+      "Increase in afterload"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Acetylcholine binds to M2 receptors on the SA node, activating potassium channels (IKACh) that hyperpolarize the cells and delay diastolic depolarization, leading to bradycardia."
+  },
+  {
+    "id": 32,
+    "question": "Diamox is given to a patient with glaucoma. It is a non-competitive inhibitor of the carbonic anhydrase enzyme. Which of the following would be the effect of this drug?",
+    "options": [
+      "Decrease in Vmax",
+      "Decrease in Km",
+      "Decrease in both Km and Vmax",
+      "No change in Vmax"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Non-competitive inhibitors reduce the maximum enzyme velocity (Vmax) without altering substrate affinity (Km is unchanged)."
+  },
+  {
+    "id": 33,
+    "question": "Low apparent volume of distribution of drug indicates",
+    "options": [
+      "Low t 1/2",
+      "Low bioavailability",
+      "Low efficacy",
+      "Not extensively distributed to tissues"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A low apparent volume of distribution (Vd) indicates that the drug remains largely confined to the plasma and extracellular fluid compartments rather than extensively penetrating tissues."
+  },
+  {
+    "id": 34,
+    "question": "An infant had a serum bilirubin level of 33 mg/dL. The mother might have taken which of the following drugs during the third trimester for this to occur?",
+    "options": [
+      "Ampicillin",
+      "Co-trimoxazole",
+      "Azithromycin",
+      "Chloramphenicol"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Sulfonamides (present in co-trimoxazole) displace bilirubin from plasma albumin, risking severe hyperbilirubinemia and kernicterus in newborns if given near term."
+  },
+  {
+    "id": 35,
+    "question": "Lithium usage in pregnancy can lead to which of the following teratogenic effects?",
+    "options": [
+      "Cardiac defects",
+      "Facial defects",
+      "CNS defects",
+      "Urogenital defects"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Lithium use during pregnancy is associated with congenital cardiac defects, most notably Ebstein's anomaly (characterized by a box-shaped heart radiographically)."
+  }
+]

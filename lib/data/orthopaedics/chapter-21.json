@@ -1,0 +1,135 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following occur due to nutritional deficiency?",
+    "options": [
+      "1, 2, and 3",
+      "1, 3, and 4",
+      "2, 3, and 5",
+      "1, 4, and 5"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Osteomalacia, secondary hyperparathyroidism, and rickets occur due to nutritional deficiencies.\n• Vitamin D deficiency leads to rickets in children and osteomalacia in adults.\n• Vitamin C deficiency leads to scurvy.\n• Primary hyperparathyroidism is caused by parathyroid adenoma or hyperplasia rather than nutritional deficiency.\n• Osteopetrosis is caused by decreased osteoclastic activity."
+  },
+  {
+    "id": 2,
+    "question": "Laboratory findings of a patient are given below. What is the most likely diagnosis?",
+    "options": [
+      "Primary hyperparathyroidism",
+      "Rickets",
+      "Paget's disease of bone",
+      "Osteoporosis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Raised parathormone and alkaline phosphatase with low serum calcium and phosphate are suggestive of rickets.\n• Nutritional rickets is caused by vitamin D deficiency leading to low calcium levels.\n• Parathyroid hormone secretion increases to raise calcium levels by renal reabsorption and bone resorption."
+  },
+  {
+    "id": 3,
+    "question": "A 4-year-old child was brought to the OPD with a painless deformity. A radiograph of the child's legs is shown below. The most common cause of this deformity is ______.",
+    "options": [
+      "Skeletal dysplasia",
+      "Rickets",
+      "Scurvy",
+      "Blount disease"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The X-ray shows bow legs or genu varum, most commonly seen in rickets.\n• Rickets is a bone mineralization disorder primarily affecting children with open growth plates due to vitamin D, calcium, or phosphate deficiency.\n• In toddlers, genu varum is a common initial sign of rickets.",
+    "image": "/images/orthopaedics/ch21_fig1.png"
+  },
+  {
+    "id": 4,
+    "question": "The X-ray of a child with rickets shows widening of the metaphyseal ends. What is this known as?",
+    "options": [
+      "Fraying",
+      "Splaying",
+      "Cupping",
+      "Pelkan spur"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Widening of the metaphyseal ends is known as splaying, caused by accumulation of non-mineralized osteoid.\n• Defective mineralization also results in fraying (worn-out appearance of metaphyseal margins) and cupping (concave appearance).\n• Bowing is seen in the diaphysis of long bones."
+  },
+  {
+    "id": 5,
+    "question": "A 4-year-old child with perifollicular hemorrhages is diagnosed with scurvy. X-ray of the child is done. Which of the following radiological features is incorrectly matched?",
+    "options": [
+      "White line of Frankel- dense zone of provisional calcification",
+      "Wimberger's ring sign- ring shaped epiphysis",
+      "Trummerfeld zone- radiopaque zone",
+      "Pelkan spur- small portion of detached bone"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Trummerfeld zone is a radiolucent zone beneath the Frankel's line due to a lack of mineralized osteoid, making option c incorrectly matched."
+  },
+  {
+    "id": 6,
+    "question": "A child presents with pinpoint ecchymoses around hair follicles and is not allowing anyone to move his limbs because of pain. He also has tender nodules over the chest, as seen in the image given below. What is the most likely diagnosis in this child?",
+    "options": [
+      "Acute osteomyelitis",
+      "Osteogenesis imperfecta",
+      "Rickets",
+      "Scurvy"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical scenario and scorbutic rosary are suggestive of scurvy.\n• Scurvy results from vitamin C deficiency, which is required for hydroxylation of lysine and proline in collagen synthesis.\n• Defective collagen leads to capillary hemorrhages, bleeding tendency, and subperiosteal hemorrhages mimicking osteomyelitis.\n• Costochondral separation leads to tender scorbutic rosary nodules."
+  },
+  {
+    "id": 7,
+    "question": "A child presents with multiple painless swellings over the costochondral junction. Which of the following conditions is least likely in this child?",
+    "options": [
+      "Rickets",
+      "Primary hyperparathyroidism",
+      "Hypophosphatemia",
+      "Hemangiopericytoma"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Multiple painless swellings at the costochondral junction (rachitic rosary) are seen in rickets and conditions leading to hypocalcemia and hypophosphatemia.\n• It is not seen in primary hyperparathyroidism."
+  },
+  {
+    "id": 8,
+    "question": "A 7-month-old child was brought with frontal bossing and craniotabes. X-ray of the child showed widening of the wrist joint. Which of the following is least likely to be seen in this child?",
+    "options": [
+      "Widening of joint space",
+      "Widely open fontanelles",
+      "Convulsions",
+      "Bowing of legs"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical scenario is suggestive of rickets.\n• Lower limb deformities like bowing of legs appear when the child starts to walk; hence, it is least likely to be seen in infants."
+  },
+  {
+    "id": 9,
+    "question": "A 3-year-old child was brought to OPD with history of multiple bone fractures. Examination showed blue sclera, deformed legs and deformed teeth. What is the pathophysiology behind this condition?",
+    "options": [
+      "Defect in bone mineralisation",
+      "Defect in osteoclastic activity",
+      "Defect in enchondral ossification",
+      "Defect in collagenous matrix of bone"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical scenario is suggestive of osteogenesis imperfecta, caused by a defect in the collagenous matrix of the bone.\n• Mutations in COL1A1 or COL1A2 result in defective type 1 collagen synthesis.\n• Triad includes fragile bones, blue sclera, and deafness (Van der Hoeve's syndrome)."
+  },
+  {
+    "id": 10,
+    "question": "A 5-year-old boy with pathological fracture is diagnosed with marble bone disease. What is the pathophysiology behind this condition?",
+    "options": [
+      "Decreased osteoblastic activity",
+      "Decreased collagen production",
+      "Decreased osteoclastic activity",
+      "Increased collagen production"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Marble bone disease is osteopetrosis / Albers-Schönberg disease, characterized by decreased osteoclastic activity.\n• This leads to continuous new bone formation without remodeling, increasing bone density and causing vulnerability to pathological fractures.\n• X-ray spine shows an endobone (bone within a bone) appearance."
+  },
+  {
+    "id": 11,
+    "question": "An infant with hydrocephalus is found to have pancytopenia and hepatosplenomegaly. On further investigations, he is also found to have rugger-jersey spine on X-ray. What is the most probable diagnosis?",
+    "options": [
+      "Osteopetrosis",
+      "Renal osteodystrophy",
+      "Paget's disease",
+      "Osteogenesis imperfecta"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical scenario is suggestive of infantile osteopetrosis due to decreased osteoclastic activity from a defect in carbonic anhydrase II.\n• Excessive new bone formation causes narrowing of cranial foramina leading to hydrocephalus, cranial nerve compression, and cytopenias due to medullary cavity obliteration.\n• While renal osteodystrophy also shows rugger-jersey spine, the patient here is an infant, making osteopetrosis the most likely answer."
+  }
+]

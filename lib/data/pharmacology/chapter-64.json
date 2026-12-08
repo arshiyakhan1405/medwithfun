@@ -1,0 +1,340 @@
+[
+  {
+    "id": 1,
+    "question": "The Nobel Prize in Physiology or Medicine, 2018 was awarded to James P. Allison and Tasuku Honjo for which of the following discoveries?",
+    "options": [
+      "Discovery of mechanisms of autophagy",
+      "Discoveries of molecular mechanisms controlling the circadian rhythm",
+      "Discovery of cancer therapy by inhibition of negative immune regulation",
+      "Discovery that mature cells can be reprogrammed to become pluripotent"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The 2018 Nobel Prize in Physiology or Medicine was awarded to James P. Allison and Tasuku Honjo.\n• They discovered cancer therapy by the inhibition of negative immune regulation (immune checkpoint inhibitors).\n• These drugs release the brakes on the immune system, allowing T cells to attack cancer cells effectively."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following is a cell-cycle specific agent?",
+    "options": [
+      "Ifosfamide",
+      "Melphalan",
+      "Vinblastine",
+      "Cyclophosphamide"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Vinblastine is a cell cycle-specific agent (a vinca alkaloid) that arrests mitosis at the M-phase.\n• Cyclophosphamide, melphalan, and ifosfamide are nitrogen mustards and are cell-cycle non-specific agents.\n• Antimetabolites and camptothecin analogs act on the S phase, while taxanes and vinca alkaloids act on the M phase."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following is an antimetabolite?",
+    "options": [
+      "Cyclosporine",
+      "Methotrexate",
+      "Etoposide",
+      "Vinblastine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Methotrexate is an antimetabolite and a folic acid analog.\n• It inhibits the enzyme dihydrofolate reductase (DHFR).\n• Methotrexate and its polyglutamates inhibit enzymes involved in de novo purine and thymidylate synthesis."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following disease-modifying anti rheumatoid drug increases extracellular adenosine?",
+    "options": [
+      "Methotrexate",
+      "Lefunamide",
+      "Sulphasalazine",
+      "Hydroxychloroquine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Methotrexate increases extracellular adenosine levels as part of its mechanism of action in rheumatoid arthritis.\n• It inhibits amino-imidazole carboxamide ribonucleotide (AICAR) transformylase and thymidylate synthetase, causing intracellular accumulation of AICAR.\n• Accumulated AICAR inhibits AMP deaminase, increasing AMP which is released and converted extracellularly to adenosine, a potent anti-inflammatory agent."
+  },
+  {
+    "id": 5,
+    "question": "In which of the following conditions is methotrexate not used?",
+    "options": [
+      "Giant cell arteritis",
+      "Psoriasis",
+      "Sickle cell anemia",
+      "Organ transplantation"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Methotrexate is used for inflammatory conditions like rheumatoid arthritis, psoriasis, psoriatic arthritis, ankylosing spondylitis, polymyositis, dermatomyositis, Wegener's granulomatosis, giant cell arteritis, systemic lupus erythematosus, and graft versus host disease in organ transplants.\n• Sickle cell anemia is not an approved indication for methotrexate."
+  },
+  {
+    "id": 6,
+    "question": "In which of the following conditions is high dose methotrexate indicated in?",
+    "options": [
+      "Osteosarcoma",
+      "Rhabdomyosarcoma",
+      "Retinoblastoma",
+      "Ewing's sarcoma"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• High-dose methotrexate with leucovorin rescue (HDM-L) is a standard adjuvant therapy for osteosarcoma.\n• HDM-L is also critical in the management of childhood acute lymphoblastic leukemia (ALL) and produces high response rates in CNS lymphomas."
+  },
+  {
+    "id": 7,
+    "question": "A 32-year-old lady was diagnosed with gestational trophoblastic neoplasia and started on methotrexate. However the hCG levels of the patient kept rising. What could be the cause of this phenomenon?",
+    "options": [
+      "Depletion of folate",
+      "Overproduction of DHFR",
+      "Overproduction of thymidylate kinase",
+      "Decreased DHFR"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Rising hCG levels during methotrexate treatment for gestational trophoblastic neoplasia indicate drug resistance.\n• Resistance to methotrexate commonly occurs through the overproduction (gene amplification or regulation) of dihydrofolate reductase (DHFR).\n• Other resistance mechanisms include impaired drug transport, decreased polyglutamation, and increased drug efflux."
+  },
+  {
+    "id": 8,
+    "question": "A patient with impaired renal function, undergoing chemotherapy, develops methotrexate toxicity. Which of the following drugs is a methotrexate cleaving enzyme that can be used to manage this condition?",
+    "options": [
+      "Adenyl cyclase",
+      "Glucarpidase",
+      "Rasburicase",
+      "Serine protease"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Glucarpidase is an FDA-approved recombinant bacterial enzyme that rapidly cleaves and inactivates methotrexate into inactive metabolites.\n• It is used to manage methotrexate toxicity in patients with impaired renal function.\n• Leucovorin should not be administered within 2 hours before or after glucarpidase to avoid its breakdown."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following statements about methotrexate is false?",
+    "options": [
+      "Folinic acid enhances its action",
+      "It inhibits dihydrofolate reductase",
+      "Non-proliferative cells are resistant to it",
+      "It targets the S-phase of the cell cycle"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Folinic acid (leucovorin) is administered alongside methotrexate to reduce toxicity in high doses, but it does not enhance the anticancer action of methotrexate.\n• Methotrexate is an S-phase specific antimetabolite that inhibits dihydrofolate reductase (DHFR).\n• Non-proliferative cells are relatively resistant to methotrexate."
+  },
+  {
+    "id": 10,
+    "question": "A patient is on methotrexate therapy as part of his chemotherapy regimen. Which of the following tests is not indicated for monitoring in this patient?",
+    "options": [
+      "Liver function test",
+      "Lung function test",
+      "Fundoscopy",
+      "Hemogram"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Fundoscopy is not routinely indicated since methotrexate therapy is not associated with significant eye-related adverse effects.\n• Liver function tests monitor for hepatic fibrosis or cirrhosis.\n• Lung function tests monitor for allergic interstitial pneumonitis.\n• Hemogram is crucial to monitor for myelosuppression."
+  },
+  {
+    "id": 11,
+    "question": "During rounds, one of your colleagues suggested alkalization of urine with sodium bicarbonate for a patient, to reduce the toxicity of a chemotherapeutic agent. Which is the chemotherapeutic drug being discussed here?",
+    "options": [
+      "Arabinoside-cytosine",
+      "Ifosfamide",
+      "Cisplatin",
+      "Methotrexate"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Methotrexate is an acidic drug whose excretion is significantly enhanced by urine alkalization.\n• Alkalinization prevents its precipitation in the acidic renal tubules during high-dose methotrexate therapy, thereby reducing nephrotoxicity."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following is an inhibitor of DNA synthesis?",
+    "options": [
+      "6-mercaptopurine",
+      "Mitomycin",
+      "Actinomycin",
+      "Asparaginase"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• 6-Mercaptopurine is an inhibitor of DNA synthesis, acting as a purine antimetabolite.\n• Mitomycin acts as an alkylating agent cross-linking DNA.\n• Actinomycin blocks RNA transcription by intercalating into DNA.\n• L-asparaginase breaks down asparagine and inhibits protein synthesis."
+  },
+  {
+    "id": 13,
+    "question": "What should be done to the dose of intravenous 6-mercaptopurine when it is administered in a patient taking allopurinol?",
+    "options": [
+      "Reduce by 75%",
+      "Reduce by 50%",
+      "Increase by 50%",
+      "No dose adjustment necessary"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Intravenous dosing of 6-mercaptopurine (6MP) does not require a dose adjustment when given with allopurinol.\n• Allopurinol inhibits xanthine oxidase, which normally metabolizes oral 6MP via first-pass metabolism, thereby increasing oral bioavailability and toxicity.\n• Intravenous administration bypasses first-pass metabolism, making dose reduction unnecessary."
+  },
+  {
+    "id": 14,
+    "question": "A patient developed the following lesions after 10 days of initiation of chemotherapy. The patient also complains of similar lesions over soles and they are sensitive to touch. Which is the most likely agent to cause this adverse effect?",
+    "options": [
+      "Cisplatin",
+      "Vincristine",
+      "Capecitabine",
+      "Mitomycin-C"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The description and presentation correspond to palmar-plantar erythrodysesthesia (hand-foot syndrome).\n• Hand-foot syndrome causes erythema, desquamation, pain, and sensitivity to touch on the palms and soles.\n• Capecitabine, 5-fluorouracil, cytarabine, and doxorubicin are commonly implicated."
+  },
+  {
+    "id": 15,
+    "question": "In which of the following patients is pemetrexed the drug of choice?",
+    "options": [
+      "A patient with malignant mesothelioma",
+      "A patient with small cell carcinoma",
+      "A patient with stage II non-small cell lung carcinoma",
+      "A patient with inflammatory breast cancer"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Pemetrexed is the drug of choice for the treatment of malignant mesothelioma.\n• It is an antifolate drug that inhibits thymidylate synthase, dihydrofolate reductase, and glycinamide ribonucleotide formyltransferase, blocking DNA and RNA synthesis.\n• It is also used for stage IV non-small cell lung cancer combined with cisplatin."
+  },
+  {
+    "id": 16,
+    "question": "A patient who is undergoing chemotherapy is to be started on allopurinol. Which of these drugs might require dose reduction?",
+    "options": [
+      "6-mercaptopurine",
+      "Cyclophosphamide",
+      "6-thioguanine",
+      "Methotrexate"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Oral 6-mercaptopurine requires a significant dose reduction (by 75%) when co-administered with allopurinol.\n• Allopurinol is a potent xanthine oxidase inhibitor, which decreases the metabolism and increases the bioavailability and systemic toxicity of oral 6-mercaptopurine.\n• Intravenous 6-mercaptopurine does not require this adjustment."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following enzymes is inhibited by pentostatin?",
+    "options": [
+      "Adenosine deaminase",
+      "Aldolase",
+      "Adenosine aminase",
+      "Adenylyl cyclase"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Pentostatin is a potent inhibitor of the enzyme adenosine deaminase (ADA).\n• ADA inhibition leads to an accumulation of deoxyadenosine nucleotides, which inhibits ribonucleotide reductase and blocks DNA synthesis.\n• Pentostatin is indicated for the treatment of hairy cell leukemia."
+  },
+  {
+    "id": 18,
+    "question": "A 50-year-old patient presented with weakness, fatigue, and abdominal discomfort. On examination, splenomegaly was present. Investigations revealed pancytopenia, and his peripheral blood smear is shown below. Immunophenotype testing revealed CD11c, CD25, and CD103 positive. What is the drug of choice for this condition?",
+    "options": [
+      "Pentastatin",
+      "Cladribine",
+      "Fludarabine",
+      "Clofarabine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical presentation, hairy cells on blood smear, and positive CD11c, CD25, and CD103 markers confirm hairy cell leukemia.\n• Cladribine is the drug of choice for hairy cell leukemia.\n• It is typically administered via continuous intravenous infusion for 7 days, achieving high complete response rates.",
+    "image": "/images/pharmacology/ch64_fig1.png"
+  },
+  {
+    "id": 19,
+    "question": "Which of the following drugs is a topoisomerase I inhibitor?",
+    "options": [
+      "Doxorubicin",
+      "Irinotecan",
+      "Etoposide",
+      "Vincristine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Irinotecan and topotecan act as topoisomerase I inhibitors.\n• Doxorubicin and etoposide inhibit topoisomerase II.\n• Vincristine is a vinca alkaloid that inhibits microtubule polymerization."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following is a mitotic polymerization inhibitor?",
+    "options": [
+      "Vinblastine",
+      "Paclitaxel",
+      "Dactinomycin",
+      "Gemcitabine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Vinca alkaloids like vinblastine and vincristine bind to beta-tubulin and inhibit its polymerization with alpha-tubulin into microtubules.\n• Paclitaxel stabilizes polymerization and inhibits the breakdown of microtubules.\n• Gemcitabine is an antimetabolite and pyrimidine analog, while dactinomycin is an actinomycin."
+  },
+  {
+    "id": 21,
+    "question": "A patient who was diagnosed with myocardial infarction underwent PCI and stenting with paclitaxel coated drug-eluting stent. What is the mechanism of action of this drug?",
+    "options": [
+      "Topoisomerase inhibition",
+      "Increases the polymerisation of tubulin",
+      "Inhibits protein synthesis",
+      "Alkylation of DNA"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Paclitaxel binds specifically to beta-tubulin and promotes polymerization while inhibiting the disassembly of this cytoskeletal protein, resulting in M-phase arrest.\n• First-generation drug-eluting stents in PCI were coated with paclitaxel or sirolimus to act as anti-proliferative agents.\n• Newer generations use agents such as everolimus, biolimus, and zotarolimus."
+  },
+  {
+    "id": 22,
+    "question": "Bone marrow suppression is not seen with which of the following drugs?",
+    "options": [
+      "Vincristine",
+      "Vinblastine",
+      "Vinorelbine",
+      "Methotrexate"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Bone marrow suppression is not a prominent feature with vincristine usage compared to other vinca alkaloids.\n• Vinblastine and vinorelbine have prominent bone marrow depression.\n• Other bone marrow sparing drugs include bleomycin and L-asparaginase."
+  },
+  {
+    "id": 23,
+    "question": "A 60-year-old man was diagnosed with AML and initiated on chemotherapy. During the course of his treatment, he develops ataxia and slurred speech. Which of the following drugs could have caused this?",
+    "options": [
+      "Cisplatin",
+      "Cytarabine",
+      "Bleomycin",
+      "Actinomycin D"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Cytarabine is associated with cerebellar toxicity, especially with intrathecal administration or high-dose systemic use.\n• It manifests as ataxia and slurred speech; cerebral toxicity like seizures and dementia can also be seen."
+  },
+  {
+    "id": 24,
+    "question": "Which of the following statements is false regarding vincristine?",
+    "options": [
+      "It is an alkaloid",
+      "Its use is associated with neurotoxicity",
+      "It does not cause alopecia",
+      "It is a useful drug for induction of remission in ALL"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Vincristine is associated with alopecia, which is usually reversible frequently without discontinuation of the drug.\n• It is a vinca alkaloid derivative mainly indicated for induction of remission in acute leukemias including ALL.\n• Neurotoxicity remains one of its main side effects."
+  },
+  {
+    "id": 25,
+    "question": "In which of the following conditions can all-trans-retinoic acid be used for treatment?",
+    "options": [
+      "Acute promyelocytic leukemia",
+      "Acute lymphoblastic leukemia",
+      "Chronic myelogenous leukemia",
+      "Chronic lymphocytic leukemia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• All-trans-retinoic acid (tretinoin) is used in the treatment of acute promyelocytic leukemia (APL).\n• RAR-alpha and retinoid X receptor dimer binds tretinoin tightly and causes differentiation of promyelocytes resulting in decreased proliferation.\n• As monotherapy, tretinoin induces a high rate of complete remission."
+  },
+  {
+    "id": 26,
+    "question": "Which of the following antineoplastic agents is extracted from the plant shown below?",
+    "options": [
+      "Epothilones",
+      "Camptothecin analogs",
+      "Vinca alkaloids",
+      "Taxanes"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The image shows the periwinkle plant (Catharanthus roseus).\n• Vinca alkaloids like vinblastine and vincristine are extracted from this plant.\n• Epothilones are derived from Myxobacterium Sorangium cellulosum, and Camptothecin analogs from Camptotheca acuminata.",
+    "image": "/images/pharmacology/ch64_fig2.png"
+  },
+  {
+    "id": 27,
+    "question": "A 60-year-old woman is diagnosed with melanoma. On examination, a palpable lymph node was present in the posterior triangle. Biopsy revealed presence of tumour cells. Which of the following drugs used to treat this condition is a MEK inhibitor?",
+    "options": [
+      "Dabrafenib",
+      "Vemurafenib",
+      "Trametinib",
+      "Ipilimumab"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Trametinib is a reversible inhibitor of mitogen-activated extracellular signal regulated kinase (MEK).\n• It inhibits the serine-threonine kinase domain of BRAF V600E mutant of MEK.\n• It is used in metastatic or unresectable melanoma, and is more effective when used with BRAF inhibitors like dabrafenib."
+  },
+  {
+    "id": 28,
+    "question": "A 55-year-old woman had undergone modified radical mastectomy followed by chemotherapy with trastuzumab. She now presents with liver metastases. Which of the following drugs could be used in this condition?",
+    "options": [
+      "Lapatinib",
+      "Panitumumab",
+      "Erlotinib",
+      "Imatinib"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Lapatinib is used for trastuzumab-refractory and metastatic breast cancer.\n• Panitumumab is used for colorectal carcinoma.\n• Erlotinib is used for non-small cell lung carcinoma and pancreatic carcinoma.\n• Imatinib is used for chronic myeloid leukemia and gastrointestinal stromal tumor."
+  }
+]

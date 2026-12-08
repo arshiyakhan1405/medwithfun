@@ -1,0 +1,101 @@
+[
+  {
+    "id": 1,
+    "question": "A 27-year-old IT professional has presented to you with intense watering, redness, and foreign body sensation in the eye for the past 2 months. He took out his contact lens and applied eye lubricants to help alleviate his ailment, but it didn't provide any relief. What is the most probable diagnosis?",
+    "options": [
+      "Acute trachoma",
+      "Follicular conjunctivitis",
+      "Giant papillary conjunctivitis",
+      "Spring catarrh"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The patient presents with classic signs of giant papillary conjunctivitis associated with contact lens wear.\n• Clinical findings include redness, foreign body sensation, increased mucus production, and giant papillae on the upper tarsal conjunctiva.\n• Management involves removing the offending cause and administering mast cell stabilizers or antihistamines.",
+    "image": "/images/pyqs/ch129_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "A 60-year-old patient with progressive painless loss of vision presents to the ophthalmology OPD. The fundus image of the patient is given below. What could be the probable finding and the cause of it?",
+    "options": [
+      "Soft exudate, hypertension",
+      "Hard exudate, diabetes mellitus",
+      "Flame-shaped hemorrhages, hypertension",
+      "Soft exudate, central retinal vein occlusion"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The fundus image reveals small, discrete yellowish, waxy areas with crenated margins characteristic of hard exudates.\n• Hard exudates are commonly seen in diabetic retinopathy due to chronic localized edema resulting from leaked lipoproteins and lipid-filled macrophages.",
+    "image": "/images/pyqs/ch129_fig2.png"
+  },
+  {
+    "id": 3,
+    "question": "A 33-year-old woman presents with complaints of progressive loss of vision in the right halves of both eyes. Where is the lesion located in the optic pathway?",
+    "options": [
+      "Left optic tract",
+      "Right visual cortex",
+      "Optic chiasma",
+      "Right optic nerve"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Progressive visual loss in the right halves of both eyes indicates right homonymous hemianopia.\n• A right homonymous hemianopia is caused by a lesion in the contralateral (left) optic tract.\n• Each optic tract carries fibers from the ipsilateral temporal retina and contralateral nasal retina."
+  },
+  {
+    "id": 4,
+    "question": "A 2-month-old infant was brought by his mother with complaints of inability to open the eyes in light and excessive watering. The clinical picture is given below. What is the most probable diagnosis?",
+    "options": [
+      "Ophthalmia neonatorum",
+      "Congenital glaucoma",
+      "Mucopolysaccharidosis",
+      "Cataract"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical triad of lacrimation, photophobia, and blepharospasm along with a hazy cornea strongly points toward congenital glaucoma.\n• Congenital glaucoma results from developmental abnormalities of the anterior chamber angle leading to elevated intraocular pressure.\n• Haab striae and buphthalmos are other characteristic features.",
+    "image": "/images/pyqs/ch129_fig3.png"
+  },
+  {
+    "id": 5,
+    "question": "A 15-year-old girl is not compliant with spectacles for her myopic astigmatism. What would be the appropriate management in her case?",
+    "options": [
+      "LASIK",
+      "Spherical equivalent spectacles",
+      "Femto LASIK",
+      "Implantable collamer lens"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• For patients under 18 years of age with myopic astigmatism who are non-compliant, spherical equivalent spectacles are an appropriate management option.\n• The spherical equivalent places the circle of least confusion directly onto the retina to minimize blurring.\n• Refractive surgeries like LASIK are typically deferred until the patient is above 18 years of age."
+  },
+  {
+    "id": 6,
+    "question": "What is the most common complication associated with the following abnormality?",
+    "options": [
+      "Exposure keratopathy",
+      "Restricted eye movements",
+      "Diplopia",
+      "Amblyopia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The given image demonstrates an eyelid coloboma, which leaves the cornea exposed.\n• The most common complication of eyelid coloboma is exposure keratopathy, which can lead to corneal ulceration if left untreated.",
+    "image": "/images/pyqs/ch129_fig4.png"
+  },
+  {
+    "id": 7,
+    "question": "A 7-year-old boy presented with a white pupillary reflex for which enucleation was done. The histopathological examination of the specimen showed Flexner Winterstein rosettes. What is the most likely diagnosis?",
+    "options": [
+      "Retinoblastoma",
+      "Medulloblastoma",
+      "Rhabdomyosarcoma",
+      "Astrocytoma"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Flexner-Winterstein rosettes, characterized by columnar cells arranged around a central lumen, are highly specific for retinoblastoma.\n• Retinoblastoma is the most common intraocular malignancy in children and is associated with RB1 gene mutations on chromosome 13q14.\n• Leukocoria is the classic presenting feature."
+  },
+  {
+    "id": 8,
+    "question": "An industrial worker was admitted to the hospital after an eye injury sustained while cutting stone with a hammer and iron chisel. A foreign body was suspected to be impacted in his eye. Which investigation can be detrimental to this patient?",
+    "options": [
+      "MRI",
+      "CT",
+      "X-ray"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Magnetic Resonance Imaging (MRI) is contraindicated and detrimental in patients with suspected intraocular metallic (iron) foreign bodies.\n• The magnetic field can cause the foreign body to move, resulting in severe additional ocular trauma.\n• CT scan is considered the gold standard for intraocular foreign body localization."
+  }
+]

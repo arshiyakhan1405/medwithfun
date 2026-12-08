@@ -1,0 +1,386 @@
+[
+  {
+    "id": 1,
+    "question": "How much drug will remain at the end of 6 hours when a patient is given 200 mg drug, 75 mg excreted in 90 min and if the drug follows first-order kinetics?",
+    "options": [
+      "50 mg",
+      "30.5 mg",
+      "12.5 mg",
+      "6.25 mg"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• In first-order kinetics, a constant fraction of the drug is excreted in a given time.\n• Since 75 mg of 200 mg is excreted in 90 minutes, the fraction remaining per 90 min is 5/8.\n• Six hours equals 360 minutes, which gives 4 cycles of 90 minutes.\n• Remaining drug = 200 * (5/8)^4 = 30.5 mg."
+  },
+  {
+    "id": 2,
+    "question": "What is the most bactericidal anti leprotic drug amongst the given drugs?",
+    "options": [
+      "Amoxicillin",
+      "Ciprofloxacin",
+      "Ofloxacin",
+      "Erythromycin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Ofloxacin is the most bactericidal anti-leprotic drug among the choices provided and is used in alternative multidrug therapy (MDT).\n• Rifampicin remains the most potent bactericidal anti-leprotic drug overall."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following is not true about P-glycoprotein?",
+    "options": [
+      "Pgp stands for permeability glycoprotein",
+      "Also known as CD243",
+      "Also known as ABCB1",
+      "Also known as MDR2"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• P-glycoprotein is also known as multidrug resistance protein 1 or MDR1, not MDR2.\n• It is designated as CD243 and belongs to the ABCB1 ATP-binding cassette transporter family."
+  },
+  {
+    "id": 4,
+    "question": "For which of the following drugs, is absorption increased after a fatty meal?",
+    "options": [
+      "Griseofulvin",
+      "Amphotericin B",
+      "Ampicillin",
+      "Aspirin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Fatty meals increase the bioavailability and absorption of lipophilic drugs like griseofulvin."
+  },
+  {
+    "id": 5,
+    "question": "A patient with Prinzmetal angina is administered isosorbide mononitrate and is noticed to have symptomatic relief. What is the mechanism of action of nitrate in this case?",
+    "options": [
+      "Endothelium independent coronary vasodilation",
+      "Reduced cardiac contractility",
+      "Increased left ventricular end diastolic volume",
+      "Decreased diastolic perfusion pressure"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Prinzmetal angina is caused by coronary vasospasm.\n• Nitrates act via endothelium-independent coronary vasodilation to relax epicardial coronary arteries and relieve vasospasm."
+  },
+  {
+    "id": 6,
+    "question": "The drug of choice in anaphylactic shock is?",
+    "options": [
+      "Adrenaline 0.5 mg 1/1000 IM",
+      "Adrenaline 1 mg 1/10000 IV",
+      "Atropine 3 mg",
+      "Adrenaline 6 mg followed by 12 mg IV"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Adrenaline 0.5 mg (1:1000) administered via the intramuscular route is the drug of choice for anaphylactic shock."
+  },
+  {
+    "id": 7,
+    "question": "What instruction do you give to a mother who is lactating for drug use?",
+    "options": [
+      "No advice as most of drug are not present in breast milk",
+      "Give longer half-life drugs",
+      "Tell the mother to feed when it is least efficacious",
+      "To feed just before the next dose, when the plasma concentration of the drug would be the least"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Breastfeeding mothers should ideally feed just before the next dose when maternal plasma and breast milk concentrations are at their lowest."
+  },
+  {
+    "id": 8,
+    "question": "In a case of acute exacerbation of asthma, salbutamol was given, however, no improvement was noticed. Intravenous corticosteroids and aminophylline were given and the condition improved. What is the probable mechanism by which the corticosteroids would have improved the condition?",
+    "options": [
+      "Corticosteroids increase bronchial responsiveness to salbutamol",
+      "Corticosteroids cause direct bronchodilatation when used with xanthines",
+      "Corticosteroids indirectly increase the effect of xanthines on adenosine receptor",
+      "Corticosteroids increase mucociliary clearance"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Corticosteroids upregulate the transcription of beta-2 adrenergic receptor genes, thereby increasing bronchial responsiveness to beta-2 agonists like salbutamol."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following opioids is a partial agonist at mu and a full agonist at kappa receptors?",
+    "options": [
+      "Pentazocine",
+      "Buprenorphine",
+      "Tramadol",
+      "Fentanyl"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Pentazocine acts as a partial agonist or weak antagonist at mu receptors and a full agonist at kappa receptors."
+  },
+  {
+    "id": 10,
+    "question": "The drug of choice for insomnia in blind people is",
+    "options": [
+      "Latanoprostene",
+      "Zerviate",
+      "Tasimelteon",
+      "Ramelteon"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Tasimelteon is a melatonin receptor agonist approved for non-24-hour sleep-wake disorder, making it the drug of choice for insomnia in completely blind individuals."
+  },
+  {
+    "id": 11,
+    "question": "Dofetilide belongs to which class of anti-arrhythmic drugs?",
+    "options": [
+      "Class I",
+      "Class II",
+      "Class III",
+      "Class IV"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Dofetilide is a potassium channel blocker that belongs to Class III antiarrhythmic drugs."
+  },
+  {
+    "id": 12,
+    "question": "What is the mechanism of action of vancomycin?",
+    "options": [
+      "Cell wall synthesis inhibition",
+      "Cell membrane inhibition",
+      "Peptide synthesis inhibition",
+      "50s ribosome inhibition"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Vancomycin is a glycopeptide antibiotic that binds to the D-alanyl-D-alanine terminus of cell wall peptidoglycan precursors, inhibiting transglycosylase and peptidoglycan cell wall synthesis."
+  },
+  {
+    "id": 13,
+    "question": "The following table gives BP values before and after administration of drug 'X'. What would be the probable mechanism of action of drug 'X'?",
+    "options": [
+      "alpha 1 agonist and beta 1 agonist",
+      "M2 agonist and M3 agonist",
+      "alpha 1 antagonist and beta 2 agonist",
+      "beta 1 agonist and beta 2 agonist"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Beta-1 agonism increases heart rate and systolic blood pressure, while beta-2 agonism causes vasodilation and decreases diastolic blood pressure."
+  },
+  {
+    "id": 14,
+    "question": "A patient requires Ceftriaxone 180 mg. You have a 2 ml syringe with 10 divisions per ml. The vial contains 500 mg/5ml of ceftriaxone. How many divisions in the 2 ml syringe will you fill to give 180 mg ceftriaxone?",
+    "options": [
+      "18",
+      "1.8",
+      "20",
+      "2"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The vial concentration is 100 mg/ml (500 mg / 5 ml).\n• For 180 mg, the required volume is 1.8 ml.\n• With 10 divisions per ml, 1.8 ml corresponds to 18 divisions."
+  },
+  {
+    "id": 15,
+    "question": "The drug that decreases the size of prostate is:",
+    "options": [
+      "Tamsulosin",
+      "Sildenafil",
+      "Finasteride",
+      "Flutamide"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Finasteride is a 5-alpha-reductase inhibitor that reduces the size of the prostate over long-term use."
+  },
+  {
+    "id": 16,
+    "question": "Which one of the following is a placebo?",
+    "options": [
+      "Herbal medication with no effect known",
+      "Physiotherapy",
+      "Sham surgery",
+      "Cognitive behavioural therapy"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Sham surgery is a recognized placebo procedure used in clinical trials to mimic surgical interventions without the active therapeutic component."
+  },
+  {
+    "id": 17,
+    "question": "A young male developed 5 episodes of loose stools 2 hours after eating in a restaurant. He is afebrile and has mild dehydration. What should be the treatment?",
+    "options": [
+      "Ciprofloxacin and tinidazole",
+      "Only ciprofloxacin",
+      "Only ORS",
+      "Ciprofloxacin, tinidazole and ORS"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Acute watery diarrhea with mild dehydration in an afebrile patient is primarily managed with oral rehydration solution (ORS) alone, without empirical antibiotics."
+  },
+  {
+    "id": 18,
+    "question": "Atropine is indicated in all of the following poisonings except _____.",
+    "options": [
+      "Baygon",
+      "TIK 20",
+      "Parathion",
+      "Endrin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Endrin is an organochlorine pesticide causing neurotoxicity for which there is no specific antidote, whereas atropine is used for organophosphate and carbamate poisonings."
+  },
+  {
+    "id": 19,
+    "question": "27-year-old female came for treatment of infertility to OPD. Bromocriptine was prescribed. What could be the possible reason?",
+    "options": [
+      "Hyperprolactinemia",
+      "PCOD",
+      "Hypogonadotrophic hypogonadism",
+      "PID"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Hyperprolactinemia inhibits GnRH secretion, leading to reduced LH and FSH levels and consequent infertility; bromocriptine acts as a dopamine D2 agonist to lower prolactin levels."
+  },
+  {
+    "id": 20,
+    "question": "Which is a mood stabiliser with an anti-suicidal role?",
+    "options": [
+      "Carbamazepine",
+      "Lamotrigine",
+      "Lithium",
+      "Valproate"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Lithium is well-established as a mood stabilizer that significantly reduces the rate of suicide and suicidal behavior in affective disorders."
+  },
+  {
+    "id": 21,
+    "question": "Which of the following is not an idiosyncratic reaction of carbamazepine?",
+    "options": [
+      "Blurred vision",
+      "Agranulocytosis",
+      "Rash",
+      "Steven Johnson Syndrome"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Blurred vision is a common, dose-related toxic effect of carbamazepine, whereas agranulocytosis, rash, and Stevens-Johnson syndrome are idiosyncratic reactions."
+  },
+  {
+    "id": 22,
+    "question": "In a middle-aged diabetic patient with chronic kidney disease stage 5, which of the following drugs can be given safely without altering the dose?",
+    "options": [
+      "Vildagliptin",
+      "Linagliptin",
+      "Saxagliptin",
+      "Sitagliptin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Linagliptin is primarily eliminated via the hepatobiliary route, requiring no dosage adjustment even in severe renal impairment."
+  },
+  {
+    "id": 23,
+    "question": "Which of the following drugs can be used as an antidote for fibrinolytic therapy?",
+    "options": [
+      "Protamine",
+      "Streptokinase",
+      "Heparin",
+      "epsilon-Aminocaproic acid"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• epsilon-Aminocaproic acid is a lysine analog that inhibits plasminogen activation and can serve as an antidote for fibrinolytic therapy bleeding complications."
+  },
+  {
+    "id": 24,
+    "question": "A known epileptic patient on levetiracetam has been seizure-free for 2 years. But he develops agitation and anger issues interfering with his day-to-day activities as a result of the drug intake. Which of the following measures is to be taken next?",
+    "options": [
+      "Slowly taper the drug over next 6 months",
+      "Continue levetiracetam since a 5 year seizure free interval is needed",
+      "Stop levetiracetam and start on a different anti-epileptic",
+      "Discontinue the drug as he is seizure free"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Behavioral adverse effects from levetiracetam warrant tapering, but abrupt cessation can cause status epilepticus or rebound seizures, so it should be slowly tapered."
+  },
+  {
+    "id": 25,
+    "question": "A drug was given IV at a rate of 1.6mg/min. The clearance of the drug is 640ml/min. The half life of the drug is 1.8 hour. Calculate the plasma concentration of the drug at steady state.",
+    "options": [
+      "2.88mg/ml",
+      "0.004mg/ml",
+      "3.55mg/ml",
+      "0.002mg/ml"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Steady-state concentration (Css) = Infusion rate / Clearance = 1.6 mg/min / 640 ml/min = 0.002 mg/ml."
+  },
+  {
+    "id": 26,
+    "question": "Which of the following disease-modifying anti rheumatoid drug increases extracellular adenosine?",
+    "options": [
+      "Methotrexate",
+      "Lefunamide",
+      "Sulphasalazine",
+      "Hydroxychloroquine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Methotrexate inhibits AICAR transformylase, leading to intracellular accumulation of AMP which is released extracellularly as adenosine, a potent anti-inflammatory mediator."
+  },
+  {
+    "id": 27,
+    "question": "Composition of Lente insulin is:",
+    "options": [
+      "70% amorphous 30% crystalline",
+      "70% crystalline 30% amorphous",
+      "Only 70% amorphous",
+      "Other name of NPH insulin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Lente insulin is an intermediate-acting insulin preparation consisting of a 70:30 mixture of crystalline ultralente and amorphous semilente zinc insulin suspensions."
+  },
+  {
+    "id": 28,
+    "question": "Mechanism of action of Oseltamivir as an antiviral agent is:",
+    "options": [
+      "Inhibition of M2 receptor",
+      "Neuraminidase inhibition",
+      "Inhibition of RNA dependent DNA polymerase",
+      "Apoptosis of infected cells"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Oseltamivir is a viral neuraminidase inhibitor that prevents the release of progeny virions from infected host cells."
+  },
+  {
+    "id": 29,
+    "question": "A male patient who is suffering from a psychotic disorder is on antipsychotic, antidepressant and antihypertensive treatment. He suddenly developed tachycardia and chest tightness. On evaluation he had metabolic acidosis. ECG showed widened QRS complex and prolonged QT interval. Which of the following drugs is responsible for this?",
+    "options": [
+      "Amitriptyline",
+      "Amlodipine",
+      "Chlorthalidone",
+      "Enalapril"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Tricyclic antidepressants like amitriptyline block cardiac sodium and potassium channels, leading to QRS widening, prolonged QT intervals, arrhythmias like torsades de pointes, and metabolic acidosis in toxicity."
+  },
+  {
+    "id": 30,
+    "question": "You and your friend plan for a mountain trip for the day after. What medication would you advise him to help with his motion sickness?",
+    "options": [
+      "Ranitidine tablet before start of trip",
+      "Dimenhydrinate before start of trip",
+      "Scopolamine patch the night before trip",
+      "Omeprazole the night before and before start of trip"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A transdermal scopolamine patch applied at least 4 hours before travel (or the night before) is the most effective preventative measure for motion sickness."
+  },
+  {
+    "id": 31,
+    "question": "A patient was treated for septicemia with norepinephrine infusion. Which of the following best explains the benefit of this drug?",
+    "options": [
+      "Bradycardia",
+      "Tachycardia",
+      "Increases urine output",
+      "Increases mean arterial blood pressure"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Norepinephrine is a potent peripheral vasoconstrictor and inotrope that elevates mean arterial pressure to restore vital organ perfusion in septic shock."
+  },
+  {
+    "id": 32,
+    "question": "Which of the following suggests storage of drugs in tissue?",
+    "options": [
+      "Excretion in saliva",
+      "Excretion in urine",
+      "Large volume of distribution",
+      "Small volume of distribution"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A large volume of distribution indicates extensive partitioning and storage of lipophilic drugs into extravascular peripheral tissues such as fat and muscle."
+  }
+]

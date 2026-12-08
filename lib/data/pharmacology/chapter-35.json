@@ -1,0 +1,316 @@
+[
+  {
+    "id": 1,
+    "question": "Which class of antiretroviral drugs does nevirapine belong to?",
+    "options": [
+      "Nucleoside reverse transcriptase inhibitors",
+      "Non-nucleoside reverse transcriptase inhibitors",
+      "Nucleotide reverse transcriptase inhibitors",
+      "Protease inhibitors"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Nevirapine is classified as a non-nucleoside reverse transcriptase inhibitor (NNRTI).\n• Doravirine is another newer NNRTI approved for the treatment of adults with HIV-1 infection in combination with other antiretrovirals."
+  },
+  {
+    "id": 2,
+    "question": "Resistance to zidovudine develops due to:",
+    "options": [
+      "Increased efflux of the drug from nucleus",
+      "Mutations of reverse transcriptase",
+      "Increased efflux of the drug from inside the cell",
+      "Decreased zidovudine triphosphate formation"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Resistance to zidovudine occurs due to mutations in the reverse transcriptase enzyme.\n• These are known as thymidine analog mutations (TAMs) and confer cross-resistance to other thymidine analogs like stavudine."
+  },
+  {
+    "id": 3,
+    "question": "A patient diagnosed with AIDS is planned to be started on a lamivudine-based-antiretroviral therapy. Which of the following drugs will you not add to her regimen?",
+    "options": [
+      "Zidovudine",
+      "Stavudine",
+      "Emtricitabine",
+      "Abacavir"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Lamivudine and emtricitabine should not be combined because they share similar mechanisms and lack added benefits, as emtricitabine is a cytidine analog closely related to lamivudine.\n• Similarly, zidovudine and stavudine should not be combined as they are both thymidine analogs that compete for activation."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following statements about lamivudine is false?",
+    "options": [
+      "It is an effective agent for patients with chronic hepatitis B",
+      "Dose is lower for blocking HIV replication than HBV replication",
+      "Should not be used as monotherapy in HBV/HIV infected patients",
+      "Anti-HBe seroconversion occurs in a minority of the patients"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The daily dose of lamivudine indicated for HIV is 300 mg, which is higher than the dose indicated for HBV (100 mg).\n• Lamivudine has dual anti-HIV and anti-HBV activity but must not be used alone due to rapid resistance emergence.\n• Anti-HBe seroconversion occurs in only a minority of patients taking lamivudine."
+  },
+  {
+    "id": 5,
+    "question": "A patient on antiretroviral therapy presents with severe tingling and numbness in the legs. On examination, you find that his tendon reflexes are reduced. Which of the following drugs has the highest propensity to cause this condition?",
+    "options": [
+      "Zidovudine",
+      "Lamivudine",
+      "Stavudine",
+      "Didanosine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical scenario describes peripheral neuropathy.\n• Stavudine is associated with the highest risk of peripheral neuropathy among the nucleoside reverse transcriptase inhibitors."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following drugs are not protease inhibitors?",
+    "options": [
+      "1 and 3",
+      "2 and 4",
+      "3 and 5",
+      "1 and 5"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Abacavir is a nucleoside reverse transcriptase inhibitor and raltegravir is an integrase inhibitor.\n• Nelfinavir, saquinavir, and ritonavir are protease inhibitors."
+  },
+  {
+    "id": 7,
+    "question": "During a clinical trial, it was noted that the bioavailability of some drugs was substantially improved on ritonavir administration. Which of the following drugs does not exhibit this property?",
+    "options": [
+      "Saquinavir",
+      "Lopinavir",
+      "Nelfinavir",
+      "Darunavir"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The bioavailability of nelfinavir is not substantially improved with ritonavir because it undergoes metabolism primarily via CYP2C19, and ritonavir is a weak inhibitor of CYP2C19.\n• All other protease inhibitors undergo hepatic oxidative metabolism predominantly by CYP3A4, which is powerfully inhibited by ritonavir."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following is a pharmacological booster with no antiretroviral activity?",
+    "options": [
+      "Ritonavir",
+      "Vorinostat",
+      "Belinostat",
+      "Cobicistat"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Cobicistat is a pharmacokinetic booster that selectively inhibits CYP3A4 without having any intrinsic antiretroviral activity.\n• Ritonavir is also used as a booster but has inherent antiretroviral activity.\n• Vorinostat and belinostat are histone deacetylase inhibitors used for cutaneous T-cell lymphoma."
+  },
+  {
+    "id": 9,
+    "question": "The antiviral drug having dual antiviral activity against HIV and HBV is:",
+    "options": [
+      "Enfuviritide",
+      "Abacavir",
+      "Emtricitabine",
+      "Ritonavir"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Emtricitabine is a nucleoside reverse transcriptase inhibitor with activity against HIV-1, HIV-2, and HBV, similar to lamivudine."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following is a subcutaneously administered drug, that will be helpful in a patient showing high viral load despite good compliance with ART?",
+    "options": [
+      "Maraviroc",
+      "Enfuvirtide",
+      "Raltegravir",
+      "Emtricitabine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Enfuvirtide is an anti-HIV fusion inhibitor administered subcutaneously.\n• It binds to the gp41 subunit of the viral envelope to prevent viral entry into host cells and is used when there is evidence of continued HIV replication despite therapy."
+  },
+  {
+    "id": 11,
+    "question": "A patient showing treatment failure with multiple antiretroviral drugs is now started on maraviroc. This drug acts against:",
+    "options": [
+      "CCR5",
+      "CXCR4",
+      "CD4",
+      "CCR5 and CD4"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Maraviroc is a chemokine receptor antagonist acting against the CCR5 receptor.\n• It binds to host cell CCR5 receptors to prevent the entry of R5-tropic HIV strains."
+  },
+  {
+    "id": 12,
+    "question": "The husband of an AIDS patient noticed that his wife had become forgetful and confused lately. She complained of dizziness and lack of sleep. Eventually, she started behaving bizarrely, paranoid that everybody is trying to kill her. Yesterday she was found in her room talking to somebody who did not exist in reality. Which of the following drugs is most commonly associated with this side effect?",
+    "options": [
+      "Nevirapine",
+      "Efavirenz",
+      "Etravirine",
+      "Delavirdine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Efavirenz is notorious for causing neuropsychiatric and CNS adverse effects such as vivid dreams, dizziness, insomnia, impaired concentration, and frank psychosis."
+  },
+  {
+    "id": 13,
+    "question": "A patient presenting with low-grade fever and weight loss of 3 months is diagnosed to have HIV-2 infection. Which of the following drugs is not indicated here?",
+    "options": [
+      "Ritonavir",
+      "Tenofovir",
+      "Efavirenz",
+      "Zalcitabine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Efavirenz is an NNRTI that is specific to HIV-1 and lacks activity against HIV-2 infections.\n• NNRTIs are virus strain-specific and do not inhibit HIV-2 reverse transcriptase."
+  },
+  {
+    "id": 14,
+    "question": "A 52-year-old man who has been on ART for the past two months presents with abdominal pain. On evaluation, he was found to have acute pancreatitis. Which of the following drugs is associated with the highest risk for causing this condition?",
+    "options": [
+      "Didanosine",
+      "Lamivudine",
+      "Zidovudine",
+      "Abacavir"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Didanosine carries the highest risk among antiretrovirals for causing acute pancreatitis.\n• It should be avoided in combination with other pancreatitis-inducing agents like alcohol or hydroxyurea."
+  },
+  {
+    "id": 15,
+    "question": "A patient diagnosed with AIDS is initiated on antiretroviral therapy with zidovudine. Which of the following side effects is he most likely to develop?",
+    "options": [
+      "Anemia",
+      "Peripheral neuropathy",
+      "Lactic acidosis",
+      "Hepatotoxicity"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Anemia and neutropenia resulting from bone marrow suppression are the most common dose-dependent adverse effects of zidovudine."
+  },
+  {
+    "id": 16,
+    "question": "Of all the nucleoside reverse transcriptase inhibitors, the use of which of the following is most strongly associated with fat wasting?",
+    "options": [
+      "Zidovudine",
+      "Lamivudine",
+      "Stavudine",
+      "Abacavir"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Among all nucleoside reverse transcriptase inhibitors, stavudine is most strongly associated with fat wasting (lipoatrophy)."
+  },
+  {
+    "id": 17,
+    "question": "A patient on antiretroviral therapy comes to you for follow-up. His lipid profile reveals high cholesterol levels. Which of the following drugs is not associated with this condition?",
+    "options": [
+      "Atazanavir",
+      "Saquinavir",
+      "Amprenavir",
+      "Nelfinavir"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Atazanavir is unique among protease inhibitors because it is not associated with dyslipidemia, fat redistribution, or metabolic syndrome.\n• Patients treated with atazanavir show significantly lower fasting lipid levels compared to other protease inhibitors."
+  },
+  {
+    "id": 18,
+    "question": "A 48-year-old known hemophiliac on antiretroviral therapy suddenly developed headache, vomiting and altered consciousness and was rushed to a hospital. Which of the following protease inhibitors is implicated here?",
+    "options": [
+      "Saquinavir",
+      "Ritonavir",
+      "Tipranavir",
+      "Indinavir"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Tipranavir is a non-peptidic protease inhibitor that has been associated with an increased risk of intracranial hemorrhage and bleeding episodes, particularly in hemophiliacs."
+  },
+  {
+    "id": 19,
+    "question": "A patient on antiretroviral therapy comes for regular follow-up. You note nail changes as shown below. Which of the following drugs causes this condition?",
+    "options": [
+      "Abacavir",
+      "Ritonavir",
+      "Zidovudine",
+      "Didanosine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Zidovudine is commonly associated with nail hyperpigmentation during chronic administration.\n• Other side effects include fatigue, myalgia, macrocytosis, myopathy, and bone marrow suppression leading to anemia.",
+    "image": "/images/pharmacology/ch35_fig1.png"
+  },
+  {
+    "id": 20,
+    "question": "Which is the only antiretroviral drug that may have teratogenic properties?",
+    "options": [
+      "Didanosine",
+      "Emtricitabine",
+      "Efavirenz",
+      "Nevirapine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Efavirenz has shown teratogenicity in primates and is considered to have teratogenic potential.\n• However, clinical trials suggest no significantly increased risk of teratogenicity in humans compared to other antiretroviral drugs."
+  },
+  {
+    "id": 21,
+    "question": "A patient undergoing treatment for HIV complains of dizziness. On examination, you note his supine BP to be 140/80 mmHg and standing BP to be 110/70 mmHg. Which of the following drugs would have caused this condition?",
+    "options": [
+      "Maraviroc",
+      "Raltegravir",
+      "Enfuvirtide",
+      "Nelfinavir"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Maraviroc is associated with dose-dependent and concentration-dependent orthostatic hypotension.\n• It is a chemokine receptor antagonist acting against the CCR5 receptor."
+  },
+  {
+    "id": 22,
+    "question": "The ECG of a patient on antiretroviral therapy is shown below. You observe that the QTc = 477 ms. This can be attributed to:",
+    "options": [
+      "Raltegravir",
+      "Rilpivirine",
+      "Etravirine",
+      "Efavirenz"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Rilpivirine, a non-nucleoside reverse transcriptase inhibitor (NNRTI), can cause QT interval prolongation at higher concentrations.\n• Caution is advised when administered with CYP3A4 inhibitors that increase its concentration.",
+    "image": "/images/pharmacology/ch35_fig2.png"
+  },
+  {
+    "id": 23,
+    "question": "A 45-year-old HIV-positive man was started on HAART. On follow-up testing, his CD4 cell count had decreased below 200/mm3. Subsequently, he developed diarrhea and redistribution of body fat. What is false about the causative drug class?",
+    "options": [
+      "Atazanavir has the lowest propensity to increase total cholesterol levels.",
+      "Tipranavir is used in sub-therapeutic doses as a pharmacodynamic booster in cART.",
+      "Indinavir can cause nephrolithiasis when adequate hydration is not maintained.",
+      "Ritonavir is a potent inhibitor of the CYP3A4 isoform of P450 & may alter levels of drugs."
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Ritonavir, not tipranavir, is used in low sub-therapeutic doses as a pharmacokinetic booster in cART due to its potent inhibition of CYP3A4.\n• HAART typically includes protease inhibitors alongside 2 NRTIs +/- NNRTIs."
+  },
+  {
+    "id": 24,
+    "question": "An AIDS patient on treatment with AZT, lamivudine, indinavir, ketoconazole, and cotrimoxazole, develops breast hypertrophy, central adiposity, hyperlipidemia, insulin resistance, and nephrolithiasis. Which of the following drugs could have caused these?",
+    "options": [
+      "Azidothymidine",
+      "Indinavir",
+      "Ketoconazole",
+      "Lamivudine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Indinavir is a protease inhibitor associated with fat redistribution, metabolic syndrome, and nephrolithiasis if hydration is poor.\n• Protease inhibitors commonly cause dyslipidemia, central adiposity, and insulin resistance."
+  },
+  {
+    "id": 25,
+    "question": "Which of the following is a monoclonal antibody approved for use in the treatment of HIV?",
+    "options": [
+      "Bevacizumab",
+      "Ibalizumab",
+      "Panitumumab",
+      "Pembrolizumab"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Ibalizumab is a CD4-directed post-attachment inhibitor monoclonal antibody approved for multidrug-resistant HIV-1.\n• It acts as an entry inhibitor by binding to domain 2 of CD4 cells."
+  },
+  {
+    "id": 26,
+    "question": "Which of the following is an integrase inhibitor indicated in the treatment of patients with HIV?",
+    "options": [
+      "Lopinavir",
+      "Abacavir",
+      "Raltegravir",
+      "Ritonavir"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Raltegravir is an integrase strand transfer inhibitor that blocks the insertion of HIV DNA into host chromosomes.\n• Other FDA-approved integrase inhibitors include elvitegravir and dolutegravir."
+  }
+]

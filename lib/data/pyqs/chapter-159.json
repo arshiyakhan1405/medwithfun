@@ -1,0 +1,63 @@
+[
+  {
+    "id": 1,
+    "question": "A patient undergoing surgery is maintained on anesthesia with halothane. During the procedure, the patient suddenly developed hyperthermia and muscle rigidity. Which of the following drugs is most likely implicated in this condition?",
+    "options": [
+      "D-curare",
+      "Suxamethonium",
+      "Cis-atracurium",
+      "Rocuronium"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario describes malignant hyperthermia triggered by volatile anesthetics (halothane) and depolarizing muscle relaxants.\n• Suxamethonium (succinylcholine) is a depolarizing muscle relaxant known to trigger malignant hyperthermia in susceptible individuals.\n• It causes unregulated calcium release from the sarcoplasmic reticulum via mutated ryanodine receptors (RYR1), leading to hypermetabolism, sustained muscle contraction, lactic acidosis, and hyperthermia.\n• Non-depolarizing muscle relaxants like D-curare, cis-atracurium, and rocuronium are not implicated."
+  },
+  {
+    "id": 2,
+    "question": "A 30-year-old male patient was intubated for surgery by a final-year resident. Which of the following is the best method to confirm the position of the endotracheal tube?",
+    "options": [
+      "X-ray chest",
+      "Auscultation",
+      "End-tidal CO2 concentration",
+      "Chest rise"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• End-tidal CO2 concentration assessed by capnography is the most sensitive, reliable, and gold standard method to confirm proper endotracheal tube placement.\n• A normal CO2 waveform for at least three consecutive breaths ensures tracheal rather than esophageal intubation.\n• While auscultation, chest rise, and chest X-ray are supportive, capnography provides immediate real-time verification."
+  },
+  {
+    "id": 3,
+    "question": "What is the maneuver being performed in the given image?",
+    "options": [
+      "Head tilt, chin lift",
+      "Jaw thrust",
+      "Head extension",
+      "In line manual stabilisation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The image depicts the head-tilt chin-lift maneuver, which is fundamental in emergency airway management to relieve upper airway obstruction caused by the tongue or epiglottis falling backward.\n• It is performed by applying posterior pressure on the forehead while lifting the anterior mandible.\n• This maneuver is strictly contraindicated in patients with suspected cervical spine trauma, where jaw-thrust or manual in-line stabilization must be used instead.",
+    "image": "/images/pyqs/ch159_fig1.png"
+  },
+  {
+    "id": 4,
+    "question": "A patient presented with headache, vomiting, and fever. Meningitis was suspected. While performing a lumbar puncture, which is the last structure you will pierce just before entering the lumbar cistern?",
+    "options": [
+      "Ligamentum flavum",
+      "Dura mater",
+      "Arachnoid membrane",
+      "Pia mater"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• During a lumbar puncture, the spinal needle successively pierces the skin, subcutaneous tissue, supraspinous ligament, interspinous ligament, ligamentum flavum, epidural space, dura mater, and finally the arachnoid membrane.\n• Piercing the arachnoid membrane enters the subarachnoid space (lumbar cistern), allowing cerebrospinal fluid (CSF) collection.\n• Therefore, the arachnoid membrane is the final structure pierced before entering the CSF-filled cistern."
+  },
+  {
+    "id": 5,
+    "question": "A young male patient was given regional block with 0.25% bupivacaine for a minor surgical procedure. Shortly after the injection, the patient suddenly became unresponsive and the pulse was not recordable. Which of the following would be the best course of management for this patient?",
+    "options": [
+      "CPR with 20% intralipid",
+      "CPR with sodium bicarbonate",
+      "CPR with dobutamine",
+      "CPR with calcium"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Sudden unresponsiveness and loss of pulse following regional bupivacaine injection indicate severe bupivacaine-induced cardiotoxicity from accidental intravascular injection.\n• Bupivacaine is highly cardiotoxic, depressing cardiac sodium channels and leading to arrhythmias or asystole.\n• Immediate management requires standard cardiopulmonary resuscitation (CPR) combined with a rapid intravenous bolus of 20% lipid emulsion (lipid sink theory), which absorbs the lipophilic local anesthetic from tissues."
+  }
+]

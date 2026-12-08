@@ -1,0 +1,370 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is not responsible for the color of the human skin?",
+    "options": [
+      "Amount of melanin inside melanocytes",
+      "Number of melanocytes",
+      "Number and size of melanosomes",
+      "Degree of transfer of melanin into keratinocytes"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The color of the human skin does not depend on the number of melanocytes.\n• It depends on the amount of melanin inside melanocytes, number and size of melanosomes, and the degree of transfer of melanin into keratinocytes."
+  },
+  {
+    "id": 2,
+    "question": "What is the ratio of the epidermal melanin unit?",
+    "options": [
+      "28 keratinocytes : 1 melanocyte",
+      "36 keratinocytes : 2 melanocytes",
+      "28 keratinocytes : 2 melanocytes",
+      "36 keratinocytes : 1 melanocyte"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The epidermal melanin unit consists of 36 keratinocytes and 1 melanocyte.\n• Melanocytes synthesize melanin and pack it into melanosomes, which are transferred to keratinocytes."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following statements is not true regarding piebaldism?",
+    "options": [
+      "Autosomal dominant inheritance",
+      "Well-defined hypopigmented macules are seen",
+      "White forelock is rare",
+      "Small spots of hyperpigmentation can also be seen"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Piebaldism is an autosomal dominant condition with a c-KIT gene mutation.\n• A white forelock is quite common, not rare, and is often associated with a V-shaped leukoderma on the mid-forehead."
+  },
+  {
+    "id": 4,
+    "question": "A child with sensorineural hearing loss is brought to the OPD with the following skin findings. What is the most likely diagnosis?",
+    "options": [
+      "Waardenburg syndrome",
+      "Hermansky-Pudlak syndrome",
+      "Chediak-Higashi syndrome",
+      "Oculocutaneous albinism"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The combination of piebaldism-like skin findings (such as a white forelock and hypopigmented patches), heterochromia iridis, and sensorineural deafness points toward Waardenburg syndrome."
+  },
+  {
+    "id": 5,
+    "question": "A patient presented with hypopigmentation of the skin and iris. Peripheral smear done is shown below. Which of the following is false regarding this condition?",
+    "options": [
+      "Autosomal recessive",
+      "Neurological abnormalities",
+      "Pyogenic infections",
+      "Gain-of-function mutation of LYST"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The peripheral smear features and presentation suggest Chediak-Higashi syndrome.\n• It is an autosomal recessive disorder caused by a loss-of-function mutation in the LYST gene, not a gain-of-function mutation.",
+    "image": "/images/dermatology/ch6_fig1.png"
+  },
+  {
+    "id": 6,
+    "question": "The pediatrician refers the child shown below for dermatology and ophthalmology opinions. Oculocutaneous albinism is suspected. Which of the following is false regarding this condition?",
+    "options": [
+      "Tryptophan deficiency",
+      "Photophobia present",
+      "Autosomal recessive",
+      "Melanocytes are normal"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Oculocutaneous albinism is caused by tyrosinase deficiency (mutations in TYR), not tryptophan deficiency.\n• It is an autosomal recessive disorder where melanocytes are normal in number but defective in melanin synthesis.",
+    "image": "/images/dermatology/ch6_fig2.png"
+  },
+  {
+    "id": 7,
+    "question": "What is the pathological basis for the given skin finding?",
+    "options": [
+      "Lack of melanin",
+      "Loss of melanocytes",
+      "Loss of melanosomes",
+      "Melanocyte senescence"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The image and findings are suggestive of vitiligo.\n• The primary pathological basis of vitiligo is the autoimmune destruction and loss of melanocytes in the basal layer of the epidermis."
+  },
+  {
+    "id": 8,
+    "question": "A lady comes to the clinic with the given findings. Which disease has the strongest association with this condition?",
+    "options": [
+      "Thyroid disorders",
+      "Pernicious anemia",
+      "Diabetes type 1",
+      "Addison's disease"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The patient has vitiligo.\n• Among autoimmune diseases, vitiligo has the strongest association with thyroid disorders (both hyperthyroidism and hypothyroidism)."
+  },
+  {
+    "id": 9,
+    "question": "A 22-year-old college student presented to the OPD with hypopigmentation on his face. The lesions have been stable for the past year. Wood's lamp examination showed milky white fluorescence. Which of the following would you not offer as a treatment option for his condition?",
+    "options": [
+      "Topical steroids",
+      "Tacrolimus",
+      "Cyclosporine",
+      "Surgical grafting"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Cyclosporine is not a standard treatment option for vitiligo due to a lack of evidence for efficacy and significant potential side effects.\n• Treatment includes topical steroids, calcineurin inhibitors, and surgical options for stable disease."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following is not a mechanism of action of the therapeutic modality shown below?",
+    "options": [
+      "Cross-linking of DNA by psoralen",
+      "Langerhans cell depletion",
+      "Activation of T lymphocytes",
+      "Stimulation of melanogenesis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The therapeutic modality is PUVA therapy.\n• PUVA has immunosuppressive effects on T lymphocytes, meaning it suppresses rather than activates T-cell action.",
+    "image": "/images/dermatology/ch6_fig3.png"
+  },
+  {
+    "id": 11,
+    "question": "Which of the following cases of vitiligo are likely to have a poor prognosis?",
+    "options": [
+      "1, 3, and 5",
+      "1, 2, and 4",
+      "3, 4, and 5",
+      "1, 2, and 5"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Poor prognostic factors for vitiligo include positive family history, mucosal vitiligo, and isomorphic Koebner's phenomenon.\n• Non-segmental vitiligo and lesions over bony prominences also carry a worse prognosis."
+  },
+  {
+    "id": 12,
+    "question": "A child is brought to the OPD with the following skin finding. Which of the following statements is incorrect regarding this condition?",
+    "options": [
+      "Eye and skeletal defects are seen",
+      "Epilepsy can occur",
+      "Mental retardation is present",
+      "Lesions corresponds to Langer lines"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The skin findings (hypopigmented whorls and streaks) correspond to the lines of Blaschko, not Langer lines.\n• The condition is hypomelanosis of Ito, which is associated with neurological, ophthalmological, and skeletal defects."
+  },
+  {
+    "id": 13,
+    "question": "A girl was brought to the clinic by her parents for treatment of alopecia. They gave a history of erythematous vesicular rashes that evolved into verrucous growths a few months after birth. The lesions gradually resolved and left linear pigmentation as shown below. On examination, dental dystrophy was also noted. What is the inheritance pattern of this condition?",
+    "options": [
+      "Autosomal dominant",
+      "Autosomal recessive",
+      "X-linked recessive",
+      "X-linked dominant"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical presentation is characteristic of incontinentia pigmenti.\n• It is an X-linked dominant disorder that is typically lethal in males and presents in females with distinctive cutaneous, dental, ocular, and neurological abnormalities."
+  },
+  {
+    "id": 14,
+    "question": "In a 6-year-old boy who presented with black stools, the following finding was noted. Endoscopy showed multiple polyps in the GI tract. Which of the following is false about this condition?",
+    "options": [
+      "Autosomal dominant condition",
+      "Patients need to undergo lifelong screening",
+      "Malignant transformation of polyps is common",
+      "Due to mutation of STK11 gene"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The case describes Peutz-Jeghers syndrome, characterized by mucocutaneous lentigines and GI polyps.\n• Although patients require lifelong screening due to increased cancer risk, malignant transformation of hamartomatous polyps itself is rare."
+  },
+  {
+    "id": 15,
+    "question": "All of the following drugs can cause hyperpigmentation in patients except:",
+    "options": [
+      "Amiodarone",
+      "Chloroquine",
+      "Minocycline",
+      "Beta-blockers"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Beta-blockers do not cause drug-induced hyperpigmentation.\n• Drugs well-known to cause hypermelanosis include amiodarone, chloroquine, minocycline, tetracyclines, and zidovudine."
+  },
+  {
+    "id": 16,
+    "question": "A patient with fever and joint pain developed pigmentation on the nose after a few days of taking NSAIDs as shown below. What is the diagnosis?",
+    "options": [
+      "Melasma",
+      "Fixed drug eruption",
+      "Lichen planus",
+      "Chikungunya"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Post-chikungunya pigmentation (PCP) commonly affects the nose and cheeks (chik sign), appearing as fever subsides.\n• It mimics melasma and typically resolves over 3 to 6 months."
+  },
+  {
+    "id": 17,
+    "question": "A 40-year-old man presents with the given rash after he had taken NSAIDs for his knee pain. He reported that he developed the same rash in the same location 6 months ago when he took the same drugs for back pain. What is the most likely diagnosis?",
+    "options": [
+      "Drug hypersensitivity",
+      "Postinflammatory hyperpigmentation",
+      "Fixed drug eruption",
+      "Drug-induced hypermelanosis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The recurrence of a rash in the exact same anatomical location upon re-exposure to the culprit drug is characteristic of a fixed drug eruption (FDE).\n• NSAIDs and sulfonamides are among the most common causative agents."
+  },
+  {
+    "id": 18,
+    "question": "A lady developed hypopigmentation on her forehead as shown below. Which of the following chemicals is responsible for this condition?",
+    "options": [
+      "Mono-benzyl ether of hydroquinone",
+      "Crocein scarlet MOO and solvent yellow 3",
+      "p-phenylenediamine",
+      "Para-tertiary butylphenol"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The patient has bindi leukoderma, which is caused by contact with para-tertiary butyl-phenol (PTBP) present in adhesive bindi glue.\n• PTBP acts as a chemical leukoderma agent that induces melanocyte apoptosis."
+  },
+  {
+    "id": 19,
+    "question": "During your dermatology posting, you see a case of naevus of Ota in the clinic. Which of the following is false about this condition?",
+    "options": [
+      "It mostly appears at birth or early childhood",
+      "It is distributed along trigeminal nerve",
+      "It bluish patchy dermal melanocytosis",
+      "It is commonly seen in males"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Naevus of Ota is more commonly seen in females rather than males.\n• It presents as an extensive, bluish, patchy dermal melanocytosis distributed along the first and second branches of the trigeminal nerve.\n• Most lesions are present at birth or develop during the first year of life, increasing in size and number subsequently.\n• Q-switched laser systems are the treatment of choice for targeting pigment."
+  },
+  {
+    "id": 20,
+    "question": "A Chinese woman brought her son to the clinic with the given finding. What is the most likely diagnosis?",
+    "options": [
+      "Nevus of Ota",
+      "Nevus of Ito",
+      "Nevus spilus",
+      "Becker nevus"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The patient has a unilateral blue-greyish hyperpigmented macule on the shoulder, which is characteristic of Nevus of Ito.\n• It affects the acromioclavicular region and upper chest, primarily occurring in Chinese and Japanese people.\n• It is rarer than Nevus of Ota, which affects facial skin and sclera.\n• Nevus of Ito is distinguished from Nevus of Ota by its location in the area innervated by the posterior supraclavicular and lateral cutaneous brachial nerves.",
+    "image": "/images/dermatology/ch6_fig4.png"
+  },
+  {
+    "id": 21,
+    "question": "A mother brought her daughter to the dermatologist with multiple spots on her face. The spots were increased after they came back from a vacation in Hawaii. Which of the following statements is false regarding this condition?",
+    "options": [
+      "It has an autosomal dominant inheritance",
+      "Increased number of melanocytes are seen",
+      "It is associated with xeroderma pigmentosa",
+      "It is caused by increased melanin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The condition described is ephelides (freckles), which are characterized by increased melanin production by normal numbers of melanocytes upon exposure to UV rays.\n• They have an autosomal dominant inheritance pattern.\n• Freckles are commonly seen in inherited and acquired disorders like xeroderma pigmentosum, neurofibromatosis, and progeria.\n• They are common in type 1 and type 2 skin types of the Fitzpatrick Classification, and first-line treatment involves high SPF sunscreen."
+  },
+  {
+    "id": 22,
+    "question": "A child is brought to the clinic with the following pigmented lesion. What is the most likely diagnosis?",
+    "options": [
+      "Junctional naevus",
+      "Compound naevus",
+      "Dermal naevus",
+      "Nevus spilus"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical findings suggest a compound naevus, characterized by a hyperpigmented papule surrounded by a symmetrical, lighter brown, macular area.\n• A compound naevus is a slightly raised, oval, or round papule with a symmetrical shape, pigmented with shades of brown.\n• Acquired melanocytic naevi are classified by the position of melanocyte aggregates into junctional, compound, and dermal naevi.\n• Junctional naevi have melanocytes at the dermo-epidermal junction, compound naevi at both the junction and dermis, and dermal naevi in the dermis.",
+    "image": "/images/dermatology/ch6_fig5.png"
+  },
+  {
+    "id": 23,
+    "question": "Identify the pigmentation abnormality in the image shown below.",
+    "options": [
+      "Mongolian spot",
+      "Naevus of Ito",
+      "Congenital melanocytic naevus",
+      "Becker's naevus"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The image showing a hyperpigmented lesion on the shoulder associated with hypertrichosis suggests Becker's naevus.\n• Becker's naevus is an epidermal melanocytic naevus with aggregation of melanocyte clusters in the epidermis, often accompanied by hairiness.\n• The onset is around adolescence with increased sensitivity to androgens, particularly in the outer arms, scapular area, and chest.\n• The characteristic triad of features includes hyperpigmentation, hypertrichosis, and acne.",
+    "image": "/images/dermatology/ch6_fig6.png"
+  },
+  {
+    "id": 24,
+    "question": "A patient who presented with the given skin finding was diagnosed with nevus anemicus. Which of the following statements is incorrect regarding this condition?",
+    "options": [
+      "A congenital vascular anomaly",
+      "Results from defective transfer of melanosomes",
+      "Rubbing the lesion induces no change",
+      "Also known as pharmacologic nevus"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Nevus anemicus is a congenital, localized vascular anomaly resulting from increased sensitivity of local cutaneous blood vessels to catecholamines like epinephrine and norepinephrine.\n• This hypersensitivity leads to persistent vasoconstriction and subsequent hypopigmentation, also referred to as a pharmacologic nevus.\n• Histology and electron microscopy show no abnormality in melanocytes or melanization.\n• Rubbing the lesion induces no change, unlike nevus depigmentosus where the lesion becomes red.",
+    "image": "/images/dermatology/ch6_fig7.png"
+  },
+  {
+    "id": 25,
+    "question": "Which of the following is the reason for the development of a simple lentigo?",
+    "options": [
+      "Increased melanin",
+      "Increased melanocytes",
+      "Increased melanosomes",
+      "Decreased melanophages"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Simple lentigo (lentigo simplex) develops due to an increase in the number of melanocytes at the dermal-epidermal junction.\n• It presents as a light to dark-brown or black macule that does not fade away once it appears.\n• These lesions typically appear during childhood and increase in number until the age of 40.\n• It is more common in individuals with red hair and fair skin."
+  },
+  {
+    "id": 26,
+    "question": "A 30-year-old pregnant lady is referred to the dermatology OPD with the given condition. What is the likely diagnosis?",
+    "options": [
+      "Systemic lupus erythematosus",
+      "Melasma",
+      "Vitiligo",
+      "Chloasma"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The condition in a pregnant woman is chloasma, also known as the mask of pregnancy (referred to as melasma in non-pregnant individuals).\n• Chloasma is very common in the 3rd trimester of pregnancy due to increased estrogen and progesterone levels that stimulate melanocyte activity.\n• Melasma is characterized by hyperpigmented macules on sun-exposed areas, mainly the upper lip, malar regions, forehead, and chin.\n• Wood's lamp examination differentiates pigmentation levels, and treatment includes Kligman's triple combination, hydroquinone, and kojic acid."
+  },
+  {
+    "id": 27,
+    "question": "Which of the following statements is incorrect regarding the condition this baby suffers from?",
+    "options": [
+      "Associated with leptomeningeal melanocytosis",
+      "Coarse hair can develop on the lesion",
+      "No malignant potential",
+      "Treatment is surgical excision"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The condition is giant congenital melanocytic naevus (bathing trunk naevus), which has a significantly increased malignant potential.\n• It occurs in approximately 1:20,000 births and presents as a brown to black lesion with a rough, warty, rugose, or cerebriform surface larger than 20cm.\n• These naevi are associated with complications such as leptomeningeal melanocytosis or neurofibromatosis.\n• Surgical excision is the mainstay of treatment, and cultured epidermal autografts are used to cover large postoperative surface area defects."
+  },
+  {
+    "id": 28,
+    "question": "Identify the condition shown below:",
+    "options": [
+      "Epidermal verrucous nevus",
+      "Congenital melanocytic nevus",
+      "Melanoacanthoma",
+      "Malignant melanoma"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The image shows a well-circumscribed, black, heterogeneous lesion covered with hair, characteristic of a congenital melanocytic nevus (CMN).\n• CMNs are benign lesions that can be present at birth or develop shortly thereafter, categorized by size into small, medium, and large/giant.\n• Larger CMNs carry a higher risk of developing malignant melanoma.\n• Management depends on size and location, ranging from observation to surgical excision for high-risk lesions, and complications include neurological abnormalities.",
+    "image": "/images/dermatology/ch6_fig8.png"
+  },
+  {
+    "id": 29,
+    "question": "A new mother brings her 2-day-old baby to the pediatric OPD with the following skin findings on his back. Which of the following statements is false regarding this condition?",
+    "options": [
+      "Lesions develop in utero",
+      "Due to increased melanocytes",
+      "Associated with Down syndrome",
+      "Spontaneous regression usually occurs"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Mongolian spots are caused by arrested migration of melanocytes within the deep dermis and to the epidermis, not due to an increased number of melanocytes.\n• They present as congenital macular areas of blue-grey pigmentation in the lumbosacral area of normal infants.\n• The lesions develop in utero, increase during infancy, and then spontaneously regress before puberty.\n• Extensive Mongolian spots are associated with Down syndrome, congenital hemangioma, Hurler syndrome, and GM1 gangliosidosis type 1."
+  },
+  {
+    "id": 30,
+    "question": "Which of the following is not a systemic cause of generalized hyperpigmentation?",
+    "options": [
+      "Addison's disease",
+      "Hemochromatosis",
+      "Hypothyroidism",
+      "Vit B12 deficiency"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Hyperthyroidism may cause generalized hyperpigmentation, whereas hypothyroidism does not.\n• Common systemic causes of generalized hyperpigmentation include Addison's disease, Cushing disease, hyperthyroidism, solid malignant tumors, and pheochromocytoma.\n• Other causes include systemic sclerosis, renal failure, hemochromatosis, folate and vitamin B12 deficiency, vitamin A deficiency, and pellagra."
+  }
+]

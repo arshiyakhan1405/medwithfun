@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "question": "Match the types of hemoglobin with their globin chains.",
+    "options": [
+      "1-B, 2-A, 3-C",
+      "1-C, 2-A, 3-B",
+      "1-C, 2-B, 3-A",
+      "1-A, 2-B, 3-C"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• HbF consists of alpha-2 gamma-2 globin chains.\n• HbA consists of alpha-2 beta-2 globin chains.\n• HbA2 consists of alpha-2 delta-2 globin chains."
+  },
+  {
+    "id": 2,
+    "question": "Enzyme deficiency in which of the following pathways can cause hemolysis?",
+    "options": [
+      "Orotic acid pathway",
+      "Glycolysis",
+      "Fatty acid synthesis",
+      "Polyol pathway"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Glycolytic pathway enzyme deficiencies like pyruvate kinase deficiency and hexokinase deficiency cause hemolysis.\n• HMP shunt pathway enzyme deficiencies like G6PD deficiency and glutathione synthetase deficiency can also cause hemolysis.\n• Orotic aciduria causes megaloblastic anaemia."
+  },
+  {
+    "id": 3,
+    "question": "What is the normal reticulocyte count?",
+    "options": [
+      "0.5-1.5%",
+      "2.5-5%",
+      "5-10%",
+      "1.5-2.5%"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The normal reticulocyte count is 0.5-1.5% of total red cells.\n• It is increased in hemolytic anaemia and acute/chronic blood loss.\n• It is decreased in iron deficiency anaemia, megaloblastic anaemia, aplastic anaemia, anaemia of chronic diseases, and myelodysplastic syndromes."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following statements is false about reticulocytes?",
+    "options": [
+      "They are nucleated",
+      "They contain ribosomal RNA",
+      "They are larger in size than red cell",
+      "Their normal count is 0.5-1.5%"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Reticulocytes are red cell precursors, which are non-nucleated.\n• They have blue-red polychromatophilic cytoplasm due to the presence of a reticular network of ribosomal RNA.\n• They can be visualized using supravital stains like methylene blue and brilliant cresyl blue.\n• They are larger in size than mature red cells and their normal count is 0.5-1.5%."
+  },
+  {
+    "id": 5,
+    "question": "A 25-year-old woman had severe blood loss during delivery 2-days ago. Her current hemoglobin is 5 gm/dL and reticulocyte count is 9%. What is her corrected reticulocyte count?",
+    "options": [
+      "6",
+      "4.5",
+      "3",
+      "0.5"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Corrected reticulocyte count = Reticulocyte count × (patient's hemoglobin / standard hemoglobin).\n• Using the formula: 9 × 5 / 15 = 3.\n• Standard reference range of hemoglobin concentration in females is 12-15 g/dL, making 15 the standard used here.\n• Corrected reticulocyte count helps assess whether the bone marrow is adequately responding to anemia given the drop in hemoglobin."
+  },
+  {
+    "id": 6,
+    "question": "In a patient with microcytic hypochromic anaemia, red cell distribution width was measured. What is this parameter used to identify?",
+    "options": [
+      "Anisocytosis",
+      "Poikilocytosis",
+      "Anisochromia",
+      "Biconcavity"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Red cell distribution width (RDW) deals with anisocytosis of RBCs, referring to unequal size of RBCs.\n• Normal RDW-SD is 39-46 fL and RDW-CV is 11.6-14.6%.\n• RDW is useful to differentiate between thalassemia (normal RDW) and iron deficiency anaemia (high RDW).\n• It is also used to diagnose dimorphic anaemia."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following is not increased in intravascular hemolysis?",
+    "options": [
+      "Lactate dehydrogenase",
+      "Free hemoglobin",
+      "Methemoglobin",
+      "Haptoglobin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Haptoglobin is decreased (consumed) in intravascular hemolysis as it binds free hemoglobin.\n• Features of intravascular hemolysis include increased lactate dehydrogenase, free hemoglobin, methemoglobin, hemoglobinuria, hemosiderinuria, and indirect hyperbilirubinemia."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following does not cause intravascular hemolysis?",
+    "options": [
+      "Paroxysmal nocturnal hemoglobinuria",
+      "Thrombotic thrombocytopenic purpura",
+      "Infection",
+      "Thalassemia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Thalassemia causes extravascular hemolysis.\n• Causes of intravascular hemolysis include mechanical injury, trauma caused by cardiac valves, microangiopathic hemolytic anemias (like TTP, HUS, DIC), complement fixation, transfusion reactions, and paroxysmal nocturnal hemoglobinuria."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following pairs of mutation and involved genes describes paroxysmal nocturnal hemoglobinuria?",
+    "options": [
+      "AD inheritance - UMOD",
+      "Acquired genetic mutation - PIGA",
+      "AR inheritance - MUC1",
+      "Acquired genetic mutation - GPI"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Paroxysmal nocturnal hemoglobinuria (PNH) is caused by acquired genetic mutations in the PIGA gene (phosphatidylinositol glycan complementation group A gene).\n• It is the only hemolytic anaemia caused by an acquired genetic defect.\n• It affects the synthesis of membrane-associated complement regulatory proteins."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following cells are involved in paroxysmal nocturnal hemoglobinuria?",
+    "options": [
+      "RBCs",
+      "RBCs and WBCs",
+      "WBCs and platelets",
+      "RBCs, WBCs and platelets"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• All three cell lines—RBCs, WBCs, and platelets—are affected in paroxysmal nocturnal hemoglobinuria (PNH).\n• PNH occurs from acquired mutations in the PIGA gene in hematopoietic stem cells, making all clonal progeny deficient in GPI-linked proteins."
+  },
+  {
+    "id": 11,
+    "question": "A 23-year-old man with pancytopenia is suspected to have PNH. Which of the following findings is inconsistent with this condition?",
+    "options": [
+      "Increased LAP score",
+      "Thrombosis",
+      "Thrombocytopenia",
+      "Increased methemoglobin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Leukocyte alkaline phosphatase (LAP) score is decreased in paroxysmal nocturnal hemoglobinuria (PNH).\n• PNH is characterized by pancytopenia, thrombosis, and hemolysis leading to hemoglobinuria and hemosiderinuria."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following is most likely the cause of death in a patient with paroxysmal nocturnal hemoglobinuria?",
+    "options": [
+      "Sepsis",
+      "Budd-Chiari syndrome",
+      "Renal failure",
+      "Hemorrhage"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Thrombosis, particularly venous thrombosis such as Budd-Chiari syndrome, is the leading cause of disease-related death in PNH.\n• About 40% of PNH patients suffer from venous thrombosis affecting hepatic, portal, or cerebral veins."
+  },
+  {
+    "id": 13,
+    "question": "Flow cytometric analysis in a patient with pancytopenia shows a deficiency of GPI-linked proteins on blood cells. Which of the following is not a complication of this condition?",
+    "options": [
+      "Deep vein thrombosis",
+      "Cryoglobulinemia",
+      "Acute myeloid leukemia",
+      "Myelodysplastic syndrome"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Deficiency of GPI-linked proteins on blood cells is the hallmark of paroxysmal nocturnal hemoglobinuria (PNH).\n• Cryoglobulinemia is not a complication of PNH.\n• PNH can sometimes evolve into acute myeloid leukemia (AML) or myelodysplastic syndrome."
+  },
+  {
+    "id": 14,
+    "question": "What is the gold standard for the diagnosis of paroxysmal nocturnal hemoglobinuria?",
+    "options": [
+      "Ham test",
+      "Bone marrow biopsy",
+      "HPLC",
+      "Flow cytometry"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Flow cytometry is the gold standard for diagnosing PNH as it provides a sensitive means for detecting red cells and leukocytes deficient in GPI-linked proteins like CD59 and CD55."
+  },
+  {
+    "id": 15,
+    "question": "A 37-year-old man presents with a history of dark coloured urine in the morning for 2 months. His lab investigations and flow cytometry are given below. What is the curative therapy for this condition?",
+    "options": [
+      "Eculizumab",
+      "Immunosuppressants",
+      "Blood transfusion",
+      "Hematopoietic stem cell transplant"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical scenario and laboratory findings are suggestive of paroxysmal nocturnal hemoglobinuria (PNH).\n• Hematopoietic stem cell transplant is the only curative therapy for PNH.\n• Eculizumab is a monoclonal antibody used to reduce hemolysis and C5 conversion, but transplant remains curative."
+  }
+]

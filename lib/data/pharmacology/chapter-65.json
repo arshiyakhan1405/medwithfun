@@ -1,0 +1,350 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is more likely to be susceptible to alkylation with a bifunctional alkylating agent?",
+    "options": [
+      "N3 of guanine",
+      "N1 of adenosine",
+      "N3 of adenosine",
+      "N7 of guanine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The N7 atom of guanine is particularly susceptible to alkylation by bifunctional alkylating agents.\n• Alkylation leads to cross-linking and abnormal base pairing of DNA, thereby inhibiting DNA replication."
+  },
+  {
+    "id": 2,
+    "question": "During a study on the cytotoxic effects of alkylating agents, you observe that cyclophosphamide has a higher cytotoxic effect compared to procarbazine. Which property of cyclophosphamide is the reason for this?",
+    "options": [
+      "Cross-linking of DNA",
+      "Methylation of DNA",
+      "Additional inhibition of topoisomerase I",
+      "Additional inhibition of topoisomerase II"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Cyclophosphamide is a bifunctional alkylating agent that forms DNA cross-links.\n• Bifunctional alkylating agents possess higher cytotoxicity due to interstrand cross-linking compared to monofunctional agents like procarbazine."
+  },
+  {
+    "id": 3,
+    "question": "Which among the following is not an alkylating agent?",
+    "options": [
+      "Carmustine",
+      "Melphalan",
+      "Chlorambucil",
+      "5-Flourouracil"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• 5-Fluorouracil is a pyrimidine analogue and functions as an antimetabolite, not an alkylating agent."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following is not a nitrogen mustard?",
+    "options": [
+      "Mechlorethamine",
+      "Melphalan",
+      "Cyclophosphamide",
+      "Carmustine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Carmustine belongs to the nitrosourea class of alkylating agents, whereas the others are nitrogen mustards."
+  },
+  {
+    "id": 5,
+    "question": "Temozolomide is used as a first-line agent for the management of which of the following conditions?",
+    "options": [
+      "Anaplastic astrocytoma",
+      "Glioblastoma multiforme",
+      "Acoustic neuroma",
+      "Craniopharyngioma"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Temozolomide is an oral triazene alkylating agent and is used as a first-line agent for newly diagnosed glioblastoma multiforme."
+  },
+  {
+    "id": 6,
+    "question": "A patient is diagnosed with astrocytoma. Which of the following drugs crosses the blood brain barrier and hence can be used for the treatment of this condition?",
+    "options": [
+      "Cisplatin",
+      "Lomustine",
+      "Vincristine",
+      "Vinblastine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Nitrosoureas like lomustine and carmustine are highly lipophilic, enabling them to easily cross the blood-brain barrier for brain tumor management."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following drugs is not an anthracycline antibiotic?",
+    "options": [
+      "Doxorubicin",
+      "Dactinomycin",
+      "Mitoxantrone",
+      "Epirubicin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Dactinomycin (actinomycin D) is an actinomycin antibiotic and not an anthracycline antibiotic."
+  },
+  {
+    "id": 8,
+    "question": "Topical mitomycin C is used in which of the following patients?",
+    "options": [
+      "A patient with Sturge-Weber syndrome",
+      "A patient with laryngotracheal stenosis",
+      "A patient undergoing endoscopic treatment of angiofibroma",
+      "A patient with hand-foot syndrome"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Topical mitomycin C reduces scarring and has been shown to cause symptomatic improvement in patients with laryngotracheal stenosis."
+  },
+  {
+    "id": 9,
+    "question": "A patient with superficial bladder carcinoma is being treated with a drug by intravesical therapy. Identify this drug.",
+    "options": [
+      "Actinomycin",
+      "Mitomycin",
+      "Cisplatin",
+      "Vincristine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Mitomycin C is commonly administered via intravesical instillation for the treatment of superficial transitional cell bladder carcinoma."
+  },
+  {
+    "id": 10,
+    "question": "A patient was diagnosed with acute promyelocytic leukemia and chemotherapy was initiated. The patient achieved complete remission. However, after a few months molecular relapse was detected. Which of the following drugs would be highly effective in this case?",
+    "options": [
+      "Tretinoin",
+      "Arsenic trioxide",
+      "Idarubicin",
+      "Cytarabine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Arsenic trioxide (ATO) is highly effective in relapsed or refractory acute promyelocytic leukemia by generating reactive oxygen free radicals."
+  },
+  {
+    "id": 11,
+    "question": "A patient with osteosarcoma was initiated on chemotherapy. After a few days, he developed dysuria and hematuria. Which group of drugs among the following is most likely to have caused this complication?",
+    "options": [
+      "Alkylating agents",
+      "Antimetabolites",
+      "Mitotic inhibitors",
+      "Topoisomerase inhibitors"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Hemorrhagic cystitis is a characteristic adverse effect caused by certain alkylating agents like ifosfamide and cyclophosphamide."
+  },
+  {
+    "id": 12,
+    "question": "Hemorrhagic cystitis is a characteristic side effect of which of the following drugs?",
+    "options": [
+      "Melphalan",
+      "Busulfan",
+      "Cyclophosphamide",
+      "Procarbazine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Cyclophosphamide metabolite (acrolein) is responsible for hemorrhagic cystitis, which can be mitigated using mesna and hydration."
+  },
+  {
+    "id": 13,
+    "question": "A 62-year-old woman with breast carcinoma is started on cyclophosphamide. What is the rationale behind using sodium 2-mercaptoethanesulfonate along with this drug?",
+    "options": [
+      "Increase absorption",
+      "Decrease excretion",
+      "Ameliorate hemorrhagic cystitis",
+      "Decrease metabolism"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Sodium 2-mercaptoethanesulfonate (MESNA) concentrates in the bladder and binds to acrolein, preventing urothelial toxicity and hemorrhagic cystitis."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following statements about ifosfamide is false?",
+    "options": [
+      "Metabolised by cytochrome P450 enzymes",
+      "Less neurotoxic than cyclophosphamide",
+      "Chloroacetaldehyde is the metabolite of ifosfamide",
+      "It is a nitrogen mustard"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Ifosfamide is actually more neurotoxic than cyclophosphamide due to its metabolite chloroacetaldehyde."
+  },
+  {
+    "id": 15,
+    "question": "A 67 year old woman with a malignant lump in the breast who is undergoing chemotherapy, presents with shortness of breath, tachycardia and hypertension. ECG shows ST and T wave changes. Which among the following drugs could have led to this?",
+    "options": [
+      "Doxorubicin",
+      "Mitomycin-C",
+      "Bleomycin",
+      "Actinomycin-D"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Doxorubicin can cause acute cardiotoxicity manifesting as pericarditis-myocarditis syndrome, arrhythmias, and ECG ST-T wave changes."
+  },
+  {
+    "id": 16,
+    "question": "A 54-year-old man is diagnosed with Kaposi sarcoma. You are planning to start chemotherapy with doxorubicin, which can cause cardiotoxicity. Which of the following drugs would you prescribe to prevent this?",
+    "options": [
+      "Leucovorin",
+      "Mesna",
+      "Dexrazoxane",
+      "Dexamethasone"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Dexrazoxane is an iron-chelating cardioprotective agent used to prevent doxorubicin-induced cardiotoxicity."
+  },
+  {
+    "id": 17,
+    "question": "Least cardiotoxicity is seen with which of the following anthracycline antibiotic?",
+    "options": [
+      "Doxorubicin",
+      "Daunorubicin",
+      "Idarubicin",
+      "Epirubicin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Idarubicin exhibits the least cardiotoxicity compared to other anthracyclines when used in standard regimens."
+  },
+  {
+    "id": 18,
+    "question": "While reviewing the drug chart of a patient undergoing radiotherapy, which of the following drugs would require a dose adjustment to prevent radiation toxicity?",
+    "options": [
+      "Vincristine",
+      "Doxorubicin",
+      "Cyclophosphamide",
+      "6-mercaptopurine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Doxorubicin requires careful monitoring and dose adjustments because it can trigger a radiation recall reaction in previously irradiated tissues."
+  },
+  {
+    "id": 19,
+    "question": "A patient is undergoing chemotherapy for glioblastoma multiforme. You notice that his serial blood investigations reveal sustained neutropenia. Which of the following drugs could have caused this?",
+    "options": [
+      "Carmustine",
+      "Cisplatin",
+      "Vinblastine",
+      "Cyclophosphamide"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Nitrosoureas such as carmustine and lomustine typically cause profound and delayed myelosuppression.\n• Recovery of blood counts usually takes about 4 to 6 weeks following a single dose."
+  },
+  {
+    "id": 20,
+    "question": "A patient with Hodgkin's disease on chemotherapy with an alkylating agent develops behavioral disturbances and experiences sedation. He presented to the emergency room with a disulfiram-like reaction. What is the drug being described here?",
+    "options": [
+      "Dacarbazine",
+      "Procarbazine",
+      "Carmustine",
+      "Lomustine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Procarbazine is an alkylating agent associated with behavioral disturbances and CNS sedation.\n• It acts as a weak MAO inhibitor, potentially precipitating reactions with tyramine or sympathomimetics.\n• It also causes disulfiram-like reactions with alcohol."
+  },
+  {
+    "id": 21,
+    "question": "A 50 year old man who presented with dysphagia was diagnosed with esophageal carcinoma and underwent multiple cycles of chemotherapy. During the cycles, he had developed tingling and numbness in the lower limbs and the symptoms progressed even after cessation of the cycles. Which drug could have led to this?",
+    "options": [
+      "Cisplatin",
+      "Paclitaxel",
+      "Mitomycin",
+      "Vincristine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The scenario illustrates the 'coasting effect' of neurotoxicity, which is particularly characteristic of cisplatin and oxaliplatin.\n• The coasting effect refers to the worsening or progression of neuropathy symptoms even after the drug has been discontinued.\n• Unlike most neurotoxic drugs where progression stops upon cessation, platinum compounds can continue to progress for several months."
+  },
+  {
+    "id": 22,
+    "question": "A 65 year old man who was diagnosed with small cell carcinoma of the lung had undergone chemotherapy about 5 years ago. Now he presents with features suggestive of AML. Which of the following drugs could have caused this?",
+    "options": [
+      "Vinblastine",
+      "Paclitaxel",
+      "Cisplatin",
+      "Bleomycin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Secondary leukemia (such as acute myeloid leukemia, AML) is a well-known late complication associated with platinum-containing agents like cisplatin, typically occurring more than 4 years post-treatment.\n• Cisplatin is a DNA-adduct forming alkylating-like agent with a 5-10% risk of secondary leukemia in certain combination regimens."
+  },
+  {
+    "id": 23,
+    "question": "A patient who was diagnosed with gastric carcinoma is undergoing chemotherapy. His serum creatinine levels are rising and you suspect renal tubular damage caused by one of his chemotherapeutic drugs. Which drug could it be?",
+    "options": [
+      "Cisplatin",
+      "Streptozocin",
+      "Methysergide",
+      "Cyclophosphamide"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Cisplatin is well known for causing cumulative, dose-limiting nephrotoxicity due to direct tubular damage and inflammation.\n• High concentrations of chloride (e.g., via saline diuresis) can help stabilize the drug and reduce this nephrotoxic effect."
+  },
+  {
+    "id": 24,
+    "question": "Which among the following is a highly emetogenic anticancer drug?",
+    "options": [
+      "Paclitaxel",
+      "Vincristine",
+      "Cisplatin",
+      "5-Fluorouracil"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Cisplatin is classified as a highly emetogenic chemotherapeutic agent, causing marked nausea and vomiting in nearly all patients.\n• Prevention typically requires multi-drug regimens including 5-HT3 receptor antagonists, NK1 receptor antagonists (such as aprepitant), and corticosteroids."
+  },
+  {
+    "id": 25,
+    "question": "A patient who is undergoing chemotherapy for testicular cancer, now presents with dyspnea and dry cough. Investigations suggest pulmonary fibrosis. This condition is commonly associated with which of the following drugs?",
+    "options": [
+      "Bleomycin",
+      "Cisplatin",
+      "Methotrexate",
+      "Actinomycin D"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Pulmonary fibrosis is a classic dose-limiting toxicity of bleomycin.\n• It primarily targets endothelial and type I alveolar cells, leading to inflammation and proliferation of type II pneumocytes.\n• It typically starts as a dry cough and fine rales, potentially progressing to irreversible, life-threatening pulmonary fibrosis."
+  },
+  {
+    "id": 26,
+    "question": "A patient who is undergoing chemotherapy, now presents with weight gain, ascites, hepatomegaly and hyperbilirubinemia. You suspect sinusoidal obstruction syndrome. Which drug is the most common cause of this condition?",
+    "options": [
+      "Ifosfamide",
+      "Cyclophosphamide",
+      "Bleomycin",
+      "Busulfan"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Sinusoidal obstruction syndrome (SOS), formerly known as hepatic veno-occlusive disease (VOD), is most commonly associated with high-dose busulfan conditioning regimens.\n• It involves hepatic sinusoidal injury leading to multi-organ failure and can be life-threatening."
+  },
+  {
+    "id": 27,
+    "question": "A patient undergoing chemotherapy was brought to the ER with seizures. He is diagnosed with cerebrovascular accident which you suspect to be due to a drug-induced hypercoagulable state. Which of the following drugs is implicated?",
+    "options": [
+      "5-FU",
+      "L-asparaginase",
+      "Melphalan",
+      "Carmustine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• L-asparaginase is an enzyme therapy that inhibits protein synthesis in normal tissues, which can lead to a hypercoagulable state.\n• Major toxicities include thrombosis (due to impaired physiological anticoagulants), hemorrhage, and hyperglycemia due to insulin deficiency."
+  },
+  {
+    "id": 28,
+    "question": "Which of the following drugs causes flagellate pigmentation?",
+    "options": [
+      "Bleomycin",
+      "Doxorubicin",
+      "Vincristine",
+      "Minocycline"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Flagellate dermatitis or hyperpigmentation is a unique cutaneous toxicity characteristic of bleomycin treatment.\n• It presents as multiple linear streaks (often whip-like or hyperpigmented) typically distributed across the back and trunk."
+  },
+  {
+    "id": 29,
+    "question": "Which of the following drugs cause carcinoma bladder?",
+    "options": [
+      "Cyclophosphamide",
+      "Cisplatin",
+      "Taxane",
+      "Tamoxifen"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Cyclophosphamide is a chemotherapeutic agent proven to cause bladder cancer.\n• The risk is directly related to the duration and intensity of treatment, driven primarily by its urotoxic and mutagenic metabolite, acrolein/phosphoramide mustard accumulating in the bladder."
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following are functions of oxytocin?",
+    "options": [
+      "1 only",
+      "1 and 4 only",
+      "1, 2 and 4 only",
+      "3, 4 and 5 only"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Oxytocin plays a key role in milk ejection during lactation.\n• It also initiates and facilitates labor by stimulating the contraction of uterine smooth muscles.\n• Prolactin is responsible for milk production, whereas oxytocin handles milk let-down."
+  },
+  {
+    "id": 2,
+    "question": "Where are arginine vasopressin (AVP) and oxytocin stored?",
+    "options": [
+      "Anterior pituitary",
+      "Supraoptic nucleus",
+      "Paraventricular nucleus",
+      "Herring bodies"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• AVP and oxytocin are synthesized in the magnocellular neurons of the supraoptic and paraventricular nuclei of the hypothalamus.\n• They are transported down the axons and stored in Herring bodies at the axon terminals of the posterior pituitary."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following statements is true?",
+    "options": [
+      "AVP binds to V1 receptors on the serosal surface of renal tubular cells",
+      "AVP binds to V1 receptors on the luminal surface of renal tubular cells",
+      "AVP binds to V2 receptors on the serosal surface of renal tubular cells",
+      "AVP binds to V2 receptors on the luminal surface of renal tubular cells"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• AVP binds to V2 receptors located on the serosal (basolateral) surface of renal tubular cells.\n• This interaction activates adenylyl cyclase and leads to the insertion of water channels (aquaporin-2) on the luminal surface."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following statements about ADH is incorrect?",
+    "options": [
+      "It increases aquaporin expression on apical membrane",
+      "It increases urine concentration and decreases urine flow",
+      "Post-operative secretion is high",
+      "Its secretion occurs when plasma osmolality is low"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• ADH secretion decreases when plasma osmolality is low, leading to excretion of diluted urine and reduction of plasma osmolality.\n• Its release is stimulated by high plasma osmolality or surgical stress.\n• It acts via G protein-coupled V2 receptors to translocate aquaporin-2 to the apical membrane."
+  },
+  {
+    "id": 5,
+    "question": "A mutation in the gene for aquaporin channel leads to the following conditions?",
+    "options": [
+      "Liddle's syndrome",
+      "Nephrogenic diabetes insipidus",
+      "Cystic fibrosis",
+      "Bartter syndrome"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A mutation in the gene encoding the aquaporin-2 channel leads to nephrogenic diabetes insipidus.\n• Nephrogenic diabetes insipidus is characterized by renal insensitivity to ADH, causing the excretion of large volumes of dilute urine.\n• Lithium is a common cause of acquired nephrogenic DI by decreasing AQP2 gene expression."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following conditions would you not expect to see in a patient with Wolfram syndrome?",
+    "options": [
+      "Diabetes mellitus",
+      "Sensorineural deafness",
+      "Optic atrophy",
+      "SIADH"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Wolfram syndrome presents with diabetes insipidus, diabetes mellitus, optic atrophy, and sensorineural deafness (DIDMOAD).\n• SIADH is not a component of Wolfram syndrome.\n• The syndrome is caused by mutations in the WFS1 gene."
+  },
+  {
+    "id": 7,
+    "question": "All of the following statements about diabetes insipidus are true, except:",
+    "options": [
+      "Low urine osmolality",
+      "Dilutional hyponatremia",
+      "High plasma osmolality",
+      "Diagnosed by water deprivation test"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• In diabetes insipidus, patients experience excessive water loss leading to hypernatremia, not hyponatremia.\n• It is characterized by low urine osmolality, high plasma osmolality, and polyuria."
+  },
+  {
+    "id": 8,
+    "question": "A man presented with frequent urination and increased thirst. Investigations revealed low urine osmolality and high plasma osmolality. MRI brain was done, which revealed the absence of posterior pituitary bright spot. Which of the following conditions is least likely to lead to this presentation?",
+    "options": [
+      "Multiple sclerosis",
+      "Head injury",
+      "Histiocytosis",
+      "Viral encephalitis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical presentation and absence of the posterior pituitary bright spot on MRI indicate central diabetes insipidus.\n• Multiple sclerosis typically causes primary polydipsia rather than central DI.\n• Central DI is caused by primary deficiency of AVP due to destruction or agenesis of the posterior pituitary."
+  },
+  {
+    "id": 9,
+    "question": "A patient presented with frequent urination, nocturia, and enuresis. Investigations revealed 24-hour urine output of 7 litres and low urinary osmolality. ADH assay was performed and the recorded values were reported as 1.5 pg/ml. Which of the following drugs would not cause this condition?",
+    "options": [
+      "Lithium",
+      "Cisplatin",
+      "Isoniazid",
+      "Rifampin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The scenario indicates nephrogenic diabetes insipidus with a high 24-hour urine volume and normal/high ADH levels.\n• Lithium and cisplatin are known causes of nephrogenic DI.\n• Isoniazid is not a potential cause of nephrogenic DI."
+  },
+  {
+    "id": 10,
+    "question": "A patient presents with polyuria and increased thirst. Investigations reveal hypercalcemia. What could be the cause of polyuria in this patient?",
+    "options": [
+      "Neurogenic DI",
+      "Nephrogenic DI",
+      "Iatrogenic polydipsia",
+      "Dipsogenic polydipsia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Metabolic derangements like hypercalcemia and hypokalemia impair the kidney's ability to concentrate urine, leading to nephrogenic DI.\n• Primary polydipsia is classified into dipsogenic, iatrogenic, and psychogenic types."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following findings do you expect to see in a patient with central diabetes insipidus?",
+    "options": [
+      "Low plasma and low urine osmolality",
+      "High plasma and high urine osmolality",
+      "Low plasma and high urine osmolality",
+      "Low urine and high plasma osmolality"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Central diabetes insipidus causes the excretion of large volumes of diluted urine, leading to low urine osmolality and high plasma osmolality."
+  },
+  {
+    "id": 12,
+    "question": "A 29-year-old lady presented with polydipsia and polyuria. Her symptoms started soon after a road traffic accident 6 months ago. Her blood pressure was recorded at 120/80 mmHg with no postural drop. The daily urinary output was reported to be between 6-8 liters. Clinical investigation results are given below. What is the most likely diagnosis?",
+    "options": [
+      "Central diabetes insipidus",
+      "Cerebral salt wasting",
+      "Psychogenic polydipsia",
+      "Nephrogenic diabetes insipidus"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The patient's urine osmolality was 100-200 mOsm/L and plasma osmolality was 270-275 mOsm/L.\n• Both low urine and plasma osmolality, along with hyponatremia, are indicative of psychogenic polydipsia."
+  },
+  {
+    "id": 13,
+    "question": "A patient presented with polyuria and polydipsia. She has been on lithium therapy for 6 years for bipolar disorder. Investigations revealed low urine osmolality and high plasma osmolality. Which of the following drugs can be used for the treatment of this condition?",
+    "options": [
+      "Thiazide diuretics",
+      "Salt supplementation",
+      "Desmopressin",
+      "Vaptans"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical scenario suggests lithium-induced nephrogenic DI.\n• Thiazide diuretics reduce the kidney's ability to excrete free water by increasing proximal tubular reabsorption and blocking DCT diluting capacity, thereby increasing urine osmolality."
+  },
+  {
+    "id": 14,
+    "question": "Polyuria characterized by low fixed specific gravity of urine is seen in which of the following conditions?",
+    "options": [
+      "Diabetes mellitus",
+      "Diabetes insipidus",
+      "Chronic glomerulonephritis",
+      "Potomania"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Fixed specific gravity around 1.010 occurs in chronic glomerulonephritis and chronic kidney disease as the kidneys lose concentrating and diluting abilities.\n• In diabetes insipidus, specific gravity is low but not fixed."
+  },
+  {
+    "id": 15,
+    "question": "A patient presents with frequent urination, nocturia, and enuresis. 24-hour urine volume was measured and recorded to be 7 liters. The urine osmolality was 260 mOsm/L. ADH assay was performed and the recorded values were reported as 0.8 pg/ml. An MRI of the brain was performed and T1 weighted indicated the absence of the bright spot. What is the most likely diagnosis?",
+    "options": [
+      "Nephrogenic DI",
+      "Primary polydipsia",
+      "Pituitary DI",
+      "Mannitol infusion"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• High urine volume (>3L/day), low urine osmolality, low plasma ADH levels, and an absent posterior pituitary bright spot on MRI suggest Pituitary (Central) Diabetes Insipidus.\n• Central DI is treated with desmopressin, a synthetic analogue of ADH."
+  }
+]

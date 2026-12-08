@@ -4,7 +4,7 @@ generator client {
 
 datasource db {
   provider = "postgresql"
-  url = "postgresql://neondb_owner:npg_4s5tdQprqoTh@ep-sweet-king-axi1pqlo.c-4.us-east-2.aws.neon.tech/neondb?sslmode=require"
+  url      = env("DATABASE_URL")
 }
 
 model User {
@@ -19,11 +19,51 @@ model User {
 
 model Order {
   id        String   @id @default(cuid())
-  paymentId String? //
-  userId    String? //
-  user      User?  @relation(fields: [userId], references: [id]) //
+  paymentId String?
+  userId    String?
+  user      User?    @relation(fields: [userId], references: [id])
   bookTitle String?
   amount    Float?
   status    String   @default("SUCCESS")
   createdAt DateTime @default(now())
+}
+
+model Subject {
+  id        String    @id @default(cuid())
+  name      String
+  slug      String    @unique
+  icon      String
+  totalQ    Int       @default(0)
+  isFree    Boolean   @default(false)
+  chapters  Chapter[]
+}
+
+model Chapter {
+  id        String   @id @default(cuid())
+  name      String
+  subjectId String
+  subject   Subject  @relation(fields: [subjectId], references: [id], onDelete: Cascade)
+  topics    Topic[]
+}
+
+model Topic {
+  id        String     @id @default(cuid())
+  name      String
+  chapterId String
+  chapter   Chapter    @relation(fields: [chapterId], references: [id], onDelete: Cascade)
+  questions Question[]
+}
+
+model Question {
+  id            String   @id @default(cuid())
+  questionText  String
+  optionA       String
+  optionB       String
+  optionC       String
+  optionD       String
+  correctOption String   // "A", "B", "C", or "D"
+  explanation   String   // Detailed explanation for correct & wrong answers
+  isFreeSample  Boolean  @default(false)
+  topicId       String
+  topic         Topic    @relation(fields: [topicId], references: [id], onDelete: Cascade)
 }

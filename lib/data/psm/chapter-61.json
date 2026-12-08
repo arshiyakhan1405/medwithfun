@@ -1,0 +1,245 @@
+[
+  {
+    "id": 1,
+    "question": "A study is conducted to find the relationship between the height and weight of school students. Which of the following would be useful in this study?",
+    "options": [
+      "Coefficient of variation",
+      "Coefficient of correlation",
+      "Coefficient of regression",
+      "Coefficient of mean deviation"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The coefficient of correlation measures the strength and direction of the relationship between two variables.\n• It is represented by the letter 'r' and ranges from -1 to +1."
+  },
+  {
+    "id": 2,
+    "question": "Which among the following is false about correlation?",
+    "options": [
+      "It indicates the strength of relationship between 2 variables",
+      "Correlation coefficient of 1 indicates a linear relationship",
+      "Correlation cannot measure risk",
+      "Correlation implies a causal relationship"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A correlation between two variables indicates association or strength, but it does not imply causation.\n• Correlation coefficient of 1 signifies a linear relationship."
+  },
+  {
+    "id": 3,
+    "question": "During a study conducted to assess the effect of smoking on life expectancy, the correlation coefficient was found to be 0.60. Calculate the coefficient of determination for this study.",
+    "options": [
+      "0.6",
+      "0.36",
+      "0.4",
+      "1.2"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Coefficient of determination is calculated as r^2.\n• Here, r = 0.60, so r^2 = (0.60)^2 = 0.36.\n• This indicates that 36% of the variation in life expectancy is accounted for by smoking."
+  },
+  {
+    "id": 4,
+    "question": "What is the best way to study relationship between two variables?",
+    "options": [
+      "Forest plot",
+      "Scattergram",
+      "Funnel plot",
+      "Frequency polygon"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A scattergram or scatter plot is the best graphical method to study the relationship between two continuous variables."
+  },
+  {
+    "id": 5,
+    "question": "A psychiatry resident is conducting a study to assess the relationship between prefrontal blood flow under cognitive load and the severity of psychotic symptoms in schizophrenic patients. He calculates the correlation coefficient as -1.24. You can therefore conclude that:",
+    "options": [
+      "Prefrontal blood flow is a good predictor of the severity of psychotic symptoms",
+      "Prefrontal blood flow accounts for most of the variance in symptoms",
+      "Schizophrenia causes low prefrontal blood flow",
+      "The correlation coefficient has been calculated incorrectly"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The correlation coefficient 'r' can only take values between -1 and +1.\n• A value of -1.24 is outside this range, indicating a calculation error."
+  },
+  {
+    "id": 6,
+    "question": "In a random sample of 5000 corporate workers, the correlation coefficient of work satisfaction and life expectancy was found to be +0.7 with a p-value of 0.01. What is your interpretation?",
+    "options": [
+      "Work satisfaction does not improve life expectancy",
+      "Strong statistically significant positive association between the variables",
+      "70% people who enjoy work will live longer",
+      "30% people who do not enjoy work will have a shorter life expectancy"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A p-value of 0.01 indicates statistical significance, and r = +0.7 shows a strong positive correlation.\n• The coefficient of determination (r^2 = 0.49) means 49% of the variance in life expectancy is explained by work satisfaction."
+  },
+  {
+    "id": 7,
+    "question": "A group of cardiologists found a correlation coefficient of 0.90 (p-value = 0.01) between the systolic BP and serum cholesterol levels of patients attending their clinics. Which of the following statements is an incorrect interpretation of this study?",
+    "options": [
+      "The magnitude of systolic BP and serum cholesterol levels are closely related",
+      "A patient with a high systolic BP is likely to have high serum cholesterol",
+      "A patient with a low systolic BP is likely to have low serum cholesterol",
+      "80% of the variation in BP can be explained by serum cholesterol and vice versa"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Correlation measures the strength and direction of association, not the magnitude of the variables.\n• The coefficient of determination is (0.9)^2 = 0.81, meaning 81% of variation is explained."
+  },
+  {
+    "id": 8,
+    "question": "Among the given options, what can be the likely value of the coefficient of correlation between infant mortality rate and economic status?",
+    "options": [
+      "+1",
+      "-1",
+      "+0.22",
+      "-0.8"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Low economic status is associated with high infant mortality, representing a negative correlation.\n• Because infant mortality is also influenced by other factors besides economic status, the correlation is strong but not absolute (not -1). Thus, -0.8 is the most likely value."
+  },
+  {
+    "id": 9,
+    "question": "High salt intake in individuals is associated with high blood pressure. What type of correlation is this?",
+    "options": [
+      "Negative correlation",
+      "Positive correlation",
+      "Non-linear correlation",
+      "Zero correlation"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• An increase in one variable accompanied by an increase in another variable indicates a positive correlation."
+  },
+  {
+    "id": 10,
+    "question": "A scattergram was plotted as shown below to study the relationship between two variables. What is the correct interpretation?",
+    "options": [
+      "There is correlation between both variables and the Pearson's coefficient is 1",
+      "There is correlation between both variables and the Pearson's coefficient is -1",
+      "There is non-linear correlation between both variables",
+      "There is no association between both variables"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A scattergram showing a curve or non-linear pattern represents a non-linear correlation between variables.",
+    "image": "/images/psm/ch61_fig1.png"
+  },
+  {
+    "id": 11,
+    "question": "What conclusion can be drawn from the following scattergram?",
+    "options": [
+      "There is a perfect negative correlation between the two variables",
+      "There is a high positive correlation between the two variables",
+      "There is a high negative correlation between the two variables",
+      "There is a perfect positive correlation between the two variables"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A downward sloping scatter plot with tightly clustered points indicates a high negative correlation between the two variables.",
+    "image": "/images/psm/ch61_fig2.png"
+  },
+  {
+    "id": 12,
+    "question": "The value of one parameter can be estimated from another related parameter by:",
+    "options": [
+      "Standard deviation",
+      "Correlation",
+      "Scattergram",
+      "Regression"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Regression techniques are used to predict or estimate the value of one variable based on another related variable."
+  },
+  {
+    "id": 13,
+    "question": "If correlation is given by the equation y = a + bx, what would be the nature of the graph?",
+    "options": [
+      "Straight line",
+      "Parabola",
+      "Hyperbola",
+      "Sigmoid curve"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The linear equation y = a + bx represents a straight line."
+  },
+  {
+    "id": 14,
+    "question": "Look at the image below and select the linear regression equation corresponding to the graph.",
+    "options": [
+      "y=10-x",
+      "x=10+y",
+      "y=11+2x",
+      "x=11+2y"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The linear regression equation is of the form y = alpha + beta*x, where alpha is the intercept and beta is the slope.\n• Based on the graph's positive slope and intercept, y = 11 + 2x is the correct equation.",
+    "image": "/images/psm/ch61_fig3.png"
+  },
+  {
+    "id": 15,
+    "question": "In a study, the total cholesterol was calculated as a + b1x1 + b2x2 + b3x3, where x1 indicates calorie intake, x2 indicates physical activity, and x3 indicates body mass index. What is this an example of?",
+    "options": [
+      "Simple linear regression",
+      "Simple curvilinear regression",
+      "Multiple linear regression",
+      "Logistic regression"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• An equation with one dependent variable and multiple independent variables represents multiple linear regression."
+  },
+  {
+    "id": 16,
+    "question": "An epidemiologist has determined five independent factors influencing the outcome of a particular disease. Which of the following statistical methods can he use to compare these factors?",
+    "options": [
+      "ANOVA",
+      "Multiple linear regression",
+      "T-test",
+      "Logistic regression"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• When the outcome variable (dependent variable) is categorical (e.g., disease presence/absence), logistic regression is used to assess multiple independent risk factors."
+  },
+  {
+    "id": 17,
+    "question": "What test is used to compare Kaplan-Meier survival curves?",
+    "options": [
+      "ANOVA",
+      "Bland-Altman analysis",
+      "Chi-square test",
+      "Cox proportional hazards test"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The log-rank test and Cox proportional hazards test are used to compare survival curves in survival analysis."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following is not used to compare survival curves?",
+    "options": [
+      "Mantel-Haenszel test",
+      "Log-rank test",
+      "Cox regression",
+      "Fisher's exact test"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Fisher's exact test is used for categorical data contingency tables, not for comparing survival curves."
+  },
+  {
+    "id": 19,
+    "question": "What is the Spearman coefficient used to determine?",
+    "options": [
+      "Regression",
+      "Correlation",
+      "Comparison of variation",
+      "Standard deviation comparison"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Spearman coefficient determines correlation, specifically for data with discrete ordered intervals (either linear or non-linear relationships).\n• Pearson correlation coefficient is used for linear relationships with data having continuous intervals."
+  },
+  {
+    "id": 20,
+    "question": "A researcher wants to compare a newly developed test for COVID with the gold standard test. Which of the following methods can he use?",
+    "options": [
+      "Regression analysis",
+      "Bland-Altmann Test",
+      "Cox regression",
+      "ANOVA"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Bland-Altman analysis compares a newly developed test against a gold standard test.\n• It involves the graphical construction of a Bland-Altman plot to evaluate the measurements from both methods."
+  }
+]

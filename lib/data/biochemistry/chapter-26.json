@@ -1,0 +1,267 @@
+[
+  {
+    "id": 1,
+    "question": "Which among the following is a protein-coding RNA?",
+    "options": [
+      "mRNA",
+      "tRNA",
+      "rRNA",
+      "snRNA"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• mRNA stands for messenger RNA and serves as the template for protein synthesis.\n• It conveys genetic information from DNA to the ribosome.\n• Other RNAs like tRNA, rRNA, and snRNA have structural, catalytic, or regulatory functions rather than coding for proteins directly."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following RNA is not directly involved in protein synthesis?",
+    "options": [
+      "mRNA",
+      "rRNA",
+      "tRNA",
+      "miRNA"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• miRNA (microRNA) participates in the modulation of gene expression by altering mRNA function rather than directly participating in protein translation.\n• mRNA, rRNA, and tRNA are directly involved in the translation process.\n• Other non-coding RNAs such as siRNA and lncRNAs also regulate gene expression."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following is true?",
+    "options": [
+      "Primer is involved in RNA synthesis",
+      "Highly active efficient proofreading function in RNA transcription",
+      "Deoxyribonucleotides are used in RNA synthesis",
+      "U replaces T as the complementary base for A in RNA"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• During RNA synthesis, uracil (U) pairs with adenine (A) instead of thymine (T).\n• RNA polymerase does not require a primer to initiate transcription.\n• RNA polymerase lacks a highly active proofreading mechanism compared to DNA polymerase.\n• Ribonucleotides are used in RNA synthesis, not deoxyribonucleotides."
+  },
+  {
+    "id": 4,
+    "question": "Which enzyme is responsible for the polymerization of ribonucleotides into a sequence complementary to the template strand of the gene?",
+    "options": [
+      "RNA-dependent RNA polymerase",
+      "DNA-dependent RNA convertase",
+      "RNA-dependent replicase",
+      "DNA-dependent RNA polymerase"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• DNA-dependent RNA polymerase is the primary enzyme that synthesizes RNA using a DNA template strand.\n• It initiates transcription at specific promoter sites and elongates the RNA strand until it reaches a termination sequence."
+  },
+  {
+    "id": 5,
+    "question": "Which enzyme prevents the formation of superhelical tensions in the DNA during transcription?",
+    "options": [
+      "Topoisomerase",
+      "RNA polymerase",
+      "Pyrophosphatases",
+      "Unwindases"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Topoisomerases relieve the superhelical torsions and winding stress created ahead of the moving transcription bubble.\n• Unwinding of DNA during transcription causes supercoils which, if unchecked, would halt RNA polymerase progression."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following is not a function of RNA polymerase II?",
+    "options": [
+      "Synthesis of mRNA",
+      "Synthesis of rRNA",
+      "Synthesis of miRNA",
+      "Synthesis of snRNA"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Synthesis of rRNA is performed by RNA polymerase I, not RNA polymerase II.\n• RNA polymerase II is responsible for transcribing mRNA, miRNA, and most snRNAs in eukaryotes."
+  },
+  {
+    "id": 7,
+    "question": "The role of the sigma factor in bacterial RNA polymerase is to ____________.",
+    "options": [
+      "Catalyse RNA synthesis",
+      "Position RNA polymerase correctly on the template DNA",
+      "Terminate RNA synthesis",
+      "Unwind the DNA template"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The sigma factor subunit enables bacterial RNA polymerase to recognize and bind specifically to promoter regions on DNA.\n• This ensures that transcription initiates at the correct start site on the template DNA."
+  },
+  {
+    "id": 8,
+    "question": "During a field trip, an 11-year-old boy consumes a wild mushroom which was later identified to be a death cap mushroom. Which of the following enzymes is inhibited by the toxin from this mushroom?",
+    "options": [
+      "DNA polymerase",
+      "RNA polymerase",
+      "Topoisomerase",
+      "Helicase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The death cap mushroom (Amanita phalloides) produces alpha-amanitin, which potently inhibits eukaryotic RNA polymerase II.\n• Inhibition of RNA polymerase II halts mRNA synthesis, leading to impaired protein synthesis and cell death.\n• Rifampicin, by contrast, inhibits prokaryotic DNA-dependent RNA polymerase."
+  },
+  {
+    "id": 9,
+    "question": "Which enzyme gives signals for termination of RNA transcription?",
+    "options": [
+      "RNA Polymerase I",
+      "RNA Polymerase II",
+      "RNA Polymerase III",
+      "Topoisomerase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• RNA polymerase II coordinates with specialized processing, termination, and polyadenylation factors to signal transcription termination.\n• Termination can occur via rho-dependent mechanisms involving ATP-dependent helicase activity or rho-independent mechanisms involving an AU-rich hairpin structure."
+  },
+  {
+    "id": 10,
+    "question": "RNA produced from a fragment of DNA has the sequence of UAAGGC. The sequence of the non-template strand in the DNA that gave rise to this sequence is which one of the following?",
+    "options": [
+      "CGGAAT",
+      "UAAGGC",
+      "TAAGGC",
+      "ATTCCG"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The non-template (coding) strand of DNA has the exact same sequence as the transcribed RNA, except that thymine (T) replaces uracil (U).\n• Therefore, replacing U with T in the RNA sequence UAAGGC yields the non-template DNA sequence TAAGGC."
+  },
+  {
+    "id": 11,
+    "question": "What is a primary transcript?",
+    "options": [
+      "RNA product synthesized in the 5'-3' direction",
+      "RNA product synthesized in the 3'-5' direction",
+      "DNA product synthesized in the 3'-5' direction",
+      "DNA product synthesized in the 5'-3' direction"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The initial unprocessed RNA product synthesized by RNA polymerase in the 5'-to-3' direction is called the primary transcript.\n• Primary transcripts undergo extensive post-transcriptional processing to become mature RNA molecules."
+  },
+  {
+    "id": 12,
+    "question": "7-methyl-guanosine triphosphate capping of the primary transcript is necessary for _____.",
+    "options": [
+      "Processing of the primary transcript to mRNA",
+      "Translation of the mRNA",
+      "Protection of the mRNA against nucleolytic attack by 5'-exonucleases",
+      "All of the above"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The 5' cap consisting of 7-methylguanosine triphosphate protects mRNA from degradation by 5'-exonucleases.\n• It is crucial for proper mRNA processing, nuclear export, and efficient recognition by ribosomes during translation initiation."
+  },
+  {
+    "id": 13,
+    "question": "The attachment of Eukaryotic mRNA to the ribosome is mediated through ________",
+    "options": [
+      "Poly A tail",
+      "tRNA",
+      "Guanyl Cap",
+      "Shine-Dalgarno Sequence"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Eukaryotic mRNA attaches to the ribosome primarily through the 5' guanyl cap (7-methylguanosine cap).\n• The poly-A tail stimulates translation and stability, while the Shine-Dalgarno sequence is used in prokaryotes."
+  },
+  {
+    "id": 14,
+    "question": "After synthesis, eukaryotic mRNA undergoes extensive modifications including which of the following?",
+    "options": [
+      "Capping",
+      "Polyadenylation",
+      "Splicing",
+      "All of the above"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Eukaryotic pre-mRNA undergoes 5' capping, 3' polyadenylation, and intron splicing to yield mature mRNA.\n• These post-transcriptional modifications ensure stability, correct transport, and accurate translation."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following does not require 5' capping?",
+    "options": [
+      "tRNA of Alanine",
+      "U6 snRNA",
+      "mRNA for Histone",
+      "siRNA"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Transfer RNAs (such as tRNA of Alanine), along with rRNAs, do not undergo 5' capping.\n• mRNAs, snRNAs, and certain other transcripts undergo specialized processing steps that often include capping or distinct modifications."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following statements about mRNA splicing is true?",
+    "options": [
+      "The existence of split genes has no advantage",
+      "Self-splicing introns do not require the help of any protein for splicing to occur accurately",
+      "β-thalassaemia results from a genetic defect in the spliceosome",
+      "Splicing occurs in the cytosol"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Group I and Group II self-splicing introns can remove themselves without the aid of proteins or spliceosomes.\n• Split genes allow for alternative splicing, generating multiple protein variants from a single gene.\n• Splicing normally occurs within the nucleus."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following does not happen in 5' to 3' direction?",
+    "options": [
+      "Transcription",
+      "DNA replication",
+      "DNA repair",
+      "RNA editing"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• RNA editing occurs primarily in the 3' to 5' direction along the mRNA template, unlike transcription, DNA replication, and DNA repair which proceed in the 5' to 3' direction."
+  },
+  {
+    "id": 18,
+    "question": "The eukaryotic initiation factor (eIF) that helps in cap binding is?",
+    "options": [
+      "eIF 1",
+      "eIF 2",
+      "eIF 3",
+      "eIF 4"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Eukaryotic initiation factor 4 (eIF4) forms a complex that binds directly to the 5' cap of mRNA molecules to initiate translation.\n• Other eIFs are involved in ribosome dissociation, ternary complex formation, and subunit joining."
+  },
+  {
+    "id": 19,
+    "question": "Which statement best explains the function of eEF-2?",
+    "options": [
+      "It is required for the translocation of peptidyl-tRNA during translation",
+      "It is required for the initiation of protein synthesis",
+      "It is the agent that binds to, and is inactivated by, chloramphenicol",
+      "It functions as a peptidyl transferase"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Eukaryotic elongation factor 2 (eEF-2) is required for the translocation of peptidyl-tRNA along the mRNA during translation.\n• The elongation process requires GTP hydrolysis.\n• Diphtheria toxin ADP-ribosylates eEF-2, leading to its inactivation."
+  },
+  {
+    "id": 20,
+    "question": "All of the following statements about stop codons and amino acids are false except:",
+    "options": [
+      "Selenocysteine is coded by UAA",
+      "Pyrrolysine is coded by UAG",
+      "Selenocysteine is considered the 22nd amino acid",
+      "Other name of UGA is ochre"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Pyrrolysine is coded by the stop codon UAG, which makes this statement correct.\n• Selenocysteine is coded by UGA, not UAA.\n• Selenocysteine is traditionally referred to as the 21st amino acid.\n• The names of stop codons are: UAA is ochre, UAG is amber, and UGA is opal."
+  },
+  {
+    "id": 21,
+    "question": "The process of apolipoprotein B48 synthesis involves which of the following?",
+    "options": [
+      "RNA alternate splicing",
+      "RNA editing",
+      "DNA editing",
+      "RNA interference"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The synthesis of apolipoprotein B48 involves RNA editing.\n• In the intestine, apolipoprotein B mRNA undergoes editing by cytidine deaminase, which converts a CAA codon to a UAA stop codon, resulting in the truncated apoB48 protein."
+  },
+  {
+    "id": 22,
+    "question": "The illustration below shows alternative splicing of a gene which has intron segments 1, 2, 3, 4, and 5. It yields two products A and B, by the action of different promoters. You are provided with the promoters w, x, y, and z, each of which binds to a different segment as shown below and acts in the marked direction. Which of the following promoters will you use to get product A?",
+    "options": [
+      "W,X,Y",
+      "W,Z",
+      "W,X",
+      "W, Y"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Promoters or DNA regulatory elements usually precede the desired exon to be transcribed and direct alternative splicing.\n• Product A requires specific segments (1, 3, 4, 5) while excluding segment 2.\n• Promoters W and Y are used to successfully transcribe the correct segments for product A.",
+    "image": "/images/biochemistry/ch26_fig1.png"
+  }
+]

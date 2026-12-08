@@ -1,0 +1,218 @@
+[
+  {
+    "id": 1,
+    "question": "Where are the components of the electron transport chain located?",
+    "options": [
+      "Inner mitochondrial membrane",
+      "Outer mitochondrial membrane",
+      "Mitochondrial matrix",
+      "Intermembranous space"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The electron transport chain (ETC) carriers are located on the inner mitochondrial membrane.\n• ETC is the final common pathway for the oxidation of carbohydrates, lipids, and amino acids to form water and ATP."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following enzymes is not present in the mitochondrial matrix?",
+    "options": [
+      "Citric acid cycle enzymes",
+      "β-oxidation enzymes",
+      "Pyruvate dehydrogenase",
+      "ATP synthase"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• ATP synthase is located on the inner mitochondrial membrane, not in the mitochondrial matrix.\n• The citric acid cycle enzymes, beta-oxidation enzymes, and pyruvate dehydrogenase are all found in the mitochondrial matrix."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following forms complex I of the electron transport chain?",
+    "options": [
+      "Q-cytochrome c oxidoreductase",
+      "Succinate-Q reductase",
+      "NADH-Q oxidoreductase",
+      "Cytochrome c oxidase"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Complex I of the electron transport chain is NADH-Q oxidoreductase.\n• The ETC consists of four major enzyme complexes: Complex I (NADH-Q oxidoreductase), Complex II (Succinate-Q reductase), Complex III (Q-cytochrome c oxidoreductase), and Complex IV (Cytochrome c oxidase)."
+  },
+  {
+    "id": 4,
+    "question": "Succinate-Q reductase belongs to which complex of the ETC?",
+    "options": [
+      "Complex I",
+      "Complex II",
+      "Complex III",
+      "Complex IV"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Succinate-Q reductase functions as Complex II of the electron transport chain.\n• Its components include FAD and Fe-S centers, receiving electrons from succinate and transferring them to coenzyme Q."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following is a component of cytochrome oxidase?",
+    "options": [
+      "Ca2+",
+      "Cu2+",
+      "Mn2+",
+      "Zn2+"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Cu2+ (copper) along with heme a and a3 are components of cytochrome oxidase (Complex IV).\n• It serves as the terminal complex of the ETC that reduces oxygen to water."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following ETC complexes does not pump hydrogen ions?",
+    "options": [
+      "Complex I",
+      "Complex II",
+      "Complex III",
+      "Complex IV"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Complex II does not pump any protons across the inner mitochondrial membrane.\n• Complex I pumps 4 protons, Complex III pumps 4 protons, and Complex IV pumps 2 protons."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following is known as complex V of the ETC?",
+    "options": [
+      "Q-cytochrome c oxidoreductase",
+      "ATP synthase complex",
+      "NADH-Q oxidoreductase",
+      "Cytochrome c oxidase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• ATP synthase is referred to as Complex V of the ETC.\n• It is composed of the Fo domain (spans the inner mitochondrial membrane and forms the proton channel) and the F1 domain (protrudes into the matrix and synthesizes ATP)."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following is an inhibitor of the Fo-F1 domain of ATP synthase?",
+    "options": [
+      "Atractyloside",
+      "Oligomycin",
+      "BAL",
+      "Cyanide"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Oligomycin is a competitive inhibitor of the Fo domain of ATP synthase.\n• It binds to Fo, closes the proton channel, prevents proton reentry into the matrix, and stops oxidative phosphorylation."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following substances is an inhibitor of the ETC complex I?",
+    "options": [
+      "Carboxin",
+      "Hydrogen sulphide",
+      "Amobarbital",
+      "Malonate"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Amobarbital (a barbiturate) acts as an inhibitor of Complex I by blocking electron transfer from Fe-S to Q.\n• Other examples include Rotenone and Piericidin A."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following substances inhibits oxidative phosphorylation by blocking the transportation of ADP and ATP?",
+    "options": [
+      "Oligomycin",
+      "Atractyloside",
+      "Amobarbital",
+      "Rotenone"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Atractyloside inhibits oxidative phosphorylation by preventing the transport of ADP into and ATP out of the mitochondria."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following is an example of a physiological uncoupler?",
+    "options": [
+      "2,4 Dinitrophenol",
+      "Oligomycin",
+      "Atractyloside",
+      "Thermogenin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Thermogenin is a natural/physiological uncoupler found in brown adipose tissue responsible for heat generation, especially in newborns.\n• 2,4-Dinitrophenol is a synthetic uncoupler."
+  },
+  {
+    "id": 12,
+    "question": "All of the following are high energy compounds except?",
+    "options": [
+      "Phosphoenolpyruvate",
+      "Carbamoyl phosphate",
+      "Creatine phosphate",
+      "Fumarate"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Fumarate is a standard metabolic intermediate, not a high-energy compound.\n• High-energy compounds include phosphoenolpyruvate, 1,3-bisphosphoglycerate, creatine phosphate, and ATP."
+  },
+  {
+    "id": 13,
+    "question": "A 3-year-old child presents with muscle weakness, vomiting, and seizures accompanied by focal neurological deficits. Her developmental milestones were normal during the previous visits. Laboratory tests show lactic acidosis and microscopic findings of muscle biopsy are shown below. What is the likely diagnosis?",
+    "options": [
+      "MELAS",
+      "Duchenne muscular dystrophy",
+      "Becker muscular dystrophy",
+      "Myotonic dystrophy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical presentation of stroke-like episodes, lactic acidosis, seizures, and ragged red fibers on muscle biopsy points to MELAS (Mitochondrial Encephalopathy, Lactic Acidosis, and Stroke-like episodes).\n• It is an inherited mitochondrial disorder typically caused by defects in Complex I or Complex IV."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following is not the source of phosphate?",
+    "options": [
+      "Oxidative phosphorylation",
+      "Glycolysis",
+      "Citric acid cycle",
+      "Gluconeogenesis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Gluconeogenesis consumes energy and is not a net source of high-energy phosphate capture.\n• Major sources of cellular phosphate include oxidative phosphorylation, glycolysis, and the citric acid cycle."
+  },
+  {
+    "id": 15,
+    "question": "In which of the following sites is creatine phosphate not present in?",
+    "options": [
+      "Skeletal muscle",
+      "Heart",
+      "Spermatozoa",
+      "Nephron"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Creatine phosphate is found in vertebrate skeletal muscle, heart, spermatozoa, and brain as an energy storage form, but is not present in nephrons."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following is a hemoprotein?",
+    "options": [
+      "Cytochrome oxidase",
+      "Xanthine oxidase",
+      "L-amino acid oxidase",
+      "Succinate dehydrogenase"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Cytochrome oxidase is a hemoprotein that contains heme prosthetic groups and copper atoms.\n• Hemoproteins include hemoglobin, myoglobin, and cytochromes."
+  },
+  {
+    "id": 17,
+    "question": "Cytochrome oxidase is inhibited in all of the following poisonings except:",
+    "options": [
+      "Hydrogen sulphide",
+      "Carbon monoxide",
+      "Methane",
+      "Cyanide"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Methane does not inhibit cytochrome oxidase.\n• Cytochrome oxidase is famously inhibited by carbon monoxide, cyanide, and hydrogen sulfide, which halt cellular respiration."
+  },
+  {
+    "id": 18,
+    "question": "A TPN bag consists of 100g glucose, 30g amino acids, and 40g lipids. What is the amount of calories delivered?",
+    "options": [
+      "840 KCal",
+      "880 KCal",
+      "640 KCal",
+      "680 KCal"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Caloric values: Carbohydrates = 4 KCal/g, Proteins = 4 KCal/g, Lipids = 9 KCal/g.\n• Calculation: (100g * 4) + (30g * 4) + (40g * 9) = 400 + 120 + 360 = 880 KCal."
+  }
+]

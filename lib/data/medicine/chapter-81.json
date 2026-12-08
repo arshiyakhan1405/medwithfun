@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "question": "What is the most common type of headache?",
+    "options": [
+      "Medication overuse headache",
+      "Tension-type headache",
+      "Migraine without aura",
+      "Cluster headache"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Tension-type headache (TTH) is the most common type of primary headache.\n• Primary headaches in decreasing order: Tension-type headache > Migraine > Idiopathic stabbing > Exertional > Cluster.\n• Secondary headaches in decreasing order: Systemic infection > Head injury > Vascular disorders > Subarachnoid hemorrhage > Brain tumor."
+  },
+  {
+    "id": 2,
+    "question": "What is the most common cause of secondary headache?",
+    "options": [
+      "Head injury",
+      "Systemic infection",
+      "Vascular disorders",
+      "Brain tumor"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Systemic infection is the most common cause of secondary headache.\n• Primary headaches in decreasing order: Tension-type headache > Migraine > Idiopathic stabbing > Exertional > Cluster.\n• Secondary headaches in decreasing order: Systemic infection > Head injury > Vascular disorders > Subarachnoid hemorrhage > Brain tumor."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following case scenarios do not depict tension-type headache?",
+    "options": [
+      "A 34-year-old woman presenting with a chronic headache for >15 days per month",
+      "A 41-year-old man presenting with a bilateral headache lasting for 4-6 hours",
+      "A 38-year-old man presenting with a tight band-like discomfort around the head",
+      "A 34-year-old woman presenting with a pulsatile headache associated with nausea"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Pulsatile headache associated with nausea is a characteristic feature of migraine, not tension-type headache (TTH).\n• TTH is typically characterized by bilateral, tight, band-like, non-pulsatile pain without associated nausea, vomiting, photophobia, or phonophobia.\n• Analgesics, NSAIDs, and acetaminophen are used for acute TTH, while amitriptyline is used for chronic TTH prophylaxis."
+  },
+  {
+    "id": 4,
+    "question": "A patient comes with complaints of non-pulsatile headache of tightening quality on both sides of his forehead. He describes it as wearing a tight cap. He has no nausea, photophobia, or phonophobia. All of the following drugs can be used in the treatment of this condition except",
+    "options": [
+      "Aspirin",
+      "Sumatriptan",
+      "Acetaminophen",
+      "Naproxen"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The patient's presentation of a bilateral, non-pulsatile headache of tightening quality without autonomic symptoms or nausea points to a tension-type headache (TTH).\n• TTH can be treated with simple analgesics, NSAIDs, and acetaminophen.\n• Triptans are specific for acute migraine attacks and are not useful in TTH."
+  },
+  {
+    "id": 5,
+    "question": "A 41-year-old man has a 4-year history of severe left-sided excruciating episodic headaches. Most episodes are accompanied by ipsilateral lacrimation, conjunctival injection, and rhinorrhea. There are no cutaneous triggers. It does not respond to indomethacin and attacks get triggered by alcohol. What is the likely diagnosis?",
+    "options": [
+      "Trigeminal neuralgia",
+      "Cluster headache",
+      "SUNCT",
+      "Paroxysmal hemicranias"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical features are classic for cluster headaches (severe unilateral periorbital pain with autonomic features like lacrimation, rhinorrhea, and conjunctival injection).\n• Cluster headaches are more common in males, often triggered by alcohol, and attacks are characteristically brief (15-90 minutes, 1-8 times a day).\n• Unlike paroxysmal hemicrania, cluster headaches do not respond to indomethacin."
+  },
+  {
+    "id": 6,
+    "question": "A man presents with complaints of a recurrent left-sided stabbing headache. He has been experiencing this every day, along with a runny nose during the episodes, for the last week. These episodes last for about an hour. Examination shows the following. Which of the following is not used for the prophylaxis of this condition?",
+    "options": [
+      "Verapamil",
+      "Indomethacin",
+      "Steroids",
+      "Lithium"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Recurrent brief, unilateral, stabbing headaches accompanied by autonomic features like lacrimation and rhinorrhea suggest cluster headaches.\n• The drug of choice for the prophylaxis of cluster headaches is verapamil; steroids and lithium can also be used.\n• Indomethacin is the drug of choice for paroxysmal hemicrania, not cluster headache."
+  },
+  {
+    "id": 7,
+    "question": "What is the most common positive visual aura seen by patients during an attack of migraine?",
+    "options": [
+      "Scotoma",
+      "Zig zag lines",
+      "Transient loss of vision",
+      "Key hole vision"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The most common positive visual aura in migraine is a zig-zag line in front of the eyes (fortification spectrum).\n• The most common negative visual aura is scotoma.\n• Other visual auras include tunnel vision and transient visual loss, while sensory auras can include a tingling sensation of the hands spreading proximally."
+  },
+  {
+    "id": 8,
+    "question": "A 26-year old woman presents with a unilateral throbbing headache associated with nausea and vomiting. She has had similar episodes in the past where the headache usually lasts for 1-2 days. Bright light increases her discomfort and she prefers sitting in a dark room. Which of the following is associated with this condition?",
+    "options": [
+      "Interleukin 1",
+      "Calcitonin gene-related peptide",
+      "Leukotriene B4",
+      "Interleukin 6"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The presentation is characteristic of a migraine attack.\n• Calcitonin gene-related peptide (CGRP) is a vasoactive neuropeptide present at vascular terminations of the trigeminal nerve and nucleus, playing a key role in migraine pathophysiology.\n• Approved CGRP antagonists for migraine prevention include erenumab, fremanezumab, galcanezumab, and eptinezumab."
+  },
+  {
+    "id": 9,
+    "question": "In patients with familial hemiplegic migraine, which of the following is least likely to be defective?",
+    "options": [
+      "Voltage-gated calcium channel gene",
+      "Sodium potassium ATPase gene",
+      "Voltage gated sodium channel",
+      "Voltage gated chloride channel"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Familial hemiplegic migraine (FHM) is caused by genetic defects in the voltage-gated calcium channel gene (FHM1, CACNA1A), sodium-potassium ATPase gene (FHM2, ATP1A2), and voltage-gated sodium channel gene (FHM3, SCN1A).\n• Voltage-gated chloride channels are not defective in FHM."
+  },
+  {
+    "id": 10,
+    "question": "A 23-year-old woman experiences severe throbbing headaches on the right side of her forehead. Soon after the headache begins, she becomes very nauseous and occasionally gets dizzy. She has also vomited multiple times during these episodes and is subsequently diagnosed with severe migraine. Which among the following is the most efficacious triptan used to treat this condition?",
+    "options": [
+      "Sumatriptan",
+      "Rizatriptan",
+      "Frovatriptan",
+      "Naratriptan"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• All triptans share similar pharmacologic properties but vary slightly in clinical efficacy.\n• Rizatriptan and eletriptan are among the most efficacious triptans currently available for treating moderate-to-severe acute migraines."
+  },
+  {
+    "id": 11,
+    "question": "A young woman has been suffering from 1-2 episodes of migraine every week. These episodes are affecting her quality of life. All of the following drugs can be used in the prophylaxis of migraine in this patient except",
+    "options": [
+      "Propranolol",
+      "Amitriptyline",
+      "Sumatriptan",
+      "Valproate"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Sumatriptan is used for acute migraine attacks, not for the prophylaxis of migraines.\n• Drugs used in migraine prophylaxis include beta-blockers (propranolol), calcium channel blockers (flunarizine), antidepressants (amitriptyline, venlafaxine), anticonvulsants (valproate, topiramate), 5-HT2 antagonists (pizotifen), and CGRP antagonists."
+  },
+  {
+    "id": 12,
+    "question": "Sumatriptan can be given in which of the following patients diagnosed with migraine?",
+    "options": [
+      "A 42-year-old woman who had taken ergot alkaloids in the past one week",
+      "A 34-year-old woman presenting with a positive urine pregnancy test",
+      "A 48-year-old man with a history of cerebrovascular disease",
+      "A 51-year-old man with a history of coronary artery disease"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Taking ergot alkaloids in the past week is not an absolute contraindication for sumatriptan, provided they are not taken on the exact same day (due to the risk of excessive vasoconstriction).\n• Triptans are contraindicated in patients with cerebrovascular disease and coronary artery disease.\n• Sumatriptan should be used in pregnancy only if benefits outweigh risks."
+  },
+  {
+    "id": 13,
+    "question": "What is the use of MIDAS questionnaire?",
+    "options": [
+      "To assess severity of migraine",
+      "To assess disability of migraine",
+      "To help decide treatment of migraine",
+      "To assess risk of migraine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The Migraine Disability Assessment (MIDAS) questionnaire is specifically designed to measure the impact and disability of migraine on a patient's daily life."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following is used in the preventive treatment of a patient with chronic migraine?",
+    "options": [
+      "Onabotulinum toxin A",
+      "Sumatriptan",
+      "Metoclopramide",
+      "Ergotamine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Onabotulinumtoxin A is FDA-approved and used in the preventive (prophylactic) treatment of chronic migraine.\n• Sumatriptan, ergotamine, and metoclopramide are used for the acute treatment of migraine attacks."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following is not a trigeminal autonomic cephalalgia?",
+    "options": [
+      "Cluster headache",
+      "SUNA",
+      "Hemicrania continua",
+      "Nummular headache"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Nummular headache is characterized by small, circumscribed areas of continuous pain on the head and is not classified as a trigeminal autonomic cephalalgia (TAC).\n• TACs include cluster headache, paroxysmal hemicrania, SUNCT, SUNA, and hemicrania continua, which involve cranial autonomic symptoms due to parasympathetic activation."
+  },
+  {
+    "id": 16,
+    "question": "All are true about patients with trigeminal autonomic cephalalgia except:",
+    "options": [
+      "Cluster headache is more common in males",
+      "SUNCT has highest attack frequency rate",
+      "Lidocaine is effective in SUNCT",
+      "Cutaneous trigger is seen in cluster headache"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Cutaneous triggers are not seen in cluster headaches; instead, they are characteristic of short-lasting unilateral neuralgiform headache attacks with conjunctival injection and tearing (SUNCT).\n• Cluster headaches are more common in males, SUNCT has the highest attack frequency among TACs, and intravenous lidocaine is effective in treating SUNCT."
+  },
+  {
+    "id": 17,
+    "question": "A patient was prescribed indomethacin for his complaint of headache and he felt relief after taking the drug. Which of the following could be a likely diagnosis?",
+    "options": [
+      "Paroxysmal hemicrania",
+      "Cluster headache",
+      "SUNCT",
+      "Trigeminal neuralgia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Complete relief with indomethacin strongly points to a diagnosis of paroxysmal hemicrania.\n• Indomethacin (25-75 mg t.i.d) is also effective in hemicrania continua and primary sexual/exercise headaches, but not typically in cluster headaches or SUNCT."
+  },
+  {
+    "id": 18,
+    "question": "A 40-year-old male is diagnosed to have SUNCT. It can be distinguished from trigeminal neuralgia by the presence of all except:",
+    "options": [
+      "Excessive lacrimation",
+      "Nasal congestion",
+      "Conjuctival injection",
+      "Short attacks of stabbing pain"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Short attacks of stabbing pain are a common feature of both SUNCT and trigeminal neuralgia.\n• SUNCT is distinguished by prominent autonomic symptoms such as lacrimation, nasal congestion, conjunctival injection, and salivation, which are absent in trigeminal neuralgia."
+  },
+  {
+    "id": 19,
+    "question": "All are true about patients with trigeminal neuralgia except:",
+    "options": [
+      "More common in females",
+      "Pain along V2 and V3 division of trigeminal nerve",
+      "Deep seated pain",
+      "No objective signs of sensory loss"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Trigeminal neuralgia is associated with superficial pain and not deep-seated pain.\n• It is more common (~ 60% of cases) in females over 50 years and is characterized by unilateral lancinating facial pain, most commonly involving the second and/or third divisions of the trigeminal nerve.\n• Pain is repetitive, severe, brief, and can be triggered by touch, cold, wind, or eating.\n• The drug of choice is carbamazepine."
+  },
+  {
+    "id": 20,
+    "question": "A 42-year-old man presented with an extremely painful headache that came on suddenly without warning. It reached maximum intensity within 1 minute and lasted for 5 minutes. Which of the following would you not include as a differential?",
+    "options": [
+      "Subdural hemorrhage",
+      "Subarachnoid hemorrhage",
+      "Acute hydrocephalus",
+      "Pituitary apoplexy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The given clinical scenario is suggestive of a thunderclap headache.\n• Subdural hemorrhage will not produce this type of headache.\n• Causes of thunderclap headache include subarachnoid hemorrhage, acute hydrocephalus, pituitary apoplexy, cerebral venous thrombosis, and hypertensive crisis."
+  }
+]

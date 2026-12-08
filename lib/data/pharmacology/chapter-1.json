@@ -1,0 +1,314 @@
+[
+  {
+    "id": 1,
+    "question": "Fundoscopic evaluation in an HIV patient showed CMV retinitis. He was started on intravenous foscarnet, a highly ionized drug. Which of the following statements is true about the drug?",
+    "options": [
+      "Excreted mainly by the kidneys",
+      "Can cross the blood brain barrier easily",
+      "Well absorbed from the intestine",
+      "Accumulates in the cellular lipids"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Highly ionized drugs like foscarnet are primarily excreted by the kidneys via glomerular filtration without significant reabsorption from renal tubules.\n• The blood-brain barrier limits the entry of ionized and non-lipid soluble drugs.\n• Ionized drugs have low lipid solubility, preventing them from easily crossing cell membranes or being well-absorbed from the gastrointestinal tract."
+  },
+  {
+    "id": 2,
+    "question": "Alkalinization of the urine is done in case of toxicity with which of the following substances?",
+    "options": [
+      "Barbiturate",
+      "Amphetamine",
+      "Heparin",
+      "Morphine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Alkalinization of the urine increases the ionization of weakly acidic drugs like barbiturates, preventing their reabsorption and enhancing their excretion.\n• Conversely, acidification of the urine is used for weak base toxicities to promote their ionization and elimination.\n• This trapping mechanism is critical in managing drug overdoses."
+  },
+  {
+    "id": 3,
+    "question": "When the pH = pKa of a drug, which of the following statements is true?",
+    "options": [
+      "Concentration of the drug is 50% ionic and 50% non-ionic",
+      "Concentration of the drug is 90% ionic and 10% non-ionic",
+      "Concentration of the drug is 75% ionic and 25% non-ionic",
+      "Concentration of the drug is 25% ionic and 75% non-ionic"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• pKa is defined as the specific pH at which a drug exists equally as 50% ionized (hydrophilic) and 50% unionized (lipophilic).\n• Small changes in pH near a drug's pKa can lead to large variations in the degree of ionization.\n• This principle dictates the rate of passive diffusion across biological membranes."
+  },
+  {
+    "id": 4,
+    "question": "In a patient with nephrotic syndrome, drug toxicity is least likely with which of the following drugs?",
+    "options": [
+      "Efavirenz",
+      "Morphine",
+      "Diazepam",
+      "Valproate"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Nephrotic syndrome reduces plasma albumin levels, lowering protein binding and increasing the free (active) fraction of drugs, thereby raising toxicity risk.\n• Drugs with low plasma protein binding, such as morphine (only around 35% bound), are less prone to severe toxicity changes in hypoalbuminemia.\n• Highly protein-bound drugs (>90% like efavirenz, diazepam, and valproate) carry a significantly higher risk of enhanced toxicity."
+  },
+  {
+    "id": 5,
+    "question": "What does time for peak plasma concentration (Tmax) indicate?",
+    "options": [
+      "Rate of elimination",
+      "Rate of absorption",
+      "Duration of effect",
+      "Intensity of effect"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Tmax indicates the rate at which a drug is absorbed from the administration site into the systemic circulation.\n• It is determined by both the route of administration and the specific formulation of the drug.\n• A higher rate of absorption generally results in a shorter Tmax."
+  },
+  {
+    "id": 6,
+    "question": "The pharmacokinetics of an experimental drug is being evaluated. If its apparent volume of distribution is 6 L/kg, which of the following best describes its distribution profile?",
+    "options": [
+      "Highly bound to plasma proteins",
+      "Confined to the vascular compartment",
+      "Sequestered extensively in body tissues",
+      "Distributed within the extracellular fluid volume"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A very high volume of distribution (such as 6 L/kg, which equals 420 L in a standard 70 kg adult) indicates extensive tissue sequestration and accumulation.\n• Volume of distribution relates the administered dose to the resulting plasma concentration.\n• Drugs restricted to the vascular compartment have very low Vd, whereas highly lipophilic drugs have extremely high Vd."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following pharmacokinetic parameters is utilized to determine the total extent of drug absorption from a plasma concentration versus time curve?",
+    "options": [
+      "Tmax",
+      "Cmax",
+      "T1/2",
+      "Area under the curve"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The area under the curve (AUC) of a plasma concentration versus time plot reflects the total systemic exposure and extent of drug absorption.\n• AUC is typically calculated using the trapezoidal rule.\n• Tmax measures the rate of absorption rather than the extent."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following statements correctly characterizes first-order elimination kinetics?",
+    "options": [
+      "A constant absolute amount of drug is eliminated per unit time",
+      "The elimination half-life increases proportionally with higher doses",
+      "The rate of elimination remains entirely constant over time",
+      "The rate of elimination is directly proportional to the plasma concentration"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• In first-order kinetics, the rate of drug elimination is directly proportional to the drug's plasma concentration.\n• A constant fraction, rather than a constant amount, of the drug is eliminated per unit time.\n• The elimination half-life remains constant regardless of the dose."
+  },
+  {
+    "id": 9,
+    "question": "Under which of the following pharmacokinetic circumstances would a clinician most appropriately administer a loading dose?",
+    "options": [
+      "High clearance",
+      "High volume of distribution",
+      "Long plasma half-life",
+      "Short plasma half-life"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A loading dose is primarily determined by the apparent volume of distribution of the drug.\n• It is a large initial dose designed to rapidly achieve the target therapeutic plasma concentration when a drug has a large Vd and long half-life.\n• Clearance is used to determine the maintenance dose, while half-life determines dosing frequency."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following drugs commonly exhibits zero-order elimination kinetics at higher therapeutic concentrations due to enzyme saturation?",
+    "options": [
+      "Penicillin",
+      "Phenytoin",
+      "Valproate",
+      "Carbamazepine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Phenytoin kinetics transition from first-order to zero-order at higher therapeutic levels as its hepatic elimination enzymes become saturated.\n• True zero-order elimination at all levels is typically seen only with ethanol.\n• Other drugs with saturable elimination include aspirin and warfarin at high doses."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following routes of administration will not bypass hepatic first-pass metabolism?",
+    "options": [
+      "Sublingual",
+      "Oral",
+      "Intravenous",
+      "Transdermal"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Hepatic first-pass metabolism occurs when drugs are administered orally.\n• After oral ingestion, drugs are absorbed in the intestine and reach the liver via the portal vein where they undergo metabolism before reaching systemic circulation.\n• Routes such as sublingual, intravenous, and transdermal bypass first-pass metabolism."
+  },
+  {
+    "id": 12,
+    "question": "In the metabolism of xenobiotics, all of the following are phase 1 reactions except?",
+    "options": [
+      "Oxidation",
+      "Reduction",
+      "Acetylation",
+      "Hydrolysis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Acetylation is a phase II metabolic reaction (conjugation).\n• Phase I reactions include oxidation, reduction, and hydrolysis which modify drug structures by introducing or unmasking a polar functional group."
+  },
+  {
+    "id": 13,
+    "question": "Sulphonamides undergo which of the following metabolic reactions?",
+    "options": [
+      "Acetylation",
+      "Methylation",
+      "Hydroxylation",
+      "Oxidation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Sulphonamides undergo acetylation, which is a phase II metabolic reaction involving the conjugation of amino or hydrazine residues with the help of acetyl coenzyme-A.\n• Other drugs undergoing acetylation include isoniazid, hydralazine, and procainamide."
+  },
+  {
+    "id": 14,
+    "question": "All of the following can cause lupus-like syndromes except:",
+    "options": [
+      "Isoniazid",
+      "Penicillin",
+      "Hydralazine",
+      "Sulphonamide"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Penicillin is not associated with drug-induced lupus-like syndrome.\n• Drug-induced lupus is commonly seen with slow acetylators taking drugs like isoniazid, hydralazine, and sulphonamides.\n• The mnemonic for drugs causing lupus-like syndrome includes hydralazine, isoniazid, procainamide, and sulphonamides."
+  },
+  {
+    "id": 15,
+    "question": "A patient on long-term anticoagulation therapy with warfarin would need an increased dose when coadministered with which of the following drugs?",
+    "options": [
+      "Captopril",
+      "Erythromycin",
+      "Rifampicin",
+      "Cimetidine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Rifampicin is a potent microsomal enzyme inducer that increases the metabolism of warfarin, thus decreasing its anticoagulant effect and requiring a higher dose.\n• Captopril, erythromycin, and cimetidine are generally enzyme inhibitors or lack this inducing effect."
+  },
+  {
+    "id": 16,
+    "question": "Contraceptive failure while on oral contraceptive pills is unlikely to occur with which of the following drugs?",
+    "options": [
+      "Valproate",
+      "Rifampicin",
+      "Phenytoin",
+      "Phenobarbitone"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Valproate is an enzyme inhibitor that inhibits the degradation of oral contraceptives (OCPs), increasing their duration of action, making failure unlikely.\n• Rifampicin, phenytoin, and phenobarbitone are enzyme inducers that increase the metabolism of OCPs, potentially leading to contraceptive failure."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following microsomal enzymes is important for the activation of procarcinogens?",
+    "options": [
+      "CYP3A4",
+      "CYP2C8/9",
+      "CYP2C19",
+      "CYP1A1/2"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• CYP1A1/2 enzymes are important in the activation of procarcinogens.\n• They are involved in the metabolism of compounds like polycyclic aromatic hydrocarbons and are induced by cigarette smoking and charbroiled meat."
+  },
+  {
+    "id": 18,
+    "question": "Cytochrome enzymes are not involved in which of the following processes?",
+    "options": [
+      "Oxidation",
+      "Production of bile acids",
+      "Synthesis of steroids",
+      "Acetylation"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Acetylation is a phase II non-microsomal reaction and does not involve cytochrome P450 enzymes.\n• Cytochrome enzymes (such as CYP450) are involved in phase I oxidation reactions, as well as the production of bile acids from cholesterol and the synthesis of steroids."
+  },
+  {
+    "id": 19,
+    "question": "A patient is brought to the emergency in an unresponsive state. There is an alleged history of consumption of multiple prescription tablets in an attempt to commit suicide. After the drug was conclusively identified, the doctor recommends dialysis for definitive management. The drug most likely is:",
+    "options": [
+      "Digoxin",
+      "Verapamil",
+      "Diazepam",
+      "Lithium"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Lithium toxicity is an indication for hemodialysis because lithium has a low volume of distribution and is not bound to plasma proteins.\n• Digoxin, verapamil, and diazepam have high volumes of distribution or high plasma protein binding, making dialysis ineffective for their removal."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following is not a prodrug?",
+    "options": [
+      "Enalapril",
+      "Imipramine",
+      "Sulfasalazine",
+      "Cyclophosphamide"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Imipramine is not a prodrug; it is an active tricyclic antidepressant that also forms an active metabolite called desipramine.\n• Enalapril, sulfasalazine, and cyclophosphamide are all classic examples of prodrugs that require metabolic conversion to become active."
+  },
+  {
+    "id": 21,
+    "question": "Which of the following is not true about P-glycoprotein?",
+    "options": [
+      "Pgp stands for permeability glycoprotein",
+      "Also known as CD243",
+      "Also known as ABCB1",
+      "Also known as MDR2"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• P-glycoprotein is also known as multidrug resistance protein 1 or MDR1 (not MDR2).\n• It is denoted by the cluster of differentiation 243 (CD243) and ABCB1.\n• Pgp is an ABC transporter acting as an efflux pump, limiting cellular uptake and distribution of xenobiotics.\n• Increased P-gp expression reduces drug absorption, while decreased expression can lead to supratherapeutic plasma concentrations and toxicity."
+  },
+  {
+    "id": 22,
+    "question": "For which of the following drugs, is absorption increased after a fatty meal?",
+    "options": [
+      "Griseofulvin",
+      "Amphotericin B",
+      "Ampicillin",
+      "Aspirin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The absorption of griseofulvin is increased after a fatty meal.\n• Fatty meals increase the rate or extent of absorption for certain lipophilic drugs by enhancing dissolution.\n• In contrast, other drugs like efavirenz have significantly increased absorption that can cause toxicity with fatty meals, so they are recommended on an empty stomach."
+  },
+  {
+    "id": 23,
+    "question": "You prescribe an antibiotic course for a patient following cesarean section. What advice would you give regarding breastfeeding?",
+    "options": [
+      "No advice as most of drug are not present in breast milk",
+      "Avoid breastfeeding during the antibiotic course",
+      "Medications to be taken 3-4 hours before next feeding",
+      "She can take medications anytime"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• If a lactating mother needs safe medications, dosing should optimally be 30-60 minutes after nursing and at least 3-4 hours before the next feeding.\n• A minimum 3-4 hour interval allows for partial drug clearance, preventing the infant from being exposed to peak maternal plasma concentrations secreted into milk.\n• Breastfeeding should not be avoided altogether unless using specific contraindications like cytotoxic or immunomodulatory agents."
+  },
+  {
+    "id": 24,
+    "question": "A 55-year-old patient is on omeprazole for gastroesophageal reflux disease. She is now to be started on dual antiplatelet therapy with aspirin and clopidogrel. You decide to switch to pantoprazole because of the action of omeprazole on which enzyme?",
+    "options": [
+      "CYP3A4",
+      "CYP2D6",
+      "CYP2C19",
+      "CYP2C20"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Clopidogrel is a prodrug activated by the liver enzyme CYP2C19.\n• Omeprazole serves as both a substrate and inhibitor for CYP2C19.\n• Omeprazole can inhibit the activation of clopidogrel and decrease its antiplatelet action, hence they should not be co-prescribed.\n• Pantoprazole does not interact with CYP2C19 in the same inhibitory manner, making it a safer choice."
+  },
+  {
+    "id": 25,
+    "question": "Subfamily of CYP3A4 is ______",
+    "options": [
+      "CYP",
+      "A",
+      "3",
+      "4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• In CYP nomenclature, the root 'CYP' is followed by a number designating the family, a letter denoting the subfamily, and another number designating the specific gene.\n• In CYP3A4, '3' represents the family, 'A' represents the subfamily, and '4' represents the individual gene/isoenzyme.\n• CYP3A4 is the most abundant and important subfamily member involved in the metabolism of nearly 50% of clinically used drugs."
+  },
+  {
+    "id": 26,
+    "question": "How much drug will remain at the end of 6 hours when a patient is given 200 mg drug, 75 mg excreted in 90 min and if the drug follows first-order kinetics?",
+    "options": [
+      "50 mg",
+      "30.5 mg",
+      "12.5 mg",
+      "6.25 mg"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• In first-order kinetics, a constant fraction of the drug is excreted in a given time.\n• Excretion of 75 mg out of 200 mg in 90 minutes means a fraction of 75/200 = 3/8 is excreted, leaving 5/8 (or 625) remaining after 90 minutes.\n• 6 hours equals 360 minutes, which is 4 half-lives/periods of 90 minutes.\n• Remaining drug = 200 * (5/8)^4 = 30.518 mg after 360 minutes."
+  }
+]

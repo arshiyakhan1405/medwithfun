@@ -1,0 +1,243 @@
+[
+  {
+    "id": 1,
+    "question": "What is the half-life of endogenously secreted insulin?",
+    "options": [
+      "1-2 minutes",
+      "5-6 minutes",
+      "20-30 minutes",
+      "1-2 hours"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Endogenously secreted insulin has a very short half-life of only 5-6 minutes.\n• This rapid clearance is primarily due to extensive hepatic metabolism."
+  },
+  {
+    "id": 2,
+    "question": "A 28-year-old nurse was brought to the casualty with seizures and altered mental status. Her plasma glucose was 35 mg/dl. Which test would help to rule out the possibility of exogenous insulin administration?",
+    "options": [
+      "Glucagon",
+      "C-peptide",
+      "Pancreatic polypeptide",
+      "Preproinsulin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• C-peptide levels are used to differentiate endogenous hyperinsulinism from factitious hypoglycemia caused by exogenous insulin administration.\n• Synthetic insulin formulations lack C-peptide, so exogenous administration suppresses endogenous C-peptide, proinsulin, and C-peptide-to-insulin ratios."
+  },
+  {
+    "id": 3,
+    "question": "A patient requires the shortest acting formulation of insulin to prevent postprandial hyperglycemia. Which of the following formulations would you choose?",
+    "options": [
+      "Insulin lispro",
+      "Insulin aspart",
+      "Regular insulin",
+      "Inhaled insulin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Inhaled insulin (Afrezza) is the shortest acting formulation of insulin available.\n• It acts within 2-3 hours and reduces the need for short-acting injectable prandial insulin."
+  },
+  {
+    "id": 4,
+    "question": "A patient on basal-bolus regimen for type 1 diabetes wants an alternative to multiple daily injections. She read about the new drug Afrezza and wants to know more about it. Which of the following is not true about this formulation?",
+    "options": [
+      "Inhaled insulin",
+      "Can be used as single or multiple pre meal doses",
+      "If multiple doses used then no need of basal insulin",
+      "Avoided in active smokers"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Afrezza is a rapid-acting inhaled dry powder insulin used in combination with basal long-acting insulin to supplement it.\n• It is taken pre-meal but still requires basal insulin coverage.\n• It is contraindicated in active smokers, asthmatics, and COPD patients due to the risk of acute bronchospasm."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following preparations of insulin is not rapid-acting?",
+    "options": [
+      "Glargine",
+      "Lispro",
+      "Glulisine",
+      "Aspart"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Insulin glargine is a long-acting basal insulin preparation, not rapid-acting.\n• Insulin lispro, aspart, and glulisine are rapid-acting insulin analogues with a duration of 3-4 hours."
+  },
+  {
+    "id": 6,
+    "question": "Identify the correct insulin combination option.",
+    "options": [
+      "1 - Glargine, 2 - Detemir",
+      "1 - Glargine, 2 - Degludec",
+      "1 - Detemir, 2 - Aspart",
+      "1 - Glulisine, 2 - Glargine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Detemir is a long-acting basal insulin and aspart is a rapid-acting prandial insulin.\n• Basal-bolus regimens typically combine a long-acting basal insulin with a rapid-acting prandial insulin.",
+    "image": "/images/pharmacology/ch50_fig1.png"
+  },
+  {
+    "id": 7,
+    "question": "A 30-year-old patient with type 1 diabetes presented with complaints of vomiting and abdominal pain. On examination, she had fast, deep breathing with a fruity odor. Her capillary blood glucose was 450mg/dL. What is the clinical concern associated with administering insulin alone?",
+    "options": [
+      "Hypokalemia",
+      "Hypernatremia",
+      "Hyperkalemia",
+      "Hyponatremia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Diabetic ketoacidosis (DKA) presents with Kussmaul respiration and fruity odor, and is associated with total body potassium deficit.\n• Administering insulin alone shifts potassium intracellularly, which can precipitate life-threatening hypokalemia.\n• Potassium supplementation should be initiated if serum levels drop below 3.3 mmol/L."
+  },
+  {
+    "id": 8,
+    "question": "You see a nurse administering an insulin preparation that appears cloudy white. Which formulation of insulin could it be?",
+    "options": [
+      "Insulin glargine",
+      "Insulin glulisine",
+      "Insulin detemir",
+      "Insulin NPH"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Insulin NPH (Neutral Protamine Hagedorn) appears as a cloudy or whitish suspension due to the combination of zinc, protamine, and native insulin in a phosphate buffer.\n• Most other standard insulin formulations are clear solutions."
+  },
+  {
+    "id": 9,
+    "question": "A patient was recently diagnosed with diabetes. She was prescribed the longest-acting insulin as it has the least risk of hypoglycemia. Which insulin preparation is she on?",
+    "options": [
+      "Insulin NPH",
+      "Insulin glargine",
+      "Insulin detemir",
+      "Insulin degludec"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Insulin degludec has the longest duration of action among long-acting insulins (24-42 hours) and is often referred to as an ultra-long-acting insulin."
+  },
+  {
+    "id": 10,
+    "question": "A diabetic patient is in the postoperative area following cardiac surgery. He is to be given intravenous insulin for optimal glycemic control and to avoid sternal wound infection. Which of the following should not be administered?",
+    "options": [
+      "Insulin glulisine",
+      "Insulin detemir",
+      "Regular insulin",
+      "Insulin aspart"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Insulin detemir is a long-acting insulin and must not be given via intravenous or intramuscular routes; it is strictly administered subcutaneously.\n• Regular insulin and short-acting analogues (glulisine, aspart) are approved for continuous intravenous infusion under supervision."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following insulin precipitates into a cloudy white precipitate when mixed with short acting insulins?",
+    "options": [
+      "Insulin detemir",
+      "Insulin degludec",
+      "Insulin glargine",
+      "Insulin glulisine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Insulin glargine has an acidic pH (4.0) and will precipitate into a cloudy white aggregate when mixed with neutral short-acting insulins, reducing its clinical effectiveness.\n• Insulin degludec and detemir have neutral pHs and do not form precipitates, though manual mixing is still generally discouraged."
+  },
+  {
+    "id": 12,
+    "question": "Composition of Lente insulin is:",
+    "options": [
+      "70% amorphous 30% crystalline",
+      "70% crystalline 30% amorphous",
+      "Only 70% amorphous",
+      "Other name of NPH insulin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Lente insulin is an intermediate-acting insulin composed of a zinc suspension mixture of 70% crystalline (Ultralente, long-acting) and 30% amorphous (Semilente, short-acting) insulin."
+  },
+  {
+    "id": 13,
+    "question": "You are counseling a diabetic patient and teaching her the technique to self-administer insulin at home every day. Which of the following sites would you not suggest as the preferred site for insulin administration?",
+    "options": [
+      "Anterior part of thigh",
+      "Lateral part of thigh",
+      "Buttocks",
+      "Medial part of thigh"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The medial part of the thigh is not a preferred site for insulin injection due to higher density of blood vessels and nerves.\n• Furthermore, friction from the inner thighs rubbing together can cause irritation and variable absorption.\n• Preferred sites include the abdomen, upper arms, anterior/lateral thighs, and buttocks."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following is incorrect regarding exenatide?",
+    "options": [
+      "It is a GLP- 1 analogue",
+      "It can be used for the treatment of type 1 diabetes mellitus",
+      "It is given subcutaneously",
+      "It decreases glucagon"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Exenatide is a GLP-1 receptor agonist and is indicated for type 2 diabetes mellitus, not type 1 diabetes mellitus.\n• Because beta cells are destroyed in type 1 diabetes, secretagogues and incretin mimetics have no efficacy."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following is not a GLP-1 receptor agonist?",
+    "options": [
+      "Liraglutide",
+      "Semaglutide",
+      "Pramlintide",
+      "Exenatide"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Pramlintide is an amylin analogue (islet amyloid polypeptide), not a GLP-1 receptor agonist.\n• Liraglutide, semaglutide, and exenatide are all approved GLP-1 analogues."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following statements is not true about pramlintide?",
+    "options": [
+      "It can be used in both type 1 and type 2 diabetes mellitus",
+      "It has got weight reducing property by causing a central anorectic effect",
+      "It should not be administered with insulin in the same syringe",
+      "It is given orally"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Pramlintide is an injectable peptide analogue of amylin given subcutaneously, not orally.\n• It is approved for use in both type 1 and type 2 diabetes, causes weight loss via central anorectic effects, and cannot be mixed in the same syringe with insulin due to pH differences."
+  },
+  {
+    "id": 17,
+    "question": "A 40-year-old diabetic woman comes for follow up. Her BMI is 32 kg/m2 despite several months of diet and exercise. Which of the following is the drug preferred for her condition?",
+    "options": [
+      "Liraglutide",
+      "Linagliptin",
+      "Insulin lispro",
+      "Pioglitazone"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Liraglutide (a GLP-1 receptor agonist) is preferred in obese diabetic patients because it promotes weight loss and improves glycemic control."
+  },
+  {
+    "id": 18,
+    "question": "A 45-year-old man comes for a routine health check-up. He has a family history of medullary thyroid cancer. His thyroid examination is normal but his HbA1c is found to be 7.5%. In view of his history, which of the following should not be prescribed for him?",
+    "options": [
+      "SGLT 2 inhibitors",
+      "DPP4 inhibitors",
+      "GLP 1 agonists",
+      "Sulfonylureas"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• GLP-1 receptor agonists are contraindicated in patients with a personal or family history of medullary thyroid carcinoma (MTC) or multiple endocrine neoplasia syndrome type 2 (MEN 2)."
+  },
+  {
+    "id": 19,
+    "question": "A 50-year-old man with superior mesenteric artery occlusion underwent extensive bowel resection. Following surgery, he developed short bowel syndrome and has been on parenteral nutrition. Which of the following drugs would be beneficial for his condition?",
+    "options": [
+      "Liraglutide",
+      "Lixisenatide",
+      "Teduglutide",
+      "Semaglutide"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Teduglutide is a GLP-2 analog approved for the treatment of short bowel syndrome.\n• GLP-2 binds to enteric neurons and endocrine cells, stimulating the release of hormones like insulin-like growth factor.\n• It promotes mucosal epithelial growth and enhances fluid and nutrient absorption."
+  },
+  {
+    "id": 20,
+    "question": "Identify the true statement regarding teduglutide.",
+    "options": [
+      "It is not recommended for patients with colorectal cancer",
+      "It's half life is 6 - 8 hours",
+      "It can be administered orally",
+      "It promotes gastric acid secretion and gastric emptying"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Teduglutide can potentially cause bowel cancer; therefore, it is not recommended for patients with active malignancies.\n• It is a GLP-2 analog that stimulates mucosal growth, enhances fluid absorption, and improves intestinal blood flow.\n• It has a half-life of 1-2 hours and is administered subcutaneously once daily."
+  }
+]

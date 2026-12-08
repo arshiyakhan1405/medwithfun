@@ -1,0 +1,196 @@
+[
+  {
+    "id": 1,
+    "question": "What is the most common cause of peripheral neuropathy?",
+    "options": [
+      "Nutrition deficiency",
+      "Paraneoplastic syndrome",
+      "Diabetes mellitus",
+      "Drug-induced"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Diabetes mellitus is the most common cause of peripheral neuropathy.\n• The typical pattern of diabetic neuropathy is an ascending, distal symmetric, sensorimotor polyneuropathy (glove and stocking type).\n• Charcot-Marie-Tooth (CMT) disease is the most common type of hereditary neuropathy."
+  },
+  {
+    "id": 2,
+    "question": "A 20-year-old man presents with distal leg weakness with no complaints of tingling or numbness. On examination, you note reduced muscle stretch reflexes below the knee along with the following findings. This condition is associated with which chromosome?",
+    "options": [
+      "17",
+      "19",
+      "1",
+      "13"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical scenario suggests Charcot-Marie-Tooth (CMT) disease, specifically CMT1A, which is the most common variant.\n• CMT1A is caused by a duplication of a region on chromosome 17 that includes the peripheral myelin protein 22 (PMP22) gene.\n• It typically presents in the first to third decade with distal leg weakness (e.g., foot drop) and reduced muscle stretch reflexes. Atrophy below the knee leads to inverted champagne bottle legs."
+  },
+  {
+    "id": 3,
+    "question": "A 32-year-old woman comes with complaints of double vision that gets worse after she reads a book or watches television. She also has drooping of the eyelids that gets better after a nap. Serology is positive for anti-acetylcholine receptor antibodies. Which of the following is more commonly associated with this condition?",
+    "options": [
+      "Thymoma",
+      "Thymic hyperplasia",
+      "Medullary carcinoma of thyroid",
+      "Small cell lung carcinoma"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical presentation is characteristic of myasthenia gravis, which is most commonly associated with thymic hyperplasia (65% of cases).\n• Thymoma is present in approximately 10% of patients with myasthenia gravis.\n• It is an autoimmune disorder caused by autoantibody-mediated destruction of postsynaptic acetylcholine receptors at the neuromuscular junction, leading to muscle fatigue that worsens with use and improves with rest."
+  },
+  {
+    "id": 4,
+    "question": "A 52-year-old man presents with mild ptosis and proximal lower limb weakness. Nerve conduction studies show incremental response following brief exercise. Further investigations reveal antibodies against presynaptic P/Q voltage-gated calcium channels. Which of the following malignancies is associated with this condition?",
+    "options": [
+      "Small cell lung cancer",
+      "Thymoma",
+      "Medullary thyroid cancer",
+      "Parathyroid cancer"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical presentation and findings are characteristic of Lambert-Eaton myasthenic syndrome (LEMS).\n• LEMS is caused by antibodies against presynaptic P/Q-type voltage-gated calcium channels, impairing acetylcholine release.\n• In contrast to myasthenia gravis, LEMS shows rapid repetitive stimulation resulting in an incremental increase in muscle response.\n• About 50% of cases are paraneoplastic, most commonly associated with small cell lung carcinoma."
+  },
+  {
+    "id": 5,
+    "question": "What is the most common inflammatory myopathy in children?",
+    "options": [
+      "Dermatomyositis",
+      "Polymyositis",
+      "Inclusion body myositis",
+      "Viral myositis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Dermatomyositis is the most common inflammatory myopathy in children.\n• Juvenile dermatomyositis is characterized by calcinosis and lipodystrophy, typically presenting around 7 years of age with a better prognosis than adult-onset disease.\n• Adult dermatomyositis is associated with underlying malignancy (15-20%) and myositis-specific antibodies."
+  },
+  {
+    "id": 6,
+    "question": "A 51-year-old woman presents with complaints of weakness for 2 months. She reports that she has difficulty rising from a chair and combing her hair every morning. Physical exam reveals decreased strength in the shoulders and hip. Muscle biopsy findings are shown below. What is the likely diagnosis?",
+    "options": [
+      "Dermatomyositis",
+      "Polymyositis",
+      "Inclusion body myositis",
+      "Viral myositis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Muscle biopsy showing perifascicular atrophy (myofiber atrophy accentuated at the edges of fascicles) along with proximal muscle weakness is classic for dermatomyositis.\n• Dermatomyositis is an immunologic disease characterized by damage to small blood vessels and is associated with perimysial CD4+ cellular infiltrates.",
+    "image": "/images/pathology/ch71_fig1.png"
+  },
+  {
+    "id": 7,
+    "question": "A patient with gastric carcinoma develops proximal muscle weakness. Biopsy findings are suggestive of dermatomyositis. Which of the following antibodies are most likely to be present in this patient?",
+    "options": [
+      "Anti-Mi2 antibodies",
+      "Antiribosomal P antibodies",
+      "Anti-P155/P140 antibodies",
+      "Anti-Jo1 antibodies"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Anti-P155/P140 antibodies (directed against transcriptional regulators) are specifically associated with paraneoplastic dermatomyositis and juvenile dermatomyositis.\n• Patients present with gradual, symmetric proximal muscle weakness and elevated serum creatine kinase levels indicating muscle damage."
+  },
+  {
+    "id": 8,
+    "question": "A patient with muscle weakness is found positive for antibodies against cN1A. What is the likely diagnosis?",
+    "options": [
+      "Dermatomyositis",
+      "Polymyositis",
+      "Inclusion-body myositis",
+      "Viral myositis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Antibodies to cytosolic 5'-nucleotidase 1A (cN1A) are highly specific for inclusion-body myositis (IBM).\n• IBM is the most common inflammatory myopathy in patients older than 65 years.\n• It typically presents with slowly progressive, asymmetric muscle weakness, often affecting the quadriceps and distal upper extremities, with modest elevations in creatine kinase."
+  },
+  {
+    "id": 9,
+    "question": "An 8-year-old boy was brought with progressive muscle weakness and walking difficulties. The following finding was noted on examination. Genetic testing revealed a dystrophin gene mutation. On which chromosome is the affected gene located?",
+    "options": [
+      "X",
+      "Y",
+      "21",
+      "22"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical scenario and pseudohypertrophy of calf muscles point towards Duchenne's muscular dystrophy (DMD).\n• DMD is an X-linked recessive condition caused by mutations in the dystrophin gene located on the X chromosome.\n• Dystrophin provides mechanical stability to the myofiber; its total absence leads to membrane tears, calcium influx, and myofiber degeneration."
+  },
+  {
+    "id": 10,
+    "question": "NARP syndrome is a?",
+    "options": [
+      "Lysosomal storage disorder",
+      "Mitochondrial function disorder",
+      "Glycogen storage disorder",
+      "Golgi body transport disorder"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• NARP (Neuropathy, Ataxia, and Retinitis Pigmentosa) syndrome is a mitochondrial disorder.\n• It is caused by a point mutation in the mitochondrial ATPase-6 gene.\n• It features two main phenotypes: NARP and Maternally Inherited Leigh Syndrome (MILS), with severity correlating with mutant mitochondrial DNA load."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following are mitochondrial disorders?",
+    "options": [
+      "Myoclonic epilepsy with ragged red fibers",
+      "Leber hereditary optic neuropathy",
+      "Kearns-Sayre syndrome",
+      "All of the above"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Mitochondrial disorders include Myoclonic epilepsy with ragged red fibers (MERRF), Leber hereditary optic neuropathy (LHON), and Kearns-Sayre syndrome.\n• They are caused by mutations in the mitochondrial genome which is maternally inherited.\n• Pathology in skeletal muscle often shows abnormal aggregates of mitochondria, producing a ragged red fiber appearance."
+  },
+  {
+    "id": 12,
+    "question": "Hypokalemic periodic paralysis is most commonly caused by the mutation of genes encoding which of the following ion channels?",
+    "options": [
+      "Sodium",
+      "Calcium",
+      "Potassium",
+      "Chloride"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Hypokalemic periodic paralysis is most commonly caused by a mutation in genes encoding calcium channels (CACNA1S).\n• It is an autosomal dominant ion channel myopathy with onset in adolescence, presenting with proximal muscle weakness.\n• The diagnosis is established by a low serum potassium level during an attack after excluding secondary causes."
+  },
+  {
+    "id": 13,
+    "question": "In a child diagnosed with myotonia congenita, which of the following ion channel is likely to be mutated?",
+    "options": [
+      "Sodium",
+      "Calcium",
+      "Potassium",
+      "Chloride"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Myotonia congenita is caused by mutations affecting the chloride channel CLC1.\n• The resulting deficiency of CLC1 is responsible for the characteristic myotonia.\n• It is an inherited ion channel myopathy presenting with delayed muscle relaxation."
+  },
+  {
+    "id": 14,
+    "question": "Glial hamartia is a feature of which of the following conditions?",
+    "options": [
+      "Neurofibromatosis type 1",
+      "Neurofibromatosis type 2",
+      "Tuberous sclerosis",
+      "Von Hippel-Lindau syndrome"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Glial hamartias are microscopic nodular collections of glial cells at abnormal locations, commonly seen in neurofibromatosis type 2 (NF 2).\n• NF2 is associated with bilateral eighth-nerve schwannomas, multiple meningiomas, and ependymomas of the spinal cord.\n• Hamartomas are benign non-neoplastic lesions characterized by tissue misarrangement."
+  },
+  {
+    "id": 15,
+    "question": "A pathologist is examining a histopathological slide showing pseudo-Meissner corpuscles. This finding is seen in which of the following conditions?",
+    "options": [
+      "Diffuse neurofibroma",
+      "Plexiform neurofibroma",
+      "Superficial cutaneous neurofibroma",
+      "Wallerian degeneration"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Focal collections of pseudo-Meissner corpuscles or tactile-like bodies are a classic feature of diffuse neurofibroma.\n• True Meissner corpuscles consist of a cutaneous nerve ending responsible for transmitting fine, discriminative touch and vibration."
+  },
+  {
+    "id": 16,
+    "question": "An electron microscopic picture of a cut section of a nerve fiber is given. Identify the area which will be affected in the most common variant of Guillain-Barre syndrome.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The most common variant of Guillain-Barre syndrome is acute inflammatory demyelinating polyneuropathy (AIDP).\n• AIDP primarily affects the myelin sheath, which is marked as area 2 on the provided cut section of the nerve fiber.\n• Histology demonstrates perivenular and endoneurial infiltration by lymphocytes and macrophages leading to segmental demyelination.",
+    "image": "/images/pathology/ch71_fig2.png"
+  }
+]

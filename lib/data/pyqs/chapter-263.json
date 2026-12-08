@@ -1,0 +1,135 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is a true statement about congenital CMV infection?",
+    "options": [
+      "About 20-30% of the infections are symptomatic",
+      "Triad of SNHL, periventricular calcification and enamel hypoplasia",
+      "Most children asymptomatic at birth can develop conductive hearing loss later in life",
+      "If mother is IgG positive for CMV, the child is unlikely to develop infection"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• If a mother is IgG positive for CMV from a prior infection, transmission to the fetus is extremely low (1-3%), making congenital infection unlikely.\n• Only about 10% of infants with congenital CMV are symptomatic at birth.\n• The classic clinical triad includes hepatosplenomegaly, jaundice, and petechiae; neuroimaging characteristically shows intracranial periventricular calcifications.\n• Asymptomatic infants mainly risk sensorineural hearing loss (SNHL) as a long-term sequela."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following are components of kangaroo mother care?",
+    "options": [
+      "Early discharge, skin to skin contact, prevent infection",
+      "Early discharge, skin to skin contact, exclusive breastfeeding",
+      "Skin to skin contact, exclusive breastfeeding, prevent infection",
+      "Early discharge, exclusive breastfeeding and prevent infection"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The four core components of Kangaroo Mother Care (KMC) are skin-to-skin positioning on the mother's/caregiver's chest, exclusive breastfeeding, early discharge, and supportive care for the family.\n• It is designed for hemodynamically stable low-birth-weight babies.\n• KMC effectively provides thermal regulation comparable to incubators while promoting bonding and reducing severe morbidity."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following is given as a part of the therapy for a child with severe COVID?",
+    "options": [
+      "Corticosteroids",
+      "Ivermectin",
+      "Remdesivir",
+      "All of the above"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• According to guidelines for managing severe COVID-19 in children (defined by SpO2 <90% on room air with signs of ARDS, severe pneumonia, or sepsis), corticosteroids (such as Dexamethasone or Methylprednisolone) are indicated.\n• Antivirals like remdesivir or monoclonal antibodies are typically not recommended for children under 18 years regardless of severity."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following is seen in physiological jaundice?",
+    "options": [
+      "Increased indirect bilirubin, increased urobilinogen, absent bilirubin in urine",
+      "Increased indirect bilirubin, absent urobilinogen, absent bilirubin in urine",
+      "Increased direct bilirubin, increased urobilinogen, absent bilirubin in urine",
+      "Increased direct bilirubin, absent urobilinogen, absent bilirubin in urine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Physiological jaundice results from increased breakdown of fetal RBCs and immature liver conjugation, leading to an elevated indirect (unconjugated) bilirubin level.\n• This leads to increased urobilinogen production in the gut.\n• Conjugated bilirubin is normal, so urine bilirubin is absent, though urobilinogen metabolites may be present."
+  },
+  {
+    "id": 5,
+    "question": "A child presents with fever and vesicular lesions on the upper limb and the lower limb. Neck stiffness was present. Similar lesions were present on the palms, soles, and oral cavity. CSF analysis revealed normal glucose levels and elevated lymphocytes and protein. What is the most likely diagnosis?",
+    "options": [
+      "Bacterial meningitis with sepsis",
+      "Coxsackie viral meningitis and Hand Foot Mouth disease",
+      "Herpes simplex gingivostomatitis and meningoencephalitis",
+      "Tuberculous meningitis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Vesicular lesions on the palms, soles, and oral cavity are characteristic of Hand-Foot-Mouth Disease (HFMD) caused by Coxsackie viruses.\n• Neck stiffness and CSF findings of normal glucose with elevated lymphocytes and protein indicate viral (aseptic) meningitis, which can be a neurological complication of enterovirus infections like Coxsackie virus."
+  },
+  {
+    "id": 6,
+    "question": "Match the following developmental milestones:",
+    "options": [
+      "1-a, 2-b, 3-c, 4-d",
+      "1-b, 2-a, 3-d, 4-c",
+      "1-c, 2-b, 3-a, 4-d",
+      "1-d, 2-c, 3-b, 4-a"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Transfers objects is typically achieved at 6-7 months (1-b).\n• Social smile develops at 1-2 months (2-a).\n• Pincer grasp is achieved at 9-12 months (3-d).\n• Walks 1-2 steps/independently around 12-15 months (4-c)."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following congenital heart disease has equal saturation in all the chambers of the heart?",
+    "options": [
+      "Tetralogy of Fallot",
+      "Total anomalous pulmonary venous circulation",
+      "Tricuspid atresia",
+      "Transposition of great arteries"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• In Total Anomalous Pulmonary Venous Connection (TAPVC), all four pulmonary veins drain abnormally into the systemic venous circuit (such as the right atrium), causing complete mixing of oxygenated and deoxygenated blood in the right atrium.\n• Since blood from the right atrium enters all other cardiac chambers via an ASD or PFO, oxygen saturation remains equal across all heart chambers."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following marked structure is damaged in respiratory distress syndrome?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Respiratory Distress Syndrome (RDS) in premature infants involves damage and deficiency of pulmonary surfactant, which is synthesized and secreted by Type II pneumocytes.\n• Type II pneumocytes correspond to label 2 in the accompanying histologic diagram of the alveolus.",
+    "image": "/images/pyqs/ch263_fig1.png"
+  },
+  {
+    "id": 9,
+    "question": "Which of the following are causes of neonatal seizures?",
+    "options": [
+      "1, 2, 3 only",
+      "1, 2, 3, and 4",
+      "1, 3, 4 only",
+      "2, 4 only"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Common metabolic and electrolyte abnormalities causing neonatal seizures include hyponatremia, hypomagnesemia, hypocalcemia, and hypernatremia.\n• Therefore, all listed options are recognized metabolic causes of seizures in the neonatal period."
+  },
+  {
+    "id": 10,
+    "question": "A neonate is found to have increased irritability, poor feeding, and 2 episodes of seizures. Lumbar puncture was done and the findings were suggestive of meningitis. What is the most likely causative organism?",
+    "options": [
+      "Escherichia coli",
+      "Streptococcus agalactiae",
+      "Neisseria meningitidis",
+      "Listeria monocytogenes"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• In early-onset neonatal sepsis and meningitis, Gram-negative bacilli such as E. coli and Klebsiella are the most frequent causative agents in India, while Group B Streptococcus (S. agalactiae) predominates worldwide."
+  },
+  {
+    "id": 11,
+    "question": "At what age does a child attain half-height of the adult height?",
+    "options": [
+      "12 - 18 months",
+      "20 - 24 months",
+      "32 - 36 months",
+      "40 - 48 months"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A normal child reaches approximately half of their final adult height around 20 to 24 months (2 years) of age."
+  }
+]

@@ -1,0 +1,243 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following pairs correctly represents the primary glycosidic bond linkage and the branch-point bond linkage in glycogen, respectively?",
+    "options": [
+      "α(1° 4) linkage; α(1° 6) linkage",
+      "α (1° 6) linkage; α (1° 4) linkage",
+      "α (1° 4) linkage; α (1° 4) linkage",
+      "α (1° 6) linkage; α(1° 6) linkage"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Glycogen is a branched-chain homopolysaccharide.\n• The primary glycosidic bond linkage is α(1->4) and the branch-point linkage is α(1->6)."
+  },
+  {
+    "id": 2,
+    "question": "In which of the following organs does glycogen synthesis takes place?",
+    "options": [
+      "Liver and kidney",
+      "Liver and muscle",
+      "Muscle and RBC",
+      "Muscle and kidney"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Glycogenesis takes place majorly in skeletal muscle and the liver.\n• Liver glycogen maintains blood glucose during fasting, whereas muscle glycogen serves as a local energy reserve."
+  },
+  {
+    "id": 3,
+    "question": "Where does the process of glycogen synthesis take place?",
+    "options": [
+      "Mitochondria",
+      "Golgi apparatus",
+      "Cytosol",
+      "Endoplasmic reticulum"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Glycogen synthesis and degradation occur within the cytosol of skeletal muscle and liver cells."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following is a primer acting as an acceptor of glucose residues in the process of glycogen synthesis?",
+    "options": [
+      "Protein",
+      "Carbohydrate",
+      "Lipid",
+      "Nucleic acid"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A protein named glycogenin acts as the primer and acceptor for glucose residues in glycogen synthesis.\n• Glycogenin gets glycosylated by UDP-glucose to form the primer for glycogen synthase."
+  },
+  {
+    "id": 5,
+    "question": "Glucose attached to which of the following serves as the donor source of glucose in the process of glycogen synthesis?",
+    "options": [
+      "UDP",
+      "ITP",
+      "ATP",
+      "GTP"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Alpha-D-glucose attached to uridine diphosphate (UDP-glucose) serves as the donor source of glucose added to the glycogen molecule."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following depicts the correct sequence of enzymes involved in glycogenolysis in the liver?",
+    "options": [
+      "Phosphorylase, Glucan transferase, Glucose-6-phosphatase",
+      "Glycogen synthase, Phosphorylase, Glucose-6-phosphatase",
+      "Glucose-6-phosphatase, Phosphorylase, Debranching enzyme",
+      "Phosphorylase, Glucose-6-phosphatase, Glucan transferase"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The correct sequence of enzymes involved in glycogenolysis is phosphorylase, glucan transferase, and glucose-6-phosphatase."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following enzymes catalyze the rate-limiting step of glycogenolysis?",
+    "options": [
+      "Glycogen synthase",
+      "Glycogen phosphorylase",
+      "Glucose 6 Phosphatase",
+      "Phosphoglucomutase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The rate-limiting step of glycogenolysis is catalyzed by glycogen phosphorylase, which cleaves alpha(1->4) glycosidic bonds."
+  },
+  {
+    "id": 8,
+    "question": "Muscle cannot release glucose from glycogen because of the deficiency of which of the following enzymes?",
+    "options": [
+      "Glucokinase",
+      "Phosphoglucomutase",
+      "Glucose-6-phosphatase",
+      "Muscle phosphorylase"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Muscles lack glucose-6-phosphatase, which is present in the liver and kidneys.\n• Therefore, muscle glycogen cannot be converted to free glucose for release into the bloodstream."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following vitamins serves as the cofactor of the enzyme glycogen phosphorylase?",
+    "options": [
+      "Vitamin B1",
+      "Vitamin B6",
+      "Vitamin B2",
+      "Vitamin B7"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Glycogen phosphorylase requires pyridoxal phosphate (Vitamin B6) as its coenzyme."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following is an allosteric activator of muscle glycogen phosphorylase?",
+    "options": [
+      "ATP",
+      "Insulin",
+      "Glucose",
+      "5'AMP"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• 5'AMP acts as an allosteric activator of muscle glycogen phosphorylase, signalling energy depletion."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following do not take part in regulating the enzyme glycogen phosphorylase?",
+    "options": [
+      "cAMP",
+      "Calmodulin",
+      "Protein phosphatase-1",
+      "Glycogenin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Glycogenin is a structural primer protein for glycogen synthesis and does not take part in regulating glycogen phosphorylase."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following is the debranching enzyme?",
+    "options": [
+      "Phosphoglucomutase",
+      "Glucose 6-phosphatase",
+      "Amylo 1,6 glucosidase",
+      "Amylo 1,4- 1,6 transglucosidase"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Amylo-1,6-glucosidase along with glucan transferase forms the debranching enzyme complex."
+  },
+  {
+    "id": 13,
+    "question": "Under anaerobic metabolism which of the following substrates yields 3 molecules of ATP?",
+    "options": [
+      "Glycogen",
+      "Amino acid",
+      "Glucose",
+      "Galactose"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Breakdown of glycogen under anaerobic conditions yields 3 ATPs because it bypasses the hexokinase phosphorylation step which normally consumes 1 ATP."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following is not a glycogen-storage disorder?",
+    "options": [
+      "Her's Disease",
+      "Tarui's Disease",
+      "Scheie's Disease",
+      "Andersen's Disease"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Scheie's disease is a type of mucopolysaccharidosis, not a glycogen storage disorder."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following glycogen storage diseases is also a lysosomal storage disorder?",
+    "options": [
+      "Von Gierke's disease",
+      "Pompe's disease",
+      "McArdle's disease",
+      "Cori's disease"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Pompe's disease (Type II GSD) is caused by a deficiency in lysosomal alpha-1,4-glucosidase (acid maltase), making it a lysosomal storage disorder."
+  },
+  {
+    "id": 16,
+    "question": "A 6-month-old baby was brought to the clinic with a history of failure to thrive. Further examination shows generalized hypotonia and hepatomegaly. Chest X-ray image shows massive cardiomegaly. Microscopy of a muscle biopsy is shown in the given image. Which of the following is the treatment for this condition?",
+    "options": [
+      "Naglazyme",
+      "Alglucosidase alfa",
+      "Aldurazyme",
+      "Elaprase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical presentation of hypotonia, cardiomegaly, and vacuolar myopathy points to Pompe's disease.\n• Treatment involves enzyme replacement therapy with recombinant alglucosidase alfa (Myozyme).",
+    "image": "/images/biochemistry/ch3_fig1.png"
+  },
+  {
+    "id": 17,
+    "question": "A 10-year-old boy rapidly develops hypoglycemia after moderate activity. Blood examination reveals raised levels of ketone bodies, lactic acid, and triglycerides. On examination, the liver and kidneys are found to be enlarged. Histopathology of the liver shows deposits of glycogen in an excess amount. What is the diagnosis?",
+    "options": [
+      "von Gierke's disease",
+      "Pompe's disease",
+      "McArdle's disease",
+      "Cori's disease"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Hepatomegaly, hypoglycemia, lactic acidosis, and hypertriglyceridemia point to von Gierke's disease (Type I GSD, glucose-6-phosphatase deficiency)."
+  },
+  {
+    "id": 18,
+    "question": "After evaluation, a child with severe hypoglycemia, lactic acidosis, and hyperuricemia is diagnosed with von Gierke's disease. What is the inheritance pattern of this disease?",
+    "options": [
+      "Autosomal dominant",
+      "Autosomal recessive",
+      "X-linked recessive",
+      "X-linked dominant"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Von Gierke's disease is inherited in an autosomal recessive pattern."
+  },
+  {
+    "id": 19,
+    "question": "A 3-year-old child presents with growth retardation and a history of recurrent attacks of hypoglycemia. On examination, you notice doll-like facies with relatively thin extremities and massive hepatomegaly. Blood examination reveals increased lactic acid, triglyceride, and uric acid levels. All of the following complications can be expected in this child except:",
+    "options": [
+      "Hepatic adenoma",
+      "Pancreatitis",
+      "Cardiomyopathy",
+      "Renal failure"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical presentation is characteristic of von Gierke's disease (Type I glycogen storage disease), caused by a deficiency of glucose-6-phosphatase.\n• Complications of von Gierke's disease include severe hypoglycemia, ketosis, lactic acidemia, hypertriglyceridemia, hyperuricemia, hepatic adenomas, polycystic ovaries, osteopenia, pulmonary hypertension, and renal failure.\n• Cardiomyopathy is a complication of Pompe's disease (Type II glycogen storage disease), not von Gierke's disease."
+  },
+  {
+    "id": 20,
+    "question": "An adolescent male patient presented with pain in the calf muscles on exercise. On biopsy, an excessive amount of glycogen was found to be present in the muscle. What is the most likely enzyme deficiency?",
+    "options": [
+      "Muscle-debranching enzyme",
+      "Phosphofructokinase 1",
+      "Glucose 6 phosphatase",
+      "Muscle glycogen phosphorylase"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical features of exercise-induced muscle cramps and pain with abnormally high muscle glycogen suggest McArdle's disease (Glycogen storage disease Type V).\n• McArdle's disease is caused by a deficiency of the muscle glycogen phosphorylase enzyme.\n• Histology typically shows accumulation of sub-sarcolemma glycogen in muscle fibers."
+  }
+]

@@ -1,0 +1,265 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following organisms is most sensitive to penicillin?",
+    "options": [
+      "Staphylococcus",
+      "Streptococcus",
+      "Pneumococcus",
+      "Treponema pallidum"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Treponema pallidum is extremely sensitive to penicillin, making penicillin G the drug of choice for treating syphilis.\n• Staphylococcus, Streptococcus, and Pneumococcus have developed variable resistance to penicillin G, meaning it is no longer the drug of choice for most infections caused by them."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following statements about penicillin-binding proteins is false?",
+    "options": [
+      "Present within cell membrane of bacteria",
+      "Mutation in the PBPs gives rise to resistance",
+      "PBPs are involved in protein synthesis",
+      "These are targeted by imipenem"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Penicillin-binding proteins (PBPs) are targets for beta-lactam antibiotics located in the bacterial cell membrane, not involved in protein synthesis.\n• Transpeptidase is a PBP involved in peptidoglycan cell wall synthesis, which is inhibited by all beta-lactam groups.\n• Mutation in PBPs confers resistance (such as MRSA), and imipenem also targets PBPs."
+  },
+  {
+    "id": 3,
+    "question": "In which of the following patients is penicillin G not used as treatment?",
+    "options": [
+      "38-year-old man with bacterial meningitis",
+      "23-year-old trekker with scrub typhus",
+      "28-year-old pregnant lady with syphilis",
+      "30-year-old police officer infected with anthrax"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Penicillin G is ineffective against rickettsial infections like scrub typhus, for which tetracyclines are the drug of choice.\n• Penicillin G is useful in meningococcal meningitis, syphilis, leptospirosis, cervicofacial actinomycosis, rat-bite fever, anthrax, and listeria."
+  },
+  {
+    "id": 4,
+    "question": "In which of the following conditions is Penicillin G not the drug of choice?",
+    "options": [
+      "Actinomycosis",
+      "Syphilis",
+      "Lyme disease",
+      "Rat-bite fever"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Penicillin G is not the drug of choice for Lyme disease, where doxycycline, amoxicillin, or cefuroxime are preferred.\n• Penicillin G remains the drug of choice for all forms of actinomycosis, syphilis, and rat-bite fever."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following is false about penicillins?",
+    "options": [
+      "Penicillin V is absorbed orally",
+      "Benzathine penicillin is short acting penicillin",
+      "Cloxacillin is beta lactamase and acid resistant",
+      "Ampicillin is not resistant to beta lactamases"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Benzathine penicillin G and procaine penicillin G are repository preparations that are long-acting and given as deep I.M. injections.\n• Penicillin V is acid-resistant and absorbed orally.\n• Ampicillin has an extended spectrum but remains susceptible to beta-lactamases."
+  },
+  {
+    "id": 6,
+    "question": "A patient is prescribed probenecid along with penicillin. What is the rationale behind this?",
+    "options": [
+      "It is a beta lactamase inhibitor",
+      "It increases the duration of action of penicillins",
+      "It increases the excretion of penicillins in kidney",
+      "It decreases the metabolism of penicillins in liver"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Probenecid is a uricosuric drug that competes with penicillin for OATP transporter in the renal tubules for active tubular secretion.\n• This competition decreases the renal excretion of penicillin, thereby increasing its plasma half-life and duration of action."
+  },
+  {
+    "id": 7,
+    "question": "The culture and sensitivity report from a wound swab is positive for penicillinase-producing Staphylococcus aureus. Which of the following antimicrobials can be administered?",
+    "options": [
+      "Amoxicillin",
+      "Penicillin G",
+      "Piperacillin",
+      "Cloxacillin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Cloxacillin is a penicillinase-resistant penicillin, making it effective against penicillinase-producing S. aureus.\n• Penicillin G, amoxicillin, and piperacillin are susceptible to penicillinase and would be ineffective."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following is not an extended spectrum penicillin?",
+    "options": [
+      "Ampicillin",
+      "Cloxacillin",
+      "Carbenicillin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Cloxacillin is a penicillinase-resistant penicillin, not an extended-spectrum penicillin.\n• Extended-spectrum penicillins include aminopenicillins (ampicillin, amoxicillin), carboxypenicillins (carbenicillin, ticarcillin), and ureidopenicillins (piperacillin, mezlocillin)."
+  },
+  {
+    "id": 9,
+    "question": "A 22-year-old woman presented with dysuria and high-grade fever. Urine culture sensitivity shows the growth of carbenicillin-sensitive E. coli. Which of the following is true about the antibiotic?",
+    "options": [
+      "Is effective in Pseudomonas infection",
+      "Has no effect in Proteus infection",
+      "Is a ureidopenicillin antibiotic",
+      "Is administered orally"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Carbenicillin is a carboxypenicillin antipseudomonal penicillin effective against Pseudomonas aeruginosa and indole-positive Proteus.\n• It is acid-labile and must be administered parenterally."
+  },
+  {
+    "id": 10,
+    "question": "Which among the following is not a beta-lactamase enzyme inhibitor?",
+    "options": [
+      "Tazobactam",
+      "Clavulanic acid",
+      "Piperacillin",
+      "Avibactam"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Piperacillin is an extended-spectrum antipseudomonal penicillin, not a beta-lactamase inhibitor.\n• Clinically available beta-lactamase inhibitors include clavulanic acid, sulbactam, tazobactam, and avibactam."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following antimicrobials is effective against an organism producing extended-spectrum beta-lactamases?",
+    "options": [
+      "Amoxicillin - clavulanic acid",
+      "Penicillin",
+      "Piperacillin - tazobactam",
+      "Ceftriaxone"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Piperacillin-tazobactam is effective against ESBL-producing organisms because tazobactam inhibits the ESBL enzyme.\n• ESBLs confer resistance to most penicillins, cephalosporins (3rd/4th gen), and monobactams."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following is an acid-susceptible penicillin?",
+    "options": [
+      "Methicillin",
+      "Ampicillin",
+      "Amoxicillin",
+      "Cloxacillin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Methicillin and nafcillin are penicillinase-resistant penicillins that are acid-susceptible and must be administered parenterally.\n• Ampicillin, amoxicillin, and cloxacillin are acid-resistant penicillins."
+  },
+  {
+    "id": 13,
+    "question": "A patient who is being treated with an antimicrobial agent presents with neutropenia. Which of the following drugs could be the most likely cause?",
+    "options": [
+      "Nafcillin",
+      "Methicillin",
+      "Carbenicillin",
+      "Ampicillin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Neutropenia and interstitial nephritis are well-known adverse effects associated with nafcillin and methicillin use."
+  },
+  {
+    "id": 14,
+    "question": "A 28-year-old man undergoing treatment with penicillin presents with fever, myalgia, and exacerbation of pre-existing cutaneous lesions. Which of the following diseases is he most probably being treated for?",
+    "options": [
+      "Rheumatic endocarditis",
+      "Gonorrhoea",
+      "Syphilis",
+      "Staphylococcal scalded skin syndrome"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical presentation describes the Jarisch-Herxheimer reaction, a host immune response caused by the rapid lysis of spirochetes (Treponema pallidum) upon treatment with penicillin in syphilis patients."
+  },
+  {
+    "id": 15,
+    "question": "A patient who is undergoing treatment with antibiotics presents with diarrhea, fever, and leukocytosis. Clostridium difficile associated diarrhea is suspected. This condition is most commonly associated with the use of which of the following group of drugs?",
+    "options": [
+      "Aminopenicillins",
+      "Tetracyclines",
+      "Carbapenems",
+      "Macrolide"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Antibiotic-associated colitis due to Clostridium difficile occurs secondary to normal gut flora disruption.\n• While almost all antibiotics can cause it, aminopenicillins (like ampicillin), clindamycin, third-generation cephalosporins, and fluoroquinolones are most frequently implicated."
+  },
+  {
+    "id": 16,
+    "question": "A patient being treated with ampicillin presents with diarrhea, abdominal pain, and fever. C. difficile infection is suspected. Which of the following monoclonal antibodies is approved for use in this patient?",
+    "options": [
+      "Actoxumab",
+      "Bezlotoxumab",
+      "Bevacizumab",
+      "Adalimumab"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Bezlotoxumab is a human monoclonal antibody that binds to Clostridium difficile toxin B, indicated to reduce the recurrence of C. difficile infection."
+  },
+  {
+    "id": 17,
+    "question": "Systemic use of bacitracin is restricted due to:",
+    "options": [
+      "Ototoxicity",
+      "Nephrotoxicity",
+      "Cardiotoxicity",
+      "Pulmonary toxicity"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Bacitracin is a polypeptide antibiotic inhibiting cell wall synthesis; systemic administration causes severe nephrotoxicity, restricting its use strictly to topical and ophthalmic applications."
+  },
+  {
+    "id": 18,
+    "question": "Daptomycin is not indicated in which of the following conditions?",
+    "options": [
+      "Complicated skin and soft-tissue infections",
+      "Complicated bacteremia",
+      "Community acquired pneumonia",
+      "Right-sided endocarditis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Daptomycin is inactivated by pulmonary surfactant in the lungs, making it ineffective for treating community-acquired pneumonia despite adequate tissue penetration.\n• It is approved for complicated skin infections, bacteremia, and right-sided endocarditis."
+  },
+  {
+    "id": 19,
+    "question": "Polymyxins are effective against:",
+    "options": [
+      "Gram-positive bacteria",
+      "Gram-negative bacteria",
+      "Acid-fast bacilli",
+      "Anaerobic bacteria"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Polymyxins including polymyxin B and colistin have their antimicrobial spectrum limited primarily to gram-negative aerobic bacteria.\n• They interact with the phospholipid of the bacterial cell membranes and disrupt it.\n• Nephrotoxicity limits widespread systemic use of polymyxins."
+  },
+  {
+    "id": 20,
+    "question": "What is the mechanism of resistance by lactamases to beta-lactam antibiotics?",
+    "options": [
+      "Alteration of penicillin binding protein",
+      "Degradation of antibiotics",
+      "Drug efflux",
+      "Alteration in 50s ribosome structure"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Beta-lactamases are enzymes produced by certain bacteria that inactivate beta-lactam antibiotics by hydrolysis of the beta-lactam ring in their structure.\n• The resistance to penicillins and other beta-lactam antibiotics can be conferred through four main mechanisms: inactivation of antibiotic by lactamases, modification of target PBPs, impaired penetration of drug to target PBPs, and antibiotic efflux."
+  },
+  {
+    "id": 21,
+    "question": "A known asthmatic patient with fever and sore throat was prescribed an antibiotic. Two days later he presents with a maculopapular rash. Which of the following drugs might have caused this?",
+    "options": [
+      "Prednisolone",
+      "Salbutamol",
+      "Fexofenadine",
+      "Amoxicillin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Skin rashes of all types may be caused by allergy to penicillin.\n• Amoxicillin and ampicillin are aminopenicillins, and the incidence of skin rashes appears to be highest following the use of ampicillin, at about 9%.\n• Amoxicillin is a close congener of ampicillin with better oral absorption, less diarrhea, and more activity against penicillin-resistant pneumococci."
+  },
+  {
+    "id": 22,
+    "question": "Which of the following statements is correct for a patient on high dose of penicillin and gentamicin?",
+    "options": [
+      "TDM is done with penicillin because of narrow therapeutic index",
+      "TDM is done with gentamicin because of narrow therapeutic index",
+      "TDM is done with both because of dangerous side effects",
+      "Both drugs do not need monitoring"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Gentamicin is an aminoglycoside antibiotic that requires therapeutic drug monitoring (TDM) as it has a narrow therapeutic index.\n• It is nephrotoxic and ototoxic (predominantly vestibular effects).\n• The threshold for toxicity for gentamicin is the plasma concentration of 2 µg/mL, the maximum recommended for prolonged exposure."
+  }
+]

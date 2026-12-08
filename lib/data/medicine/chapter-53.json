@@ -1,0 +1,290 @@
+[
+  {
+    "id": 1,
+    "question": "Dialysis is not an absolute indication for patients who present with which of the following?",
+    "options": [
+      "Asterixis",
+      "Pericarditis",
+      "Uremic encephalopathy",
+      "Hyperkalemia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Dialysis is indicated for refractory hyperkalemia that fails to respond to medical treatment, not for initial presentation.\n• The mnemonic AEIOU covers absolute indications: Acidosis, Electrolyte abnormalities (refractory), Intoxication, Overload, and Uremic symptoms."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following is the most commonly used therapeutic modality for patients with end-stage renal disease?",
+    "options": [
+      "Hemodialysis",
+      "Renal transplant",
+      "Continuous ambulatory peritoneal dialysis",
+      "Continuous cycling peritoneal dialysis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Hemodialysis is the most common therapeutic modality for patients with end-stage renal disease (ESRD).\n• Other modalities include peritoneal dialysis (CAPD, CCPD, NIPD) and renal transplantation."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following is incorrect about hemodialysis?",
+    "options": [
+      "Dialyzers are made up of cellulose membranes",
+      "Bicarbonate is commonly used as a buffer",
+      "Glutaraldehyde is used as a reprocessing agent",
+      "Urea is cleared more efficiently than creatinine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• In modern hemodialysis, dialyzers are made up of biocompatible membranes derived from polysulfone; cellulose is bio-incompatible and no longer used.\n• Urea is a smaller molecule and diffuses faster than creatinine, clearing more efficiently.\n• Glutaraldehyde, formaldehyde, and peracetic acid-hydrogen peroxide are used as reprocessing agents."
+  },
+  {
+    "id": 4,
+    "question": "A 50-year-old man with stage 5 chronic kidney disease is planned for hemodialysis. Which of the following is incorrect regarding the vascular access for this procedure?",
+    "options": [
+      "Tunneled catheters are associated with lower infection rates",
+      "Access of choice is radiocephalic arteriovenous fistula",
+      "Most common complication of arteriovenous grafts is infection",
+      "Fistulas have higher long term patency rates"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The most common complication of arteriovenous (AV) grafts is stenosis (due to intimal hyperplasia), not infection.\n• Radiocephalic AV fistula (Brescia-Cimino fistula) is the access of choice and has higher long-term patency rates than grafts."
+  },
+  {
+    "id": 5,
+    "question": "What is the rate of blood flow in the hemodialysis machine?",
+    "options": [
+      "150-250 mL/min",
+      "200-300 mL/min",
+      "250-450 mL/min",
+      "500-800 mL/min"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• During hemodialysis, heparinized blood flows through the dialyzer at a rate of 250-450 mL/min.\n• Dialysate flows in the opposite counter-current direction at 500-800 mL/min."
+  },
+  {
+    "id": 6,
+    "question": "In a patient undergoing hemodialysis, which of the following can be used to monitor the adequacy of dialysis?",
+    "options": [
+      "Urea reduction ratio",
+      "Blood urea / creatinine ratio",
+      "Urinary protein / creatinine ratio",
+      "Creatinine reduction ratio"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Adequacy of dialysis is determined by the urea reduction ratio (URR).\n• URR is calculated as (Co - C) / Co where Co is pre-dialysis serum urea and C is post-dialysis serum urea.\n• The target urea reduction ratio is 65-70%."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following has been most commonly implicated as a cause of dialysis-induced hypotension in patients?",
+    "options": [
+      "Bicarbonate",
+      "Aluminium",
+      "Acetate",
+      "Phosphate"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Acetate is used as a buffer in dialysate solutions but causes vasodilation and cardio-depressive effects, making it a common cause of dialysis-induced hypotension.\n• Due to this, acetate has been largely replaced by bicarbonate."
+  },
+  {
+    "id": 8,
+    "question": "What is the most common acute complication in patients who undergo hemodialysis?",
+    "options": [
+      "Anaphylaxis",
+      "Dialysis disquillibrium syndrome",
+      "Hypotension",
+      "Muscle cramps"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Hypotension is the most common acute complication of hemodialysis, particularly among patients with diabetes mellitus."
+  },
+  {
+    "id": 9,
+    "question": "A 61-year-old man is brought to the casualty following a seizure episode. His wife says that he has been very drowsy and has not passed urine for the past 2 days. Investigations reveal serum urea of 71 mg/dl and creatinine of 5.6 mg/dl. He is referred for urgent hemodialysis. You would take all of the following precautions except:",
+    "options": [
+      "Warming the dialysate before dialysis",
+      "Removing more fluid during the beginning than the end of the procedure",
+      "Maintaining fluid removal rate below 13 mL/kg/hour",
+      "Careful evaluation of dry weight"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Cooling, not warming, the dialysate before dialysis is recommended to prevent hypotension during dialysis.\n• Precautions to prevent dialysis disequilibrium syndrome and hypotension include careful dry weight evaluation, fluid removal below 13 mL/kg/hour, and ultrafiltration modeling to remove more fluid at the start."
+  },
+  {
+    "id": 10,
+    "question": "A 67-year-old woman with CKD underwent her first session of hemodialysis. Towards the end of the session, she became drowsy and had a sudden seizure episode. What is the likely cause for this presentation?",
+    "options": [
+      "Hypotension",
+      "Aluminium toxicity",
+      "Anaphylaxis",
+      "Reverse urea effect"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The scenario describes dialysis disequilibrium syndrome (also known as reverse urea effect), an acute complication occurring especially during the first dialysis session.\n• Rapid removal of urea causes a drop in blood osmolality, resulting in a fluid shift into the brain parenchyma and cerebral edema."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following is true about anaphylaxis associated with hemodialysis?",
+    "options": [
+      "Occur due to lack of cellulose in the membranes",
+      "Ethylene oxide is the cause of Type B reaction",
+      "Dialysis is discontinued in Type A reaction",
+      "Type A reaction associated with complement activation"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Type A reactions are IgE-mediated immediate hypersensitivity reactions requiring immediate discontinuation of dialysis and administration of adrenaline or steroids.\n• Type B reactions are due to complement activation and cytokine release, occurring after hours, and dialysis can usually be continued."
+  },
+  {
+    "id": 12,
+    "question": "A patient on hemodialysis may develop all of the following chronic complications except:",
+    "options": [
+      "Amyloidosis",
+      "Dementia",
+      "Bone disease",
+      "Hypovolemia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Hypovolemia is an acute complication of hemodialysis, not a chronic one.\n• Chronic complications include amyloidosis, dementia (aluminum toxicity), and adynamic bone disease."
+  },
+  {
+    "id": 13,
+    "question": "A physician is evaluating a patient with carpal tunnel syndrome. He has been undergoing dialysis for the past 7 years. Deposition of which of the following is responsible for this condition?",
+    "options": [
+      "AA",
+      "Amyloid beta 1",
+      "Amyloid beta 2",
+      "Amyloid transthyretin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Dialysis-associated amyloidosis is caused by the deposition of amyloid beta-2 microglobulin in tissues.\n• It manifests as carpal tunnel syndrome, flexor tenosynovitis, destructive arthropathies, subchondral bone cysts, and paraplegia."
+  },
+  {
+    "id": 14,
+    "question": "A 57-year-old man is referred urgently for management of pulmonary edema. He was diagnosed with stage-5 CKD 3 weeks ago but was reluctant to start dialysis. On examination, he is confused and has a flapping tremor. Investigations are as follows. Which of his clinical features will not improve with dialysis?",
+    "options": [
+      "Pulmonary edema",
+      "Metabolic acidosis",
+      "Uremic encephalopathy",
+      "Renal osteodystrophy"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Renal osteodystrophy does not improve with regular dialysis because it stems from impaired renal vitamin D production and secondary hyperparathyroidism, which require specific supplementation.\n• Pulmonary edema, metabolic acidosis, and uremic encephalopathy improve with regular dialysis sessions."
+  },
+  {
+    "id": 15,
+    "question": "What is the most common cause of death in patients undergoing chronic dialysis?",
+    "options": [
+      "Cardiovascular causes",
+      "Electrolyte abnormality",
+      "Metabolic acidosis",
+      "Encephalopathy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Cardiovascular disease due to accelerated atherosclerosis is the major cause of death in patients with ESRD on chronic dialysis."
+  },
+  {
+    "id": 16,
+    "question": "You are educating a patient about performing peritoneal dialysis at home. During this process, how much fluid is infused into the peritoneum?",
+    "options": [
+      "1.5-3 L",
+      "2-4 L",
+      "3-5 L",
+      "0.5-1.5 L"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• In peritoneal dialysis, 1.5-3 L of dialysis fluid is infused into the peritoneal cavity.\n• The peritoneum acts as a semipermeable membrane where fluid dwells for 2-4 hours to allow metabolic waste removal."
+  },
+  {
+    "id": 17,
+    "question": "A 56-year-old man presents with fever and severe abdominal pain for 2 days. He has been on peritoneal dialysis for the past 1 year. On examination, there is abdominal distension, guarding, and rebound tenderness. Which of the following is the most common cause of this condition?",
+    "options": [
+      "Gram-positive cocci",
+      "Gram-positive bacilli",
+      "Gram-negative cocci",
+      "Gram-negative bacilli"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical presentation indicates peritonitis in a peritoneal dialysis patient.\n• Peritonitis is most commonly caused by Gram-positive cocci such as Staphylococcus species spreading from the skin."
+  },
+  {
+    "id": 18,
+    "question": "A woman is started on continuous ambulatory peritoneal dialysis. Which of the following complications is she unlikely to develop?",
+    "options": [
+      "Residual uremia",
+      "Metabolic disturbances",
+      "Insulin resistance",
+      "Weight loss"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Weight gain (not weight loss) is a known complication of peritoneal dialysis due to glucose absorption from the dialysate.\n• Other complications include peritonitis, catheter infections, protein wasting, and hypertriglyceridemia."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following is incorrect about renal transplants?",
+    "options": [
+      "ABO and HLA mismatch are relative contraindications",
+      "Contraindicated in overt AIDS and active hepatitis",
+      "Complications in donor include hypertension and focal segmental glomerulosclerosis",
+      "The most common cause of death after renal transplant is infections"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The most common cause of death in renal transplant recipients is cardiovascular disease (occurring in >50% of patients), not infections.\n• Infections remain a significant complication, but cardiovascular causes predominate.\n• ABO and HLA mismatches are relative contraindications due to available desensitization protocols.\n• Donor complications can include hypertension, proteinuria, and focal segmental glomerulosclerosis (FSGS)."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following is incorrect about rejection reactions following a kidney transplant?",
+    "options": [
+      "Acute rejection can occur due to both type 4 and type 2 hypersensitivity reactions",
+      "Hyperacute rejection is a type 2 hypersensitivity reaction",
+      "Induction therapy for prophylaxis of rejection is cyclosporine, azathioprine, prednisolone",
+      "Alemtuzumab is monoclonal antibody against CD52 used for immunosuppression"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Cyclosporine, azathioprine, and prednisolone constitute maintenance immunosuppressive therapy (triple therapy), not induction therapy.\n• Induction therapy typically involves agents like anti-thymocyte globulin or alemtuzumab given at the time of transplant to reduce early acute rejection.\n• Hyperacute rejection is a type II hypersensitivity reaction.\n• Acute rejection involves both cell-mediated (type IV) and antibody-mediated (type II) mechanisms."
+  },
+  {
+    "id": 21,
+    "question": "A 45-year-old man with polycystic kidney disease underwent renal transplantation 3 months ago. Which of the following infections is he at the highest risk of?",
+    "options": [
+      "Candida",
+      "Pneumocystis",
+      "BK virus",
+      "Cytomegalovirus"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The most common opportunistic infection occurring 1-6 months after renal transplantation is Cytomegalovirus (CMV).\n• Infections within the first month are typically wound infections, HSV, or urinary tract infections.\n• Infections > 6 months post-transplant include Aspergillus, Nocardia, and BK virus.\n• Pneumocystis prophylaxis is routinely given for the first 6-12 months."
+  },
+  {
+    "id": 22,
+    "question": "Which of the following lesions does not recur in the transplanted kidney?",
+    "options": [
+      "Diabetic nephropathy",
+      "Membranous glomerulonephritis",
+      "Lupus nephritis",
+      "Alport syndrome"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Alport syndrome does not recur in the transplanted kidney because it is caused by an inherited defect in type IV collagen in the glomerular basement membrane, which is absent in the donated normal kidney.\n• Diabetic nephropathy, membranous glomerulonephritis, and lupus nephritis can all recur in the transplanted kidney."
+  },
+  {
+    "id": 23,
+    "question": "Patients with which of the following conditions have the highest risk of disease recurrence after renal transplant?",
+    "options": [
+      "Lupus nephritis",
+      "Membranoproliferative glomerulonephritis",
+      "Diabetic nephropathy",
+      "Membranous glomerulonephritis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Patients with diabetic nephropathy have the highest risk of disease recurrence, with nearly 52% of transplant recipients showing histological evidence of diabetic kidney disease at 10 years.\n• Membranoproliferative glomerulonephritis recurrence rate is 20-48%.\n• Membranous glomerulonephritis recurrence rate is 10-45%.\n• Lupus nephritis recurrence rate is 2-11%."
+  },
+  {
+    "id": 24,
+    "question": "What is the average life expectancy in patients following a living-donor kidney transplant?",
+    "options": [
+      "10 years",
+      "14 years",
+      "18 years",
+      "20 years"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The average life expectancy or graft survival of a living-donor kidney transplant is around 14 years.\n• The average life expectancy of a deceased-donor graft is around 10 years."
+  }
+]

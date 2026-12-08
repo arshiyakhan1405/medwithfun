@@ -1,0 +1,283 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following wastes are disposed in the bag shown below?",
+    "options": [
+      "Urine bags",
+      "Anatomical waste",
+      "Soiled waste",
+      "Sharp waste"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The red coloured bag is used to dispose contaminated recyclable wastes such as tubing, bottles, intravenous tubes and sets, catheters, urine bags, syringes without needles, and gloves.\n• Anatomical and soiled wastes go into yellow non-chlorinated plastic bags.\n• Sharp wastes go into white puncture proof, leak proof, and tamper proof containers.",
+    "image": "/images/pyqs/ch91_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "A researcher discovered a new drug which is effective in chronic hypertensives with a p value of <0.10. which of the following is true regarding the same",
+    "options": [
+      "Not more than 10% of the people benefitted by the drug could be due to chance",
+      "90% of patients will be benefitted by giving the drug",
+      "The test is 90% reproducible",
+      "90% of test results could have occurred by chance"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A p value <0.10 indicates that not more than 10% of the people benefitted by the drug could be due to chance.\n• It means that if the test is repeated 100 times, the difference will be statistically non-significant only 10 times and significant 90 times.\n• The probability of a false positive conclusion that the drug is beneficial when in reality it is not, is 10%."
+  },
+  {
+    "id": 3,
+    "question": "Below is the graph of CD4 count in HIV patients. From the graph below identify the mean CD 4 count",
+    "options": [
+      "300-400",
+      "200-300",
+      "Below 250",
+      "Above 350"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• To find the mean from grouped interval data, the midpoint of each interval is calculated and multiplied by the frequency of that interval.\n• Mean = Sum of all (midpoint x frequency) / Total number of observations.\n• Calculating with the given data yields a mean of 345, making 300-400 the most suitable answer.",
+    "image": "/images/pyqs/ch91_fig2.png"
+  },
+  {
+    "id": 4,
+    "question": "Which of the following is true about triage?",
+    "options": [
+      "Yellow – least priority",
+      "Red – mortality",
+      "Green – ambulatory",
+      "Blue – ambulatory"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• In triage, green signifies low priority or ambulatory patients and those with minor illnesses.\n• An internationally accepted four-color coded system is typically used, with red having the highest priority."
+  },
+  {
+    "id": 5,
+    "question": "A randomized trial comparing the efficacy of two drugs showed a difference between the two with a p value of <0.005. In reality, both drugs do not differ at all. This is an example of:",
+    "options": [
+      "Alpha error",
+      "Beta error",
+      "1 – α",
+      "1 – β"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• When the null hypothesis is true in reality (drugs do not differ at all) but the statistical test yields a significant p value (<0.005) leading to rejection of the null hypothesis, a Type I error (alpha error) occurs.\n• Type I error is a false positive error."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following vaccine vials can be used based on the vaccine vial monitor (VVM) color changes shown?",
+    "options": [
+      "Only vial 1 can be used",
+      "Vials 1 and 2 can be used",
+      "Vials 1, 2, and 3 can be used",
+      "All vials can be used"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Vials 1 and 2 can be used as their inner squares are lighter than the outer circles.\n• Vial 3 has reached the discard point as the inner square matches the outer circle.\n• Vial 4 has a darker inner square compared to the outer circle and cannot be used.",
+    "image": "/images/pyqs/ch91_fig3.png"
+  },
+  {
+    "id": 7,
+    "question": "Under the Mid-Day Meal (MDM) scheme, supplementary nutrition provided should cover at least _______",
+    "options": [
+      "1/3 of the total protein requirement + ½ of total energy requirement",
+      "2/3 of the total protein requirement + ½ of total energy requirement",
+      "½ of the total protein requirement + 1/3 of total energy requirement",
+      "½ of the total protein requirement + 2/3 of total energy requirement"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Under the Mid-Day Meal (MDM) scheme, supplementary nutrition provided must cover at least ½ of the total protein requirement and 1/3 of the total energy requirement to school children.\n• The MDM scheme is also known as the School Lunch Programme."
+  },
+  {
+    "id": 8,
+    "question": "In a subcentre area with a crude birth rate (CBR) of 20, what would be the expected number of antenatal care (ANC) registrations by the village health nurse (VHN) in a year?",
+    "options": [
+      "60",
+      "80",
+      "100",
+      "110"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A subcentre in plains serves a population of 5000.\n• With a CBR of 20, total expected pregnancies = (20 x 5000) / 1000 = 100, adding 10% for wastage gives 110 total pregnancies.\n• Since an ANM registers about 50% of expected pregnancies, total ANC registrations = 110 / 2 = 55, making 60 the closest answer."
+  },
+  {
+    "id": 9,
+    "question": "As per the syndromic approach to sexually transmitted infections (STIs) and reproductive tract infections (RTIs), what is the treatment of choice of gonococcal and non-gonococcal urethritis?",
+    "options": [
+      "Azithromycin + Metronidazole",
+      "Cefixime + Azithromycin",
+      "Azithromycin + Doxycycline",
+      "Doxycycline + Cefixime"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• As per the syndromic approach for STIs/RTIs, the treatment of choice for gonococcal and non-gonococcal urethritis is a combination of cefixime and azithromycin."
+  },
+  {
+    "id": 10,
+    "question": "Annual new case detection rate (ANCDR) of leprosy in India, as of 31st March 2016 was ________.",
+    "options": [
+      "0.66/10,000 population",
+      "0.66/1 lakh population",
+      "9.7/10,000 population",
+      "9.7/1 lakh population"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• For the year 2015-2016, the annual new case detection rate (ANCDR) of leprosy in India was 9.7 per 100,000 population (1 lakh population)."
+  },
+  {
+    "id": 11,
+    "question": "The recommended calorie intake for a pregnant woman in the second trimester, who is a sedentary worker would increase by _______",
+    "options": [
+      "600 kcal/day",
+      "520 kcal/day",
+      "450 kcal/day",
+      "350 kcal/day"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The recommended additional calorie intake for a pregnant woman in the second trimester who is a sedentary worker is approximately 350 kcal/day."
+  },
+  {
+    "id": 12,
+    "question": "Match the following declarations to their significance.",
+    "options": [
+      "I - A, II - B, III - C, IV - D",
+      "I - C, II - D, III - A, IV - B",
+      "I - D, II - C, III - A, IV - B",
+      "I - B, II - A, III - D, IV - C"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Geneva declaration relates to a physician's dedication to the humanitarian goals of medicine.\n• Oslo declaration contains the statement on therapeutic abortion.\n• Tokyo declaration provides guidelines for physicians concerning torture and cruel, inhuman, or degrading treatment in relation to detention or imprisonment.\n• Helsinki declaration provides a set of ethical principles directed to the medical community for human experimentation."
+  },
+  {
+    "id": 13,
+    "question": "Chronic liver disease is classified using the Child-Pugh score as follows: Class A: 5-6 , Class B: 7-9, Class C: 10-15. What type of data is this scoring system?",
+    "options": [
+      "Nominal",
+      "Ordinal",
+      "Qualitative",
+      "Metric"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The Child-Pugh score utilizes ranked categories representing disease severity and prognosis (Class A having better survival than Classes B and C).\n• It represents ordinal scale data because there is a clear rank order, but without regular mathematical intervals between the classes."
+  },
+  {
+    "id": 14,
+    "question": "An 18 month old child is brought with no history of vaccination. From the following, which vaccines would be appropriate to give this child according to the National Immunization Schedule (NIS), India?",
+    "options": [
+      "DPT -1, OPV-1 only",
+      "BCG, DPT-1, OPV-1",
+      "BCG, DPT-1, OPV-1, Measles - 1, Vit. A - 1",
+      "DPT-1, OPV-1, Measles - 1, Vit. A - 1"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• An unimmunized 18-month-old child should receive initial catch-up doses for DPT-1, OPV-1, Measles-1, and Vitamin A-1 according to the National Immunization Schedule in India.\n• BCG can only be administered up to one year of age and is therefore omitted."
+  },
+  {
+    "id": 15,
+    "question": "P-value is the probability of which of the following?",
+    "options": [
+      "Not rejecting a null hypothesis when it is true",
+      "Rejecting a null hypothesis when it is true",
+      "Not rejecting a null hypothesis when it is false",
+      "Rejecting a null hypothesis when it is false"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The p-value indicates the probability of rejecting a null hypothesis given that it is actually true.\n• This represents a Type I error or false positive error in statistical testing."
+  },
+  {
+    "id": 16,
+    "question": "While testing the deleterious health hazards on a group of people after giving a new drug and a placebo, the following results were obtained as tabulated. Based on these results, which of the following is true?",
+    "options": [
+      "Absolute risk reduction (ARR) is 1% and relative risk reduction (RRR) is 0.1",
+      "Absolute risk reduction (ARR) is 10% and relative risk reduction (RRR) is 0.9",
+      "Absolute risk reduction (ARR) is 1% and relative risk reduction (RRR) is 10",
+      "Absolute risk reduction (ARR) is 10% and relative risk reduction (RRR) is 9"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Absolute Risk (AR) for the new drug group = 1603 / 15225 = 10.5% (~11%).\n• Absolute Risk (AR) for the placebo group = 1804 / 15225 = 11.8% (~12%).\n• Absolute Risk Reduction (ARR) = Placebo risk - Drug risk = 12% - 11% = 1%.\n• Relative Risk (RR) = 0.90, therefore Relative Risk Reduction (RRR) = 1 - 0.90 = 0.1 (or 10%)."
+  },
+  {
+    "id": 17,
+    "question": "A new drug combination of chemotherapy and immunotherapy for metastatic melanoma was prescribed by a radiotherapist. It prolongs the survival. Which of the following is true in this situation?",
+    "options": [
+      "Incidence increases and prevalence reduces",
+      "Incidence reduces and prevalence remains the same",
+      "Incidence remains the same and prevalence increases",
+      "Incidence reduces and prevalence increases"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Incidence represents the number of new cases, which remains unaffected because the treatment only prolongs survival rather than preventing new disease onset.\n• Prevalence represents existing and new cases; since patients live longer with the disease, overall prevalence increases."
+  },
+  {
+    "id": 18,
+    "question": "Observe the following curves, which of the following is a true statement about sensitivity and specificity when the curve changes from green to pink?",
+    "options": [
+      "Both sensitivity and specificity increase",
+      "Both sensitivity and specificity decrease",
+      "Sensitivity increases while specificity decreases",
+      "Sensitivity decreases while specificity increases"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Test B (pink) shows an increased number of true positives and true negatives, along with a decreased number of false positives and false negatives compared to Test A (green).\n• This results in an increase in both sensitivity and specificity for the test represented by the pink curve.",
+    "image": "/images/pyqs/ch91_fig4.png"
+  },
+  {
+    "id": 19,
+    "question": "A study was conducted to compare the incidence of postpartum depression in mothers, categorized by whether they had a male or female baby, using the Edinburgh Depression Scaled Score (EDSS). Which of the following statistical tests will be used to determine the association?",
+    "options": [
+      "Students t test",
+      "Paired t test",
+      "ANOVA",
+      "Chi square test"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The Chi-square test is used to compare qualitative data across independent groups, such as the presence or absence of postpartum depression between two independent groups of mothers.\n• Student's t-test and ANOVA are used for quantitative data, while paired t-test is used for paired or pre-post data from the same group."
+  },
+  {
+    "id": 20,
+    "question": "A one-and-half-year-old child was brought to the hospital with a history of breathlessness, fever, cough, and cold. On examination, respiratory rate was 46/min, and there were no chest retractions. Which is the most appropriate management?",
+    "options": [
+      "Give IV antibiotics and observe",
+      "Give IV antibiotics and refer to higher centre",
+      "Oral antibiotics, warn of danger signs, and send home",
+      "No need of treatment only home remedies"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The child's clinical presentation and respiratory rate of 46/min indicate pneumonia without severe signs (no chest retractions).\n• According to IMNCI guidelines, children aged 2 months to 5 years with pneumonia without chest indrawing should be managed at home with oral antibiotics (such as amoxicillin) along with home care advice and danger sign education."
+  },
+  {
+    "id": 21,
+    "question": "The following are the disease frequencies in a population. Based on the number of cases which of the following is the correct match?",
+    "options": [
+      "Pandemic, endemic, sporadic",
+      "Sporadic, endemic, epidemic",
+      "Endemic, epidemic, sporadic",
+      "Endemic, sporadic, epidemic"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Disease 1 with a nearly constant number of cases represents an endemic disease.\n• Disease 2 showing an alarming increase in cases indicates an epidemic.\n• Disease 3 showing a decreasing number of cases without external explanation represents sporadic occurrences."
+  },
+  {
+    "id": 22,
+    "question": "Below is a diagram depicting the natural history of the disease. Which point marks the onset of symptoms?",
+    "options": [
+      "Point A",
+      "Point B",
+      "Point C",
+      "Point D"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Point A marks the entry of the infectious agent into the host.\n• Point B represents the subclinical phase with early pathological changes.\n• Point C marks the onset of clinical signs and symptoms.\n• Point D marks the usual time of clinical diagnosis.",
+    "image": "/images/pyqs/ch91_fig5.png"
+  },
+  {
+    "id": 23,
+    "question": "A researcher finds out a sensitive test to be positive for a person. For diagnosis, which of the following will hold true?",
+    "options": [
+      "It confirms that the person does not have the disease",
+      "It suggests that if the disease is rare, the person surely has the disease",
+      "It confirms that the person has the disease if the disease is common",
+      "It is an expected finding in case the disease is prevalent"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A highly sensitive test has few false negatives, meaning a negative result effectively rules out the disease (SnNout).\n• Conversely, a positive result from a sensitive test is particularly useful for confirming the diagnosis when the disease has a high pre-test probability or is common in the population."
+  }
+]

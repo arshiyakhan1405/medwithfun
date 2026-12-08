@@ -1,0 +1,111 @@
+[
+  {
+    "id": 1,
+    "question": "A post-COVID patient, who is a known diabetic, develops unilateral facial pain and loosening of teeth. Which investigation would you do to confirm the diagnosis on this patient?",
+    "options": [
+      "MRI",
+      "Biopsy with histopathologic examination",
+      "Serum ferritin",
+      "HbA1c"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The patient's presentation suggests rhino-orbital-cerebral mucormycosis, common in diabetics.\n• Definitive diagnosis is established via biopsy and histopathologic examination showing aseptate fungi with thick-walled, ribbon-like hyphae branching at right angles.\n• Contrast-enhanced MRI is the imaging of choice, while biopsy remains the gold standard for definitive confirmation."
+  },
+  {
+    "id": 2,
+    "question": "A patient presents with the complaint of inability to close the eye, drooling of saliva, and deviation of the angle of the mouth. Which of the following nerves is most likely to be affected?",
+    "options": [
+      "Facial nerve",
+      "Trigeminal nerve",
+      "Occulomotor nerve",
+      "Glossopharyngeal nerve"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical features of inability to close the eye, drooling of saliva, and facial asymmetry indicate facial nerve paralysis (such as Bell's palsy).\n• Facial nerve lesion involves both the upper and lower halves of the face ipsilaterally.\n• Other nerves listed correspond to different specific neurological deficits (e.g., trigeminal for sensory loss, oculomotor for ptosis and outward gaze)."
+  },
+  {
+    "id": 3,
+    "question": "An adult man in a restaurant suddenly begins choking on his food. He is conscious. The following procedure was performed. Identify the procedure.",
+    "options": [
+      "Heimlich's maneuver",
+      "Back slap",
+      "Chest thrust",
+      "Blind insertion of finger"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The procedure demonstrated for a conscious choking adult involving abdominal thrusts is Heimlich's maneuver (subdiaphragmatic abdominal thrusts).\n• It is used to relieve foreign body airway obstruction in conscious adults and children.\n• Back slaps and chest thrusts are alternative or infant-specific measures.",
+    "image": "/images/pyqs/ch146_fig1.png"
+  },
+  {
+    "id": 4,
+    "question": "A patient presents with a firm, tender, slow-growing mass below the ear as shown in the image below. What could be the diagnosis?",
+    "options": [
+      "Bezold abscess",
+      "Parotid abscess",
+      "Upper cervical lymphadenopathy",
+      "Osteoma of the mandible"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A firm, tender, and slow-growing mass below the ear with local inflammation and risk factors like salivary stasis suggests a parotid abscess.\n• It is most commonly caused by Staphylococcus aureus.\n• Diagnosis is confirmed via ultrasonography or CT, and treatment involves IV antibiotics and surgical drainage."
+  },
+  {
+    "id": 5,
+    "question": "A 5-year-old child presents with reduced hearing for the past 2-3 months. The otoscopy finding is given below. What is the most likely diagnosis?",
+    "options": [
+      "Myringitis bullosa",
+      "Serous otitis media",
+      "Acute otitis media",
+      "Pneumotympanum"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Long-standing conductive hearing loss in a child with a dull and opaque tympanic membrane typically indicates serous otitis media (glue ear).\n• It is characterized by nonpurulent effusion in the middle ear cleft.\n• Otoscopy commonly reveals fluid levels, air bubbles, or an amber-colored tympanic membrane with reduced mobility."
+  },
+  {
+    "id": 6,
+    "question": "A patient comes with a history of asthma and sinusitis. On looking into his medical records, you notice this has been attributed to Samter's triad. Which drug should be avoided in this patient?",
+    "options": [
+      "Cotrimoxazole",
+      "Co-amoxiclav",
+      "Aspirin",
+      "Chloramphenicol"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Samter's triad consists of bronchial asthma, nasal polyposis, and aspirin intolerance.\n• Patients with this condition experience severe hypersensitivity reactions (bronchospasm, rhinorrhea, flushing) upon exposure to aspirin and COX-1 inhibiting NSAIDs.\n• Therefore, aspirin must be strictly avoided in these patients."
+  },
+  {
+    "id": 7,
+    "question": "A 70-year-old male patient presents with decreased hearing in higher frequencies. It was noted that the basilar membrane was affected. Which of the following structures lie near the affected structure?",
+    "options": [
+      "Modiolus",
+      "Stria vascularis",
+      "Oval window",
+      "Helicotrema"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• High-frequency hearing loss affects the basal turn of the cochlea.\n• The footplate of the stapes and the oval window lie near the basal turn of the cochlea.\n• According to the traveling wave theory, high frequencies are represented at the base, which is adjacent to the oval window."
+  },
+  {
+    "id": 8,
+    "question": "Identify the structure given in the image.",
+    "options": [
+      "Malleus",
+      "Incus",
+      "Stapes",
+      "Vomer"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The middle ear ossicle depicted with an anvil-like shape, body, and long and short processes is the incus.\n• It articulates anteriorly with the malleus and via its lenticular process with the stapes.\n• The incus has limited vascularity, rendering it susceptible to aseptic necrosis following infections."
+  },
+  {
+    "id": 9,
+    "question": "A 20-year-old male patient presents with unilateral nasal obstruction and recurrent bleeding for the past 1 year. Transnasal endoscopic results are shown below. A contrast-enhanced CT revealed a mass extending from the posterior choana to the nasopharynx. What is the most likely diagnosis?",
+    "options": [
+      "Nasopharyngeal angiofibroma",
+      "Antrochoanal polyp",
+      "Rhinoscleroma",
+      "Concha bullosa"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Recurrent epistaxis and unilateral nasal obstruction in an adolescent male combined with a nasopharyngeal mass is characteristic of a nasopharyngeal angiofibroma (juvenile angiofibroma).\n• Contrast-enhanced CT typically reveals the pathognomonic Antral sign or Holman-Miller sign (anterior bowing of the posterior maxillary wall).\n• Biopsy is strictly avoided due to severe hemorrhage risks."
+  }
+]

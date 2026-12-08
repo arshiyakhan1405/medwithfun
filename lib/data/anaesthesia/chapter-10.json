@@ -1,0 +1,312 @@
+[
+  {
+    "id": 1,
+    "question": "A 45-year-old woman presented to the ER with dizziness. Her blood pressure is 80/60 mmHg, pulse rate is 45/minute. Her ECG is shown below. What is the next best step of management?",
+    "options": [
+      "IV Epinephrine",
+      "IV Atropine",
+      "IV Amiodarone",
+      "IV Adenosine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The ECG shows second-degree atrioventricular block type 1 (Wenckebach phenomenon).\n• Symptomatic bradycardia treatment is indicated if accompanied by hypotension, altered mental status, signs of shock, ischemic chest discomfort, or acute heart failure.\n• Initial treatment is 1 mg IV atropine, repeatable every 3-5 minutes up to a maximum dose of 3 mg, along with transcutaneous pacing.",
+    "image": "/images/anaesthesia/ch10_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "A middle-aged woman with an acute altered mental state was brought to the ER. She had a history of hypothyroidism but was not on regular medication. On examination, her pulse rate was 40 beats per minute, BP was 80/60 mmHg. Which of the following cannot be used in the treatment of this patient?",
+    "options": [
+      "Atropine",
+      "Dopamine",
+      "Transcutaneous pacing",
+      "Adenosine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Adenosine is used for supraventricular tachyarrhythmias, not bradyarrhythmias, and cannot be used here.\n• The patient presents with symptomatic bradycardia (hypotension, altered mental status).\n• Treatment involves 1 mg IV atropine (up to 3 mg) and transcutaneous pacing.\n• Refractory cases may require dopamine or epinephrine infusions."
+  },
+  {
+    "id": 3,
+    "question": "What is the maximum dose of IV atropine that can be given to treat a patient with symptomatic bradycardia?",
+    "options": [
+      "0.5 mg",
+      "0.6 mg",
+      "3 mg",
+      "6 mg"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The recommended initial dose of IV atropine for symptomatic bradyarrhythmias is 1 mg.\n• This may be repeated every 3-5 minutes up to a maximum cumulative dose of 3 mg."
+  },
+  {
+    "id": 4,
+    "question": "A 22-year-old man was brought to the casualty with palpitations and dizziness. His heart rate was 160/min and blood pressure was 110/80 mm Hg. His ECG is given below. What is the first line of management?",
+    "options": [
+      "Adenosine 6 mg",
+      "Adenosine 12 mg",
+      "Vagal manoeuvre",
+      "Amiodarone 300 mg"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The patient has paroxysmal supraventricular tachycardia (SVT) with normal blood pressure.\n• Initial treatment in awake, hemodynamically stable patients consists of vagal maneuvers (e.g., Valsalva maneuver), which can terminate approximately 20% to 25% of SVTs.\n• If unsuccessful, IV adenosine 6 mg is given.",
+    "image": "/images/anaesthesia/ch10_fig2.png"
+  },
+  {
+    "id": 5,
+    "question": "A 22-year-old man was brought to the casualty with palpitations and dizziness. His heart rate was 160/min and blood pressure was 110/80 mm Hg. His ECG is given below. Vagal maneuver was found to be ineffective. What would your next line of management be?",
+    "options": [
+      "Adenosine 0.6 mg",
+      "Adenosine 1.2 mg",
+      "Adenosine 6 mg",
+      "Adenosine 12 mg"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• With SVT and an ineffective vagal maneuver, the next step is IV adenosine 6 mg.\n• If unsuccessful, a subsequent dose of 12 mg may be administered after 1-2 minutes.",
+    "image": "/images/anaesthesia/ch10_fig3.png"
+  },
+  {
+    "id": 6,
+    "question": "A 22-year-old male was brought to the casualty with palpitations and dizziness. His heart rate is 170/min and his blood pressure is 70/40 mm Hg. His ECG is given below. What is the first line of management?",
+    "options": [
+      "Vagal manoeuvre",
+      "Adenosine 6 mg IV",
+      "Adenosine 12 mg IV",
+      "Cardioversion"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The patient presents with SVT accompanied by hemodynamic instability (hypotension, BP 70/40 mmHg).\n• Immediate treatment for unstable SVT is synchronized cardioversion (50-100J).",
+    "image": "/images/anaesthesia/ch10_fig4.png"
+  },
+  {
+    "id": 7,
+    "question": "A 50-year-old patient with a history of hypertension and diabetes mellitus developed the following rhythm. His blood pressure was 90/40 mm Hg and he had a feeble pulse. What is the next step of management?",
+    "options": [
+      "IV adenosine",
+      "IV diltiazem",
+      "DC cardioversion",
+      "Ibutilide"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical scenario indicates unstable tachyarrhythmia with hemodynamic instability.\n• The next step of management is synchronized DC cardioversion (50-100J).",
+    "image": "/images/anaesthesia/ch10_fig5.png"
+  },
+  {
+    "id": 8,
+    "question": "A 58-year-old man presented to the casualty with complaints of increasing shortness of breath, lightheadedness, and palpitations. He had an irregularly irregular pulse and blood pressure was 120/70mm Hg. His ECG is given below. What is the treatment of choice?",
+    "options": [
+      "Immediate defibrillation",
+      "Synchronized cardioversion",
+      "IV adenosine",
+      "IV ibutilide"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The patient is in atrial fibrillation with a normal hemodynamic status; hence, the treatment of choice is IV ibutilide.\n• Ibutilide is a class III antiarrhythmic with rapid onset that restores sinus rhythm by prolonging action potential duration and effective refractory period.\n• Administered as 1 mg over 10 minutes, repeatable once if necessary.",
+    "image": "/images/anaesthesia/ch10_fig6.png"
+  },
+  {
+    "id": 9,
+    "question": "A young man was brought to the casualty with complaints of palpitations and dizziness. His pulse rate was 150/min and blood pressure 120/70 mm Hg. His ECG is given below. What is the line of management?",
+    "options": [
+      "IV procainamide",
+      "IV adenosine",
+      "IV lidocaine",
+      "Defibrillation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The patient is in stable ventricular tachycardia (VT).\n• Antiarrhythmic therapy for stable wide QRS tachycardia includes procainamide, amiodarone, or sotalol.",
+    "image": "/images/anaesthesia/ch10_fig7.png"
+  },
+  {
+    "id": 10,
+    "question": "A 70-year-old woman with chronic kidney disease on chronic therapy with a loop diuretic was brought to the ER. Her daughter says that she complained of palpitation, dizziness, and then suddenly collapsed. Her ECG is given below. Which electrolyte abnormality has to be considered in this patient?",
+    "options": [
+      "Hypermagnesemia",
+      "Hypomagnesemia",
+      "Hypernatremia",
+      "Hyponatremia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Chronic loop diuretic use (like furosemide) predisposes to hypomagnesemia and hypokalemia.\n• The ECG shows polymorphic ventricular tachycardia, specifically Torsades de pointes, which is classically seen in association with hypomagnesemia, hypokalemia, and prolonged QT interval.",
+    "image": "/images/anaesthesia/ch10_fig8.png"
+  },
+  {
+    "id": 11,
+    "question": "Which among the following is the most common cause of pulseless electrical activity?",
+    "options": [
+      "Cardiac tamponade",
+      "Pulmonary embolism",
+      "Tension pneumothorax",
+      "Hypovolemia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Hypovolemia and hypoxia are the two most common causes of pulseless electrical activity (PEA)."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following is an incorrect statement concerning pulseless electrical activity (PEA)?",
+    "options": [
+      "A pulselessness in the presence of organized electrical activity",
+      "Cardiac tamponade can lead to PEA",
+      "Immediate defibrillation is required",
+      "1mg of epinephrine is given immediately"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Pulseless electrical activity (PEA) is a non-shockable rhythm, meaning defibrillation is of no benefit.\n• PEA involves an organized group of cardiac rhythms without a pulse.\n• Initial management includes chest compressions and immediate administration of 1 mg epinephrine."
+  },
+  {
+    "id": 13,
+    "question": "Which is the most common cardiac rhythm seen in adults experiencing sudden cardiac arrest?",
+    "options": [
+      "Ventricular fibrillation",
+      "Asystole",
+      "Atrial fibrillation",
+      "Paroxysmal supraventricular tachycardia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Asystole is the most common cardiac rhythm seen in adults experiencing sudden cardiac arrest at initial contact (45-50% of cases).\n• Ventricular fibrillation (VF) incidence has been progressively decreasing."
+  },
+  {
+    "id": 14,
+    "question": "What is the most common cause of cardiac arrest in children?",
+    "options": [
+      "Ventricular fibrillation",
+      "Myocardial infarction",
+      "Asphyxia",
+      "Congenital heart disease"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• In children, asphyxia is a more common cause of cardiac arrest than primary ventricular arrhythmias."
+  },
+  {
+    "id": 15,
+    "question": "A 30-year-old man was brought to the ER in an unconscious state after having collapsed in a railway station. As there was no pulse, cardiopulmonary resuscitation was started, and the monitor showed asystole. What is the next step in the management?",
+    "options": [
+      "Defibrillation",
+      "Synchronized cardioversion",
+      "0.5 mg atropine IV",
+      "1 mg epinephrine IV"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Asystole is a non-shockable rhythm.\n• Management involves immediate CPR and administration of 1 mg epinephrine IV."
+  },
+  {
+    "id": 16,
+    "question": "A 47-year-old woman was brought to the casualty in an unconscious state after having suddenly collapsed. As there was no pulse, cardiopulmonary resuscitation was started and the monitor showed the following rhythm. What is the next step?",
+    "options": [
+      "Defibrillation",
+      "Synchronized cardioversion",
+      "1 mg epinephrine IV",
+      "0.5 mg atropine IV"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The monitor shows pulseless electrical activity (PEA), which is a non-shockable rhythm.\n• Management includes continuous CPR and administration of 1 mg epinephrine IV.",
+    "image": "/images/anaesthesia/ch10_fig9.png"
+  },
+  {
+    "id": 17,
+    "question": "You are performing cardiopulmonary resuscitation on a patient who had gone into cardiac arrest, and the monitor shows the following rhythm. What is the next step in management?",
+    "options": [
+      "Defibrillation",
+      "Synchronized cardioversion",
+      "0.5 mg atropine IV",
+      "1 mg epinephrine IV"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The rhythm shown is ventricular fibrillation, which is a shockable rhythm treated by immediate defibrillation.\n• Monophasic defibrillator is set at 360 J and biphasic at 120-200 J.",
+    "image": "/images/anaesthesia/ch10_fig10.png"
+  },
+  {
+    "id": 18,
+    "question": "You have just performed defibrillation in a patient with ventricular fibrillation. According to the ACLS guidelines, what should be your next step?",
+    "options": [
+      "Check for a pulse",
+      "Resume chest compression",
+      "Epinephrine 1 mg IV",
+      "Amiodarone 300 mg IV bolus"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Chest compressions should be resumed immediately following shock delivery.\n• A pulse check and rhythm reanalysis are performed only after 2 minutes of CPR."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following drugs are not approved for resuscitation in a cardiac arrest victim?",
+    "options": [
+      "Vasopressin",
+      "Epinephrine",
+      "Amiodarone",
+      "B and C"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Vasopressin was removed from the 2015 AHA guidelines and is no longer part of the cardiac arrest resuscitation algorithm.\n• Vasopressin causes intense peripheral vasoconstriction via V1 receptor stimulation but lacks significant survival benefit.\n• Epinephrine and amiodarone remain the two main approved drugs for cardiac arrest resuscitation."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following is true about adrenaline in CPR?",
+    "options": [
+      "Can be given intratracheally",
+      "Intracardiac route is better than IV",
+      "Converts coarse fibrillation into fine ones",
+      "The dose used is 2 ml containing 1 in 1000 concentration"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Intravenous adrenaline is the drug of choice for CPR, but it can also be administered intratracheally when necessary.\n• Intracardiac injection is not recommended due to the risk of myocardial damage.\n• Adrenaline converts fine ventricular fibrillation into coarse fibrillation which responds better to defibrillation.\n• The standard IV dose is 1 mg (10 ml of 1:10,000 solution) or 2-2.5 times the dose via the endotracheal route."
+  },
+  {
+    "id": 21,
+    "question": "In cardiac arrest patients, what is the dose of epinephrine you would prefer to use?",
+    "options": [
+      "10 mL of 1:1000",
+      "10 mL of 1:10,000",
+      "10 mL of 1:1,00,000",
+      "1 mL of 1:1,00,000"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The preferred dose of epinephrine in cardiac arrest is 1 mg, which is administered as 10 mL of a 1:10,000 solution intravenously.\n• Epinephrine acts as an adrenergic agonist increasing myocardial blood flow (alpha) and contractility (beta).\n• It is indicated in VF, pulseless ventricular tachycardia, PEA, and asystole.\n• Repeat doses are given every 3 to 5 minutes as necessary."
+  },
+  {
+    "id": 22,
+    "question": "Which of the following drugs cannot be administered via the endotracheal route?",
+    "options": [
+      "Adrenaline",
+      "Vasopressin",
+      "Lignocaine",
+      "Sodium bicarbonate"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Sodium bicarbonate cannot be administered via the endotracheal route because it can cause local mucosal injury.\n• The intratracheal dose of eligible drugs should be 2 to 2.5 times higher than the IV dose and diluted in 10 ml of normal saline for adults.\n• The intraosseous route is preferred over the endotracheal route when IV access is unavailable.\n• Chest compressions should be momentarily paused during endotracheal drug administration to prevent regurgitation."
+  },
+  {
+    "id": 23,
+    "question": "What alternative drug would you use for cardiac arrest if epinephrine is not effective?",
+    "options": [
+      "Vasopressin",
+      "Atropine",
+      "Amiodarone",
+      "Adenosine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Epinephrine and amiodarone are the primary drugs approved by the AHA for cardiac arrest.\n• The first dose of 1 mg IV epinephrine is administered after the second defibrillator shock and continued every 3-5 minutes.\n• If this is refractory or ineffective in shockable rhythms (VF/pVT), a 300 mg IV bolus of amiodarone can be given, followed by a second dose of 150 mg if necessary."
+  },
+  {
+    "id": 24,
+    "question": "A comatose patient is being shifted to the cardiac ICU after achieving return of spontaneous circulation (ROSC). What is the body temperature to be maintained in this patient?",
+    "options": [
+      "12-16°",
+      "20-24 °C",
+      "32-36°C",
+      "42- 45° C"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• According to post-cardiac arrest care guidelines, targeted temperature management (TTM) requires maintaining a constant target temperature between 32-36°C for at least 24 hours.\n• This intervention is specifically recommended for comatose patients who achieve return of spontaneous circulation (ROSC) after cardiac arrest.\n• Active cooling can be achieved using fluid-filled cooling blankets, ice packs, forced air blankets, or cold IV fluids.\n• TTM is the only proven intervention to improve neurological recovery after cardiac arrest, particularly in VF and pulseless VT."
+  },
+  {
+    "id": 25,
+    "question": "You are performing CPR on a woman who is 38-weeks pregnant. She was admitted to the ER after a massive pulmonary embolism had lead to cardio-pulmonary arrest. Despite adequate resuscitative measures, there is no improvement. What is the cut-off time for perimortem cesarean delivery in this scenario?",
+    "options": [
+      "1 minute",
+      "2 minutes",
+      "5 minutes",
+      "3 minutes"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Perimortem cesarean delivery should be considered if there is no return of spontaneous circulation (ROSC) within 5 minutes, according to the AHA 2020 Guidelines.\n• Cardiac arrest in a pregnant woman mandates high-quality CPR, defibrillation if indicated, and epinephrine administration alongside maternal interventions.\n• Maternal interventions include airway management, 100% oxygen administration, placing IV lines above the diaphragm, and stopping/reversing magnesium if applicable.\n• Obstetric interventions involve continuous lateral uterine displacement to relieve aortocaval compression."
+  }
+]

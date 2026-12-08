@@ -1,0 +1,374 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is not included in the format of the death certificate recommended by the WHO?",
+    "options": [
+      "Condition directly leading to death",
+      "Antecedent causes",
+      "Other significant conditions contributing to death",
+      "Age of person at the time of death"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The WHO-recommended format for the standard medical certificate of cause of death includes the immediate cause, antecedent causes, and other significant conditions contributing to death.\n• Age at the time of death is not part of this specific cause-of-death reporting format."
+  },
+  {
+    "id": 2,
+    "question": "You are filling the death certificate of a patient who died from rupture of the myocardium following an acute myocardial infarction. This was because of thrombosis in the coronary artery due to longstanding atherosclerosis. What will you record in line I (c) of the death certificate?",
+    "options": [
+      "Rupture of myocardium",
+      "Atherosclerosis",
+      "Coronary artery thrombosis",
+      "Myocardial infarction"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The sequence of events flows from the underlying cause to the immediate cause.\n• Line I(a) contains the immediate cause (rupture of myocardium), followed by intermediate causes in subsequent lines, and the underlying/antecedent cause placed at the lowest used line.\n• Coronary artery thrombosis serves as an antecedent cause placed appropriately in the sequence, specifically line I(c) given the chain of events."
+  },
+  {
+    "id": 3,
+    "question": "An HIV positive patient was suffering from multi-drug resistant tuberculosis. He died of respiratory failure due to lobar pneumonia. Which of the following options is the most appropriate for the line I (a) of the death certificate?",
+    "options": [
+      "Respiratory failure",
+      "Lobar pneumonia",
+      "HIV",
+      "Multi drug resistant tuberculosis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Line I(a) must contain the disease or condition directly leading to death.\n• Lobar pneumonia is the direct disease causing death, whereas respiratory failure is merely a mode of dying/terminal event and should not be listed as the primary cause.\n• HIV and multi-drug resistant tuberculosis act as underlying or contributory conditions."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following is not a morbidity indicator?",
+    "options": [
+      "Notification rates",
+      "Years of potential life lost",
+      "Spells of sickness",
+      "Incidence"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Years of potential life lost (YPLL) is a mortality indicator reflecting premature death.\n• Notification rates, spells of sickness, and incidence are standard indicators used to measure morbidity."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following statements about rate is false?",
+    "options": [
+      "It measures the occurrence of an event in a population.",
+      "It has no specification of time.",
+      "It has a multiplier.",
+      "It's numerator is mostly part of the denominator."
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Rates always incorporate a specification of time over which events are measured.\n• Rates measure the occurrence of an event in a population, include a multiplier (like 1,000), and typically have the numerator included in the denominator."
+  },
+  {
+    "id": 6,
+    "question": "To calculate the crude death rate of a country, at what time of the year is the population assessed?",
+    "options": [
+      "1st July",
+      "31st March",
+      "31st December",
+      "1st May"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Crude death rate uses the estimated mid-year population as its denominator.\n• The mid-year population is conventionally assessed on 1st July of the given year."
+  },
+  {
+    "id": 7,
+    "question": "For which of the following purposes is age-specific death rates not used?",
+    "options": [
+      "Identifying specific age groups at risk",
+      "Comparison for different causes within the same population",
+      "Comparison between different sexes in relation to accidents",
+      "Comparison between different age groups in relation to accidents"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Age-specific death rates are useful for identifying risk across age groups and comparing causes within a population or age groups regarding specific events.\n• Comparisons between different sexes are evaluated using sex-specific death rates, not age-specific rates."
+  },
+  {
+    "id": 8,
+    "question": "An epidemiologist is assessing an outbreak of acute diarrhoeal disease in a region. He wants to predict the virulence of the causative agent. Which of the following parameters will he use for this purpose?",
+    "options": [
+      "Secondary attack rate",
+      "Case fatality rate",
+      "Survival rate",
+      "Incidence rate"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Case fatality rate represents the killing power of a disease and is the standard parameter used to estimate the virulence of a causative agent during outbreaks."
+  },
+  {
+    "id": 9,
+    "question": "Case fatality rate is _____.",
+    "options": [
+      "Spreading power of a disease",
+      "Killing power of a disease in time",
+      "Resistance of a disease",
+      "Killing power of a disease with no time interval"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Case fatality rate measures the proportion of diagnosed cases of a specific disease that prove fatal within a given time, representing its killing power without a standard time interval in its strict calculation formula."
+  },
+  {
+    "id": 10,
+    "question": "A village has a population of 30,000 people. 500 of them contracted a disease X, out of which 75 died. What is the case fatality rate?",
+    "options": [
+      "15%",
+      "6%",
+      "13%",
+      "8%"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Case fatality rate is calculated as (Total deaths from disease / Total cases of disease) * 100.\n• (75 / 500) * 100 = 15%."
+  },
+  {
+    "id": 11,
+    "question": "In a village of 5000 people, an outbreak of cholera led to 200 cases with 50 deaths. What is the case fatality rate?",
+    "options": [
+      "1%",
+      "2.5%",
+      "10%",
+      "25%"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Case fatality rate = (Deaths / Cases) * 100.\n• (50 / 200) * 100 = 25%."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following is the simplest measure of the burden of a disease in a community?",
+    "options": [
+      "Case fatality rate",
+      "Survival rate",
+      "Proportional mortality rate",
+      "Crude death rate"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Proportional mortality rate is the simplest measure to estimate disease burden when population data are unavailable, particularly useful for broad disease groups."
+  },
+  {
+    "id": 13,
+    "question": "Among the following, which measurement can be used as a yardstick for the assessment of standards of therapy?",
+    "options": [
+      "Prevalence",
+      "Case fatality rate",
+      "Standardized mortality rate",
+      "Survival rate"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Survival rate serves as a method of describing prognosis and acts as a standard yardstick for evaluating therapeutic efficacy, especially in cancer studies."
+  },
+  {
+    "id": 14,
+    "question": "Standardisation was done before comparing the mortality rates of two countries. What is the rationale behind this?",
+    "options": [
+      "Due to difference in number of deaths.",
+      "Due to difference in age distribution.",
+      "Due to difference in the population density.",
+      "Due to difference in cause of death."
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Standardization of mortality rates is performed to eliminate confounding effects caused by differences in age and sex distribution between populations being compared."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following statements is false about the standardized mortality ratio?",
+    "options": [
+      "It is a form of direct standardization.",
+      "Observed deaths and expected deaths are part of its formula.",
+      "It permits adjustments for age.",
+      "It can be used if the event of interest is occurrence of disease."
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Standardized Mortality Ratio (SMR) is a form of indirect standardization, not direct standardization.\n• It compares observed to expected deaths and allows age adjustments."
+  },
+  {
+    "id": 16,
+    "question": "A party was attended by 110 people out of which, 40 did not eat fruit salad. Among the rest of those who ate fruit salad, 55 developed food poisoning. What is the attack rate?",
+    "options": [
+      "46",
+      "56",
+      "78",
+      "50"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Attack rate = (Number of new cases / Total population at risk) * 100.\n• Population at risk = 110 - 40 = 70.\n• Attack rate = (55 / 70) * 100 = 78.6% (approx 78)."
+  },
+  {
+    "id": 17,
+    "question": "Out of a family of 4 members, one of them developed COVID-19 infection. Four days later, 2 other members developed the same. What is the secondary attack rate?",
+    "options": [
+      "50%",
+      "33%",
+      "66%",
+      "75%"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Secondary attack rate = (Number of exposed contacts developing disease / Total susceptible contacts) * 100.\n• Primary case is excluded from denominator, leaving 3 contacts, and 2 developed infection: (2 / 3) * 100 = 66%."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following study designs would you prefer for calculating the incidence of a disease?",
+    "options": [
+      "Case control study",
+      "Randomized control study",
+      "Cohort studies",
+      "Field trials"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Cohort studies and longitudinal studies are the primary observational study designs used to directly calculate and compare the incidence of a disease."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following statements about incidence are true?",
+    "options": [
+      "3.5",
+      "1,3,4",
+      "2,4",
+      "1,2,5"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Incidence is not affected by the duration of the disease.\n• Analysis of incidence rates helps evaluate the effectiveness of health services.\n• Incidence is the number of new cases in a defined population over a period of time.\n• Prevalence is the product of incidence and duration.\n• Incidence is expressed as a rate, not a proportion."
+  },
+  {
+    "id": 20,
+    "question": "A medical officer noticed that there were 300 new cases of cholera in an area in a year. The total population in that area is 30,000. What is the incidence of cholera?",
+    "options": [
+      "0.1 per 1000",
+      "10 per 1000",
+      "100 per 1000",
+      "1 per 1000"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Incidence rate is calculated as (Number of new cases / Total population) x multiplier.\n• New cases = 300, Population = 30,000.\n• Incidence = (300 / 30,000) x 1000 = 10 per 1000 per year."
+  },
+  {
+    "id": 21,
+    "question": "Which of the following is a good indicator of efficacy of health programs?",
+    "options": [
+      "Case fatality rate",
+      "Prevalence",
+      "Secondary attack rate",
+      "Incidence"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Incidence is a sensitive measure of the effectiveness of health services and disease prevention programs."
+  },
+  {
+    "id": 22,
+    "question": "Which of the following is false with regard to prevalence?",
+    "options": [
+      "It is a product of incidence and duration.",
+      "It can be determined by a cross-sectional study.",
+      "It is an example of rate.",
+      "It is point prevalence unless specified."
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Prevalence is a proportion, not a rate.\n• It represents all cases (old and new) of a disease at a given point in time or over a period in a given population.\n• It is commonly measured using cross-sectional studies."
+  },
+  {
+    "id": 23,
+    "question": "The incidence of a disease is 4 per 1000 of the population with an average duration of 2 years. What is the prevalence?",
+    "options": [
+      "8/100",
+      "2/1000",
+      "4/1000",
+      "8/1000"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Prevalence = Incidence x Mean Duration.\n• Prevalence = (4 / 1000) x 2 = 8 / 1000 population."
+  },
+  {
+    "id": 24,
+    "question": "A village has a total population of 100,000 with an under-16 population at 3%. The prevalence of goitre in the under-16 population is (0.3/100). What is the total number of under-16 population affected by goitre?",
+    "options": [
+      "90",
+      "9",
+      "10",
+      "100"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Total under-16 population = 3% of 100,000 = 3,000.\n• Affected individuals = 3,000 x (0.3 / 100) = 9."
+  },
+  {
+    "id": 25,
+    "question": "In a population of 5000, new cases of TB are 500 and old cases are 50. What is the prevalence of TB in this case?",
+    "options": [
+      "11%",
+      "10%",
+      "13%",
+      "12%"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Total cases = Old cases (50) + New cases (500) = 550.\n• Prevalence = (Total cases / Total population) x 100 = (550 / 5000) x 100 = 11%."
+  },
+  {
+    "id": 26,
+    "question": "In a village having a population of 5000, a diagnostic test for a particular disease showed the following results. What is the prevalence of the disease?",
+    "options": [
+      "20%",
+      "15%",
+      "30%",
+      "10%"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Total number of cases = 1000 + 500 = 1500.\n• Prevalence = (1500 / 5000) x 100 = 30%."
+  },
+  {
+    "id": 27,
+    "question": "A randomized control trial showed an effective treatment against an infectious disease. It was then incorporated by the health system. Which of the following is subsequently expected to happen?",
+    "options": [
+      "Incidence decreases.",
+      "Prevalence increases.",
+      "Prevalence remains same.",
+      "Prevalence decreases."
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A new effective treatment reduces the duration of a disease by curing patients quickly.\n• Since prevalence depends on disease duration, a shorter duration leads to a decrease in prevalence."
+  },
+  {
+    "id": 28,
+    "question": "There was an outbreak of hepatitis A infection in your town. Proper prevention strategies were enforced. What is expected to happen at first to the number of cases of hepatitis A?",
+    "options": [
+      "Decrease in prevalence.",
+      "Decrease in incidence.",
+      "No change in prevalence.",
+      "No change in incidence."
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Prevention strategies for an acute infectious disease like hepatitis A stop new infections from occurring.\n• This primarily and immediately causes a decrease in the incidence."
+  },
+  {
+    "id": 29,
+    "question": "A new drug was approved for the treatment of prostate cancer. It has been shown to prevent early deaths but not cure the cancer. What is expected to happen to the cases of prostate cancer over a period of time?",
+    "options": [
+      "Increase in incidence, no change in prevalence",
+      "Decrease in incidence, increase in prevalence",
+      "Increase in incidence, decrease in prevalence",
+      "Increase in prevalence, no change in incidence"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A drug that prevents death without curing extends the duration of the disease.\n• Longer duration of illness while incidence remains constant leads to a paradoxical increase in prevalence."
+  },
+  {
+    "id": 30,
+    "question": "Cross product ratio can be arrived from:",
+    "options": [
+      "Ecological study",
+      "Cohort study",
+      "Cross sectional study",
+      "Case control study"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The cross product ratio (odds ratio) is a measure of association typically obtained from case-control studies."
+  },
+  {
+    "id": 31,
+    "question": "A person wants to study about the relationship between smoking and lung cancer, so he collects data about people diseased with lung cancer from government hospitals and the number of cigarette packets sold at the same time period. Which type of study is this?",
+    "options": [
+      "Cross sectional",
+      "Ecological",
+      "Experimental",
+      "Quasi-experimental"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• An ecological study uses populations or groups of people as the unit of study rather than individuals.\n• Data such as cigarette packet sales and disease rates across populations are typical features of ecological studies."
+  }
+]

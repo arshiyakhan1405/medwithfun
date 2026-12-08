@@ -1,0 +1,247 @@
+[
+  {
+    "id": 1,
+    "question": "A 30-year-old woman who is taking OCPs presents with weakness and fatigue. Her laboratory investigations and peripheral smear are given below. What is the most likely diagnosis?",
+    "options": [
+      "Megaloblastic anaemia",
+      "Aplastic anemia",
+      "Paroxysmal nocturnal hemoglobinuria",
+      "Iron deficiency anaemia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical scenario and laboratory findings of decreased hemoglobin and increased MCV are suggestive of megaloblastic anaemia.\n• History of OCP use is a known risk factor.\n• Peripheral smear characteristically shows anisopoikilocytosis, macroovalocytes, and hypersegmented neutrophils."
+  },
+  {
+    "id": 2,
+    "question": "A 40-year-old man with a history of bowel resection for Crohn's disease develops megaloblastic anaemia. Which component of the vitamin B12 metabolism is likely to be affected in this patient?",
+    "options": [
+      "Cubilin",
+      "Haptocorrin",
+      "Transcobalamin",
+      "Intrinsic factor"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Ileal resection for Crohn's disease causes megaloblastic anaemia due to the loss or decrease of cubilin receptors on ileal enterocytes.\n• Cubilin serves as the vitamin B12-intrinsic factor complex receptor in the ileum, essential for its absorption."
+  },
+  {
+    "id": 3,
+    "question": "In which of the following patients would you not suspect megaloblastic anaemia caused by vitamin B12 deficiency?",
+    "options": [
+      "A 5-year-old child with fish tapeworm infestation",
+      "A 45-year-old man who underwent gastrectomy",
+      "A 38-year-old man with ileitis",
+      "A 23-year-old woman on phenytoin therapy"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Phenytoin therapy causes folate deficiency (by inhibiting intestinal conjugase which converts polyglutamate to monoglutamate), leading to megaloblastic anaemia, but it does not cause vitamin B12 deficiency.\n• Fish tapeworm infestation, gastrectomy, and ileitis are all well-known causes of vitamin B12 deficiency."
+  },
+  {
+    "id": 4,
+    "question": "A 20-year-old female with easy fatiguability and pallor presented to the OPD. The image of her hand is given below. What is the most likely diagnosis?",
+    "options": [
+      "Aplastic anemia",
+      "Vitamin B12 deficiency",
+      "Iron deficiency anemia",
+      "Hypoalbuminemia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Skin hyperpigmentation, especially on the dorsum of hands involving the knuckles, is seen in cyanocobalamin or vitamin B12 deficiency.\n• Megaloblastic anaemia features include macro-ovalocytes, hypersegmented neutrophils, and impaired DNA synthesis resulting in ineffective hematopoiesis.",
+    "image": "/images/pathology/ch19_fig1.png"
+  },
+  {
+    "id": 5,
+    "question": "What is your diagnosis with respect to the findings shown in the peripheral smear given below?",
+    "options": [
+      "Iron deficiency anemia",
+      "B12 deficiency",
+      "Hereditary spherocytosis",
+      "Acute myeloid leukemia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The peripheral blood smear showing macro-ovalocytes and hypersegmented neutrophils is diagnostic of megaloblastic anaemia (Vitamin B12 or folate deficiency).\n• Megaloblastic changes lead to ineffective erythropoiesis and pancytopenia.",
+    "image": "/images/pathology/ch19_fig2.png"
+  },
+  {
+    "id": 6,
+    "question": "Which of the following findings would you not expect to see in patients with megaloblastic anaemia?",
+    "options": [
+      "Increased reticulocyte count",
+      "Raised bilirubin",
+      "Mild splenomegaly",
+      "Nucleated RBC progenitors"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The reticulocyte count is characteristically decreased in megaloblastic anaemia due to intramedullary hemolysis and impaired erythroid maturation.\n• Indirect bilirubin and LDH are typically raised due to ineffective erythropoiesis and intramedullary destruction of RBC precursors."
+  },
+  {
+    "id": 7,
+    "question": "A patient is suspected to have megaloblastic anaemia. Which of the following will not be helpful in differentiating vitamin B12 deficiency from folate deficiency?",
+    "options": [
+      "Increased serum homocysteine levels",
+      "Increased methylmalonate levels",
+      "Neurological changes",
+      "Increased LDH levels"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Serum homocysteine levels are elevated in both vitamin B12 deficiency and folate deficiency, making it useless for differentiating between the two.\n• Methylmalonate levels and neurological manifestations are elevated/present exclusively in vitamin B12 deficiency."
+  },
+  {
+    "id": 8,
+    "question": "You are examining the peripheral smear of a patient with anaemia and see the following finding. Name the finding and its pathogenesis.",
+    "options": [
+      "Heinz body - oxidative damage",
+      "Basophilic stippling - ribosomal precipitation",
+      "Cabot's rings - ineffective erythropoiesis",
+      "Howell Jolly body - ineffective RBC enucleation"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The peripheral smear finding showing a figure-of-8 appearance represents Cabot rings.\n• Cabot rings are RBC inclusion bodies seen in conditions with ineffective erythropoiesis, representing remnants of microtubules during abnormal cell division.",
+    "image": "/images/pathology/ch19_fig3.png"
+  },
+  {
+    "id": 9,
+    "question": "Schilling's test can be used for all the following except ______",
+    "options": [
+      "To differentiate between vitamin B12 and folate deficiency",
+      "To identify the cause of vitamin B12 deficiency",
+      "To identify the extent of megaloblastic anaemia",
+      "To rule out pernicious anaemia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Schilling's test is historically used to investigate the cause of vitamin B12 deficiency and rule out pernicious anemia, but it cannot quantify or identify the severity/extent of megaloblastic anaemia."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following statements is false regarding the antibodies of pernicious anaemia?",
+    "options": [
+      "Type I antibodies are found in both plasma and gastric juice",
+      "Type I antibody blocks the binding of vitamin B12 to intrinsic factor",
+      "Type II antibodies prevent the binding of the IF-B12 complex to ileal receptors",
+      "Type III antibodies are against haptocorrin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Type III antibodies are directed against the alpha and beta subunits of the gastric proton pump (parietal cells), not against haptocorrin.\n• Type I antibodies block B12 binding to intrinsic factor, and Type II prevent the IF-B12 complex from binding ileal receptors."
+  },
+  {
+    "id": 11,
+    "question": "A 53-year-old woman presents with complaints of light-headedness every time she stands up. She is a known case of rheumatoid arthritis on methotrexate. On examination, she has pallor and brittle nails. Which of the following statements is true regarding her condition?",
+    "options": [
+      "Serum iron and tissue iron levels are normal",
+      "Anemia can be normocytic and normochromic",
+      "Hepcidin levels are low",
+      "Total iron-binding capacity is high"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario points toward anemia of chronic disease (ACD) associated with chronic inflammation like rheumatoid arthritis.\n• In early ACD, the anemia is typically normocytic and normochromic.\n• ACD features low serum iron, reduced total iron-binding capacity, and abundant stored iron in macrophages.\n• Inflammatory mediators such as IL-6 increase hepcidin production, inhibiting ferroportin and trapping iron inside macrophages."
+  },
+  {
+    "id": 12,
+    "question": "Identify the cell in the given peripheral blood smear and the likely diagnosis.",
+    "options": [
+      "Acanthocyte in anemia of renal disease",
+      "Acanthocyte in anemia of liver disease",
+      "Echinocyte in anemia of renal disease",
+      "Echinocyte in anemia of liver disease"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Acanthocytes (spur cells) are seen in severe liver disease.\n• They are characterized by a few irregularly spaced spicules of varying sizes projecting from the cell surface.\n• Other conditions associated with acanthocytes include abetalipoproteinemia, post-splenectomy, and hyposplenism.",
+    "image": "/images/pathology/ch19_fig4.png"
+  },
+  {
+    "id": 13,
+    "question": "Which of the following is the most common cause of aplastic anemia?",
+    "options": [
+      "Drugs",
+      "Autoimmune",
+      "Infection",
+      "Radiation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Drugs and chemical agents are among the leading exogenous causes of aplastic anemia.\n• Idiopathic causes account for approximately 65% of all acquired aplastic anemia cases, but among defined external categories, drugs (such as chloramphenicol, NSAIDs, and antineoplastics) are most common."
+  },
+  {
+    "id": 14,
+    "question": "A 35-year-old woman presents with progressive weakness and fatigue. Her hemogram is given below. What is the best investigation to arrive at the diagnosis?",
+    "options": [
+      "Bone marrow aspiration",
+      "Bone marrow biopsy",
+      "Hb electrophoresis",
+      "Flow cytometry"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The hemogram suggests pancytopenia, which can be caused by aplastic anemia (hypocellular marrow) or myeloid neoplasms (hypercellular marrow).\n• Bone marrow biopsy is the best investigation to differentiate between these two conditions and accurately assess marrow cellularity."
+  },
+  {
+    "id": 15,
+    "question": "Bone marrow biopsy of a patient with pancytopenia is given below. What is the most common infectious cause of this condition?",
+    "options": [
+      "Parvovirus B19",
+      "Cytomegalovirus",
+      "Epstein-Barr virus",
+      "Hepatitis virus"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Viral infections can cause aplastic anemia or pure red cell aplasia.\n• Viral hepatitis (specifically non-A, non-B, non-C, and non-G) is the most common infectious cause of aplastic anemia.\n• Other infectious causes include parvovirus B19, HIV, CMV, and EBV.",
+    "image": "/images/pathology/ch19_fig5.png"
+  },
+  {
+    "id": 16,
+    "question": "Which of the following is likely to develop in a patient with aplastic anaemia?",
+    "options": [
+      "2, 3, 4",
+      "1, 2",
+      "1, 5",
+      "1, 3, 5"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Aplastic anemia can potentially transform into clonal bone marrow disorders such as acute myeloid leukemia (AML) and myelodysplastic syndrome (MDS)."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following causes pure red cell aplasia?",
+    "options": [
+      "1, 2",
+      "2, 3, 5",
+      "1, 4",
+      "1, 2, 4"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Pure red cell aplasia causes include neoplasms (thymomas, large granular lymphocytic leukemia), drug exposure (phenytoin, azathioprine, isoniazid), auto-immune disorders (neutralizing antibodies against erythropoietin), parvovirus infection, and hereditary disorders like Diamond-Blackfan syndrome."
+  },
+  {
+    "id": 18,
+    "question": "What is the most common cause of myelophthisic anaemia?",
+    "options": [
+      "Granulomatous diseases",
+      "Metastatic cancer",
+      "Myeloproliferative neoplasms",
+      "Radiation"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Myelophthisic anemia is a type of bone marrow failure caused by space-occupying lesions replacing normal marrow elements.\n• The most common cause is metastatic cancer, particularly from primary sites such as the breast, lung, and prostate.\n• It typically leads to a leukoerythroblastic blood picture with tear-drop cells."
+  },
+  {
+    "id": 19,
+    "question": "A 70-year-old man presents with progressive weakness and chronic fatigue. Physical examination reveals a hard nodule of about 1cm in the prostate. His lab reports reveal low Hb and elevated PSA. Peripheral blood smear shows a normocytic normochromic picture. There are some occasional myelocytes, a few tear-drop cells and 2 nucleated RBCs per 100 white cells. What is the most likely diagnosis?",
+    "options": [
+      "Myelodysplastic syndrome",
+      "Myelophthisic anemia",
+      "Myelofibrosis",
+      "Myeloproliferative disorder"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario points toward prostate carcinoma with metastasis to the bone marrow.\n• Marrow replacement by tumor causes myelophthisic anemia.\n• Characteristic lab findings include a leukoerythroblastic blood picture (circulating immature myeloid cells and nucleated RBCs) along with tear-drop cells."
+  },
+  {
+    "id": 20,
+    "question": "A 52-year-old male patient comes with complaints of abdominal pain, nausea, and vomiting. A peripheral blood smear reveals macrocytes and hypersegmented neutrophils and an endoscopy reveals atrophic gastritis. Which of the following conditions is likely to be seen in this patient?",
+    "options": [
+      "Vitamin B12 deficiency",
+      "Folate deficiency",
+      "Pyridoxine deficiency",
+      "Niacin deficiency"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The findings of macrocytic RBCs, hypersegmented neutrophils, and atrophic gastritis are characteristic of pernicious anemia, which leads to vitamin B12 deficiency.\n• Pernicious anemia is an autoimmune condition featuring autoantibodies against intrinsic factor or gastric parietal cells, preventing vitamin B12 absorption."
+  }
+]

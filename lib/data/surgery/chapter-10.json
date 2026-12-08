@@ -1,0 +1,157 @@
+[
+  {
+    "id": 1,
+    "question": "Tis classification is used for the staging of:",
+    "options": [
+      "1 and 2",
+      "1, 2 and 4",
+      "1 and 3",
+      "3, 4 and 5"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Tis classification applies specifically to ductal carcinoma in situ (DCIS) and Paget's disease of the nipple.\n• According to the AJCC 8th edition, lobular carcinoma in situ (LCIS) is considered a benign entity/risk factor rather than carcinoma in situ and is not included in Tis.\n• Therefore, option 3 (1 and 3) is correct."
+  },
+  {
+    "id": 2,
+    "question": "A postmenopausal lady presented with painless lumps in the right breast. On examination, two lumps of size 6 x 2 cm and 4 x 1 cm were palpated in the upper outer quadrant. Ipsilateral mobile axillary lymph nodes were felt. On evaluation, there was no distant metastasis. What is the TNM staging of this tumor?",
+    "options": [
+      "T3 N1 M0",
+      "T1 N1 M0",
+      "T3 N2 M0",
+      "T2 N2 M0"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The primary tumor size is determined by the largest lump (6 cm), classifying it as T3 (>5 cm).\n• Ipsilateral mobile axillary lymph nodes correspond to N1.\n• Absence of distant metastasis gives M0.\n• Thus, the TNM staging is T3 N1 M0."
+  },
+  {
+    "id": 3,
+    "question": "A woman came with a 4 x 3 cm lump over the right breast. On examination, the breast appears as shown below. Ipsilateral supraclavicular lymph nodes are palpable with fixed axillary nodes on the left side. What is the most appropriate tumor staging?",
+    "options": [
+      "T2 N2a M0",
+      "T4a N3c M0",
+      "T2 N3c M1",
+      "T4d N3c M1"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A tumor of any size with typical inflammatory changes or skin involvement involving >1/3 of the breast is classified as T4d (inflammatory breast carcinoma).\n• Ipsilateral supraclavicular lymph node involvement corresponds to N3c.\n• Contralateral axillary lymph node involvement is classified as distant metastasis (M1).\n• Therefore, the correct staging is T4d N3c M1."
+  },
+  {
+    "id": 4,
+    "question": "A middle-aged woman presented to the clinic with a 7 x 3 cm lump in the upper outer quadrant of the right breast. On palpation, the lump was found to be fixed to the pectoralis major muscle. What is the T staging of the tumor in this patient?",
+    "options": [
+      "T4b",
+      "T3",
+      "T4a",
+      "T4c"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• With a size of 7 cm, the tumor is greater than 5 cm, which typically classifies it as T3.\n• While chest wall or skin invasion generally qualifies as T4, invasion or adherence strictly to the pectoralis major muscle without deeper chest wall involvement does not upgrade the tumor to T4.\n• Thus, the T staging remains T3."
+  },
+  {
+    "id": 5,
+    "question": "During immunohistochemistry for ER, PR status, staining of what percentage of cells indicates positivity?",
+    "options": [
+      "10%",
+      "5%",
+      "1%"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The staining of 1% or more of invasive tumor cells is considered positive for estrogen receptor (ER) and progesterone receptor (PR) expression in breast cancer."
+  },
+  {
+    "id": 6,
+    "question": "A trucut biopsy is obtained from a woman who presented with a breast lump. The biopsy confirms the presence of mucinous carcinoma. Immunohistochemistry shows ER, PR and HER2/neu positive. What is the molecular subtype of breast cancer in this patient?",
+    "options": [
+      "Luminal A type",
+      "Basal type",
+      "Luminal B type",
+      "Her 2 type"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Breast cancers that are ER positive, PR positive, and HER2/neu positive are classified as Luminal B molecular subtype (also known as triple-positive cancer).\n• Luminal B is also characterized by a higher proliferation index (Ki67)."
+  },
+  {
+    "id": 7,
+    "question": "In breast cancer patients, FISH for gene amplification will be done based on which of the following IHC staining for Her-2/neu?",
+    "options": [
+      "1+",
+      "2+",
+      "3+",
+      "Gene Amplification is done irrespective of Her 2 Neu status"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• FISH (Fluorescence in situ hybridization) is indicated for breast cancer cases with an equivocal IHC score of 2+.\n• 1+ indicates a negative HER2/neu result on IHC.\n• 3+ indicates definitive positive HER2/neu overexpression (complete circumferential membrane staining in >10% of tumor cells).\n• FISH helps differentiate whether equivocal 2+ tumor cells are truly positive or negative for gene amplification."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following is true about Oncotype Dx, a molecular test used for breast cancer?",
+    "options": [
+      "Used for hormone receptor-negative cancers",
+      "Is a 21-gene assay",
+      "Helpful in predicting the advantage of adding radiotherapy",
+      "Used for lymph node-positive cancers"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Oncotype Dx is a genomic assay based on the assessment of 21 genes in breast cancer.\n• It is specifically utilized in patients with lymph node-negative, ER-positive (hormone receptor-positive) breast cancer.\n• Higher recurrence scores predict greater benefit from adjuvant chemotherapy, whereas lower scores indicate lesser benefit from chemotherapy and greater benefit from endocrine therapy."
+  },
+  {
+    "id": 9,
+    "question": "After performing Oncotype Dx for a breast tumor, a low recurrence score is obtained. Which of the following is true regarding management in this patient?",
+    "options": [
+      "Tumor resection with chemotherapy should be done",
+      "Brachytherapy with chemotherapy should be done",
+      "Chemotherapy should be used along with hormonal therapy",
+      "There is no advantage in adding chemotherapy"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A low recurrence score on the Oncotype Dx test indicates that the patient derives minimal to no survival advantage from the addition of chemotherapy.\n• Conversely, a high recurrence score suggests that chemotherapy should be added to the treatment regimen alongside hormonal therapy."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following prognostic indices is not used for breast carcinoma?",
+    "options": [
+      "Nottingham prognostic index",
+      "Gail and Claus models",
+      "Van Nuys prognostic index",
+      "MACIS prognostic index"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• MACIS is a prognostic score used specifically for thyroid cancer.\n• The Nottingham prognostic index, Gail and Claus models, and Van Nuys prognostic index are all validated for breast cancer risk assessment and prognosis."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following is considered the most important prognostic factor in a patient with breast carcinoma overall?",
+    "options": [
+      "Size of the tumor",
+      "Axillary lymph node involvement",
+      "Involvement of skin over the breast",
+      "Receptor status"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Axillary lymph node status is the most important prognostic determinant in the staging and prognosis of breast cancer.\n• In node-negative breast cancer, hormone receptor status (ER/PR) becomes the most critical prognostic factor."
+  },
+  {
+    "id": 12,
+    "question": "The Van Nuys grading system for ductal carcinoma in situ (DCIS) does not include which of the following parameters?",
+    "options": [
+      "Age of the patient",
+      "Size of the tumor",
+      "Hormone receptor staining",
+      "Presence of microcalcification"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The Van Nuys prognostic index (VNPI) for DCIS includes patient age, tumor size, margin width, and pathological classification based on nuclear grade and necrosis.\n• Hormone receptor staining is not a component of the Van Nuys grading system."
+  },
+  {
+    "id": 13,
+    "question": "A 42-year-old woman presents with a painless breast lump measuring 6.2 x 4.5 cm in the upper outer quadrant with no axillary lymphadenopathy. Core cut biopsy confirms ductal carcinoma in situ. She undergoes tumor resection with adequate margins and postoperative histopathology reveals DCIS with intermediate-grade necrosis and a 6-mm margin clearance. What is the appropriate next step in management?",
+    "options": [
+      "No additional treatment",
+      "Adjuvant radiotherapy",
+      "Adjuvant chemotherapy",
+      "Adjuvant chemoradiotherapy"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• According to the Silverstein Van Nuys prognostic index for DCIS, the total score in this patient is 9.\n• Age 42 years (score 2), size 62 mm (score 3), 6-mm margin clearance (score 2), and intermediate-grade necrosis (score 2) yield a score of 9.\n• A score of 9 with margins > 5 mm indicates that the patient requires adjuvant radiotherapy."
+  }
+]

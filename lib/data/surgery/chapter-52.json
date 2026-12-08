@@ -1,0 +1,319 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is not part of Virchow's triad?",
+    "options": [
+      "Venous stasis",
+      "Injury to veins",
+      "Blood hypercoagulability",
+      "Thrombus formation"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Virchow's triad consists of endothelial injury, venous stasis or low blood turbulence, and blood hypercoagulability, which predispose to thrombus formation rather than being part of the triad itself."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following patients are not at an increased risk for developing deep vein thrombosis?",
+    "options": [
+      "Woman on high dose oestrogen therapy for menopausal symptoms",
+      "Child with nephritic syndrome",
+      "Middle aged man with polycythemia vera",
+      "Teenager who has sustained major trauma in an accident"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Nephritic syndrome is not associated with an increased risk of DVT, whereas nephrotic syndrome is associated with DVT risk."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following statements is false regarding deep vein thrombosis (DVT)?",
+    "options": [
+      "Clinical assessment is unreliable",
+      "Mostly bilateral",
+      "Most common clinical presentation is pain and tenderness in calf",
+      "Some cases may directly present as pulmonary thromboembolism"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Most cases of deep vein thrombosis are unilateral; it is bilateral in only about 30% of individuals."
+  },
+  {
+    "id": 4,
+    "question": "When performing the test on a patient as shown in the image, you noticed that there was tenderness and resistance on flexion. What is this finding known as?",
+    "options": [
+      "Pratt's sign",
+      "Moses sign",
+      "Homan's sign",
+      "Lowenberg's sign"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Homan's sign is characterized by calf tenderness and resistance on forced ankle dorsiflexion, seen in DVT.",
+    "image": "/images/surgery/ch52_fig1.png"
+  },
+  {
+    "id": 5,
+    "question": "A 30-year-old woman who is in the third trimester of pregnancy started to experience pain in her left leg. She also noticed that her left leg was turning pale and edematous as given in the image below. What is the cause of this condition?",
+    "options": [
+      "Femoral vein thrombosis and lymphatic obstruction",
+      "Deep femoral vein thrombosis",
+      "Lymphatic obstruction only",
+      "Due to pressure exerted by uterus on the iliac veins"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The clinical presentation is phlegmasia alba dolens, commonly known as painful white leg, caused by ileofemoral deep vein thrombosis.",
+    "image": "/images/surgery/ch52_fig2.png"
+  },
+  {
+    "id": 6,
+    "question": "You are tasked with giving post-operative care to a patient who just underwent open abdominal surgery. Which of the following is the most effective treatment to prevent the patient from developing deep vein thrombosis?",
+    "options": [
+      "Early ambulation",
+      "Physiotherapy",
+      "Prophylactic heparin",
+      "Low dose aspirin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Heparin, particularly low molecular weight heparin (LMWH), is more effective for DVT prophylaxis in patients who have undergone major surgery where early ambulation is not possible."
+  },
+  {
+    "id": 7,
+    "question": "All of the following are risk factors for developing varicose veins, except?",
+    "options": [
+      "Multiple pregnancies",
+      "Superficial venous thrombosis",
+      "AV fistula in lower limb",
+      "BMI > 40 kg/m2"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Superficial venous thrombosis is not a risk factor for varicose veins because the deep venous system is not affected and there is no increased stasis of blood."
+  },
+  {
+    "id": 8,
+    "question": "A truck driver presents with dilated, tortuous veins of 4 mm in the foot. What is the stage of clinical classification according to CEAP(Clinical-etiology-anatomy-pathophysiology for chronic venous disorders)?",
+    "options": [
+      "C0",
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Dilated tortuous veins measuring 4 mm indicate varicose veins, which correspond to stage C2 in the CEAP classification."
+  },
+  {
+    "id": 9,
+    "question": "A 42-year-old daily wage laborer comes to you with discoloration of her legs. She was diagnosed with varicose veins 5 years ago which was left untreated. Identify the feature given in the picture.",
+    "options": [
+      "Atrophie blanche",
+      "Corona phlebectatica",
+      "Lipodermatosclerosis",
+      "Phlegmasia alba dolens"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Atrophie blanche is localized white atrophic skin frequently surrounded by dilated capillaries and hyperpigmentation, commonly seen around the ankles as a sign of chronic venous disease.",
+    "image": "/images/surgery/ch52_fig3.png"
+  },
+  {
+    "id": 10,
+    "question": "A bus conductor was diagnosed with varicose veins. On examination, skin eczema and lipodermatosclerosis were noted. According to the CEAP classification system, He would be classified as",
+    "options": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "correctAnswer": 3,
+    "explanation": "According to the CEAP classification, varicose veins with skin eczema and lipodermatosclerosis fall under the clinical class of C4."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following is false regarding Klippel-Trenaunay syndrome?",
+    "options": [
+      "Limb hypertrophy",
+      "Not familial",
+      "Surgery is indicated in all cases",
+      "Increased risk of deep vein thrombosis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Surgery is not indicated in all cases; conservative management with elastic compression is used, and surgical intervention is reserved for affected large superficial veins with a normal deep system."
+  },
+  {
+    "id": 12,
+    "question": "A patient presents to you with dilated, tortuous veins of the legs. Which is the investigation to perform that will confirm the diagnosis?",
+    "options": [
+      "Doppler study",
+      "Duplex ultrasound imaging",
+      "CT venography",
+      "MR venography"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Duplex ultrasound imaging is the gold standard investigation for confirming varicose veins as it evaluates blood flow, vessel diameter, and valvular competence."
+  },
+  {
+    "id": 13,
+    "question": "Which vessel is not involved in the formation of mickey mouse sign that is seen while performing a duplex ultrasound?",
+    "options": [
+      "Common femoral artery",
+      "Common femoral Vein",
+      "Great saphenous Vein",
+      "Accessory saphenous vein"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The mickey mouse sign on transverse B-mode duplex ultrasound is formed by the common femoral vein, common femoral artery, and the great saphenous vein at the saphenofemoral junction."
+  },
+  {
+    "id": 14,
+    "question": "A duplex ultrasound was done on a patient with varicose veins. It revealed incompetence of the perforator connecting the great saphenous vein to the superficial femoral vein. What is this perforator known as?",
+    "options": [
+      "Boyd perforator",
+      "Dodd perforator",
+      "Kustner perforator",
+      "Cockett perforator"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Dodd's perforator connects the great saphenous vein to the superficial femoral vein in the distal thigh, also known as the above knee perforator."
+  },
+  {
+    "id": 15,
+    "question": "Presence of which of the following would make a patient with varicose veins unsuitable for sclerotherapy?",
+    "options": [
+      "Deep vein thrombosis",
+      "Multiple incompetent perforators",
+      "Varicose vein with leg ulcer",
+      "Recurrence of varicose veins after ligation and stripping surgery"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Deep vein thrombosis is a strict contraindication for sclerotherapy because superficial veins act as the primary pathway returning blood to the heart when deep veins are obstructed."
+  },
+  {
+    "id": 16,
+    "question": "Which sclerosant is most commonly used when performing sclerotherapy for varicose veins?",
+    "options": [
+      "Sodium tetradecyl sulphate",
+      "Polidocanol",
+      "Hypertonic saline",
+      "Sodium morrhuate"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Sodium tetradecyl sulphate is a widely used detergent sclerosant that damages endothelial cell lipid membranes, causing thrombosis and fibrosis."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following is done in Trendelenburg operation?",
+    "options": [
+      "Stripping of the superficial varicose vein",
+      "Ligation of the perforators",
+      "Saphenofemoral flush ligation",
+      "Ligation of small tributaries at the distal end of superficial varicose vein"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Trendelenburg operation involves saphenofemoral flush ligation where the great saphenous vein is tied close to the common femoral vein to prevent recurrence."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following statements regarding complications of varicose vein surgery is false?",
+    "options": [
+      "Injury to the lymphatic system can cause secondary lymphoedema",
+      "Saphenous nerve injury causes loss of sensation in the medial aspect of the leg",
+      "The sural nerve is in danger during stripping of the great saphenous vein",
+      "Deep vein thrombosis can occur"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The sural nerve accompanies the short saphenous vein and is at risk during short saphenous vein stripping, not the great saphenous vein where the saphenous nerve is vulnerable."
+  },
+  {
+    "id": 19,
+    "question": "In patients with chronic venous insufficiency, where are venous ulcers most likely to develop?",
+    "options": [
+      "Medial aspect of the foot",
+      "Lower 1/3rd of leg",
+      "Lower 2/3rd of leg",
+      "Middle 1/3rd of leg"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Venous ulcers due to chronic venous insufficiency most commonly occur in the lower 1/3rd of the leg and foot, typically just proximal to the medial or lateral malleolus.\n• They are commonly accompanied by lipodermatosclerosis and hemosiderosis."
+  },
+  {
+    "id": 20,
+    "question": "A 61-year-old man presented with a recurrent, tender, erythematous rash on the medial aspect of the right forearm and lower limb as shown in the image. He was diagnosed with pancreatic adenocarcinoma 1 year ago. Blood investigations showed normal eosinophil counts and no signs of infections. What is the most likely diagnosis?",
+    "options": [
+      "Migratory thrombophlebitis",
+      "Urticaria",
+      "Secondary to repeated cannulation of vein",
+      "Cellulitis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The clinical presentation describes migratory thrombophlebitis, also known as Trousseau's syndrome or Trousseau's sign of malignancy.\n• It is a paraneoplastic syndrome characterized by recurrent episodes of localized thrombosis of the superficial veins of limbs.\n• It is commonly associated with internal malignancies such as pancreatic cancer, lung cancer, and gastrointestinal cancers.",
+    "image": "/images/surgery/ch52_fig4.png"
+  },
+  {
+    "id": 21,
+    "question": "A 60-year-old male patient with sudden onset pain, cyanosis, and edema of the left upper limb. Doppler ultrasound revealed thrombosis of the left subclavian vein. Which of the following is false regarding this condition?",
+    "options": [
+      "Can be caused by indwelling venous catheters",
+      "Treated with IV anticoagulants",
+      "Primary axillary vein thrombosis is seen in hypercoagulable states",
+      "May occur following excessive arm exercise"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Primary axillary-subclavian vein thrombosis (Paget-Schroetter syndrome) is caused by compression at the costoclavicular space due to repetitive contraction of muscles surrounding the thoracic outlet, not by hypercoagulable states.\n• Secondary axillary-subclavian vein thrombosis occurs due to venous injury by indwelling central venous catheters, external trauma, pacemaker wires, or hypercoagulable states.\n• Doppler ultrasound is the investigation of choice, and anticoagulation or thrombolytic therapy is used in treatment."
+  },
+  {
+    "id": 22,
+    "question": "Identify the device given below.",
+    "options": [
+      "Dialysis port",
+      "Chemoport",
+      "Electro-convulsive therapy lead",
+      "Gamma camera"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The image shows a chemoport.\n• Chemoports are implantable venous access devices used to facilitate chemotherapy administration.\n• Internal jugular and subclavian veins are the commonly used access veins for port placement.",
+    "image": "/images/surgery/ch52_fig5.png"
+  },
+  {
+    "id": 23,
+    "question": "Which of the following vessel is affected in May-Thurner syndrome?",
+    "options": [
+      "Left iliac vein",
+      "Right iliac artery",
+      "Left iliac artery",
+      "Right iliac vein"
+    ],
+    "correctAnswer": 0,
+    "explanation": "May-Thurner syndrome refers to iliofemoral venous thrombosis.\n• It occurs at the site where the right iliac artery crosses over the left iliac vein, causing the left iliac vein to become chronically narrowed and predisposing it to thrombosis."
+  },
+  {
+    "id": 24,
+    "question": "A 65-year-old woman with a history of varicose vein, presented with a painless lesion on her left leg for the past 1 month. On examination, an ulcer of size 5 x 5 cm with an irregular margin and sloping edge was found on the medial malleolus of the left leg. All the following can be used to manage this patient except?",
+    "options": [
+      "Oral pentoxifylline",
+      "Surgical excision and pinch mesh grafting",
+      "4 layer bandaging system",
+      "Revascularization"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Revascularization is not a part of the management of venous ulcers, as venous ulcers are caused by chronic venous insufficiency rather than arterial insufficiency.\n• Management includes Bisgaard's regimen, education, limb elevation, elastic compression stockings (35-40 mmHg), evaluation, 4-layer bandaging systems, and oral pentoxifylline to reduce viscosity and improve circulation.\n• Surgery such as ulcer excision with pinch mesh grafting helps in preventing recurrence."
+  },
+  {
+    "id": 25,
+    "question": "A 40-year-old hairdresser presented with complaints of swelling, throbbing pain, and heaviness in her left leg for the past 1 year. A duplex scan done showed great saphenous vein incompetence. Which of the following is the treatment of choice?",
+    "options": [
+      "Trendelenburg's procedure",
+      "Dodd and Crockett surgery",
+      "SEPS",
+      "Endothermal ablation"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Endothermal ablation (including endovenous laser ablation and radiofrequency ablation) is the gold standard and treatment of choice for great saphenous vein incompetence.\n• Other modalities include high ligation and stripping, foam sclerotherapy, and endovenous glue therapy."
+  },
+  {
+    "id": 26,
+    "question": "A 55-year-old locomotive operator presents with complaints of worm-like swelling over his right leg. During clinical examination, a Brodie Trendelenburg test is performed. Which of the following statements is false regarding the test?",
+    "options": [
+      "A tourniquet can be used for occluding the saphenofemoral junction",
+      "Rapid filling from above indicates saphenofemoral incompetence",
+      "Gradual filling from below upwards indicates saphenopopliteal incompetence",
+      "Positive Brodie Trendelenburg test indicates a need for surgery"
+    ],
+    "correctAnswer": 2,
+    "explanation": "In the Brodie Trendelenburg test, gradual filling of veins from below upwards indicates perforator incompetence, not saphenopopliteal incompetence.\n• The test evaluates saphenofemoral valve competence and the communicating system.\n• A tourniquet is used to occlude the saphenofemoral junction during the test."
+  }
+]

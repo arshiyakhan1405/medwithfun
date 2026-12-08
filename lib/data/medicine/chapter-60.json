@@ -1,0 +1,288 @@
+[
+  {
+    "id": 1,
+    "question": "A hypertensive patient was brought to the emergency due to complaints of palpitations and breathing difficulty. Comment on his ECG.",
+    "options": [
+      "Multifocal PVC",
+      "Unifocal PVC",
+      "Ventricular quadrigeminy",
+      "Ventricular bigeminy"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The ECG shows a pattern of premature ventricular contractions alternating with normal beats, characteristic of ventricular bigeminy.\n• PVCs are single ventricular beats occurring earlier than the next normal beat, arising from abnormal foci in the ventricular tissue.\n• Unifocal PVCs arise from a single focus and have identical QRS morphology.\n• Ventricular bigeminy refers to a premature beat following every normal beat.",
+    "image": "/images/medicine/ch60_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "Identify the marked ECG feature in a patient diagnosed with ventricular tachycardia.",
+    "options": [
+      "Fusion beat",
+      "Capture beat",
+      "Polymorphic QRS",
+      "Triphasic QRS"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Ventricular tachycardia (VT) is characterized by wide QRS complexes, AV dissociation, fusion beats, and capture beats.\n• A fusion beat occurs when a sinus and ventricular beat coincide to produce a hybrid complex.\n• Capture beats occur when the SA node transiently captures the ventricles, producing a normal-duration QRS complex.",
+    "image": "/images/medicine/ch60_fig2.png"
+  },
+  {
+    "id": 3,
+    "question": "What is the diagnosis of this patient from the ECG shown below?",
+    "options": [
+      "Normal ECG",
+      "Ventricular fibrillation",
+      "Ventricular tachycardia",
+      "Misplaced leads"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The heart rate in the given ECG is around 188 beats/min (> 100 beats/min) with wide QRS complexes (>= 0.12 s) and abnormal morphology without P waves.\n• These features are diagnostic of ventricular tachycardia.",
+    "image": "/images/medicine/ch60_fig3.png"
+  },
+  {
+    "id": 4,
+    "question": "A 50-year-old man is brought to the emergency following an episode of syncope during his morning walk. His blood pressure is 80/60 mm Hg. He has a history of myocardial infarction 5 yrs back. His present ECG is given below. Which is the most appropriate treatment for the patient?",
+    "options": [
+      "Lignocaine",
+      "Diazoxine",
+      "DC cardioversion",
+      "Lidocaine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical scenario describes monomorphic ventricular tachycardia in a hemodynamically unstable patient (systolic blood pressure < 90 mm Hg).\n• The treatment of choice for hemodynamically unstable VT is synchronized DC cardioversion.",
+    "image": "/images/medicine/ch60_fig4.png"
+  },
+  {
+    "id": 5,
+    "question": "All of the following are effective in the management of patients with ventricular tachycardia except:",
+    "options": [
+      "Procainamide",
+      "Amiodarone",
+      "DC cardioversion",
+      "Carotid sinus massage"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Carotid sinus massage is effective only in supraventricular tachycardias by increasing AV nodal block, which does not play a role in the pathogenesis of ventricular tachycardia.\n• Antiarrhythmic drugs like procainamide, amiodarone, and DC cardioversion are used in VT management."
+  },
+  {
+    "id": 6,
+    "question": "Accelerated idioventricular rhythm is the most common arrhythmia associated with:",
+    "options": [
+      "Myocardial reperfusion",
+      "Pericarditis",
+      "Cocaine intoxication",
+      "Hypertrophic cardiomyopathy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Accelerated idioventricular rhythm (AIVR) is the most common arrhythmia associated with myocardial reperfusion, typically seen in the first 2 days after presentation.\n• It is defined as >= 3 consecutive premature ventricular contractions with a rate between 50-100 bpm."
+  },
+  {
+    "id": 7,
+    "question": "Automatic implantable cardioverter-defibrillator (AICD) implantation is done for all of the following conditions except:",
+    "options": [
+      "Brugada syndrome",
+      "Ventricular fibrillation",
+      "Acute coronary syndrome with low ejection fraction",
+      "Acute myocardial infarction"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• AICD is contraindicated in patients experiencing tachyarrhythmias with reversible or transient causes such as acute myocardial infarction.\n• It is indicated in conditions like Brugada syndrome, ventricular fibrillation, and high-risk situations in heart failure or cardiomyopathies."
+  },
+  {
+    "id": 8,
+    "question": "Sudden cardiac death is defined as unexpected nontraumatic death in stable patients within:",
+    "options": [
+      "1 hour after onset of symptoms",
+      "3 hours after onset of symptoms",
+      "120 mins after onset of symptoms",
+      "90 mins after onset of symptoms"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Sudden cardiac death is defined as unexpected non-traumatic death in clinically well or stable patients who die within 1 hour after onset of symptoms.\n• The causative rhythm in most cases is ventricular fibrillation."
+  },
+  {
+    "id": 9,
+    "question": "A 60-year-old man with a history of ischemic heart disease is brought to the emergency in an unconscious state. He has been neglecting symptoms of dizziness and palpitations for the past few days. His ECG is given below. The most possible diagnosis is:",
+    "options": [
+      "Monomorphic VT",
+      "Polymorphic VT",
+      "Ventricular fibrillation",
+      "Torsades de pointes"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The given ECG shows disordered electrical ventricular activation with no identifiable QRS complexes or P waves, indicating ventricular fibrillation.\n• Heart rate is extremely rapid and irregular with no identifiable baseline.",
+    "image": "/images/medicine/ch60_fig5.png"
+  },
+  {
+    "id": 10,
+    "question": "A patient who is a known case of Crohn's disease was brought to the emergency. He complained of sudden onset cold sweats and palpitations. Which among the following is the likely cause of his ECG finding shown in the given image?",
+    "options": [
+      "Hypomagnesemia",
+      "Hypophosphatemia",
+      "Hyperkalemia",
+      "Hypercalcemia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Crohn's disease causes chronic diarrhea, which can lead to excessive gastrointestinal loss of magnesium, resulting in hypomagnesemia.\n• Hypomagnesemia can cause a prolonged QT interval and precipitate torsades de pointes.",
+    "image": "/images/medicine/ch60_fig6.png"
+  },
+  {
+    "id": 11,
+    "question": "The ECG of a pregnant lady having pre-eclampsia is shown below. Her vitals are stable. What is the best step in the management of the condition?",
+    "options": [
+      "IV calcium",
+      "IV MgSO4",
+      "DC Shock",
+      "Synchronised cardioversion"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The ECG shows torsades de pointes (polymorphic VT with a prolonged QT interval).\n• In a hemodynamically stable patient, intravenous magnesium sulfate (MgSO4) is the treatment of choice.",
+    "image": "/images/medicine/ch60_fig7.png"
+  },
+  {
+    "id": 12,
+    "question": "Identify the false statement about the bundle of Kent.",
+    "options": [
+      "It is faster than AV nodal pathway",
+      "It is slower than AV nodal pathway",
+      "Leads to short PR interval",
+      "Leads to prolonged QRS duration"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The bundle of Kent is an accessory pathway of conduction between the atria and ventricle in Wolff-Parkinson-White syndrome.\n• It conducts impulses faster than the AV nodal pathway, avoiding AV nodal delay, which leads to a shortened PR interval."
+  },
+  {
+    "id": 13,
+    "question": "Which of the following is seen in patients with Brugada syndrome?",
+    "options": [
+      "ST segment elevation in V1-V3",
+      "ST segment elevation in V4-V6",
+      "ST segment elevation in 1, V5, AvL",
+      "ST segment elevation in II , III AvF"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Brugada syndrome is characterized by transient or concealed ST-segment elevation in leads V1 to V3.\n• It is a sodium channelopathy associated with a high risk of ventricular arrhythmias and sudden cardiac death."
+  },
+  {
+    "id": 14,
+    "question": "Brugada syndrome is associated with:",
+    "options": [
+      "Left bundle branch block",
+      "Left anterior fascicular block",
+      "Left posterior fascicular block",
+      "Right bundle branch block"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Brugada syndrome is associated with a right bundle branch block-like appearance along with ST-segment elevation in the right precordial leads (V1-V3)."
+  },
+  {
+    "id": 15,
+    "question": "Romano-Ward syndrome is:",
+    "options": [
+      "Congenital short PR associated with deafness",
+      "Congenital long QT without deafness",
+      "Congenital long QT associated with cataract",
+      "Congenital short PR without cataract"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Romano-Ward syndrome is a congenital long QT syndrome without deafness (unlike Jervell and Lange-Nielsen syndrome, which includes deafness).\n• It is managed with beta-blockers and ICD implantation if necessary."
+  },
+  {
+    "id": 16,
+    "question": "The ECG of a patient as given below is suggestive of:",
+    "options": [
+      "1st degree AV Block",
+      "Mobitz type I",
+      "Mobitz type II",
+      "Complete AV Block"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• First-degree AV block is characterized by a prolonged PR interval (> 0.20 seconds) where every P wave is followed by a QRS complex, and the PR interval remains constant.",
+    "image": "/images/medicine/ch60_fig8.png"
+  },
+  {
+    "id": 17,
+    "question": "Which of the following conditions is associated with AV block?",
+    "options": [
+      "Hypothyroidism",
+      "Cushing's syndrome",
+      "Hyperthyroidism",
+      "Pheochromocytoma"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Hypothyroidism is associated with AV block due to reduced myocardial contractility and decreased pulse rate leading to bradycardia.\n• Other metabolic causes include hyperkalemia and hypermagnesemia."
+  },
+  {
+    "id": 18,
+    "question": "A concerned wife brought her 43-year-old husband to the clinic after an episode of light-headedness and palpitations. An ECG was taken. What is the diagnosis?",
+    "options": [
+      "Mobitz type II block",
+      "Mobitz type I block",
+      "Complete Heart block",
+      "1st Degree AV block"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Mobitz type I (Wenckebach) AV block is characterized by progressive lengthening of the PR interval with each successive cycle until a P wave fails to produce a QRS complex (dropped beat).",
+    "image": "/images/medicine/ch60_fig9.png"
+  },
+  {
+    "id": 19,
+    "question": "All of the following may be seen in Mobitz type II heart block except:",
+    "options": [
+      "Block in bundle of His",
+      "Atrial rate more than the ventricular rate",
+      "Constant PR interval",
+      "P-QRS dissociation"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• P-QRS dissociation is a hallmark feature of complete (3rd degree) heart block, not Mobitz type II.\n• Mobitz type II heart block is characterized by a constant PR interval with intermittent non-conducted P waves due to a block typically in the bundle of His.\n• The atrial rate remains higher than the ventricular rate in Mobitz type II because not all P waves are conducted."
+  },
+  {
+    "id": 20,
+    "question": "A 56-year-old woman was brought to the emergency room after she lost consciousness briefly during a speech. An ECG was taken immediately. What is the most likely diagnosis?",
+    "options": [
+      "Mobitz type II block",
+      "Mobitz type I block",
+      "Complete Heart block",
+      "1st Degree AV block"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical presentation of syncope combined with ECG findings of a constant PR interval followed by a dropped QRS complex points towards Mobitz type II heart block.\n• Mobitz type II block involves an intermittent failure of AV nodal conduction without progressive PR prolongation.\n• It carries a high risk of progression to complete heart block and Adams-Stokes attacks."
+  },
+  {
+    "id": 21,
+    "question": "Interpret the given ECG:",
+    "options": [
+      "Wenckebach block",
+      "Mobitz block",
+      "Complete heart block",
+      "1st Degree heart block"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Complete heart block is characterized by complete AV dissociation where atria and ventricles beat independently.\n• Features include constant PP and RR intervals, more P waves than QRS complexes, and no relationship between P waves and QRS complexes.\n• Unlike second-degree blocks, there is no fixed ratio or conduction of impulses from atria to ventricles.",
+    "image": "/images/medicine/ch60_fig10.png"
+  },
+  {
+    "id": 22,
+    "question": "You observe that an ECG recording revealed a QRS complex > 0.12 seconds. Which of the following would you not include in the differential diagnosis?",
+    "options": [
+      "Ventricular tachycardia",
+      "Wolff-Parkinson-White syndrome",
+      "Left anterior fascicular block",
+      "Right bundle branch block"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A QRS duration > 0.12 seconds defines a wide QRS complex.\n• Left anterior fascicular block (LAFB) causes axis deviation but does not prolong the QRS interval.\n• Wide QRS complexes are seen in ventricular tachycardia, ventricular premature beats, WPW syndrome, and bundle branch blocks."
+  },
+  {
+    "id": 23,
+    "question": "A 40-year-old male patient came to ED with complaints of weakness, paresthesia, and breathing difficulty. Relevant investigations were done. The ECG obtained is suggestive of :",
+    "options": [
+      "Hypokalemia",
+      "Hyperkalemia",
+      "Hypocalcemia",
+      "Hypercalcemia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Hypokalemia is defined as a serum potassium concentration < 3.5 mEq/L.\n• ECG changes characteristic of hypokalemia include ST-segment depression, decreased T-wave amplitude (flattening or inversion), and prominent U waves.\n• Severe hypokalemia can lead to arrhythmias, including premature beats, AV block, and ventricular tachycardia or fibrillation."
+  }
+]

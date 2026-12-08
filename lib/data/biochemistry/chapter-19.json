@@ -1,0 +1,241 @@
+[
+  {
+    "id": 1,
+    "question": "Activation energy is the free energy difference between ______.",
+    "options": [
+      "Substrate & product",
+      "Substrate & transition state",
+      "Transition state & product",
+      "Sum of all the above"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Activation energy is defined as the minimum energy required to start a chemical reaction.\n• It represents the free energy difference between the substrate and the transition state.\n• Enzymes lower the activation energy by forming a stable enzyme-substrate complex, thereby increasing the rate of the reaction."
+  },
+  {
+    "id": 2,
+    "question": "In the given reaction, two molecules of A combines to form P. What is the kinetic order of the reaction?",
+    "options": [
+      "1st order for the forward reaction & 2nd order for the reverse reaction",
+      "1st order for the forward reaction & 1st order for the reverse reaction",
+      "2nd order for the forward reaction & 1st order for the reverse reaction",
+      "2nd order for the forward reaction & 2nd order for the reverse reaction"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• For the forward reaction (2A -> P), the rate is proportional to [A]^2, making it a second-order reaction.\n• For the reverse reaction (P -> 2A), the rate is proportional to [P], making it a first-order reaction.\n• The kinetic order is determined by the sum of the molar ratios of the reactants in the rate equation."
+  },
+  {
+    "id": 3,
+    "question": "Regarding enzyme kinetics, which of the following is true?",
+    "options": [
+      "Q10 = 1",
+      "Q10 = 2",
+      "Q10 = 3",
+      "Q10 = 4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Q10 represents the temperature coefficient, which is the factor by which the rate of a biological process increases for a 10 degree Celsius rise in temperature.\n• For most biological and enzymatic processes, the rate doubles for every 10 degree Celsius increase, meaning Q10 = 2."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following is not a type of covalent modification for regulation of enzyme kinetics?",
+    "options": [
+      "Methylation",
+      "Acetylation",
+      "ADP ribosylation",
+      "Ionization"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Regulation of enzyme kinetics occurs through reversible covalent modifications such as phosphorylation, methylation, acetylation, ADP-ribosylation, and partial proteolysis.\n• Ionization is not considered a covalent modification regulatory mechanism."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following is false regarding the effect of substrate concentration on the rate of reaction?",
+    "options": [
+      "As substrate concentration increases, the initial velocity of the reaction increases until it reaches a maximum value (Vmax)",
+      "The substrate concentration at which the velocity of the reaction is half maximum is called Km",
+      "The Michaelis-Menten equation says that initial reaction velocity (Vi) = Vmax [S]/ Km+[S]",
+      "The plot of initial reaction velocity against substrate concentration is linear"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The relationship between initial velocity and substrate concentration for a typical enzyme is hyperbolic, not linear.\n• As substrate concentration increases, reaction velocity increases until it reaches Vmax when the enzyme is fully saturated."
+  },
+  {
+    "id": 6,
+    "question": "The catalytic efficiency of enzyme is best expressed by which of the following kinetic constants:",
+    "options": [
+      "Kcat/Km",
+      "Km/Kcat",
+      "Km/Ka",
+      "Ka/Km"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Catalytic efficiency is measured by the ratio Kcat/Km.\n• A higher Kcat and lower Km indicate superior catalytic efficiency, allowing enzymes to approach diffusion-controlled limits."
+  },
+  {
+    "id": 7,
+    "question": "In a reaction, the substrate is available in a concentration that is 1000 times the Km value of the enzyme. After 9 minutes of reaction, 1% of substrate is converted to product (12 microgram/ml). If the concentration of the enzyme is changed to 1/3 and concentration of substrate is doubled, what is the time taken to convert the substrate into the same amount of product that i.e. 12 microgram/ml?",
+    "options": [
+      "9 minutes",
+      "4.5 minutes",
+      "27 minutes",
+      "13.5 minutes"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Because the initial substrate concentration is 1000 times Km, the enzyme operates under zero-order kinetics where velocity equals Vmax and is independent of substrate concentration.\n• Reaction rate is directly proportional to enzyme concentration; reducing the enzyme concentration to 1/3 reduces the rate to 1/3.\n• To form the same amount of product, the required time is tripled (9 minutes x 3 = 27 minutes)."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following best defines the type of enzyme inhibition by malonate on succinate dehydrogenase reaction?",
+    "options": [
+      "Non-competitive",
+      "Uncompetitive",
+      "Competitive",
+      "Allosteric"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Malonate structurally resembles succinate and acts as a classic competitive inhibitor of succinate dehydrogenase by binding reversibly to the active site."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following is true about competitive inhibition?",
+    "options": [
+      "Vmax increases",
+      "Vmax decreases",
+      "Vmax constant",
+      "Km decreases"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• In competitive inhibition, the inhibitor competes with the substrate for the active site.\n• Vmax remains unchanged because high concentrations of substrate can overcome the inhibition.\n• Km increases because a higher substrate concentration is required to reach half-maximal velocity."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following is false about non-competitive inhibition?",
+    "options": [
+      "Vmax decreases",
+      "Km decreases"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Non-competitive inhibitors bind to a site other than the active site, reducing Vmax.\n• They do not interfere with substrate binding, meaning Km remains constant rather than decreasing."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following situations does the red line in the following graph depict?",
+    "options": [
+      "Reaction with a competitive inhibitor",
+      "Reaction with a noncompetitive inhibitor",
+      "Reaction with a suicide inhibitor",
+      "None of the above"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The graph illustrates enzyme kinetics in the presence of inhibitors compared to normal reactions.\n• A competitive inhibitor curve shows an increased Km with an unchanged Vmax.",
+    "image": "/images/biochemistry/ch19_fig1.png"
+  },
+  {
+    "id": 12,
+    "question": "Which of the following situations does the red line in the following graph depict?",
+    "options": [
+      "Reaction with a competitive inhibitor",
+      "Reaction with an allosteric Inhibitor",
+      "Reaction with a suicide inhibitor",
+      "Reaction with a noncompetitive inhibitor"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A Lineweaver-Burk plot for a non-competitive inhibitor shows an unchanged x-intercept (-1/Km) and an increased y-intercept (1/Vmax), reflecting decreased Vmax and constant Km.",
+    "image": "/images/biochemistry/ch19_fig2.png"
+  },
+  {
+    "id": 13,
+    "question": "Which of the following is true regarding an allosteric modifier?",
+    "options": [
+      "Desaturates the enzyme",
+      "Causes the enzyme to work faster only.",
+      "Binds to the catalytic site",
+      "Participates in feedback regulation"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Allosteric modifiers typically participate in feedback regulation loops, binding to an allosteric site separate from the catalytic active site.\n• They can either enhance or inhibit enzyme activity."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following is true about allosteric regulation?",
+    "options": [
+      "Allosterically regulated enzymes belong to K-series, V-series or both",
+      "Allosteric modifier binds to the active site of the enzyme",
+      "Induction and repression are examples of allosteric regulation",
+      "Allosteric modifier binds to the enzymes by covalent bond"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Allosterically regulated enzymes follow either K-series kinetics (altering Km) or V-series kinetics (altering Vmax), or both.\n• Allosteric modulators bind non-covalently to sites other than the active site."
+  },
+  {
+    "id": 15,
+    "question": "Chymotrypsinogen is a ______",
+    "options": [
+      "Zymogen",
+      "Carboxypeptidase",
+      "Transaminase",
+      "Clot-lysing protein"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Zymogens are inactive precursors of enzymes that require partial proteolytic cleavage to become active functional enzymes.\n• Chymotrypsinogen is a classic example of a pancreatic zymogen."
+  },
+  {
+    "id": 16,
+    "question": "A 46-year-old male visits the cardiology clinic with a history of exertional chest pain. He is a known diabetic, hypertensive and hyperlipidemic which are controlled with appropriate medication. Considering his high 10 year-ASCVD risk score (atherosclerotic cardiovascular disease risk), he is started on low dose aspirin. Which of the following best defines the mechanism of aspirin action?",
+    "options": [
+      "Suicide inhibition",
+      "Competitive inhibition",
+      "Allosteric activation",
+      "Allosteric inhibition"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Low-dose aspirin irreversibly inhibits cyclooxygenase (COX) enzyme activity in platelets via acetylation, which is a classic example of suicide inhibition.\n• A suicide enzyme undergoes self-destruction during catalysis, requiring new protein or platelet synthesis to restore activity."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following nucleotide triphosphate targets ATCase for feedback regulation?",
+    "options": [
+      "Cytidine triphosphate",
+      "Adenosine triphosphate",
+      "Guanosine triphosphate",
+      "A & B"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Aspartate transcarbamoylase (ATCase) is regulated by two nucleotide triphosphates: cytidine triphosphate (CTP), which inhibits it as an end-product, and adenosine triphosphate (ATP), which activates it."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following is true regarding non-competitive inhibition?",
+    "options": [
+      "Constant Km and increased Vmax",
+      "Constant Km and decreased Vmax",
+      "Decreased Km and decreased Vmax"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• In non-competitive inhibition, the inhibitor binds to a site distinct from the active site without affecting substrate binding.\n• This leads to a constant Km and a decreased Vmax."
+  },
+  {
+    "id": 19,
+    "question": "Gibbs free energy curve of an enzyme-catalyzed reaction is given by",
+    "options": [
+      "B",
+      "A",
+      "C",
+      "D"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The Gibbs free energy curve of an enzyme-catalyzed reaction is represented by graph A.\n• In an enzyme-catalyzed reaction, activation energy is lowered by forming a transition state, and the intermediate energy state cannot be lower than the product.\n• Graph A correctly depicts the energy profile with a transition state peak between the substrate and product states."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following enzymes has the highest catalytic efficiency?",
+    "options": [
+      "Km of an enzyme = 10 micromole and Kcat = 20 per sec",
+      "Km of an enzyme = 2000 nanomole and Kcat = 50 per sec",
+      "Km of an enzyme = 2 micromole and Kcat = 200 per sec",
+      "Km of an enzyme = 4 micromole and Kcat = 200 per sec"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Catalytic efficiency is measured by the ratio of Kcat/Km.\n• Higher Kcat and lower Km values yield a higher catalytic efficiency.\n• Calculating Kcat/Km for the options: Option C yields the highest catalytic efficiency of 100 M-1 s-1 compared to the other options."
+  }
+]

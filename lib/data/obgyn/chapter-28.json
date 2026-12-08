@@ -1,0 +1,184 @@
+[
+  {
+    "id": 1,
+    "question": "The Rhesus blood group antigen complex is located on which chromosome?",
+    "options": [
+      "16",
+      "14",
+      "4",
+      "1"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The genetic locus for the Rh antigen complex is located on the short arm of chromosome 1.\n• RhCcEe and RhD are the two distinct genes located within the Rh locus."
+  },
+  {
+    "id": 2,
+    "question": "Antigens of which of the following blood group systems do not cause alloimmunization in a newborn/fetus?",
+    "options": [
+      "Kidd",
+      "MNS",
+      "Kell",
+      "Lewis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Lewis antigens do not cause alloimmunization or hemolytic disease of the fetus and newborn.\n• Lewis antibodies are typically IgM and do not cross the placenta, hence they do not cause HDFN."
+  },
+  {
+    "id": 3,
+    "question": "A pregnant Rh-negative woman presents for her regular antenatal visit. Her Indirect Coombs test is negative. When would you give her prophylactic Anti-D?",
+    "options": [
+      "28 weeks",
+      "24 weeks",
+      "28 weeks and then monthly thereafter",
+      "24 weeks and then monthly thereafter"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• In a non-immunized Rh-negative primigravida, routine Anti-D prophylaxis is given at 28 weeks of gestation.\n• Administration at 28 weeks reduces the third-trimester alloimmunization rate from approximately 2 percent to 0.1 percent."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following events in Rh-negative patients does not require Anti-D prophylaxis?",
+    "options": [
+      "Miscarriage",
+      "Chorionic villi sampling",
+      "Amniocentesis",
+      "Postpartum hemorrhage"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Postpartum hemorrhage is not an indication for Anti-D prophylaxis on its own; routine postpartum administration is given within 72 hours of delivery for at-risk pregnancies.\n• Antenatal/event-related prophylaxis is indicated for procedures like amniocentesis, CVS, and pregnancy losses."
+  },
+  {
+    "id": 5,
+    "question": "Chorionic villus sampling was performed on a G2P1 Rh-negative woman at 10 weeks of gestation. What is the dose of Anti-D immunoglobulin that should be administered?",
+    "options": [
+      "50 microgram",
+      "100 microgram",
+      "150 microgram",
+      "300 microgram"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The standard dose of Anti-D immunoglobulin to be given in the first trimester (such as for CVS or first-trimester bleeding) is 50 µg.\n• Women with a pregnancy beyond 12 weeks should receive a full dose of 300 µg."
+  },
+  {
+    "id": 6,
+    "question": "An Rh-negative G2P1 mother delivered her Rh-positive baby by cesarean section. Kleihauer Betke test, as shown in the image, was done. Which of the following statements is true regarding the test?",
+    "options": [
+      "Fetal erythrocytes are the ghost cells",
+      "The red cells contain HbA",
+      "The reagent used is citric acid",
+      "It is a qualitative test"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The Kleihauer-Betke test is a quantitative test used to detect fetomaternal hemorrhage using citric acid as a reagent.\n• Adult cells appear as ghost cells because adult hemoglobin (HbA) is eluted by acid, whereas fetal hemoglobin (HbF) is resistant and remains stained red.",
+    "image": "/images/obgyn/ch28_fig1.png"
+  },
+  {
+    "id": 7,
+    "question": "If the volume of fetomaternal hemorrhage is greater than 30 mL whole blood, the dose of Rh-immunoglobulin calculated is:",
+    "options": [
+      "10 µg for every 0.5 mL of fetal RBCs",
+      "10 µg for every 5 mL of fetal RBCs",
+      "0.5 µg for every 1 mL of fetal whole blood",
+      "5 µg for every 10 mL of fetal whole blood"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• If the volume of fetomaternal hemorrhage exceeds 30 mL of whole blood, the dose of Rh-immunoglobulin calculated is 10 µg for every 0.5 mL of fetal RBCs (or 10 µg for every 1 mL of fetal whole blood).\n• 300 micrograms of Anti-D can neutralize 15 ml of fetal RBCs or 30 ml of fetal whole blood."
+  },
+  {
+    "id": 8,
+    "question": "A 25-year-old Rh-negative primigravida presents to the antenatal clinic at 12 weeks of pregnancy. Her husband is found to be Rh-positive. An Indirect Coombs test is also positive. At what critical titer of the test, would the fetus require monitoring for signs of anemia?",
+    "options": [
+      "1:4",
+      "1:8",
+      "1:16",
+      "1:32"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The critical titer for the indirect Coombs test (ICT) used to suspect fetal anemia in Rh-isoimmunization is 1:16.\n• Titers at or above this threshold indicate that the fetus is at risk of developing hemolytic anemia and requires regular monitoring."
+  },
+  {
+    "id": 9,
+    "question": "In modern obstetrics, which of the following investigations is used for monitoring the fetus of an Rh-negative sensitized mother?",
+    "options": [
+      "Biophysical profile",
+      "Fetal blood sampling",
+      "Amniospectrometry",
+      "MCA doppler peak systolic velocity"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Middle Cerebral Artery (MCA) Doppler peak systolic velocity (PSV) is the non-invasive gold standard test used to monitor fetuses in Rh-negative sensitized mothers.\n• It measures increased blood velocity resulting from fetal anemia and high cardiac output, largely replacing amniocentesis."
+  },
+  {
+    "id": 10,
+    "question": "In modified Liley's (Queenan) chart, which zone represents a severely affected fetus?",
+    "options": [
+      "Zone 1",
+      "Zone 2",
+      "Zone 3",
+      "Zone 4"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Liley's chart categorizes amniotic fluid bilirubin levels into three zones to evaluate rhesus disease severity.\n• Zone I indicates mild disease, Zone II indicates moderate disease, and Zone III represents a severely affected fetus where fetal death is imminent."
+  },
+  {
+    "id": 11,
+    "question": "You are performing a Doppler assessment of a fetal middle cerebral artery. What is the threshold value of its peak systolic velocity that would prompt you to consider fetal blood sampling?",
+    "options": [
+      "0.5",
+      "1",
+      "1.5",
+      "2.5"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The critical threshold for middle cerebral artery (MCA) peak systolic velocity (PSV) is 1.5 multiples of the median (MoM).\n• A value above 1.5 MoM prompts further evaluation via fetal blood sampling to assess the need for intrauterine transfusion."
+  },
+  {
+    "id": 12,
+    "question": "A 32-year-old G4P3 Rh-negative patient with an antibody titer of 1:32 presents to the clinic at 30 weeks. A USG reveals features of fetal edema, ascites, and polyhydramnios. Cordocentesis was done for fetal blood sampling. At what hematocrit value is intrauterine blood transfusion indicated?",
+    "options": [
+      "<40%",
+      "<25%",
+      "<30%",
+      "<35%"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Intrauterine blood transfusion is indicated when the fetal hematocrit drops below 30%.\n• The blood used for transfusion is typically O negative, cross-matched, and heavily packed to achieve a hematocrit of 75% to 80%."
+  },
+  {
+    "id": 13,
+    "question": "A patient presented for an antenatal checkup at 25 weeks of gestation. She had bilateral pitting pedal edema and a history of mild headaches. While updating her antenatal card, a weight gain of 13 kgs in the past 2 weeks was noted. USG revealed gross fetal hydrops and a hyperechoic placenta. Which of the following is not true about the patient's condition?",
+    "options": [
+      "It is also known as Ballantyne syndrome",
+      "Hydrops could be due to rhesus isoimmunization",
+      "It is associated with elevated liver enzymes",
+      "It is a not a form of pre-eclampsia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical scenario describes maternal mirror syndrome (Ballantyne syndrome), which is a form of severe pre-eclampsia associated with fetal hydrops.\n• Unlike typical pre-eclampsia, mirror syndrome often presents with hemodilution (low maternal hematocrit), polyhydramnios, and universal fetal hydrops."
+  },
+  {
+    "id": 14,
+    "question": "An ultrasound was done on a pregnant Rh-negative patient to screen for hydrops fetalis. What is the earliest sign that may be seen on USG?",
+    "options": [
+      "Scalp edema",
+      "Pleural effusion",
+      "Pericardial effusion",
+      "Ascites"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The earliest sign of hydrops fetalis visible on an ultrasound is subcutaneous scalp edema, also known as the Halo sign.\n• Other later signs include ascites, pleural effusion, and pericardial effusion."
+  },
+  {
+    "id": 15,
+    "question": "An Rh-negative patient who did not have access to antenatal care delivered a stillborn fetus as shown in the image. Which of the following is not associated with the fetal condition?",
+    "options": [
+      "Oligohydramnios",
+      "Extramedullary hematopoiesis",
+      "Cardiac failure",
+      "Hepatosplenomegaly"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Fetal hydrops resulting from rhesus isoimmunization is characteristically associated with polyhydramnios, not oligohydramnios.\n• Associated complications include severe fetal anemia, extramedullary hematopoiesis, congestive heart failure, and hepatosplenomegaly.",
+    "image": "/images/obgyn/ch28_fig2.png"
+  }
+]

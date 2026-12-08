@@ -1,0 +1,238 @@
+[
+  {
+    "id": 1,
+    "question": "The audiogram of a patient with difficulty in hearing is given below. What is your interpretation?",
+    "options": [
+      "Left-sided conductive deafness",
+      "Left-sided sensorineural deafness",
+      "Right-sided conductive deafness",
+      "Right-sided sensorineural deafness"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Blue color indicates the left ear.\n• The symbol '[' indicates bone conduction (BC) and 'x' indicates air conduction (AC).\n• There is an air-bone gap present with normal bone conduction, which is characteristic of conductive deafness in the left ear.",
+    "image": "/images/ent/ch17_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "A middle-aged woman presents to the ENT OPD with complaints of difficulty in hearing. A pure tone audiometry test is performed and the result is given below. What is the interpretation?",
+    "options": [
+      "Left-sided conductive deafness",
+      "Left-sided sensorineural deafness",
+      "Right-sided conductive deafness",
+      "Right-sided sensorineural deafness"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Red color indicates the right ear.\n• Both air conduction (O) and bone conduction (<) thresholds are greater than 25 dB and overlap without an air-bone gap.\n• This pattern is diagnostic of sensorineural hearing loss in the right ear.",
+    "image": "/images/ent/ch17_fig2.png"
+  },
+  {
+    "id": 3,
+    "question": "The audiogram of a patient who presented with a gradually progressive hearing loss is given below. Which among the following would be the most likely diagnosis?",
+    "options": [
+      "Prebyacusis",
+      "Ototoxicity",
+      "Noise induced hearing loss",
+      "Early stages of Meniere's disease"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Early stages of Meniere's disease typically present with an up-sloping or rising audiometric curve, affecting lower frequencies first.\n• In contrast, presbyacusis, ototoxicity, and noise-induced hearing loss characteristically show down-sloping curves affecting higher frequencies first.",
+    "image": "/images/ent/ch17_fig3.png"
+  },
+  {
+    "id": 4,
+    "question": "A 25-year-old woman presented with hearing loss that developed shortly after her first pregnancy. Her audiometry report is given below. What is the diagnosis?",
+    "options": [
+      "Ototoxicity",
+      "Meniere disease",
+      "Otosclerosis",
+      "Noise induced hearing loss"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Post-pregnancy progressive conductive hearing loss with Carhart's notch (dip in bone conduction at 2000 Hz) is classic for otosclerosis.\n• Otosclerosis is an autosomal dominant condition involving the otic capsule that often worsens during hormonal changes like pregnancy.",
+    "image": "/images/ent/ch17_fig4.png"
+  },
+  {
+    "id": 5,
+    "question": "A prisoner who was brought to the hospital with deafness after a brawl with another inmate is suspected of malingering. Which of the following tests can be used to assess the authenticity of his complaints?",
+    "options": [
+      "Pure-tone audiometry",
+      "Speech audiometry",
+      "Impedance audiometry",
+      "Tone decay"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Impedance audiometry includes objective tests like tympanometry and acoustic reflex measurements.\n• A malingerer claiming total deafness on pure-tone audiometry will still elicit a positive acoustic reflex."
+  },
+  {
+    "id": 6,
+    "question": "A patient with hearing loss is being evaluated with the following instrument. What is the frequency of the probe used?",
+    "options": [
+      "220 Hz",
+      "446 Hz",
+      "512 Hz",
+      "128 Hz"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The instrument shown is used for impedance audiometry (tympanometer).\n• The standard probe tone frequency utilized in impedance audiometry is 220 Hz.",
+    "image": "/images/ent/ch17_fig5.png"
+  },
+  {
+    "id": 7,
+    "question": "The tympanogram of a young patient who presented with a progressive hearing loss is given below. Which of the following is the most likely diagnosis?",
+    "options": [
+      "Thin and lax tympanic membrane",
+      "Otosclerosis",
+      "Ossicular discontinuity",
+      "Serous otitis media"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The tympanogram shows an As type curve, indicating normal middle ear pressure with reduced compliance.\n• An As-type tympanogram is characteristically seen in otosclerosis.",
+    "image": "/images/ent/ch17_fig6.png"
+  },
+  {
+    "id": 8,
+    "question": "Using impedance audiometry, stapedial reflexes are being assessed in a child with cranial nerve palsy. Which of the following cranial nerves is being tested here?",
+    "options": [
+      "6th and 8th cranial nerves",
+      "5th and 7th cranial nerves",
+      "7th and 8th cranial nerves",
+      "6th and 7th cranial nerves"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The stapedial reflex arc involves the 8th cranial nerve (vestibulocochlear) for the afferent limb.\n• The efferent limb of the stapedial reflex is carried by the 7th cranial nerve (facial)."
+  },
+  {
+    "id": 9,
+    "question": "What is the instrument shown below?",
+    "options": [
+      "Meniette device",
+      "Barany noise box",
+      "Portable audiometer",
+      "Higginson apparatus"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The instrument shown is Barany's noise box.\n• It is used to deliver masking noise to the non-test ear during bone conduction audiometry.",
+    "image": "/images/ent/ch17_fig7.png"
+  },
+  {
+    "id": 10,
+    "question": "A woman is brought by her son to the ENT OPD due to hearing problems. He says that she always requests him to speak loud and whenever he speaks slightly louder, she tells him to stop shouting. Which of the following is the likely cause for this patient's condition?",
+    "options": [
+      "Middle ear pathology",
+      "Cochlear pathology",
+      "Retrocochlear disease",
+      "External ear pathology"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The phenomenon where an increase in sound intensity leads to a disproportionate and rapid growth in loudness is known as recruitment.\n• Recruitment is a hallmark feature of cochlear pathology, such as Meniere's disease and presbyacusis."
+  },
+  {
+    "id": 11,
+    "question": "Patient with hearing loss undergoes speech audiometry whose report is given below. What is it suggestive of?",
+    "options": [
+      "Normal finding",
+      "Cochlear pathology",
+      "Retrocochlear disease",
+      "Conductive deafness"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The speech audiometry curve shows a roll-over phenomenon, where speech discrimination scores drop at higher intensities.\n• A roll-over score is characteristic of retrocochlear hearing loss.",
+    "image": "/images/ent/ch17_fig8.png"
+  },
+  {
+    "id": 12,
+    "question": "A middle-aged woman presents to you with a progressive hearing loss accompanied by tinnitus. An MRI of the patient with gadolinium contrast is given below. Which of the following results is consistent with the diagnosis?",
+    "options": [
+      "<25 dB decay in threshold tone decay test",
+      "SISI score 70 - 100%",
+      "Presence of otoacoustic emissions",
+      "Presence of recruitment phenomenon"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical presentation and MRI findings are diagnostic of vestibular schwannoma (retrocochlear lesion).\n• Otoacoustic emissions can be preserved in retrocochlear pathologies and serve as a consistent feature in such cases."
+  },
+  {
+    "id": 13,
+    "question": "What does summating potential in electrocochleography indicate?",
+    "options": [
+      "Electrical activity of cochlea",
+      "Electrical activity of hair cells",
+      "Electrical activity of distal part of auditory nerve",
+      "Sum of all the above"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Electrocochleography (ECoG) measures three main parameters: cochlear microphonics, summating potential, and action potential.\n• Summating potential (SP) specifically reflects the electrical activity of the hair cells within the organ of Corti."
+  },
+  {
+    "id": 14,
+    "question": "A preterm neonate with an Apgar score of 4 at 5 minutes of birth undergoes otoacoustic emission study. Which of the following is false about this test?",
+    "options": [
+      "Otoacoustic emissions are generated by inner hair cells",
+      "It is used as a screening test for hearing loss in infants",
+      "Spontaneous type is present in 50% of normal individuals",
+      "Evoked type is present in all individuals with normal hearing"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Otoacoustic emissions (OAEs) are actually generated by the outer hair cells of the cochlea, not the inner hair cells.\n• OAEs are widely used as rapid, objective screening tools for hearing impairment in high-risk neonates."
+  },
+  {
+    "id": 15,
+    "question": "Wave V in brainstem evoked response audiometry is produced by which of the following structures?",
+    "options": [
+      "Superior olivary complex",
+      "Lateral lemniscus",
+      "Inferior colliculus",
+      "Distal part of cochlear nerve"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Brainstem evoked response audiometry (BERA) generates successive waves corresponding to specific levels of the auditory pathway.\n• Wave V is primarily produced by the lateral lemniscus and/or the inferior colliculus."
+  },
+  {
+    "id": 16,
+    "question": "A patient undergoes hearing assessment using cortical evoked response audiometry. Which of the following is false regarding this test?",
+    "options": [
+      "Recording is made from cortical potentials",
+      "Click stimulus is used",
+      "Not suitable for children",
+      "Response is frequency specific"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Cortical evoked response audiometry (CERA) utilizes tone bursts or tone stimuli rather than click stimuli.\n• CERA records late cortical potentials and requires the patient to remain awake and still, making it unsuitable for young children."
+  },
+  {
+    "id": 17,
+    "question": "As a medical officer in an occupational health program, you encounter an employee with hearing loss. You are suspicious that he is faking it to claim compensation. Which of the following tests is least useful in this scenario?",
+    "options": [
+      "Stenger test",
+      "Lombard test",
+      "Stapedial reflex",
+      "Rinne test"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Rinne test is a subjective tuning fork test easily manipulated by a malingerer and is unreliable for detecting non-organic hearing loss.\n• Tests like the Stenger test, Lombard test, and acoustic reflex measurements are specifically designed to detect malingering."
+  },
+  {
+    "id": 18,
+    "question": "While performing a caloric test, what type of nystagmus would you expect on cold water irrigation?",
+    "options": [
+      "Horizontal nystagmus towards the same side",
+      "Vertical nystagmus towards the same side",
+      "Horizontal nystagmus towards the opposite side",
+      "Vertical nystagmus towards the opposite side"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• During caloric testing, cold water irrigation induces a convective current that moves the endolymph away from the ampulla.\n• This results in a horizontal nystagmus beating towards the opposite (unstimulated) side, following the COWS mnemonic (Cold-Opposite, Warm-Same)."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following are the objective tests for the hearing?",
+    "options": [
+      "1, 2, and 4",
+      "1, 2, and 3",
+      "2, 3, and 4",
+      "1, 2, 3, and 4"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Objective tests for hearing do not rely on conscious patient responses and include tests like BERA, OAE, and tympanometry.\n• Pure tone audiometry (PTA) is a subjective test because it requires active patient participation and response to pure tone stimuli.\n• Tympanometry is an objective test specifically measuring the middle ear and eustachian tube function by assessing compliance of the tympanic membrane."
+  }
+]

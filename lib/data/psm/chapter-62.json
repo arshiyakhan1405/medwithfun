@@ -1,0 +1,227 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is true about simple random sampling?",
+    "options": [
+      "It is the sampling method of choice for heterogenous population",
+      "Members are selected without specifying any criteria for selection",
+      "Every 5th or 10th member is picked at regular interval",
+      "Population is first divided into strata then sampled randomly"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• In simple random sampling, samples are drawn such that every element in a population has equal chances of being included.\n• Members are selected without specifying any restrictive criteria."
+  },
+  {
+    "id": 2,
+    "question": "A study on the prevalence of diabetes was conducted and the sampling method shown below was used. Identify the sampling method used.",
+    "options": [
+      "Simple random",
+      "Cluster",
+      "Systematic",
+      "Stratified random"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The population is separated into homogeneous sub-groups and random samples are drawn from each group.\n• This defines stratified random sampling.",
+    "image": "/images/psm/ch62_fig1.png"
+  },
+  {
+    "id": 3,
+    "question": "Which of the following is incorrect about cluster sampling?",
+    "options": [
+      "Clusters are created based on similarities",
+      "It is a two stage sampling",
+      "It is cheaper than most other methods",
+      "It is a method used for rapid assessment"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• In cluster sampling, clusters are created randomly, not based on similarities (which is characteristic of stratified random sampling)."
+  },
+  {
+    "id": 4,
+    "question": "Which sampling method is used for assessing the immunization status of children under the immunization program?",
+    "options": [
+      "Systematic sampling",
+      "Cluster sampling",
+      "Group sampling",
+      "Stratified random sampling"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Cluster sampling is the method of choice for immunization programs to assess vaccination coverage in communities."
+  },
+  {
+    "id": 5,
+    "question": "A research is being conducted to assess the nutritional status of the children in a particular district. For this purpose, 2 children are randomly selected from every school in the district. What is this type of sampling known as?",
+    "options": [
+      "Simple random",
+      "Systematic random",
+      "Stratified random",
+      "Cluster"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• In cluster sampling technique, the sub-groups or clusters (like schools) occur naturally.\n• Samples are randomly chosen from these naturally occurring clusters."
+  },
+  {
+    "id": 6,
+    "question": "In which of the following sampling techniques is design effect used?",
+    "options": [
+      "Simple random",
+      "Stratified random",
+      "Cluster",
+      "Systematic random"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The design effect (DEFF) is used in cluster sampling to account for design structure and correlation within clusters when calculating sample size."
+  },
+  {
+    "id": 7,
+    "question": "Simple random sampling is ideal for which of the following study groups?",
+    "options": [
+      "A study being conducted on all vaccinated people of an area",
+      "A study on occupational exposure in all workers of the same factory",
+      "A study being conducted on prevalence of acute gastroenteritis in all school children of an area",
+      "A study on prevalence of hypertension in men aged 50-75 years in an area"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Simple random sampling is ideal for a homogeneous population since workers of the same factory share similar characteristics.\n• Heterogeneous populations require stratified or cluster sampling."
+  },
+  {
+    "id": 8,
+    "question": "In a study, first schools were sampled, then sections and finally students. What is this type of sampling known as?",
+    "options": [
+      "Stratified sampling",
+      "Snowball sampling",
+      "Systematic sampling",
+      "Multistage sampling"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Multistage sampling involves taking samples in stages using successively smaller units at each stage (e.g., schools -> sections -> students)."
+  },
+  {
+    "id": 9,
+    "question": "For an epidemiological study, sampling was done as shown below. What is this type of sampling known as?",
+    "options": [
+      "Cluster sampling",
+      "Simple random sampling",
+      "Stratified random sampling",
+      "Systematic sampling"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Systematic sampling involves following a systematic pattern, such as selecting every nth subject from a list or location.",
+    "image": "/images/psm/ch62_fig2.png"
+  },
+  {
+    "id": 10,
+    "question": "In a study, subjects were assigned according to the potential factor that will influence the outcome of the study. What is this type of sampling known as?",
+    "options": [
+      "Stratified",
+      "Systematic",
+      "Simple",
+      "Cluster"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• In stratified sampling, the population is divided into homogeneous strata based on potential confounding or influencing factors before random selection."
+  },
+  {
+    "id": 11,
+    "question": "Identify the given statistical plot.",
+    "options": [
+      "Forest plot",
+      "Funnel plot",
+      "Stem-and-leaf plot",
+      "Box and Whisker plot"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A stem-and-leaf plot organizes numerical data by splitting each data value into a stem (leading digit) and a leaf (last digit).",
+    "image": "/images/psm/ch62_fig3.png"
+  },
+  {
+    "id": 12,
+    "question": "Identify the type of statistical plot shown below.",
+    "options": [
+      "Funnel plot",
+      "Forest plot",
+      "McNemar plot",
+      "Spot map"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The image shows a symmetric funnel plot used in meta-analyses.",
+    "image": "/images/psm/ch62_fig4.png"
+  },
+  {
+    "id": 13,
+    "question": "The plot from the data obtained from a study is shown below. Which of the following results in this type of plot?",
+    "options": [
+      "Sampling error",
+      "Berkesonian bias",
+      "Large sample size of people",
+      "Publication bias"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• An asymmetric funnel plot typically indicates publication bias or other reporting biases in meta-analyses.",
+    "image": "/images/psm/ch62_fig5.png"
+  },
+  {
+    "id": 14,
+    "question": "Results of various studies carried out to study the role of smoking in breast cancer are plotted below. Identify the plot.",
+    "options": [
+      "McNemar plot",
+      "Box-and-whisker plot",
+      "Forest plot",
+      "Fisher's exact plot"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A forest plot is used to graphically display the results of individual studies included in a meta-analysis.",
+    "image": "/images/psm/ch62_fig6.png"
+  },
+  {
+    "id": 15,
+    "question": "A study was done to assess the risk factors for breast cancer in 100 females from urban cities. A statistical group and analysis are shown below. The values indicate the odds ratio and the 95% confidence interval. How many risk factors may be ascertained from the statistical analysis of the research?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Risk factors are identified when the odds ratio is > 1 and the 95% confidence interval does not cross 1.0.\n• Based on the data, early menarche, BRCA mutation, and obesity qualify as statistically significant risk factors (total 3).",
+    "image": "/images/psm/ch62_fig7.png"
+  },
+  {
+    "id": 16,
+    "question": "Identify the following statistical plot.",
+    "options": [
+      "Fisher's box plot",
+      "Stem and leaf plot",
+      "Box-and-whisker plot",
+      "McNemar's plot"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The given plot represents a box-and-whisker plot, which summarizes data distributions through quartiles.",
+    "image": "/images/psm/ch62_fig8.png"
+  },
+  {
+    "id": 17,
+    "question": "What is Dixon's Q test used for?",
+    "options": [
+      "Outliers",
+      "Interquartile range",
+      "Difference of proportions",
+      "Medians"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Dixon's Q test is a statistical test used for the identification and rejection of outliers in normally distributed small datasets."
+  },
+  {
+    "id": 18,
+    "question": "Regarding the given box-whisker plot, the true statement is:",
+    "options": [
+      "Mean > Median > Mode",
+      "Mode > Median > Mean",
+      "Mode = Mean = Median",
+      "Peaked symmetrical distribution"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A box-and-whisker plot that shows a positive (right) skewness follows the relationship: Mean > Median > Mode.",
+    "image": "/images/psm/ch62_fig9.png"
+  }
+]

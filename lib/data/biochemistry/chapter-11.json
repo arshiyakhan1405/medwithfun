@@ -1,0 +1,170 @@
+[
+  {
+    "id": 1,
+    "question": "Where does the ornithine cycle take place?",
+    "options": [
+      "Cytoplasm",
+      "Mitochondria",
+      "Cytoplasm and mitochondria",
+      "Cytoplasm and nucleus"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The urea cycle (ornithine cycle / Krebs-Henseleit cycle) takes place in both the mitochondria and the cytoplasm.\n• The first two enzymes, carbamoyl phosphate synthetase I and ornithine transcarbamoylase, are located in the mitochondria.\n• The remaining enzymes (argininosuccinate synthetase, argininosuccinate lyase, and arginase) reside in the cytoplasm.\n• Other metabolic pathways occurring in both compartments include heme synthesis and gluconeogenesis."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following allosteric activators are deficient in a patient with no activity of carbamoyl phosphate synthetase I?",
+    "options": [
+      "Alanine",
+      "N-Acetyl glutamate",
+      "Ornithine",
+      "Citrulline"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• N-acetylglutamate (NAG) is an essential, obligate allosteric activator of carbamoyl phosphate synthetase I (CPS I).\n• CPS I catalyzes the rate-limiting step of the urea cycle in mitochondria.\n• Absence or deficiency of NAG results in a complete lack of CPS I activity, causing severe hyperammonemia."
+  },
+  {
+    "id": 3,
+    "question": "A 3-month-old child presented with vomiting, irritability, and lethargy. He was then diagnosed with a urea cycle disorder that is inherited as an X-linked recessive disorder. What is the likely diagnosis?",
+    "options": [
+      "Citrullinemia",
+      "Hyperammonemia type I",
+      "Hyperammonemia type II",
+      "Argininosuccinic aciduria"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Hyperammonemia type II is caused by deficiency of ornithine transcarbamoylase (OTC).\n• It is the most common urea cycle disorder and the only one inherited in an X-linked recessive manner (others are autosomal recessive).\n• Hallmark laboratory findings include hyperammonemia, high glutamine, low citrulline, and significantly elevated urinary orotic acid."
+  },
+  {
+    "id": 4,
+    "question": "An infant was admitted with failure to thrive. His reports show hypoglycemia, high glutamine, and uracil levels in urine. Gastric tube feeding was not tolerated and the child became comatose. Parenteral dextrose was given after which the child recovered in 24 hours. What is the likely enzyme defect?",
+    "options": [
+      "Carbamoyl phosphate synthase I",
+      "Ornithine transcarbamoylase",
+      "Argininosuccinate synthase",
+      "Argininosuccinate lyase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Deficiency of ornithine transcarbamoylase (OTC) causes accumulation of carbamoyl phosphate within mitochondria.\n• Excess carbamoyl phosphate spills into the cytoplasm and enters pyrimidine synthesis, leading to high levels of orotic acid and uracil in blood and urine.\n• Transamination is impaired due to failure to regenerate glutamate, leading to defective gluconeogenesis and hypoglycemia."
+  },
+  {
+    "id": 5,
+    "question": "Deficiency of arginosuccinate synthetase results in ______.",
+    "options": [
+      "Hyperargininemia",
+      "Argininosuccinic aciduria",
+      "Citrullinemia",
+      "Hyperammonemia type 1"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Deficiency of argininosuccinate synthetase (ASS) leads to classical Citrullinemia (Type I).\n• As a result, citrulline accumulates in large quantities in blood, urine, and CSF along with ammonia.\n• Argininosuccinic aciduria is due to argininosuccinate lyase deficiency, hyperargininemia is due to arginase deficiency, and hyperammonemia type 1 is caused by CPS I deficiency."
+  },
+  {
+    "id": 6,
+    "question": "The two nitrogen atoms in urea are derived from which of the following?",
+    "options": [
+      "Ammonia and Glutamate",
+      "Ammonia and Aspartate",
+      "Glutamine and Arginine",
+      "Aspartate and Arginine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Urea contains two nitrogen atoms.\n• One nitrogen atom is supplied by free ammonia (incorporated via carbamoyl phosphate by CPS I).\n• The second nitrogen atom is donated by aspartate (incorporated via argininosuccinate synthetase)."
+  },
+  {
+    "id": 7,
+    "question": "Urea cycle and Krebs cycle are linked at______.",
+    "options": [
+      "Arginine",
+      "Ornithine",
+      "Fumarate",
+      "Oxaloacetate"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The urea cycle and Krebs cycle (TCA cycle) are linked via fumarate.\n• Cleavage of argininosuccinate by argininosuccinate lyase produces arginine and fumarate.\n• Fumarate then enters the Krebs cycle, where it is hydrated to malate by fumarase."
+  },
+  {
+    "id": 8,
+    "question": "A neonate was brought to the emergency room with lethargy and failure to thrive. A microscopic image of his hair strand is shown below. Which of the given enzymes may be deficient in this patient?",
+    "options": [
+      "Arginosuccinate lyase",
+      "Arginase",
+      "Fumarase",
+      "Tyrosinase"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Argininosuccinate lyase deficiency (argininosuccinic aciduria) is classically associated with trichorrhexis nodosa (brittle, tufted hair showing nodes and longitudinal splitting).\n• Clinical presentation includes neonatal hyperammonemia, lethargy, poor feeding, seizures, and characteristic fragile hair."
+  },
+  {
+    "id": 9,
+    "question": "A neonate was brought with tachypnoea and feeding difficulties 2 days after birth. Later he developed focal seizures that progressed to coma. The plasma ammonia level is 300 µg/dL. The argininosuccinate level is high but the arginine level is low. What is the enzyme deficiency?",
+    "options": [
+      "Argininosuccinate synthetase",
+      "Argininosuccinate lyase",
+      "Arginase",
+      "Carbamoyl phosphate synthetase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Marked elevation of argininosuccinate along with low arginine levels indicates a block in the step converting argininosuccinate to arginine.\n• This reaction is catalyzed by argininosuccinate lyase (ASL).\n• Deficiency leads to argininosuccinic aciduria, manifesting with early neonatal hyperammonemia, seizures, and lethargy."
+  },
+  {
+    "id": 10,
+    "question": "At which step of the urea cycle does hydrolysis occur?",
+    "options": [
+      "Cleavage of arginine",
+      "Formation of arginosuccinate",
+      "Formation of citrulline",
+      "Cleavage of arginosuccinate"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Hydrolysis occurs in the final step of the urea cycle where arginine is cleaved by the hydrolytic enzyme arginase.\n• The addition of a water molecule hydrolyzes arginine into ornithine and urea.\n• Arginase deficiency leads to hyperargininemia with progressive neurological symptoms."
+  },
+  {
+    "id": 11,
+    "question": "A 3-day-old child developed lethargy, poor feeding, and hypotonia. An inborn error of metabolism (IEM) panel was sent. Reports reveal hyperammonemia, hyperornithinemia, and homocitrullinuria. What is the most likely defect?",
+    "options": [
+      "Citrin defect",
+      "Ornithine transporter defect",
+      "Carnitine acyl transferase defect",
+      "Ornithine permease"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The combination of hyperammonemia, hyperornithinemia, and homocitrullinuria defines HHH syndrome.\n• It is an autosomal recessive disorder caused by a mutation in the SLC25A15 gene encoding the mitochondrial ornithine transporter (ORNT1).\n• Failure of ornithine import into the mitochondria impairs the urea cycle and leads to cytosolic accumulation and alternative metabolism."
+  },
+  {
+    "id": 12,
+    "question": "In urea cycle disorders, which of the following can be used to reduce the levels of ammonia?",
+    "options": [
+      "Glutamate",
+      "Phenylbutyrate",
+      "Isoleucine",
+      "L-carnitine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Phenylbutyrate acts as an ammonia scavenger in urea cycle disorders.\n• It is converted to phenylacetate, which conjugates with glutamine to form phenylacetylglutamine, a water-soluble compound excreted in urine.\n• Sodium benzoate acts similarly by conjugating with glycine to form hippurate."
+  },
+  {
+    "id": 13,
+    "question": "All are enzymes involved in the urea cycle except______.",
+    "options": [
+      "Carbamoyl phosphate synthase -ll",
+      "Ornithine transcarbamoylase",
+      "Argininosuccinate Lyase",
+      "Arginase"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Carbamoyl phosphate synthetase II (CPS II) is a cytosolic enzyme involved in de novo pyrimidine synthesis, not the urea cycle.\n• Carbamoyl phosphate synthetase I (CPS I) is the mitochondrial enzyme that catalyzes the initial rate-limiting step of the urea cycle."
+  },
+  {
+    "id": 14,
+    "question": "In which of the following biological processes is carbamoyl phosphate synthetase I used?",
+    "options": [
+      "Urea cycle",
+      "Purine synthesis",
+      "Pyrimidine synthesis",
+      "Glucuronic pathway"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Carbamoyl phosphate synthetase I (CPS I) is located in mitochondria and functions specifically in the urea cycle to incorporate ammonia into carbamoyl phosphate.\n• CPS II is located in the cytoplasm and is utilized in pyrimidine nucleotide synthesis."
+  }
+]

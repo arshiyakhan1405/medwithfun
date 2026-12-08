@@ -1,0 +1,363 @@
+[
+  {
+    "id": 1,
+    "question": "When is World AIDS day observed?",
+    "options": [
+      "March 24th",
+      "February 4th",
+      "December 1st",
+      "April 25th"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• World AIDS Day is observed globally on December 1st.\n• World Tuberculosis Day is on March 24th.\n• World Cancer Day is on February 4th.\n• World Malaria Day is on April 25th."
+  },
+  {
+    "id": 2,
+    "question": "What are the most common modes of transmission of HIV in India in descending order?",
+    "options": [
+      "Transplacental, homosexual, heterosexual",
+      "Homosexual, heterosexual, transplacental",
+      "Heterosexual, transplacental, homosexual",
+      "Heterosexual, homosexual, transplacental"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Heterosexual transmission is the most common mode of HIV transmission in India (83.7%), followed by injecting drug users (5.6%), transplacental transmission (3.8%), and homosexual contact (2.5%)."
+  },
+  {
+    "id": 3,
+    "question": "Health care workers will require post-exposure prophylaxis after exposure to which of the following body fluids of an HIV patient?",
+    "options": [
+      "Tears",
+      "Urine",
+      "Saliva",
+      "Menstrual blood"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Exposure to blood, especially menstrual blood of an HIV-positive patient, carries a significant risk and requires post-exposure prophylaxis.\n• Tears, non-blood-stained saliva, urine, and sweat do not pose a significant risk and do not require prophylaxis."
+  },
+  {
+    "id": 4,
+    "question": "As per WHO staging of HIV, which of the following HIV-positive patients cannot be classified as stage IV?",
+    "options": [
+      "A 29-year-old man diagnosed with cerebral toxoplasmosis",
+      "A 56-year-old woman with significant weight loss and muscle wasting",
+      "A 43-year-old lady being treated for Pneumocystis pneumonia",
+      "A 32-year-old man with oral candidiasis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Oral candidiasis is classified under WHO stage 3, not stage 4 of HIV.\n• Cerebral toxoplasmosis, HIV wasting syndrome, and Pneumocystis pneumonia are all classified under WHO stage 4."
+  },
+  {
+    "id": 5,
+    "question": "A 45-year man with a high-risk sexual history now presents with prolonged fever for the past 1.5 months. On examination, the following finding is noted. Which one of the following additional features is required to diagnose this patient with AIDS?",
+    "options": [
+      "Generalised lymphadenopathy > 1 month",
+      "Generalized pruritic dermatitis",
+      "Chronic diarrhea > 1 month",
+      "Persistent cough > 1 month"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Prolonged fever for more than 1 month along with weight loss > 10% of body weight represents a major sign.\n• According to WHO clinical criteria for AIDS in adults, diagnosis requires at least 2 major signs and 1 minor sign.\n• Chronic diarrhea > 1 month is a major sign."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following is incorrect regarding the epidemiology of HIV?",
+    "options": [
+      "HIV infected infants and children do not progress rapidly to AIDS",
+      "Seminal secretions are more infectious than vaginal secretion",
+      "People are infectious during the window period",
+      "HIV prevalence has not exceeded 5% in any subpopulation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Infants and children infected with HIV actually progress rapidly to AIDS.\n• Semen contains a higher concentration of HIV than vaginal or cervical secretions, making it more infectious.\n• Patients are highly infectious during both the window period and advanced stages of infection."
+  },
+  {
+    "id": 7,
+    "question": "In individuals exposed to HIV, within how many hours should prophylaxis be initiated?",
+    "options": [
+      "6 hours",
+      "24 hours",
+      "48 hours",
+      "72 hours"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Post-exposure prophylaxis for HIV should ideally be initiated within 72 hours of exposure.\n• It is recommended to start it as early as possible, preferably within 2 hours."
+  },
+  {
+    "id": 8,
+    "question": "A nurse sustained a needle stick injury while sampling the blood of a patient who is HIV-positive. Which of the following is incorrect?",
+    "options": [
+      "Washing hands with soap and water",
+      "Administration of tenofovir monotherapy",
+      "Measure baseline viral markers of health care worker immediately",
+      "Measure viral markers after 6 weeks"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Triple therapy (tenofovir + lamivudine + dolutegravir) is recommended for HIV post-exposure prophylaxis (PEP), not monotherapy.\n• Immediate washing of the wound with soap and water without scrubbing, baseline testing, and follow-up viral markers are standard protocols."
+  },
+  {
+    "id": 9,
+    "question": "A resident doctor sustained a needlestick injury while sampling blood of a patient who is HIV positive. A decision is taken to offer him post-exposure prophylaxis. Which one of the following would be the best recommendation?",
+    "options": [
+      "Zidovudine + Lamivudine for 4 weeks",
+      "Lamivudine + Tenofovir + Efavirenz for 4 weeks",
+      "Lamivudine + Tenofovir + Dolutegravir for 4 weeks",
+      "Zidovudine + Lamivudine + Nevirapine for 4 weeks"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Preferred PEP regimen consists of a 4-week course of triple therapy containing tenofovir, lamivudine, and dolutegravir."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following HIV-infected patients would you start on cotrimoxazole prophylaxis?",
+    "options": [
+      "A 24-year-old pregnant woman with WHO stage 2 disease.",
+      "A 47-year-old man in a malaria-endemic area with WHO stage 1 disease",
+      "A 2-week-old HIV-exposed infant who is being exclusively breastfed",
+      "A 7-year-old girl with a CD4 count of 400 cells/cubic mm"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Adults and children living with HIV in malaria-endemic areas should receive cotrimoxazole prophylaxis regardless of CD4 count or WHO clinical stage.\n• HIV-exposed infants start at 4-6 weeks of age, not 2 weeks."
+  },
+  {
+    "id": 11,
+    "question": "A 45-year-old man with HIV is being screened for symptoms of TB. He reports no cough, fever, night sweats, or weight loss. What is the next step in management?",
+    "options": [
+      "Start 5 mg/kg/day Isoniazid daily for 9 months",
+      "Prophylaxis does not need to be started",
+      "Rifabutint prophylaxis should be started",
+      "Start weekly dose of rifapentine + isoniazid for 3 months"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Patients with HIV who screen negative for active TB using the 4-symptom screening tool should be given Tuberculosis Preventive Therapy (TPT), such as a weekly dose of rifapentine plus isoniazid for 3 months."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following is true about the 2025 targets of the Global AIDS Strategy for 2021 to 2026?",
+    "options": [
+      "B,E only",
+      "A,B,C only",
+      "A,B,D,E only",
+      "C,D only"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The Global AIDS Strategy sets 95% targets for testing, treatment, and viral suppression, and 90% targets for preventive treatment for TB and other metrics."
+  },
+  {
+    "id": 13,
+    "question": "A 29-year-old man comes to you with complaints of painful swelling in his right groin, as shown below. He gives a history of 3-4 painless ulcers over his penis 4 weeks ago that had resolved on its own. What is the likely causative organism?",
+    "options": [
+      "Haemophilus ducreyi",
+      "Calymmatobacterium granulomatis",
+      "Treponema pallidum",
+      "Chlamydia trachomatis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical scenario and groove sign describe Lymphogranuloma venereum (LGV).\n• LGV is caused by Chlamydia trachomatis (serovars L1, L2, L3), typically presenting with a self-limiting painless genital ulcer followed by painful inguinal lymphadenopathy and bubo formation.",
+    "image": "/images/psm/ch20_fig1.png"
+  },
+  {
+    "id": 14,
+    "question": "Match the following conditions with their causative agents:",
+    "options": [
+      "I-A, II-B, III-D, IV-C",
+      "I-B, II-A, III-C, IV-D",
+      "I-D, II-C, III-A, IV-B",
+      "I-C, II-D, III-B, IV-A"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Pinta is caused by Treponema carateum.\n• Lymphogranuloma venereum is caused by Chlamydia trachomatis.\n• Yaws is caused by Treponema pertenue.\n• Granuloma inguinale is caused by Klebsiella granulomatis."
+  },
+  {
+    "id": 15,
+    "question": "Match the following STDs with their respective incubation periods:",
+    "options": [
+      "I-D, II-B, III-A, IV-C",
+      "I-A, II-C, III-D, IV-B",
+      "I-B, II-A, III-C, IV-D",
+      "I-C, II-D, III-B, IV-A"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Syphilis: 10-90 days.\n• Chlamydiosis: 7-21 days.\n• Donovanosis: 3-40 days.\n• Chancroid: 2-3 days."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following is not a part of case detection in STDs?",
+    "options": [
+      "Screening",
+      "Contact tracing",
+      "Cluster testing",
+      "Notification"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Case detection strategies for STDs include screening, contact tracing, and cluster testing.\n• Notification is generally part of surveillance and reporting rather than active case detection."
+  },
+  {
+    "id": 17,
+    "question": "A 32-year-old man is diagnosed with syphilis. On probing, he gives you the information of other people in the same sociosexual environment as him. You then refer all these people for testing. What is this method of case detection?",
+    "options": [
+      "Contact testing",
+      "High-risk screening",
+      "Selective screening",
+      "Cluster testing"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Cluster testing involves identifying and testing individuals who move in the same sociosexual environment as the index patient."
+  },
+  {
+    "id": 18,
+    "question": "A 29-year-old man with urethral discharge is treated with the grey kit. This treatment is effective for the control of which of the following organisms?",
+    "options": [
+      "Neisseria gonorrhoeae and Herpes genitalis",
+      "Chlamydia trachomatis and Herpes genitalis",
+      "Neisseria gonorrhoeae and Chlamydia trachomatis",
+      "Neisseria gonorrhoeae and Treponema pallidum"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The grey kit (syndromic management treatment) is specifically used for urethral discharge caused by Neisseria gonorrhoeae and Chlamydia trachomatis."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following is false about the epidemiology of leprosy?",
+    "options": [
+      "Increased prevalence in childhood indicates that the disease is active and spreading.",
+      "Multibacillary cases are the most infectious in the community",
+      "Bacterial load is highest in patients with tuberculoid leprosy",
+      "Seldom may be transmitted by insect vectors"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Bacterial load is highest in patients with lepromatous leprosy, not tuberculoid leprosy.\n• Multibacillary cases (lepromatous and borderline lepromatous) are the main source of infection in the community.\n• Increased prevalence in childhood indicates active disease transmission.\n• Transmission via insect vectors is extremely rare and clinically insignificant."
+  },
+  {
+    "id": 20,
+    "question": "Elimination of leprosy in India is defined as the prevalence of :",
+    "options": [
+      "< 1 per 1000",
+      "< 1 per 10,000",
+      "< 5 per 1000",
+      "< 5 per 10,000"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Elimination of leprosy as a public health problem is defined globally and in India as a prevalence rate of less than 1 case per 10,000 population."
+  },
+  {
+    "id": 21,
+    "question": "What is the prevalence of leprosy in India per 10,000?",
+    "options": [
+      "More than 1",
+      "0.66",
+      "0.71",
+      "0.41"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The recorded prevalence of leprosy in India was approximately 0.41 per 10,000 population."
+  },
+  {
+    "id": 22,
+    "question": "The Ridley Jopling classification for leprosy uses which of the following parameters?",
+    "options": [
+      "Clinical, bacteriological, immunological, epidemiological",
+      "Clinical, bacteriological, immunological, therapeutic",
+      "Clinical, bacteriological, immunological, histological",
+      "Clinical , immunological, epidemiological, operational"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The Ridley-Jopling classification system for leprosy incorporates clinical, bacteriological, immunological, and histological parameters."
+  },
+  {
+    "id": 23,
+    "question": "A pathologist is studying the split skin smears taken from 4 sites of a leprosy patient. The following findings are noted in the samples. What is the bacteriological index?",
+    "options": [
+      "3.5",
+      "4.5",
+      "5.5",
+      "2.5"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The Bacteriological Index (BI) is calculated by taking the sum of the logarithmic indices of all sites examined and dividing by the number of sites.\n• BI = (1 + 1 + 6 + 6) / 4 = 14 / 4 = 3.5."
+  },
+  {
+    "id": 24,
+    "question": "The lepromin test was performed on a patient with suspected leprosy. When will you ask him to come back for interpretation of the test results?",
+    "options": [
+      "After 24 hrs and on 3rd day",
+      "After 48hrs and on 7th day",
+      "After 48 hrs and on 21st day",
+      "After 24 hrs and on 45th day"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The lepromin test involves two readings: the early Fernandez reaction (read at 48 hours) and the late Mitsuda reaction (read on the 21st day/3-4 weeks)."
+  },
+  {
+    "id": 25,
+    "question": "Which of the following is false about the lepromin test?",
+    "options": [
+      "It is negative in most children in the first 4 months of life",
+      "It can be used as a diagnostic test",
+      "It is used to classify leprosy cases",
+      "False positive may be seen in those who underwent BCG vacination"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The lepromin test is not a diagnostic test because it can be positive in healthy individuals.\n• It is solely used for classification, assessing immune status, and determining prognosis.\n• False positives can occur in individuals who have received BCG vaccination."
+  },
+  {
+    "id": 26,
+    "question": "A group of public health workers is trying to identify trachoma cases at an ophthalmology camp. Which of the following is the best index to assess for trachoma inflammation?",
+    "options": [
+      "Follicles on the upper tarsal conjuctiva",
+      "Limbal follicles and Herbert's pits",
+      "Presence of trichiasis and entropion",
+      "Vascular pannus at the superior limbus"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Follicles on the upper tarsal conjunctiva are the primary and best epidemiological index for assessing active trachomatous inflammation."
+  },
+  {
+    "id": 27,
+    "question": "Which of the following is true about the organisms causing trachoma?",
+    "options": [
+      "Morax- Axenfeld bacillus is the most widespread",
+      "Gonococcus is the most dangerous organism contributing to the disease process",
+      "Koch-Weeks bacillus is the most innocuous",
+      "C. trachomatis type D commonly causes permanent visual damage"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Gonococcus is considered the most dangerous organism contributing to ocular disease severity.\n• Trachoma is caused by Chlamydia trachomatis types A, B, and C.\n• Types D through K cause inclusion conjunctivitis and rarely lead to permanent vision loss."
+  },
+  {
+    "id": 28,
+    "question": "The elimination of neonatal tetanus is defined as:",
+    "options": [
+      "< 1 case / 100 live births",
+      "< 1 case / 1000 live births",
+      "< 1 case / 10,000 live births",
+      "< 1 case / 1,00,000 live births"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Elimination of neonatal tetanus is defined as less than 1 case of neonatal tetanus per 1,000 live births in every district."
+  },
+  {
+    "id": 29,
+    "question": "Which of the following diseases is called the 8th day disease?",
+    "options": [
+      "Trench fever",
+      "Pertussis",
+      "Tetanus",
+      "Scarlet fever"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Neonatal tetanus is often called the 8th day disease because clinical symptoms classically manifest around the 7th or 8th day of life due to umbilical cord infection."
+  },
+  {
+    "id": 30,
+    "question": "A 13-year-old girl is brought to the casualty a few hours after being injured by a rusty knife. According to her parents, her course of tetanus vaccination was completed 7 years ago. What is the next best step in management?",
+    "options": [
+      "Full course of tetanus toxoid",
+      "Single dose of tetanus toxoid",
+      "Human tetanus immunoglobulin",
+      "Human tetanus immunoglobulin and single dose of toxoid"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• For a contaminated wound in a patient whose last primary tetanus vaccination was 5-10 years ago, WHO guidelines recommend giving a single booster dose of tetanus toxoid alone (Category B)."
+  }
+]

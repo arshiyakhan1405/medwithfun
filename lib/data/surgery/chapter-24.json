@@ -1,0 +1,438 @@
+[
+  {
+    "id": 1,
+    "question": "A 50-year-old woman underwent a screening colonoscopy. A single polyp is found, resected, and sent for histopathological examination. Which of the following biopsy findings will have the highest risk of malignancy?",
+    "options": [
+      "Villous adenoma",
+      "Hyperplastic polyps",
+      "Inflammatory polyps",
+      "Tubular adenoma"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Adenomatous polyps can be tubular, tubulovillous, or villous adenomas.\n• Among these, tubular adenoma has the lowest risk and villous adenoma has the highest risk of malignancy."
+  },
+  {
+    "id": 2,
+    "question": "During a colonoscopy on a 58-year-old female patient, a smooth nodular polyp is found and excised. The microscopic image is given. Choose the incorrect statement regarding the polyp.",
+    "options": [
+      "Most common type of polyp",
+      "More common in recto-sigmoid region",
+      "Usually seen in the 6th and 7th decade of life",
+      "Malignant transformation takes place within 5 years"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Hyperplastic polyps have elongated crypts (serrated or star-shaped appearance).\n• They are the most common type of colorectal polyps, mostly seen in the 6th and 7th decades, with over 90% occurring in the rectosigmoid region.\n• They have no malignant potential.",
+    "image": "/images/surgery/ch24_fig1.png"
+  },
+  {
+    "id": 3,
+    "question": "The biopsy of a polyp reported dysplasia up to the colonic submucosa. Classify this lesion using Haggitt's classification:",
+    "options": [
+      "Level 1",
+      "Level 2",
+      "Level 3",
+      "Level 4"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• According to Haggitt's classification, a polyp invading the submucosa comes under level 4."
+  },
+  {
+    "id": 4,
+    "question": "A 35-year-old patient undergoes a screening colonoscopy after his brother was diagnosed with colorectal cancer. Which of the following, if detected, does not indicate a risk of developing colon cancer?",
+    "options": [
+      "Villous adenomas in the ascending colon",
+      "More than 100 polyps in the transverse and descending colon",
+      "Inflammatory polyps in the sigmoid colon and rectum",
+      "Sessile serrated adenomatous polyps in the sigmoid colon"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Inflammatory polyps (pseudopolyps) are not premalignant and are commonly seen in inflammatory bowel disease, amebic colitis, ischemic colitis, and schistosomonal colitis."
+  },
+  {
+    "id": 5,
+    "question": "A 12-year-old is brought to the emergency with features of intestinal obstruction. An ultrasound reveals a target sign, suggesting intussusception. On closer examination, her palm and oral mucosa are spotted with multiple 1-2 mm blue-gray macules. What is the most likely diagnosis?",
+    "options": [
+      "Turcot syndrome",
+      "Lynch syndrome",
+      "Peutz-Jegher's syndrome",
+      "Cowden syndrome"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Peutz-Jeghers syndrome is characterized by hamartomatous polyps of the intestinal tract and hyperpigmentation of the buccal mucosa, lips, and digits.\n• Intestinal intussusception is a common presentation due to hamartomatous polyps serving as a lead point."
+  },
+  {
+    "id": 6,
+    "question": "Ophthalmoscopy performed on a 14-year-old boy had the given incidental finding. Family history revealed that his grandfather had colon cancer and an aunt was diagnosed with endometrial carcinoma. Genetic testing confirmed APC gene mutation. Which of the following is false about his condition?",
+    "options": [
+      "Condition can be passed on to his daughter in the future",
+      "Mutation of APC gene is on chromosome 15",
+      "100-10,000s of colonic polyps may develop",
+      "Prophylactic surgery is indicated"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Familial adenomatous polyposis (FAP) is an autosomal dominant condition caused by mutation of the APC gene located on the long arm of chromosome 5 (5q21), not chromosome 15.\n• It is characterized by >100 adenomatous polyps with a 100% lifetime risk of cancer.",
+    "image": "/images/surgery/ch24_fig2.png"
+  },
+  {
+    "id": 7,
+    "question": "All of the following are gastrointestinal manifestations seen in patients with FAP except:",
+    "options": [
+      "Gastric and duodenal polyps",
+      "Fundal gland hyperplasia in gastric polyp",
+      "Ampullary carcinoma",
+      "Esophageal carcinoma"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Esophageal carcinoma is not associated with FAP.\n• FAP is associated with gastric and duodenal polyps, fundal gland hyperplasia, and duodenal ampullary cancer."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following is not a component of Gardner's syndrome?",
+    "options": [
+      "Desmoid tumors",
+      "Brain tumors",
+      "Osteomas",
+      "Dental abnormalities"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Gardner's syndrome is a variant of FAP that includes osteomas, dental abnormalities, epidermal inclusion cysts, and desmoid tumors, but does not include brain tumors (which are seen in Turcot syndrome)."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following is the most common presentation of abdominal desmoid tumor?",
+    "options": [
+      "Abdominal pain",
+      "Abdominal mass",
+      "Fever",
+      "Rectal prolapse"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Desmoid tumors are locally aggressive fibromatosis lesions that typically manifest as a slowly growing, firm, non-painful, non-tender abdominal mass."
+  },
+  {
+    "id": 10,
+    "question": "A 29-year-old man was brought to the hospital with a history of headache and vomiting for the past 7 days and an episode of a tonic-clonic seizure. The image of the MRI scan is shown below. Colonoscopy revealed numerous polyps in the colon and the rectum which were found to be adenomatous on biopsy. What is the most likely diagnosis?",
+    "options": [
+      "Familial adenomatous polyposis",
+      "Turcot syndrome",
+      "Gardner's syndrome",
+      "Peutz-Jeghers syndrome"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Turcot syndrome is a variant of familial adenomatous polyposis (FAP) characterized by colonic adenomatous polyps combined with central nervous system tumors (such as medulloblastoma or glioblastoma).",
+    "image": "/images/surgery/ch24_fig3.png"
+  },
+  {
+    "id": 11,
+    "question": "Colonoscopy and biopsy on a 35-year-old man revealed hundreds of adenomatous polyps in the entire descending and sigmoid colon. Options for prophylactic surgery are discussed. Which of the following procedures will reduce the occurrence of malignancy the most?",
+    "options": [
+      "Total colectomy with ileorectal anastomosis",
+      "Total colectomy with ileal pouch-anal anastomosis",
+      "Total proctocolectomy with ileal pouch-anal anastomosis",
+      "Total proctocolectomy with end ileostomy"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• To prevent the occurrence of cancer in FAP patients, total proctocolectomy with ileal pouch-anal anastomosis (IPAA) along with resection of the rectal mucosa is the management of choice."
+  },
+  {
+    "id": 12,
+    "question": "A 40-year-old man was recently diagnosed and treated for an autosomal dominant disorder. The gross specimen of his resected colon is given in the image. What is the initial step in screening his 9-year-old child?",
+    "options": [
+      "Genetic testing for APC gene mutation",
+      "Genetic testing for MSH-6 gene mutation",
+      "Routine flexible sigmoidoscopy starting from 10 years of age",
+      "Routine colonoscopy starting from 10 years of age"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• More than 100 colonic polyps are diagnostic of FAP. The initial step in screening children of affected individuals is to perform genetic testing for APC gene mutation.",
+    "image": "/images/surgery/ch24_fig4.png"
+  },
+  {
+    "id": 13,
+    "question": "Which among the following is true about Amsterdam criteria?",
+    "options": [
+      "At least 3 successive generations affected",
+      "At least 2 or more first-degree relatives affected",
+      "At least one case diagnosed before 50 years of age",
+      "All of the above"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• According to the Amsterdam criteria for Lynch syndrome (HNPCC), at least 3 successive generations should not be required, but at least 3 relatives affected (with at least one first-degree relative), and at least one case diagnosed before 50 years of age must be met."
+  },
+  {
+    "id": 14,
+    "question": "What is the most common extra-colonic cancer in patients with a mutation in MMR genes?",
+    "options": [
+      "Gastric carcinoma",
+      "Breast carcinoma",
+      "Endometrial carcinoma",
+      "Ovarian carcinoma"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Endometrial carcinoma is the most common extracolonic cancer in patients with mutated mismatch repair (MMR) genes (Lynch syndrome/HNPCC)."
+  },
+  {
+    "id": 15,
+    "question": "Which among the following is false about colorectal carcinoma in HNPCC?",
+    "options": [
+      "The onset of cancer occurs early",
+      "The progression of the carcinoma is slow",
+      "Mucinous adenocarcinoma is the most common type",
+      "Tumors predominantly develop in right sided colon"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• In hereditary nonpolyposis colorectal cancer (HNPCC), there is accelerated tumor progression and normal/early tumor initiation (unlike the slow progression seen in FAP)."
+  },
+  {
+    "id": 16,
+    "question": "A 25-year-old man presented to the dermatologist's office with multiple small bumps on his forehead. Excisional biopsy findings are suggestive of multiple small sebaceous adenomas. Detailed family history reveals that his grandfather and brother have colon cancer while his aunt was diagnosed with rectal cancer. Which syndrome should be suspected?",
+    "options": [
+      "Gardner's syndrome",
+      "Cowden's syndrome",
+      "Muir-Torre syndrome",
+      "Turcot's syndrome"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Multiple cutaneous sebaceous adenomas and a family history of visceral cancers are characteristic of Muir-Torre syndrome, which is a phenotypic variant of HNPCC."
+  },
+  {
+    "id": 17,
+    "question": "Which criteria is used to select patients for microsatellite instability (MSI) testing?",
+    "options": [
+      "Amsterdam criteria",
+      "Revised Amsterdam criteria",
+      "Bethesda criteria",
+      "Lynch criteria"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Bethesda criteria are used to select patients for microsatellite instability (MSI) testing when they do not strictly meet the Amsterdam criteria but exhibit clinical features suspicious for HNPCC."
+  },
+  {
+    "id": 18,
+    "question": "In which part of the colon does colorectal carcinoma most commonly develop?",
+    "options": [
+      "Cecum",
+      "Sigmoid colon",
+      "Transverse colon",
+      "Right colon"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Within the colon proper, colorectal carcinoma most commonly develops in the sigmoid colon, although overall the rectum remains the most common overall site."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following are risk factors for colon carcinoma?",
+    "options": [
+      "2,4,5",
+      "1,3,5",
+      "1,2,3",
+      "1,2,3,4"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Ulcerative colitis, familial adenomatous polyposis (FAP), cholecystectomy, ureterosigmoidostomy, and smoking are established risk factors for colon cancer."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following dietary recommendation puts patients at risk of developing colon cancer?",
+    "options": [
+      "High-calorie diet",
+      "Low-animal-fat diet",
+      "Selenium",
+      "Vitamin A"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• High-calorie, low-fiber, and high-animal-fat diets increase the risk of colon cancer.\n• Calcium, selenium, vitamins A, C, E, carotenoids, and plant phenols are protective."
+  },
+  {
+    "id": 21,
+    "question": "Which of the following colonoscopic findings has the highest risk of developing colorectal cancer?",
+    "options": [
+      "A single pedunculated polyp",
+      "Multiple flat polyps",
+      "Multiple pedunculated polyps",
+      "A solitary flat rectal polyp"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Sessile and flat polyps carry a higher risk of malignancy compared to pedunculated polyps.\n• Multiple polyps further increase the overall risk of developing colorectal cancer."
+  },
+  {
+    "id": 22,
+    "question": "Mutations in which gene is responsible for malignant changes in late colonic adenomas?",
+    "options": [
+      "APC",
+      "K-ras",
+      "p53",
+      "DCC"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• p53 mutation is responsible for the malignant transformation of late adenomas into carcinomas in the adenoma-carcinoma sequence."
+  },
+  {
+    "id": 23,
+    "question": "Which of the following is the correctly matched set regarding risk category and colon cancer screening recommendation?",
+    "options": [
+      "1-C, 2-D, 3-B, 4-A",
+      "1-D, 2-A, 3-C, 4-B",
+      "1-C, 2-B, 3-A, 4-D",
+      "1-B, 2-D, 3-A, 4-C"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Average risk screening begins at age 45-50 years with colonoscopy every 10 years.\n• High-risk conditions like FAP require early and frequent surveillance starting around ages 10-12."
+  },
+  {
+    "id": 24,
+    "question": "A 61-year-old man presents with complaints of fatigue and shortness of breath. He has conjunctival pallor and has lost significant weight over 3 months. A CBC reveals low haemoglobin and MCV. A stool occult blood test is positive. What is the next best step in evaluation?",
+    "options": [
+      "Barium enema",
+      "Colonoscopy",
+      "MRI",
+      "CT scan"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Iron deficiency anemia with positive stool occult blood in an elderly patient is highly suggestive of a right-sided colonic malignancy.\n• Colonoscopy is the investigation of choice as it allows both visualization and biopsy of the entire colon."
+  },
+  {
+    "id": 25,
+    "question": "A 55-year-old woman presents with abdominal pain and constipation. A barium enema reveals an apple core sign. In which part of the colon is such a growth commonly seen?",
+    "options": [
+      "Left colon",
+      "Right colon",
+      "Transverse colon",
+      "Caecum"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The apple core sign is characteristic of a constricting annular lesion more commonly found in the left colon.\n• Left-sided colon cancers frequently present with altered bowel habits and constipation."
+  },
+  {
+    "id": 26,
+    "question": "What is the most common presenting feature in patients with right sided colon cancer?",
+    "options": [
+      "Diarrhoea",
+      "Anemia",
+      "Constipation",
+      "Abdominal pain"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Right-sided colon cancers often bleed silently, frequently presenting with iron deficiency anemia, fatigue, and melena rather than obstruction."
+  },
+  {
+    "id": 27,
+    "question": "Which among the following statements is false about virtual colonoscopy as compared to conventional colonoscopy?",
+    "options": [
+      "Virtual colonoscopy is less sensitive for small polyps",
+      "Provides a better image than conventional colonoscopy",
+      "Easier to take tissue biopsy during virtual colonoscopy",
+      "Less time consuming than conventional colonoscopy"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Virtual colonoscopy (CT colonography) is a non-invasive imaging technique but does not allow for tissue biopsy or polyp removal during the procedure."
+  },
+  {
+    "id": 28,
+    "question": "A 50-year-old female presented with low-grade fever, easy fatiguability, and pain in the right hypochondrium. On examination, pallor and moderate hepatomegaly were present. A CT scan revealed non-enhancing masses. The biopsy showed adenocarcinoma, not of hepatic origin. A combination of IHC tests was done and reported as CK 7 (-), CK20 (+). Which of the following is the most likely primary site of origin?",
+    "options": [
+      "Ovary",
+      "Colon",
+      "Pancreas",
+      "Lung"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Colorectal adenocarcinoma typically displays a CK7 negative and CK20 positive immunohistochemical profile, confirming the colon as the primary site of origin."
+  },
+  {
+    "id": 29,
+    "question": "What is the most important prognostic factor in patients with colorectal carcinoma?",
+    "options": [
+      "Site of lesion",
+      "Size of lesion",
+      "Stage of lesion",
+      "Age of patient"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The tumor stage, particularly depth of invasion and regional lymph node status, is the single most important prognostic determinant for colorectal cancer."
+  },
+  {
+    "id": 30,
+    "question": "Choose the parameters used to stage colorectal carcinoma according to Duke's classification?",
+    "options": [
+      "1, 3, 5",
+      "3, 4",
+      "1, 4",
+      "1, 2, 3,4"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Duke's classification stages colorectal tumors based on the depth of tumor wall penetration and the presence or absence of lymph node metastases."
+  },
+  {
+    "id": 31,
+    "question": "The biopsy of a hemicolectomy specimen revealed an adenocarcinoma with colonic subserosa invasion. Deposits were found on the mesentery but lymph nodes were not involved. Further investigation on the patient did not indicate local or distant metastases. What is the stage of the tumor?",
+    "options": [
+      "T4b No M1c",
+      "T4a N2b Mo",
+      "T3 N1c Mo",
+      "T3 No M1"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Tumor invasion into the subserosa without peritoneal involvement is classified as T3.\n• Tumor deposits in the mesentery without regional lymph node involvement are staged as N1c, with no distant metastasis (M0)."
+  },
+  {
+    "id": 32,
+    "question": "Match the following patients with colon cancer to the procedure that is best suited.",
+    "options": [
+      "1-A, 2-B, 3-C",
+      "1-C, 2-A, 3-B",
+      "1-B, 2-A, 3-C",
+      "1-B, 2-C, 3-A"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Surgical management of colon cancer is tailored based on location, stability, contamination, and emergency presentation, such as employing Hartmann's procedure for acute left colonic obstruction."
+  },
+  {
+    "id": 33,
+    "question": "A 60-year-old man was rushed to the ER with abdominal pain, obstipation, and altered mental status for the last 2 days. Physical examination and imaging findings are suggestive of perforated intestinal obstruction with peritonitis. After stabilization, he is immediately taken to the operating room, where a suspicious ascending colon mass is seen. Which of the following is the most appropriate management for this patient?",
+    "options": [
+      "Right hemicolectomy with ileocolostomy",
+      "Resection and anastomosis",
+      "Hartmann's procedure",
+      "Endoluminal stent placement"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Right-sided colonic obstructions with perforation or substantial contamination are ideally managed with a right hemicolectomy and primary ileocolostomy if the patient is stable."
+  },
+  {
+    "id": 34,
+    "question": "A 45-year-old man is diagnosed with stage II colorectal carcinoma located in the transverse colon. Which of the following is the surgical procedure of choice for this patient?",
+    "options": [
+      "Right hemicolectomy",
+      "Transverse colectomy",
+      "Extended right hemicolectomy",
+      "Left hemicolectomy"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Neoplastic lesions located in the transverse colon are optimally managed with an extended right hemicolectomy to ensure adequate resection margins and lymphadenectomy."
+  },
+  {
+    "id": 35,
+    "question": "A male patient presented with dull abdominal pain and rectal bleeding. On investigations, he was diagnosed with colon cancer. Which of the following statements is false regarding the management of colorectal carcinoma?",
+    "options": [
+      "Stage III cancer is treated with surgical resection and chemotherapy",
+      "Stage II cancer with young age is an indication for chemotherapy",
+      "FOLFOX regimen is used for colorectal carcinoma",
+      "Immunotherapy is ineffective in metastatic colorectal cancer"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Immunotherapy (using monoclonal antibodies like pembrolizumab and nivolumab) is effective and indicated in specific metastatic colorectal cancers, making the statement of its ineffectiveness false."
+  },
+  {
+    "id": 36,
+    "question": "Which of the following is a false statement regarding different types of artificial stoma?",
+    "options": [
+      "Output from an ileostomy is liquid in nature",
+      "In Hartmann procedure, a loop colostomy is formed",
+      "Skin excoriation is the most common complication of ileostomy",
+      "Parastomal herniation is more common in Loop colostomy"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The colostomy formed during Hartmann's procedure is an end-colostomy, not a loop colostomy."
+  }
+]

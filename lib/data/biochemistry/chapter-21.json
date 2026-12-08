@@ -1,0 +1,245 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following multienzyme complexes catalyzing decarboxylation reactions does not require thiamine as a coenzyme?",
+    "options": [
+      "Pyruvate dehydrogenase",
+      "α-ketoglutarate dehydrogenase",
+      "Branched-chain keto-acid dehydrogenase",
+      "Isocitrate dehydrogenase"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Thiamine pyrophosphate (TPP) serves as a coenzyme for three key oxidative decarboxylation multienzyme complexes: pyruvate dehydrogenase, α-ketoglutarate dehydrogenase, and branched-chain keto-acid dehydrogenase.\n• Isocitrate dehydrogenase is an enzyme of the citric acid cycle that utilizes Mg2+ or Mn2+ ions instead of thiamine."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following co-enzyme deficiencies makes a patient prone to lactic acidosis?",
+    "options": [
+      "Thiamine",
+      "Riboflavin",
+      "Biotin",
+      "Niacin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Thiamine pyrophosphate (TPP) is an essential cofactor for the pyruvate dehydrogenase complex.\n• In thiamine deficiency, pyruvate cannot be converted to acetyl-CoA and is instead shunted into lactate via lactate dehydrogenase, leading to elevated plasma lactate and pyruvate levels (lactic acidosis)."
+  },
+  {
+    "id": 3,
+    "question": "What is the reason behind decreased energy production in thiamine deficiency?",
+    "options": [
+      "It is required for transamination reactions",
+      "It is the coenzyme for pyruvate dehydrogenase",
+      "It is the coenzyme for transketolase",
+      "It is required in the process of oxidative reduction"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Both pyruvate dehydrogenase and α-ketoglutarate dehydrogenase require TPP to produce NADH, which is crucial for ATP generation in the electron transport chain.\n• Thiamine deficiency stalls these reactions, preventing acetyl-CoA formation, reducing Krebs cycle substrate availability, and ultimately diminishing cellular energy production."
+  },
+  {
+    "id": 4,
+    "question": "A man with chronic alcoholism presented with orthopnea and pedal edema. On investigation, cardiomegaly is noted. Which vitamin deficiency can lead to this presentation?",
+    "options": [
+      "Vitamin B1",
+      "Vitamin B2",
+      "Vitamin B5",
+      "Vitamin B6"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The patient's symptoms of high-output cardiac failure (orthopnea, pedal edema) and cardiomegaly are classic manifestations of wet beriberi, which results from thiamine (Vitamin B1) deficiency.\n• Chronic alcohol consumption commonly leads to thiamine deficiency due to poor dietary intake, impaired intestinal absorption, and reduced cellular utilization."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following enzyme activity assays can be used for the diagnosis of a patient with suspected thiamine deficiency?",
+    "options": [
+      "Pyruvate dehydrogenase",
+      "Erythrocyte transketolase",
+      "α-ketoglutarate dehydrogenase",
+      "RBC glutathione reductase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Thiamine pyrophosphate (TPP) functions as an essential cofactor for erythrocyte transketolase, an enzyme operating in the non-oxidative phase of the HMP shunt.\n• Measuring erythrocyte transketolase activity (with and without added TPP) serves as a specific diagnostic assay for assessing vitamin B1 status."
+  },
+  {
+    "id": 6,
+    "question": "A middle-aged man with a history of chronic alcohol comsuption presented to the casualty with confusion, ataxia and diplopia. What is the protocol to treat this patient?",
+    "options": [
+      "Thiamine injection followed by glucose infusion",
+      "Glucose infusion followed thiamine injection",
+      "Glucose infusion alone",
+      "Thiamine injection alone"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The combination of ophthalmoplegia/diplopia, ataxia, and confusion in an alcoholic patient is characteristic of Wernicke's encephalopathy.\n• The standard treatment protocol requires administering IV thiamine (100 mg) prior to giving any glucose-containing IV fluids to prevent acute precipitation or worsening of neurological symptoms."
+  },
+  {
+    "id": 7,
+    "question": "FMN and FAD coenzymes are derived from which of the following vitamin?",
+    "options": [
+      "Niacin",
+      "Vitamin B1",
+      "Riboflavin",
+      "Vitamin B5"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Flavin mononucleotide (FMN) and flavin adenine dinucleotide (FAD) are coenzymes derived from riboflavin (Vitamin B2).\n• FMN acts as a cofactor for complexes like NADH dehydrogenase in the ETC, while FAD serves as a cofactor for enzymes such as succinate dehydrogenase and acyl-CoA dehydrogenase."
+  },
+  {
+    "id": 8,
+    "question": "A young lady presented with a tingling sensation in her legs and hands. On examination, she had fissured tongue, lips, and lesions in the angle of the mouth. On investigation, she had low RBC glutathione reductase activity. Which vitamin is most likely deficient in this patient?",
+    "options": [
+      "Vitamin B12",
+      "Vitamin B3",
+      "Niacin",
+      "Riboflavin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Symptoms such as angular cheilosis, glossitis, keratitis, and peripheral neuropathy combined with decreased RBC glutathione reductase activity point to riboflavin (Vitamin B2) deficiency.\n• Glutathione reductase is a FAD-dependent enzyme whose activity is measured in vitro to determine riboflavin nutritional status."
+  },
+  {
+    "id": 9,
+    "question": "A man presents with rashes around the neck, as shown in the image below. Dietary history reveals that he has consumed jowar for a long duration. Which vitamin is most likely deficient in this patient?",
+    "options": [
+      "Vitamin B5",
+      "Vitamin B1",
+      "Vitamin B3",
+      "Vitamin B7"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The characteristic Casal's necklace rash and a history of high jowar (sorghum) intake strongly indicate pellagra due to Vitamin B3 (niacin) deficiency.\n• Jowar has a high leucine content, which inhibits QPRTase and disrupts the endogenous synthesis of niacin from tryptophan.",
+    "image": "/images/biochemistry/ch21_fig1.png"
+  },
+  {
+    "id": 10,
+    "question": "A farmer presents with loose stools, depression, and photosensitive dermatitis as shown in the image. On examination, a red beefy tongue is noted. Which of the following is not associated with this presentation?",
+    "options": [
+      "Hartnup disease",
+      "Carcinoid syndrome",
+      "Wernicke's encephalopathy",
+      "Pyridoxine deficiency"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical presentation describes pellagra (diarrhea, dermatitis, dementia, glossitis) caused by niacin deficiency.\n• Hartnup disease, carcinoid syndrome, and pyridoxine deficiency are all classically associated with secondary pellagra/niacin deficiency, whereas Wernicke's encephalopathy is related to thiamine (Vitamin B1) deficiency.",
+    "image": "/images/biochemistry/ch21_fig2.png"
+  },
+  {
+    "id": 11,
+    "question": "A 45-year-old woman with hypertriglyceridemia is considered for niacin therapy. She is a known diabetic managed adequately with sugars well under control. Why should niacin be used cautiously in this patient?",
+    "options": [
+      "It can cause hyperglycemia.",
+      "It can cause scleroderma which makes injecting insulin difficult.",
+      "It can increase the metabolism of oral hypoglycemic drugs.",
+      "It can cause hypoglycemia."
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Niacin must be used with caution in diabetic patients because it can induce insulin resistance and impair glucose-stimulated insulin secretion, leading to severe hyperglycemia.\n• Blood glucose levels should be closely monitored when prescribing niacin to patients with known or suspected diabetes mellitus."
+  },
+  {
+    "id": 12,
+    "question": "An alcoholic patient presented with itchy lesions as shown in the image, He also has a red-colored beefy tongue. Which of the following histories would you like to additionally ask/elicit in this patient?",
+    "options": [
+      "Ask for diarrhea and history of memory loss",
+      "Ask for diarrhea, thiamine deficiency features, and detailed dietary history",
+      "History of allergy",
+      "Ask for diarrhea and conjunctivitis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical triad of dermatitis, beefy red tongue, and history of alcoholism points toward pellagra (niacin deficiency) featuring the classic 4 Ds: Dermatitis, Diarrhea, Dementia, and potentially Death.\n• Therefore, inquiring about gastrointestinal symptoms (diarrhea) and cognitive changes (memory loss) aids in confirming the diagnosis.",
+    "image": "/images/biochemistry/ch21_fig3.png"
+  },
+  {
+    "id": 13,
+    "question": "A middle aged man comes for routine follow-up. His lipid profile shows hypercholesterolemia, hypertriglyceridemia, elevated LDL and VLDL. Which of the following vitamins can be used to treat this patient?",
+    "options": [
+      "Riboflavin",
+      "Pantothenic acid",
+      "Nicotinic acid",
+      "Pyridoxine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Nicotinic acid (niacin or vitamin B3) is a broad-spectrum lipid-lowering agent that reduces total cholesterol, LDL, VLDL, and triglycerides while significantly increasing HDL levels.\n• It is particularly effective for treating mixed dyslipidemias where multiple atherogenic lipid fractions are elevated."
+  },
+  {
+    "id": 14,
+    "question": "A patient is prescribed niacin for treating his hyperlipidemia. All of the following statements about this drug are true except:",
+    "options": [
+      "It inhibits lipolysis in adipose tissue",
+      "It causes a reduction in the liver TAG synthesis",
+      "It reduces the level of HDL",
+      "It reduces the level of LDL"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Niacin works primarily by inhibiting hormone-sensitive lipase in adipose tissue, thereby reducing circulating free fatty acids and decreasing hepatic triglyceride synthesis and VLDL/LDL production.\n• Rather than reducing HDL, niacin notably increases high-density lipoprotein (HDL) levels."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following vitamins constitutes a part of the coenzyme A?",
+    "options": [
+      "Thiamine",
+      "Riboflavin",
+      "Pantothenic acid",
+      "Pyridoxine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Pantothenic acid (Vitamin B5) is an essential structural component of coenzyme A (CoA).\n• Coenzyme A plays a vital role in numerous metabolic pathways, including fatty acid oxidation, the TCA cycle, and cholesterol synthesis."
+  },
+  {
+    "id": 16,
+    "question": "Burning feet syndrome is caused by a particular vitamin deficiency. Which of the following amino acids is contained in this vitamin?",
+    "options": [
+      "Phenylalanine",
+      "Arginine",
+      "Beta-alanine",
+      "Tryptophan"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Burning feet syndrome is classically associated with pantothenic acid (Vitamin B5) deficiency.\n• Pantothenic acid contains beta-alanine as a core structural component within its molecule."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following vitamins serves as a cofactor in carboxylation reactions?",
+    "options": [
+      "Thiamine",
+      "Riboflavin",
+      "Pyridoxine",
+      "Biotin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Biotin (Vitamin B7) acts as an essential coenzyme and carrier of activated carbon dioxide in various carboxylation reactions.\n• Key carboxylase enzymes dependent on biotin include acetyl-CoA carboxylase, pyruvate carboxylase, propionyl-CoA carboxylase, and methylcrotonyl-CoA carboxylase."
+  },
+  {
+    "id": 18,
+    "question": "A 20-year-old bodybuilder presented with fatigue on moderate exercise. He had recently started eating raw eggs for protein. Which of the following enzymes is likely deficient in him?",
+    "options": [
+      "Glucose-6-phosphatase",
+      "Glycogen phosphorylase",
+      "Pyruvate carboxylase",
+      "Phosphoenolpyruvate carboxykinase"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Consuming raw eggs exposes individuals to avidin, a protein that tightly binds biotin and prevents its intestinal absorption, leading to biotin deficiency.\n• Pyruvate carboxylase is a biotin-dependent enzyme required for gluconeogenesis and energy metabolism; its activity is impaired in biotin deficiency."
+  },
+  {
+    "id": 19,
+    "question": "Vitamin B12 is found maximum in:",
+    "options": [
+      "Animal products",
+      "Green leafy vegetables",
+      "Roots and tubers",
+      "Vegetarian diet"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Vitamin B12 (cobalamin) is exclusively synthesized by microorganisms and is not found in plant sources.\n• The primary dietary source of vitamin B12 for humans is animal products.\n• Strict vegetarians are at a high risk of developing vitamin B12 deficiency due to the lack of animal-derived foods in their diet."
+  },
+  {
+    "id": 20,
+    "question": "Which vitamin, when infused in supraphysiological doses, causes macular edema and macular cysts?",
+    "options": [
+      "Vitamin A",
+      "Vitamin D",
+      "Vitamin E",
+      "Vitamin B3"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Supraphysiological doses of Vitamin B3 (niacin) can cause toxic adverse effects, including macular edema and macular cysts.\n• Other toxicities associated with high-dose niacin include cutaneous flushing, pruritus, headache, nausea, vomiting, abdominal pain, hyperglycemia, hyperuricemia, and hepatotoxicity."
+  }
+]

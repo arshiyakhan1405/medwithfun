@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "question": "An isolated prolongation of prothrombin time was seen in a patient with chronic liver disease. What does this suggest?",
+    "options": [
+      "Factor VII deficiency",
+      "Factor XII deficiency",
+      "Factor XI deficiency",
+      "Factor VIII deficiency"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Isolated prolongation of prothrombin time (PT) suggests factor VII deficiency.\n• Factor VII has the shortest half-life among clotting factors, making it the first to be affected in conditions like chronic liver disease."
+  },
+  {
+    "id": 2,
+    "question": "Prolonged aPTT and normal PT are seen in patients with all of the following except?",
+    "options": [
+      "Hemophilia B",
+      "Lupus anticoagulant",
+      "Von Willebrand disease",
+      "Disseminated intravascular coagulation"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Disseminated intravascular coagulation (DIC) typically presents with both prolonged PT and prolonged aPTT.\n• Hemophilia B, lupus anticoagulant, and von Willebrand disease typically show a prolonged aPTT with a normal PT."
+  },
+  {
+    "id": 3,
+    "question": "Laboratory investigations done in a chronic alcoholic patient are given below. Which of the following clotting factors is most likely to be normal in this patient?",
+    "options": [
+      "Factor II",
+      "Factor VII",
+      "Factor VIII",
+      "Factor XI"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Most clotting factors are synthesized by the liver and can be abnormal in liver disease/chronic alcoholism.\n• Factor VIII is produced primarily by endothelial cells, so its levels are typically normal or elevated in liver disease."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following is the most common disorder of coagulation?",
+    "options": [
+      "Hemophilia A",
+      "Hemophilia B",
+      "von Willebrand disease",
+      "Hemorrhagic diathesis of liver disease"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Hemorrhagic diathesis of liver disease is the most common disorder of coagulation overall due to acquired deficiencies in liver disease.\n• Hemophilia A is the most common inherited coagulation disorder, and von Willebrand disease is the most common bleeding disorder overall."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following conditions are matched correctly with their mode of inheritance?",
+    "options": [
+      "Factor VII deficiency - X linked recessive",
+      "Factor VIII deficiency - autosomal recessive",
+      "Factor IX deficiency - X linked recessive",
+      "Factor V deficiency - autosomal dominant"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Factor IX deficiency (Hemophilia B) is inherited in an X-linked recessive pattern.\n• Factor VIII deficiency (Hemophilia A) is also X-linked recessive, while most other rare clotting factor deficiencies are autosomal recessive."
+  },
+  {
+    "id": 6,
+    "question": "The most common bleeding manifestation seen in severe hemophilia is:",
+    "options": [
+      "Recurrent hematomas",
+      "Recurrent hemarthrosis",
+      "Hematuria",
+      "Intracranial hemorrhage"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Recurrent hemarthrosis (joint bleeding) is the hallmark and most common bleeding manifestation in severe hemophilia.\n• Severe hemophilia is defined by a residual factor VIII or IX activity of <1%."
+  },
+  {
+    "id": 7,
+    "question": "A 5-year-old boy was brought with the following finding. His mother says that he had banged his leg against a chair yesterday. He has had similar episodes in the past but they were never this severe. What lab values will you likely find in this boy?",
+    "options": [
+      "Normal bleeding time, prolonged PT, prolonged aPTT",
+      "Normal bleeding time, prolonged PT, normal aPTT",
+      "Prolonged bleeding time, normal PT, prolonged aPTT",
+      "Normal bleeding time, normal PT, prolonged aPTT"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A young male child with a history of recurrent bleeding into joints or soft tissues following minor trauma suggests hemophilia.\n• Hemophilia A or B characteristically presents with a normal bleeding time, normal PT, and prolonged aPTT."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following is false about acquired hemophilia A?",
+    "options": [
+      "Autoantibodies are formed against factor VIII",
+      "Bethesda assay confirms the diagnosis",
+      "It presents in childhood or early adulthood",
+      "It may be associated with lymphoproliferative malignancies"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Acquired hemophilia A typically occurs predominantly in older adults (median age around 60 years), not in childhood.\n• It is an autoimmune condition caused by autoantibodies against factor VIII and can be associated with malignancies or autoimmune diseases."
+  },
+  {
+    "id": 9,
+    "question": "In a patient with hemophilia A, how much can infusion of one unit of factor VIII/kg increase the plasma levels of factor VIII?",
+    "options": [
+      "30%",
+      "20%",
+      "10%",
+      "2%"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Infusion of 1 unit/kg of factor VIII increases plasma factor VIII levels by approximately 2%.\n• Therefore, to raise the level by 1%, a dose of 0.5 units/kg is required."
+  },
+  {
+    "id": 10,
+    "question": "What effect does desmopressin have when given to patients with coagulation disorders?",
+    "options": [
+      "Increases factor VIII",
+      "Increases factor IX",
+      "Increases factor XI",
+      "Increases factor VII"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Desmopressin (DDAVP) causes a transient rise in factor VIII and von Willebrand factor by releasing them from endothelial storage sites.\n• It is useful in mild to moderate hemophilia A and von Willebrand disease, but does not affect factor IX."
+  },
+  {
+    "id": 11,
+    "question": "A teenager with hemophilia A presented with multiple spontaneous bleeds. He has been receiving prophylactic factor VIII infusion on a regular basis. Investigations revealed low factor VIII levels and abnormal plasma mixing study. Which of the following can be used to confirm the diagnosis?",
+    "options": [
+      "1,3 beta D glucan assay",
+      "Platelet activation assay",
+      "Serotonin release assay",
+      "Bethesda assay"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The development of inhibitors (alloantibodies) to factor VIII is a major complication of treatment in hemophilia A, suspected when mixing studies fail to correct the aPTT.\n• The Bethesda assay is the gold standard test used to confirm and quantify factor VIII inhibitors."
+  },
+  {
+    "id": 12,
+    "question": "Which among the following is wrong about DIC?",
+    "options": [
+      "Increased schistocytes",
+      "Increased PT",
+      "Increased fibrinogen",
+      "Increased FDPs"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• In disseminated intravascular coagulation (DIC), fibrinogen levels are decreased due to widespread consumption during clotting.\n• Lab features of DIC include decreased platelets, prolonged PT/aPTT, increased schistocytes, and elevated fibrin degradation products (FDPs/D-dimer)."
+  },
+  {
+    "id": 13,
+    "question": "Which of the following are risk factors that can cause disseminated intravascular coagulation in patients?",
+    "options": [
+      "1,4",
+      "1,2,4,5",
+      "2,5",
+      "1,3,4,5"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Common risk factors and triggers for DIC include sepsis, severe trauma, burns, acute pancreatitis, and obstetric complications (such as abruptio placentae).\n• Acute pancreatitis is a known cause, whereas chronic pancreatitis is not typically associated with DIC."
+  },
+  {
+    "id": 14,
+    "question": "A 33-year-old woman with a twin pregnancy was admitted for normal delivery. After medical induction of labor, she started to bleed profusely from her rectum, vagina, and IV sites. She became hypotensive, tachycardic, and pulses were feeble. Which of the following laboratory findings will you see in her case?",
+    "options": [
+      "Option 2",
+      "Option 3",
+      "Option 1",
+      "Option 4"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical scenario describes amniotic fluid embolism leading to DIC, characterized by consumption coagulopathy.\n• Laboratory findings include low platelets, low fibrinogen, prolonged PT/aPTT, and elevated D-dimer and FDPs."
+  },
+  {
+    "id": 15,
+    "question": "The most sensitive test for disseminated intravascular coagulation is _____.",
+    "options": [
+      "Fibrin degradation products level",
+      "PTT and thrombin time",
+      "D-dimer assay",
+      "Platelet count and fibrinogen levels"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Fibrin degradation products (FDP) level is considered the most sensitive diagnostic test for disseminated intravascular coagulation (DIC).\n• D-dimer is also very sensitive, but FDP testing combined with D-dimer offers maximal diagnostic efficiency."
+  },
+  {
+    "id": 16,
+    "question": "A 3-year-old child is brought to the emergency with petechiae, bruising, and abdominal distension. Examination revealed an abdominal mass. Investigations revealed schistocytes and thrombocytopenia. What is the most probable cause of the mass?",
+    "options": [
+      "Neuroblastoma",
+      "Hepatoblastoma",
+      "Wilm's tumor",
+      "Hepatic hemangioma"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The combination of thrombocytopenia, microangiopathic hemolytic anemia (schistocytes), and a giant vascular mass in an infant points toward Kasabach-Merritt phenomenon associated with a hepatic hemangioma.\n• Kasabach-Merritt syndrome is a severe consumptive coagulopathy driven by vascular tumors."
+  },
+  {
+    "id": 17,
+    "question": "Patients with protein C deficiency are at an increased risk of developing all of the following except:",
+    "options": [
+      "Deep vein thrombosis",
+      "Purpura fulminans",
+      "Warfarin-induced skin necrosis",
+      "Spontaneous bleeding"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Protein C is an anticoagulant; its deficiency causes a hypercoagulable state leading to thrombosis, not spontaneous bleeding.\n• Complications include deep vein thrombosis, purpura fulminans, and warfarin-induced skin necrosis."
+  },
+  {
+    "id": 18,
+    "question": "A patient is on prophylactic unfractionated heparin for deep vein thrombosis. Which of the following tests can be used to monitor its anticoagulant effect?",
+    "options": [
+      "Prothrombin time",
+      "Anti-Factor Xa level",
+      "PT and Anti-Factor Xa level",
+      "No monitoring is required"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Unfractionated heparin is monitored primarily using aPTT or anti-Factor Xa levels.\n• Prothrombin time (PT) and INR are used to monitor warfarin, whereas low molecular weight heparin (LMWH) typically requires no routine monitoring."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following is false about low molecular weight heparin?",
+    "options": [
+      "Higher risk of of bleeding than heparin",
+      "No laboratory monitoring is required",
+      "Lower risk of heparin induced thrombocytopenia",
+      "Protamine sulphate is only partially effective against low molecular weight heparin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Low molecular weight heparin (LMWH) has a lower risk of bleeding compared to unfractionated heparin.\n• Unlike heparin, LMWH does not require routine laboratory monitoring like aPTT and anti-factor Xa.\n• LMWH carries a lower risk of causing heparin-induced thrombocytopenia (HIT).\n• Protamine sulfate is the clinically approved antidote for heparin, but it is only partially effective against LMWH."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following is a direct thrombin inhibitor?",
+    "options": [
+      "Apixaban",
+      "Abciximab",
+      "Argatroban",
+      "Edoxaban"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Argatroban is a parenteral direct thrombin inhibitor.\n• Apixaban and edoxaban are novel oral anticoagulants (NOACs) that inhibit factor Xa.\n• Abciximab is an antiplatelet drug that inhibits the Gp IIb-IIIa receptor."
+  },
+  {
+    "id": 21,
+    "question": "A patient presented with bleeding gums and skin discoloration. She was given heparin for DVT prophylaxis 5 days ago. Investigations showed thrombocytopenia. Which of the following is the most specific test to diagnose this condition?",
+    "options": [
+      "4T scoring",
+      "Platelet activation assay",
+      "Heparin-PF-4 complex antibody assay",
+      "Serotonin release assay"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Serotonin release assay is the most specific test for the diagnosis of heparin-induced thrombocytopenia (HIT).\n• HIT is clinically diagnosed using the 4T scoring system (Thrombocytopenia, Timing of platelet count fall, Thrombosis, Other causes).\n• Enzyme-linked assays such as platelet activation assays and heparin-PF-4 complex antibody assays are sensitive but not specific for HIT."
+  },
+  {
+    "id": 22,
+    "question": "A 69-year-old male patient with chronic kidney disease presented with bleeding gums and skin rash. He had undergone dialysis 1 week ago. Further investigations revealed heparin-induced thrombocytopenia to be the cause. Which of the following drugs can be given to him?",
+    "options": [
+      "Lepirudin",
+      "Argatroban",
+      "Bivalirudin",
+      "Fondaparinux"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Argatroban is cleared by the liver and is safe to use in patients with renal disease who develop heparin-induced thrombocytopenia.\n• Lepirudin and bivalirudin undergo renal clearance and are contraindicated in renal disease.\n• Fondaparinux is a factor Xa inhibitor that also undergoes renal clearance."
+  },
+  {
+    "id": 23,
+    "question": "A patient on warfarin develops severe gastrointestinal bleeding. What is the treatment of choice?",
+    "options": [
+      "Vitamin K slow IV infusion",
+      "Fresh frozen plasma",
+      "Vit K and FFP",
+      "Discontinuation of warfarin only"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Patients on warfarin presenting with severe or life-threatening bleeding require immediate reversal with both slow IV vitamin K infusion and fresh frozen plasma (FFP) or prothrombin complex concentrate.\n• Warfarin blocks vitamin K epoxide reductase, inhibiting factors II, VII, IX, X, and proteins C and S.\n• Rapid reversal is crucial to stop life-threatening hemorrhages regardless of the INR value."
+  },
+  {
+    "id": 24,
+    "question": "Which of the following is not a direct oral anticoagulant ?",
+    "options": [
+      "Dabigatran",
+      "Danaparoid",
+      "Rivaroxaban",
+      "Edoxaban"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Danaparoid is a heparinoid administered via IV or SC routes, not a direct oral anticoagulant (DOAC).\n• DOACs include direct thrombin inhibitors (e.g., dabigatran) and factor Xa inhibitors (e.g., rivaroxaban, apixaban, edoxaban).\n• DOACs offer fixed dosing without the need for routine coagulation monitoring."
+  },
+  {
+    "id": 25,
+    "question": "In patients with which of the following is dabigatran approved for use?",
+    "options": [
+      "Elective hip arthroplasty requiring thromboprophylaxis",
+      "Total knee arthroplasty requiring thromboprophylaxis",
+      "Metallic heart valve requiring stroke prophylaxis",
+      "Non-valvular atrial fibrillation requiring stroke prophylaxis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Stroke prophylaxis in non-valvular atrial fibrillation is an approved indication for dabigatran and other DOACs.\n• All DOACs are contraindicated in patients with metallic or prosthetic heart valves.\n• Only specific DOACs like rivaroxaban and apixaban are licensed for thromboprophylaxis after elective hip or knee arthroplasty."
+  }
+]

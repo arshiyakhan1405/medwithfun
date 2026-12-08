@@ -1,0 +1,412 @@
+[
+  {
+    "id": 1,
+    "question": "Which among the following is embryologically and physiologically unrelated to other neural cells?",
+    "options": [
+      "Astrocytes",
+      "Schwann Cells",
+      "Oligodendrocyte",
+      "Microglia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Microglia are physiologically and embryologically unrelated to other neural cell types.\n• They arise from macrophages outside the nervous system, whereas other glial cells originate from ectodermal tissue."
+  },
+  {
+    "id": 2,
+    "question": "In which of the following areas is a pseudo-unipolar type of neuron present?",
+    "options": [
+      "Dorsal root ganglia",
+      "Sympathetic ganglia",
+      "Parasympathetic ganglia",
+      "Cranial nerve nuclei"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The dorsal root ganglion is a classic example of a pseudo-unipolar neuron where a single process branches into two distinct extensions (one peripheral and one central)."
+  },
+  {
+    "id": 3,
+    "question": "Where does the initiation of nerve impulse occur in a spinal motor neuron?",
+    "options": [
+      "Initial node of Ranvier",
+      "Axon hillock+ initial segment",
+      "Cell body",
+      "Dendritic tree"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• In a spinal motor neuron, initiation of the nerve impulse occurs in the axon hillock and initial segment due to a very high density of voltage-gated Na+ and K+ channels, making it the trigger zone."
+  },
+  {
+    "id": 4,
+    "question": "Which part of the neuron contains a maximum number of Na+ channels per square micrometer?",
+    "options": [
+      "Cell body",
+      "Axon terminal",
+      "Surface of myelin",
+      "Node of Ranvier"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Voltage-gated Na+ channels are highly concentrated at the nodes of Ranvier in myelinated neurons.\n• They contain around 2,000 to 12,000 channels per square micrometer."
+  },
+  {
+    "id": 5,
+    "question": "In a cutaneous sensory neuron, at which of the following places is the propagated action potential generated?",
+    "options": [
+      "First node of Ranvier",
+      "Initial segment",
+      "Dendrite",
+      "Nerve ending"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• In cutaneous sensory neurons, the propagated action potential is generated at the first node of Ranvier, whereas in spinal motor neurons it starts at the initial segment."
+  },
+  {
+    "id": 6,
+    "question": "What is the relationship between diameter of the nerve and conduction velocity?",
+    "options": [
+      "Linear",
+      "Parabolic",
+      "Hyperbolic",
+      "No relation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The conduction velocity of a myelinated axon increases linearly with its diameter.\n• Increasing fiber size results in decreased internal resistance, thereby speeding up the conduction velocity."
+  },
+  {
+    "id": 7,
+    "question": "What process is responsible for the change in membrane potential that occurs between point 1 and point 3?",
+    "options": [
+      "Movement of Na+ into the cell",
+      "Movement of Na+ out of the cell",
+      "Movement of K+ into the cell",
+      "Movement of K+ out of the cell"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The movement of Na+ into the cell is responsible for the upstroke and depolarization phase of the action potential (from point 1 to point 3)."
+  },
+  {
+    "id": 8,
+    "question": "The membrane conductance for potassium is maximum at which of the following points in a nerve action potential?",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "3"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Membrane conductance for potassium is maximum during repolarization, which is marked as point 3 in the action potential graph, following the peak sodium conductance."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following is true regarding the upstroke of a nerve action potential?",
+    "options": [
+      "There is net outward current and the cell interior becomes more negative",
+      "There is net outward current and the cell interior becomes less negative",
+      "There is net inward current and the cell interior becomes more negative",
+      "There is net inward current and the cell interior becomes less negative"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• During the upstroke of a nerve action potential, there is a net inward current (influx of positive Na+ ions) and the cell interior becomes less negative (depolarization)."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following is correctly matched?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Based on the labeled action potential graph, point 1 represents the resting membrane potential or threshold, correctly matching the sequence of ionic events."
+  },
+  {
+    "id": 11,
+    "question": "What is known as the time period in which a second stronger impulse can elicit action potential after the application of one stimulus?",
+    "options": [
+      "Absolute refractory period",
+      "Relative refractory period",
+      "Latent refractory period",
+      "Local response"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The relative refractory period is the time during which a second, stronger-than-normal stimulus can elicit an action potential after the application of a previous stimulus."
+  },
+  {
+    "id": 12,
+    "question": "From where does the relative refractory period start?",
+    "options": [
+      "Half of repolarization",
+      "One third of repolarization",
+      "Quarter of repolarization",
+      "Two thirds of repolarization"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The relative refractory period begins at approximately one-third of repolarization and lasts until the start of after-depolarization.\n• During this phase, a stronger than normal stimulus can elicit an action potential because some sodium channels have reset while potassium channels remain open."
+  },
+  {
+    "id": 13,
+    "question": "Rheobase is an indicator of which of the following?",
+    "options": [
+      "Specificity of impulse transmission",
+      "Magnitude of current",
+      "Rate of discharge",
+      "Velocity of nerve conduction"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Rheobase represents the minimum strength (magnitude) of a stimulus of infinite duration required to excite a tissue and generate an action potential.\n• It is used alongside chronaxie to evaluate the excitability of excitable tissues like nerve and muscle."
+  },
+  {
+    "id": 14,
+    "question": "A slowly rising stimulus fails to fire a nerve because of a process known as _________.",
+    "options": [
+      "Adaptation",
+      "Accomodation",
+      "Refractoriness",
+      "Electrotonus"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Accommodation occurs when a slowly rising subthreshold stimulus fails to trigger an action potential because voltage-gated sodium channels have time to inactivate as the membrane depolarizes.\n• This inactivation prevents a sufficient number of functional sodium channels from opening simultaneously to reach the threshold."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following is true?",
+    "options": [
+      "Type A degree fibre carry information related to pressure",
+      "Type A beta fibre has the largest diameter",
+      "Type AY fibre is unmyelinated",
+      "Type C fibre has the slowest conduction velocity"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Type C nerve fibers are small, unmyelinated fibers that conduct impulses at the slowest velocities.\n• Type A fibers are large and myelinated, with Alpha fibers generally possessing the largest diameter among nerve fibers."
+  },
+  {
+    "id": 16,
+    "question": "You are performing a CNS examination on a patient with a stroke. With his eyes closed, you move his big toe up or down while holding his toe joint. You ask him to state the position of the digit. Which of the following fibers are responsible for the transmission of the sensation tested here?",
+    "options": [
+      "A degree",
+      "A gamma",
+      "A beta",
+      "A delta"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Joint position sense and proprioception are tested and transmitted primarily by large myelinated A-alpha (A degree) nerve fibers.\n• These fibers have large diameters (12-20 um) allowing rapid conduction of proprioceptive and motor information."
+  },
+  {
+    "id": 17,
+    "question": "In the Erlanger and Gasser classification of peripheral nerve fibers, which type of signal is transmitted by the type B nerve fibers?",
+    "options": [
+      "Proprioception",
+      "Preganglionic autonomic",
+      "Motor to muscle spindle",
+      "Crude touch"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Type B nerve fibers transmit preganglionic autonomic impulses for both sympathetic and parasympathetic nervous systems.\n• They are smaller myelinated fibers characterized by slower conduction velocities compared to Type A fibers."
+  },
+  {
+    "id": 18,
+    "question": "A man falls into a deep sleep with one arm under his head. He finds he is not able to move this arm when he awakens. However, it tingles and pain sensation in the arm is still intact. What is the reason for the loss of motor function without loss of pain sensation is that in the nerves to his arm?",
+    "options": [
+      "B fibers are more susceptible to pressure than A fibers",
+      "A fibers are more sensitive to pressure than C fibers",
+      "C fibers are more sensitive to pressure than A fibers",
+      "Motor nerves are more affected by sleep than sensory nerves"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Sustained pressure on a limb affects nerve fibers differentially based on their type and myelination.\n• Large myelinated A fibers (which include motor fibers) are significantly more sensitive and susceptible to pressure blockage than unmyelinated C fibers (which carry pain)."
+  },
+  {
+    "id": 19,
+    "question": "Spike duration is maximum in which of the following nerve fiber?",
+    "options": [
+      "A degree",
+      "B",
+      "C",
+      "A beta"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Unmyelinated C fibers have the longest spike duration and absolute refractory period compared to myelinated A and B fibers.\n• Spike duration generally follows the order: C > B > A."
+  },
+  {
+    "id": 20,
+    "question": "Golgi tendon organ, being sensory is classified under which subtype of sensory nerve fibres?",
+    "options": [
+      "Ia",
+      "Ib",
+      "II",
+      "III"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Golgi tendon organs contain receptors for the inverse stretch reflex and are innervated by Class Ib sensory nerve fibers.\n• Class Ia fibers innervate the annulospiral endings of muscle spindles."
+  },
+  {
+    "id": 21,
+    "question": "Which sensory fibers are least susceptible to hypoxia?",
+    "options": [
+      "Type I",
+      "Type II",
+      "Type III",
+      "Type IV"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Susceptibility of nerve fibers to hypoxia follows the order: Type B > Type A > Type C.\n• Therefore, Type IV (C) sensory fibers are the least susceptible to hypoxia among peripheral nerve fibers."
+  },
+  {
+    "id": 22,
+    "question": "All of the following are true regarding a biphasic action potential except _________.",
+    "options": [
+      "All or none phenomenon",
+      "2 or more positive waves",
+      "Refractory period is seen",
+      "Recorded on the surface"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A biphasic action potential shows an upward deflection followed by an isoelectric interval and then a downward deflection, representing 2 waves of opposite polarity, not 2 or more positive waves.\n• It is recorded when both electrodes are placed on the surface of an excited axon."
+  },
+  {
+    "id": 23,
+    "question": "End plate potential follows all of the following except?",
+    "options": [
+      "All or none law",
+      "Depolarization",
+      "Hyperpolarization",
+      "Summation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• End plate potential (EPP) is a type of graded potential, not an action potential.\n• It exhibits properties characteristic of graded potentials: magnitude is related to stimulus size, it can be summated, and its amplitude decreases over distance.\n• Unlike action potentials, EPP does not follow the all-or-none law and is always depolarizing."
+  },
+  {
+    "id": 24,
+    "question": "Which of the following can be used to measure a synaptic potential?",
+    "options": [
+      "Patch clamp",
+      "Microelectrode",
+      "Voltage clamp",
+      "ECG"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Recording synaptic potentials and membrane potentials typically requires specialized intracellular recording equipment.\n• Glass microelectrodes with very fine tip diameters (less than 0.5 micrometers) are utilized for this purpose.\n• Stimulating electrodes (cathode and anode), cathode ray oscilloscopes (CRO), and large cells such as squid giant axons are commonly employed in these experimental setups."
+  },
+  {
+    "id": 25,
+    "question": "A man who is fond of exotic cuisine develops perioral numbness after eating the Pufferfish. The given poisoning is due to which of the following toxins?",
+    "options": [
+      "Saxitoxin",
+      "Tetrodotoxin",
+      "Curare",
+      "Ciguatoxin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Pufferfish poisoning is classically caused by tetrodotoxin (TTX).\n• Tetrodotoxin specifically blocks voltage-gated sodium channels by binding to their extracellular surface near the activation gates.\n• This blockade prevents sodium influx and halts the propagation of action potentials, leading to paresthesias, numbness, and paralysis."
+  },
+  {
+    "id": 26,
+    "question": "Conduction in the chemical synapses in CNS is",
+    "options": [
+      "Both antidromic and orthodromic",
+      "Always antidromic",
+      "Always orthodromic",
+      "Antidromic under lab conditions"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Conduction across chemical synapses in the central nervous system is strictly unidirectional (always orthodromic).\n• Orthodromic conduction refers to signal transmission from the presynaptic terminal to the postsynaptic membrane via neurotransmitter release.\n• Antidromic conduction (reverse direction) is functionally impossible at chemical synapses because neurotransmitters are only released from the presynaptic side and postsynaptic membranes lack vesicles."
+  },
+  {
+    "id": 27,
+    "question": "Fast axonal transport is by all except",
+    "options": [
+      "Dynein",
+      "Kinesin",
+      "Neurofilaments",
+      "Microtubules"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Neurofilaments do not play a role in axonal transport mechanisms; they are structural cytoskeletal elements.\n• Fast axonal transport occurs along microtubules, utilizing molecular motor proteins such as kinesin for anterograde transport and dynein for retrograde transport.\n• Microtubules form the tubular tracks along which vesicular cargo and organelles are moved efficiently."
+  },
+  {
+    "id": 28,
+    "question": "Which of the following is incorrect regarding axonal transport?",
+    "options": [
+      "Axonal transport occurs along microtubules",
+      "Slow orthograde axonal transport occurs at 100 mm/day",
+      "Kinesins are required for orthograde axonal transport",
+      "Viruses exploit retrograde transport for invasion"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Slow orthograde axonal transport typically occurs at a much slower rate, ranging from 0.5 to 10 mm/day, rather than 100 mm/day.\n• Fast orthograde and retrograde transports are much faster, reaching speeds up to 400 mm/day and 200 mm/day respectively.\n• Kinesin acts as the motor protein for fast orthograde transport, while dynein drives retrograde transport.\n• Neurotropic viruses (such as rabies and polio) and tetanus toxin exploit retrograde transport to invade the central nervous system."
+  },
+  {
+    "id": 29,
+    "question": "When a nerve is cut, which of the following takes place first?",
+    "options": [
+      "Mylein degeneration",
+      "Regenerative Sprouting",
+      "Denervation supersensitivity",
+      "Schwann cell proliferation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Following nerve transection, the earliest physical and morphological change to occur is myelin and axonal degeneration (Wallerian degeneration) distal to the site of injury.\n• The distal axon and its myelin sheath break down and are cleared away by macrophages and proliferating Schwann cells.\n• Subsequent phases include regenerative sprouting from the proximal stump and eventual denervation supersensitivity in the target end-organ if reinnervation fails."
+  },
+  {
+    "id": 30,
+    "question": "Which of the following is true regarding the resting membrane potential (RMP) in a nerve fibre?",
+    "options": [
+      "It is equal to the RMP of inner hair cells of cochlea",
+      "It can be measured by surface electrodes",
+      "It becomes more positive as extracellular K+ increases",
+      "It depends on the equilibrium potential of Na+"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The resting membrane potential (RMP) of a nerve fiber is closely tied to the equilibrium potential of potassium due to high resting permeability.\n• Increasing extracellular potassium concentration (hyperkalemia) reduces the concentration gradient, causing the RMP to become less negative (more positive).\n• RMP cannot be accurately measured with surface electrodes alone; intracellular microelectrodes are required."
+  },
+  {
+    "id": 31,
+    "question": "Which of the following about sensory nerve fibers is not true?",
+    "options": [
+      "Ia - A alpha",
+      "II - A beta",
+      "III - A gamma",
+      "IV - C"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Group III sensory fibers correspond to Adelta (A-delta) fibers in the general Erlanger-Gasser classification, not A-gamma fibers.\n• Group III fibers carry modalities such as pricking pain, cold, and crude touch.\n• Group Ia and Ib correspond to A-alpha fibers, Group II to A-beta, and Group IV to unmyelinated C fibers."
+  },
+  {
+    "id": 32,
+    "question": "Absolute refractory period is due to:",
+    "options": [
+      "Opening of calcium channels",
+      "Closure of potassium channels",
+      "Closure of active gates of sodium channel",
+      "Closure of inactive gates of sodium channel"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The absolute refractory period is primarily caused by the closure of the inactivation gates on voltage-gated sodium channels.\n• During this period, voltage-gated sodium channels enter an inactivated state following the upstroke of the action potential.\n• No matter how strong a subsequent stimulus is applied during this phase, another action potential cannot be elicited until the inactivation gates reset."
+  },
+  {
+    "id": 33,
+    "question": "Identify the ions A and B based on conductance graph of a neuron shown below:",
+    "options": [
+      "Na, K",
+      "K, Na",
+      "Na, Ca",
+      "Ca, Na"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• In the standard neuronal conductance graph during an action potential, Ion A peaks rapidly first and represents sodium (Na+).\n• Ion B peaks slightly later and represents potassium (K+).\n• Sodium channel activation drives the rapid depolarization phase, whereas delayed potassium channel activation drives repolarization.",
+    "image": "/images/physiology/ch6_fig1.png"
+  },
+  {
+    "id": 34,
+    "question": "The image below shows simple muscle twitch along with the time trace, recorded in a frog gastrocnemius muscle. Calculate the minimum tetanizing frequency. (The time tracer was made with a 100Hz tuning fork).",
+    "options": [
+      "25 per second",
+      "15 per second",
+      "17 per second",
+      "20 per second"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Tetanizing frequency is calculated as 1 divided by the total duration of contraction period (time from the end of latent period to maximum force of contraction).\n• Given a 100Hz tuning fork, the duration of each wave on the time tracer equals 0.01 seconds.\n• Counting the waves between the end of the latent period and peak contraction yields approximately 5 waves (0.05 seconds duration).\n• Tetanizing frequency = 1 / 0.05 seconds = 20 per second.",
+    "image": "/images/physiology/ch6_fig2.png"
+  }
+]

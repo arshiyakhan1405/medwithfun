@@ -1,0 +1,207 @@
+[
+  {
+    "id": 1,
+    "question": "A 54-year-old man was brought to the casualty with fever, headache, focal seizures, and right hemiparesis. MRI brain showed hyperintensity in the left frontotemporal region. PCR of his CSF sample was positive for HSV DNA. What would be the drug of choice for this condition?",
+    "options": [
+      "Valacyclovir",
+      "Acyclovir",
+      "Ganciclovir",
+      "Foscarnet"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario and CSF PCR positive for HSV DNA are classic for HSV encephalitis.\n• Intravenous acyclovir is the established drug of choice, particularly when started early.\n• It significantly reduces mortality and neurological morbidity in HSV encephalitis."
+  },
+  {
+    "id": 2,
+    "question": "A patient diagnosed with shingles was prescribed acyclovir. Which of the following statements is false regarding this drug?",
+    "options": [
+      "Acyclovir is a nucleoside congener",
+      "Nephrotoxicity is a dose limiting side effect of acyclovir",
+      "Valacyclovir has a higher bioavailability than acyclovir",
+      "Acyclovir does not enter the CSF"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Acyclovir is widely distributed into all body fluid compartments, including the CSF, vesicular fluid, and aqueous humor.\n• It is a guanosine nucleoside congener.\n• Nephrotoxicity and neurotoxicity are recognized dose-limiting side effects, though typically rare and reversible.\n• Valacyclovir is a prodrug with significantly higher oral bioavailability compared to acyclovir."
+  },
+  {
+    "id": 3,
+    "question": "What is the most common cause of resistance to acyclovir in HSV-1?",
+    "options": [
+      "Induction of efflux pumps",
+      "Mutation of viral DNA polymerase",
+      "Deficient viral thymidine kinase activity",
+      "Expression of inactivating enzymes"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The predominant mechanism of resistance to acyclovir in HSV-1 is deficient or absent viral thymidine kinase activity.\n• Viral thymidine kinase is essential to convert acyclovir into its active triphosphate form which inhibits viral DNA polymerase.\n• Mutations of the viral DNA polymerase are much less common."
+  },
+  {
+    "id": 4,
+    "question": "In which of the following patients can valacyclovir be used as the drug of choice?",
+    "options": [
+      "An elderly woman with avian influenza",
+      "An infant with RSV bronchiolitis",
+      "An adolescent with chickenpox",
+      "An immunocompromised patient with CMV retinitis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Oral valacyclovir is considered the drug of choice for chickenpox (VZV) in immunocompetent patients, ideally initiated within 24 hours of rash onset.\n• Oral acyclovir is an alternative, but valacyclovir is preferred due to higher bioavailability and less frequent dosing.\n• Severe or immunocompromised VZV/HSV infections require intravenous acyclovir.\n• Oseltamivir, ribavirin, and ganciclovir/foscarnet/cidofovir are indicated for influenza, RSV, and CMV respectively."
+  },
+  {
+    "id": 5,
+    "question": "A patient showed persistence of genital herpes lesions even after 7 days of high-dose oral acyclovir therapy. Which of the following antivirals can you use to manage this case?",
+    "options": [
+      "Ganciclovir",
+      "Abacavir",
+      "Foscarnet",
+      "Valacyclovir"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Intravenous foscarnet is indicated for acyclovir-resistant HSV (genital herpes) and VZV infections.\n• Acyclovir resistance is typically caused by thymidine kinase deficiency.\n• Foscarnet inhibits viral DNA polymerase directly without requiring activation by thymidine kinase.\n• Symptomatic hypocalcemia and nephrotoxicity are major dose-limiting toxicities of foscarnet."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following is a true statement about amantadine?",
+    "options": [
+      "The most common side effect is CNS toxicity",
+      "It is effective only against Influenza B",
+      "It is routinely used for the treatment of influenza",
+      "It is largely metabolised by the liver"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The most common side effect of amantadine is minor CNS toxicity, including nervousness, difficulty concentrating, and insomnia.\n• It is effective exclusively against Influenza A.\n• Due to widespread resistance, it is no longer routinely recommended for treatment or prophylaxis of influenza.\n• Amantadine is largely excreted unchanged in the urine."
+  },
+  {
+    "id": 7,
+    "question": "A young woman with a recent travel history presented with fever and respiratory difficulty. She was diagnosed with Influenza A and was started on oseltamivir. What is the mechanism of action of this drug?",
+    "options": [
+      "DNA polymerase inhibition",
+      "Protein synthesis inhibition",
+      "Nucleoside analogue",
+      "Neuraminidase inhibition"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Oseltamivir and zanamivir are neuraminidase inhibitors.\n• They competitively and reversibly bind to viral neuraminidase, preventing the release of progeny virus from infected host cells and halting the spread of infection.\n• Early administration within 48 hours of symptom onset is crucial for efficacy."
+  },
+  {
+    "id": 8,
+    "question": "Zanamivir is to be given for a patient with an influenza B infection. How will you administer this drug?",
+    "options": [
+      "Oral route",
+      "Inhalational route",
+      "Intravenous route",
+      "Intramuscular route"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Zanamivir is administered by oral inhalation of a dry powder in a lactose carrier because its oral bioavailability is very low (<5%).\n• It is active against both Influenza A and B as a neuraminidase inhibitor.\n• Other routes for neuraminidase inhibitors include oral (oseltamivir) and intravenous (peramivir)."
+  },
+  {
+    "id": 9,
+    "question": "A 22-year-old man is admitted with acute H1N1 influenza pneumonia. He is having severe nausea and vomiting and is not able to take any oral medications. Which of the following drugs can be administered intravenously to him?",
+    "options": [
+      "Oseltamivir",
+      "Zanamivir",
+      "Peramivir",
+      "Entecavir"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Peramivir is a neuraminidase inhibitor available for intravenous administration in acute influenza infections (such as H1N1).\n• It is specifically indicated when patients cannot tolerate oral medications or when inhalational options are unavailable."
+  },
+  {
+    "id": 10,
+    "question": "A 40-year-old man, who has history of contact with a known case of influenza, is having fever, cough, and runny nose since today morning. Rapid antigen test turns out to be positive. The endonuclease inhibitor that can be used for his treatment is __________.",
+    "options": [
+      "Oseltamivir",
+      "Baloxavir",
+      "Zanamivir",
+      "Favipiravir"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Baloxavir marboxil is a cap-dependent endonuclease inhibitor approved for treating acute uncomplicated influenza in patients aged 12 years and older within 48 hours of symptom onset.\n• It inhibits viral proliferation by blocking mRNA synthesis."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following drugs is approved for prophylaxis against respiratory syncytial virus (RSV) infection?",
+    "options": [
+      "Omalizumab",
+      "Palivizumab",
+      "Denosumab",
+      "Ribavirin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Palivizumab is a humanized monoclonal antibody directed against the F-glycoprotein of RSV, approved for prophylaxis in high-risk infants and children.\n• Omalizumab is an anti-IgE monoclonal antibody for asthma.\n• Denosumab is an anti-RANKL monoclonal antibody for osteoporosis.\n• Ribavirin is used for treatment of RSV infections via inhalation but is not approved for prophylaxis."
+  },
+  {
+    "id": 12,
+    "question": "A hepatitis B infected patient awaiting liver transplantation is admitted with ascites and encephalopathy. Which of the following is the drug of choice for him?",
+    "options": [
+      "Interferon alpha",
+      "Lamivudine",
+      "Tenofovir",
+      "Telbivudine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Tenofovir is the drug of choice for chronic hepatitis B in patients with decompensated liver disease (such as ascites and encephalopathy).\n• Interferon-alpha is contraindicated in decompensated cirrhosis because it can precipitate clinical deterioration and bacterial infections.\n• Lamivudine and telbivudine are not preferred first-line agents due to high rates of drug resistance."
+  },
+  {
+    "id": 13,
+    "question": "Sofosbuvir is indicated in the treatment of which of the following patients?",
+    "options": [
+      "1 and 2 only",
+      "1 and 3 only",
+      "2 and 5 only",
+      "2, 3 and 4 only"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Sofosbuvir is a pan-genotypic directly acting antiviral (DAA) and an NS5B nucleotide polymerase inhibitor used in the treatment of hepatitis C infection across various genotypes."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following is not a direct-acting agent (DAAs) used in the treatment of HCV infections?",
+    "options": [
+      "NS5B polymerase inhibitors",
+      "NS5A inhibitors",
+      "NS3/4A protease inhibitors",
+      "NS4B inhibitors"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• NS4B inhibitors are not classified among the standard direct-acting antivirals (DAAs) for HCV.\n• Approved DAAs target three specific non-structural proteins: NS3/4A protease inhibitors, NS5A inhibitors, and NS5B polymerase inhibitors."
+  },
+  {
+    "id": 15,
+    "question": "A 52-year-old woman with history of hepatitis B infection presents with fatigue, vomiting, and weight loss. Her serological markers are given in the table below. What is the treatment of choice for her condition?",
+    "options": [
+      "Paritaprevir booster with ritonavir",
+      "Pegylated interferon-alpha",
+      "Velpatasvir + Voxilaprevir + Sofosbuvir",
+      "Tenofovir + Entecavir"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical presentation and serology point toward chronic hepatitis D superinfection in a chronic hepatitis B carrier.\n• Pegylated interferon-alpha (pegIFN-alpha) is the treatment of choice and the only drug currently available to treat chronic hepatitis D infection."
+  },
+  {
+    "id": 16,
+    "question": "A young woman presents with painless warty lesions on the vulva as shown in the image below. Which of the following is a topical agent that can be prescribed for her condition?",
+    "options": [
+      "Docosanol",
+      "Nystatin",
+      "Imiquimod",
+      "Acyclovir"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Warty lesions on the vulva suggest condyloma acuminata caused by HPV (types 6 and 11).\n• Imiquimod is a topical immunomodulatory and antiviral agent used to treat external genital and perianal warts.\n• Other topical treatments include podophyllotoxin and trichloroacetic acid.",
+    "image": "/images/pharmacology/ch44_fig1.png"
+  },
+  {
+    "id": 17,
+    "question": "Which of the following drugs is currently approved for the treatment of small pox?",
+    "options": [
+      "Tecovirimat",
+      "Lumacaftor",
+      "Pegvaliase",
+      "Apalutamide"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Tecovirimat (and cidofovir) has been approved by the FDA for the treatment of smallpox under the FDA's animal rule.\n• Both drugs are currently stockpiled in the CDC's strategic national stockpile for public health emergencies."
+  }
+]

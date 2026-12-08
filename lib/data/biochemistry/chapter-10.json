@@ -1,0 +1,399 @@
+[
+  {
+    "id": 1,
+    "question": "The primary structure of a protein refers to _____.",
+    "options": [
+      "Linear structure and order of the amino acids present",
+      "Regular conformational forms of a protein",
+      "Complete three dimensional structure of the poly peptide units of a given protein",
+      "Subunit structure of the protein"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Primary structure refers to the linear sequence and order of amino acids linked by peptide bonds in a polypeptide chain.\n• Secondary structure refers to localized, geometrically ordered folding patterns of short segments (e.g., alpha helices, beta-pleated sheets, loops, and bends).\n• Tertiary structure represents the overall three-dimensional folding of the polypeptide chain into functional units called domains.\n• Quaternary structure describes the spatial arrangement and association of multiple folded polypeptide subunits."
+  },
+  {
+    "id": 2,
+    "question": "Alpha helix and beta pleated sheet are examples of the ______ structure of a protein.",
+    "options": [
+      "Primary",
+      "Secondary",
+      "Tertiary",
+      "Quarternary"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Secondary structure refers to folded and geometrically ordered conformations formed by localized segments of a polypeptide chain.\n• The most common examples of protein secondary structure are alpha helices, beta-pleated sheets, turns, and bends."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following is false regarding alpha helix?",
+    "options": [
+      "Stability of an alpha helix arises primarily from the peptide bond.",
+      "A complete turn of an alpha helix contains 3.6 amino acyl residues.",
+      "Pitch of the helix is 0.54 nm.",
+      "Large numbers of charged amino acids disrupt the helix."
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The stability of an alpha helix arises primarily from intrachain hydrogen bonds between the carbonyl oxygen of one peptide bond and the amide hydrogen four residues ahead, not from the peptide bond itself.\n• Each complete turn of an alpha helix contains approximately 3.6 amino acid residues with a pitch (vertical advance) of 0.54 nm (5.4 Å).\n• Clusters of charged amino acids (e.g., glutamate, aspartate, lysine, arginine) disrupt the helix due to electrostatic repulsion or unwanted ionic pairing."
+  },
+  {
+    "id": 4,
+    "question": "What is the most common and stable conformation for a polypeptide chain?",
+    "options": [
+      "Alpha helix",
+      "Beta pleated sheet",
+      "Turns and bends",
+      "Motifs"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The alpha helix represents the most common, rigid, and thermodynamically stable conformation for a polypeptide chain.\n• It derives high stability from extensive intrachain hydrogen bonding and favorable van der Waals interactions between packed amino acid residues.\n• Hemoglobin and myoglobin are prominent examples of proteins dominated by alpha-helical architecture."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following amino acids do not participate in the formation of an alpha helix?",
+    "options": [
+      "Leucine",
+      "Methionine",
+      "Proline",
+      "Lysine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Proline is known as a 'helix breaker' and does not participate in alpha-helix formation.\n• The cyclic imino group of proline lacks a hydrogen atom on its peptide nitrogen, making it incapable of acting as a hydrogen bond donor.\n• Furthermore, its rigid ring structure forces a steric bend that destabilizes the helical geometry."
+  },
+  {
+    "id": 6,
+    "question": "All of the following types of interactions cooperate in stabilizing the tertiary structures of globular proteins except _____.",
+    "options": [
+      "Disulphide bonds",
+      "Hydrogen bonds",
+      "Ionic interactions",
+      "Peptide bonds"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Peptide bonds are covalent bonds that form the primary structural backbone of a protein, not interactions that stabilize tertiary structure.\n• The tertiary conformation of globular proteins is stabilized by non-covalent interactions (hydrophobic interactions, hydrogen bonds, and ionic interactions/salt bridges) along with covalent disulfide bridges."
+  },
+  {
+    "id": 7,
+    "question": "Proteins are linear polymers of amino acids folded into compact structures. Sometimes, these folded structures associate to form homo- or hetero- dimers. Which of the following terms refers to this associated form?",
+    "options": [
+      "Primary structure",
+      "Secondary structure",
+      "Tertiary structure",
+      "Quaternary structure"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Quaternary structure refers to the assembly and spatial arrangement of two or more individual folded polypeptide subunits into multimeric protein complexes.\n• Subunit assemblies can exist as homodimers (e.g., D-amino acid aminotransferase) containing identical chains, or heterodimers (e.g., Rab geranylgeranyl transferase) containing distinct polypeptide chains."
+  },
+  {
+    "id": 8,
+    "question": "Which among the following is true about denaturation of proteins?",
+    "options": [
+      "Biological property of the protein is retained.",
+      "Primary structure is lost.",
+      "It is always irreversible.",
+      "It mostly renders the protein insoluble."
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Denaturation causes the unfolding and loss of native secondary, tertiary, and quaternary structures, which exposes hydrophobic interiors and often renders the protein insoluble.\n• Biological activity is characteristically lost upon denaturation.\n• Denaturation preserves the primary structure because covalent peptide bonds are not hydrolyzed, and under specific mild conditions, the process can sometimes be reversible (renaturation)."
+  },
+  {
+    "id": 9,
+    "question": "What do chaperones assist in?",
+    "options": [
+      "Ubiquitinization of proteins",
+      "Protein modification",
+      "Protein folding",
+      "Protein cleavage"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Molecular chaperones (such as heat shock proteins) assist in the proper folding of nascent polypeptide chains.\n• They bind exposed hydrophobic regions of unfolded or partially folded polypeptides, shielding them from non-productive aggregation and allowing productive folding into native functional structures."
+  },
+  {
+    "id": 10,
+    "question": "All of the following are storage proteins except _____.",
+    "options": [
+      "Myoglobin",
+      "Ovalbumin",
+      "Ferritin",
+      "Glutelin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Myoglobin acts primarily as an oxygen-binding transport protein in muscle tissue rather than a classic nutrient or metal storage protein.\n• Examples of storage proteins include ferritin (iron storage), ovalbumin (egg white storage protein), glutelin and gliadin (wheat storage proteins), and casein (milk storage protein)."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following is a protein separation technique based on molecular/ ionic charge?",
+    "options": [
+      "Affinity chromatography",
+      "SDS-PAGE",
+      "Absorption chromatography",
+      "Ion exchange chromatography"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Ion-exchange chromatography separates proteins according to differences in their net surface electrical charge at a given pH.\n• Other separation techniques based on charge include agarose gel electrophoresis, cellulose acetate electrophoresis, and isoelectric focusing.\n• SDS-PAGE separates proteins primarily by molecular mass because SDS masks intrinsic charges."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following protein separation techniques is based on the molecular size?",
+    "options": [
+      "Agarose gel electrophoresis",
+      "Size exclusion chromatography",
+      "Ion exchange chromatography",
+      "Affinity chromatography"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Size-exclusion chromatography (also called gel filtration chromatography) separates proteins and other biomolecules based on their hydrodynamic radius and molecular size.\n• Ion exchange chromatography resolves molecules based on surface charge, and affinity chromatography relies on specific ligand-macromolecule binding."
+  },
+  {
+    "id": 13,
+    "question": "All of the following are methods used to detect the three dimensional structure of proteins except _____.",
+    "options": [
+      "X-ray crystallography",
+      "NMR spectroscopy",
+      "Electrophoresis",
+      "Infra-red spectroscopy"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Electrophoresis is a separation and analytical method based on size or charge-to-mass ratio, not a technique for resolving 3D atomic structures.\n• Techniques used to determine or probe three-dimensional protein structures include X-ray crystallography, NMR spectroscopy, circular dichroism, infrared spectroscopy, and cryo-EM."
+  },
+  {
+    "id": 14,
+    "question": "Rossman fold-associated NADH domain is found in _____.",
+    "options": [
+      "Pyruvate dehydrogenase",
+      "Lactate dehydrogenase",
+      "Acetyl CoA dehydrogenase",
+      "Isocitrate dehydrogenase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The Rossmann fold is a conserved supersecondary protein structural motif composed of alternating beta-strands and alpha-helices that forms an N-terminal NAD(P)+-binding pocket.\n• It is characteristically found in dinucleotide-binding dehydrogenases, including lactate dehydrogenase, alcohol dehydrogenase, malate dehydrogenase, and glyceraldehyde-3-phosphate dehydrogenase."
+  },
+  {
+    "id": 15,
+    "question": "All of the following can determine protein structure except _____.",
+    "options": [
+      "Mass spectrometry",
+      "X-ray crystallography",
+      "High-performance liquid chromatography",
+      "NMR spectroscopy"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• High-performance liquid chromatography (HPLC) is an analytical and preparative chromatography tool used to isolate, separate, and quantify proteins, but cannot resolve 3D protein structures.\n• X-ray crystallography, NMR spectroscopy, mass spectrometry (e.g., native MS or HDX-MS), and circular dichroism provide structural information."
+  },
+  {
+    "id": 16,
+    "question": "Where is quarter-staggered arrangement seen?",
+    "options": [
+      "Immunoglobulin",
+      "Hemoglobin",
+      "Keratin",
+      "Collagen"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A quarter-staggered arrangement is characteristic of collagen fibril architecture.\n• Individual tropocollagen triple-helical units align side-by-side and are longitudinally shifted relative to adjacent molecules by roughly one-quarter of their length (approximately 67 nm), creating gap and overlap zones that facilitate tissue mineralization."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following is not a protein-misfolding disease?",
+    "options": [
+      "Prion disease",
+      "Alzheimer's disease",
+      "Beta thalassemia",
+      "Ehlers–Danlos syndrome"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Ehlers–Danlos syndrome is a hereditary connective tissue disorder caused by mutations in genes encoding collagen chains or collagen-processing enzymes (such as lysyl hydroxylase or procollagen peptidases), not by misfolded amyloid/conformational aggregates.\n• Prion disease, Alzheimer's disease, and beta-thalassemia involve abnormal protein conformational folding and accumulation."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following is not a conjugated protein?",
+    "options": [
+      "Albumin and globulin",
+      "Casein and vitellin",
+      "Hemoglobin",
+      "Carbonic anhydrase"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Albumin and globulin are simple proteins because their hydrolysis yields only amino acids and they lack a non-protein prosthetic component.\n• Conjugated proteins contain a non-protein prosthetic group: casein and vitellin are phosphoproteins, hemoglobin is a hemeprotein/metalloprotein, and carbonic anhydrase is a zinc-containing metalloprotein."
+  },
+  {
+    "id": 19,
+    "question": "Which among the following is not a transport protein?",
+    "options": [
+      "Insulin",
+      "Myoglobin",
+      "Hemoglobin",
+      "Albumin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Insulin is a regulatory protein hormone secreted by the beta cells of the pancreas, promoting anabolism.\n• Hemoglobin transports oxygen from the lungs to tissue capillaries.\n• Myoglobin acts as both an oxygen reservoir and carrier within muscle cells.\n• Albumin is a plasma protein that transports cations, fatty acids, and bilirubin, while regulating plasma oncotic pressure."
+  },
+  {
+    "id": 20,
+    "question": "All are true about collagen except that",
+    "options": [
+      "It is the most abundant protein in the body.",
+      "Type IV collagen is found in basement membrane",
+      "Every third amino acid is alanine",
+      "Procollagen is formed inside the fibroblast"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Collagen is the most abundant protein in the body, with type I being the major form found in noncartilaginous connective tissues, bone, tendon, and skin.\n• Every third amino acid in collagen is glycine, not alanine.\n• Type IV collagen is located in the basement membrane.\n• Collagen is synthesized intracellularly by fibroblasts as procollagen before being cleaved extracellularly."
+  },
+  {
+    "id": 21,
+    "question": "An infant is brought to the pediatric OPD with clinical findings as shown in the image. Further examination shows that the child has a loss of developmental milestones, truncal hypotonia, and failure to thrive. Which of the following enzymes is defective in this child?",
+    "options": [
+      "Branched chain keto-acid decarboxylase complex",
+      "Prolyl hydroxylase",
+      "Lysyl oxidase",
+      "Cystathionine synthase"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical presentation of sparse, kinky hair, developmental delay, and hypotonia indicates Menkes disease.\n• Menkes disease is caused by a deficiency in lysyl oxidase co-factor copper due to a defective ATP7A gene, impairing intestinal copper absorption.",
+    "image": "/images/biochemistry/ch10_fig1.png"
+  },
+  {
+    "id": 22,
+    "question": "Which among the following will be reduced in a patient with chronic inflammation?",
+    "options": [
+      "C-reactive protein",
+      "Fibrinogen",
+      "Transferrin",
+      "Ceruloplasmin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Transferrin acts as a negative acute-phase reactant and its levels are reduced in chronic inflammation.\n• Positive acute-phase reactants such as C-reactive protein, fibrinogen, and ceruloplasmin increase during inflammatory and neoplastic conditions."
+  },
+  {
+    "id": 23,
+    "question": "Which of the following is present in glycoproteins?",
+    "options": [
+      "Monosaccharide",
+      "Oligosaccharide",
+      "Polysaccharide",
+      "Disaccharide"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Glycoproteins are proteins that contain covalently bound oligosaccharide chains linked to amino acids.\n• The carbohydrate is attached via co-translational or post-translational glycosylation.\n• Examples include collagens, mucin, antibodies, and hormones like erythropoietin."
+  },
+  {
+    "id": 24,
+    "question": "A postmenopausal woman presents to her gynaecologist for her annual check-up. An ovarian cyst was noted on ultrasound. Histopathology revealed a mucinous cystadenoma. Which test can be used on the sample to detect the presence of mucin?",
+    "options": [
+      "Periodic acid-Schiff reaction",
+      "Sepharose-lectin column chromatography",
+      "Mass spectrometry",
+      "Masson trichrome stain"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Periodic acid-Schiff (PAS) reagent is used to detect mucin, which is a glycoprotein.\n• PAS stains polysaccharides, mucosubstances, glycogen, and mucins in tissue sections."
+  },
+  {
+    "id": 25,
+    "question": "What is the site of synthesis of O-linked glycoproteins?",
+    "options": [
+      "Endoplasmic reticulum",
+      "Mitochondria",
+      "Golgi apparatus",
+      "Cytoplasm"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• O-linked glycoproteins are synthesized in the Golgi apparatus through sequential transfer of sugars from nucleotide carriers to the protein.\n• They involve an O-glycosidic linkage between sugar and the hydroxyl side chain of serine or threonine."
+  },
+  {
+    "id": 26,
+    "question": "What type of glycoprotein is collagen?",
+    "options": [
+      "O-linkage",
+      "N-linkage",
+      "GPI linkage",
+      "None"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Collagen belongs to the glycoprotein sub-class of O-glycosidic linkages (O-linked).\n• Glycoproteins are broadly divided into O-linked, N-linked, and GPI-anchored types."
+  },
+  {
+    "id": 27,
+    "question": "Which of the following types of collagens is involved in wound healing?",
+    "options": [
+      "Type II",
+      "Type III",
+      "Type IV",
+      "Type V"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Type III collagen, along with Type I, is heavily involved in wound healing, being synthesized in the early stages of tissue repair.\n• Tensile strength increases progressively during healing as disorganized collagen is remodeled into stable cross-linked fibers."
+  },
+  {
+    "id": 28,
+    "question": "Which of the following is caused by the lack of a specific lysosomal hydrolase for glycoproteins?",
+    "options": [
+      "Oligosaccharides",
+      "I cell disease",
+      "Scurvy",
+      "Ehlers-Danlos syndrome"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A deficiency in specific lysosomal acid hydrolases for glycoproteins leads to the accumulation of partially degraded products known as glycoprotein storage diseases or oligosaccharidoses."
+  },
+  {
+    "id": 29,
+    "question": "Which of the following disease is associated with defective glycosyl-phosphatidylinositol (GPI)?",
+    "options": [
+      "Paroxysmal nocturnal hemoglobinuria",
+      "Oligosaccharides",
+      "Ehlers-Danlos syndrome",
+      "I-cell disease"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Paroxysmal nocturnal hemoglobinuria (PNH) results from a mutation affecting GPI synthesis.\n• GPI anchors decay-accelerating factor (DAF, CD55) and CD59 to the red blood cell membrane, protecting them from complement-mediated lysis."
+  },
+  {
+    "id": 30,
+    "question": "Which of the following features will not be seen in a patient with I-cell disease?",
+    "options": [
+      "Coarse facial features",
+      "Corneal clouding",
+      "Failure to thrive",
+      "Buphthalmos"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• I-cell disease is characterized by coarse facial features, gingival hyperplasia, cloudy corneas, restricted joint movements, claw hand deformities, and kyphoscoliosis.\n• Buphthalmos is not a standard feature of I-cell disease."
+  },
+  {
+    "id": 31,
+    "question": "Which of the following would have no effect on the function of the protein product?",
+    "options": [
+      "Glutamine replaced by asparagine",
+      "Glutamine replaced by alanine",
+      "Glutamine replaced by glutamate",
+      "Glutamine replaced by arginine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Replacing glutamine with asparagine typically preserves function because both are uncharged polar (hydrophilic) amino acids.\n• This represents a conservative or homologous substitution that does not disrupt polarity or charge."
+  },
+  {
+    "id": 32,
+    "question": "What is the function of the proteasome?",
+    "options": [
+      "Protein folding",
+      "Post-translational modification",
+      "Protein degradation",
+      "Protein sorting"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The proteasome is a cylindrical cytosolic structure responsible for degrading polyubiquitinated proteins.\n• It features a central core with proteolytic enzymes that break down targeted proteins into smaller peptides."
+  },
+  {
+    "id": 33,
+    "question": "Which of the following is true about the structural organization of proteins?",
+    "options": [
+      "Tertiary structure is three dimensional",
+      "Primary, secondary and tertiary structures are destroyed by denaturation",
+      "Secondary structure is stabilised by disulphide bonds",
+      "Secondary and tertiary structures depend upon amino acid sequence"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The tertiary structure of a protein refers to its complete three-dimensional folding and spatial conformation.\n• Denaturation disrupts secondary and tertiary structures but preserves the primary structure by leaving peptide bonds intact.\n• Secondary structures are stabilized primarily by hydrogen bonds."
+  }
+]

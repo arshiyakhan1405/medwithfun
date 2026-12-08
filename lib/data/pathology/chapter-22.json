@@ -1,0 +1,135 @@
+[
+  {
+    "id": 1,
+    "question": "A 29-year-old African American man receives primaquine chemoprophylaxis before traveling for a business trip. Four days later, he presents with jaundice and dark urine. Laboratory investigations show anemia, reticulocytosis, and unconjugated hyperbilirubinemia. The peripheral blood smear shows the presence of Heinz bodies. What is the most likely mode of inheritance of the given clinical condition?",
+    "options": [
+      "Autosomal dominant",
+      "Autosomal recessive",
+      "Mitochondrial",
+      "X-Linked recessive"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical scenario describes acute hemolysis triggered by primaquine in a patient with G6PD deficiency.\n• G6PD deficiency is inherited in an X-linked recessive pattern.\n• The enzyme is part of the hexose monophosphate (HMP) shunt, protecting red blood cells from oxidative stress."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following is the most common trigger for hemolysis in patients with G6PD deficiency?",
+    "options": [
+      "Infection",
+      "Drugs",
+      "Fava beans",
+      "Dehydration"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Infection is the most common overall trigger for hemolysis in G6PD deficiency.\n• Oxidative stress from infections, certain drugs (like primaquine, sulfonamides, nitrofurantoin), and fava beans lead to hemolysis in these patients."
+  },
+  {
+    "id": 3,
+    "question": "Peripheral smear of a patient with viral hepatitis is given below. Which of the following statements is false about this finding?",
+    "options": [
+      "These are seen in G6PD deficiency",
+      "They are due to denaturation of globin chains",
+      "They are plucked out by macrophages in the spleen",
+      "They do not cause intravascular hemolysis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The peripheral smear shows Heinz bodies, which are denatured globin precipitates resulting from oxidative stress in G6PD deficiency.\n• Macrophages in the spleen remove Heinz bodies, creating 'bite cells'.\n• Heinz bodies can cause sufficient membrane damage to lead to intravascular hemolysis.",
+    "image": "/images/pathology/ch22_fig1.png"
+  },
+  {
+    "id": 4,
+    "question": "A patient with G6PD deficiency was suspected to have acute hemolytic episode. Which of the following features would you expect to see in this patient?",
+    "options": [
+      "1, 3, 5",
+      "1, 4, 5",
+      "1, 2, 3",
+      "2, 4, 5"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Acute hemolysis in G6PD deficiency is primarily intravascular, marked by anemia, hemoglobinemia, and hemoglobinuria.\n• Episodes are self-limited and intermittent, with reticulocytosis occurring during the recovery phase.\n• Features of chronic hemolysis like splenomegaly and cholelithiasis are typically absent."
+  },
+  {
+    "id": 5,
+    "question": "A 23-year-old food blogger presents with complaints of icterus and abdominal fullness. She returned yesterday from a vacation in Egypt where she tried fava beans. Her peripheral smear is given below. This condition is protective against which of the following malarial parasites?",
+    "options": [
+      "Falciparum",
+      "Vivax",
+      "Ovale",
+      "Malariae"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The peripheral smear shows bite cells and Heinz bodies suggestive of G6PD deficiency.\n• G6PD deficiency provides a selective survival advantage against Plasmodium falciparum malaria.\n• Malarial parasites preferentially invade older RBCs, and G6PD-deficient older erythrocytes are more susceptible to oxidant damage and early clearance, halting parasite replication."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following statements is not true about G6PD-deficiency anemia?",
+    "options": [
+      "Hemolytic episodes occur both intravascularly and extravascularly",
+      "G6PD Mediterranean deficiency is the most severe form",
+      "Older RBCs are more prone to hemolysis than younger ones",
+      "Hemolysis continues as long as there is exposure to oxidant drugs"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Hemolysis in G6PD deficiency does not continue indefinitely; it stops after a few days because only older, susceptible RBCs are destroyed while younger G6PD-replete cells (reticulocytes) remain.\n• The condition involves both intravascular and extravascular hemolysis.\n• G6PD Mediterranean is the most severe common variant."
+  },
+  {
+    "id": 7,
+    "question": "What class of antibodies are involved in the most common form of immunohemolytic anaemia?",
+    "options": [
+      "Ig G",
+      "Ig A",
+      "Ig M",
+      "Ig G and Ig M"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Warm antibody type autoimmune hemolytic anemia is the most common form, and the causative antibodies belong predominantly to the IgG class.\n• Autoimmune hemolytic anemias are classified based on the temperature at which antibodies bind to RBCs (warm, cold agglutinin, and cold hemolysin)."
+  },
+  {
+    "id": 8,
+    "question": "Match the immunohemolytic anaemia with the type of hemolysis.",
+    "options": [
+      "1-B, 2-A, 3-C",
+      "1-C, 2-A, 3-B",
+      "1-C, 2-B, 3-A",
+      "1-B, 2-C, 3-A"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Warm antibody AIHA causes extravascular hemolysis due to IgG-coated red cells being phagocytosed in the spleen.\n• Cold agglutinin disease causes both extravascular and intravascular hemolysis via IgM binding and complement fixation in peripheral vessels.\n• Cold hemolysin syndrome (paroxysmal cold hemoglobinuria) causes primarily intravascular hemolysis mediated by IgG binding to P blood group antigen and complement activation."
+  },
+  {
+    "id": 9,
+    "question": "A 30-year-old woman was brought to the casualty with loss of consciousness. On examination, pallor, icterus and splenomegaly were noted. Her past history was significant for meningitis 2 weeks ago which she treated with iv antibiotics. Lab investigations showed anemia and increased osmotic fragility. Which of the following statements is false regarding the probable diagnosis?",
+    "options": [
+      "Rh blood group complex are involved in the pathogenesis",
+      "LDH levels are always normal",
+      "Direct Coombs agglutination test is diagnostic",
+      "Peripheral smear shows spherocytes"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• LDH levels are elevated during active hemolysis, not normal.\n• The clinical scenario and laboratory findings point towards warm autoimmune hemolytic anemia, characterized by spherocytes on peripheral smear and a positive direct Coombs test."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following statements is false about paroxysmal cold hemoglobinuria?",
+    "options": [
+      "IgG class of antibodies are involved",
+      "Antibodies are directed against Rh antigen",
+      "Complement-mediated lysis occurs at 37°C",
+      "It mostly occurs in children following a viral infection"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• In paroxysmal cold hemoglobinuria (PCH), antibodies (Donath-Landsteiner antibodies) are directed against the P blood group antigen, not the Rh antigen.\n• PCH is a rare biphasic cold hemolysin mediated by IgG that binds at lower temperatures and causes complement-mediated lysis at core body temperature (37°C)."
+  },
+  {
+    "id": 11,
+    "question": "In which of the following conditions is microangiopathic hemolytic anaemia most commonly seen?",
+    "options": [
+      "Disseminated intravascular coagulation",
+      "Thrombotic thrombocytopenic purpura",
+      "Hemolytic uremic syndrome",
+      "Cardiac valve prosthesis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Microangiopathic hemolytic anemia (MAHA) is most commonly seen in Disseminated Intravascular Coagulation (DIC).\n• Other causes include TTP, HUS, malignant hypertension, and systemic lupus erythematosus.\n• Deposition of fibrin and platelets in microvasculature creates shear stress that fragments RBCs into schistocytes."
+  }
+]

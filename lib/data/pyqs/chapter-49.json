@@ -1,0 +1,400 @@
+[
+  {
+    "id": 1,
+    "question": "All of the following are the uses of enteric-coated drugs except:",
+    "options": [
+      "Protect the acid labile drug from gastric acidity",
+      "Protect the gastric mucosa from irritant effects of certain drugs",
+      "Prolongs the half life of the drug",
+      "Deliver drugs distal to stomach"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Enteric coating does not prolong the half-life of a drug.\n• Half-life is determined by volume of distribution and clearance.\n• Enteric coating protects acid-labile drugs, prevents gastric irritation, and delivers drugs to the small intestine."
+  },
+  {
+    "id": 2,
+    "question": "A patient who was on antiepileptics for the management of seizure disorder started having visual disturbance. Evaluation reveals the contraction of the visual field. The drug responsible is likely to be?",
+    "options": [
+      "Phenobarbitone",
+      "Vigabatrin",
+      "Ethosuximide",
+      "Levetiracetam"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Vigabatrin is an antiepileptic drug known to cause visual field constriction as a prominent and potentially irreversible adverse effect."
+  },
+  {
+    "id": 3,
+    "question": "If a patient who is on metoprolol is started on verapamil, which of the following side effects would be seen?",
+    "options": [
+      "Bradycardia with AV block",
+      "Torsades de pointes",
+      "Tachycardia",
+      "Ventricular fibrillation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Both beta-blockers and non-dihydropyridine calcium channel blockers (like verapamil) slow down SA node function and AV conduction.\n• Combining them significantly increases the risk of severe bradycardia and AV block."
+  },
+  {
+    "id": 4,
+    "question": "The response on stimulation of muscarinic receptor is:",
+    "options": [
+      "Erection",
+      "Ejaculation",
+      "Bronchodilation",
+      "Increased myocardial contractility"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Erection is mediated by parasympathetic action via muscarinic/nicotinic receptors.\n• Sympathetic action mediates ejaculation, whereas adrenergic receptors mediate increased contractility."
+  },
+  {
+    "id": 5,
+    "question": "Rosuvastatin should not be combined with which of the following drugs?",
+    "options": [
+      "Oxycodon",
+      "Clarithromycin",
+      "Adalimumab",
+      "Rivaroxaban"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Clarithromycin inhibits OATP1B1 and OATP1B3 transporters involved in statin excretion.\n• Combining statins like rosuvastatin with clarithromycin increases the risk of acute kidney injury, hyperkalemia, and myopathy."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following is not a prodrug?",
+    "options": [
+      "Proguanil",
+      "Sulindac",
+      "Primidone",
+      "Flurouracil"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Primidone is an active antiepileptic drug (though it is partially metabolized to phenobarbital, it is active itself).\n• Proguanil, sulindac, and 5-fluorouracil are classic prodrugs requiring metabolic conversion."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following topical antifungal has both anti-inflammatory effects and anti-pruritic action?",
+    "options": [
+      "Ketoconazole",
+      "Sertaconazole",
+      "Luliconazole",
+      "Terbinafine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Sertaconazole uniquely possesses both potent antifungal activity and intrinsic anti-inflammatory and anti-pruritic properties by inhibiting pro-inflammatory cytokine release."
+  },
+  {
+    "id": 8,
+    "question": "A patient is started on lithium therapy. Which of the following side effects should the patient be asked to watch out for to monitor for toxicity?",
+    "options": [
+      "Malaise and sore throat",
+      "Vertigo and Diarrhoea",
+      "Fever",
+      "Breathlessness"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Common side effects and early signs of lithium toxicity include gastrointestinal disturbances like diarrhea, as well as vertigo, hand tremors, and polyuria."
+  },
+  {
+    "id": 9,
+    "question": "A psychiatric patient was started on lithium for the management of bipolar disorder. To monitor the blood lithium levels, at what time interval should the blood sample be collected after the administration of lithium tablets?",
+    "options": [
+      "After 24 hours",
+      "After 12 hours",
+      "After 6 hours",
+      "Immediately after taking tablets"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Therapeutic drug monitoring for lithium requires measuring trough serum levels exactly 12 hours after the previous dose."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following is a second line anti-tubercular drug?",
+    "options": [
+      "Streptomycin",
+      "Ethionamide",
+      "Acyclovir",
+      "Vancomycin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Ethionamide is classified as a second-line anti-tubercular agent, whereas streptomycin was historically considered a first-line injectable agent."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following anti-tubercular drug is not bactericidal?",
+    "options": [
+      "Isoniazid",
+      "Rifapentin",
+      "Thioacetazone",
+      "Kanamycin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Thioacetazone is a bacteriostatic anti-tubercular drug used mainly in combination to prevent drug resistance, unlike bactericidal agents like isoniazid and rifapentin."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following drugs do not need dose adjustment in renal failure?",
+    "options": [
+      "Sitagliptin",
+      "Saxagliptin",
+      "Vildagliptin",
+      "Linagliptin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Linagliptin is eliminated primarily via the hepatobiliary system and does not require dose reduction in renal impairment."
+  },
+  {
+    "id": 13,
+    "question": "The antidote for fibrinolytic therapy is?",
+    "options": [
+      "Urokinase",
+      "Dalteparin",
+      "Tranexamic acid",
+      "Alteplase"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Tranexamic acid is a lysine analog that competitively blocks plasminogen activation, serving as the antidote/reversal agent for fibrinolytic therapy."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following is least likely to be useful in a patient with severe COVID-19?",
+    "options": [
+      "Low molecular weight heparin",
+      "Oxygen",
+      "Favipiravir",
+      "Steroids"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Favipiravir is approved only for mild to moderate COVID-19 and is not recommended or useful in severe COVID-19 cases."
+  },
+  {
+    "id": 15,
+    "question": "If codiene is coming to the market in combination with dextromethorphan as an anti-tussive, this combination _______",
+    "options": [
+      "Should not be used due to risk of addiction",
+      "Can be used as both have different mechanism of action",
+      "Should not be used as it is irrational",
+      "Can be used to treat cough effectively"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Combining two centrally acting antitussives (codeine and dextromethorphan) offers no added therapeutic benefit and makes the fixed-dose combination irrational."
+  },
+  {
+    "id": 16,
+    "question": "The normality of 2M HCl is ___ as 1M H2SO4.",
+    "options": [
+      "Half",
+      "Twice",
+      "Same",
+      "4 times"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Normality equals Molarity multiplied by valence (replaceable protons). For 2M HCl (valence 1), normality is 2N. For 1M H2SO4 (valence 2), normality is also 2N."
+  },
+  {
+    "id": 17,
+    "question": "An elderly woman on treatment for migraine presents with chest pain. She has a previous history of angina/MI. Which of the following mechanism of the prescribed drug for migraine might have caused this presentation?",
+    "options": [
+      "5-HT antagonist",
+      "5-HT agonist",
+      "Calcium Channel Blocker action",
+      "Nitric oxide mediated vasodilation"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Triptans are 5-HT1B/1D agonists used in migraines that cause vasoconstriction, which can precipitate coronary vasospasm and worsen angina in patients with ischemic heart disease."
+  },
+  {
+    "id": 18,
+    "question": "A patient presented with pelvic fracture and head trauma after a road traffic accident. He was given IV morphine for pain relief following which he developed respiratory difficulty. What could be the most likely cause?",
+    "options": [
+      "Pelvic Fracture",
+      "CO2 retention due to opioid use",
+      "Cerebral Edema",
+      "Pulmonary embolism"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Morphine causes respiratory depression and CO2 retention, which further increases intracranial pressure, making opioids dangerous in head trauma."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following antidepressants causes the least sexual dysfunction?",
+    "options": [
+      "Fluoxetine",
+      "Venlafaxine",
+      "Mirtazapine",
+      "Imipramine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Mirtazapine blocks alpha-2 and specific serotonin receptors (5-HT2/5-HT3) and is notably free from treatment-emergent sexual dysfunction."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following statements is true about disulfiram?",
+    "options": [
+      "When used with alcohol, the patients feels drowsy, with chest discomfort and respiratory depression",
+      "It is an anticraving drug",
+      "It can be initiated even in minimally motivated person",
+      "Its action persists up to 2-3 days after stopping the drug"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Disulfiram inhibits aldehyde dehydrogenase, causing acetaldehyde accumulation when alcohol is ingested, leading to flushing, headache, nausea, chest discomfort, and respiratory distress."
+  },
+  {
+    "id": 21,
+    "question": "Which of the following drugs promotes bone formation?",
+    "options": [
+      "Calcitonin",
+      "Raloxifene",
+      "Bisphosphonates",
+      "Teriparatide"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Teriparatide (recombinant PTH) stimulates osteoblast activity and uniquely promotes bone formation when administered intermittently in low doses."
+  },
+  {
+    "id": 22,
+    "question": "A known asthmatic patient with fever and sore throat was prescribed an antibiotic. Two days later he presents with a maculopapular rash. Which of the following drugs might have caused this?",
+    "options": [
+      "Prednisolone",
+      "Salbutamol",
+      "Fexofenadine",
+      "Amoxicillin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Aminopenicillins like amoxicillin and ampicillin frequently cause a non-allergic maculopapular rash, especially in patients with viral infections like infectious mononucleosis."
+  },
+  {
+    "id": 23,
+    "question": "What is the most common drawback of the given device?",
+    "options": [
+      "Bacterial contamination",
+      "Does not provide multiple doses",
+      "Drug deposition in the oropharynx",
+      "Not portable"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The given device is a metered-dose inhaler (MDI), and its primary drawback is high drug deposition in the oropharynx, which can be minimized using a spacer.",
+    "image": "/images/pyqs/ch49_fig1.png"
+  },
+  {
+    "id": 24,
+    "question": "Which of the following statements is correct for a patient on high dose of penicillin and gentamicin?",
+    "options": [
+      "TDM is done with penicillin because of narrow therapeutic index",
+      "TDM is done with gentamicin because of narrow therapeutic index",
+      "TDM is done with both because of dangerous side effects",
+      "Both drugs do not need monitoring"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Gentamicin has a narrow therapeutic index and is both nephrotoxic and ototoxic, requiring therapeutic drug monitoring (TDM)."
+  },
+  {
+    "id": 25,
+    "question": "A boy presents with pallor and lymphadenopathy, the X-ray of his skull is given below. Which of the following drug is not used for the management of the suspected diagnosis?",
+    "options": [
+      "Cyclosporine",
+      "Methotrexate",
+      "Vinblastine",
+      "Vincristine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical picture and skull X-ray findings (punched-out lytic lesions, bevelled edges) indicate Langerhans Cell Histiocytosis, for which vincristine is not part of standard therapy regimens.",
+    "image": "/images/pyqs/ch49_fig2.png"
+  },
+  {
+    "id": 26,
+    "question": "A patient was treated with TCA for a major depressive episode in the hospital for 4 weeks. What is the main concern while considering his discharge from the hospital?",
+    "options": [
+      "Need for drug monitoring",
+      "ECG monitoring for arrhythmias",
+      "Suicidal risk",
+      "Sedation being the side effect"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Tricyclic antidepressants (TCAs) carry a significant risk of suicidal ideation and toxicity upon overdose, making suicidal risk a primary concern at discharge."
+  },
+  {
+    "id": 27,
+    "question": "Which of the following drugs exacerbates myasthenia and is usually avoided in a patient with myasthenia gravis? 1. Lidocaine 2. Digene 3. Meropenem 4. Phenytoin",
+    "options": [
+      "1 and 2",
+      "2 and 3",
+      "1 and 3",
+      "1 only"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Lidocaine (local anesthetic) and magnesium-containing antacids (Digene) can impair neuromuscular transmission and exacerbate myasthenia gravis."
+  },
+  {
+    "id": 28,
+    "question": "Which of the following drugs are used for absence seizures? A. Carbamazepine B. Valproate C. Ethosuximide D. Gabapentin",
+    "options": [
+      "A, B and C",
+      "B and C only",
+      "B only",
+      "A, B and D"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Ethosuximide (first-line) and valproate are the primary drugs effective in the treatment of absence seizures."
+  },
+  {
+    "id": 29,
+    "question": "Match the following dilution of adrenaline and its use: A. 1:1000 B. 1:10000 C. 1:100000 1. Cardiac arrest 2. Anaphylaxis 3. Local anesthesia",
+    "options": [
+      "A-1 B-2 C-3",
+      "A-2 B-1 C-3",
+      "A-3 B-2 C-1",
+      "A-1 B-3 C-2"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• 1:1000 adrenaline is used for anaphylaxis (IM), 1:10000 is used for IV resuscitation in cardiac arrest, and 1:50,000 to 1:200,000 is mixed with local anesthetics."
+  },
+  {
+    "id": 30,
+    "question": "Match the following bacteria with the drug of choice used for each.",
+    "options": [
+      "A-1, B-3, C-4, D-2",
+      "A-2, B-1, C-4, D-3",
+      "A-3, B-4, C-1, D-2",
+      "A-4, B-1, C-2, D-3"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Matching respective bacterial infections to their drugs of choice yields correct associations based on standard antimicrobial guidelines."
+  },
+  {
+    "id": 31,
+    "question": "Which of the following drug reduces mortality in COVID-19 patients? A. Dexamethasone B. Remdesivir C. Favipiravir",
+    "options": [
+      "B and C",
+      "A and B",
+      "Only A",
+      "A, B, C"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Among the choices, only dexamethasone has been proven in clinical trials to reduce mortality in severe COVID-19 patients requiring respiratory support."
+  },
+  {
+    "id": 32,
+    "question": "Which of the following statements are true?",
+    "options": [
+      "A and C",
+      "A, B and C",
+      "A and D",
+      "B, C and D"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Statements A (Morphine in pulmonary edema), B (Pethidine in biliary colic), and C (Indomethacin in headache) are clinically accurate indications."
+  },
+  {
+    "id": 33,
+    "question": "Which of the following is correct about the drugs used in Gout?",
+    "options": [
+      "A, B & C",
+      "A, B, C & D",
+      "A & B",
+      "C & D"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• NSAIDs and colchicine are standard choices for acute gout attacks, though used cautiously in renal disease, and intra-articular steroids are also effective."
+  }
+]

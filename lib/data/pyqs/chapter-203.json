@@ -1,0 +1,136 @@
+[
+  {
+    "id": 1,
+    "question": "What is the structure marked in the CT scan?",
+    "options": [
+      "Anterior ethmoidal canal",
+      "Posterior ethmoidal canal",
+      "Optic nerve",
+      "Cribriform plate"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The coronal section of paranasal sinuses at the level of anterior ethmoidal cells demonstrates the cribriform plate.\n• The cribriform plate is a bony structure separating the nasal cavity from the anterior cranial fossa, pierced by olfactory nerve fibers.\n• Crista galli projects superiorly from the cribriform plate for falx cerebri attachment.\n• The anterior ethmoidal canal is located below the ethmoidal air cell roof for the anterior ethmoidal artery.",
+    "image": "/images/pyqs/ch203_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "What type of MRI image is given below?",
+    "options": [
+      "Proton density image",
+      "Susceptibility weighted image",
+      "Gradient echo image",
+      "Inversion recovery image"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The image shown is a susceptibility-weighted image (SWI) which clearly demonstrates microhemorrhages as hypointense foci.\n• SWI is sensitive to substances that distort the local magnetic field.\n• Deoxyhemoglobin, hemosiderin, and ferritin are paramagnetic, causing signal loss.\n• Main clinical use is identifying microhemorrhages, blood products, or calcium not seen on other sequences.",
+    "image": "/images/pyqs/ch203_fig2.png"
+  },
+  {
+    "id": 3,
+    "question": "During rounds, your senior was discussing the given image. The following is an image of which of the following investigations?",
+    "options": [
+      "Contrast Dye study",
+      "CT scan",
+      "X-ray",
+      "Angiography"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The image shows a CT scan as it depicts the bone as a high-intensity white structure.\n• CT scans apply X-rays in a circular motion to mathematically recreate body slices.\n• Air and water display as low intensities while high density appears bright.\n• Contrast studies, standard X-rays, and angiography represent different imaging modalities."
+  },
+  {
+    "id": 4,
+    "question": "A 22-year-old male was brought to the emergency room following a road traffic accident. On examination, his GCS was E2M2V3. He had no fractures and no hydrocephalus or raised intracranial pressure. Non-contrast CT was performed and was found to be normal. The likely diagnosis is",
+    "options": [
+      "Diffuse axonal injury",
+      "Post concussion syndrome",
+      "Extra dural hemorrhage",
+      "Herniation of brain"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Diffuse axonal injury (DAI) typically presents after an RTA with normal or minimally changed NCCT despite severe clinical manifestations.\n• It is caused by stretching of axons in subcortical white matter due to sudden deceleration.\n• Characterized on T2 MRI by multiple lesions showing microbleeds or linear hypointensities.\n• Extra-dural hemorrhage and hydrocephalus are well-visualized on CT, unlike DAI."
+  },
+  {
+    "id": 5,
+    "question": "A 45-year-old patient presented with vague abdominal pain. On USG, he was found to have a renal cyst of Bosniak class III. CECT was done, as shown below. What is the diagnosis?",
+    "options": [
+      "RCC",
+      "Renal oncocytoma",
+      "Renal angiomyolipoma",
+      "Renal cyst"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The CT image showing renal lesions with hypoattenuating components consistent with macroscopic fat is highly suggestive of renal angiomyolipoma.\n• Demonstration of macroscopic fat (less than -20 HU) is diagnostic.\n• USG may show hyperechoic lesions in the cortex with posterior acoustic shadowing.\n• Angiomyolipomas are benign tumors occurring sporadically or with tuberous sclerosis."
+  },
+  {
+    "id": 6,
+    "question": "A young child presented with mild intermittent upper abdominal pain. X-ray is given below. What is the diagnosis?",
+    "options": [
+      "Bochdalek hernia",
+      "Morgagni hernia",
+      "Gastric volvulus",
+      "Eventration of diaphragm"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical features and chest X-ray showing an opacity in the right cardiophrenic angle are suggestive of Morgagni hernia.\n• Congenital diaphragmatic hernia (CDH) of anteromedial location with anterior and retrosternal defect is Morgagni hernia.\n• About 90% of the cases occur on the right side and diagnosis is often delayed until childhood.\n• Radiographic findings include a rounded opacity in the right cardiophrenic angle due to herniation of omentum or solid organs."
+  },
+  {
+    "id": 7,
+    "question": "A woman presented with confusion, constipation, and headache. Serum calcium was 13.1mg/dL and ALP was elevated. She was diagnosed with primary hyperparathyroidism. Which of the following is the imaging of choice?",
+    "options": [
+      "MRI",
+      "FDG PET",
+      "CT",
+      "Sestamibi scan"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Sestamibi scan is the imaging of choice to delineate parathyroid abnormalities.\n• Sestamibi is a monovalent lipophilic cation that accumulates in mitochondria depending on mitochondrial density.\n• Parathyroid adenomas have a high concentration of oxyphilic cells with high mitochondrial content.\n• Protocols include single-isotope dual-phase scan, dual-isotope subtraction imaging, and SPECT."
+  },
+  {
+    "id": 8,
+    "question": "Identify the imaging modality given below.",
+    "options": [
+      "USG",
+      "Fluroscopy",
+      "X-Ray",
+      "MRI"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The image shown in the question is the USG of the neck.\n• Sonographic examination shows the thyroid gland as homogeneously echogenic with uniform echotexture.\n• Lateral to the thyroid, hypoechoic areas are suggestive of the lumen of vessels such as the common carotid artery and internal jugular vein.\n• Neck ultrasonography is the preferred modality for routine radiographic evaluation of the thyroid gland and nodular disease."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following is true regarding CORADS?",
+    "options": [
+      "CORADS- o indicates normal lung",
+      "CORADS-5 is typical of COVID-19",
+      "Pleural thickening is typical of COVID-19",
+      "Lobar consolidation is typical of COVID-19"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• CORADS-5 stands for typical features of COVID-19 on chest CT.\n• CO-RADS is a categorical assessment scheme for pulmonary involvement of COVID-19.\n• CO-RADS 0 indicates scans are incomplete or of inferior quality, not normal lung.\n• Typical CT features of COVID-19 include ground glass opacities with or without consolidation near the visceral pleura."
+  },
+  {
+    "id": 10,
+    "question": "Double bleb sign seen in early pregnancy is due to _______.",
+    "options": [
+      "Twin pregnancy",
+      "Amnion and chorion",
+      "Yolk sac and amniotic sac",
+      "Heterotopic pregnancy"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The double bleb sign is due to the yolk sac and amniotic sac.\n• On ultrasonographic examination, a gestational sac may contain the yolk sac and amniotic sac, appearing like two small bubbles.\n• The embryonic disc is located between the yolk sac and the amniotic sac.\n• It is an important feature confirming an intrauterine pregnancy."
+  },
+  {
+    "id": 11,
+    "question": "Which one of the following is the most radioresistant phase of the cell cycle?",
+    "options": [
+      "S phase",
+      "M phase",
+      "G1 phase",
+      "G2 phase"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• S phase is the most radioresistant phase of the cell cycle, particularly late S phase.\n• DNA genome replication occurs during the synthetic or S phase.\n• The most radiosensitive phase of the cell cycle is the G2-M phase.\n• Cells in G2 or M do not have time to repair DNA damage before division, leading to catastrophic failure."
+  }
+]

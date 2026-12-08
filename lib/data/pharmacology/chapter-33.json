@@ -1,0 +1,290 @@
+[
+  {
+    "id": 1,
+    "question": "A patient diagnosed with tuberculosis is undergoing treatment with streptomycin. Which of the following is the primary intracellular site of action of this drug?",
+    "options": [
+      "30S ribosomal subunit",
+      "DNA helicase enzyme",
+      "50S ribosomal subunit",
+      "Topoisomerase IV enzyme"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Streptomycin is an aminoglycoside antibiotic whose primary intracellular site of action is the 30S ribosomal subunit.\n• Aminoglycosides enter bacterial cells through an active, oxygen-dependent transport system.\n• Binding to the 30S subunit causes misreading of the mRNA template and premature termination of protein synthesis.\n• Aberrant proteins are inserted into the bacterial cell membrane, altering permeability and resulting in rapid, concentration-dependent bactericidal action."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following statements about aminoglycosides is false?",
+    "options": [
+      "They are teratogenic",
+      "They are excreted unchanged in urine",
+      "They are bacteriostatic",
+      "They are distributed only extracellularly"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Aminoglycosides are rapidly bactericidal agents, not bacteriostatic.\n• They are highly polar, hydrophilic polycations and are distributed almost exclusively in the extracellular fluid space.\n• They are eliminated almost entirely unchanged by glomerular filtration in the kidneys.\n• Aminoglycosides (e.g., streptomycin, tobramycin) are teratogenic and can cause eighth cranial nerve damage and irreversible congenital deafness in neonates."
+  },
+  {
+    "id": 3,
+    "question": "A young man working in a rabbit farm presents with fever, lymphadenopathy and an ulcer on the hand and is diagnosed with tularemia. What is the drug of choice for this condition?",
+    "options": [
+      "Amikacin",
+      "Neomycin",
+      "Kanamycin",
+      "Streptomycin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Streptomycin is considered the drug of choice for tularemia (caused by Francisella tularensis, an aerobic gram-negative bacterium).\n• Gentamicin is considered the primary alternative if streptomycin is unavailable.\n• Tularemia frequently presents as ulceroglandular disease following animal contact (such as wild rabbits) or tick/deer fly bites."
+  },
+  {
+    "id": 4,
+    "question": "A child presented with recurrent episodes of cough with expectoration. Investigations revealed a positive sweat chloride test. Inhalational formulation of which of the following aminoglycosides is approved for use in this condition?",
+    "options": [
+      "Amikacin",
+      "Gentamicin",
+      "Tobramycin",
+      "Streptomycin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical presentation of chronic productive cough and a positive sweat chloride test is diagnostic of cystic fibrosis.\n• An inhalational solution of tobramycin is specifically approved for management and suppression of chronic Pseudomonas aeruginosa pulmonary infections in cystic fibrosis patients.\n• Delivery via inhalation achieves high local antibiotic concentrations in bronchial secretions while minimizing systemic absorption and toxicity."
+  },
+  {
+    "id": 5,
+    "question": "The organisms detected in culture and sensitivity reports of various specimens obtained from the patients from a medical ward are given below. In which of the following infections would amikacin not be indicated?",
+    "options": [
+      "4 only",
+      "1 and 4 only",
+      "5 only",
+      "2 and 3 only"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Amikacin has poor activity against enterococci and is not indicated for enterococcal infections.\n• In enterococcal infections, gentamicin is typically preferred in combination with a cell-wall active agent like ampicillin or vancomycin for synergy.\n• Amikacin is primarily reserved for serious multidrug-resistant nosocomial gram-negative infections (e.g., Pseudomonas, Klebsiella, Proteus, Serratia, Enterobacter, E. coli)."
+  },
+  {
+    "id": 6,
+    "question": "Oral neomycin will not be effective for treating which of the following patients?",
+    "options": [
+      "A patient requiring pre-operative antisepsis for bowel surgery",
+      "A elderly man with hepatic encephalopathy",
+      "A child with enteropathogenic E. coli associated diarrhea",
+      "A woman with a cut wound on the finger"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Oral neomycin is minimally absorbed from the intact gastrointestinal tract (<3%) and is excreted unchanged in feces.\n• Due to its lack of systemic absorption, oral administration is restricted to luminal gastrointestinal indications: bowel preparation prior to colorectal surgery, reducing ammonia-producing flora in hepatic encephalopathy, and treating localized enteropathogenic diarrhea.\n• It cannot produce therapeutic drug concentrations in peripheral tissues to treat cutaneous wounds; skin lacerations require topical neomycin instead."
+  },
+  {
+    "id": 7,
+    "question": "A patient with hospital-acquired pneumonia is being treated with an aminoglycoside antibiotic by a single daily dose administration method. This method is preferred over the multiple daily dosage method because of which of the following properties of aminoglycosides?",
+    "options": [
+      "Decreased CYP450 mediated metabolism",
+      "Long post antibiotic effect",
+      "Increased binding to plasma proteins",
+      "Time dependent killing"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Aminoglycosides exhibit concentration-dependent bacterial killing and a prolonged post-antibiotic effect (PAE).\n• The long PAE allows persistent suppression of bacterial growth even after serum concentrations drop below the MIC.\n• Once-daily (extended-interval) dosing produces high peak concentrations that maximize bacterial killing while providing prolonged trough periods that reduce drug accumulation in renal cortical tissue and inner ear endolymph, thereby lowering toxicities."
+  },
+  {
+    "id": 8,
+    "question": "A patient who was diagnosed with urinary tract infection receives a single intramuscular dose of gentamicin. Within how many minutes of administration is the peak concentration of this drug achieved?",
+    "options": [
+      "0-30 minutes",
+      "30-90 minutes",
+      "90-120 minutes",
+      "120-180 minutes"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Aminoglycosides like gentamicin are rapidly and completely absorbed following intramuscular injection.\n• Peak plasma concentrations are typically achieved within 30 to 90 minutes post-IM administration.\n• Therapeutic drug monitoring relies on measuring accurate peak and trough levels due to the narrow therapeutic index."
+  },
+  {
+    "id": 9,
+    "question": "The urine culture and sensitivity report of a patient with urinary tract infection is positive for aminoglycoside-resistant Enterococcus faecalis. What is the most common mode of this resistance?",
+    "options": [
+      "Inhibition of transport across bacterial membranes",
+      "Production of inactivating enzymes",
+      "Low affinity of bacterial ribosome",
+      "Drug efflux mechanism through the membrane"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The most common clinical mechanism of acquired bacterial resistance to aminoglycosides is the plasmid-mediated synthesis of aminoglycoside-modifying enzymes (AMEs).\n• These enzymes include phosphotransferases, acetyltransferases, and adenylyltransferases that chemically modify and inactivate the antibiotic.\n• Other resistance mechanisms include decreased intracellular uptake, active efflux pumps, and 30S ribosomal target site mutations."
+  },
+  {
+    "id": 10,
+    "question": "In which of the following patients will you prescribe aminoglycosides at a lower dose?",
+    "options": [
+      "A urosepsis patient with associated AKI",
+      "A cystic fibrosis patient with acute pulmonary exacerbation",
+      "A diabetic patient with infected burn wounds",
+      "A CLD patient with osteomyelitis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Aminoglycosides undergo minimal hepatic metabolism and are eliminated almost exclusively via glomerular filtration.\n• In acute kidney injury (AKI) or renal failure, renal drug clearance is drastically reduced, causing drug accumulation and increasing the risk of nephrotoxicity and ototoxicity; hence, maintenance dose reduction or extended dosing intervals are required.\n• Patients with cystic fibrosis and extensive burns typically display increased renal clearance and volume of distribution, frequently requiring higher doses."
+  },
+  {
+    "id": 11,
+    "question": "A patient who was on aminoglycoside therapy presents with nausea and vomiting. Investigations revealed rising serum creatinine levels, and granular casts were seen on urine microscopy. Which of the following aminoglycosides is least likely to cause this condition?",
+    "options": [
+      "Amikacin",
+      "Gentamicin",
+      "Streptomycin",
+      "Tobramycin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical scenario depicts aminoglycoside-induced acute tubular necrosis/nephrotoxicity.\n• Streptomycin is the least nephrotoxic aminoglycoside because it does not concentrate significantly in the renal cortex.\n• Neomycin is the most nephrotoxic aminoglycoside.\n• Relative order of nephrotoxicity: Neomycin > Gentamicin > Tobramycin > Amikacin > Streptomycin."
+  },
+  {
+    "id": 12,
+    "question": "Vestibular toxicity is predominantly seen with which of the following aminoglycosides?",
+    "options": [
+      "Amikacin",
+      "Kanamycin",
+      "Streptomycin",
+      "Neomycin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Aminoglycoside-induced ototoxicity can manifest as cochlear or vestibular damage.\n• Streptomycin and gentamicin produce predominantly vestibular toxicity, presenting with headache, nausea, vertigo, and ataxia.\n• Amikacin, kanamycin, and neomycin primarily cause cochlear toxicity presenting with high-frequency hearing loss and tinnitus.\n• Tobramycin affects both vestibular and cochlear functions equally."
+  },
+  {
+    "id": 13,
+    "question": "A patient who was recently started on i.v. gentamicin for enterococcal endocarditis presented to the OPD with complaints of headache and dizziness. By which of the following mechanisms does the drug cause this adverse effect?",
+    "options": [
+      "Direct hair cell toxicity",
+      "Inhibition of hair cell Na+/K+ ATPase",
+      "Non-cumulative toxicity",
+      "Interference with Ca2+ channels"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Gentamicin-induced ototoxicity is primarily caused by direct toxicity to the sensory hair cells of the inner ear.\n• Aminoglycosides enter hair cells and generate reactive oxygen species (ROS), leading to progressive degeneration of vestibular sensory cells and neurons.\n• This damage results in vertigo, ataxia, and associated headache.\n• Ototoxicity is cumulative and largely irreversible."
+  },
+  {
+    "id": 14,
+    "question": "An elderly patient who was taken up for an emergency laparotomy showed prolonged respiratory depression which did not resolve with neostigmine. On inquiry, the attendant confirmed that the patient was on aminoglycoside therapy. Which of the following is least likely to cause this effect?",
+    "options": [
+      "Amikacin",
+      "Kanamycin",
+      "Gentamicin",
+      "Tobramycin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Aminoglycosides can cause neuromuscular blockade by inhibiting presynaptic calcium influx (interfering with calcium channels) and decreasing acetylcholine release.\n• Tobramycin has the least neuromuscular blocking potency among the aminoglycosides.\n• The decreasing order of neuromuscular blockade potency is: Neomycin > Kanamycin > Amikacin > Gentamicin > Tobramycin.\n• This blockade is typically reversed by intravenous calcium gluconate rather than neostigmine."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following is the drug of choice for scrub typhus?",
+    "options": [
+      "Doxycycline",
+      "Azithromycin",
+      "Chloramphenicol",
+      "Ciprofloxacin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Doxycycline is the established drug of choice for scrub typhus caused by Orientia tsutsugamushi.\n• It is effective against intracellular organisms and provides rapid defervescence.\n• Azithromycin, chloramphenicol, or rifampin serve as suitable alternatives, particularly in pregnant women or patients with contraindications/allergies to doxycycline."
+  },
+  {
+    "id": 16,
+    "question": "By which of the following mechanisms do tetracyclines inhibit protein synthesis?",
+    "options": [
+      "Inhibition of initiation of translation and misreading of mRNA",
+      "Binding to 30S subunit and inhibiting the binding of aminoacyl-tRNA to A site",
+      "Binding to 30S subunit and inhibiting peptide bond formation",
+      "Inhibits binding of aminoacyl-t-RNA to 50s subunit of ribosome"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Tetracyclines are bacteriostatic antibiotics that reversibly bind to the 30S ribosomal subunit.\n• They block the attachment of incoming aminoacyl-tRNA to the ribosomal acceptor (A) site on the mRNA-ribosome complex.\n• This prevents the addition of new amino acids to the growing peptide chain, halting protein synthesis."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following organisms is resistant to tetracyclines?",
+    "options": [
+      "MRSA",
+      "Pseudomonas aeruginosa",
+      "Rickettsia",
+      "Mycoplasma"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Pseudomonas aeruginosa is intrinsically resistant to classical tetracyclines due to low outer membrane permeability and multidrug efflux pumps.\n• Tetracyclines remain active against MRSA, atypical bacteria (Mycoplasma pneumoniae, Chlamydia), Rickettsiae, and spirochetes."
+  },
+  {
+    "id": 18,
+    "question": "In patients with which of the following conditions is doxycycline not used?",
+    "options": [
+      "Leptospirosis",
+      "Lymphogranuloma venereum",
+      "Borreliosis",
+      "Typhoid fever"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Doxycycline is ineffective and not used for typhoid fever (Salmonella enterica serovar Typhi) due to widespread resistance among Enterobacteriaceae; third-generation cephalosporins, azithromycin, or fluoroquinolones are used instead.\n• Doxycycline is a drug of choice or standard therapy for lymphogranuloma venereum, borreliosis (Lyme disease), and is used for treatment and prophylaxis of leptospirosis."
+  },
+  {
+    "id": 19,
+    "question": "Tetracycline is used for the prophylaxis of which of the following conditions?",
+    "options": [
+      "Cholera",
+      "Brucellosis",
+      "Leptospirosis",
+      "Meningitis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Tetracycline is used for chemoprophylaxis among close household contacts of individuals with cholera (Vibrio cholerae).\n• Doxycycline is typically utilized for prophylaxis of leptospirosis and, in combination with rifampin, for brucellosis.\n• Rifampin, ceftriaxone, or ciprofloxacin are used for meningococcal meningitis prophylaxis."
+  },
+  {
+    "id": 20,
+    "question": "The urine culture and sensitivity report of a patient is positive for tetracycline-resistant Enterococcus faecalis. Which among the following is a minocycline derivative that can be used in this condition?",
+    "options": [
+      "Methacycline",
+      "Lymecycline",
+      "Doxycycline",
+      "Tigecycline"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Tigecycline is a glycylcycline antibiotic derived from minocycline.\n• It is designed to overcome common tetracycline resistance mechanisms, such as ribosomal protection proteins and efflux pumps.\n• Tigecycline has broad-spectrum activity against multidrug-resistant pathogens, including tetracycline-resistant Enterococcus faecalis, MRSA, and ESBL-producing Enterobacteriaceae."
+  },
+  {
+    "id": 21,
+    "question": "A patient diagnosed with the syndrome of inappropriate secretion of antidiuretic hormone is prescribed a drug known to cause nephrogenic diabetes insipidus. Identify this drug.",
+    "options": [
+      "Minocycline",
+      "Demeclocycline",
+      "Tetracycline",
+      "Doxycycline"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Demeclocycline interferes with ADH action at the collecting duct, inducing nephrogenic diabetes insipidus.\n• This adverse effect is therapeutically exploited to manage the syndrome of inappropriate secretion of antidiuretic hormone (SIADH)."
+  },
+  {
+    "id": 22,
+    "question": "A patient develops dizziness, ataxia, and nausea after he was started on an antimicrobial drug. Which of the following drugs can be implicated?",
+    "options": [
+      "Tetracycline",
+      "Oxytetracycline",
+      "Doxycycline",
+      "Minocycline"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Minocycline crosses the blood-brain barrier easily due to high lipid solubility and accumulates in the inner ear, causing vestibular toxicity (manifesting as ataxia, dizziness, nausea, and vomiting).\n• These neuro-vestibular symptoms typically develop shortly after initial administration and resolve within 24 to 48 hours of drug cessation.\n• Indications of minocycline include cutaneous MRSA, nocardiosis (adjunct/alternative), and periodontal disease (local subgingival placement)."
+  },
+  {
+    "id": 23,
+    "question": "An infant on antibiotics becomes very irritable. Investigations reveal increased intracranial pressure. However, the condition resolves on discontinuation of the drug. Which drug had the baby likely been on?",
+    "options": [
+      "Aminoglycosides",
+      "Tetracyclines",
+      "Chloramphenicol",
+      "Macrolides"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Tetracyclines can cause pseudotumor cerebri (benign intracranial hypertension) in infants, characterized by bulging fontanelles, irritability, and elevated intracranial pressure without CSF abnormalities.\n• Intracranial pressure typically normalizes once the offending agent is discontinued.\n• Other adverse effects of tetracyclines include teratogenicity, bone growth impairment, enamel hypoplasia with brownish teeth discoloration, and intestinal superinfections."
+  },
+  {
+    "id": 24,
+    "question": "Which of the following drugs does not require dose reduction in patients with renal failure?",
+    "options": [
+      "Gentamicin",
+      "Vancomycin",
+      "Amphotericin B",
+      "Doxycycline"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Doxycycline is primarily eliminated via non-renal mechanisms (biliary/fecal excretion as chelated inactive forms), making it safe in renal impairment without dose adjustment.\n• In contrast, aminoglycosides (e.g., gentamicin), vancomycin, and amphotericin B are nephrotoxic and predominantly rely on renal clearance, mandating careful monitoring and dosage reduction."
+  }
+]

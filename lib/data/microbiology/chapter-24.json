@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following subtypes of HIV is most common in India?",
+    "options": [
+      "Subtype A",
+      "Subtype B",
+      "Subtype C",
+      "Subtype D"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Subtype C is the most common HIV subtype globally and in India, accounting for over 95% of infections.\n• Subtype C is predominantly transmitted via heterosexual contact.\n• Subtype B is more commonly associated with homosexual contact and intravenous drug use."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following statements is incorrect about HIV?",
+    "options": [
+      "Cross blood-brain barrier",
+      "Has 2 single strands of RNA",
+      "Inhibited by 0.3 % H2O2",
+      "Is a thermostable virus"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• HIV is a thermolabile virus, meaning it is sensitive to heat and easily inactivated at 60 degrees Celsius for 10 minutes.\n• It readily crosses the blood-brain barrier, leading to encephalopathy and neurological symptoms.\n• Its genome consists of two identical single-stranded positive-sense RNA molecules.\n• It is inactivated by disinfectants such as 0.3% hydrogen peroxide, 50% ethanol, and 10% household bleach."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following is a nonstructural gene of HIV?",
+    "options": [
+      "gag gene",
+      "tat gene",
+      "pol gene",
+      "env gene"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The tat (trans-activating) gene is a regulatory/nonstructural gene of HIV essential for viral transcription.\n• Structural genes include gag (encodes core and shell proteins like p24), pol (encodes enzymes like reverse transcriptase), and env (encodes envelope glycoproteins like gp120 and gp41).\n• Other nonstructural/regulatory genes include nef, rev, vif, vpu, and vpr."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following represents the correct sequence of HIV replication?",
+    "options": [
+      "RNA-DNA-RNA",
+      "RNA-DNA",
+      "DNA-RNA",
+      "DNA-RNA-DNA"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• HIV is a retrovirus whose replication follows the RNA to DNA to RNA sequence pattern.\n• The viral single-stranded RNA genome is reverse transcribed into single-stranded DNA, which then becomes double-stranded DNA before integrating into the host chromosome.\n• Subsequent transcription produces viral RNA for new virions."
+  },
+  {
+    "id": 5,
+    "question": "As part of developing the public health policy on HIV in India, which of the following modes of transmission would you focus on the most?",
+    "options": [
+      "Parent to child transmission",
+      "Heterosexual transmission",
+      "Blood transfusion",
+      "Homosexual transmission"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Heterosexual transmission is the predominant mode of HIV transmission in developing countries like India.\n• While blood transfusion carries a high risk per exposure, it accounts for a very small percentage of total cases due to rigorous screening.\n• Homosexual transmission is more dominant in Western nations."
+  },
+  {
+    "id": 6,
+    "question": "A 35-year-old bisexual man goes to an ICTC centre for counselling about HIV. Which of the following is false about HIV transmission?",
+    "options": [
+      "Male-to-female HIV transmission has more risk of causing infection than female-to-male transmission",
+      "The risk of acquiring HIV with unprotected receptive anal intercourse is lower than that with penile-vaginal intercourse",
+      "The quantity of HIV-1 in plasma is a primary determinant of the risk of HIV-1 transmission",
+      "Male circumcision is associated with a lower risk of HIV acquisition for heterosexual men"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Receptive anal intercourse carries the highest per-act risk of HIV acquisition due to the thin and fragile rectal mucosa prone to microtrauma.\n• Male-to-female transmission is more efficient than female-to-male because the vagina and cervix are exposed to semen for a longer duration.\n• Plasma viral load directly correlates with infectiousness and transmission risk."
+  },
+  {
+    "id": 7,
+    "question": "Specific binding of the HIV to the CD4 receptor occurs via which of these?",
+    "options": [
+      "gp120",
+      "gp41",
+      "CCR5",
+      "CXCR4"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• HIV binds specifically to the host cell CD4 receptor via its envelope glycoprotein gp120.\n• gp41 is responsible for subsequent membrane fusion.\n• CCR5 and CXCR4 act as essential co-receptors for viral entry into macrophage-tropic and T-cell-tropic strains respectively."
+  },
+  {
+    "id": 8,
+    "question": "A patient presents to you with a history of sharing needles during IV drug abuse with an HIV-positive partner. HIV-antibody spot test was negative, however p24 antigen assay was positive. You explain to him that he is currently in the window period for HIV. Which of the following statements would you use to explain the concept to him?",
+    "options": [
+      "It is the time period between infection and onset of first symptoms",
+      "It is the time period between infection and detection of antibodies",
+      "It is the time period between exposure and onset of viral multiplication",
+      "It is the time period between exposure and appearance of symptoms"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The window period is defined as the time interval between HIV infection and the first possible detection of antibodies against the virus.\n• During this period (typically 2 to 8 weeks), standard antibody tests may be negative, but the patient is highly infectious and can be diagnosed using p24 antigen or PCR assays."
+  },
+  {
+    "id": 9,
+    "question": "A 41-year-old man was admitted for hernioplasty and initial investigations revealed that he is HIV-positive. He gives no history of contact and has no HIV-associated symptoms. Which of the following statements is incorrect about this phase of HIV infection?",
+    "options": [
+      "Viral replication is active",
+      "Sequestered in lymphoid tissue",
+      "Infective",
+      "Rapid decline of CD4 count is common"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• During the clinical latency (asymptomatic) phase, the CD4+ T cell count declines steadily and slowly rather than rapidly.\n• Despite being asymptomatic, viral replication remains active, and the virus is sequestered in lymphoid tissues.\n• Patients in this phase remain infectious to others."
+  },
+  {
+    "id": 10,
+    "question": "A 40-year-old man presents to the clinic requesting an HIV test. He had unprotected sexual contact with another man 3 weeks ago. Antibodies against which of the following will be detected first by ELISA or Western blot?",
+    "options": [
+      "gp120",
+      "gp 41",
+      "p24",
+      "p55"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Antibodies against the envelope glycoprotein gp41 (and gp120) are among the earliest antibodies to appear during seroconversion, typically around 3-6 weeks.\n• The very first viral marker to appear in blood following infection is actually the p24 antigen, but among antibodies detected in standard assays, gp41 appears earlier than others."
+  },
+  {
+    "id": 11,
+    "question": "You are an officer with the Center for Disease Control and are screening a high-risk population for HIV. Which of the following methods will you use as a screening tool?",
+    "options": [
+      "Western blot",
+      "ELISA",
+      "DNA PCR",
+      "p24 antigen assay"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• ELISA (Enzyme-Linked Immunosorbent Assay) is the most commonly used, simple, and relatively inexpensive screening test for HIV with high sensitivity.\n• Western blot is used as a confirmatory test rather than a primary screening tool due to its complexity and cost."
+  }
+]

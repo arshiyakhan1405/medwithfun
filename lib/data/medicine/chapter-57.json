@@ -1,0 +1,375 @@
+[
+  {
+    "id": 1,
+    "question": "'a' wave in JVP corresponds to?",
+    "options": [
+      "Right atrial contraction",
+      "Closure of tricuspid valve",
+      "Onset of ventricular systole",
+      "Maximal atrial filling"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The a wave in jugular venous pressure (JVP) corresponds to right atrial contraction.\n• It occurs just after the P wave on an ECG and just before the first heart sound."
+  },
+  {
+    "id": 2,
+    "question": "The c wave seen in a normal JVP waveform represents?",
+    "options": [
+      "Bulging of tricuspid valve into the right atrium",
+      "Atrial relaxation during atrial diastole",
+      "Venous filling of the right atrium",
+      "Emptying of the right atrium into the right ventricle"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The c wave in a normal JVP waveform represents the bulging of the tricuspid valve into the right atrium during ventricular systole.\n• JVP measured in the internal jugular vein reflects right atrial pressure changes."
+  },
+  {
+    "id": 3,
+    "question": "The following abnormality on a JVP waveform can be seen in which of the given conditions?",
+    "options": [
+      "Cardiac tamponade",
+      "Ventricular tachycardia",
+      "Tricuspid regurgitation",
+      "Atrial fibrillation"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The waveform shows a cannon a wave seen in ventricular tachycardia.\n• Cannon a waves occur when the atria contract against a closed tricuspid valve due to atrioventricular dissociation.",
+    "image": "/images/medicine/ch57_fig1.png"
+  },
+  {
+    "id": 4,
+    "question": "A 37-year-old male patient comes to the clinic with complaints of weakness, restlessness, and chest pain. On examination, his blood pressure is found to be 90/60 mmHg, his heart sounds are muffled, and his neck veins are distended. What is the typical JVP finding in this patient?",
+    "options": [
+      "Absent a wave",
+      "Prominent a wave",
+      "Rapid y descent",
+      "Absent y descent"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• This clinical presentation describes Beck's triad of cardiac tamponade: hypotension, muffled heart sounds, and jugular venous distension.\n• The typical JVP finding is a prominent x descent and an absent y descent due to limited early diastolic filling."
+  },
+  {
+    "id": 5,
+    "question": "Deep y descent in JVP is seen in all except:",
+    "options": [
+      "Cardiac tamponade",
+      "Restrictive cardiomyopathy",
+      "Constrictive pericarditis",
+      "Tricuspid regurgitation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Cardiac tamponade is characterized by an absent y descent due to impaired early diastolic ventricular filling.\n• Restrictive cardiomyopathy, constrictive pericarditis, and tricuspid regurgitation all exhibit a deep y descent."
+  },
+  {
+    "id": 6,
+    "question": "The following four patients were examined on a tilt table for postural hypotension. The blood pressures before and immediately after performing head-up tilt are given below. Choose the correct option regarding the patients who suffer from orthostatic hypotension.",
+    "options": [
+      "2, 3",
+      "1, 2, 4",
+      "1, 4",
+      "2, 3, 4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Orthostatic hypotension is defined as a reduction in systolic BP of at least 20 mmHg or diastolic BP of at least 10 mmHg within 3 minutes of standing or head-up tilt.\n• Patients experiencing these drops fulfill the diagnostic criteria for orthostatic hypotension."
+  },
+  {
+    "id": 7,
+    "question": "Pulsus paradoxus is seen in all of the following except:",
+    "options": [
+      "COPD",
+      "Tension pneumothorax",
+      "Hypertrophic cardiomyopathy",
+      "Cardiac tamponade"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Pulsus bisferiens is seen in hypertrophic cardiomyopathy, whereas pulsus paradoxus is an exaggerated fall in systolic pressure (> 10 mmHg) with inspiration.\n• Pulsus paradoxus is classically seen in cardiac tamponade, tension pneumothorax, severe asthma, and pulmonary embolism."
+  },
+  {
+    "id": 8,
+    "question": "Pulsus bisferiens is seen in all of the following conditions except:",
+    "options": [
+      "Advanced aortic regurgitation",
+      "AS with AR",
+      "Left ventricular dysfunction",
+      "Hypertrophic cardiomyopathy"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Pulsus alternans (alternating strong and weak beats) is seen in left ventricular dysfunction.\n• Pulsus bisferiens is a bifid pulse with two systolic peaks seen in advanced aortic regurgitation, AS with AR, and hypertrophic cardiomyopathy."
+  },
+  {
+    "id": 9,
+    "question": "Water hammer pulse is seen in which of the following conditions?",
+    "options": [
+      "Aortic stenosis",
+      "Aortic regurgitation",
+      "Aortic stenosis and aortic regurgitation",
+      "Mitral regurgitation"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Water hammer pulse (Corrigan's pulse) is characterized by a sharp rise and rapid fall-off.\n• It is classically seen in chronic aortic regurgitation due to rapid arterial pressure drops in late systole and early diastole."
+  },
+  {
+    "id": 10,
+    "question": "A loud S1 is associated with?",
+    "options": [
+      "Rheumatic mitral stenosis",
+      "Calcified mitral stenosis",
+      "Aortic regurgitation",
+      "All of the above"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A loud S1 is classically associated with pliable leaflets in early rheumatic mitral stenosis.\n• When leaflets are calcified and immobile, S1 becomes soft."
+  },
+  {
+    "id": 11,
+    "question": "A hypertensive patient presented with chest pain and was found to have dilated cardiomyopathy on an echocardiogram. On auscultation, a reversed splitting of second heart sound was heard. Which of the following could most likely be responsible for the same?",
+    "options": [
+      "RBBB",
+      "ASD",
+      "LBBB",
+      "VSD"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Reversed (paradoxical) splitting of S2 refers to P2 being heard before A2.\n• This is caused by conditions that delay left ventricular emptying, such as LBBB, severe aortic stenosis, and HOCM."
+  },
+  {
+    "id": 12,
+    "question": "Disappearance of loud S1 in mitral stenosis occurs in all except:",
+    "options": [
+      "First degree heart block",
+      "AR",
+      "Calcified valve",
+      "Mild MS"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Mild mitral stenosis maintains a loud S1 as long as the valve leaflets remain pliable.\n• A soft S1 occurs with calcified leaflets, long PR intervals, and associated aortic regurgitation."
+  },
+  {
+    "id": 13,
+    "question": "While examining a patient, you hear a widely split S2 on auscultation. Which of the following is not a possible diagnosis?",
+    "options": [
+      "Atrial septal defect",
+      "Mitral regurgitation",
+      "Pulmonary stenosis",
+      "Left bundle branch block"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Left bundle branch block causes paradoxical (reversed) splitting of S2, not a wide physiological split.\n• Conditions causing wide splitting of S2 include atrial septal defect, mitral regurgitation, and pulmonary stenosis."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following conditions is associated with a fixed wide splitting of S2?",
+    "options": [
+      "Mitral regurgitation",
+      "RBBB",
+      "Atrial septal defect",
+      "LV pacing"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Fixed wide splitting of S2 is the hallmark of an atrial septal defect (ASD).\n• The left-to-right shunt delays pulmonic valve closure independently of respiration."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following statements is true?",
+    "options": [
+      "S3 and S4 are high pitched systolic sounds",
+      "S3 is always pathological",
+      "S4 is heard during the ventricular-filling phase",
+      "S3 occurs due to rapid filling of the ventricles during atrial systole"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• S3 and S4 are low-pitched diastolic sounds.\n• S4 occurs near the end of ventricular diastole during active ventricular filling by atrial contraction."
+  },
+  {
+    "id": 16,
+    "question": "An ECG of a patient who underwent pulmonary artery catheterization showed a right bundle branch block. On auscultation, a widely split S1 was observed. Which of the following is true regarding this auscultatory finding?",
+    "options": [
+      "The split increases with inspiration",
+      "The split increases with expiration",
+      "The split remains constant with inspiration and expiration",
+      "The change in split depends on the degree of bundle branch block"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• In patients with RBBB, tricuspid valve closure is delayed, producing a split S1.\n• During inspiration, increased venous return to the right atrium further delays tricuspid valve closure, increasing the S1 split."
+  },
+  {
+    "id": 17,
+    "question": "A 23-year-old woman presents with a history of occasional palpitations. She has no history of chest pain or dyspnea. On examination, blood pressure is 110/70 mmHg, the pulse is 82/min and regular. Joint hypermobility and thoracolumbar scoliosis are present. Gorlin's sign is positive. On auscultation, a click is heard after S1, followed by a late systolic murmur. What is the probable diagnosis?",
+    "options": [
+      "Ehlers-Danlos syndrome",
+      "Marfan's syndrome",
+      "Loeys-Dietz syndrome",
+      "Osteogenesis imperfecta"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical features of joint hypermobility, skin hyperextensibility, and mitral valve prolapse point towards Ehlers-Danlos syndrome (EDS).\n• MVP is a frequent valvular manifestation of EDS."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following is not a diastolic sound?",
+    "options": [
+      "S3",
+      "S4",
+      "Opening snap",
+      "Ejection click"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Ejection clicks are high-pitched systolic sounds occurring immediately after S1 during the opening of aortic or pulmonary valves.\n• S3, S4, and opening snaps are diastolic sounds."
+  },
+  {
+    "id": 19,
+    "question": "On auscultation of a patient, you hear a murmur between S1 and S2. Which of the following conditions is not likely to be associated with this finding?",
+    "options": [
+      "Hypertrophic cardiomyopathy",
+      "Tricuspid regurgitation",
+      "Ventricular septal defect",
+      "Pulmonary regurgitation"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A murmur occurring between S1 and S2 is a systolic murmur.\n• Pulmonary regurgitation is a diastolic murmur.\n• Other conditions listed (hypertrophic cardiomyopathy, tricuspid regurgitation, and VSD) are all associated with systolic murmurs."
+  },
+  {
+    "id": 20,
+    "question": "While examining a patient, you hear a mid-diastolic murmur with presystolic accentuation on auscultation of the precordium. Which of the following condition is associated with this finding?",
+    "options": [
+      "Mitral regurgitation",
+      "MVP",
+      "Aortic stenosis",
+      "Mitral stenosis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A mid-diastolic murmur with presystolic accentuation and an opening snap is a classic finding in mitral stenosis.\n• Presystolic accentuation is caused by atrial contraction forcing blood through the stenosed mitral valve and disappears in atrial fibrillation.\n• Other options present with different characteristic murmurs."
+  },
+  {
+    "id": 21,
+    "question": "You are a part of a health camp conducting check-ups for cardiovascular ailments. On auscultation of a patient's precordial area, you hear a systolic murmur. On asking the patient to perform the following maneuver, the intensity of the murmur increased. Which of the following conditions is associated with this finding?",
+    "options": [
+      "MR",
+      "TR",
+      "AS",
+      "HCM"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The Valsalva maneuver increases the intensity of the murmur of hypertrophic cardiomyopathy (HCM).\n• Murmurs of TR, AS, and MR typically decrease in intensity during the Valsalva maneuver.\n• The maneuver decreases venous return to the heart, reducing ventricular volume."
+  },
+  {
+    "id": 22,
+    "question": "While auscultating a patient's precordium, a murmur was heard that decreased in intensity on performing the following sustained maneuver. Which of the given condition is associated with this finding?",
+    "options": [
+      "Mitral regurgitation",
+      "Ventricular septal defect",
+      "Aortic regurgitation",
+      "Aortic stenosis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Sustained handgrip maneuver increases systemic vascular resistance (afterload).\n• The murmur of aortic stenosis decreases in intensity during sustained handgrip due to altered pressure gradients.\n• Conversely, regurgitant lesions like MR, AR, and VSD typically increase with handgrip."
+  },
+  {
+    "id": 23,
+    "question": "Which of the following murmur increases on standing?",
+    "options": [
+      "HOCM",
+      "MR",
+      "MS",
+      "VSD"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The murmur of hypertrophic cardiomyopathy (HOCM) increases with standing due to decreased preload and a smaller left ventricular volume.\n• Reduced volume narrows the outflow tract, increasing the turbulence and murmur intensity.\n• Most other murmurs decrease with reduced preload."
+  },
+  {
+    "id": 24,
+    "question": "A child was being evaluated for an underlying cardiac defect. On auscultation, a murmur was heard which began in systole, enveloped the second heart sound, and continued through some portion of the diastole. Which of the following condition is not associated with this finding?",
+    "options": [
+      "Ventricular septal defect with aortic regurgitation",
+      "Patent ductus arteriosus",
+      "Coronary arteriovenous fistula",
+      "Venous hum"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The description refers to a continuous murmur.\n• Patent ductus arteriosus, coronary arteriovenous fistula, and venous hum all produce continuous murmurs.\n• VSD with aortic regurgitation produces a combined systolic-diastolic murmur rather than a true continuous murmur that envelops S2."
+  },
+  {
+    "id": 25,
+    "question": "Which of the following is true about Gallavardin effect?",
+    "options": [
+      "It is associated with a diastolic murmur",
+      "It is seen in aortic stenosis",
+      "It refers to the radiation of murmur to the carotids",
+      "The transmission makes the murmur low pitched"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The Gallavardin effect refers to the phenomenon where the harsh mid-systolic murmur of aortic stenosis radiates to the apex and becomes musical or higher pitched.\n• It is commonly mistaken for mitral regurgitation.\n• It specifically occurs in aortic stenosis."
+  },
+  {
+    "id": 26,
+    "question": "A patient presents with easy fatigability and shortness of breath on moderate physical activity. On auscultation, a holosystolic murmur is heard over the lower left sternal border and radiating to the epigastrium. Which of the following condition is most likely to be associated with this finding?",
+    "options": [
+      "Mitral regurgitation",
+      "Tricuspid regurgitation",
+      "Ventricular septal defect",
+      "Atrial septal defect"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A holosystolic murmur best heard at the lower left sternal border with radiation to the epigastrium and increasing with inspiration points towards tricuspid regurgitation."
+  },
+  {
+    "id": 27,
+    "question": "Which of the following is true about Still's murmur?",
+    "options": [
+      "It is heard in mitral regurgitation",
+      "It is best heard in left lateral decubitus position",
+      "It is a mid-systolic murmur",
+      "It is of grade 4"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Still's murmur is a benign, grade 1 or 2, mid-systolic murmur commonly heard in normal children and adolescents.\n• It has a musical or vibratory quality and is best heard at the lower left sternal border in the supine position."
+  },
+  {
+    "id": 28,
+    "question": "Graham Steell murmur is heard in?",
+    "options": [
+      "Aortic regurgitation",
+      "Pulmonary regurgitation",
+      "Mitral regurgitation",
+      "Tricuspid regurgitation"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Graham Steell murmur is an early to mid-diastolic murmur associated with pulmonary regurgitation resulting from pulmonary hypertension.\n• It is typically heard best along the left sternal border in the second left intercostal space."
+  },
+  {
+    "id": 29,
+    "question": "Carey Coombs murmur is heard in?",
+    "options": [
+      "Mitral valvulitis",
+      "Mitral regurgitation",
+      "Tricuspid stenosis",
+      "Tricuspid regurgitation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Carey Coombs murmur is a mid-diastolic murmur heard during acute rheumatic fever due to mitral valvulitis.\n• It is caused by increased blood flow across an edematous mitral valve and resolves when the acute inflammation subsides."
+  },
+  {
+    "id": 30,
+    "question": "Austin-Flint murmur is associated with which of the following conditions?",
+    "options": [
+      "Chronic AR",
+      "Severe MS",
+      "Pulmonary hypertension",
+      "Severe MR"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Austin-Flint murmur is a low-pitched mid-to-late diastolic murmur heard at the apex in patients with chronic severe aortic regurgitation (AR).\n• It is caused by the regurgitant jet interfering with the normal opening of the anterior mitral valve leaflet."
+  },
+  {
+    "id": 31,
+    "question": "A 60-year-old man presented with an episode of acute onset dizziness and loss of consciousness which lasted for a few seconds followed by a regain of full consciousness. There were no similar episodes in the past. Which of the following is a true statement regarding this scenario?",
+    "options": [
+      "ECG to rule out atrial fibrillation",
+      "If ECG is normal, CT scan should be done",
+      "Tilt-table testing",
+      "Vestibular neuritis is a possible condition that can cause these symptoms"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Transient loss of consciousness with quick recovery suggests syncope.\n• Initial clinical workup must include a detailed history, physical examination, and a resting ECG to rule out cardiac arrhythmias.\n• CT scans are only indicated if neurologic causes like seizures or TIAs are suspected."
+  }
+]

@@ -1,0 +1,293 @@
+[
+  {
+    "id": 1,
+    "question": "A 65-year old patient visits his family practitioner for a yearly examination. On examination, his BP was 190/100 mm Hg. His pulse pressure was 90 mm Hg. What would have decreased resulting in this increase in pulse pressure?",
+    "options": [
+      "Myocardial contractility",
+      "Stroke volume",
+      "Arterial wall compliance",
+      "Cardiac output"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Pulse pressure increases with age due to decreased arterial wall compliance.\n• Systolic blood pressure increases with age while diastolic blood pressure may decrease or remain stable, widening the pulse pressure.\n• PP = SBP - DBP."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following curves represents gamma-globin chain production?",
+    "options": [
+      "Green Curve",
+      "Black Curve",
+      "Blue Curve",
+      "Orange curve"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Gamma-globin chain production is prominent during the fetal period (forming HbF with alpha chains) and drops to undetectable levels by 6 months postpartum.\n• This specific developmental pattern is represented by the orange curve.\n• Alpha is red, beta is green, epsilon is black, and delta is blue.",
+    "image": "/images/pyqs/ch19_fig1.png"
+  },
+  {
+    "id": 3,
+    "question": "Transcutaneous electric nerve stimulation is used to reduce pain. What is the mechanism behind this?",
+    "options": [
+      "Central inhibition",
+      "Desensitization",
+      "Gate control theory",
+      "Descending inhibition"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• TENS for pain relief operates via the gate control theory of pain.\n• It activates large-diameter A-alpha and A-beta fibers which inhibit pain transmission pathways in the dorsal horn (substantia gelatinosa) of the spinal cord."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following is not required for calculation of creatinine clearance?",
+    "options": [
+      "Urine creatinine",
+      "Serum creatinine",
+      "24 hour urine output",
+      "Volume of serum passing through kidney in 24 hours"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Creatinine clearance (CCr) requires urine creatinine, serum creatinine, and 24-hour urine output.\n• The formula is CCr = (Urine Creatinine * Volume) / Serum Creatinine.\n• The total volume of serum passing through the kidney in 24 hours is not directly measured or required for this formula."
+  },
+  {
+    "id": 5,
+    "question": "A neuron is receiving 400 inputs from 150 sensory neurons. This is an example of?",
+    "options": [
+      "Divergence",
+      "Convergence",
+      "Feedback inhibition",
+      "Feedforward excitation"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Convergence occurs when multiple inputs unite to excite a single neuron.\n• This allows spatial summation of signals to reach the threshold required for neuronal discharge."
+  },
+  {
+    "id": 6,
+    "question": "Calculate the ECF volume in a volunteer in whom 10 gm of mannitol was injected in venous blood. At equilibrium urinary excretion of mannitol was found to be 10% and the plasma concentration of mannitol was 65 mg/100 ml.",
+    "options": [
+      "14L",
+      "10L",
+      "28L",
+      "20L"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Amount injected = 10 g; Amount excreted = 10% of 10 g = 1 g.\n• Amount remaining in body = 10 g - 1 g = 9 g.\n• Plasma concentration = 65 mg/100 mL = 0.65 g/L.\n• ECF Volume = Amount remaining / Plasma concentration = 9 / 0.65 = 13.8 L, which is approximately 14 L."
+  },
+  {
+    "id": 7,
+    "question": "Gibbs-Donnan equilibrium is mainly due to?",
+    "options": [
+      "Phosphate",
+      "Bicarbonate in the intracellular compartment",
+      "Calcium in the extracellular compartment",
+      "Intracellular proteins"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The Gibbs-Donnan effect is primarily caused by large, negatively charged intracellular proteins that cannot diffuse across the cell membrane.\n• This non-diffusible anion influences the distribution of other permeant ions across the membrane at equilibrium."
+  },
+  {
+    "id": 8,
+    "question": "Which of these hormones have intracellular receptors?",
+    "options": [
+      "Thyroxine",
+      "Epinephrine",
+      "Glucagon",
+      "Parathormone"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Thyroxine (thyroid hormone) acts via intracellular nuclear receptors.\n• Epinephrine, glucagon, and parathormone bind to cell-surface membrane receptors."
+  },
+  {
+    "id": 9,
+    "question": "Intercellular communication in eukaryotes is by?",
+    "options": [
+      "Lysosome",
+      "Peroxisome",
+      "Exosome",
+      "Genome"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Extracellular vesicles such as exosomes play a crucial and widely recognized role in intercellular communication among eukaryotic cells.\n• They transport proteins, lipids, and nucleic acids between cells."
+  },
+  {
+    "id": 10,
+    "question": "In skeletal muscle, dihydropyridine and ryanodine receptors are coupled by?",
+    "options": [
+      "Chemically",
+      "Electrically",
+      "Chemically and then electrically",
+      "Mechanically"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• In skeletal muscle excitation-contraction coupling, L-type calcium channels (dihydropyridine receptors, DHPRs) in the T-tubule are mechanically coupled to ryanodine receptors (RyR1) in the sarcoplasmic reticulum membrane.\n• This interaction involves direct protein-protein structural contact."
+  },
+  {
+    "id": 11,
+    "question": "In negative feedback, feedback gain of infinity is seen in which of the following?",
+    "options": [
+      "Blood volume control by kidney",
+      "Temperature control in hypothalamus",
+      "BP control by baroreceptors",
+      "Infinite gain is not possible"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The renal-body fluid mechanism controls blood volume with extreme precision, achieving zero error upon returning to the equilibrium point, which translates to a feedback gain of infinity (∞).\n• Gain equals correction divided by error."
+  },
+  {
+    "id": 12,
+    "question": "The image below shows simple muscle twitch along with the time trace, recorded in a frog gastrocnemius muscle. Calculate the minimum tetanizing frequency. (The time tracer was made with a 100Hz tuning fork).",
+    "options": [
+      "25 per second",
+      "15 per second",
+      "17 per second",
+      "20 per second"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Each wave in a 100Hz time tracer lasts 0.01 seconds.\n• Between the start of contraction and maximum force, there are about 5 waves, giving a contraction duration of 0.05 seconds.\n• Tetanizing frequency = 1 / contraction duration = 1 / 0.05 = 20 per second.",
+    "image": "/images/pyqs/ch19_fig2.png"
+  },
+  {
+    "id": 13,
+    "question": "Least frequency of slow waves is seen in:",
+    "options": [
+      "Duodenum",
+      "Ileum",
+      "Jejunum",
+      "Stomach"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The basal electrical rhythm (BER) frequency varies across the gastrointestinal tract.\n• Stomach has the lowest frequency at 4/min, followed by duodenum at 12/min, distal ileum at 8/min, and sigmoid colon at 6/min."
+  },
+  {
+    "id": 14,
+    "question": "Macula densa is formed by which part of the nephron?",
+    "options": [
+      "PCT",
+      "DCT",
+      "Afferent arteriole",
+      "Bowman's capsule"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The macula densa is formed by specialized columnar epithelial cells of the distal convoluted tubule (or terminal thick ascending limb) where it contacts the glomerulus."
+  },
+  {
+    "id": 15,
+    "question": "As filtrate flows through PCT, the concentration of all of the following decreases except:",
+    "options": [
+      "Aminoacid",
+      "Glucose",
+      "Chloride",
+      "Bicarbonate"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• As filtrate moves through the proximal convoluted tubule (PCT), substances like glucose, amino acids, and bicarbonate are actively reabsorbed along with water, lowering their concentration.\n• Chloride concentration increases because sodium is reabsorbed preferentially with other solutes, leaving chloride behind in a smaller volume."
+  },
+  {
+    "id": 16,
+    "question": "This is the graph depicting the filterability of dextran through the kidney, 1 representing complete filtration and 0 representing no filtration. Choose the substance A, B, C respectively.",
+    "options": [
+      "Polycationic, Neutral, Polyanionic",
+      "Polyanionic, Neutral, Polycationic",
+      "Neutral, Polycationic, Polyanionic",
+      "Polyanionic, Polycationic, Neutral"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The glomerular filtration barrier is negatively charged, causing electrostatic repulsion of polyanionic substances and preferential filtration of polycationic substances.\n• Therefore, filterability order is Polycationic > Neutral > Polyanionic.",
+    "image": "/images/pyqs/ch19_fig3.png"
+  },
+  {
+    "id": 17,
+    "question": "Calculate the respiratory quotient (RQ) in a patient with 50kg body weight, if the CO2 exhaled is 200ml/min and O2 consumed is 250 ml/min.",
+    "options": [
+      "0.8",
+      "1",
+      "1.25",
+      "1.5"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Respiratory Quotient (RQ) = CO2 produced / O2 consumed.\n• RQ = 200 ml/min / 250 ml/min = 0.8."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following types of amino acids are present in the transmembranous part of the membrane receptor?",
+    "options": [
+      "Amphipathic",
+      "Hydrophobic",
+      "Hydrophilic",
+      "None of the above"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The membrane-spanning (transmembranous) segments of integral proteins and receptors consist predominantly of hydrophobic amino acids.\n• This provides thermodynamic stability within the hydrophobic core of the lipid bilayer."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following is not a cause of secondary hyperparathyroidism?",
+    "options": [
+      "Parathyroid adenoma",
+      "Lithium intake",
+      "Vitamin D deficiency",
+      "Chronic kidney disease"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Parathyroid adenoma is a benign tumor causing primary hyperparathyroidism.\n• Chronic kidney disease, vitamin D deficiency, and lithium intake lead to hypocalcemia and compensatory secondary hyperparathyroidism."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following events occur immediately when a person changes his/her posture from supine to standing?",
+    "options": [
+      "Decrease in firing from baroreceptor",
+      "Vagal output to cardiac fibres increase",
+      "Mesenteric Vasoconstriction",
+      "Increase cardiac contractility"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Moving from supine to standing causes blood pooling in the lower extremities, lowering venous return and cardiac output.\n• This results in a drop in arterial pressure, which immediately decreases the firing rate of the carotid and aortic baroreceptors."
+  },
+  {
+    "id": 21,
+    "question": "Which of the following statements is true about skeletal muscle contraction?",
+    "options": [
+      "2, 3, 4",
+      "3 only",
+      "1, 2, 4",
+      "1, 3, 4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• During skeletal muscle contraction, calcium is released from the sarcoplasmic reticulum to bind to troponin C.\n• Extracellular calcium levels primarily affect membrane excitability rather than direct intracellular release, and calcium is stored in the sarcoplasmic reticulum, not mitochondria."
+  },
+  {
+    "id": 22,
+    "question": "Which of the following statements are correct regarding mechanisms of depolarisation, repolarisation, and hyperpolarisation in a skeletal muscle action potential?",
+    "options": [
+      "2 and 4 are correct",
+      "1, 3, and 5 are correct",
+      "1, 4, and 5 are correct",
+      "2, 4, and 5 are correct"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Depolarization is caused by sodium influx through voltage-gated sodium channels.\n• Repolarization occurs via potassium efflux through voltage-gated potassium channels.\n• Slow closure of potassium channels leads to transient after-hyperpolarization."
+  },
+  {
+    "id": 23,
+    "question": "Arrange the following events in the sequence in which they occur, after 'p wave' in ECG:",
+    "options": [
+      "1-2-3-4",
+      "1-2-4-3",
+      "3-1-2-4",
+      "1-3-2-4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The P wave denotes atrial depolarization, leading to atrial contraction represented by the 'a' wave in JVP.\n• Atrial contraction is followed by the first heart sound (mitral/tricuspid valve closure).\n• Next is the R wave on ECG (ventricular depolarization/contraction), followed by rapid ventricular filling."
+  },
+  {
+    "id": 24,
+    "question": "Which of the following increases in COPD?",
+    "options": [
+      "1 only",
+      "1 and 4",
+      "1 and 3",
+      "1 and 2"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• In Chronic Obstructive Pulmonary Disease (COPD), functional residual capacity (FRC) and total lung capacity (TLC) are typically increased due to air trapping and hyperinflation.\n• FEV1 and FVC are decreased."
+  }
+]

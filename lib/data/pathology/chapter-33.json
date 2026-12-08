@@ -1,0 +1,354 @@
+[
+  {
+    "id": 1,
+    "question": "A 73-year-old woman presents with chronic fatigue and easy bruising. She has had surgery for ovarian cancer 7 years ago along with chemoradiation. Her lab reports reveal pancytopenia and bone marrow biopsy shows the following finding. What is the most probable diagnosis?",
+    "options": [
+      "Aplastic anemia",
+      "Myelodysplastic syndrome",
+      "Acute lymphoblastic leukemia",
+      "Myelophthisic anemia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The patient's history of prior chemoradiation for ovarian cancer 7 years ago points to therapy-related myelodysplastic syndrome (t-MDS).\n• Bone marrow biopsy shows ringed sideroblasts with iron-laden mitochondria visible as perinuclear granules.\n• MDS is characterized by clonal stem cell disorders with ineffective hematopoiesis and carries a high risk of transformation to acute myeloid leukemia (AML)."
+  },
+  {
+    "id": 2,
+    "question": "What is the most common cytogenetic change in children with myelodysplastic syndrome?",
+    "options": [
+      "5q deletion",
+      "Monosomy 5",
+      "7q deletion",
+      "Monosomy 7"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Monosomy 7 is the most common cytogenetic abnormality seen in pediatric myelodysplastic syndrome (MDS).\n• In contrast, del(5q) is the most frequent abnormality in adults with MDS.\n• Cytogenetic changes play a crucial role in risk stratification and prognosis of MDS."
+  },
+  {
+    "id": 3,
+    "question": "Which of these histopathological findings would you not expect to see in patients with myelodysplastic syndrome?",
+    "options": [
+      "Ringed sideroblast",
+      "Pawn-ball megakaryocyte",
+      "Dohle bodies",
+      "Pelger-Huet cells"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Pseudo-Pelger-Huet cells (hypolobated neutrophils with 2 lobes) are seen in MDS, whereas true Pelger-Huet anomaly cells are seen in Pelger-Huet syndrome.\n• Ringed sideroblasts and pawn-ball megakaryocytes are classic dysplastic features found in MDS.\n• Dohle bodies are typically seen in toxic states, infections, or burns, not characteristically as a primary finding of MDS."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following bone marrow and peripheral blood findings is not seen in patients with myelodysplastic syndrome?",
+    "options": [
+      "Image 1",
+      "Image 2",
+      "Image 3",
+      "Image 4"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Hypocellular bone marrow (Image 3) is not characteristic of typical MDS, which generally presents with a hypercellular bone marrow despite peripheral cytopenias due to ineffective hematopoiesis.\n• MDS features dysplastic changes across erythroid, myeloid, and megakaryocytic lineages.\n• Bone marrow cellularity in MDS is usually normal to increased.",
+    "image": "/images/pathology/ch33_fig1.png"
+  },
+  {
+    "id": 5,
+    "question": "A 60-year-old man presents with complaints of fatigue, weight loss, and heaviness in the left hypochondrium for 6 months. His hemogram and peripheral smear are given below. What is the most likely diagnosis?",
+    "options": [
+      "Chronic lymphocytic leukemia",
+      "Chronic myeloid leukemia",
+      "Acute lymphoblastic leukemia",
+      "Acute myeloid leukemia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical presentation of massive splenomegaly, weight loss, and fatigue in an older adult with a leukocytosis showing a spectrum of myeloid precursors points toward Chronic Myeloid Leukemia (CML).\n• Peripheral smear in CML classically shows a 'garden party' or 'college girl' appearance with neutrophils, bands, metamyelocytes, myelocytes, and blasts.\n• CML is a myeloproliferative neoplasm driven by the BCR-ABL1 chimeric gene."
+  },
+  {
+    "id": 6,
+    "question": "What mutation results in Philadelphia chromosome?",
+    "options": [
+      "t(9;22)(q11;q34)",
+      "t(22;9)(q11;q34)",
+      "t(22;9)(q34;q11)",
+      "t(9;22)(q34;q11)"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The Philadelphia chromosome is formed by a balanced reciprocal translocation between chromosomes 9 and 22, specifically t(9;22)(q34;q11).\n• This translocation creates the BCR-ABL1 fusion gene, which exhibits constitutively active tyrosine kinase activity.\n• It is the hallmark genetic lesion of chronic myeloid leukemia (CML)."
+  },
+  {
+    "id": 7,
+    "question": "Bone marrow biopsy in a patient shows pseudo-Gaucher cells. What is the most probable diagnosis?",
+    "options": [
+      "Primary myelofibrosis",
+      "Chronic myeloid leukemia",
+      "Essential thrombocythemia",
+      "Chronic Lymphocytic leukemia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Pseudo-Gaucher cells are scattered macrophages with abundant wrinkled, green-blue cytoplasm typically seen in chronic myeloid leukemia (CML).\n• They represent an accumulation of cerebrosides from the rapid turnover of granulocytic cells.\n• Their presence is generally indicative of a high cellular turnover state in CML."
+  },
+  {
+    "id": 8,
+    "question": "A 60-year-old woman with fever and splenomegaly was diagnosed to have chronic myeloid leukemia. She was started on imatinib therapy. After a few months of therapy, she had persistent progressive splenomegaly and fatigue. Which of the following will not be seen in this phase?",
+    "options": [
+      ">20% blasts in blood or marrow",
+      ">20% basophils in blood",
+      "Platelet count <100 × 10^9/L",
+      "WBC count <10 × 10^9/L"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• In the accelerated phase of CML, blast percentage in blood or bone marrow ranges between 10-19%, not >20% (which defines the blast phase).\n• Accelerated phase criteria include persistent thrombocytosis, thrombocytopenia unrelated to therapy, increasing splenomegaly, and basophilia >=20%.\n• WBC count unresponsive to therapy (>10 × 10^9/L) is also a feature of the accelerated phase."
+  },
+  {
+    "id": 9,
+    "question": "What is the percentage of blast cells in the blast phase of CML?",
+    "options": [
+      "<10%",
+      "10-15%",
+      ">20%",
+      "15-20%"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The blast phase (or blast crisis) of chronic myeloid leukemia is defined by the presence of >=20% blasts in the peripheral blood or bone marrow.\n• It clinically resembles acute leukemia with rapid disease progression and failure of therapy.\n• The accelerated phase typically features 10-19% blasts."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following is not seen in a patient with Myelodysplastic/Myeloproliferative syndrome (MDS/MPN) with neutrophilia?",
+    "options": [
+      "Philadelphia chromosome negative",
+      "Basophilia >10%",
+      "Blasts <20%",
+      "Neutrophil precursors >10%"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• MDS/MPN with neutrophilia (formerly atypical CML) is characterized by minimal absolute basophilia (typically <2% of WBCs), not basophilia >10%.\n• Key features include being Philadelphia chromosome-negative, having <20% blasts in blood and marrow, and prominent neutrophil precursors (>10%).\n• It shares overlapping features of both dysplastic and proliferative bone marrow disorders."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following patients will have a decreased leukocyte alkaline phosphatase score?",
+    "options": [
+      "A 65-year-old-man with garden party appearance on peripheral smear",
+      "A 50-year-old-man with Reed Sternberg cells on LN biopsy",
+      "A 35-year-old woman with Hb level of 23 g/dL",
+      "A 43-year-old woman with smudge cells on peripheral smear"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Leukocyte alkaline phosphatase (LAP) score is decreased in chronic myeloid leukemia (CML), which is characterized by a garden party or college girl appearance on the peripheral smear.\n• A garden party appearance indicates various developmental stages of neutrophils (myelocytes, metamyelocytes, band cells) present simultaneously in the peripheral blood."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following does not cause relative polycythemia?",
+    "options": [
+      "Dehydration",
+      "Dengue hemorrhagic fever",
+      "Gaisbock syndrome",
+      "High altitude"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• High altitude causes absolute polycythemia due to hypoxia-driven erythropoietin release, not relative polycythemia.\n• Relative polycythemia results from hemoconcentration due to decreased plasma volume without an increase in total red cell mass.\n• Causes of relative polycythemia include dehydration, vomiting/diarrhea, diuretic use, and Gaisböck syndrome (stress polycythemia)."
+  },
+  {
+    "id": 13,
+    "question": "A young boy from high altitude came with fever and weakness and had the following reports - Hemoglobin 17 g%, TLC is 21,000 with neutrophils 25, lymphocytes 30, eosinophils 5, myelocytes and metamyelocytes 40 in peripheral smear. Next step in the investigation should be:",
+    "options": [
+      "Philadelphia chromosome",
+      "JAK mutation",
+      "Erythropoietin levels",
+      "Bone Marrow biopsy with reticulin stain"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The patient presents with polycythemia (Hb > 16 g/dL in women or > 16.5 g/dL in men) alongside high altitude history.\n• The next step to differentiate between primary and secondary polycythemia is measuring erythropoietin (EPO) levels.\n• Primary polycythemia typically shows normal or decreased EPO levels, whereas secondary polycythemia shows elevated EPO levels."
+  },
+  {
+    "id": 14,
+    "question": "A 24-year-old woman who presented with aquagenic pruritus had a Hb level of 20 g/dL. Her lab investigations are given below. Which of the following is not seen in this condition?",
+    "options": [
+      "Acute meyloid leukemia",
+      "Budd-Chiari syndrome",
+      "Myelofibrosis",
+      "Hepatic failure"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical scenario and aquagenic pruritus with high Hb (20 g/dL) strongly suggest Polycythemia Vera (PV), which is strongly associated with JAK2 mutations.\n• Hepatic failure is not a feature of polycythemia vera, whereas Budd-Chiari syndrome can occur due to hepatic vein thrombosis.\n• Complications of PV include spent-phase myelofibrosis, transformation to acute myeloid leukemia, and thrombosis."
+  },
+  {
+    "id": 15,
+    "question": "A 63-year-old woman complains about throbbing pain over both palms. Her examination findings and lab reports are given below. What is the most likely diagnosis?",
+    "options": [
+      "Polycythemia vera",
+      "Essential thrombocythemia",
+      "Myelofibrosis",
+      "Leukemoid reaction"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario featuring throbbing pain over both palms (erythromelalgia) along with high platelet count points toward Essential Thrombocythemia (ET).\n• Essential thrombocythemia is a chronic myeloproliferative neoplasm characterized by a prominent proliferation of the megakaryocytic lineage leading to sustained thrombocytosis (platelets ≥ 450 × 10^9/L).\n• It is commonly associated with mutations in JAK2, CALR, or MPL genes."
+  },
+  {
+    "id": 16,
+    "question": "Patients with which of the following conditions do not have a leukoerythroblastic picture on peripheral smear?",
+    "options": [
+      "Myelofibrosis",
+      "Myelophthisic anemia",
+      "Thalassemia",
+      "Gaucher disease"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Thalassemia is a hemoglobinopathy and does not present with a leukoerythroblastic blood picture.\n• A leukoerythroblastic picture is characterized by the presence of nucleated red blood cells, teardrop cells (dacryocytes), and immature myeloid precursors in peripheral blood.\n• It typically occurs in conditions causing bone marrow replacement or fibrosis, such as primary myelofibrosis, myelophthisic anemia, and Gaucher disease."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following is not included under MDS/MPN overlap syndromes?",
+    "options": [
+      "MDS/MPN with neutrophilia",
+      "Chronic myelomonocytic leukemia",
+      "MDS/MPN with SF31B mutation and thrombocytosis",
+      "MDS with excess blasts"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• MDS with excess blasts is classified strictly under Myelodysplastic Syndromes (MDS), not under MDS/MPN overlap syndromes.\n• MDS/MPN overlap syndromes share features of both myelodysplastic and myeloproliferative neoplasms at presentation.\n• According to WHO classification, MDS/MPN includes chronic myelomonocytic leukemia, atypical CML, and MDS/MPN with ring sideroblasts and thrombocytosis."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following is not compatible with a diagnosis of chronic myelomonocytic leukemia?",
+    "options": [
+      "Peripheral blood monocytosis more than 1x10^9/L",
+      "Absence of Philadelphia chromosome",
+      "More than 20% blasts in blood or bone marrow",
+      "Absent or minimal dysplasia in myeloid lineages"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Having more than 20% blasts in the blood or bone marrow is diagnostic of acute myeloid leukemia, making it incompatible with Chronic Myelomonocytic Leukemia (CMML).\n• CMML requires a persistent peripheral blood monocytosis of ≥ 0.5 × 10^9/L with monocytes contributing ≥ 10% of the leukocyte count.\n• Blasts (including promonocytes and myeloblasts) must constitute less than 20% of the cells in peripheral blood and bone marrow."
+  },
+  {
+    "id": 19,
+    "question": "A 2-year-old boy with Noonan syndrome presents with hepatosplenomegaly and lymphadenopathy. You are suspecting juvenile myelomonocytic leukemia. Which of the following is not seen in this condition?",
+    "options": [
+      "GM-CSF hypersensitivity",
+      "Absence of Philadelphia chromosome",
+      "Poor prognosis",
+      "Increased Hb A2 level"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Hb F levels are characteristically increased in Juvenile Myelomonocytic Leukemia (JMML), not Hb A2.\n• JMML is a rare myeloproliferative neoplasm of infancy and early childhood associated with mutations in the RAS pathway (such as PTPN11, NF1, KRAS, NRAS).\n• It is characterized by hypersensitivity of myeloid progenitors to granulocyte-macrophage colony-stimulating factor (GM-CSF) and typically carries a poor prognosis."
+  },
+  {
+    "id": 20,
+    "question": "JAK2 mutation is most commonly associated with _____",
+    "options": [
+      "Polycythemia vera",
+      "Essential thrombocytosis",
+      "CML",
+      "PMF"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• JAK2 mutation is strongly associated with Polycythemia Vera (PV), being found in approximately 90-95% of patients with the condition.\n• It is also found in about 50-60% of patients with Essential Thrombocythemia (ET) and Primary Myelofibrosis (PMF).\n• The mutation causes constitutive activation of the tyrosine kinase pathway, leading to autonomous proliferation of hematopoietic precursors independently of erythropoietin."
+  },
+  {
+    "id": 21,
+    "question": "Which of the following patients is least likely to have leukemoid reaction?",
+    "options": [
+      "A patient with severe meningitis",
+      "A child with Down syndrome",
+      "A patient with hemorrhagic shock",
+      "A patient with acute myocardial infarction"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A leukemoid reaction is defined as a reactive leukocytosis exceeding 50,000 cells/mm3 due to causes other than leukemia.\n• Common causes include severe infections, malignancies, severe hemorrhage, acute hemolysis, Trisomy 21 (Down syndrome), asplenia, and diabetic ketoacidosis.\n• Acute myocardial infarction does not cause a leukemoid reaction, making it the correct answer."
+  },
+  {
+    "id": 22,
+    "question": "Electron microscopic picture of which of the following conditions is shown below?",
+    "options": [
+      "Bernard-Soulier syndrome",
+      "Mycosis fungoides",
+      "Glanzmann thrombasthenia",
+      "Langerhans cell histiocytosis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The electron microscopy image shows tennis-racket-shaped cytoplasmic organelles known as Birbeck granules.\n• These granules are characteristic and diagnostic of Langerhans cell histiocytosis.\n• Birbeck granules are pentalaminar tubules with dilated terminal ends containing the protein langerin (CD207).",
+    "image": "/images/pathology/ch33_fig2.png"
+  },
+  {
+    "id": 23,
+    "question": "Which of the following is not a histiocytic neoplasm?",
+    "options": [
+      "Langerhans cell histiocytosis",
+      "Rosai-Dorfman disease",
+      "Erdheim-Chester disease",
+      "Disseminated juvenile xanthogranuloma"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Rosai-Dorfman disease is not a histiocytic neoplasm; it is defined as sinus histiocytosis with massive lymphadenopathy.\n• It is a non-neoplastic histiocytic proliferative disorder.\n• Other options such as Langerhans cell histiocytosis, Erdheim-Chester disease, and disseminated juvenile xanthogranuloma are classified as histiocytic/hematolymphoid neoplasms."
+  },
+  {
+    "id": 24,
+    "question": "You are suspecting Langerhans cell histiocytosis in a child with an enlarging scalp lesion. Which of the following markers will you test to confirm your diagnosis?",
+    "options": [
+      "CD11a",
+      "HLA-DQ",
+      "CD107",
+      "S-100"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• S-100 is a standard immunohistochemical marker used to confirm Langerhans cell histiocytosis.\n• Tumor cells in Langerhans cell histiocytosis typically express HLA-DR, S-100, and CD1a.\n• These markers help distinguish histiocytic proliferations from other lymphoid and myeloid malignancies."
+  },
+  {
+    "id": 25,
+    "question": "A 5-year-old girl is brought by her father for excessive thirst and polydipsia. Physical examination reveals exophthalmos, and workup shows multiple lytic bone lesions involving the calvarium and skull base. What is the most likely diagnosis?",
+    "options": [
+      "Letterer-Siwe disease",
+      "Hand-Schuller-Christian disease",
+      "Eosinophilic granuloma",
+      "Unifocal Langerhans cell histiocytosis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Hand-Schuller-Christian disease is a multifocal unisystem Langerhans cell histiocytosis typically affecting young children.\n• It is classically characterized by the triad of diabetes insipidus, exophthalmos, and multiple lytic bone lesions.\n• It often undergoes spontaneous regression and responds well to local excision or irradiation."
+  },
+  {
+    "id": 26,
+    "question": "A 65-year-old man presents with a skull lesion shown on X-ray. Clinical examination, hematological, and urinary tests are normal. Which of the following is the most probable diagnosis?",
+    "options": [
+      "Multiple myeloma",
+      "Langerhans cell histiocytosis",
+      "Metastasis",
+      "Hyperparathyroidism"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The X-ray finding shows a solitary punched-out lytic lesion without a sclerotic rim, typical of Langerhans cell histiocytosis.\n• Langerhans cell histiocytosis can present with single or multiple osteolytic bone lesions and normal routine laboratory tests.",
+    "image": "/images/pathology/ch33_fig3.png"
+  },
+  {
+    "id": 27,
+    "question": "Which of the following is not true regarding the procedure done using the instrument shown in the image?",
+    "options": [
+      "Contraindicated if platelet count < 40,000",
+      "Breath holding is required",
+      "Procedure can be done in both lateral and prone position",
+      "Diagnosing an infiltrative or granulomatous disease"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The procedure uses a bone marrow biopsy needle.\n• Thrombocytopenia is not strictly a contraindication for bone marrow biopsy, though a platelet count > 20,000 is generally ensured for safety.",
+    "image": "/images/pathology/ch33_fig4.png"
+  },
+  {
+    "id": 28,
+    "question": "Blood examination shows pancytopenia, which of the following conditions can present with this finding?",
+    "options": [
+      "B, D",
+      "A, B, C",
+      "B, C, D",
+      "A, B, D"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Pancytopenia can be caused by various primary bone marrow disorders and systemic conditions.\n• Conditions such as myelodysplastic syndrome, hairy cell leukemia, and hypoplastic MDS present with pancytopenia."
+  },
+  {
+    "id": 29,
+    "question": "Which of the following conditions will have the least chances of a dry tap on bone marrow aspiration?",
+    "options": [
+      "Hairy cell leukemia",
+      "Follicular lymphoma",
+      "AML M7",
+      "Myelodysplastic syndrome"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Follicular lymphoma is the least likely cause of a dry tap compared to conditions like hairy cell leukemia, acute myelofibrosis, and myelodysplastic syndrome.\n• Common causes of a dry tap include metastatic carcinoma infiltration, chronic myeloid leukemia, myelofibrosis, hairy cell leukemia, and acute leukemia."
+  }
+]

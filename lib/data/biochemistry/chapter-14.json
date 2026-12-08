@@ -1,0 +1,278 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following biochemical reactions does not occur in mitochondria?",
+    "options": [
+      "Kreb cycle",
+      "Urea cycle",
+      "Gluconeogenesis",
+      "Fatty acid synthesis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Fatty acid synthesis takes place in the cytosol, not mitochondria, via de novo synthesis.\n• Other pathways like the Krebs cycle, urea cycle, and parts of gluconeogenesis occur mitochondrially."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following pathways utilizes NADPH as the source of reducing equivalent?",
+    "options": [
+      "Fatty acid synthesis",
+      "Ketone synthesis",
+      "Gluconeogenesis",
+      "Glycolysis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Fatty acid synthesis requires NADPH as the major source of reducing equivalents.\n• Sources include the HMP shunt, malic enzyme, and extramitochondrial isocitrate dehydrogenase."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following pathway is the most important source of reducing equivalents for fatty acid synthesis in the liver?",
+    "options": [
+      "Glycolysis",
+      "Tricarboxylic acid cycle",
+      "Uronic acid pathway",
+      "Hexose monophosphate shunt pathway"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The hexose monophosphate (HMP) shunt is the primary and most important source of NADPH for hepatic fatty acid synthesis.\n• Glucose-6-phosphate dehydrogenase generates NADPH in this pathway."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following is the rate-limiting enzyme of the fatty acid synthesis pathway?",
+    "options": [
+      "Acetyl CoA carboxylase",
+      "Beta-hydroxy CoA dehydrogenase",
+      "Acyl CoA dehydrogenase",
+      "Ketoacyl synthase"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Acetyl-CoA carboxylase catalyzes the conversion of acetyl-CoA to malonyl-CoA, the committed and rate-limiting step of fatty acid synthesis.\n• It requires biotin, ATP, and bicarbonate."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following is an allosteric activator of acetyl CoA carboxylase?",
+    "options": [
+      "Citrate",
+      "Acetate",
+      "Malate",
+      "Palmitate"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Citrate is a positive allosteric activator that promotes the polymerization of acetyl-CoA carboxylase into its active form.\n• Palmitate (acyl-CoA) and phosphorylation serve as inhibitors."
+  },
+  {
+    "id": 6,
+    "question": "Which is an important intermediate product of fatty acid biosynthesis ?",
+    "options": [
+      "Cholesterol",
+      "Malonyl CoA",
+      "Acetyl CoA",
+      "Isovaleryl CoA"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Malonyl-CoA is formed from acetyl-CoA by acetyl-CoA carboxylase and acts as the crucial intermediate donor for fatty acid synthesis."
+  },
+  {
+    "id": 7,
+    "question": "A child with severe acute malnutrition is undergoing nutritional rehabilitation. During follow-up visits, he shows significant improvement in appetite, an adequate gain of weight, and a gradual increase in subcutaneous body fat. Activity of which of the following enzymes is responsible for the restoration of fat storage in this patient?",
+    "options": [
+      "Acetyl CoA carboxylase",
+      "Acyl-CoA dehydrogenase",
+      "Thiolase",
+      "Carnitine palmitoyl transferase - I"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Nutritional rehabilitation shifts the body into an anabolic state where insulin promotes dephosphorylation and activation of acetyl-CoA carboxylase.\n• This increases lipogenesis and restores fat storage."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following is the most common end-product of fatty acid synthesis pathway?",
+    "options": [
+      "Arachidonic acid",
+      "Oleic acid",
+      "Palmitic acid",
+      "Acetyl CoA"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Palmitic acid is a 16-carbon saturated fatty acid that serves as the primary end-product of the mammalian fatty acid synthase complex."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following statements about the mechanism of synthesis of fatty acids is correct?",
+    "options": [
+      "Acetyl-CoA is the most active donor of two carbon atoms in fatty acid synthesis.",
+      "Malonyl-CoA is the most active donor of two carbon atoms in fatty acid synthesis.",
+      "Fatty acid synthesis is the reverse of oxidation of fatty acids.",
+      "Coenzyme A is the acyl group carrier of intermediates in fatty acid synthesis."
+    ],
+    "correctAnswer": 1,
+    "explanation": "• While acetyl-CoA acts as the initial primer, malonyl-CoA donates the two-carbon units sequentially for chain elongation.\n• Intermediates are bound to acyl carrier protein (ACP), not CoA."
+  },
+  {
+    "id": 10,
+    "question": "In which of the following steps of fatty acid synthesis is CO2 produced?",
+    "options": [
+      "Activation",
+      "Condensation",
+      "Elongation",
+      "Reduction"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Carbon dioxide is released during the condensation step of fatty acid synthesis when malonyl-CoA reacts with the acyl chain, driving the reaction forward."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following is not a part of the fatty acid synthase complex?",
+    "options": [
+      "Enoyl reductase",
+      "Ketoacyl synthase",
+      "Acetyl CoA carboxylase",
+      "Acetyl transacylase"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Acetyl-CoA carboxylase is a separate regulatory enzyme responsible for producing malonyl-CoA, whereas fatty acid synthase is a multienzyme complex containing domains like ketoacyl synthase and enoyl reductase."
+  },
+  {
+    "id": 12,
+    "question": "The elongation of long chain fatty acids takes place in which if the following hepatocyte organelles?",
+    "options": [
+      "1,2",
+      "3.5",
+      "2,3,4",
+      "1,3"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Elongation of fatty acids occurs in both the endoplasmic reticulum (microsomes) and mitochondria using malonyl-CoA and NADPH."
+  },
+  {
+    "id": 13,
+    "question": "Stearic acid is converted into which of the following fatty acids by the enzyme Δ9 desaturase?",
+    "options": [
+      "Linoleic acid",
+      "Oleic acid",
+      "Linolenic acid",
+      "Arachidonic acid"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Δ9 desaturase introduces a double bond between carbon 9 and 10, converting the saturated stearic acid (18:0) into the monounsaturated oleic acid (18:1)."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following is false regarding the role of insulin on lipid metabolism?",
+    "options": [
+      "Increasing acetyl CoA carboxylase activity",
+      "Increasing the transport of glucose into the cells",
+      "Inhibition of pyruvate dehydrogenase",
+      "Decreasing intracellular cAMP level"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Insulin actually activates pyruvate dehydrogenase to produce more acetyl-CoA for lipogenesis, rather than inhibiting it."
+  },
+  {
+    "id": 15,
+    "question": "Eicosanoids are derived from fatty acids with ______",
+    "options": [
+      "19C",
+      "17C",
+      "20C",
+      "15C"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Eicosanoids are signaling molecules derived from 20-carbon polyunsaturated fatty acids, predominantly arachidonic acid."
+  },
+  {
+    "id": 16,
+    "question": "What is the first step in synthesis of eicosanoids?",
+    "options": [
+      "Activation of PGH2 synthetase",
+      "Activation of lipoxygenase",
+      "Activation of hydrolase",
+      "Activation of cyclooxygenase"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The rate-limiting and initial step in eicosanoid synthesis is the release of arachidonic acid from membrane phospholipids by the action of hydrolases like phospholipase A2."
+  },
+  {
+    "id": 17,
+    "question": "Which substance is least likely to have its production decreased by aspirin?",
+    "options": [
+      "Prostaglandins",
+      "Prostacyclin",
+      "Thromboxane",
+      "Leukotrienes"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Aspirin inhibits the cyclooxygenase (COX) pathway, reducing prostaglandins, prostacyclin, and thromboxanes.\n• Leukotrienes are produced via the lipoxygenase (LOX) pathway, which is unaffected by aspirin."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following are unstable intermediate products of the cyclooxygenase pathway?",
+    "options": [
+      "1,2",
+      "3,4,5",
+      "2,4",
+      "1,3,5"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• PGG2 and PGH2 are the unstable cyclic endoperoxide intermediates generated by the bifunctional cyclooxygenase enzyme."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following is not a primary prostaglandin?",
+    "options": [
+      "PGD2",
+      "PGI2",
+      "PGE2",
+      "PGF2α"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Primary prostaglandins include PGD2, PGE2, and PGF2α which contain a single cyclopentane ring with a 15-hydroxyl group and a 13,14-trans double bond.\n• Prostacyclin (PGI2) structurally differs from primary prostaglandins due to its double ring structure."
+  },
+  {
+    "id": 20,
+    "question": "Which organ pair can synthesize the whole range of COX products?",
+    "options": [
+      "Lung & spleen",
+      "Spleen & liver",
+      "Lung & liver",
+      "Blood vessel & spleen"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The lung and spleen can synthesize the entire range of cyclooxygenase (COX) pathway products.\n• Other tissues have specific restricted synthetic capabilities, such as platelets primarily synthesizing thromboxane and blood vessel endothelium synthesizing prostacyclin."
+  },
+  {
+    "id": 21,
+    "question": "Which enzyme is required in the synthesis of PGE2 from cyclic endoperoxides?",
+    "options": [
+      "Isomerases",
+      "Cyclooxygenase",
+      "Hydrolase",
+      "Reductase"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• PGH2 is metabolized further into various eicosanoids by specific synthases and isomerases.\n• Isomerases are specifically required for the synthesis of PGE2 and PGD2 from cyclic endoperoxides (PGG2 and PGH2)."
+  },
+  {
+    "id": 22,
+    "question": "A 7-year-old girl presents with sudden onset of severe breathlessness with wheezing. Her peak expiratory flow rate is reduced significantly. Which of the following enzymes is important for the pathogenesis of the most likely diagnosis?",
+    "options": [
+      "7-Lipoxygenase",
+      "12-Lipoxygenase",
+      "15-Lipoxygenase",
+      "5-Lipoxygenase"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical presentation describes an acute asthma exacerbation, characterized by bronchoconstriction.\n• 5-lipoxygenase is the key enzyme responsible for producing leukotrienes (LTB4, LTC4, LTD4), which act as potent bronchoconstrictors in asthma."
+  },
+  {
+    "id": 23,
+    "question": "What is the first intermediate product of the LOX pathway?",
+    "options": [
+      "HPETE",
+      "LTs",
+      "Lipoxins",
+      "HETE"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• 5-lipoxygenase acts on arachidonic acid to initially form 5-hydroperoxyeicosatetraenoic acid (5-HPETE).\n• HPETE is the primary and first intermediate product in the lipoxygenase (LOX) pathway before breaking down into leukotrienes, lipoxins, and HETE."
+  }
+]

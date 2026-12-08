@@ -1,0 +1,403 @@
+[
+  {
+    "id": 1,
+    "question": "A patient presents with renal calculus of > 4 cm of the staghorn type. What is the best management?",
+    "options": [
+      "Extracorporeal shockwave lithotripsy",
+      "Percutaneous nephrolithotomy",
+      "Ureteroscopic removal",
+      "Retrorenal surgery"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Percutaneous nephrolithotomy (PCNL) is the preferred and best management for renal stones > 2 cm and staghorn calculi.\n• ESWL is typically used for smaller stones (0.6 to 1.5 cm).\n• Ureteroscopic removal and RIRS are alternative options usually reserved for smaller stones or failed primary treatments."
+  },
+  {
+    "id": 2,
+    "question": "You are doing an emergency laparotomy for a case of intestinal obstruction. Which organ will you first visualize to know if this is a case of small bowel or large bowel obstruction?",
+    "options": [
+      "Ileum",
+      "Caecum",
+      "Jejunum",
+      "Sigmoid colon"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The caecum is the first organ to be visualized to differentiate between small and large bowel obstruction.\n• Distension of the caecum confirms large bowel involvement, whereas collapsed distal segments help trace the etiology sequentially."
+  },
+  {
+    "id": 3,
+    "question": "What is the best position for a conscious patient to be in during the insertion of a Ryle's tube?",
+    "options": [
+      "Supine with neck flexion",
+      "Supine with neck extension",
+      "Sitting with neck flexion",
+      "Sitting with neck extension"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The ideal position for inserting a nasogastric tube in a conscious patient is sitting upright with partial neck flexion.\n• Neck flexion directs the tube toward the esophagus and prevents it from coiling in the oropharynx or entering the trachea."
+  },
+  {
+    "id": 4,
+    "question": "Pick from the following the usual cause of thyroid storm in thyroidectomy:",
+    "options": [
+      "Rough handling of thyroid during surgery",
+      "Due to parathyroid gland",
+      "Inadequate patient preparation",
+      "Infections"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The most common precipitating cause of thyroid storm during or after thyroidectomy is inadequate pre-operative preparation of the patient to achieve a euthyroid state.\n• Rough surgical handling alone does not trigger a thyroid storm."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following colored cannula will you use to achieve maximum flow rate, in a patient who needs a large amount of fluids?",
+    "options": [
+      "Grey",
+      "Green",
+      "Blue",
+      "Pink"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The grey cannula (16G) has a larger internal diameter and higher flow rate compared to green (18G), pink (20G), or blue (22G), making it ideal for rapid large-volume fluid resuscitation."
+  },
+  {
+    "id": 6,
+    "question": "A patient who was admitted after a road traffic accident is put on mechanical ventilation. He opens his eyes on verbal command and moves all four limbs spontaneously. Calculate his GCS.",
+    "options": [
+      "Eyes-2, Verbal-1, Motor-5",
+      "Eyes-2, Verbal-NT, Motor-5",
+      "Eyes-3, Verbal-1, Motor-6",
+      "Eyes-3, Verbal-NT, Motor-6"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Eye opening to verbal command scores 3.\n• Verbal response is non-testable (NT) due to endotracheal intubation/mechanical ventilation.\n• Spontaneous movement of all four limbs scores 6 for motor response."
+  },
+  {
+    "id": 7,
+    "question": "A patient was brought to the casualty after a road traffic accident (RTA) with chest trauma. He is conscious and speaks single words. He has a respiratory rate of 44 cycles per min and a BP of 90/40 mmHg. There is a hyper-resonance on percussing the right side of his chest. What will be your next, immediate step?",
+    "options": [
+      "Intubate the patient",
+      "Insert needle in appropriate intercostal space",
+      "Start intravenous fluids urgently",
+      "Take a chest X-ray"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical presentation of respiratory distress, hypotension, and hyper-resonance strongly indicates a tension pneumothorax, which is a life-threatening surgical emergency.\n• The immediate treatment is needle decompression in the 5th intercostal space anterior to the midaxillary line (or 2nd intercostal space midclavicular line per older guidelines)."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following is used for wound infection grading?",
+    "options": [
+      "ASA classification",
+      "SIRS criteria",
+      "Southampton grading",
+      "APACHE II score"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The Southampton grading system is specifically used to classify and score the severity of surgical wound site infections.\n• ASA assesses pre-anesthetic fitness, SIRS identifies systemic inflammatory response, and APACHE II predicts pancreatitis/ICU outcomes."
+  },
+  {
+    "id": 9,
+    "question": "The most common mediastinal tumor is _______.",
+    "options": [
+      "Thymoma",
+      "Neurogenic",
+      "Lymphoma",
+      "Bronchial cyst"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Thymoma is the most common primary tumor of the mediastinum (around 25% of cases).\n• Neurogenic tumors are the most common mediastinal tumors in children."
+  },
+  {
+    "id": 10,
+    "question": "On the 5th postoperative day post CABG, the patient develops tachypnea and hypotension. What is the most probable cause?",
+    "options": [
+      "Sepsis",
+      "Acute kidney failure",
+      "Acute respiratory failure",
+      "Acute cardiac failure"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Postoperative tachypnea and hypoxemia around postoperative day 5 commonly point toward lung collapse (atelectasis), which represents type 3 respiratory failure.\n• It is the most frequent respiratory complication following thoracic or major upper abdominal surgeries."
+  },
+  {
+    "id": 11,
+    "question": "The probable diagnosis based on the below clinical image of the breast is?",
+    "options": [
+      "Paget's disease",
+      "Mondor's disease",
+      "Zuska's disease",
+      "Tietze syndrome"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical image demonstrating a cord-like, tender, thrombosed subcutaneous vessel on the breast or anterior chest wall is pathognomonic of Mondor's disease (superficial thrombophlebitis).",
+    "image": "/images/pyqs/ch228_fig1.png"
+  },
+  {
+    "id": 12,
+    "question": "The most commonly involved artery in pseudoaneurysm formation:",
+    "options": [
+      "Aorta",
+      "Femoral artery",
+      "Popliteal artery",
+      "None of the above"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The femoral artery is the most commonly involved artery in pseudoaneurysm formation, largely due to frequent iatrogenic arterial punctures and catheterizations."
+  },
+  {
+    "id": 13,
+    "question": "A chronic alcoholic patient came to the emergency with pain in the epigastrium radiating to the back and recurrent vomiting. On examination, guarding was present in the upper epigastrium. The erect chest X-ray was normal. What is the next step?",
+    "options": [
+      "Upper GI endoscopy",
+      "Alcohol breath test",
+      "Serum lipase",
+      "CECT"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical presentation of severe epigastric pain radiating to the back in a chronic alcoholic with a normal chest X-ray (ruling out perforation) strongly suggests acute pancreatitis.\n• Serum lipase is the preferred initial biochemical investigation of choice."
+  },
+  {
+    "id": 14,
+    "question": "The best way to manage the wound shown in the image is:",
+    "options": [
+      "Cleaning and dressing",
+      "Debridement and dressing",
+      "Cleaning and skin grafting",
+      "Cleaning and use of allograft"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The image displays a superficial skin abrasion.\n• Superficial abrasions are managed adequately with simple cleaning and sterile dressing.",
+    "image": "/images/pyqs/ch228_fig2.png"
+  },
+  {
+    "id": 15,
+    "question": "Device shown in the image is used for which purpose?",
+    "options": [
+      "Prevent viral infections",
+      "Prevent transfusion related reactions",
+      "Prevent infections",
+      "All of the above"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The image shows a leukoreduction filter used to remove donor white blood cells from blood products.\n• This helps prevent transfusion-related reactions such as febrile non-hemolytic transfusion reactions and HLA alloimmunization.",
+    "image": "/images/pyqs/ch228_fig3.png"
+  },
+  {
+    "id": 16,
+    "question": "In a child with a unilateral undescended testis, a diagnostic laparoscopy is performed which showed the blind-ending testicular vessels on the right side. What is the next best step?",
+    "options": [
+      "Inguinal exploration",
+      "Abdominal exploration",
+      "Scrotal exploration",
+      "No further exploration"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Identifying blind-ending vas deferens and testicular vessels laparoscopically prior to the internal ring confirms a vanishing testis (anorchia).\n• In such cases, no further surgical exploration is necessary."
+  },
+  {
+    "id": 17,
+    "question": "What is the surgical site infection rate expected in a patient with a clean-contaminated wound that is operated on after antibiotics prophylaxis?",
+    "options": [
+      "1-2%",
+      "3%",
+      "13-20%",
+      "20-30%"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• For a clean-contaminated wound (viscus opened with minimal spillage), the expected surgical site infection rate with prophylactic antibiotics is approximately 3% (compared to 6-9% without prophylaxis)."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following is not a component of qSOFA?",
+    "options": [
+      "Respiratory rate >= 22/min",
+      "Systolic BP <= 100 mm Hg",
+      "Altered mental status",
+      "Bilateral pupillary reflex"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• qSOFA includes three criteria: respiratory rate >= 22/min, systolic blood pressure <= 100 mmHg, and altered mental status (GCS < 15).\n• Bilateral pupillary reflex is not a component of qSOFA."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following does not classify as locally advanced breast cancer?",
+    "options": [
+      "Tumor more than 4 cm",
+      "Inflammatory breast cancer",
+      "Chest wall involvement",
+      "Skin involvement"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Locally advanced breast cancer (LABC) includes breast tumors larger than 5 cm (not 4 cm), skin or chest wall involvement, fixed axillary nodes, and inflammatory breast cancer."
+  },
+  {
+    "id": 20,
+    "question": "All of the following are features of SIRS except:",
+    "options": [
+      "Temperature > 38 degrees Celsius",
+      "Respiratory Rate > 20/minute and PaCO2 < 35 mmHg",
+      "Pulse rate > 90/minute",
+      "WBC > 12000/mm3 or < 4000/mm3"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• SIRS criteria include tachypnea defined as a respiratory rate > 20/minute OR a PaCO2 < 32 mmHg (not 35 mmHg).\n• All other provided temperature, heart rate, and leukocyte thresholds correctly match standard SIRS definitions."
+  },
+  {
+    "id": 21,
+    "question": "The most common neuroendocrine tumor of the pancreas is",
+    "options": [
+      "Gastrinoma",
+      "Somatostatinoma",
+      "Insulinoma",
+      "VIPoma"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Insulinoma is the single most common functional neuroendocrine tumor of the pancreas."
+  },
+  {
+    "id": 22,
+    "question": "After parotidectomy patients complains of loss of sensation while shaving. Which nerve is most likely affected?",
+    "options": [
+      "Auriculotemporal nerve",
+      "Great auricular nerve",
+      "Facial nerve",
+      "Mandibular nerve"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The great auricular nerve (C2-C3) supplies sensory innervation to the lower pinna, pre-auricular area, and angle of the mandible.\n• Its anterior branch is frequently injured during the elevation of skin flaps in parotid surgery, resulting in numbness during shaving."
+  },
+  {
+    "id": 23,
+    "question": "ABCDE rule applies for:",
+    "options": [
+      "Malignant melanoma",
+      "BCC",
+      "SCC",
+      "Actinic keratosis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The ABCDE rule (Asymmetry, Border irregularity, Color variation, Diameter > 6 mm, Evolution/change) is the standard clinical mnemonic used to evaluate pigmented skin lesions for malignant melanoma."
+  },
+  {
+    "id": 24,
+    "question": "Identify the following instrument?",
+    "options": [
+      "Unipolar cautery",
+      "Bipolar cautery",
+      "Harmonic scalpel",
+      "Ligasure"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The displayed instrument is a unipolar (monopolar) electrosurgical cautery pencil.\n• It requires a patient return electrode (grounding pad), unlike bipolar devices.",
+    "image": "/images/pyqs/ch228_fig4.png"
+  },
+  {
+    "id": 25,
+    "question": "Radical neck dissection spares which of the following structures?",
+    "options": [
+      "Digastric muscle",
+      "Sternocleidomastoid muscle",
+      "Spinal accessory nerve",
+      "Ipsilateral cervical lymph nodes"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Standard radical neck dissection (RND) removes levels I-V lymph nodes, the internal jugular vein, spinal accessory nerve, and sternocleidomastoid muscle.\n• The digastric muscle is spared."
+  },
+  {
+    "id": 26,
+    "question": "A patient comes with active variceal bleeding. Which of the following is not done?",
+    "options": [
+      "Platelet transfusion",
+      "Arrange pRBC",
+      "IV Octreotide",
+      "Urgent Endoscopy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Platelet transfusion is not routinely indicated in active variceal bleeding unless significant dilutional coagulopathy or severe thrombocytopenia (<50,000/microL) is present.\n• Resuscitation with pRBC, vasoactive drugs like octreotide, and urgent endoscopic band ligation are standard."
+  },
+  {
+    "id": 27,
+    "question": "A child presents with pain and swelling in the right side of his scrotum and testicular torsion is suspected. Which is the most appropriate management?",
+    "options": [
+      "Immediate exploration on both symptomatic and asymptomatic side",
+      "Immediate exploration on symptomatic side only",
+      "Delayed exploration on both symptomatic and asymptomatic side",
+      "Delayed exploration on symptomatic side only"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Suspected testicular torsion is a surgical emergency requiring immediate scrotal exploration.\n• Both the symptomatic and contralateral (asymptomatic) sides must be explored and fixated (bilateral orchidopexy) to prevent future contralateral torsion."
+  },
+  {
+    "id": 28,
+    "question": "What is the instrument shown below that is used to create a pneumoperitoneum?",
+    "options": [
+      "Veress needle",
+      "Salah's needle",
+      "Hasson Trocar",
+      "Von Graefe needle"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The instrument shown is a Veress needle, used for closed pneumoperitoneum induction in laparoscopy.\n• Hasson trocar is used for open laparoscopy access.",
+    "image": "/images/pyqs/ch228_fig5.png"
+  },
+  {
+    "id": 29,
+    "question": "Which of the following is the principle behind the wound-healing procedure shown in the image below?",
+    "options": [
+      "Negative pressure wound therapy",
+      "Positive pressure wound therapy",
+      "Foam therapy",
+      "Sponge therapy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The image shows Negative Pressure Wound Therapy (NPWT) / vacuum-assisted closure (VAC).\n• It applies controlled sub-atmospheric pressure to promote granulation tissue and wound healing."
+  },
+  {
+    "id": 30,
+    "question": "Stage the bedsore in the following image:",
+    "options": [
+      "4",
+      "3",
+      "2",
+      "1"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Full-thickness tissue loss with exposed bone, tendon, or muscle characterizes a Stage 4 pressure ulcer."
+  },
+  {
+    "id": 31,
+    "question": "A patient with a road traffic accident presented to the emergency room and requires a large amount of fluids to be transfused. Which of the following IV cannula is preferred?",
+    "options": [
+      "Green",
+      "Blue",
+      "Pink",
+      "Grey"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• ATLS guidelines recommend wide-bore cannulae (at least 18G) for trauma resuscitation.\n• A grey cannula (16G) provides an even higher flow rate and is preferred over green (18G) when massive rapid fluid administration is required."
+  },
+  {
+    "id": 32,
+    "question": "A patient with a nodule of the neck presents to the surgery OPD. A junior resident performs the following method to palpate it. Identify the procedure shown in the video below.",
+    "options": [
+      "Lahey's method",
+      "Crile's method",
+      "Kocher's method",
+      "Pemberton's method"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Lahey's method involves the examiner standing behind or in front, retracting one thyroid lobe medially with one hand while palpating the opposite lobe with the other hand."
+  },
+  {
+    "id": 33,
+    "question": "The instrument given in the image is:",
+    "options": [
+      "Hemovac",
+      "Jackson-Pratt drain",
+      "Minivac",
+      "Corrugated drain"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The image illustrates a Jackson-Pratt (JP) drain, which is a closed-suction drainage system featuring a collection bulb and perforated tubing."
+  }
+]

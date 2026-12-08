@@ -1,0 +1,279 @@
+[
+  {
+    "id": 1,
+    "question": "Choose the correct pair matching with the diagram:",
+    "options": [
+      "A: Loop diuretics, B: Carbonic anhydrase inhibitors",
+      "A: Loop diuretics, B: Thiazides",
+      "A: Thiazides, B: Loop diuretics",
+      "A: Thiazides, B: Carbonic anhydrase inhibitors"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A corresponds to the thick ascending limb of the loop of Henle, where loop diuretics act.\n• B corresponds to the distal convoluted tubule, where thiazides act.\n• Carbonic anhydrase inhibitors act on the proximal tubule.\n• Epithelial sodium channel (ENaC) inhibitors and aldosterone antagonists act on the collecting ducts and late distal tubule.",
+    "image": "/images/pharmacology/ch13_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "Diuretics acting on which part of the nephron have maximum efficacy?",
+    "options": [
+      "Proximal tubule",
+      "Thick ascending limb of the loop of Henle",
+      "Collecting tubule",
+      "Distal tubule"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Loop diuretics have the maximum efficacy and act on the thick ascending limb of the loop of Henle by blocking the Na+-K+-2Cl- symporter.\n• Although about 65% of Na+ is reabsorbed in the proximal tubule, diuretics acting there do not have maximum efficacy because the thick ascending limb reabsorbs most of the remaining filtrate.\n• Diuretics acting distal to the loop of Henle have limited efficacy because most sodium has already been reabsorbed by that point."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following statements about furosemide is true?",
+    "options": [
+      "Acute pulmonary edema is an indication",
+      "Acts on the proximal convoluted tubules",
+      "Causes mild diuresis",
+      "Given only by parenteral route"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Furosemide is a high-ceiling loop diuretic indicated in acute pulmonary edema.\n• It acts on the thick ascending limb of the loop of Henle by inhibiting the Na+-K+-2Cl- symporter.\n• Loop diuretics have maximum efficacy among all diuretics.\n• They can be given by both oral and parenteral routes."
+  },
+  {
+    "id": 4,
+    "question": "A 70-year-old man with pulmonary edema is started on furosemide. Which of the following would you not expect after starting the drug?",
+    "options": [
+      "Hyperglycemia",
+      "Hypomagnesemia",
+      "Hypokalemia",
+      "Acidosis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Furosemide causes metabolic alkalosis, not acidosis.\n• Adverse effects of loop diuretics include hypovolemia, hyponatremia, hypokalemia, hypocalcemia, hypomagnesemia, hyperuricemia, hyperglycemia (glucose intolerance), increased LDL-C with decreased HDL-C, and ototoxicity."
+  },
+  {
+    "id": 5,
+    "question": "High ceiling diuretics are used in the treatment of all of the following patients except:",
+    "options": [
+      "40-year-old man with anasarca",
+      "35-year-old woman with a head injury and cerebral edema",
+      "56-year-old woman with acute pulmonary edema",
+      "48-year-old man with pulmonary hypertension"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• High ceiling (loop) diuretics are not used in pulmonary hypertension.\n• They possess both diuretic properties (removing excess fluid in hepatic, renal, and cardiac diseases) and vasodilatory action (for quick symptomatic relief in LVF and acute pulmonary edema).\n• Pulmonary artery hypertension involves increased pulmonary vascular resistance, treated primarily with PDE5 inhibitors like sildenafil, vardenafil, or tadalafil, or nitric oxide regulators."
+  },
+  {
+    "id": 6,
+    "question": "A 65-year-old woman with chronic kidney disease was given a diuretic intravenously. Following administration of the drug, she developed tinnitus and diminished hearing. Which of the following drugs was most likely given?",
+    "options": [
+      "Thiazide",
+      "Spironolactone",
+      "Ethacrynic acid",
+      "Triamterene"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Ethacrynic acid is commonly associated with ototoxicity, which can include tinnitus and hearing impairment.\n• Ototoxicity is more frequent with rapid intravenous infusion and hearing impairment or deafness is usually reversible.\n• Ethacrynic acid should be used only in patients who are not able to tolerate other loop diuretics."
+  },
+  {
+    "id": 7,
+    "question": "Carbonic anhydrase inhibitors do not cause:",
+    "options": [
+      "Increased bicarbonate excretion",
+      "Urinary alkalinization",
+      "Metabolic alkalosis",
+      "Potassium loss"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Carbonic anhydrase inhibitors do not cause metabolic alkalosis; they cause metabolic acidosis due to increased bicarbonate excretion.\n• Increased bicarbonate excretion causes urinary alkalinization.\n• Increased delivery of Na+ to distal tubules causes increased K+ excretion."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following can be administered intravenously?",
+    "options": [
+      "Brinzolamide",
+      "Dorzolamide",
+      "Acetazolamide",
+      "Methazolamide"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Acetazolamide is a carbonic anhydrase inhibitor that can be administered intravenously and is used in acute management of angle-closure glaucoma.\n• Brinzolamide and dorzolamide are available only as ophthalmic drops for open-angle glaucoma.\n• Methazolamide is available as an oral formulation for open-angle glaucoma."
+  },
+  {
+    "id": 9,
+    "question": "A 30-year-old man joins a pilgrimage to a shrine at a mountain peak. At the summit, he develops tightness in the chest, associated with breathlessness and altered sensorium. Which of the following can be given for symptomatic relief?",
+    "options": [
+      "Mannitol",
+      "Digoxin",
+      "Diltiazem",
+      "Acetazolamide"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The symptoms are suggestive of acute mountain sickness.\n• Acetazolamide can be given for symptomatic relief and for prophylaxis in acute mountain sickness."
+  },
+  {
+    "id": 10,
+    "question": "A patient with a glioblastoma multiforme is started on mannitol as palliative therapy. Which of the following statements is false regarding its diuretic action?",
+    "options": [
+      "Renal blood flow is increased",
+      "Reduction in medullary tonicity",
+      "Extracellular fluid compartment is expanded",
+      "GFR is decreased"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Mannitol is an osmotic diuretic that does not cause much change in the total GFR.\n• It extracts fluid from the intracellular compartment, expanding the extracellular fluid.\n• Renal blood flow increases and renin release is inhibited.\n• An increase in renal medullary blood flow removes NaCl and urea from the renal medulla, reducing medullary tonicity."
+  },
+  {
+    "id": 11,
+    "question": "A 45-year-old woman presents with complaints of swelling of both feet and of breathlessness on exertion. After evaluation, she was diagnosed with congestive cardiac failure. Which of the following drugs is contraindicated in this patient?",
+    "options": [
+      "Mannitol",
+      "Spironolactone",
+      "Furosemide",
+      "Hydrochlorothiazide"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Mannitol is an osmotic diuretic that extracts water from intracellular compartments, leading to expanded extracellular fluid volume.\n• This can precipitate volume overload and frank pulmonary edema in patients with congestive heart failure, making it strictly contraindicated."
+  },
+  {
+    "id": 12,
+    "question": "A patient with hypertension is prescribed chlorthalidone. What would be the effect of this drug on the excretion of electrolytes?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Chlorthalidone is a thiazide diuretic which increases Na+ and K+ excretion while decreasing Ca2+ excretion."
+  },
+  {
+    "id": 13,
+    "question": "Thiazide diuretics are not used in the treatment of which of the following conditions?",
+    "options": [
+      "Idiopathic hypercalciuria with nephrocalcinosis",
+      "Hyperlipidemia",
+      "Congestive heart failure",
+      "Nephrogenic diabetes insipidus"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Thiazide diuretics are not used in hyperlipidemia as they increase levels of LDL, total cholesterol, and triglycerides.\n• They are beneficial in idiopathic hypercalciuria, CHF-associated edema, and nephrogenic diabetes insipidus."
+  },
+  {
+    "id": 14,
+    "question": "A 45-year-old man with hypertension is prescribed chlorthalidone. Which of the following is unlikely to occur in this patient?",
+    "options": [
+      "Hyponatremia",
+      "Hypokalemia",
+      "Erectile dysfunction",
+      "Hypocalcemia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Thiazide diuretics cause hypercalcemia rather than hypocalcemia by promoting renal calcium reabsorption in the distal convoluted tubule.\n• Other side effects include hypokalemia, hyponatremia, and metabolic alkalosis."
+  },
+  {
+    "id": 15,
+    "question": "A 42-year-old man in the nephrology ward has a GFR of less than 30mL/min, suggestive of severe renal failure. What is the best drug that can be given to him?",
+    "options": [
+      "Chlorthalidone",
+      "Metolazone",
+      "Xipamide",
+      "Hydrochlorothiazide"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Metolazone is effective in severe renal failure when GFR is less than 30 mL/min.\n• It acts primarily in the distal convoluted tubule and retains efficacy even with reduced GFR."
+  },
+  {
+    "id": 16,
+    "question": "A patient has been on lisinopril since being diagnosed with hypertension last year. His blood pressure readings are quite high, and the doctor considers adding a diuretic. Which amongst the following would be the ideal add on drug?",
+    "options": [
+      "Spironolactone",
+      "Eplerenone",
+      "Hydrochlorothiazide",
+      "Amiloride"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Hydrochlorothiazide is the ideal add-on drug, as it counteracts the hyperkalemia caused by ACE inhibitors like lisinopril.\n• Potassium-sparing diuretics (spironolactone, eplerenone, amiloride) are contraindicated with ACE inhibitors due to the risk of severe hyperkalemia."
+  },
+  {
+    "id": 17,
+    "question": "A 10-year-old boy is brought with complaints of vomiting and lethargy after swallowing several pills of his father's medication. Serum electrolytes indicate hyperkalemia. Which of the following drugs can you rule out?",
+    "options": [
+      "Triamterene",
+      "Spironolactone",
+      "Amiloride",
+      "Indapamide"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Indapamide can be ruled out because it is a thiazide-like diuretic that causes hypokalemia, not hyperkalemia.\n• The other options are potassium-sparing diuretics which cause hyperkalemia."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following diuretics do not need to be present in the tubular lumen for pharmacological action?",
+    "options": [
+      "Thiazide diuretics",
+      "Loop diuretics",
+      "Carbonic anhydrase inhibitors",
+      "Aldosterone antagonists"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Aldosterone antagonists act from the basolateral interstitial side of tubular cells and do not need to be present in the tubular lumen.\n• Most other diuretics must be secreted into the tubular lumen to exert their primary pharmacological actions."
+  },
+  {
+    "id": 19,
+    "question": "Canrenone is a metabolite of:",
+    "options": [
+      "Acetazolamide",
+      "Spironolactone",
+      "Eplerenone",
+      "Metolazone"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Canrenone is an active metabolite of spironolactone.\n• Spironolactone is metabolized in the liver, with canrenone accounting for over 50% of its total pharmacological action."
+  },
+  {
+    "id": 20,
+    "question": "A 52-year-old man with alcoholic cirrhosis develops ascites. What is the drug of choice for management?",
+    "options": [
+      "Chlorothiazide",
+      "Acetazolamide",
+      "Spironolactone",
+      "Mannitol"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Spironolactone is the drug of choice for cirrhotic ascites because it acts as a competitive antagonist of mineralocorticoid receptors in hyperaldosteronism states.\n• It promotes sodium diuresis while preserving potassium levels."
+  },
+  {
+    "id": 21,
+    "question": "Which of the following is not a side effect seen in a patient receiving spironolactone?",
+    "options": [
+      "Gynaecomastia",
+      "Hyperkalemia",
+      "Metabolic alkalosis",
+      "Renal insufficiency"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Spironolactone is an aldosterone antagonist that causes hyperchloremic metabolic acidosis due to the inhibition of H+ and K+ secretion in parallel. It does not cause metabolic alkalosis. Its other known side effects include hyperkalemia and gynecomastia."
+  },
+  {
+    "id": 22,
+    "question": "Which of the following is not an indication for amiloride use?",
+    "options": [
+      "Lithium induced polyuria",
+      "Cystic fibrosis",
+      "Calcium nephrolithiasis",
+      "Liddle syndrome"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Amiloride is a potassium-sparing diuretic that blocks epithelial sodium channels (ENaC). It is indicated for lithium-induced polyuria (by blocking lithium transport into collecting tubules), cystic fibrosis (aerosolized form enhances mucociliary clearance), and Liddle syndrome (reduces hyperactive ENaC activity). It is not used in calcium nephrolithiasis."
+  },
+  {
+    "id": 23,
+    "question": "A 35-year-old man with asthma presents with complaints of increased urination. The doctor checks that he has been taking theophylline and counsels that it could be a side effect. What is the mechanism of action causing diuresis?",
+    "options": [
+      "Adenosine antagonism",
+      "PDE-4 inhibition",
+      "Beta-2 agonism",
+      "PDE-3 inhibition"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The diuretic effect of theophylline is due to the blockade of adenosine (A1) receptors. Blockade of A1 receptors in the glomerular afferent arteriole and proximal convoluted tubule causes diuresis. Theophylline also acts via phosphodiesterase inhibition and other pathways for its respiratory and anti-inflammatory effects."
+  }
+]

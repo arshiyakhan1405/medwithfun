@@ -1,0 +1,299 @@
+[
+  {
+    "id": 1,
+    "question": "A 25-year-old woman presents with malodorous vaginal discharge and dysuria. The examination finding is shown below. What is the drug of choice for this condition?",
+    "options": [
+      "Tinidazole",
+      "Mebendazole",
+      "Metronidazole",
+      "Secnidazole"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical scenario and strawberry vagina/cervix appearance indicate trichomoniasis.\n• Metronidazole is the drug of choice given as a single 2g oral dose.\n• Tinidazole is an alternative with fewer GI side effects but higher cost, typically used for refractory cases.",
+    "image": "/images/pharmacology/ch39_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "Metronidazole is selectively active against anaerobic and microaerophilic organisms because:",
+    "options": [
+      "Aerobes have oxygen gradient inside the cell which deactivates metronidazole moiety",
+      "Only anaerobes and microaerophilic organisms reduce it to generate reactive nitro radicals",
+      "Aerobes have efflux drug pumping mechanism for metronidazole",
+      "Metronidazole inserts pore in the cell membrane of anaerobes and microaerophilic bacteria"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Metronidazole is selectively active against anaerobes and microaerophiles because only these organisms possess electron transport components capable of reducing the drug.\n• This reduction generates highly reactive nitro radical anions that target DNA and kill the organism."
+  },
+  {
+    "id": 3,
+    "question": "A child presents with diarrhea, weight loss, and abdominal pain. His mother reports stools to be greasy and foul-smelling. A wet preparation of the stool sample is shown below. What is first-line therapy for this condition?",
+    "options": [
+      "Metronidazole",
+      "Tinidazole",
+      "Albendazole",
+      "Mebendazole"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The presentation and stool wet mount showing Giardia lamblia cysts point towards giardiasis.\n• Tinidazole is considered superior in efficacy and is given as a single 2g oral dose.\n• Metronidazole is an alternative regimen given as 250-500 mg TID for 7 days.",
+    "image": "/images/pharmacology/ch39_fig2.png"
+  },
+  {
+    "id": 4,
+    "question": "Metronidazole is least likely to be effective in the treatment of:",
+    "options": [
+      "Hepatic amebiasis",
+      "B. fragilis infection",
+      "Pseudomembranous colitis",
+      "Pneumocystosis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Metronidazole is not effective against Pneumocystis jirovecii (pneumocystosis), for which co-trimoxazole is the treatment of choice.\n• Metronidazole is effective in amebiasis, bacterial vaginosis, anaerobic infections (Bacteroides, Clostridium), and pseudomembranous colitis."
+  },
+  {
+    "id": 5,
+    "question": "A 6-year-old boy presents with lower abdominal pain and diarrhea. The stool examination finding is shown below. Which of the following drugs cannot be used for the eradication of intestinal cysts in this condition?",
+    "options": [
+      "Diloxanide furoate",
+      "Nitazoxanide",
+      "Metronidazole",
+      "Iodoquinol"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The image shows Entamoeba histolytica hematophagous trophozoites and cysts.\n• Metronidazole treats invasive amebic colitis and liver abscesses, but is well-absorbed in the small intestine, meaning insufficient unabsorbed drug reaches the colon to eradicate luminal cysts.\n• Luminal agents like diloxanide furoate, nitazoxanide, or iodoquinol are required to clear cysts.",
+    "image": "/images/pharmacology/ch39_fig3.png"
+  },
+  {
+    "id": 6,
+    "question": "Which of the following is used in the treatment of a patient with asymptomatic intestinal amebiasis?",
+    "options": [
+      "Metronidazole",
+      "Tinidazole",
+      "Paromomycin",
+      "Tetracycline"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Paromomycin is an aminoglycoside with poor oral absorption, making it act strictly in the intestinal lumen as a luminal amebicide.\n• It is the drug of choice for asymptomatic intestinal amebiasis due to E. histolytica without extraintestinal involvement."
+  },
+  {
+    "id": 7,
+    "question": "A 21-year-old male presented to the OPD complaining of blood-streaked stools. Sigmoidoscopy was done and it showed ulcers in the sigmoid. Biopsy was taken from this area and the histopathological image is given below. Which of the following is the most appropriate treatment?",
+    "options": [
+      "Intravenous ceftriaxone",
+      "Intravenous metronidazole",
+      "Intravenous paromomycin",
+      "Intravenous chloroquine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Flask-shaped ulcers on biopsy are characteristic of intestinal amebiasis.\n• Combination and tissue/luminal amebicides like intravenous or oral metronidazole, tinidazole, or ornidazole are the drugs of choice for amebic colitis and liver abscesses.",
+    "image": "/images/pharmacology/ch39_fig4.png"
+  },
+  {
+    "id": 8,
+    "question": "A patient presents with sudden onset fever with chills and malaise. On examination splenomegaly was present. Bone marrow picture is shown in the image. Which of the following drugs is not used in the treatment of this condition?",
+    "options": [
+      "Paromomycin",
+      "Liposomal amphotericin B",
+      "Hydroxychloroquine",
+      "Miltefosine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The scenario and bone marrow showing Leishman-Donovan bodies indicate visceral leishmaniasis (kala-azar).\n• Effective treatments include liposomal amphotericin B, sodium stibogluconate, miltefosine, paromomycin, and pentamidine.\n• Hydroxychloroquine is an antimalarial and dermatological agent, not used for leishmaniasis.",
+    "image": "/images/pharmacology/ch39_fig5.png"
+  },
+  {
+    "id": 9,
+    "question": "A 32-year-old woman presents with the finding as shown in the image. She gives history of travel to South America and was bitten by a reduvid bug. Which of the following is the drug of choice for this condition?",
+    "options": [
+      "Nifurtimox",
+      "Albendazole",
+      "Benznidazole",
+      "Metronidazole"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The image showing Romaña sign indicates Chagas disease (American trypanosomiasis) caused by Trypanosoma cruzi.\n• Benznidazole is the drug of choice due to its superior safety profile over nifurtimox.",
+    "image": "/images/pharmacology/ch39_fig6.png"
+  },
+  {
+    "id": 10,
+    "question": "A patient presents in the late stage of West African sleeping sickness. What is the drug of choice in this condition?",
+    "options": [
+      "Nifurtimox",
+      "Nifurtimox - eflornithine combination",
+      "Nifurtimox - melarsoprol combination",
+      "Melarsoprol"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Late-stage West African sleeping sickness (Trypanosoma brucei gambiense) involving the CNS is treated with the combination of nifurtimox and eflornithine.\n• Melarsoprol is the drug of choice for late-stage East African sleeping sickness."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following drugs can be used as first-line treatment in patients with early-stage of East African trypanosomiasis?",
+    "options": [
+      "Suramin",
+      "Pentamidine",
+      "Melarsoprol",
+      "Eflornithine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Suramin is the first-line therapy for early-stage East African trypanosomiasis caused by Trypanosoma brucei rhodesiense.\n• Melarsoprol is reserved for the late encephalopathic stage."
+  },
+  {
+    "id": 12,
+    "question": "The microscopy of fecal sample of a patient showed presence of Ascaris lumbricoides eggs. This condition can most effectively be treated with which of the following drugs?",
+    "options": [
+      "Metronidazole",
+      "Mebendazole",
+      "Albendazole",
+      "Pyrantel pamoate"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Roundworm (Ascaris lumbricoides) infection is treated most effectively with albendazole as a single oral 400 mg dose.\n• Albendazole is also first-line for whipworm, hookworm, and dog tapeworm (hydatid disease)."
+  },
+  {
+    "id": 13,
+    "question": "What is the primary mechanism of action of benzimidazole?",
+    "options": [
+      "Inhibition of microtubule polymerization",
+      "Stabilisation of microtubule polymers",
+      "Inhibition of protein synthesis",
+      "Paralysis of respiratory muscles"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Benzimidazoles (e.g., albendazole, mebendazole) bind to beta-tubulin, thereby inhibiting microtubule polymerization in nematode parasites."
+  },
+  {
+    "id": 14,
+    "question": "A young man working at a dairy farm presents with fever and abdominal pain. Examination of his stool samples revealed the finding shown in the image. Which of the following benzimidazoles is indicated in this condition?",
+    "options": [
+      "Albendazole",
+      "Mebendazole",
+      "Thiabendazole",
+      "Triclabendazole"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The image shows an operculated egg characteristic of Fasciola hepatica (liver fluke).\n• Triclabendazole is the specific benzimidazole indicated for the treatment of fascioliasis.",
+    "image": "/images/pharmacology/ch39_fig7.png"
+  },
+  {
+    "id": 15,
+    "question": "The MRI of a patient who presented with new-onset seizures is shown below. What is the drug of choice?",
+    "options": [
+      "Praziquantel",
+      "Albendazole",
+      "Levamisole",
+      "Pentamidine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The MRI showing multiple cysticerci within the brain indicates neurocysticercosis.\n• Albendazole is the drug of choice, usually preceded by glucocorticoids to suppress inflammatory reactions caused by dying cysticerci.",
+    "image": "/images/pharmacology/ch39_fig8.png"
+  },
+  {
+    "id": 16,
+    "question": "A 25-year-old man hospitalized with a hydatid cyst refused to undergo surgical removal of the cyst. He was treated with high dose albendazole for 3 months. This patient should be monitored for toxicity to the:",
+    "options": [
+      "Liver",
+      "Kidney",
+      "Pancreas",
+      "Peripheral nerves"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Long-term, high-dose albendazole therapy requires monitoring of liver function, as liver dysfunction and bone marrow toxicity are known adverse effects."
+  },
+  {
+    "id": 17,
+    "question": "What is the drug of choice in patients with onchocerciasis?",
+    "options": [
+      "Albendazole",
+      "Praziquantel",
+      "Ivermectin",
+      "Diethylcarbamazine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Ivermectin is the drug of choice for onchocerciasis (river blindness) and strongyloidiasis.\n• It can induce a Mazzotti reaction due to an immune response against dying microfilariae."
+  },
+  {
+    "id": 18,
+    "question": "A patient presents with itchy, seriginous eruptions as shown in the image. He says that these lesions advance rapidly to different sites. What is the primary mechanism of action of the drug preferred for this disease?",
+    "options": [
+      "Activation of glutamate gated chloride channels",
+      "Inhibition of glutamate gated chloride channels",
+      "Inhibition of nicotinic acetylcholine receptor",
+      "Activation of nicotinic acetylcholine receptor"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical scenario and description of cutaneous larva migrans point to ivermectin as first-line therapy.\n• Ivermectin acts by selectively activating glutamate-gated chloride channels in invertebrate nerve and muscle cells, leading to increased chloride influx, hyperpolarization, and paralysis.",
+    "image": "/images/pharmacology/ch39_fig9.png"
+  },
+  {
+    "id": 19,
+    "question": "What is the first-line treatment for a patient presenting with the finding shown below?",
+    "options": [
+      "DEC",
+      "Pyrantel pamoate",
+      "Mebendazole",
+      "Ivermectin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical scenario and image showing cutaneous larva migrans point towards this diagnosis.\n• Ivermectin is the first-line drug for cutaneous larva migrans administered as a single oral dose of 200 µg/kg.\n• Albendazole (400 mg orally for 3 days) is an alternative first-line option."
+  },
+  {
+    "id": 20,
+    "question": "A 17-year-old boy presents with painless hematuria. He has a history of travel to Kenya. Urine microscopy revealed the finding shown below. What is the drug of choice in this condition?",
+    "options": [
+      "Albendazole",
+      "Mebendazole",
+      "Praziquantel",
+      "Triclabendazole"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical scenario and image showing an egg with terminal spine point towards a diagnosis of schistosomiasis caused by Schistosoma haematobium.\n• Praziquantel is the drug of choice for schistosomiasis caused by all species infecting humans.\n• It is administered as a single oral dose of 40 mg/kg or divided into two doses of 20 mg/kg each."
+  },
+  {
+    "id": 21,
+    "question": "Which of the following drugs causes flaccid paralysis of Ascaris lumbricoides?",
+    "options": [
+      "Metrifonate",
+      "Levamisole",
+      "Piperazine",
+      "Tribendimidine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Piperazine acts as a GABA receptor agonist and increases chloride ion conductance across the Ascaris muscle membrane.\n• This leads to hyperpolarization, reduced excitability, muscle relaxation, and flaccid paralysis.\n• Metrifonate, levamisole, and tribendimidine are anthelmintic drugs that cause spastic paralysis."
+  },
+  {
+    "id": 22,
+    "question": "Diethylcarbamazine is used for the treatment of:",
+    "options": [
+      "Filariasis",
+      "Dracunculiasis",
+      "Schistosomiasis",
+      "Ascariasis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Diethylcarbamazine (DEC) is used for the control and treatment of lymphatic filariasis caused by Wuchereria bancrofti, Brugia malayi, and Brugia timori.\n• Other indications for DEC include loiasis and tropical pulmonary eosinophilia."
+  },
+  {
+    "id": 23,
+    "question": "A patient presents with fever, fatigue, and malaise. Investigations reveal anemia and thrombocytopenia. Thin blood smear is shown below. What is the recommended therapy for this condition?",
+    "options": [
+      "Clindamycin plus atovaquone",
+      "Azithromycin plus atovaquone",
+      "Azithromycin plus clindamycin",
+      "Clindamycin plus quinine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario and microscopic image showing tetrads or Maltese cross point towards a diagnosis of babesiosis.\n• The recommended first-line therapy for mild to moderate disease is azithromycin plus atovaquone.\n• Severe babesiosis is treated with intravenous azithromycin plus atovaquone or alternative regimens like clindamycin plus quinine."
+  },
+  {
+    "id": 24,
+    "question": "A patient presented with fever and cervical lymphadenopathy. Investigations revealed IgM toxoplasma antibodies. Which of the following agents is most effective in treating this condition?",
+    "options": [
+      "Trimethoprim",
+      "Pyrimethamine",
+      "Pentamidine",
+      "Pyridoxine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Pyrimethamine is the most effective agent against toxoplasmosis and is present in most regimens.\n• It is typically combined with sulfadiazine or clindamycin for the treatment of toxoplasmosis.\n• Trimethoprim plus sulfamethoxazole (cotrimoxazole) serves as an alternative."
+  }
+]

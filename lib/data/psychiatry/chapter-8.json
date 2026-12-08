@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "question": "A 72-year old woman is admitted with complaints of fever with dysuria for 5 days. On examination, she is drowsy and appears withdrawn and apathetic. She claims to see bugs crawling on her hand. What is the diagnosis?",
+    "options": [
+      "Dementia",
+      "Schizophrenia",
+      "Formication",
+      "Delirium"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical presentation of acute decline in awareness, fever, dysuria, and visual hallucinations in an elderly patient indicates delirium.\n• Delirium is characterized by an acute onset of cognitive impairment, altered attention, perceptual disturbances, and abnormal psychomotor activity.\n• Formication is a tactile hallucination, whereas this patient experienced visual hallucinations."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following features is more in favour of delirium?",
+    "options": [
+      "Occurs gradually over a period of time",
+      "Fluctuating course",
+      "Preserved consciousness",
+      "Commonly associated with auditory hallucinations"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A fluctuating course with unpredictable shifts in severity is a hallmark feature of delirium.\n• Delirium features an acute onset, brief duration, altered consciousness, and is commonly associated with visual rather than auditory hallucinations."
+  },
+  {
+    "id": 3,
+    "question": "Which neurotransmitter abnormality is identified most consistently in patients with delirium?",
+    "options": [
+      "Decreased dopamine",
+      "Decreased acetylcholine",
+      "Increased GABA",
+      "Increased glutamate"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The most consistent neurotransmitter abnormality in delirium is cholinergic deficiency, specifically decreased acetylcholine.\n• Other abnormalities include increased dopamine and increased norepinephrine."
+  },
+  {
+    "id": 4,
+    "question": "A patient admitted to the ICU for severe pneumonia 5 days ago suddenly developed difficulty in recognizing his relatives or the doctor and has started muttering that he is trapped in jail. On evaluation, he is in an altered sensorium. What is the most likely diagnosis?",
+    "options": [
+      "Acute dementia",
+      "Brief psychotic disorder",
+      "ICU psychosis",
+      "Acute paranoia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• ICU psychosis or delirium is characterized by an acute onset of symptoms, disorientation to place and person, and an altered sensorium following intensive care admission.\n• Brief psychotic disorder involves sudden psychotic behavior lasting less than 1 month with eventual complete remission."
+  },
+  {
+    "id": 5,
+    "question": "You are evaluating an elderly man who is suspected to have hypoactive delirium. Which of the following etiologies is most commonly associated with his condition?",
+    "options": [
+      "Anticholinergic drug overdose",
+      "Heavy metal poisoning",
+      "Hepatic encephalopathy",
+      "Alcohol withdrawal"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Hypoactive delirium is commonly associated with systemic metabolic issues like hepatic and renal encephalopathies.\n• It can frequently mimic or be confused with depression due to overlapping symptoms of psychomotor retardation."
+  },
+  {
+    "id": 6,
+    "question": "Among patients who develop acute psychiatric symptoms in the hospital, which of the following screening tools is useful for identifying cases of delirium?",
+    "options": [
+      "CAGE questionnaire",
+      "CHAT checklist",
+      "CAM algorithm",
+      "GAD-7 scale"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The Confusion Assessment Method (CAM) is a rapid, validated bedside screening tool used to diagnose delirium.\n• CAM evaluates acute onset, inattention, disorganized thinking, and altered level of consciousness."
+  },
+  {
+    "id": 7,
+    "question": "An elderly man was brought in to get evaluated for suspected depressive disorder. He has been socially withdrawn, confused, and has not been speaking to his family for the past 1 week. The family also complains that he has not been sleeping well at night. Which of the following EEG findings would make you suspect delirium?",
+    "options": [
+      "Chaotic",
+      "3Hz Spike and wave",
+      "Diffuse slow wave",
+      "Isoelectric"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The typical EEG finding in patients with delirium is diffuse slow-wave activity or low-voltage activity.\n• Chaotic hypsarrhythmia indicates infantile spasms, 3Hz spike and wave indicates absence seizures, and isoelectric indicates deep coma or brain death."
+  },
+  {
+    "id": 8,
+    "question": "When pharmacotherapy is necessary for managing delirium, which of the following is preferred as the first-line treatment?",
+    "options": [
+      "Lorazepam 1 mg PO",
+      "Lorazepam 0.5 mg IV",
+      "Clozapine 12.5mg PO",
+      "Haloperidol 0.5 mg PO"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Haloperidol is the preferred first-line pharmacological treatment for managing symptoms like severe agitation and psychosis in delirium.\n• Benzodiazepines are generally reserved for withdrawal-related delirium to avoid worsening confusion."
+  },
+  {
+    "id": 9,
+    "question": "A 75-year old patient with Parkinson's disease, taking levodopa for the past 2 years, presents to you with disorientation, confusion, and altered sensorium. What is your next step in management?",
+    "options": [
+      "Reduce the dose of levodopa",
+      "IV Lorazepam",
+      "Oral Quetiapine",
+      "Oral Clozapine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Anti-parkinsonian agents frequently cause delirium by increasing dopamine levels, making dose reduction the primary initial step.\n• If motor symptoms worsen upon reduction or if delirium persists, atypical antipsychotics like clozapine or quetiapine can be considered."
+  }
+]

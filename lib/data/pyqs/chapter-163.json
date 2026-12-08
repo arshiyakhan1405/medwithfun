@@ -1,0 +1,75 @@
+[
+  {
+    "id": 1,
+    "question": "A patient who is under general anaesthesia shows the following finding on the ET CO2 monitor. Which condition can lead to this characteristic waveform on capnography?",
+    "options": [
+      "Malignant hyperthermia",
+      "Bronchospasm",
+      "Rebreathing",
+      "Accidental extubation"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The capnographic waveform shows a 'shark fin' appearance.\n• Features include prolonged phase II, increased alpha angle, and a steeper phase III.\n• These changes are characteristic of bronchospasm or airway obstruction.",
+    "image": "/images/pyqs/ch163_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "In a patient with thrombocytopenia, platelet transfusion is done when the platelet level drops below a threshold. To proceed with surgery, platelet transfusion is done to achieve a platelet level of?",
+    "options": [
+      "30,000",
+      "40,000",
+      "50,000",
+      "60,000"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• In an otherwise healthy patient, surgery can be safely performed if platelet counts are above 50,000/mm3.\n• The risk of bleeding increases significantly if platelets drop below this level.\n• Each unit of transfused platelets typically raises the count by 10,000/mm3."
+  },
+  {
+    "id": 3,
+    "question": "The presence of which of the following indicates that CPR is of high quality?",
+    "options": [
+      "2, 3 only",
+      "1, 3, 4 only",
+      "1, 2, 3, 4",
+      "1 only"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• High-quality CPR is characterized by chest compressions at a rate of 100-120/minute and a depth of 5-6 cm in adults.\n• It also requires allowing complete chest recoil and minimizing interruptions in chest compressions."
+  },
+  {
+    "id": 4,
+    "question": "A 70 kg patient who presented to the emergency with acute pancreatitis was shifted to the ICU and intubated. His ventilatory settings are: FiO2 90%, PEEP 12 mmHg, respiratory rate 16/min, and tidal volume 420 ml. The results of the ABG analysis are given below. Which of the following would be the next step in the management of this patient?",
+    "options": [
+      "Increase PEEP to 16",
+      "Increase tidal volume",
+      "Reduce respiratory rate",
+      "Reduce FiO2"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The patient's PaO2 and SpO2 (100%) are significantly higher than recommended targets in ARDS, risking oxygen toxicity.\n• The immediate management step is to reduce FiO2 to keep SpO2 between 88-95% and FiO2 ≤ 60%.\n• Low tidal volume ventilation (6 mL/kg) should be maintained to prevent barotrauma."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following best represents the American Society of Anesthesiologists (ASA) physical status III?",
+    "options": [
+      "Mild systemic disease",
+      "Moderate systemic disease",
+      "Severe systemic disease",
+      "Severe systemic disease with threat to life"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• ASA Class I: Normal healthy patient.\n• ASA Class II: Patient with mild systemic disease.\n• ASA Class III: Patient with severe systemic disease that results in some functional limitations.\n• ASA Class IV: Severe systemic disease that is a constant threat to life."
+  },
+  {
+    "id": 6,
+    "question": "A 5-year-old is on 3L/min O2 via a nasal cannula. What is the appropriate FiO2 level for this child?",
+    "options": [
+      "25",
+      "30",
+      "45",
+      "60"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The formula for estimating FiO2 via a nasal cannula in pediatric patients is: FiO2 = 21% + (nasal cannula flow in L/min × 4).\n• For 3 L/min: 21 + (3 × 4) = 33%, approximately 30%."
+  }
+]

@@ -1,0 +1,111 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is true about hemoglobin?",
+    "options": [
+      "Hemoglobin tetramer is highly soluble.",
+      "Individual globin chains are soluble.",
+      "Each heme moiety can bind to two O2 molecules.",
+      "Each heme moiety consists of Iron in the ferric state."
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The hemoglobin tetramer is highly soluble in plasma, whereas individual globin chains are insoluble and can precipitate to form inclusions that damage cells.\n• Each hemoglobin molecule consists of two alpha-like chains and two beta-like chains, with each globin chain enfolding a single heme moiety.\n• Each heme moiety consists of a protoporphyrin IX ring complexed with a single iron atom in the ferrous state (Fe2+).\n• Each heme moiety can bind one O2 molecule."
+  },
+  {
+    "id": 2,
+    "question": "A patient with alpha thalassemia is susceptible to which of the following infections?",
+    "options": [
+      "Plasmodium vivax",
+      "Plasmodium falciparum",
+      "Plasmodium ovale",
+      "Plasmodium malaria"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Patients with alpha-thalassemia are susceptible to infection with Plasmodium vivax.\n• Thalassemia provides natural protection against infection with the more lethal Plasmodium falciparum.\n• Conditions protective against Plasmodium falciparum include sickle cell trait, hemoglobin C, hemoglobin SC, hemoglobin E, hereditary persistence of fetal hemoglobin, alpha and beta-thalassemia, band 3 mutation, and G6PD deficiency."
+  },
+  {
+    "id": 3,
+    "question": "The peripheral smear of a patient is given below. This abnormality is due to which of the following point mutations?",
+    "options": [
+      "5th glutamic acid is replaced by valine",
+      "5th valine is replaced by glutamic acid",
+      "6th glutamic acid is replaced by valine",
+      "6th valine is replaced by glutamic acid"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The given image shows sickled RBCs, suggestive of sickle cell anemia.\n• It occurs due to the replacement of the 6th glutamic acid by valine in the beta-globin gene on chromosome 11.\n• This mutation is due to a single nucleotide substitution (GAG to GTG), causing hydrophobic sickling of RBCs.",
+    "image": "/images/medicine/ch97_fig1.png"
+  },
+  {
+    "id": 4,
+    "question": "A 10-year-old boy complains of multiple episodes of acute severe pain in his fingers and toes which resolves on its own for the past 1 year. Which of the following conditions is he most likely suffering from?",
+    "options": [
+      "Alpha-thalassemia",
+      "Beta-thalassemia",
+      "Sickle cell anemia",
+      "Von Willebrand disease type 1"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical presentation of multiple episodes of acute severe pain in fingers and toes with spontaneous resolution is suggestive of dactylitis (hand-foot syndrome), which usually occurs in sickle cell anemia.\n• Sickled RBCs have a sticking tendency towards the endothelium of small venules, provoking unpredictable episodes of vaso-occlusion.\n• Alpha and beta-thalassemia are characterized by pallor, jaundice, growth failure, hepatosplenomegaly, and characteristic facies.\n• Von Willebrand disease is characterized by predominantly mucosal bleeding symptoms."
+  },
+  {
+    "id": 5,
+    "question": "What is the most common cause of osteomyelitis in patients with sickle cell disease?",
+    "options": [
+      "Staphylococcus aureus",
+      "Streptococcus",
+      "Staphylococcus epidermidis",
+      "Salmonella"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Salmonella is the most common organism causing osteomyelitis in sickle cell disease.\n• Staphylococcus aureus is the most common cause of osteomyelitis in the general population."
+  },
+  {
+    "id": 6,
+    "question": "What will be seen on performing hemoglobin electrophoresis in a patient with suspected sickle cell anemia?",
+    "options": [
+      "HbS and HbA",
+      "HbS and HbF",
+      "HbF and HbA",
+      "HbA2 and HbF"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• HbS and HbF are detected on electrophoresis in patients with sickle cell anemia, while HbA and HbA2 are typically absent."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following does not increase HbF levels?",
+    "options": [
+      "Hydroxyurea",
+      "5-Azacytidine",
+      "Decitabine",
+      "Gemcitabine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Gemcitabine is an anti-metabolite and has no effect on HbF levels.\n• Drugs that increase HbF levels include Hydroxyurea, 5-azacytidine, and decitabine."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following abnormal hemoglobins would be present in patients with congenital methemoglobinemia?",
+    "options": [
+      "HbE",
+      "HbC",
+      "Hb Yakima",
+      "Hb M Iwata"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Hb M Iwata causes congenital methemoglobinemia.\n• Methemoglobin is generated by oxidation of heme iron to the ferric state, causing a chocolate-brown discoloration and impaired oxygen delivery.\n• Congenital methemoglobinemia arises from globin mutations that stabilize iron in the ferric state (e.g., Hb M Iwata) or mutations that impair methemoglobin reductase."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following would you not expect in a patient with sickle cell anemia?",
+    "options": [
+      "Reticulocytosis",
+      "Howell-jolly bodies",
+      "Granulocytosis",
+      "Thrombocytopenia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Thrombocytosis is seen in sickle cell anemia, not thrombocytopenia.\n• Laboratory findings of sickle cell anemia include reticulocytosis, Howell-Jolly bodies, granulocytosis, nucleated red blood cells, reactive thrombocytosis, and high indirect bilirubin levels."
+  }
+]

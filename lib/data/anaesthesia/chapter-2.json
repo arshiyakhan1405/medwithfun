@@ -1,0 +1,350 @@
+[
+  {
+    "id": 1,
+    "question": "A 50-year-old man with well controlled hypertension has been scheduled for surgery. What is his ASA-PS classification?",
+    "options": [
+      "ASA-PS Class I",
+      "ASA-PS Class II",
+      "ASA-PS Class III",
+      "ASA-PS Class IV"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A well-controlled hypertensive patient falls under ASA-PS Class II.\n• ASA-PS Class II defines a patient with mild systemic disease, such as well-controlled diabetes mellitus or well-controlled hypertension, or a current smoker."
+  },
+  {
+    "id": 2,
+    "question": "A known diabetic with an HbA1c value of 9% should be classified under which ASA-PS classification?",
+    "options": [
+      "ASA 1",
+      "ASA 2",
+      "ASA 3",
+      "ASA 4"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A patient with poorly controlled diabetes (e.g., HbA1c of 9%) is classified as ASA-PS Class III.\n• ASA-PS Class III denotes severe systemic disease with substantial functional limitation.\n• Well-controlled or mild diabetes without complications would be classified as ASA-PS Class II."
+  },
+  {
+    "id": 3,
+    "question": "You would use all of the following as part of airway assessment in a patient except?",
+    "options": [
+      "Thyromental distance",
+      "ASA-PS classification",
+      "Cormack-Lehane classification",
+      "Neck circumference"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• ASA-PS classification evaluates overall physical status and perioperative risk, not airway assessment.\n• Thyromental distance, Cormack-Lehane classification, and neck circumference are all standard components of assessing a difficult airway."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following features in a patient would prompt you to anticipate a difficult intubation?",
+    "options": [
+      "1 and 5",
+      "1, 3 and 5",
+      "2, 3 and 4",
+      "5 only"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Indicators of difficult intubation include Mallampati class 3 and 4 airways, thyromental distance < 6 cm with neck extension, neck circumference > 17 inches in men and 16 inches in women, inability to extend the neck at the atlantooccipital joint, and a history of previous difficult intubation."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following statements is true regarding the American Society of Anaesthesiologists - Physical Status (ASA-PS) classification?",
+    "options": [
+      "It is used to assess difficulty in intubation",
+      "Brain dead patients come under ASA class V",
+      "A patient with anaemia without symptoms comes under ASA class III",
+      "ASA-PS grading strongly correlates to the peri-operative risk"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• ASA-PS classification describes a patient's preoperative medical status and strongly correlates with perioperative risk.\n• It is not designed to assess intubation difficulty.\n• Brain-dead organ donors are classified as ASA class VI.\n• Asymptomatic anemia falls under lower ASA classes."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following statements is false about the modified Mallampati score?",
+    "options": [
+      "It is used to assess oral cavity before intubation",
+      "In class II, tonsillar pillars cannot be visualized",
+      "Higher scores are associated with higher risk of sleep apnea",
+      "In class III, only hard palate is visible"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• In Mallampati class III, the soft palate and base of the uvula are visible, whereas in class IV, only the hard palate is visible.\n• Mallampati score assesses the oral cavity and oropharyngeal space to predict intubation difficulty and correlates with sleep apnea risk."
+  },
+  {
+    "id": 7,
+    "question": "A patient is posted for Whipple's procedure. During preoperative preparation, you note that his medical history is significant for ankylosing spondylitis for which he has been taking aspirin. What is the next best step for this patient?",
+    "options": [
+      "Continue aspirin",
+      "Administer half the dose of aspirin with pre-op bleeding time monitoring",
+      "Stop aspirin 3 days before surgery",
+      "Stop aspirin and replace with clopidogrel"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Aspirin should typically be discontinued 3 days before surgery to mitigate potential intraoperative bleeding unless specific cardiac indications mandate continuation (such as recent PCI within 1 year, coronary artery disease, or recent stroke)."
+  },
+  {
+    "id": 8,
+    "question": "A 60-year-old patient on regular low dose aspirin requires a CABG procedure. What would be your advice regarding aspirin before the procedure?",
+    "options": [
+      "Continue aspirin",
+      "Stop aspirin and replace with heparin",
+      "Stop aspirin and give a platelet transfusion",
+      "Cancel the surgery as he cannot be operated on"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Aspirin should be continued in patients requiring CABG procedures because its discontinuation is associated with increased in-hospital mortality."
+  },
+  {
+    "id": 9,
+    "question": "A patient on clopidogrel is scheduled to undergo an elective procedure. What would be your advice regarding the drug?",
+    "options": [
+      "Continue as usual",
+      "Continue but omit the morning dose",
+      "Stop 1 day before surgery",
+      "Stop 1 week before surgery"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Clopidogrel is an antiplatelet agent that should be stopped 5 to 7 days (or 1 week) prior to elective surgery to reduce the risk of excessive surgical bleeding."
+  },
+  {
+    "id": 10,
+    "question": "A 76-year-old woman has been scheduled for hip replacement surgery. She has a history of non-valvular atrial fibrillation resulting in a stroke 2 months back and is on warfarin since then. Which of the following is the correct advice regarding warfarin?",
+    "options": [
+      "Stop warfarin 4-5 days preoperatively and check INR",
+      "Stop warfarin 4-5 days preoperatively and continue LMWH till a day before surgery",
+      "Stop warfarin on the day of surgery",
+      "Continue warfarin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• In patients with high thromboembolic risk (such as a stroke within the past 3 months or mechanical heart valves), warfarin should be stopped 4 to 5 days preoperatively and bridged with LMWH or UFH until the day before surgery."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following drugs can not be continued on the day of surgery?",
+    "options": [
+      "Antithyroid drugs",
+      "Oral anticoagulants",
+      "Beta blockers",
+      "Anti convulsants"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Oral anticoagulants (like warfarin) must be discontinued prior to surgery to prevent severe bleeding complications, unlike antithyroid drugs, beta-blockers, and anticonvulsants which are generally continued."
+  },
+  {
+    "id": 12,
+    "question": "A patient on tablet levothyroxine is posted for surgery. How many days prior to surgery is the tablet stopped?",
+    "options": [
+      "1 day",
+      "1 week",
+      "5 Days",
+      "Tablet should be continued without stopping"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Thyroid hormone replacements and antithyroid medications should be continued on the day of surgery without interruption."
+  },
+  {
+    "id": 13,
+    "question": "Which of the following drugs cannot be safely continued on the day of surgery?",
+    "options": [
+      "Furosemide",
+      "Propylthiouracil",
+      "Digoxin",
+      "Prednisolone"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Diuretics like furosemide are typically withheld on the morning of surgery to prevent volume depletion and hypokalemia, whereas propylthiouracil, digoxin, and prednisolone can be continued."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following drugs should not be continued on the day of surgery?",
+    "options": [
+      "Asthma medications",
+      "Oral hypoglycemics",
+      "Anticonvulsants",
+      "Beta blockers"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Oral hypoglycemic agents are generally withheld on the day of surgery to prevent hypoglycemia while the patient is fasting."
+  },
+  {
+    "id": 15,
+    "question": "A 20-year-old patient has been on tablet fluoxetine for depression for the past 3 months and is now scheduled to undergo elective surgery. What would you advise him?",
+    "options": [
+      "Withhold Fluoxetine for 3 weeks prior to surgery",
+      "Withhold fluoxetine for 3 days prior to surgery",
+      "Withhold fluoxetine and replace with monoamine oxidase inhibitors",
+      "Continue fluoxetine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Fluoxetine and other SSRIs are continued on the day of surgery to avoid discontinuation syndrome (which includes dizziness, chills, and anxiety) and exacerbation of depressive symptoms."
+  },
+  {
+    "id": 16,
+    "question": "A 50-year-old hypertensive patient, on tablet amlodipine, is posted for elective open cholecystectomy. What would your advice be regarding the use of amlodipine?",
+    "options": [
+      "Withhold amlodipine on the day of surgery",
+      "Continue amlodipine at a lower dose",
+      "Continue the same dose of amlodipine",
+      "Replace amlodipine with enalapril"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Antihypertensive medications like calcium channel blockers (amlodipine) should be continued on the morning of surgery with a sip of water."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following drugs should be discontinued 24-hours before the surgery?",
+    "options": [
+      "Sildenafil",
+      "Statins",
+      "NSAID",
+      "Warfarin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Sildenafil is typically discontinued 24 hours prior to surgery to avoid severe intraoperative hypotension, particularly when combined with anesthetic agents."
+  },
+  {
+    "id": 18,
+    "question": "A 45-year-old chronic smoker is diagnosed with an inguinal hernia. The surgeon briefs him about the elective laparoscopic hernia repair. What is the minimum duration for which he should stop smoking to reduce the risk of postoperative complications?",
+    "options": [
+      "3- 4 days before surgery",
+      "1-2 weeks before surgery",
+      "2-4 weeks before surgery",
+      "6-8 weeks before surgery"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Smoking should be discontinued for at least 6 to 8 weeks before surgery to significantly decrease airway secretions and lower the risk of postoperative pulmonary complications."
+  },
+  {
+    "id": 19,
+    "question": "While filling the preoperative diet recommendations on the chart of a 22-year-old patient scheduled to undergo elective surgery, you would recommend fasting of at least",
+    "options": [
+      "4 hours for solids, 2 hours for clear liquids",
+      "2 hours for solids, 4 hours for clear liquids",
+      "8 hours for solids, 2 hours for clear liquids",
+      "2 hours for solids, 8 hours for clear liquids"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Preoperative fasting guidelines for patients over 1 year of age include 2 hours for clear liquids, 4 hours for breast milk, 6 hours for a light meal/infant formula/non-human milk, and 8 hours for fried, fatty foods or heavy meals.\n• Fasting is primarily intended to reduce the risk of pulmonary aspiration during anesthesia."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following is a preoperative fasting recommendation for an adult patient after a light meal?",
+    "options": [
+      "Fasting not required",
+      "2 hours",
+      "8 hours",
+      "6 hours"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• For adults, a fasting period of 6 hours after a light meal is standardly recommended.\n• This duration may need to be increased to 8 hours or more if the meal includes fried, fatty, or heavy foods."
+  },
+  {
+    "id": 21,
+    "question": "You are a junior resident in the pediatric surgery department and an infant in your unit is scheduled for a surgical correction of the ASD. Which of the following would you ask the mother to follow regarding the preoperative fasting?",
+    "options": [
+      "6 hours for solids , 4 hours for breast milk",
+      "4 hours for solids , 6 hours for breast milk",
+      "4 hours for solids, 2 hours for breast milk",
+      "2 hours for solids , 4 hours for breast milk"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Recommended preoperative fasting periods for neonates and infants are 6 hours for solids/formula feeds/cow's milk and 4 hours for breast milk.\n• For patients above 1 year of age, recommendations are 2 hours for clear liquids, 6 hours for light meals, and 8 hours for fatty foods."
+  },
+  {
+    "id": 22,
+    "question": "A 60-year-old male is set to undergo knee replacement surgery. He has a history of consumption of herbal supplement tablets every day for the past 6 months. Ideally, how many days before surgery should it be stopped?",
+    "options": [
+      "Can be continued",
+      "1 day before surgery",
+      "1 month before surgery",
+      "1-2 weeks before surgery"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Herbal medicines and supplements should be discontinued at least 1-2 weeks before surgery to avoid potential adverse effects, interactions with anesthetics, and bleeding abnormalities.\n• Common herbal supplements with perioperative risks include echinacea, ephedra, garlic, ginger, Ginkgo biloba, ginseng, green tea, and St. John's wort."
+  },
+  {
+    "id": 23,
+    "question": "A difficult airway is least likely to be associated in a patient with",
+    "options": [
+      "Rheumatoid arthritis",
+      "Reactive arthritis",
+      "Scleroderma",
+      "Downs syndrome"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Cervical spine involvement and airway difficulty in reactive arthritis are extremely rare, making it the least likely among the choices to be associated with a difficult airway.\n• Rheumatoid arthritis, scleroderma, and Down syndrome are all recognized conditions associated with an increased risk of a difficult airway."
+  },
+  {
+    "id": 24,
+    "question": "A patient scheduled for elective surgery is found to have a Mallampati class IV airway. Which of the following describes this finding?",
+    "options": [
+      "Only soft palate and base of uvula visible",
+      "Soft palate, fauces, and uvula visible",
+      "Only hard palate visible",
+      "Tonsillar pillars visible"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Mallampati class IV indicates that only the hard palate is visible, with the soft palate entirely obscured.\n• It represents a high risk for a difficult intubation compared to lower classes."
+  },
+  {
+    "id": 25,
+    "question": "Which of the following regional anesthesia techniques is most commonly associated with post-dural puncture headache?",
+    "options": [
+      "Epidural block",
+      "Spinal anesthesia",
+      "Caudal block",
+      "Saddle block"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Post-dural puncture headache (PDPH) occurs due to cerebrospinal fluid leak through a dural defect.\n• It is most commonly associated with spinal anesthesia, especially when larger gauge needles are used."
+  },
+  {
+    "id": 26,
+    "question": "What is the primary mechanism by which general anesthetics induce loss of consciousness?",
+    "options": [
+      "Blockade of peripheral motor nerves",
+      "Enhancement of inhibitory GABA receptors and inhibition of excitatory NMDA receptors",
+      "Direct stimulation of dopaminergic pathways",
+      "Depletion of endogenous acetylcholine stores in the brainstem"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• General anesthetics primarily act on the central nervous system by enhancing inhibitory neurotransmission via GABAA receptors and inhibiting excitatory pathways such as NMDA receptors.\n• This produces a reversible state of unconsciousness, amnesia, and immobility."
+  },
+  {
+    "id": 27,
+    "question": "Which of the following is considered an absolute contraindication to neuraxial (spinal/epidural) anesthesia?",
+    "options": [
+      "Patient refusal",
+      "Mild systemic hypertension",
+      "Previous lumbar spine surgery",
+      "History of controlled epilepsy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Patient refusal is an absolute contraindication for performing neuraxial anesthesia.\n• Other conditions like local infection, severe coagulopathy, or elevated intracranial pressure are also absolute contraindications."
+  },
+  {
+    "id": 28,
+    "question": "Which of the following local anesthetics has the highest cardiotoxicity profile when administered in high systemic doses?",
+    "options": [
+      "Lidocaine",
+      "Bupivacaine",
+      "Procaine",
+      "Chloroprocaine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Bupivacaine has a high affinity for cardiac sodium channels and dissociates slowly, leading to severe and potentially refractory ventricular arrhythmias and myocardial depression upon systemic toxicity.\n• It is significantly more cardiotoxic compared to other amino-amide local anesthetics like lidocaine."
+  },
+  {
+    "id": 29,
+    "question": "What is the primary clinical manifestation of malignant hyperthermia triggered by volatile halogenated anesthetics?",
+    "options": [
+      "Hypothermia and profound bradycardia",
+      "Rapidly developing hyperthermia, muscle rigidity, and hypercapnia",
+      "Isolated respiratory depression without metabolic changes",
+      "Hypotension and delayed awakening"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Malignant hyperthermia is a hypermetabolic pharmacogenetic disorder triggered by volatile anesthetics and succinylcholine, characterized by an unexplained rise in end-tidal CO2 (hypercapnia), generalized muscle rigidity, tachycardia, and a rapid increase in body temperature.\n• The specific treatment of choice is dantrolene sodium."
+  }
+]

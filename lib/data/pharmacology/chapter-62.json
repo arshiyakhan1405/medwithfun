@@ -1,0 +1,268 @@
+[
+  {
+    "id": 1,
+    "question": "The final step in gastric acid production is inhibited by:",
+    "options": [
+      "H2 blockers",
+      "Proton pump inhibitors",
+      "Octreotide",
+      "Antimuscarinics"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The final step in gastric acid production is the secretion of protons by H+/K+-ATPase (proton pump) in the parietal cells.\n• Proton pump inhibitors (PPIs) directly inhibit this enzyme.\n• They cause maximum suppression of gastric acid secretion regardless of the stimulus."
+  },
+  {
+    "id": 2,
+    "question": "Despite their short half-lives, how do proton-pump inhibitors cause prolonged suppression of acid secretion for up to 48 hours?",
+    "options": [
+      "Prodrugs and undergo activation gradually",
+      "Exit from plasma and enter acid secretory canaliculi, blocking the secretion of acid for a long time",
+      "Irreversibly inhibit proton pump molecule, acid secretion requires synthesis of new proton pumps",
+      "Available as enteric coated capsules from which drug is gradually released"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• PPIs are prodrugs that accumulate in the acidic canaliculi of parietal cells and are activated.\n• They irreversibly bind to and inhibit the H+/K+-ATPase pump.\n• Acid secretion resumes only after new proton pumps are synthesized, taking 3 to 4 days."
+  },
+  {
+    "id": 3,
+    "question": "A patient with gastroesophageal reflux disease was prescribed an oral PPI preparation that causes the fastest acid suppression. Identify the drug.",
+    "options": [
+      "Dexlansoprazole",
+      "Esomeprazole",
+      "Pantoprazole",
+      "Rabeprazole"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Rabeprazole has a higher pKa compared to other PPIs, allowing it to convert to its active form more rapidly in acidic canaliculi.\n• This results in the fastest acid suppression among oral PPI preparations."
+  },
+  {
+    "id": 4,
+    "question": "A neighbor approaches you for advice on the best time to take pantoprazole for heartburn. What would you recommend?",
+    "options": [
+      "After meals",
+      "Shortly before meals",
+      "Along with milk",
+      "During meals"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Proton-pump inhibitors like pantoprazole should be taken shortly (20-30 minutes) before a meal, usually before breakfast.\n• Food can hinder absorption and decrease bioavailability of PPIs.\n• Timely intake ensures peak plasma concentration coincides with maximum proton pump activation triggered by food."
+  },
+  {
+    "id": 5,
+    "question": "A patient undergoing evaluation for multiple gastroduodenal ulcers was diagnosed with Zollinger-Ellison syndrome. What would be the drug of choice for this patient?",
+    "options": [
+      "Proton pump inhibitors",
+      "H2 blockers",
+      "Sucralfate",
+      "Prostaglandin analogs"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Proton-pump inhibitors are the drug of choice in Zollinger-Ellison syndrome to control severe hyperchlorhydria.\n• Zollinger-Ellison syndrome involves a gastrin-secreting tumor leading to massive gastrin release and hypersecretion of gastric acid.\n• Netazepide is an adjunctive gastrin/cholecystokinin-2 receptor antagonist used for gastrinomas."
+  },
+  {
+    "id": 6,
+    "question": "A 60-year-old woman with osteoarthritis developed gastric ulcers following long-term use of NSAIDs. Of the following, which drug is FDA-approved for her condition?",
+    "options": [
+      "PGE-1 analogue",
+      "PGD-2 antagonist",
+      "PGD-2 agonist",
+      "PGF-2 analogue"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Misoprostol is a PGE1 analogue approved by the FDA for the prevention and treatment of NSAID-induced ulcers.\n• Prostaglandins reduce gastric acid secretion, enhance mucosal blood flow, and stimulate mucus and bicarbonate production."
+  },
+  {
+    "id": 7,
+    "question": "What is the most effective therapy for NSAID-induced ulcers?",
+    "options": [
+      "Antacids",
+      "H2 blockers",
+      "Misoprostol",
+      "Proton pump inhibitors"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Proton pump inhibitors are clinically proven to be more effective than misoprostol and H2 blockers for healing and preventing NSAID-induced ulcers."
+  },
+  {
+    "id": 8,
+    "question": "Which proton pump inhibitor should be avoided in a patient on warfarin anticoagulation?",
+    "options": [
+      "Rabeprazole",
+      "Pantoprazole",
+      "Lansoprazole",
+      "Omeprazole"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Omeprazole inhibits hepatic cytochrome P450 enzymes (specifically CYP2C19 and CYP3A4) and decreases the metabolism of warfarin, enhancing its anticoagulant effect.\n• Pantoprazole has minimal or no interaction with warfarin metabolism compared to omeprazole."
+  },
+  {
+    "id": 9,
+    "question": "You are counseling a patient with gastroesophageal reflux disease about the need for long-term therapy with proton-pump inhibitors. All of the following are complications of this therapy, except:",
+    "options": [
+      "Decreased vitamin B12 absorption",
+      "Increased susceptibility to infections",
+      "Hypogastrinemia",
+      "Increased risk of bone fracture"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Long-term PPI therapy is associated with hypergastrinemia, not hypogastrinemia, due to feedback mechanisms following acid suppression.\n• Chronic PPI therapy can lead to decreased vitamin B12 and calcium absorption, and increased risk of bone fractures and enteric infections."
+  },
+  {
+    "id": 10,
+    "question": "Gynecomastia can occur as a side effect of:",
+    "options": [
+      "Aluminium hydroxide",
+      "Cimetidine",
+      "Pirenzepine",
+      "Lansoprazole"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Cimetidine can cause gynecomastia and impotence in males as a side effect due to its ability to bind androgen receptors and inhibit the hepatic metabolism of estradiol, increasing prolactin levels."
+  },
+  {
+    "id": 11,
+    "question": "A patient with peptic ulcer disease was prescribed ranitidine and sucralfate to be taken together. Why is this combination incorrect?",
+    "options": [
+      "Ranitidine combines with sucralfate and forms a toxic metabolite",
+      "Sucralfate competes with ranitidine for H2 receptor",
+      "Ranitidine increases the gastric pH which reduces sucralfate efficacy",
+      "Sucralfate inhibits the absorption of ranitidine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Sucralfate requires an acidic environment (pH < 4) to polymerize into a protective viscous gel over ulcer bases.\n• Concurrent use of H2 blockers like ranitidine increases gastric pH, thereby hindering sucralfate polymerization and decreasing its efficacy."
+  },
+  {
+    "id": 12,
+    "question": "Gastric bezoars are commonly associated with __________.",
+    "options": [
+      "Proton pump inhibitors",
+      "H2 blockers",
+      "Misoprostol",
+      "Sucralfate"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Sucralfate can form a viscous gel in the stomach that occasionally binds into gastric bezoars, especially in patients with impaired gastric motility or gastroparesis."
+  },
+  {
+    "id": 13,
+    "question": "Which of the following is not a characteristic of milk-alkali syndrome?",
+    "options": [
+      "Alkalosis",
+      "Renal insufficiency",
+      "Hypercalcemia",
+      "Hepatotoxicity"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Milk-alkali syndrome is characterized by hypercalcemia, metabolic alkalosis, and renal insufficiency resulting from high intake of calcium and absorbable alkali."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following can cause diarrhea?",
+    "options": [
+      "Sodium bicarbonate",
+      "Magnesium hydroxide",
+      "Calcium bicarbonate",
+      "Aluminium hydroxide"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Magnesium salts possess osmotic properties that cause diarrhea, whereas aluminium salts cause constipation by relaxing smooth muscle."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following antacids is more likely to induce rebound acid secretion?",
+    "options": [
+      "Calcium carbonate",
+      "Magnesium hydroxide",
+      "Aluminium hydroxide",
+      "Sodium bicarbonate"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Calcium carbonate rapidly neutralizes gastric acid but frequently stimulates a pronounced rebound hypersecretion of acid due to direct stimulation of gastrin release."
+  },
+  {
+    "id": 16,
+    "question": "A patient presents with complaints of black stools and black coated tongue as shown in the image. Which of the following drugs is implicated?",
+    "options": [
+      "Sucralfate",
+      "Rasburicase",
+      "Colloidal bismuth subsalicylate",
+      "Simethicone"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Colloidal bismuth subsalicylate reacts with sulfur in the gastrointestinal tract to form bismuth sulfide, a black salt that harmlessly darkens the stool and tongue.",
+    "image": "/images/pharmacology/ch62_fig1.png"
+  },
+  {
+    "id": 17,
+    "question": "Which of the following is an antifoaming agent?",
+    "options": [
+      "Sucralfate",
+      "Simethicone",
+      "Colloidal bismuth subcitrate",
+      "Rebamipide"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Simethicone is an oral surfactant and antifoaming agent used in antacid preparations to reduce gas bubbles and associated bloating or reflux."
+  },
+  {
+    "id": 18,
+    "question": "A patient with a history of peptic ulcer underwent endoscopic evaluation. The biopsy image is shown below. Which of the following drugs is not used in treating this condition?",
+    "options": [
+      "Metronidazole",
+      "Proton pump inhibitors",
+      "Sucralfate",
+      "Bismuth compounds"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The biopsy shows Helicobacter pylori organisms (Warthin-starry stain).\n• Sucralfate has no anti-H. pylori activity and is not part of eradication regimens, unlike PPIs, metronidazole, and bismuth compounds.",
+    "image": "/images/pharmacology/ch62_fig2.png"
+  },
+  {
+    "id": 19,
+    "question": "A 30-year-old man presented with bloody diarrhea and abdominal pain for the past week. Pseudopolyps were noted on colonoscopy. Which of the following can be used in managing his condition?",
+    "options": [
+      "Sulfasalazine",
+      "Sulfamethoxazole",
+      "Sulfinpyrazone",
+      "Sulphadoxine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Bloody diarrhea and pseudopolyps on colonoscopy are indicative of ulcerative colitis.\n• Sulfasalazine is primarily indicated for mild to moderate ulcerative colitis and as an adjunct in severe cases.\n• It consists of 5-ASA linked to sulfapyridine via an azo bond, which is cleaved by colonic bacteria to release the active 5-ASA moiety."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following is not a prodrug?",
+    "options": [
+      "Sulfasalazine",
+      "Mesalamine",
+      "Balsalazide",
+      "Olsalazine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Mesalamine (5-ASA) is the active component responsible for therapeutic effects in inflammatory bowel disease and is not a prodrug.\n• Sulfasalazine, balsalazide, and olsalazine are prodrugs that undergo bacterial cleavage in the colon to release mesalamine."
+  },
+  {
+    "id": 21,
+    "question": "A patient with Crohn's disease, refractory to steroid therapy is planned to be started on an anti-TNF alpha monoclonal antibody. Which of the following drugs does not belong in this class?",
+    "options": [
+      "Infliximab",
+      "Adalimumab",
+      "Certolizumab pegol",
+      "Vedolizumab"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Vedolizumab is a humanized anti-alpha-4-beta-7 integrin monoclonal antibody, not an anti-TNF alpha agent.\n• Anti-TNF alpha monoclonal antibodies used in inflammatory bowel disease include infliximab, adalimumab, and certolizumab pegol."
+  },
+  {
+    "id": 22,
+    "question": "Which is not given in Wilson's disease?",
+    "options": [
+      "Zinc",
+      "Penicillamine",
+      "Calcium citrate",
+      "Trientine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Calcium citrate is not used in the management of Wilson's disease.\n• Treatment for Wilson's disease primarily involves chelating agents such as D-penicillamine and trientine, along with elemental zinc to block copper absorption."
+  }
+]

@@ -1,0 +1,99 @@
+[
+  {
+    "id": 1,
+    "question": "Three female children graphs were plotted on an IAP growth chart, which of them signals growth failure?",
+    "options": [
+      "Only 2 and 3",
+      "Only 3",
+      "1, 2 and 3",
+      "Only 1"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Growth curve 3 shows growth failure due to fluctuation in growth percentiles and a drop below -2SD.\n• A drop below -2SD is significant and indicates that the child is significantly below the normal range."
+  },
+  {
+    "id": 2,
+    "question": "A neonate has bilateral chorioretinitis with intraparenchymal calcifications. She also has hydrocephalus. What is the causative organism?",
+    "options": [
+      "Trypanosoma",
+      "Toxoplasma gondi",
+      "Taenia solium",
+      "Cytomegalovirus"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The characteristic triad of congenital toxoplasmosis consists of chorioretinitis, hydrocephalus, and diffuse intracranial calcifications.\n• The causative agent is Toxoplasma gondii, an obligate intracellular protozoan acquired transplacentally during gestation."
+  },
+  {
+    "id": 3,
+    "question": "What is represented by each of the following growth curves?",
+    "options": [
+      "1 - Liver, 2 - Spleen, 3- Ovary, 4 - Testis",
+      "1 - Brain, 2- Tonsils, 3 - BMI, 4 - Genital Organs",
+      "1 - Brain, 2 - somatic growth, 3- Ovary, 4 - Height",
+      "1- Brain, 2- Waldeyer's ring, 3- somatic growth, 4- Testicular growth"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Curve 1 represents neural growth (brain), attaining 90% of growth by 2 years of age.\n• Curve 2 represents lymphatic/tonsillar growth (Waldeyer's ring), peaking between 4-8 years and then shrinking.\n• Curve 3 represents somatic growth following a sigmoid pattern.\n• Curve 4 represents testicular or gonadal growth starting during puberty."
+  },
+  {
+    "id": 4,
+    "question": "A mother brought her 2-year-old child to the OPD with complaints of lack of weight gain, abdominal pain on eating, and poor eating habits. The child was advised gluten-free diet after which there was improvement in the general condition and weight gain. What is the probable diagnosis?",
+    "options": [
+      "Topical sprue",
+      "Celiac disease",
+      "Whipple's disease",
+      "Intestinal malabsorption"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Celiac disease is an autoimmune gluten-induced enteropathy associated with HLA-DQ2 and HLA-DQ8.\n• Patients present with gastrointestinal symptoms like chronic diarrhea, abdominal pain, weight loss, and response to a gluten-free diet."
+  },
+  {
+    "id": 5,
+    "question": "Identify the condition shown in the image:",
+    "options": [
+      "Chiari type 1",
+      "Dandy-Walker malformation",
+      "Vein of Galen malformation",
+      "Corpus callosum agenesis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The MRI image shows downward displacement of the cerebellar tonsils through the foramen magnum, characteristic of Chiari type 1 malformation.\n• It is often associated with syringomyelia and headaches or neck pain.",
+    "image": "/images/pyqs/ch270_fig1.png"
+  },
+  {
+    "id": 6,
+    "question": "A newborn baby presented with a difficulty in breathing. Auscultation of the chest revealed gurgling sounds and heart sounds shifted to the right. The chest radiograph confirmed a congenital diaphragmatic hernia. Which among the following is the most common location for this condition?",
+    "options": [
+      "Esophageal opening",
+      "Left posterolateral",
+      "Between sternum and costal cartilage",
+      "Central tendon"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Bochdalek hernia is the most common congenital diaphragmatic hernia, occurring on the left posterolateral side due to pleuroperitoneal membrane defect.\n• Abdominal contents herniate into the thorax, leading to pulmonary hypoplasia and respiratory distress."
+  },
+  {
+    "id": 7,
+    "question": "A child presented with failure to thrive and recurrent infections. On examination, tonsils are absent. Further evaluation confirms the deficiency of adenosine deaminase. What is the likely diagnosis?",
+    "options": [
+      "Lesch-Nyhan syndrome",
+      "Ataxia telengeictasia",
+      "Severe Combined Immuno Deficiency",
+      "Friedrich's ataxia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Adenosine deaminase (ADA) deficiency causes an autosomal recessive form of Severe Combined Immunodeficiency (SCID).\n• Affected children suffer from severe recurrent infections, failure to thrive, and absent lymphoid structures like tonsils."
+  },
+  {
+    "id": 8,
+    "question": "A child presented with diarrhea and dehydration. There was no blood in the stools. A stool examination revealed a spoke wheel pattern. Identify the causative organism.",
+    "options": [
+      "Adenovirus",
+      "E.coli",
+      "Norwalk virus",
+      "Rota virus"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Rotavirus is a non-enveloped, double-stranded RNA virus whose electron microscopy appearance shows a characteristic spoke-wheel or cartwheel pattern.\n• It is the most common cause of viral gastroenteritis and dehydrating diarrhea in young children."
+  }
+]

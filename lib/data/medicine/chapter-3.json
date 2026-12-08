@@ -1,0 +1,158 @@
+[
+  {
+    "id": 1,
+    "question": "Vasopressin acting on its V2 receptor uses _____ as its second messenger.",
+    "options": [
+      "Calcium",
+      "cGMP",
+      "cAMP",
+      "Phospholipase C"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Vasopressin acts on GPCR using different second messengers depending on the receptor type.\n• V1 receptors use phospholipase C to mediate vasoconstriction.\n• V2 receptors use cAMP to promote water reabsorption through aquaporin 2 insertion in the collecting ducts."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following act as the second messenger for secretin?",
+    "options": [
+      "cAMP",
+      "cGMP",
+      "Serine kinase",
+      "Tyrosine kinase"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• cAMP acts as the second messenger for the hormone secretin.\n• Secretin regulates fluid and electrolyte secretion, as well as water and nutrient reabsorption."
+  },
+  {
+    "id": 3,
+    "question": "Which hormone mediates its action via cyclic GMP?",
+    "options": [
+      "Oxytocin",
+      "Vasopressin",
+      "Aldosterone",
+      "Nitric oxide"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Nitric oxide (NO) mediates its action via cyclic GMP or cGMP.\n• cGMP is associated with smooth muscle relaxation and vasodilation.\n• Atrial natriuretic factor (ANF) and NO are the primary hormones utilizing cGMP signaling."
+  },
+  {
+    "id": 4,
+    "question": "What is the most abundant hormone produced by the pituitary gland?",
+    "options": [
+      "Vasopressin",
+      "GH",
+      "ACTH",
+      "TSH"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Growth hormone (GH) is the most abundant hormone produced by the pituitary gland.\n• It is secreted by acidophil cells (somatotropes) of the anterior pituitary, making up 50% of its cell population.\n• Corticotrops account for 10% and thyrotrops account for 5% of anterior pituitary cells."
+  },
+  {
+    "id": 5,
+    "question": "Insulin acts on which of the following?",
+    "options": [
+      "Nuclear receptor",
+      "Cytoplasmic receptor",
+      "Tyrosine kinase receptor",
+      "STK receptor"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Insulin acts on the tyrosine kinase receptor, which is a cell-surface receptor."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following is considered the twin hormone of prolactin?",
+    "options": [
+      "ACTH",
+      "GH",
+      "Oxytocin",
+      "Dopamine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Growth hormone (GH) and prolactin are called twin hormones because both are secreted by acidophil cells of the anterior pituitary.\n• They act on cytokine receptors and utilize the JAK-STAT pathway."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following hormones is an amino acid derivative?",
+    "options": [
+      "Thyroid hormone",
+      "Insulin",
+      "Activin",
+      "Parathyroid hormone"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Thyroid hormone is synthesized from tyrosine residues, making it an amino acid derivative.\n• Insulin, activin, and parathyroid hormone are classified as large protein hormones."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following chemical molecules is not a steroid hormones?",
+    "options": [
+      "Cortisol",
+      "Estrogen",
+      "DHEA",
+      "Inhibin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Inhibin is a large protein hormone, not a steroid hormone.\n• All adrenocortical and reproductive hormones are steroid hormones synthesized from cholesterol precursors, with the exception of activin and inhibin."
+  },
+  {
+    "id": 9,
+    "question": "Which class of hormones does insulin belong to?",
+    "options": [
+      "Amino acid derivatives",
+      "Small neuropeptides",
+      "Large protein hormones",
+      "Medium-sized peptide"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Insulin is classified as a large protein hormone since it contains >50 amino acid residues (specifically 51 amino acids).\n• Protein and peptide hormones are categorized into small peptides (<50 amino acids) and large proteins."
+  },
+  {
+    "id": 10,
+    "question": "The action of cAMP is mediated by _____.",
+    "options": [
+      "Adenylyl cyclase",
+      "Guanylyl cyclase",
+      "Protein kinase",
+      "IP3-DAG"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• cAMP action is mediated by protein kinases.\n• Although synthesized by adenylyl cyclase, cAMP exerts its downstream cellular effects via protein kinases."
+  },
+  {
+    "id": 11,
+    "question": "The second messenger, cAMP is synthesized by the enzyme ______.",
+    "options": [
+      "Adenylyl cyclase",
+      "cAMP phosphodiesterase",
+      "ATPase",
+      "Phosphorylase"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• cAMP is synthesized by the enzyme adenylyl cyclase and acts via protein kinases."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following is not activated by the binding of epinephrine to its receptor?",
+    "options": [
+      "Gi",
+      "Gq",
+      "Gp",
+      "Gs"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The binding of epinephrine to various receptors results in the activation of G-protein subunits including Gq, Gi, and Gs.\n• Catecholamines act via G protein-coupled receptors to stimulate cAMP production and signaling via protein kinases."
+  },
+  {
+    "id": 13,
+    "question": "The enzyme kinase adds ______ to proteins.",
+    "options": [
+      "Acetates",
+      "Sulphates",
+      "Carbonates",
+      "Phosphates"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Kinases belong to transferases that catalyze the transfer of a phosphate group from a donor to an acceptor protein.\n• They regulate numerous essential cellular processes."
+  }
+]

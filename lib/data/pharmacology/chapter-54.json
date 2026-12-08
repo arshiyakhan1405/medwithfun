@@ -1,0 +1,206 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following statements is true?",
+    "options": [
+      "NSAIDs act by inhibiting lipoxygenase.",
+      "NSAIDs act by inhibiting the phospholipases.",
+      "Cyclooxygenase-1 is a housekeeping enzyme.",
+      "Phospholipase-A2 is a housekeeping enzyme."
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Cyclooxygenase-1 (COX-1) is constitutively expressed in most cells and performs housekeeping functions like gastrointestinal cytoprotection.\n• COX-2 is primarily an inducible enzyme during inflammation.\n• Phospholipase-A2 generates arachidonic acid from membrane phospholipids."
+  },
+  {
+    "id": 2,
+    "question": "A patient with a history of myocardial infarction asks you why he is being prescribed aspirin. You tell him it prevents the formation of clots which reduces the risk of MI. Formation of which of the following eicosanoids is blocked by aspirin for this purpose?",
+    "options": [
+      "PGI2",
+      "PGD2",
+      "Thromboxane A2",
+      "All of the above"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Thromboxane A2 is a pro-aggregatory eicosanoid that promotes platelet aggregation and clot formation.\n• Aspirin blocks the synthesis of thromboxane A2 by irreversibly inhibiting COX, reducing the risk of myocardial infarction."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following helps in maintaining the patency of ductus arteriosus?",
+    "options": [
+      "PGF2a",
+      "PGE1",
+      "PGH2",
+      "PGI2"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Prostaglandin E1 (PGE1) maintains the patency of the ductus arteriosus in neonates with duct-dependent congenital heart disease.\n• Indomethacin and ibuprofen are used to close the ductus arteriosus."
+  },
+  {
+    "id": 4,
+    "question": "A patient of CREST syndrome has developed pulmonary hypertension. Which of the following drugs will you not prescribe to treat this?",
+    "options": [
+      "Epoprostenol",
+      "Iloprost",
+      "Treprostinil",
+      "Rioprostil"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Rioprostil is a PGE1 analog and is not indicated for pulmonary hypertension.\n• PGI2 analogs used for pulmonary hypertension include epoprostenol, iloprost, and treprostinil."
+  },
+  {
+    "id": 5,
+    "question": "A 65-year-old man has presented to the OPD with a complaint of erectile dysfunction not responding to oral medication. The issue is determined to be of vascular origin. Which prostaglandin preparation can be given as a local injection to treat this?",
+    "options": [
+      "Dinoprost",
+      "Epoprostenol",
+      "Enprosnil",
+      "Alprostadil"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Alprostadil (PGE1) is administered via intracavernosal injection or urethral suppository as second-line therapy for erectile dysfunction.\n• PDE-5 inhibitors like sildenafil are typically first-line treatments."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following statements is false about aspirin?",
+    "options": [
+      "It is an irreversible inhibitor of the cyclooxygenase enzyme.",
+      "Its clearance is independent of plasma concentration at low dose.",
+      "Alkalinization of urine increases its rate of excretion.",
+      "Its antiplatelet effect at low dose is related to presystemic COX inhibition."
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Aspirin exhibits saturation kinetics; at lower doses, it follows first-order kinetics where clearance depends on plasma concentration.\n• At higher doses, it switches to zero-order kinetics where elimination is independent of plasma concentration."
+  },
+  {
+    "id": 7,
+    "question": "A 12-year-old child developed fever during an epidemic of influenza. Which of the following drugs is contraindicated in this child?",
+    "options": [
+      "Acetaminophen",
+      "Aspirin",
+      "Oseltamivir",
+      "Baloxavir"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Aspirin is contraindicated in children and young adults under 20 years with viral infections due to the risk of Reye's syndrome.\n• Acetaminophen is the preferred antipyretic in children with viral infections."
+  },
+  {
+    "id": 8,
+    "question": "A 30-year-old pilot with low back pain requires a painkiller that is effective at once-daily dosing. You decide to prescribe the NSAID with the longest plasma half-life. Which drug will you choose?",
+    "options": [
+      "Aspirin",
+      "Phenylbutazone",
+      "Piroxicam",
+      "Ibuprofen"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Piroxicam has a very long plasma half-life and undergoes enterohepatic circulation, making it suitable for once-daily administration."
+  },
+  {
+    "id": 9,
+    "question": "A patient with a history of gastritis complains of joint pain. You diagnose it to be a case of osteoarthritis and prescribe celecoxib. Which of the following statements is true regarding this drug?",
+    "options": [
+      "It causes renal toxicity",
+      "It is more likely to cause gastric ulcers compared to ibuprofen",
+      "It is not associated with cardiotoxicity",
+      "It has antiplatelet action"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Celecoxib is a selective COX-2 inhibitor, which can cause renal toxicities similar to non-selective NSAIDs due to constitutive COX-2 expression in the kidneys.\n• It has a better gastrointestinal safety profile but increased cardiovascular risk."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following drugs has the least COX-2 selectivity?",
+    "options": [
+      "Lumiracoxib",
+      "Etoricoxib",
+      "Valdecoxib",
+      "Celecoxib"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Among the given options, celecoxib has the least COX-2 selectivity.\n• Highly selective COX-2 inhibitors carry a higher risk of cardiovascular events."
+  },
+  {
+    "id": 11,
+    "question": "Your senior asks you to administer a selective COX-2 inhibitor intravenously to a patient for post-op analgesia. Which of the following will you choose?",
+    "options": [
+      "Celecoxib",
+      "Etoricoxib",
+      "Rofecoxib",
+      "Parecoxib"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Parecoxib is a water-soluble injectable prodrug of valdecoxib, specifically indicated for perioperative pain management when oral medications are not feasible."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following is a true statement about acetaminophen?",
+    "options": [
+      "It has significant analgesic, antiinflammatory and antipyretic action.",
+      "Acetaminophen toxicity causes periportal necrosis.",
+      "It does not antagonize effects of uricosuric drugs.",
+      "It has significant anti-platelet effect."
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Acetaminophen has negligible anti-inflammatory activity but strong analgesic and antipyretic effects.\n• It does not interfere with uricosuric drugs like probenecid and causes centrilobular hepatic necrosis in toxicity."
+  },
+  {
+    "id": 13,
+    "question": "A 25-year-old patient of major depression presented to the ER after having consumed 20 tablets of acetaminophen (500 mg each) 1 hour ago in a self-harm attempt. She does not have any symptoms at the moment. Which of the following should you administer to her?",
+    "options": [
+      "Flumazenil",
+      "N-acetylcysteine",
+      "Methylene blue",
+      "Nothing as she is asymptomatic"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• N-acetylcysteine is the definitive antidote for acetaminophen poisoning to replenish glutathione stores and prevent hepatotoxicity from the toxic metabolite NAPQI."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following drugs is not considered a hit and run drug?",
+    "options": [
+      "Phenelzine",
+      "Omeprazole",
+      "Piroxicam",
+      "Aspirin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Piroxicam is a reversible inhibitor of COX and is not a 'hit and run' drug.\n• Hit and run drugs have short half-lives but cause irreversible enzyme inhibition (e.g., MAO inhibitors, PPIs, aspirin)."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following patients should be prescribed NSAIDs for pain relief?",
+    "options": [
+      "A hypertensive patient on chlorthalidone having osteoarthritis",
+      "Patient suffering from primary dysmenorrhea",
+      "Patient complaining of low back pain who is a known case of CKD",
+      "Patient having painful diabetic neuropathy"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• NSAIDs are effective in primary dysmenorrhea by inhibiting uterine prostaglandin synthesis.\n• They interfere with diuretics, worsen renal function in CKD, and lack efficacy in neuropathic pain."
+  },
+  {
+    "id": 16,
+    "question": "A patient of chronic low back pain has presented to your OPD with deranged LFT reports. He tells you he has been on long term treatment with a painkiller for his condition. Which NSAID has he most likely been taking?",
+    "options": [
+      "Acetaminophen",
+      "Diclofenac",
+      "Piroxicam",
+      "Indomethacin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Diclofenac carries a relatively higher risk of hepatotoxicity among NSAIDs at therapeutic doses."
+  },
+  {
+    "id": 17,
+    "question": "A 30-year-old male on multiple drugs presents with a round macule on his right leg for the last 7 days. The patient gives a history of similar episodes in the past which resolved spontaneously. Which of the following drugs is the most likely cause?",
+    "options": [
+      "Ibuprofen",
+      "Phenytoin",
+      "Captopril",
+      "Carbamazepine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The presentation is classic for a fixed drug eruption, commonly caused by NSAIDs like ibuprofen, sulfonamides, and analgesics.\n• It typically recurs at the exact same site upon re-exposure."
+  }
+]

@@ -1,0 +1,281 @@
+[
+  {
+    "id": 1,
+    "question": "What is the most common cause of valvular heart disease in developing countries?",
+    "options": [
+      "Rheumatic fever",
+      "Infective endocarditis",
+      "Congenital",
+      "Idiopathic"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Rheumatic fever is the most common cause of valvular heart disease in developing countries due to repeated infections and inadequate antibiotic coverage.\n• It predominantly affects the mitral valve.\n• In developed countries, degenerative and inflammatory processes are more common."
+  },
+  {
+    "id": 2,
+    "question": "What is the normal range for the mitral valve area in an adult?",
+    "options": [
+      "4-6 sq mm",
+      "4-6 sq cm",
+      "6-8 sq mm",
+      "6-8 sq cm"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The normal mitral valve area in an adult is 4-6 sq cm.\n• Mitral stenosis severity is classified as: Progressive (>1.5 sq cm), Severe (<=1.5 sq cm), and Very severe (<=1 sq cm)."
+  },
+  {
+    "id": 3,
+    "question": "A 45-year-old woman is diagnosed with mitral stenosis. Which of the following features is least likely to be seen in this patient?",
+    "options": [
+      "Pulmonary artery hypertension",
+      "Tricuspid regurgitation",
+      "Right ventricular hypertrophy",
+      "Left ventricular hypertrophy"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Left ventricular hypertrophy is not seen in isolated mitral stenosis because LV preload is reduced.\n• Right ventricular hypertrophy, pulmonary artery hypertension, and tricuspid regurgitation are typical secondary findings due to chronic pressure overload."
+  },
+  {
+    "id": 4,
+    "question": "A 45-year-old male patient comes to the clinic with 3 months history of breathlessness. After Evaluation, the patient is diagnosed with mitral stenosis. Which of the following is least likely to be heard on auscultation?",
+    "options": [
+      "Diastolic murmur",
+      "Mid systolic click",
+      "Opening snap",
+      "Pansystolic murmur"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A mid-systolic click is characteristic of mitral valve prolapse, not mitral stenosis.\n• Findings in mitral stenosis include a diastolic rumble, loud S1, and an opening snap."
+  },
+  {
+    "id": 5,
+    "question": "A 48-year-old female patient was admitted to the hospital in view of severe dyspnea. History revealed that the dyspnea was exertional initially and later worsened to breathlessness during normal daily activities. She died on the 3rd day following admission. The image of the autopsy of the heart is shown below. Identify the condition.",
+    "options": [
+      "Mitral stenosis",
+      "Mitral regurgitation",
+      "Tricuspid stenosis",
+      "Tricuspid regurgitation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The autopsy image demonstrates the classic fish-mouth or buttonhole appearance of mitral stenosis.",
+    "image": "/images/medicine/ch61_fig1.png"
+  },
+  {
+    "id": 6,
+    "question": "A 62-year-old woman presents with breathlessness for 5 months. She is unable to carry out her daily activities and has difficulty sleeping. On examination, she has a parasternal heave. On auscultation, opening snap (OS) is heard followed by a low pitched rumbling diastolic murmur. Which of the following findings is suggestive of increased severity of the given condition?",
+    "options": [
+      "Loud S1",
+      "Soft P2",
+      "Decreased A2-OS interval",
+      "Increased A2-OS interval"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A shorter A2-OS interval indicates a higher left atrial pressure, reflecting increased severity of mitral stenosis.\n• With extreme calcification and immobility, S1 and OS amplitude can decrease."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following cardiac chambers is enlarged in mitral stenosis on chest X-ray initially?",
+    "options": [
+      "Left atrium",
+      "Right atrium",
+      "Left ventricle",
+      "Right ventricle"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The left atrium is the first chamber to enlarge in mitral stenosis due to chronic pressure overload.\n• Later stages can lead to pulmonary artery and right-sided chamber enlargement, while the left ventricle remains unaffected in isolated mitral stenosis."
+  },
+  {
+    "id": 8,
+    "question": "A patient with mitral stenosis presented with worsening dyspnea and fatigue which are now present at rest. He also complained of a feeling of heavy pounding in the chest with recurrent chest pain. You decided to evaluate the patient using echocardiography. When would you advise the patient to undergo a valvotomy?",
+    "options": [
+      "Mitral orifice is < 0.8 sq cm",
+      "Mitral orifice is < 1 sq cm",
+      "Mitral orifice is < 1.5 sq cm",
+      "In all patients who are symptomatic"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Mitral valvotomy is indicated in symptomatic patients (NYHA Class II-IV) with a mitral orifice area of < 1.5 sq cm."
+  },
+  {
+    "id": 9,
+    "question": "A 26-year-old woman undergoing evaluation for panic disorder was referred to the physician for complaints of palpitations and breathlessness. Detailed history revealed the presence of chest pain, which was substernal and not related to exercise. On auscultation, mid-systolic clicks were audible. What is the most likely diagnosis?",
+    "options": [
+      "Unstable angina",
+      "Aortic stenosis",
+      "Mitral valve prolapse",
+      "Mitral regurgitation"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Mid-systolic clicks and atypical chest pain in a young woman are classic for mitral valve prolapse (Barlow's syndrome)."
+  },
+  {
+    "id": 10,
+    "question": "Carvallo's sign is associated with the murmur of which valvulopathy?",
+    "options": [
+      "Mitral stenosis",
+      "Tricuspid regurgitation",
+      "Pulmonary regurgitation",
+      "Aortic stenosis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Carvallo's sign refers to the accentuation of the holosystolic murmur of tricuspid regurgitation during inspiration due to increased right-sided venous return."
+  },
+  {
+    "id": 11,
+    "question": "The severity of mitral regurgitation can be assessed by:",
+    "options": [
+      "Intensity of murmur",
+      "Ejection click",
+      "Wide split of S2",
+      "Loud S1"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Wide splitting of S2 and early closure of the aortic valve indicate severe mitral regurgitation due to rapid left ventricular emptying.\n• Murmur intensity does not always correlate with severity."
+  },
+  {
+    "id": 12,
+    "question": "A 65-year-old male patient presented with chest pain, exertional dyspnea and syncope. What is the most likely diagnosis?",
+    "options": [
+      "Tricuspid regurgitation",
+      "Aortic regurgitation",
+      "Mitral stenosis",
+      "Aortic stenosis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The classic triad of aortic stenosis includes exertional dyspnea (heart failure), angina pectoris, and syncope."
+  },
+  {
+    "id": 13,
+    "question": "On auscultation of a patient, a murmur was heard which is depicted by the following phonocardiogram. Which of the given conditions is most likely to produce this murmur?",
+    "options": [
+      "Mitral stenosis",
+      "Mitral regurgitation",
+      "Aortic stenosis",
+      "Aortic regurgitation"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The phonocardiogram demonstrates an ejection systolic murmur, typical of aortic stenosis.",
+    "image": "/images/medicine/ch61_fig2.png"
+  },
+  {
+    "id": 14,
+    "question": "A patient presented with breathlessness on exertion and chest pain. Auscultation revealed an ejection systolic murmur heard best at the base of the heart. Echocardiography showed reduced left ventricular ejection fraction and left ventricular hypertrophy. Which of the following features does not signify a severe form of this disease?",
+    "options": [
+      "Pulsus parvus et tardus",
+      "Single S2",
+      "Late peaking of murmur",
+      "Wide splitting of S2"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Wide splitting of S2 is not a feature of severe aortic stenosis; instead, paradoxical or single S2 is typically observed."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following conditions is not associated with aortic regurgitation?",
+    "options": [
+      "Ankylosing spondylitis",
+      "Marfan syndrome",
+      "Acute myocardial infarction",
+      "Bicuspid aortic valve"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Acute myocardial infarction is not a direct cause of chronic aortic regurgitation.\n• Aortic regurgitation is caused by valvular pathologies (such as bicuspid valve, rheumatic fever, endocarditis) or aortic root dilations (such as Marfan syndrome and ankylosing spondylitis)."
+  },
+  {
+    "id": 16,
+    "question": "A 55-year-old male patient presents to the hospital with palpitations. On examination, a diastolic murmur is heard in the left third intercostal space and pistol shot sound is heard over the femoral arteries. What is the most likely diagnosis?",
+    "options": [
+      "Aortic regurgitation",
+      "Aortic stenosis",
+      "Tricuspid regurgitation",
+      "Mitral regurgitation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The combination of a diastolic murmur at the left sternal edge and peripheral signs like pistol-shot femoral pulses is characteristic of aortic regurgitation."
+  },
+  {
+    "id": 17,
+    "question": "A 58-year-old man presented with exertional dyspnea and angina. On examination, the pulse was characterized by abrupt distention and quick collapse. Auscultation revealed an early diastolic murmur. Which of the following is a feature of this murmur with respect to the likely diagnosis in this case?",
+    "options": [
+      "Crescendo-decrescendo murmur",
+      "Best heard in inspiration",
+      "High pitched murmur",
+      "Severity correlates with intensity of murmur"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The early diastolic murmur of aortic regurgitation is high-pitched, blowing, and decrescendo in nature."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following is the criteria for severe aortic regurgitation, in transthoracic doppler echocardiography?",
+    "options": [
+      "Effective regurgitant orifice < 0.3 sq. cm",
+      "Regurgitant volume > 60mL/ beat",
+      "Regurgitant fraction more than 60%",
+      "Vena contracta < 0.6 cm"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Severe aortic regurgitation criteria on Doppler echocardiography include a regurgitant volume > 60 mL/beat, regurgitant fraction > 50%, and effective regurgitant orifice > 0.3 sq cm."
+  },
+  {
+    "id": 19,
+    "question": "What is the treatment of choice in symptomatic acute severe aortic regurgitation?",
+    "options": [
+      "Beta blockers",
+      "Aortic valve replacement",
+      "Periodic monitoring",
+      "Diuretics"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Aortic valve replacement (AVR) is the definitive treatment of choice for symptomatic patients with acute severe aortic regurgitation.\n• Medical therapy like diuretics and vasodilators can be used temporarily, but surgery is indicated promptly to prevent irreversible left ventricular dysfunction."
+  },
+  {
+    "id": 20,
+    "question": "A patient has enlarged neck veins, hepatomegaly and a holosystolic murmur along the lower left sternal margin. What is the most likely diagnosis?",
+    "options": [
+      "Tricuspid regurgitation",
+      "Mitral regurgitation",
+      "Left heart failure",
+      "Right heart failure"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical presentation of distended neck veins (with prominent c-v waves), hepatomegaly with systolic pulsations, and a holosystolic murmur along the lower left sternal margin is classic for tricuspid regurgitation."
+  },
+  {
+    "id": 21,
+    "question": "On auscultation of a patient, a murmur was heard which is depicted by the following phonocardiogram. Which of the given conditions is most likely to produce this murmur?",
+    "options": [
+      "2,5",
+      "2,3",
+      "1,4",
+      "3,5"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The phonocardiogram represents a pansystolic/holosystolic murmur.\n• Pansystolic murmurs are typically heard in mitral regurgitation, tricuspid regurgitation, and ventricular septal defect.",
+    "image": "/images/medicine/ch61_fig3.png"
+  },
+  {
+    "id": 22,
+    "question": "A patient has a right upper limb BP of 180/95 mm Hg and a left upper limb BP of 130/90 mm Hg. He also has an early diastolic murmur in right 2nd intercostal space. Which of the following is least likely to be associated with these findings?",
+    "options": [
+      "Supravalvular aortic stenosis",
+      "Coarctation of aorta",
+      "Takayasu arteritis",
+      "Aortic dissection"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A significant blood pressure difference between arms (>10 mm Hg) combined with an early diastolic murmur suggests conditions such as Takayasu arteritis, coarctation of the aorta, or aortic dissection.\n• Supravalvular aortic stenosis typically involves narrowing distal to the aortic valve and is unlikely to cause aortic regurgitation."
+  },
+  {
+    "id": 23,
+    "question": "Barlow's syndrome refers to which of the following?",
+    "options": [
+      "Carcinoid of heart",
+      "Mitral valve prolapse",
+      "Aortic regurgitation",
+      "Hypertrophic cardiomyopathy"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Barlow's syndrome is another name for mitral valve prolapse syndrome, also known as systolic click-murmur syndrome or floppy valve syndrome.\n• It is the most common abnormality leading to primary mitral regurgitation."
+  }
+]

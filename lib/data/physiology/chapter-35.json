@@ -1,0 +1,388 @@
+[
+  {
+    "id": 1,
+    "question": "What is implied if a drug has more renal clearance than GFR?",
+    "options": [
+      "Drug is reabsorbed by the renal tubules",
+      "Drug is secreted in the renal tubules",
+      "Drug is excreted in renal tubules",
+      "Drug is neither excreted nor reabsorbed in renal tubules"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The renal clearance of a substance depends on filtration, reabsorption, and secretion.\n• If clearance equals GFR, there is no net tubular secretion or reabsorption.\n• If clearance exceeds GFR, it indicates net tubular secretion of the drug."
+  },
+  {
+    "id": 2,
+    "question": "Choose the correct formula regarding renal physiology.",
+    "options": [
+      "Filtration fraction = ( RPF / GFR ) * 100",
+      "Filtration rate = GFR * urine concentraion",
+      "Excretion rate = UxV",
+      "Clearance = UP / V"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Excretion rate is calculated as U x V (urine concentration multiplied by urine flow rate).\n• Filtration fraction = (GFR / RPF) * 100.\n• Filtration rate = GFR * Plasma concentration.\n• Clearance = (U * V) / P."
+  },
+  {
+    "id": 3,
+    "question": "Choose the correct option.",
+    "options": [
+      "Inulin is completely secreted and never reabsorbed.",
+      "Glucose is completely reabsorbed in DCT.",
+      "Creatinine is partially secreted.",
+      "PAH at any plasma concentration is completely filtered and secreted."
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Creatinine is partially secreted by the renal tubules and not reabsorbed.\n• Inulin is freely filtered and neither reabsorbed nor secreted.\n• Glucose is completely reabsorbed below its renal threshold (~180 mg/dL) in the PCT.\n• PAH at low plasma concentrations is completely filtered and secreted, but at high concentrations, secretion saturates."
+  },
+  {
+    "id": 4,
+    "question": "Renal plasma flow is being calculated using PAH in a patient. The technician inadvertently uses PAH thrice the recommended dose. What will be the estimated effective renal plasma flow?",
+    "options": [
+      "False high",
+      "False low",
+      "Both",
+      "Correct and is not affected"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• At high plasma concentrations of PAH, tubular secretion reaches saturation.\n• Once saturation is attained, the clearance of PAH falls.\n• Therefore, using an excessively high dose of PAH will result in a falsely low estimated ERPF."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following transporter is present in the ascending loop of Henle?",
+    "options": [
+      "Na+ - Cl- co transporter",
+      "ENaC channel",
+      "Na+ - 2Cl- - K+ co transporter",
+      "Na+ - aminoacid co transporter"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The thick ascending limb of the loop of Henle contains the Na+-2Cl--K+ cotransporter (NKCC2).\n• This transporter mediates secondary active transport across the luminal membrane.\n• Other key transport mechanisms in this segment include ROMK potassium channels and basolateral Cl- channels."
+  },
+  {
+    "id": 6,
+    "question": "The principal site of absorption of Na + is_____",
+    "options": [
+      "Proximal convoluted tubule",
+      "Distal convoluted tubule",
+      "Thick ascending limb of Loop of Henle",
+      "Collecting duct"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Approximately 60-65% of filtered sodium is reabsorbed in the proximal convoluted tubule (PCT).\n• Sodium reabsorption in the PCT is coupled with the movement of glucose, amino acids, bicarbonate, and hydrogen ions.\n• All segments of the nephron participate in sodium reabsorption except the thin descending limb of Henle."
+  },
+  {
+    "id": 7,
+    "question": "Potassium is maximally absorbed in_____",
+    "options": [
+      "PCT",
+      "DCT",
+      "Collecting duct",
+      "Loop of henle"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Potassium is freely filtered at the glomerulus, and the bulk of filtered K+ is reabsorbed in the proximal convoluted tubule (PCT).\n• K+ reabsorption in the PCT is primarily passive and proportional to Na+ and water transport.\n• Potassium can be both reabsorbed and secreted, with active secretion occurring mainly in the late distal tubule and collecting duct."
+  },
+  {
+    "id": 8,
+    "question": "Bicarbonate is reabsorbed across the luminal membrane with the help of ______",
+    "options": [
+      "Na+ - HCO3- antiport",
+      "Na+ - HCO3- Co transport",
+      "Na+ - H+ exchanger",
+      "Na+ - K+ exchanger"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Bicarbonate is reabsorbed at the luminal membrane in the form of CO2 and H2O with the help of the Na+-H+ exchanger.\n• Inside the tubular cell, CO2 and H2O combine via carbonic anhydrase II to form H+ and HCO3-.\n• The H+ is secreted back into the lumen via the Na+-H+ exchanger, while HCO3- is reabsorbed basolaterally."
+  },
+  {
+    "id": 9,
+    "question": "True about renal tubular transport_____",
+    "options": [
+      "Maximum reabsorption in distal tubule",
+      "Urea is absorbed 100% in PCT",
+      "H+ is absorbed in proximal tubule",
+      "Amino acid is reabsorbed in proximal tubule"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Glucose and amino acids are completely reabsorbed in the proximal convoluted tubule.\n• Maximum reabsorption occurs in the proximal tubule, not the distal tubule.\n• Urea is both reabsorbed and secreted along different segments of the nephron.\n• H+ is secreted, not absorbed, in the proximal tubule."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following occurs along with glucose transport into the cell?",
+    "options": [
+      "Sodium symport",
+      "Calcium antiport",
+      "Potassium transport",
+      "Amino acid antiport"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Glucose and sodium are co-transported across the luminal membrane of proximal tubular cells via sodium-glucose linked transporters (SGLT1 and SGLT2).\n• This is a form of secondary active transport driven by the electrochemical gradient of Na+.\n• The intracellular sodium is subsequently pumped out by basolateral Na+-K+ ATPase."
+  },
+  {
+    "id": 11,
+    "question": "Normal renal threshold (g/L) and transport maxima (mg/min) for glucose respectively are _, _",
+    "options": [
+      "200, 375",
+      "375, 200",
+      "2, 375",
+      "375, 2"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The normal renal threshold for glucose is about 200 mg/dL (2 g/L).\n• The transport maximum (Tm) for glucose reabsorption in the proximal convoluted tubule is approximately 375 mg/min.\n• Below the renal threshold, all filtered glucose is reabsorbed, while exceeding the threshold and Tm leads to glucosuria."
+  },
+  {
+    "id": 12,
+    "question": "The image of PAH excretion is depicted below. Match the labellings.",
+    "options": [
+      "a. Filtered, b. Excreted, c. Tm, d. Secreted",
+      "a. Filtered, b. Secreted, c. Tm, d. Excreted",
+      "a. Secreted, b. Filtered, c. Tm, d. Excreted",
+      "a. Excreted, b. Filtered, c. Tm, d. Secreted"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Filtered load of PAH increases linearly with plasma PAH concentration.\n• Secretion of PAH increases linearly at low concentrations until carriers are saturated at Tm.\n• Excretion is the sum of filtration and secretion.",
+    "image": "/images/physiology/ch35_fig1.png"
+  },
+  {
+    "id": 13,
+    "question": "In a patient with uncontrolled diabetes, what is the value of plasma clearance of glucose?",
+    "options": [
+      "Zero",
+      "Equal to inulin clearance",
+      "Greater than PAH clearance",
+      "Greater than zero"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Normally, all filtered glucose is reabsorbed, resulting in a clearance of zero.\n• In uncontrolled diabetes, plasma glucose exceeds the renal threshold, causing glucosuria.\n• Because glucose appears in the urine, its clearance becomes greater than zero."
+  },
+  {
+    "id": 14,
+    "question": "A patient has a blood glucose level of 200 mg/dL and GFR of 90 ml/min. What is the amount of glucose excreted if the transport maximum of the patient is as shown below?",
+    "options": [
+      "80 mg/min",
+      "50 mg/min",
+      "40 mg/min",
+      "30 mg/min"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Filtered load = GFR x Plasma glucose concentration = 90 mL/min x 2 mg/mL = 180 mg/min.\n• Transport maximum (Tm) for glucose is given as 150 mg/min.\n• Excretion = Total filtered glucose - Transport maximum = 180 mg/min - 150 mg/min = 30 mg/min."
+  },
+  {
+    "id": 15,
+    "question": "Choose the correct statement regarding the concentration of solutes at the end of proximal convoluted tubule",
+    "options": [
+      "Concentration of glucose in tubular fluid is more than that of plasma",
+      "Concentration of urea in tubular fluid is more than that of plasma",
+      "Concentration of bicarbonate in tubular fluid is more than that of plasma",
+      "Concentration of sodium in tubular fluid is less than that of plasma"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Solutes that are reabsorbed less quickly than water or are secreted (such as urea, creatinine, inulin, and PAH) show a tubular fluid-to-plasma (TF/P) ratio greater than 1, meaning their concentration increases.\n• Sodium and water are reabsorbed at the same rate, maintaining a TF/P ratio equal to 1.\n• Glucose, amino acids, and bicarbonate are reabsorbed more quickly than water, resulting in a TF/P ratio less than 1."
+  },
+  {
+    "id": 16,
+    "question": "The mechanism by which majority of water is reabsorbed in PCT is",
+    "options": [
+      "Active",
+      "Secondary active",
+      "Facilitated",
+      "Osmosis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The proximal convoluted tubule reabsorbs approximately 67% of filtered water.\n• Water reabsorption in the PCT occurs passively via osmosis.\n• The driving force is the transtubular osmotic gradient established by active solute reabsorption."
+  },
+  {
+    "id": 17,
+    "question": "A dehydrated patient is excreting hypertonic urine. Absorption of water in which part of the nephron causes this?",
+    "options": [
+      "Collecting duct",
+      "PCT",
+      "Ascending loop",
+      "Descending loop"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The final concentration of urine is determined by water reabsorption in the collecting ducts.\n• This process is regulated by antidiuretic hormone (ADH / vasopressin).\n• High levels of ADH increase medullary collecting duct water permeability, allowing water to be reabsorbed into the hyperosmolar interstitium to produce concentrated urine."
+  },
+  {
+    "id": 18,
+    "question": "A patient with diabetes insipidus is prescribed vasopressin. This drug has its maximum effect on which part of the renal tubule?",
+    "options": [
+      "Proximal tubule",
+      "Distal tubule",
+      "Loop of henle",
+      "Collecting duct"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Vasopressin (ADH) exerts its maximum effect on the collecting ducts.\n• It acts via V2 receptors and cAMP to insert aquaporin-2 water channels into the apical membrane of principal cells.\n• This increases water permeability, enabling water reabsorption and concentration of urine."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following is true about free water clearance?",
+    "options": [
+      "Regulated by ADH",
+      "Regulated by aldosterone",
+      "Unaffected by furosemide",
+      "None of the above"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Free water clearance represents the rate at which solute-free water is excreted or reabsorbed by the kidneys.\n• Positive free water clearance occurs when dilute urine is excreted with excess water.\n• Negative free water clearance occurs when excess solutes are removed and water is conserved to form concentrated urine, a process regulated by ADH."
+  },
+  {
+    "id": 20,
+    "question": "The following picture shows the composition of solute in the urine and plasma sample of 3 patients. Identify the true statement.",
+    "options": [
+      "A shows negative free water clearance, B is isotonic, C is positive free water clearance",
+      "A shows positive free water clearance B is isotonic C is positive free water clearance",
+      "A shows positive free water clearance B is isotonic C is negative free water clearance",
+      "A shows negative free water clearance B is isotonic C is negative free water clearance"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Free water clearance is defined as the volume of solute-free water generated by the kidneys.\n• Patient A with dilute urine shows positive free water clearance where excess water is excreted.\n• Patient C with concentrated urine shows negative free water clearance where water is conserved and solutes are removed.",
+    "image": "/images/physiology/ch35_fig2.png"
+  },
+  {
+    "id": 21,
+    "question": "All are true except that _.",
+    "options": [
+      "PCT is permeable to water",
+      "Descending limb of loop of henle is permeable to water",
+      "Thick ascending limb is permeable to water",
+      "Distal tubule is permeable to water"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The proximal convoluted tubule and descending limb of the loop of Henle are permeable to water.\n• The thick ascending limb of the loop of Henle is impermeable to water.\n• This water impermeability in the thick ascending limb is essential for the countercurrent multiplication mechanism and urine dilution."
+  },
+  {
+    "id": 22,
+    "question": "The average urine osmolality in mosm/kg is ______.",
+    "options": [
+      "100-800",
+      "500-1400",
+      "200-400",
+      "50-1400"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The normal range of urine osmolality is typically between 100 to 800 mosm/kg.\n• It varies depending on the body's hydration status, concentrating or diluting urine as needed."
+  },
+  {
+    "id": 23,
+    "question": "What are the requirements for a patient to excrete concentrated urine?",
+    "options": [
+      "High ADH levels and hypoosmolar renal medulla",
+      "Low ADH levels and hypoosmolar renal medulla",
+      "High ADH levels and hyperosmolar renal medulla",
+      "Low ADH levels and hyperosmolar renal medulla"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• High ADH levels are required to increase the water permeability of the distal nephron and collecting ducts.\n• A hyperosmolar renal medulla provides the necessary osmotic gradient for water reabsorption."
+  },
+  {
+    "id": 24,
+    "question": "Maximum osmotic gradient is found in____",
+    "options": [
+      "Outer medulla",
+      "Inner medulla",
+      "Outer cortex",
+      "Inner cortex"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The maximum osmotic gradient in the kidney reaches its peak in the inner medulla (up to 1200 mosm/L).\n• This gradient is established by the loop of Henle acting as a countercurrent multiplier and maintained by the vasa recta."
+  },
+  {
+    "id": 25,
+    "question": "Hyperosmolarity of renal medulla is due to____",
+    "options": [
+      "K+",
+      "Na+",
+      "Glucose",
+      "H+"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The hyperosmolarity of the renal medullary interstitium is mainly due to the accumulation of NaCl and urea.\n• Active transport of Na+ and co-transport of Na+, K+, and Cl- in the thick ascending limb play major roles."
+  },
+  {
+    "id": 26,
+    "question": "Which of the following is not a component of the countercurrent mechanism?",
+    "options": [
+      "Thick ascending limb of Henle",
+      "Proximal convoluted tubule",
+      "Vasa recta",
+      "Descending limb of loop of Henle"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The proximal convoluted tubule (PCT) does not play a role in the countercurrent mechanism.\n• The countercurrent mechanism consists of the loop of Henle (as a multiplier) and the vasa recta (as an exchanger)."
+  },
+  {
+    "id": 27,
+    "question": "Maximum osmolality that can be reached at the tip of medulla is proportional to",
+    "options": [
+      "Distribution of Na-K-2Cl channel in the thick ascending limb of Henle",
+      "Permeability of descending loop to water",
+      "Length of loop of Henle",
+      "All of the above"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The maximum osmolality at the tip of the medulla is proportional to the length of the loop of Henle.\n• Longer loops of Henle (such as in juxtamedullary nephrons) provide a greater distance over which the osmotic gradient is established."
+  },
+  {
+    "id": 28,
+    "question": "Counter current blood flow is seen in all except______",
+    "options": [
+      "Kidney",
+      "Testes",
+      "Eye",
+      "Small intestine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The eye does not possess a countercurrent blood flow system.\n• Examples of tissues with countercurrent blood flow include the renal vasa recta, testes, and certain limbs."
+  },
+  {
+    "id": 29,
+    "question": "All of the following are components responsible for the countercurrent mechanism in the kidney except _____.",
+    "options": [
+      "Sodium outflow in thick ascending limb",
+      "Water outflow in thin descending limb",
+      "Sodium outflow in thin ascending limb",
+      "Flow of tubular fluid from PCT to DCT"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The thin ascending limb is not an active component that pumps out sodium directly in the same manner as the thick ascending limb for the multiplier system.\n• The loop of Henle acts as a countercurrent multiplier relying on water movement in the descending limb and NaCl transport in the thick ascending limb."
+  },
+  {
+    "id": 30,
+    "question": "Which of the following is the diluting segment of the kidney?",
+    "options": [
+      "PCT",
+      "Collecting duct",
+      "Ascending thick loop of Henle",
+      "Descending loop of Henle"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The ascending thick limb of the loop of Henle is known as the diluting segment.\n• Reabsorption of Na+ and Cl- without water in this segment makes the tubular fluid more dilute than plasma."
+  },
+  {
+    "id": 31,
+    "question": "As filtrate flows through PCT, the concentration of all of the following decreases except:",
+    "options": [
+      "Aminoacid",
+      "Glucose",
+      "Chloride",
+      "Bicarbonate"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• As fluid flows through the proximal convoluted tubule (PCT), solutes like amino acids, glucose, and bicarbonate are heavily reabsorbed, decreasing in concentration.\n• Chloride concentration actually increases because water and other preferential solutes are reabsorbed faster, leaving chloride behind."
+  },
+  {
+    "id": 32,
+    "question": "Macula densa is formed by which part of the nephron?",
+    "options": [
+      "PCT",
+      "DCT",
+      "Afferent arteriole",
+      "Bowman's capsule"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The macula densa is formed by specialized tubular epithelial cells at the end of the thick ascending limb and the beginning of the distal convoluted tubule (DCT).\n• These cells act as chemoreceptors monitoring sodium and chloride delivery in the tubular fluid."
+  }
+]

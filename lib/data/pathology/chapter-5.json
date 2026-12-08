@@ -1,0 +1,314 @@
+[
+  {
+    "id": 1,
+    "question": "Which among the following is the first mediator to be released during inflammation?",
+    "options": [
+      "Serotonin",
+      "Interleukins",
+      "Prostaglandins",
+      "Bradykinin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Serotonin and histamine are among the first chemical mediators released during acute inflammation.\n• They are stored as preformed molecules within intracellular granules.\n• Serotonin functions primarily as a vasoactive mediator in platelets and neuroendocrine cells."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following may serve as a source of histamine production?",
+    "options": [
+      "1, 3, 4",
+      "2, 3, 4",
+      "1, 4, 5",
+      "1, 2, 5"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The primary cellular sources of histamine include mast cells, basophils, and platelets.\n• Histamine is released via degranulation in response to physical trauma, cold, heat, antibody binding, and anaphylatoxins like C3a and C5a.\n• It acts mainly on H1 receptors on microvascular endothelial cells to cause vasodilation and increased permeability."
+  },
+  {
+    "id": 3,
+    "question": "The release of arachidonic acid from the membrane phospholipids is mainly mediated by which of the following?",
+    "options": [
+      "Phospholipase A1 and C",
+      "Phospholipase A2 and C",
+      "Phospholipase B and C",
+      "Phospholipase A1 and B"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Arachidonic acid (AA) is derived from membrane phospholipids primarily through the action of phospholipase A2 and phospholipase C.\n• AA-derived eicosanoids play crucial roles in vascular and cellular inflammatory responses.\n• Cyclooxygenases produce prostaglandins, while lipoxygenases produce leukotrienes and lipoxins."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following statements about prostaglandins is false?",
+    "options": [
+      "TxA2 is the major product in platelets",
+      "Prostacyclin is a vasodilator and inhibits platelet aggregation",
+      "PGD2 is the major prostaglandin produced by mast cells",
+      "Vascular endothelium lacks prostacyclin synthase"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Prostacyclin synthase is actually present in the vascular endothelium, where it produces prostacyclin (PGI2).\n• PGI2 acts as a vasodilator and a potent inhibitor of platelet aggregation.\n• Thromboxane A2 (TxA2) is synthesized primarily in platelets and causes vasoconstriction."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following statements is incorrect regarding leukotrienes?",
+    "options": [
+      "They are produced by leukocytes and mast cells by action of lipoxygenase",
+      "5-lipoxygenase is the predominant enzyme in neutrophils",
+      "LTB4 is a potent chemotactic agent and activator of neutrophils",
+      "Leukotrienes are less potent mediators of bronchospasm"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Leukotrienes are actually much more potent than histamine in increasing vascular permeability and inducing bronchospasm.\n• They are synthesized via the lipoxygenase pathway in leukocytes and mast cells.\n• LTB4 is a strong chemotactic agent for neutrophils."
+  },
+  {
+    "id": 6,
+    "question": "What is the principal action of leukotrienes C4, D4, and E4?",
+    "options": [
+      "Chemotaxis",
+      "Vasodilation",
+      "Leukocyte adhesion",
+      "Increased vascular permeability"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Leukotrienes C4, D4, and E4 primarily mediate intense vasoconstriction, bronchospasm, and increased vascular permeability.\n• LTB4 specifically handles chemotaxis and leukocyte adhesion.\n• They are important components of the eicosanoid inflammatory pathway."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following is an anti-inflammatory cytokine?",
+    "options": [
+      "IL-1",
+      "IL-4",
+      "TNF",
+      "IFNγ"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• IL-4, IL-10, and IL-13 are classic anti-inflammatory cytokines.\n• Lipoxins also suppress inflammation by inhibiting leukocyte recruitment and adhesion to the endothelium.\n• They assist in tissue repair and the resolution of inflammation."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following is a CXC chemokine?",
+    "options": [
+      "IL-8",
+      "RANTES",
+      "Lymphotactin",
+      "Fractalkine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• IL-8 is a classic example of a CXC chemokine.\n• CXC chemokines have one amino acid separating the first two conserved cysteine residues.\n• They act primarily as chemoattractants for neutrophils."
+  },
+  {
+    "id": 9,
+    "question": "Fractalkine belongs to which chemokine family?",
+    "options": [
+      "C",
+      "CX3C",
+      "CXC",
+      "CC"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Fractalkine is the sole known member of the CX3C chemokine family.\n• CX3C chemokines contain three amino acids between the two conserved cysteines.\n• It exists in both membrane-bound and soluble forms to promote strong monocyte and T-cell adhesion."
+  },
+  {
+    "id": 10,
+    "question": "What type of chemokine is MCP-1?",
+    "options": [
+      "C",
+      "CX3C",
+      "CXC",
+      "CC"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Monocyte chemoattractant protein-1 (MCP-1) belongs to the CC chemokine family.\n• In CC chemokines, the first two conserved cysteine residues remain adjacent to each other.\n• CC chemokines primarily attract monocytes, eosinophils, basophils, and lymphocytes."
+  },
+  {
+    "id": 11,
+    "question": "Serum concentrations of which of the following decrease during inflammation?",
+    "options": [
+      "Albumin",
+      "Serum amyloid A (SAA)",
+      "C-reactive protein (CRP)",
+      "Fibrinogen"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Albumin is a negative acute-phase reactant whose blood levels decrease during acute inflammation.\n• This reduction helps the liver redirect amino acids and energy toward synthesizing positive acute-phase proteins.\n• Other negative acute-phase reactants include transferrin, retinol-binding protein, and antithrombin.\n• Conversely, positive acute-phase reactants such as CRP, SAA, and fibrinogen increase in concentration."
+  },
+  {
+    "id": 12,
+    "question": "A 39-year-old woman is being evaluated for anemia. She is a known case of rheumatoid arthritis. Increased levels of which of the following is responsible for her anemia?",
+    "options": [
+      "Fibrinogen",
+      "CRP",
+      "SAA",
+      "Hepcidin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Chronic inflammatory conditions like rheumatoid arthritis lead to anemia of chronic disease.\n• Elevated pro-inflammatory cytokines stimulate the production of hepcidin by the liver.\n• Increased hepcidin causes sequestration of iron in macrophages and reduces dietary iron absorption.\n• This overall limitation in bioavailable iron impairs erythropoiesis, resulting in anemia."
+  },
+  {
+    "id": 13,
+    "question": "Which of the following statements is not true for platelet-activating factor?",
+    "options": [
+      "It is secreted by mast cells",
+      "It does not cause vasoconstriction",
+      "It increases vascular permeability",
+      "It is involved in leukocyte adhesion"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Platelet-activating factor (PAF) is a potent phospholipid-derived inflammatory mediator.\n• It is secreted by various cells including platelets, basophils, mast cells, neutrophils, and macrophages.\n• PAF actually causes vasoconstriction at higher doses, alongside bronchoconstriction and platelet aggregation.\n• It also potently increases vascular permeability and promotes leukocyte adhesion to endothelium."
+  },
+  {
+    "id": 14,
+    "question": "The critical step in complement activation involves the proteolysis of the which component?",
+    "options": [
+      "C1",
+      "C3",
+      "C5",
+      "C2"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The critical and convergent step across all complement pathways is the cleavage of C3 into C3a and C3b.\n• The classical pathway is triggered by antigen-antibody complexes fixing C1.\n• The alternative pathway is triggered directly by microbial surface molecules without antibodies.\n• The lectin pathway involves mannose-binding lectin binding to microbial carbohydrates to activate C1-like complexes."
+  },
+  {
+    "id": 15,
+    "question": "Patients with an inherited deficiency of C1 inhibitor will have which of the following?",
+    "options": [
+      "Paroxysmal nocturnal hemoglobinuria",
+      "Hereditary angioedema",
+      "Neisseria infection",
+      "Glomerulonephritis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• C1 inhibitor (C1 INH) is a serpin that regulates the complement, contact, and kallikrein-kinin systems.\n• Deficiency of C1 INH leads to uncontrolled activation and accumulation of bradykinin.\n• This excess bradykinin causes recurrent episodes of localized swelling, characteristic of hereditary angioedema.\n• It is inherited in an autosomal dominant pattern."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following is not caused by bradykinin?",
+    "options": [
+      "Increased vascular permeability",
+      "Smooth muscle contraction",
+      "Pain at the site of injection",
+      "Generalised vasospasm"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Bradykinin is a vasoactive peptide derived from kininogens via the action of kallikrein.\n• Its major vascular effect is potent vasodilation, not generalized vasospasm.\n• It increases vascular permeability and contracts non-vascular smooth muscle.\n• It also induces pain when injected into the skin."
+  },
+  {
+    "id": 17,
+    "question": "During an inflammatory response, which of the following does not increase vascular permeability?",
+    "options": [
+      "IL-4",
+      "C3a",
+      "Serotonin",
+      "Leukotriene C4"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• IL-4 is an anti-inflammatory cytokine secreted by Th2 cells that promotes tissue repair and alternative macrophage activation.\n• IL-4 does not directly increase vascular permeability.\n• Conversely, C3a acts as an anaphylatoxin to release vasoactive amines and increase permeability.\n• Serotonin and Leukotriene C4 are well-established vasoactive mediators that increase vascular permeability."
+  },
+  {
+    "id": 18,
+    "question": "Fever occurs during inflammation due to all except:",
+    "options": [
+      "IL 1",
+      "Prostaglandins",
+      "TNF",
+      "Histamine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Histamine mediates acute vascular changes like vasodilation and increased permeability, but does not induce fever.\n• Fever is driven by endogenous pyrogens such as IL-1, TNF, and IL-6.\n• These pyrogens stimulate hypothalamic cyclooxygenases to increase local prostaglandin synthesis.\n• Prostaglandin E2 resets the hypothalamic temperature set-point to a higher level."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following is true about fever?",
+    "options": [
+      "Aspirin increases fever by inhibiting prostaglandin synthesis",
+      "PGD2 is responsible for resetting the temperature to a higher level",
+      "IL-1 is an endogenous pyrogen",
+      "Fever occurs during inflammation due to release of histamine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• IL-1, alongside TNF and IL-6, acts as an endogenous pyrogen during systemic inflammation.\n• They stimulate hypothalamic synthesis of PGE2, which resets the body temperature set-point upward.\n• Aspirin decreases fever by inhibiting cyclooxygenase and reducing prostaglandin synthesis.\n• Histamine is unrelated to the pathogenesis of fever."
+  },
+  {
+    "id": 20,
+    "question": "IL-1 is activated by :",
+    "options": [
+      "Caspase - 1",
+      "Caspase - 3",
+      "Caspase - 9",
+      "Caspase - 8"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• IL-1 is synthesized as an inactive precursor that requires cleavage by Caspase-1 to become biologically active.\n• Caspase-1 activation is mediated by multi-protein cytoplasmic complexes called inflammasomes.\n• This activation pathway is linked to pyroptosis, a form of programmed cell death seen in microbial infections.\n• Active IL-1 subsequently drives systemic fever, acute-phase protein synthesis, and leukocyte recruitment."
+  },
+  {
+    "id": 21,
+    "question": "Which of the following is not secreted by T-helper type 2 cells?",
+    "options": [
+      "IL-4",
+      "IL-5",
+      "IL-13",
+      "IFN gamma"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• T-helper type 2 (Th2) cells secrete IL-4, IL-5, and IL-13.\n• IFN gamma is a signature cytokine produced by Th1 cells, not Th2 cells."
+  },
+  {
+    "id": 22,
+    "question": "In patients with which of the following conditions would you observe tertiary lymphoid organs?",
+    "options": [
+      "1, 3 and 5",
+      "3 and 5",
+      "1, 2 and 4",
+      "2, 4 and 5"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Tertiary lymphoid organs are seen in chronic inflammatory and autoimmune conditions such as Hashimoto thyroiditis, rheumatoid arthritis, and systemic lupus erythematosus (SLE).\n• They form as accumulated lymphocytes, antigen-presenting cells, and plasma cells cluster to form lymphoid tissues resembling lymph nodes."
+  },
+  {
+    "id": 23,
+    "question": "Lymph node biopsy of a patient with tuberculosis demonstrated the following findings. From which of the following are these cells derived?",
+    "options": [
+      "CD8 T-lymphocytes",
+      "Neutrophils",
+      "CD4 T-lymphocytes",
+      "Macrophages"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Tuberculosis lymph node biopsy shows granulomatous inflammation characterized by epithelioid and multinucleated giant cells.\n• These cells are derived from the monocyte-macrophage lineage."
+  },
+  {
+    "id": 24,
+    "question": "Epithelioid granulomas are not seen in which of the following diseases?",
+    "options": [
+      "Sarcoidosis",
+      "Syphilis",
+      "Toxoplasmosis",
+      "Kikuchi's lymphadenitis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Kikuchi's lymphadenitis is associated with histiocytic necrotizing lymphadenitis and does not demonstrate epithelioid granulomatous lesions.\n• Common conditions with epithelioid granulomas include tuberculosis, sarcoidosis, brucellosis, cat-scratch disease, syphilis, and Crohn's disease."
+  },
+  {
+    "id": 25,
+    "question": "A pathologist observes the given findings during the examination of a lymph node sample. Which of the following is the least likely cause?",
+    "options": [
+      "Leprosy",
+      "Crohn's disease",
+      "Sarcoidosis",
+      "Tuberculosis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The given histopathological finding shows a non-caseating granuloma.\n• Tuberculosis typically presents with caseating granulomas, making it the least likely cause compared to conditions that feature non-caseating granulomas like sarcoidosis, Crohn's disease, and leprosy."
+  },
+  {
+    "id": 26,
+    "question": "Stellate granuloma is seen in :",
+    "options": [
+      "Sarcoidosis",
+      "Cat-scratch disease",
+      "Cryptococcosis",
+      "Histoplasmosis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Stellate (star-shaped) necrotizing granulomas with neutrophils are characteristic of cat-scratch disease.\n• It is a bacterial infection caused by Bartonella henselae."
+  }
+]

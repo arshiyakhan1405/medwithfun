@@ -1,0 +1,283 @@
+[
+  {
+    "id": 1,
+    "question": "A patient was brought to the emergency department with an injury to the neck following a road traffic accident. On examination, she was found to have decreased sensations over the back of the scalp. Which nerve root has likely been injured in this patient?",
+    "options": [
+      "C2",
+      "C3",
+      "C4",
+      "C5"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• C2 injury leads to decreased sensation over the back of the scalp.\n• C3 injury leads to decreased sensation over the anterior aspect of the neck.\n• C4 injury leads to decreased sensation over the lateral aspect of the neck and down to the clavicles.\n• C5 injury leads to decreased sensation over the deltoid."
+  },
+  {
+    "id": 2,
+    "question": "A patient with a spinal injury presents with decreased sensation over the radial aspect of the forearm, thumb, and index finger. There is weakness of wrist extension on examination. Which nerve root has been damaged here?",
+    "options": [
+      "C8",
+      "C5",
+      "C6",
+      "C7"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• C6 nerve root injury presents with sensory loss over the radial aspect of the forearm and thumb, along with weakened wrist extension."
+  },
+  {
+    "id": 3,
+    "question": "A patient has decreased sensation over the medial part of the forearm around the elbow. Which nerve root is involved here?",
+    "options": [
+      "C8",
+      "C7",
+      "T1",
+      "C6"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• T1 is the nerve root responsible for the sensory supply of the medial aspect of the forearm around the elbow."
+  },
+  {
+    "id": 4,
+    "question": "Which of these muscles can be tested to evaluate C5 root motor function in a patient with spinal injury?",
+    "options": [
+      "Trapezius",
+      "Biceps",
+      "Extensor carpi radialis longus",
+      "Triceps"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Biceps muscle tests the C5 root motor function, which causes elbow flexion.\n• C6 tests wrist extension.\n• C7 tests elbow extension.\n• C8 tests finger flexion."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following reflexes is commonly tested to detect spinal shock in a patient?",
+    "options": [
+      "Pupillary reflex",
+      "Gag reflex",
+      "Abdominal reflex",
+      "Bulbocavernous reflex"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Spinal shock manifests as flaccidity, loss of sensation, and absence of reflexes below the level of the injury.\n• Bulbocavernous reflex and anal wink reflex (S2-S4) are tested to assess the resolution of spinal shock.\n• Spinal shock usually lasts less than 48 hours."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following is not seen in a patient with cauda equina syndrome?",
+    "options": [
+      "Absent bulbocavernosus reflex",
+      "Asymmetric saddle-shaped anesthesia",
+      "Flaccid paralysis below the knee",
+      "Exaggerated knee jerk"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• In cauda equina syndrome, the knee jerk and ankle jerk are lost (not exaggerated).\n• Features include flaccid paralysis below the knee, saddle anesthesia, and absent bulbocavernous reflex."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following statements is false?",
+    "options": [
+      "In automatic bladder, the level of injury is above S2",
+      "In automatic bladder, reflex center takes control",
+      "In autonomous bladder, residual urine is minimal",
+      "In autonomous bladder, the injury is LMN type"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• In an autonomous bladder (injury below S2, LMN lesion), the residual urine volume is large (200-300 cc), not minimal.\n• Automatic bladder has injury above S2, UMN lesion, and minimal residual urine."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following statements regarding whiplash injury is false?",
+    "options": [
+      "It is a ligamentous injury of the cervical spine",
+      "Neck stiffness is a presenting symptom",
+      "X-ray shows vertebral fracture in most cases",
+      "There is hyperextension followed by flexion"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Whiplash is an acceleration-deceleration injury causing hyperextension followed by flexion.\n• Cervical vertebral fracture is typically NOT seen in most cases; it is a ligamentous and soft tissue injury."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following statements about SCIWORA is false?",
+    "options": [
+      "It is a condition prevalent in the geriatric population",
+      "There is a temporary occlusion of vertebral arteries",
+      "These lesions are mainly found in cervical spine",
+      "MRI is the gold standard investigation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• SCIWORA (Spinal Cord Injury Without Radiographic Abnormality) is very common in children, not the geriatric population."
+  },
+  {
+    "id": 10,
+    "question": "Identify the radiographic view shown below.",
+    "options": [
+      "Open mouth view",
+      "Swimmer's view",
+      "Water's view",
+      "Schuller's view"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The open mouth view (odontoid view) is used to diagnose Jefferson fracture, odontoid fractures, and basilar invagination.",
+    "image": "/images/orthopaedics/ch12_fig1.png"
+  },
+  {
+    "id": 11,
+    "question": "An open mouth X-ray was performed in a patient suspected to have a Jefferson's fracture. The transverse ligament is likely to be ruptured if the overhang of C1 over C2 is more than:",
+    "options": [
+      "13.1 mm",
+      "3.4 mm",
+      "11.1 mm",
+      "6.9 mm"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• According to the rule of Spence, if the total displacement of C1 lateral masses relative to C2 is more than 6.9 mm, the transverse ligament is likely torn."
+  },
+  {
+    "id": 12,
+    "question": "An unconscious road traffic accident victim was brought to the emergency department. After resuscitation and stabilization, a CT scan of the cervical spine was performed which is given below. What is the preferred management in this case?",
+    "options": [
+      "Atlantoaxial fusion",
+      "Rigid cervical collar",
+      "Anterior decompression",
+      "Vertebroplasty"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The CT scan shows a stable burst fracture (Jefferson fracture) of C1.\n• Stable burst fractures are treated with a rigid cervical collar for 8 to 12 weeks.",
+    "image": "/images/orthopaedics/ch12_fig2.png"
+  },
+  {
+    "id": 13,
+    "question": "Which of the following statements about Hangman's fracture is false?",
+    "options": [
+      "It is fracture of pars interarticularis of atlas",
+      "Most fractures are minimally displaced",
+      "Most fractures can be managed conservatively",
+      "Neurological injury is less common"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Hangman's fracture is a fracture of the pars interarticularis of the axis (C2 vertebra), not the atlas (C1)."
+  },
+  {
+    "id": 14,
+    "question": "Which is the most dangerous type of odontoid fracture?",
+    "options": [
+      "Type I",
+      "Type II",
+      "Type III",
+      "Type IV"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Type II odontoid fracture is the most common and most dangerous type, as it is unstable and prone to non-union."
+  },
+  {
+    "id": 15,
+    "question": "A patient in the ER was found to have subaxial cervical spine fractures. Which of the following statements about the management of his condition is false?",
+    "options": [
+      "Cervical collar is preferred for single-column injuries",
+      "Management is based on Anderson and D'Alonzo classification",
+      "Cervical collar can be used in some two-column injuries",
+      "Operative treatment is preferred for three-column injuries"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Anderson and D'Alonzo classification is used for C2 odontoid process fractures, NOT for subaxial cervical spine injuries (which use the SLIC or Ferguson and Allen classification)."
+  },
+  {
+    "id": 16,
+    "question": "According to the Denis classification, which of the following is not included in the middle column of the spine?",
+    "options": [
+      "Posterior part of the vertebral body",
+      "Posterior part of the vertebral disc",
+      "Posterior part of the pedicles",
+      "Posterior longitudinal ligament"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• According to Denis classification, the middle column includes the posterior part of the vertebral body, posterior part of the disc, and posterior longitudinal ligament. Pedicles and laminae belong to the posterior column."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following is known as clay-shoveler's fracture?",
+    "options": [
+      "Vertical compression injury of cervical spine",
+      "C-spine fracture with C6-C7 disc disruption",
+      "Avulsion fracture of C7 spinous process",
+      "Horizontal fracture in the cervical spine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Clay-shoveler's fracture is an avulsion fracture of the C7 spinous process caused by powerful contraction of back muscles."
+  },
+  {
+    "id": 18,
+    "question": "A young man who got injured in the neck while diving is brought to the emergency. Which of the following classifications systems is unlikely to be used to classify his injury?",
+    "options": [
+      "AO-Magerl classification",
+      "Allen and Ferguson classification",
+      "Anderson and D'Alonzo classification",
+      "Levine and Edwards classification"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• AO-Magerl classification is used for thoracolumbar spine injuries, not cervical spine injuries."
+  },
+  {
+    "id": 19,
+    "question": "A patient presents to you with severe pain in his lower back after jumping from a height to the ground level. His X-ray is given below. What is your diagnosis?",
+    "options": [
+      "Stable burst fracture",
+      "Unstable burst fracture",
+      "Compression fracture",
+      "Chance fracture"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The patient has a compression fracture of the L4 vertebra due to axial loading from jumping from a height.\n• Radiographically, it is diagnosed by wedge-shaping and loss of anterior vertebral height with a preserved posterior height.\n• There is usually no posterior ligamentous or bony injury, and no spinal cord damage in most cases.",
+    "image": "/images/orthopaedics/ch12_fig3.png"
+  },
+  {
+    "id": 20,
+    "question": "A 30-year-old male patient accidentally fell from a ladder and sustained injuries to his back. His spine X-ray reveals a stable anterior wedge compression fracture of T10 vertebra. He has no neurological deficit. What would be the preferred management approach in this patient?",
+    "options": [
+      "Early ORIF and bone fusion",
+      "Anterior decompression",
+      "External spine support",
+      "IV Dexamethasone"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Stable thoracolumbar anterior wedge compression fractures without neurological deficits are preferentially managed conservatively with external spine support (like a TLSO brace), bed rest, and pain management.\n• Bracing is typically maintained for 12 weeks followed by gradual mobilization.\n• Surgical fixation is reserved for unstable injuries showing significant anterior height loss (>40-50%), focal kyphosis (>25 degrees), or posterior ligamentous complex disruption."
+  },
+  {
+    "id": 21,
+    "question": "A 26-year-old patient sustained injuries when he fell off while placing lights for Christmas on the second floor. The CT scan of his lumbosacral spinal is given below. What is your diagnosis?",
+    "options": [
+      "Holdsworth fracture",
+      "Chance fracture",
+      "Compression fracture",
+      "Burst fracture"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical scenario and CT findings demonstrate a burst fracture of the L4 vertebra with retropulsion.\n• Burst fractures result from severe axial compression that explodes the vertebral body, often pushing bone fragments into the spinal canal.\n• Radiological signs on lateral CT/X-ray include posterior displacement of the bone into the spinal canal and loss of posterior concavity of the vertebral body.",
+    "image": "/images/orthopaedics/ch12_fig4.png"
+  },
+  {
+    "id": 22,
+    "question": "The X-ray of a patient with a spinal fracture following a road traffic accident is given below. Which of the following statements about the injury seen is false?",
+    "options": [
+      "It is an inherently stable horizontal fracture",
+      "It is horizontal avulsion fracture of vertebral bodies",
+      "It is seen in people who wear a seat belt without shoulder harness",
+      "Associated abdominal injuries are seen in 50% of these injuries"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The X-ray shows a Chance fracture, which is by definition an unstable injury involving the distraction of the middle and posterior columns.\n• It is also known as a seat-belt injury or jack-knife injury, typically seen with lap-seat belts without a shoulder harness during sudden deceleration.\n• It features a horizontal fracture running through the bone or ligaments; neurological damage is uncommon, but associated intra-abdominal injuries occur in up to 50% of cases.",
+    "image": "/images/orthopaedics/ch12_fig5.png"
+  },
+  {
+    "id": 23,
+    "question": "A patient with a pathological fracture of the L4 vertebra is posted for a vertebroplasty. What does this procedure involve?",
+    "options": [
+      "Strut grafting and internal fixation",
+      "Insertion of an anterior plate system to stabilize the vertebra",
+      "Injecting liquid bone cement into vertebra under high pressure",
+      "Restoring the height of a collapsed vertebral body by inflating a balloon"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Vertebroplasty involves the percutaneous injection of polymethyl methacrylate (PMMA) liquid bone cement directly into the vertebral body under high pressure to stabilize fractures and relieve pain.\n• Kyphoplasty, by contrast, uses a balloon to first expand and restore vertebral height before injecting the cement.\n• Indications include painful osteoporotic compression fractures, metastatic lesions, or multiple myeloma."
+  }
+]

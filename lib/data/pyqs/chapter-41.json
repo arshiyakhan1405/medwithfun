@@ -1,0 +1,123 @@
+[
+  {
+    "id": 1,
+    "question": "A patient from a Mediterranean country visits Africa, where he develops malaria. He is treated with primaquine and later develops hemolytic anemia. Deficiency of an enzyme involved in which of the following pathways could be the cause?",
+    "options": [
+      "Glycolysis",
+      "Gluconeogenesis",
+      "Hexose monophosphate (HMP) pathway",
+      "Luebering-Rapoport pathway"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The patient has G6PD deficiency, an X-linked recessive disorder of the HMP shunt pathway.\n• G6PD is essential for producing NADPH in erythrocytes to maintain reduced glutathione levels, protecting cells against oxidative stress.\n• Primaquine and infections act as oxidative triggers that cause acute hemolytic anemia in these patients."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following disorders follows autosomal recessive inheritance pattern?",
+    "options": [
+      "Huntington's disease",
+      "Treacher Collins syndrome",
+      "Cystic fibrosis",
+      "Achondroplasia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Cystic fibrosis is an autosomal recessive disorder caused by mutations in the CFTR gene.\n• It leads to dysfunctional epithelial chloride transport, producing thick, viscous secretions that obstruct the respiratory and pancreatic ducts.\n• Huntington's disease, Treacher Collins syndrome, and achondroplasia are all autosomal dominant conditions."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following helps in the transport of fatty acids across the inner mitochondrial membrane?",
+    "options": [
+      "Acyl carrier protein",
+      "Carnitine",
+      "Lecithin-cholesterol acyltransferase",
+      "Carnitine and albumin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Carnitine is required for the transport of long-chain fatty acids (acyl-CoA) across the inner mitochondrial membrane into the mitochondrial matrix for beta-oxidation.\n• Carnitine palmitoyltransferase I (CPT-I) attaches the acyl group to carnitine to form acylcarnitine.\n• Acylcarnitine then crosses the membrane via carnitine-acylcarnitine translocase."
+  },
+  {
+    "id": 4,
+    "question": "A single mutation in a nucleotide base pair resulting in a termination codon is known as?",
+    "options": [
+      "Missense mutation",
+      "Nonsense mutation",
+      "Stop mutation",
+      "Silent mutation"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A nonsense mutation is a point mutation where a codon for an amino acid is changed to a premature stop (termination) codon.\n• This leads to premature translation termination and a truncated protein.\n• Stop codons include UAA, UAG, and UGA."
+  },
+  {
+    "id": 5,
+    "question": "DNA packing is done by which of the following?",
+    "options": [
+      "Histone",
+      "Glycoprotein",
+      "Nucleic acid",
+      "Adenine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• DNA packing and condensation in eukaryotic chromatin are achieved by basic proteins called histones.\n• DNA wraps around a histone octamer (composed of H2A, H2B, H3, and H4) to form nucleosomes.\n• This structural arrangement allows large amounts of DNA to fit efficiently inside the cell nucleus."
+  },
+  {
+    "id": 6,
+    "question": "An adolescent male patient presents to you with exercise intolerance. He gives a history of developing cramps on exertion. Which of the following enzyme deficiencies could be the cause?",
+    "options": [
+      "Myophosphorylase",
+      "Hexokinase",
+      "Glucose-6-phosphatase",
+      "Hepatic glycogen phosphorylase"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical presentation of exercise intolerance and muscle cramps points to McArdle disease (Type V glycogen storage disease).\n• It is caused by a deficiency of muscle glycogen phosphorylase (myophosphorylase).\n• This deficiency impairs glycogenolysis in skeletal muscle, leading to decreased ATP generation during strenuous exercise."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following enzyme activities can be estimated in red blood cells to diagnose vitamin B2 deficiency?",
+    "options": [
+      "Transketolase",
+      "Glutathione reductase",
+      "Kynureninase",
+      "Pyruvate dehydrogenase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Vitamin B2 (riboflavin) is the precursor for FAD and FMN coenzymes.\n• Erythrocyte glutathione reductase is an FAD-dependent enzyme whose activity is measured to assess vitamin B2 nutritional status.\n• Transketolase measures thiamine (B1) status, while kynureninase assesses vitamin B6 status."
+  },
+  {
+    "id": 8,
+    "question": "The following is due to the deficiency of?",
+    "options": [
+      "Vitamin C",
+      "Vitamin A",
+      "Vitamin B",
+      "Vitamin E"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The question refers to Bitot's spots, which are characteristic dry, silvery-gray triangular patches of keratinized epithelium on the conjunctiva/sclera.\n• These are classic ocular signs of vitamin A deficiency.\n• Other manifestations include night blindness, conjunctival xerosis, and keratomalacia.",
+    "image": "/images/pyqs/ch41_fig1.png"
+  },
+  {
+    "id": 9,
+    "question": "A child presents to you with anemia, thrombocytopenia, and bony pain. On examination, hepatosplenomegaly was noticed. If light microscopy of bone marrow aspirate reveals \"crumpled tissue paper\" appearance, what is the enzyme defect?",
+    "options": [
+      "Glucocerebrosidase",
+      "Sphingomyelinase",
+      "Hexosaminidase",
+      "Glucose 6-phosphatase"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical findings of hepatosplenomegaly, bone pain, cytopenias, and characteristic \"crumpled tissue paper\" Gaucher cells indicate Gaucher disease.\n• It is a lysosomal storage disorder caused by a deficiency of glucocerebrosidase (beta-glucosidase).\n• This defect results in the accumulation of glucosylceramide within reticuloendothelial cells."
+  },
+  {
+    "id": 10,
+    "question": "The electron transport chain is a series of redox reactions that result in ATP synthesis. Which of the following is a cytochrome complex IV inhibitor?",
+    "options": [
+      "Cyanide",
+      "Carbon dioxide",
+      "Oligomycin",
+      "Ouabain"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Cyanide is a potent inhibitor of cytochrome c oxidase (Complex IV) in the electron transport chain.\n• Inhibition of Complex IV halts electron transfer, preventing the formation of the proton gradient and blocking oxidative phosphorylation.\n• Oligomycin inhibits ATP synthase (Complex V), whereas carbon dioxide is a normal byproduct of cellular respiration."
+  }
+]

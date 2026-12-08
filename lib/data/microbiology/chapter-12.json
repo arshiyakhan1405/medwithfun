@@ -1,0 +1,194 @@
+[
+  {
+    "id": 1,
+    "question": "An old woman presented to the OPD with dysuria and frequent micturition. Urinalysis showed pus cells, and culture on MacConkey agar showed the following. Which organism is involved here?",
+    "options": [
+      "Escherichia",
+      "Salmonella",
+      "Shigella",
+      "Proteus"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical presentation of dysuria and frequent micturition with pyuria and lactose-fermenting colonies on MacConkey agar indicates a urinary tract infection primarily caused by Escherichia coli.\n• Enterobacteriaceae are categorized based on lactose fermentation on MacConkey agar:\n - Lactose fermenters: Escherichia, Klebsiella\n - Late lactose fermenters: Shigella sonnei\n - Non-lactose fermenters: Salmonella, Shigella, Proteus, Yersinia, Morganella (mnemonic: SPY PSM)."
+  },
+  {
+    "id": 2,
+    "question": "The stool culture of a patient with suspected food poisoning produced hemolytic colonies on blood agar. The isolated organism gave a positive indole test and a positive MUG test. You observe the following colonies on eosin methylene blue agar. Identify the organism.",
+    "options": [
+      "Escherichia coli",
+      "Klebsiella pneumoniae",
+      "Proteus vulgaris",
+      "Klebsiella granulomatis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Stool culture yielding hemolytic colonies on blood agar, positive indole test, positive MUG test, and greenish metallic sheen on eosin methylene blue (EMB) agar are characteristic of Escherichia coli.\n• E. coli produces the enzyme beta-glucuronidase, tested via the MUG assay where the substrate 4-methylumbelliferyl-beta-glucuronide is cleaved to release a fluorescent compound."
+  },
+  {
+    "id": 3,
+    "question": "What is the cut-off for bacteriuria beyond which a diagnosis of catheter-associated urinary tract infection (CAUTI) can be made?",
+    "options": [
+      ">10^2 CFU/ml",
+      ">10^3 CFU/ml",
+      ">10^4 CFU/ml",
+      ">10^5 CFU/ml"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The quantitative microbiological diagnostic threshold for catheter-associated urinary tract infection (CAUTI) is >10^3 CFU/mL of >=1 bacterial species in a catheterized urine specimen with signs/symptoms of UTI.\n• In contrast, catheter-associated asymptomatic bacteriuria (CA-ASB) uses a cut-off of >10^5 CFU/mL in patients without symptoms."
+  },
+  {
+    "id": 4,
+    "question": "A tourist came to the OPD with complaints of abdominal pain and watery diarrhea. Which of the following strains of E. coli is most commonly implicated in this case?",
+    "options": [
+      "Enteropathogenic E. coli",
+      "Enterohemorrhagic E. coli",
+      "Enterotoxigenic E. coli",
+      "Enteroinvasive E. coli"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Enterotoxigenic E. coli (ETEC) is the leading bacterial cause of traveler's diarrhea.\n• Pathogenesis involves heat-labile toxin (LT, increases intracellular cAMP) and heat-stable toxin (ST, ST-A increases cGMP; ST-B mode of action is distinct).\n• EPEC causes infantile watery diarrhea via microvilli effacement.\n• EHEC produces Shiga-like toxins (verocytotoxin) causing bloody diarrhea and HUS.\n• EIEC invades intestinal epithelial cells, producing dysentery resembling shigellosis."
+  },
+  {
+    "id": 5,
+    "question": "Identify the organism below that causes effacement and attachment of intestinal cells.",
+    "options": [
+      "ETEC",
+      "EIEC",
+      "EPEC",
+      "EAEC"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Enteropathogenic E. coli (EPEC) induces characteristic attaching and effacing (A/E) lesions on intestinal epithelial microvilli.\n• Mediated by two major virulence determinants: the bundle-forming pilus (BFP) encoded by a plasmid containing the EPEC adherence factor (EAF), and the locus of enterocyte effacement (LEE) pathogenicity island."
+  },
+  {
+    "id": 6,
+    "question": "You are investigating an outbreak of diarrhea. You find out that the etiological agent causes stacked-brick formation on hep-2 cells as shown below. What is the likely organism?",
+    "options": [
+      "Enteroaggregative E.coli",
+      "Enterohemorrhagic E.coli",
+      "Enterotoxigenic E.coli",
+      "Enteroinvasive E.coli"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Enteroaggregative E. coli (EAEC) exhibits an autoagglutinative \"stacked-brick\" pattern of adherence to HEp-2 cells and intestinal mucosa.\n• Colonization is mediated by aggregative adherence fimbriae (AAF), and damage is caused by enteroaggregative heat-stable toxin 1 (EAST-1), causing prolonged, persistent watery diarrhea."
+  },
+  {
+    "id": 7,
+    "question": "A 29-year-old woman presented with bloody diarrhea, abdominal pain, hemolytic anemia, thrombocytopenia, and acute renal failure. She was diagnosed with hemolytic uremic syndrome and treated with plasmapheresis and dialysis. What is false about the infectious causative agent?",
+    "options": [
+      "Serotype O157:H7 causes hemolytic-uremic syndrome.",
+      "It does not produce a Shiga like toxin",
+      "Fecal leukocytes may be seen",
+      "There is person to person transmission."
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Hemolytic uremic syndrome (HUS) is caused by Enterohemorrhagic E. coli (EHEC), primarily serotype O157:H7, which produces Shiga-like toxin (stx1 and stx2, also known as verocytotoxin).\n• Therefore, statement (b) is false because EHEC does produce Shiga-like toxin.\n• Fecal leukocytes are present in ~70% of cases, and secondary person-to-person spread readily occurs via the fecal-oral route."
+  },
+  {
+    "id": 8,
+    "question": "Sereny test was employed for laboratory diagnosis of which of the following organisms?",
+    "options": [
+      "Enterotoxigenic E. coli",
+      "Enteropathogenic E. coli",
+      "Enterohemorrhagic E. coli",
+      "Enteroinvasive E. coli"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The Sereny test is a classical animal pathogenicity assay used to confirm mucosal invasiveness of Enteroinvasive E. coli (EIEC) and Shigella species.\n• Bacteria instilled into the conjunctival sac of a guinea pig produce severe keratoconjunctivitis, demonstrating invasiveness."
+  },
+  {
+    "id": 9,
+    "question": "What is the culture media used to differentiate E. coli O157:H7 from other E. coli?",
+    "options": [
+      "Sorbitol-MacConkey agar",
+      "Mannitol salt agar",
+      "Cystine-lactose-electrolyte deficient medium",
+      "Thiosulphate citrate Bile salt sucrose medium"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Sorbitol-MacConkey (SMAC) agar is used to screen for E. coli O157:H7.\n• Unlike most commensal E. coli strains that ferment D-sorbitol (forming pink colonies), E. coli O157:H7 does not ferment sorbitol within 24 hours, forming colorless/pale colonies.\n• Additionally, O157:H7 lacks beta-glucuronidase (MUG negative)."
+  },
+  {
+    "id": 10,
+    "question": "Match the following E.coli with their respective pathogenesis.",
+    "options": [
+      "A-4,B-3,C-2,D-1",
+      "A-1,B-3,C-2,D-4",
+      "A-1,B-2,C-3,D-4",
+      "A-4,B-2,C-3.D-1"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Correct matching:\n 1. ETEC matches with A (Produces heat-stable toxin causing guanylyl cyclase activation).\n 2. EIEC matches with B (Invades intestinal mucosal cells).\n 3. EHEC matches with C (Produces a toxin directed against vascular endothelial cells).\n 4. EPEC matches with D (Adheres to the mucosal surface and causes effacement of microvilli)."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following statements is false?",
+    "options": [
+      "E.coli is an aerobe and facultative anaerobe.",
+      "Proteus infection increases risk of uric acid stones.",
+      "E.coli is motile by peritrichous flagella.",
+      "Proteus can metabolise phenylalanine to phenylpyruvic acid."
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Proteus infection increases the risk of struvite (magnesium ammonium phosphate / triple phosphate) stones, not uric acid stones.\n• Proteus produces a potent urease enzyme that hydrolyzes urea into ammonia, leading to alkalinization of urine and precipitation of struvite.\n• Uric acid stones precipitate in persistently acidic urine."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following shows Dienes phenomenon?",
+    "options": [
+      "Proteus mirabilis",
+      "Klebsiella granulomatis",
+      "Providencia stuartii",
+      "Serratia marcescens"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The Dienes phenomenon is seen in Proteus mirabilis.\n• When two different strains of Proteus swarm toward each other on agar, a distinct boundary line of demarcation (Dienes line/furrow) forms where they meet due to mutual antagonism.\n• Swarms of identical strains coalesce without forming a demarcation line."
+  },
+  {
+    "id": 13,
+    "question": "Blood culture of the sputum sample taken from a patient diagnosed with hospital-acquired pneumonia, showed a characteristic phenomenon as shown in the image. Identify the bacteria that exhibit this phenomenon.",
+    "options": [
+      "Klebsiella",
+      "Enterobacter",
+      "Serratia",
+      "Proteus"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Proteus species display the characteristic \"swarming phenomenon\" (concentric rings/bull's-eye pattern of growth on solid non-inhibitory media like blood agar) driven by peritrichous hyperflagellation.\n• Swarming can be inhibited by increasing agar concentration (>=6%) or adding chloral hydrate, boric acid, or sulfonamides."
+  },
+  {
+    "id": 14,
+    "question": "A middle-aged man from north India presents with a deformity as shown in the image below. He gives a history of foul-smelling purulent nasal discharge before this nodule appeared. Which of the following organisms is responsible for his condition?",
+    "options": [
+      "Rhinosporidium seeberi",
+      "Klebsiella rhinoscleromatis",
+      "Klebsiella ozaenae",
+      "Klebsiella oxytoca"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Rhinoscleroma is a chronic granulomatous disease of the upper respiratory tract (especially the nose) caused by Klebsiella rhinoscleromatis (Frisch bacillus).\n• Endemic in northern India; histology reveals Mikulicz cells (large vacuolated macrophages containing intracellular bacilli) and Russell bodies.\n• K. ozaenae causes atrophic rhinitis (ozena)."
+  },
+  {
+    "id": 15,
+    "question": "You notice a sputum sample of a patient suspected of having ventilator-associated pneumonia turns progressively redder over time. Microscopic examination of the sample reveals an absence of red blood cells. Which of the following organisms could have caused this?",
+    "options": [
+      "Streptococcus pneumoniae",
+      "Proteus mirabilis",
+      "Klebsiella pneumonia",
+      "Serratia marcescens"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Serratia marcescens produces a non-diffusible bright red/magenta pigment called prodigiosin at room temperature, which can impart a pseudohemoptysis (red appearance) to sputum in the absence of RBCs.\n• It is an important opportunistic pathogen in hospital settings, causing ventilator-associated pneumonia, catheter-related bacteremia, and urinary tract infections."
+  },
+  {
+    "id": 16,
+    "question": "A 19-year-old boy presented with a single painless papule on his penis with no enlarged lymph nodes. A smear was made from the lesion and stained with Wright- Giemsa stain which showed the finding as shown in the following picture. Identify the organism.",
+    "options": [
+      "Treponema pallidum",
+      "Herpes simplex",
+      "Chlamydia trachomatis",
+      "Klebsiella granulomatis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Klebsiella granulomatis (formerly Calymmatobacterium granulomatis) is the causative agent of donovanosis (granuloma inguinale).\n• Characterized by a painless, slowly progressive ulcerative lesion without regional lymphadenopathy (pseudobuboes may occur).\n• Wright-Giemsa stained smears reveal intracellular Donovan bodies inside mononuclear cells (Pund cells), showing prominent bipolar chromatin condensation (\"safety pin\" appearance)."
+  }
+]

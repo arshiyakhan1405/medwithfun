@@ -1,0 +1,221 @@
+[
+  {
+    "id": 1,
+    "question": "Child presents with hypotonia and seizures. It was confirmed to be Zellweger syndrome. Which among the following accumulates in brain in this condition?",
+    "options": [
+      "Glucose",
+      "Lactic acid",
+      "Long chain fatty acid",
+      "Triglycerides"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Zellweger syndrome is an autosomal recessive cerebro-hepato-renal syndrome caused by reduced or absent functional peroxisomes.\n• It leads to the accumulation of very long chain polyenoic acids in the brain.\n• Patients present with severe neurological symptoms and typically die within the first year of life."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following does not happen in 5' to 3' direction?",
+    "options": [
+      "Transcription",
+      "DNA replication",
+      "DNA repair",
+      "RNA editing"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• RNA editing occurs in 3' to 5' direction by the insertion of additional Us at the 3' end using guide RNA as a template.\n• Transcription, DNA replication, and DNA repair all proceed in the 5' to 3' direction."
+  },
+  {
+    "id": 3,
+    "question": "Chimeric DNA is associated with:",
+    "options": [
+      "Paternity test",
+      "Maternity test",
+      "Personal identification",
+      "Organ transplantation"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Chimeric DNA refers to the mixture of donor and recipient genetic material that occurs when donor cells begin functioning within the recipient's body.\n• It is used for long-term monitoring after organ transplantation, especially bone marrow transplantation, to detect early signs of graft failure or rejection."
+  },
+  {
+    "id": 4,
+    "question": "A bodybuilder starts eating raw eggs for protein. He starts to develop fatigue on moderate exercise. The doctor prescribes a vitamin. Which enzyme is deficient in him?",
+    "options": [
+      "Glucose 6 Phosphate",
+      "Pyruvate Carboxylase",
+      "PEPCK",
+      "Glycogen Phosphorylase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Eating excess uncooked egg-white causes biotin deficiency because avidin binds to biotin and makes it unavailable for absorption.\n• Biotin serves as a co-enzyme for carboxylases such as pyruvate carboxylase, acetyl-CoA carboxylase, propionyl-CoA carboxylase, and methylcrotonyl-CoA carboxylase."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following shows functional assessment of B1 deficiency?",
+    "options": [
+      "RBC Transketolase",
+      "RBC Glutathione reductase",
+      "Serum Thiamine levels",
+      "RBC Glutathione Peroxidase"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Erythrocyte (RBC) transketolase test is the most widely used method for functional assessment of thiamine (Vitamin B1) deficiency.\n• Thiaminediphosphate is a co-enzyme for transketolase, so its activity is reduced in B1 deficiency and increases upon in-vitro addition of thiamine diphosphate."
+  },
+  {
+    "id": 6,
+    "question": "Which modification will lead to a change in the biological activity of the hormone given in the picture?",
+    "options": [
+      "Hydrolysis of disulphide bonds",
+      "Change in 5-6 in A chain",
+      "Change in 29-30 in B chain",
+      "Change in 14-16 in A chain"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The hormone shown is insulin.\n• Changes in amino acids at positions 29-30 in the B chain generate short- and long-acting insulin analogs (e.g., insulin lispro, aspart, detemir).",
+    "image": "/images/pyqs/ch33_fig1.png"
+  },
+  {
+    "id": 7,
+    "question": "The graph shown below is the titration curve of a biochemical compound. Which of the following statement is true?",
+    "options": [
+      "The maximum buffering capacity of the compound is represented by points A and B",
+      "The points A and B represent the range of maximum ionization of the amine and carboxyl group",
+      "The compound has three ionisable side chains",
+      "The compound has one ionisable group"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The titration curve resembles that of glycine, having two pKas (pKa1 and pKa2).\n• The maximum buffering capacity of the compound is achieved at points A and B, which correspond to the pKa values of the ionizable groups.",
+    "image": "/images/pyqs/ch33_fig2.png"
+  },
+  {
+    "id": 8,
+    "question": "Which of the following TCA cycle intermediate is a part of heme metabolism?",
+    "options": [
+      "Alpha ketoglutarate",
+      "Fumarate",
+      "Succinyl CoA",
+      "Malate"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Succinyl Co-A is an intermediate of the TCA cycle and is an essential starting substrate for heme biosynthesis.\n• Heme synthesis begins in the mitochondria by the condensation of succinyl Co-A and glycine via ALA synthase."
+  },
+  {
+    "id": 9,
+    "question": "The catalytic efficiency of enzyme is best expressed by which of the following kinetic constants:",
+    "options": [
+      "Kcat/Km",
+      "Km/Kcat",
+      "Km/Ka",
+      "Ka/Km"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The catalytic efficiency of an enzyme is expressed as the ratio Kcat/Km.\n• Kcat is the turnover number or limiting rate at saturation, and Km is the Michaelis-Menten constant."
+  },
+  {
+    "id": 10,
+    "question": "Type of mutation seen in sickle cell anemia:",
+    "options": [
+      "Insertion",
+      "Deletion",
+      "Point mutation",
+      "Frameshift mutations"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Sickle cell anemia is caused by a point mutation in the beta-globin gene, where adenine is replaced by thymine in the sixth codon.\n• This changes GAG to GTG in DNA (and GAG to GUG in mRNA), substituting valine for glutamic acid."
+  },
+  {
+    "id": 11,
+    "question": "By which mechanism does gene repair occur when mediated by CRISPR-Cas9?",
+    "options": [
+      "Base excision",
+      "Non-homologous end joining",
+      "Homologous end joining",
+      "Mismatch repair"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Non-homologous end joining (NHEJ) is the major mechanism utilized by CRISPR-Cas9 systems for gene repair and editing in applications leading to gene knockouts."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following is deficient in a patient with features as shown below:",
+    "options": [
+      "Phenylalanine",
+      "Tryptophan",
+      "Glutamine",
+      "Arginine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical image displays Casal's necklace, which is characteristic of pellagra resulting from a deficiency of tryptophan (or niacin).\n• Tryptophan malabsorption (such as in Hartnup disease) decreases endogenous niacin synthesis.",
+    "image": "/images/pyqs/ch33_fig3.png"
+  },
+  {
+    "id": 13,
+    "question": "The attachment of Eukaryotic mRNA to the ribosome is mediated through ________",
+    "options": [
+      "Poly A tail",
+      "tRNA",
+      "Guanyl Cap",
+      "Shine-Dalgarno Sequence"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Eukaryotic mRNAs feature a 7-methylguanosine cap (guanyl cap) at the 5' end and a poly-A tail at the 3' end.\n• The guanyl cap primarily mediates the attachment of mRNA to the ribosome during the initiation of translation."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following would have no effect on the function of the protein product?",
+    "options": [
+      "Glutamine replaced by asparagine",
+      "Glutamine replaced by alanine",
+      "Glutamine replaced by glutamate",
+      "Glutamine replaced by arginine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Conservative or homologous amino acid substitution preserves protein function.\n• Glutamine and asparagine are both uncharged polar (hydrophilic) amino acids, so replacing one with the other maintains polarity and charge."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following is not true about of proteoglycans?",
+    "options": [
+      "Carries negative charge",
+      "Chondroitin sulfate is a proteoglycan",
+      "Made of amino acids and sugars",
+      "Holds less water"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Proteoglycans consist of a core protein with O-linked glycosaminoglycan side chains and are capable of holding large amounts of water, not less water.\n• They carry negative charges, make up the ground substance of connective tissue, and include molecules like chondroitin sulfate."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following has protective as well as lubricating property?",
+    "options": [
+      "Collagen",
+      "Mucin",
+      "Albumin",
+      "Immunoglobulin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Mucin is a glycoprotein that provides both protective and lubricating properties, especially on mucosal surfaces."
+  },
+  {
+    "id": 17,
+    "question": "In urea cycle disorders, which of the following can be used to reduce the levels of ammonia?",
+    "options": [
+      "Glutamate",
+      "Phenylbutyrate",
+      "Isoleucine",
+      "L-carnitine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Phenylbutyrate acts as an ammonia scavenger by diverting urea nitrogen into alternative metabolic excretion pathways.\n• Other similar drugs include phenylacetate and benzoate."
+  },
+  {
+    "id": 18,
+    "question": "Restriction endonuclease will act on which of the following:",
+    "options": [
+      "AAGAAG",
+      "GAGAGG",
+      "AAGCTT",
+      "TACGAG"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Restriction endonucleases recognize and cleave specific palindromic DNA sequences.\n• Among the choices, AAGCTT is a palindromic sequence (5'-AAGCTT-3' matches 3'-TTCGAA-5' in reverse)."
+  }
+]

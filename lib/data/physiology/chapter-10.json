@@ -1,0 +1,218 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following neurotransmitter is not a biogenic amine?",
+    "options": [
+      "Norepinephrine",
+      "Dopamine",
+      "Serotonin",
+      "Glycine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Glycine is an amino acid, not a biogenic amine.\n• Biogenic amines are derived from amino acid precursors and possess a nitrogen-containing amine group.\n• Norepinephrine, epinephrine, dopamine, serotonin, and histamine are biogenic amines."
+  },
+  {
+    "id": 2,
+    "question": "The main excitatory and inhibitory neurotransmitters in the CNS are ______",
+    "options": [
+      "Glutamate and glycine respectively",
+      "Aspartate and glycine respectively",
+      "Norepinephrine and GABA respectively",
+      "Dopamine and GABA respectively"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Glutamate is the primary excitatory neurotransmitter in the CNS, accounting for about 75% of excitatory transmission.\n• Glycine and GABA are major inhibitory neurotransmitters, with glycine being the main inhibitor in the spinal cord and GABA in the brain."
+  },
+  {
+    "id": 3,
+    "question": "'A' delta fibers and 'C' fibers carry pain sensation. The neurotransmitter released by 'A' delta fibers is ______",
+    "options": [
+      "Substance P",
+      "Glutamate",
+      "Histamine",
+      "Norepinephrine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A delta fibers transmit sharp, pricking pain and release glutamate.\n• C fibers transmit diffuse, chronic, burning pain and release substance P."
+  },
+  {
+    "id": 4,
+    "question": "The most important neurotransmitter of reward pathway is ______",
+    "options": [
+      "Dopamine",
+      "Serotonin",
+      "Noradrenaline",
+      "Acetylcholine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Dopamine is the primary neurotransmitter involved in the reward pathway (mesolimbic pathway).\n• The mesolimbic pathway connects the ventral tegmental area to the nucleus accumbens and is implicated in reward, addiction, and psychiatric disorders like schizophrenia."
+  },
+  {
+    "id": 5,
+    "question": "Dopamine beta hydroxylase converts dopamine to ______",
+    "options": [
+      "Norepinephrine",
+      "DOPA",
+      "Epinephrine",
+      "Tyrosine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Dopamine beta-hydroxylase converts dopamine into norepinephrine.\n• Vitamin C serves as an essential cofactor for this enzymatic reaction."
+  },
+  {
+    "id": 6,
+    "question": "Which of these is not a dopaminergic pathway?",
+    "options": [
+      "Mesocortical pathway",
+      "Nigrostriatal pathway",
+      "Tuberoinfundibular pathway",
+      "Corticostriatal pathway"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The corticostriatal pathway is glutamatergic, serving as a primary input pathway to the basal ganglia.\n• Major dopaminergic pathways include the mesolimbic, mesocortical, nigrostriatal, and tuberoinfundibular pathways."
+  },
+  {
+    "id": 7,
+    "question": "Find the incorrect match.",
+    "options": [
+      "Raphe nucleus -Serotonin",
+      "Locus coeruleus - Norepinephrine",
+      "Basal forebrain complex - GABA",
+      "Histamine - hypothalamus"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The basal forebrain complex (nucleus basalis of Meynert) is rich in acetylcholine, not GABA.\n• A loss of cholinergic neurons in this nucleus is a hallmark feature of Alzheimer's disease."
+  },
+  {
+    "id": 8,
+    "question": "A patient with involuntary jerking and writhing movements is diagnosed with Huntington's disease. Loss of which of the following is responsible for hyperkinetic symptoms in this condition?",
+    "options": [
+      "Nigrostriatal dopaminergic system",
+      "Intrastriatal cholinergic pathway",
+      "Glutamate and cholinergic system",
+      "Intrastriatal GABA-ergic and cholinergic system"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Huntington's disease hyperkinetic movements result from the loss of inhibitory intrastriatal GABAergic and cholinergic neurons.\n• Loss of this inhibitory pathway decreases overall inhibition in the basal ganglia, leading to hyperkinesia.\n• Huntington's disease is an autosomal dominant trinucleotide repeat (CAG) disorder located on chromosome 4."
+  },
+  {
+    "id": 9,
+    "question": "An infant develops features of botulism following honey intake. This toxin blocks neuromuscular transmission by which of the following mechanisms?",
+    "options": [
+      "Prevents release of Ach at presynaptic membrane",
+      "Opening of calcium channels at the presynaptic membrane",
+      "Prevents the binding of Ach at the postsynaptic membrane",
+      "Prevents the action of Ach at the postsynaptic membrane"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Botulinum toxin prevents the release of acetylcholine at the presynaptic membrane.\n• Toxins A, B, and E cleave SNARE proteins (such as SNAP-25 and VAMP/synaptobrevin), preventing vesicle fusion and Ach exocytosis."
+  },
+  {
+    "id": 10,
+    "question": "A farmer presents with difficulty swallowing and jaw tightening. He gives a history of getting his finger jammed in the rustic gate a few days ago. He gives no history of previous tetanus immunization. After evaluation, he was diagnosed with tetanus. The release of which of the following neurotransmitters is affected by the toxin responsible for this condition?",
+    "options": [
+      "Dopamine",
+      "Acetylcholine",
+      "GABA",
+      "Adrenaline"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Tetanus toxin (tetanospasmin) travels retrogradely to the central nervous system, avoiding lysosomal breakdown.\n• It acts on presynaptic terminals of inhibitory interneurons, preventing the exocytosis of inhibitory neurotransmitters (primarily GABA and glycine).\n• Disinhibition of lower motor neurons leads to generalized muscle rigidity and painful spasms (such as trismus and dysphagia)."
+  },
+  {
+    "id": 11,
+    "question": "The neurotransmitter released by Renshaw cell interneuron is ______.",
+    "options": [
+      "Glutamate",
+      "Norepinephrine",
+      "Acetyl choline",
+      "Glycine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Renshaw cells are inhibitory interneurons located in the ventral horn of the spinal cord.\n• They are excited by axon collaterals from alpha motor neurons and produce recurrent inhibition.\n• Glycine is the primary inhibitory neurotransmitter released by Renshaw cells to suppress further motor neuron discharge."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following neurotransmitters is increased during REM sleep?",
+    "options": [
+      "Acetylcholine",
+      "Dopamine",
+      "Norepinephrine",
+      "Serotonin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Cholinergic transmission increases significantly during REM (rapid eye movement) sleep, driving cortical desynchronization.\n• In contrast, aminergic transmission (serotonin and norepinephrine) is markedly suppressed during REM sleep.\n• Increased norepinephrine and serotonin activity relative to acetylcholine promotes the wakeful state."
+  },
+  {
+    "id": 13,
+    "question": "Which of the following is the wrong match?",
+    "options": [
+      "Sympathetic preganglionic fibres - release acetylcholine",
+      "Parasympathetic preganglionic fibres - release acetylcholine",
+      "Sympathetic post ganglionic fibres - release noradrenaline",
+      "Sweat glands - innervated by sympathetic adrenergic fibres"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Eccrine sweat glands are innervated by postganglionic sympathetic fibers that are cholinergic (release acetylcholine), not adrenergic.\n• All autonomic preganglionic fibers (sympathetic and parasympathetic) utilize acetylcholine acting on nicotinic receptors.\n• Most sympathetic postganglionic fibers are adrenergic and release norepinephrine, with few exceptions such as thermoregulatory sweat glands."
+  },
+  {
+    "id": 14,
+    "question": "Which part of the basal ganglia is the neurotransmitter glutamate secreted from?",
+    "options": [
+      "Globus pallidus interna",
+      "Globus pallidus externa",
+      "Subthalamic nucleus",
+      "Putamen"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Neurons within the subthalamic nucleus (STN) are exclusively glutamatergic and provide excitatory input to the globus pallidus interna and substantia nigra pars reticulata.\n• Globus pallidus interna, globus pallidus externa, and substantia nigra pars reticulata release GABA.\n• The striatum receives dopamine from the substantia nigra pars compacta and utilizes intrinsic cholinergic interneurons."
+  },
+  {
+    "id": 15,
+    "question": "All of the following are excitatory neurotransmitters except:",
+    "options": [
+      "Acetylcholine",
+      "Glutamate",
+      "Serotonin",
+      "Norepinephrine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Serotonin primarily acts as an inhibitory neurotransmitter in many central pathways, helping regulate mood, sleep, and pain modulation.\n• Glutamate is the principal excitatory neurotransmitter throughout the central nervous system.\n• Acetylcholine and norepinephrine predominantly function as excitatory transmitters in their primary neural circuits."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following is not true about serotonin receptor?",
+    "options": [
+      "5HT2A receptors mediate platelet aggregation",
+      "5-HT2C receptor agonists increase appetite",
+      "5HT3 receptors are related to vomiting",
+      "5HT4 receptors facilitate secretion and peristalsis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Activation of 5-HT2C receptors promotes satiety and reduces food intake; agonists decrease appetite rather than increase it.\n• 5-HT2A receptors facilitate platelet aggregation and vascular smooth muscle contraction.\n• 5-HT3 receptors are ligand-gated cation channels located in the chemoreceptor trigger zone and gut that mediate the emetic response.\n• 5-HT4 receptors in the enteric nervous system stimulate intestinal motility and secretions."
+  },
+  {
+    "id": 17,
+    "question": "Serotonin is present in highest concentration in ________",
+    "options": [
+      "Basophil",
+      "Mast cell",
+      "Platelets",
+      "Posterior hypothalamus"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Circulating serotonin is concentrated most heavily in blood platelets, which actively take up and store 5-HT produced by enterochromaffin cells.\n• Over 90% of total body serotonin is found in the gastrointestinal tract, followed by platelets and the central nervous system (Raphe nuclei).\n• Tryptophan serves as the essential amino acid precursor for serotonin biosynthesis."
+  },
+  {
+    "id": 18,
+    "question": "Which statement regarding the NMDA receptor is incorrect?",
+    "options": [
+      "Glutamate is its endogenous agonist",
+      "Glycine is essential for this receptor's response to its endogenous agonist",
+      "It is a chloride ion channel",
+      "It is present in hippocampal neurons"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• NMDA receptors are ligand-gated non-selective cation channels permeable to Ca2+, Na+, and K+, not chloride.\n• Chloride conductance in the central nervous system is mediated by GABA-A and glycine receptors, producing hyperpolarization.\n• NMDA receptor activation requires both glutamate binding and glycine acting as an obligatory co-agonist, and these receptors are abundantly expressed in the hippocampus."
+  }
+]

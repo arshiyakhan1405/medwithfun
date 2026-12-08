@@ -1,0 +1,280 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is the most important factor in reduction of diphtheria cases?",
+    "options": [
+      "Chemoprophylaxis",
+      "Improved standard of living",
+      "Vaccination",
+      "Increased surveillance rates"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Vaccination is the single most important factor responsible for the reduction of diphtheria cases over the past decade."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following statements is true about pertussis?",
+    "options": [
+      "Most of the infections are subclinical",
+      "Most infectious during incubation period",
+      "Secondary attack rate is 90 % in unimmunized individuals",
+      "Cerebellar ataxia is a common chronic complication"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The secondary attack rate of pertussis in unimmunized individuals is about 90%.\n• There is no evidence of subclinical infections; transmission is from clinical cases.\n• Patients are most infectious during the catarrhal stage.\n• Complications include bronchopneumonia, bronchitis, and bronchiectasis."
+  },
+  {
+    "id": 3,
+    "question": "Droplet precaution and isolation is to be done for all of the following conditions except:",
+    "options": [
+      "Pertussis",
+      "Diptheria",
+      "Localized varicella zoster",
+      "Mycoplasma pneumonia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Localized varicella zoster in immunocompetent patients spreads through direct contact and does not require droplet precautions.\n• Diphtheria, pertussis, and Mycoplasma pneumonia are transmitted via droplets and require droplet precautions.\n• Droplet precautions involve wearing masks, gowns, gloves, and eye protection during direct patient care."
+  },
+  {
+    "id": 4,
+    "question": "According to IMNCI, which of the following is a key clinical sign for pneumonia classification?",
+    "options": [
+      "Nasal flaring",
+      "Wheezing",
+      "Cough",
+      "Fast breathing"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• IMNCI uses three key clinical signs for pneumonia: respiratory rate, lower chest wall indrawing, and stridor.\n• Fast breathing thresholds: >50/min for infants 2 to 12 months, and >40/min for children 12 months to 5 years."
+  },
+  {
+    "id": 5,
+    "question": "According to IMNCI, a 6-month-old child is said to have pneumonia if the child has fast breathing with a respiratory rate more than:",
+    "options": [
+      "40",
+      "60",
+      "30",
+      "50"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• For infants aged 2 months to 12 months, fast breathing is defined as a respiratory rate of >50/min."
+  },
+  {
+    "id": 6,
+    "question": "A one-and-half-year-old child was brought to the hospital with a history of breathlessness, fever, cough, and cold. On examination, respiratory rate was 46/min, and there were no chest retractions. Which is the most appropriate management?",
+    "options": [
+      "Give IV antibiotics and observe",
+      "Give IV antibiotics and refer to higher centre",
+      "Oral antibiotics, warn of danger signs, and send home",
+      "No need of treatment only home remedies"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A child aged 1.5 years with a respiratory rate of 46/min falls into the pneumonia category (threshold >40/min for 12 months to 5 years).\n• Outpatient management with oral amoxicillin, danger sign counseling, and home care advice is appropriate."
+  },
+  {
+    "id": 7,
+    "question": "A polysaccharide vaccine against Streptococcus pneumoniae has 23 serotypes. In which of the patients is this vaccine most beneficial?",
+    "options": [
+      "A child < 2 years",
+      "A patient with sickle cell disease",
+      "A patient with cystic fibrosis",
+      "A patient with recurrent otitis media"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• PPSV-23 is particularly beneficial in asplenic conditions like sickle cell disease.\n• The spleen clears encapsulated organisms; functional asplenia in sickle cell disease increases pneumococcal infection risk."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following tests is used to determine the prevalence of TB infection?",
+    "options": [
+      "Sputum examination",
+      "Mantoux test",
+      "CB-NAAT test",
+      "Chest X-ray"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Infection does not always lead to disease; latent infections yield a positive Mantoux test without symptoms.\n• Therefore, Mantoux/tuberculin testing detects TB infection prevalence, whereas sputum smears confirm TB disease prevalence."
+  },
+  {
+    "id": 9,
+    "question": "A 24-year-old patient has been given an intradermal injection of 0.1ml PPD (5 tuberculin units) over the forearm. After 72 hrs, the site is examined as shown in the image below. What is the interpretation of the result obtained?",
+    "options": [
+      "Tuberculin test negative, suggesting immunity from TB",
+      "Tuberculin test positive, suggesting an active infection",
+      "Tuberculin test negative, suggesting a recent or past infection",
+      "Tuberculin test positive, suggesting a recent or past infection"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• An induration of >=10 mm at 48-72 hours after PPD injection indicates a positive TST.\n• It signifies hypersensitivity to tuberculoprotein denoting latent or past infection with or without disease, or BCG immunization.\n• Surrounding erythema is not considered.",
+    "image": "/images/psm/ch15_fig1.png"
+  },
+  {
+    "id": 10,
+    "question": "Which of the following is the most appropriate method to assess the incidence of tuberculosis in the community?",
+    "options": [
+      "Identify all positives to tuberculin test",
+      "Sputum examination of symptomatic patients",
+      "Identify new converter to tuberculin test",
+      "Screen all under 5 years children with tuberculin test"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Identification of new converters to the tuberculin test indicates recent infection and serves as a marker for the incidence of tuberculosis.\n• All positives to the tuberculin test indicate prevalence."
+  },
+  {
+    "id": 11,
+    "question": "Tuberculin testing is done at which anatomical site?",
+    "options": [
+      "Dorsum of left arm",
+      "Dorsum of right arm",
+      "Ventral aspect of left forearm",
+      "Ventral aspect of right forearm"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Tuberculin testing is performed by injecting 1 TU of PPD intradermally on the flexor (ventral) surface of the left forearm, midway between the elbow and wrist."
+  },
+  {
+    "id": 12,
+    "question": "The approach shown in the image is a part of which of the following?",
+    "options": [
+      "Joint TB Monitoring Mission 2017",
+      "National Strategic Plan for TB, 2017 -2025",
+      "Standards of TB Care",
+      "National AIDS Control Organization"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The Detect-Treat-Prev-Build approach is a core part of the National Strategic Plan for TB (2017-2025) in India.",
+    "image": "/images/psm/ch15_fig2.png"
+  },
+  {
+    "id": 13,
+    "question": "Which of the following is the most rapid diagnostic test for pulmonary TB?",
+    "options": [
+      "Quantiferon TB gold plus",
+      "Sputum microscopy",
+      "Radiometric BACTEC method",
+      "CB-NAAT"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Sputum microscopy is the most rapid diagnostic test, providing results within 30 minutes, though it has lower sensitivity and specificity.\n• CB-NAAT results take approximately 90 minutes."
+  },
+  {
+    "id": 14,
+    "question": "BCG vaccine provides protection against which of the following?",
+    "options": [
+      "Pulmonary TB",
+      "CNS and disseminated TB",
+      "Pulmonary and CNS TB",
+      "Pulmonary and skeletal TB"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• BCG vaccine protects against severe forms of childhood TB like CNS (meningitis) and disseminated TB, but has limited impact on primary pulmonary TB transmission."
+  },
+  {
+    "id": 15,
+    "question": "What is the next step in management of a TB smear positive patient with no significant findings on a chest X ray?",
+    "options": [
+      "Repeat sputum smear examination",
+      "Start ATT",
+      "Do CB-NAAT",
+      "Do sputum culture"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A smear-positive patient with a normal chest X-ray is microbiologically confirmed for TB and should undergo CB-NAAT to check rifampicin resistance before initiating full treatment."
+  },
+  {
+    "id": 16,
+    "question": "You are posted in a TB clinic. You need to start an intensive phase (HRZE 75/150/400/275) regimen for a patient weighing 70 kgs. How many tablets of the FDCs are to be taken by him on a daily basis?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• According to the weight band criteria (65-75 kg), adult patients require 5 tablets of the FDC (HRZE) daily during the intensive phase."
+  },
+  {
+    "id": 17,
+    "question": "According to NTEP, how will you classify a TB patient who had taken antitubercular drugs for only 3 weeks in the past?",
+    "options": [
+      "New case",
+      "Previously treated case",
+      "Treatment after loss to follow-up",
+      "Recurrent TB case"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Under NTEP guidelines, a new case is defined as a TB patient who has never taken ATT previously or has taken ATT for less than 1 month."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following is the appropriate schedule for the treatment of multi-drug resistant tuberculosis?",
+    "options": [
+      "6 drugs for 4-6 months followed by 4 drugs for 12 months",
+      "7 drugs for 4-6 months followed by 4 drugs for 5 months",
+      "4 drugs for 4 months followed by 6 drugs for 10-12 months",
+      "5 drugs for 6 months followed by 4 drugs for 12 months"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The appropriate schedule for shorter MDR-TB regimens involves 7 drugs for 4-6 months followed by 4 drugs for 5 months."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following drugs is not used in the management of a patient with MDR-TB under NTEP?",
+    "options": [
+      "Levofloxacin",
+      "PAS",
+      "Ethionamide",
+      "Cycloserine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• PAS (para-aminosalicylic acid) is not included in the standard MDR-TB treatment regimen under NTEP guidelines.\n• The newer all-oral regimens prioritize medications like levofloxacin, linezolid, bedaquiline, clofazimine, and cycloserine, phasing out older second-line agents such as PAS."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following is true regarding the duration for treatment of XDR TB?",
+    "options": [
+      "Intensive phase is for 6 to 9 months",
+      "Continuation phase is for 12 months",
+      "Total duration is for 20 months",
+      "A combination of oral and injection drugs are used"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The all-oral longer regimen used for drug-resistant/XDR-TB typically runs for a total duration of 18 to 20 months.\n• Modern regimens avoid injectable agents in favor of potent all-oral core drugs (e.g., bedaquiline, linezolid, levofloxacin, clofazimine, and cycloserine)."
+  },
+  {
+    "id": 21,
+    "question": "Which of the following is not a criteria for the bedaquiline conditional access programme under RNTCP?",
+    "options": [
+      "Patient below 5 years can be included",
+      "Post menopausal females can be included",
+      "Patients with stable controlled arrhythmia can be included",
+      "Pregnant patients are excluded"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Children under 5 years of age are excluded from receiving bedaquiline under conditional access programs.\n• Eligible groups include pediatric patients aged 5 to <18 years weighing at least 15 kg, postmenopausal women, and women using non-hormonal contraception.\n• Patients with stable, medically controlled cardiac arrhythmias may receive the drug following cardiology clearance.\n• Pregnant females are strictly excluded."
+  },
+  {
+    "id": 22,
+    "question": "Which of the following statements regarding TB is false?",
+    "options": [
+      "The Index TB guidelines are used for extra pulmonary TB.",
+      "X-pert MTB/RIF assay is an adjunct for diagnosis of lymph node TB.",
+      "Steroids may be used in patients with pleural TB without HIV for 4 weeks.",
+      "Duration of ATT for TB meningitis is 9 months."
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Steroids are not recommended as routine adjunctive therapy for pleural tuberculosis.\n• Corticosteroid therapy is indicated primarily for tuberculosis meningitis and tuberculous pericarditis in HIV-negative patients for up to 4 weeks.\n• The INDEX-TB guidelines standardise the management of extrapulmonary cases, prescribing 9 months of therapy for neurotuberculosis and supporting GeneXpert testing on fine-needle aspirates."
+  },
+  {
+    "id": 23,
+    "question": "Where is the National Tuberculosis Institute located?",
+    "options": [
+      "Mumbai",
+      "Bangalore",
+      "Delhi",
+      "Hyderabad"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The National Tuberculosis Institute (NTI) is located in Bangalore.\n• Other notable TB research centers in India include the National Institute for Research in Tuberculosis (Tuberculosis Research Centre) in Chennai, the National Institute of TB and Respiratory Diseases (NITRD) in New Delhi, and the National JALMA Institute in Agra."
+  }
+]

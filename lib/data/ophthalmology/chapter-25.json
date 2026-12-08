@@ -1,0 +1,311 @@
+[
+  {
+    "id": 1,
+    "question": "For a patient presenting with gradual, painless diminution of vision, the differential diagnosis would not include _________.",
+    "options": [
+      "Optic atrophy",
+      "Corneal dystrophy",
+      "Primary open angle glaucoma",
+      "Methyl alcohol amblyopia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Methyl alcohol amblyopia typically causes sudden, painless diminution of vision.\n• It is a toxic neuropathy affecting the optic nerve."
+  },
+  {
+    "id": 2,
+    "question": "What is the angle subtended by the largest alphabet on the Snellen's chart at 6m distance?",
+    "options": [
+      "5",
+      "30",
+      "50",
+      "10"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The angle subtended by the largest alphabet on the Snellen's chart at 6m distance is 5 minutes.\n• Visual acuity measures the eye's spatial resolution and ability to discriminate between two points.\n• On the standard Snellen chart, letters subtend a visual angle of 5 minutes at their respective designated distances (60, 36, 24, 18, 12, 9, 6, and 4 meters)."
+  },
+  {
+    "id": 3,
+    "question": "A 60-year-old man comes to the OPD for an eye exam. He is having difficulty reading newspapers but has no problem watching television. At what distance would you ask him to read a Jaeger's chart from?",
+    "options": [
+      "20 cm",
+      "30 cm",
+      "35 cm",
+      "40 cm"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Jaeger's chart is held at a distance of 35 cm away from the patient.\n• It is used to measure near vision."
+  },
+  {
+    "id": 4,
+    "question": "A patient is being evaluated for a recent eye injury. The result of his Placido disc test is shown below. What is the correct interpretation?",
+    "options": [
+      "Keratoconus",
+      "Keratoglobus",
+      "Normal",
+      "Corneal abrasion"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The given Placido's disc test result indicates a normal corneal surface.\n• Irregularities of the corneal surface cause distortion of the circular rings.\n• Distortion is typically seen in keratoconus, keratoglobus, corneal ulcers, and corneal abrasions.",
+    "image": "/images/ophthalmology/ch25_fig1.png"
+  },
+  {
+    "id": 5,
+    "question": "A patient presents with the following finding in his eye. Fluorescein staining is done and the eye is observed under cobalt blue light. What would be seen?",
+    "options": [
+      "Ulcer appears bright green.",
+      "Ulcer appears opaque green.",
+      "Normal area appears bright green.",
+      "Normal area appears opaque green."
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A corneal ulcer takes up fluorescein stain and appears brilliant green under normal light or bright green, but when examined under cobalt blue light, it appears opaque green.",
+    "image": "/images/ophthalmology/ch25_fig2.png"
+  },
+  {
+    "id": 6,
+    "question": "A 61-year-old man, known case of diabetes mellitus, presented with headache and eye pain. He also reports difficulty with driving at night. Visual field-testing indicates peripheral vision loss. The ophthalmologist uses the following instrument during his examination of this patient. What is he measuring by using the following instrument?",
+    "options": [
+      "Angle of anterior chamber",
+      "Intraocular pressure",
+      "Corneal density",
+      "Corneal thickness"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The instrument shown is the Schiotz tonometer, used to measure intraocular pressure (IOP).\n• Schiotz tonometry is an indentation tonometer based on the principle that a plunger indents a softer eye more than a harder eye.",
+    "image": "/images/ophthalmology/ch25_fig3.png"
+  },
+  {
+    "id": 7,
+    "question": "Which of the following statements is false regarding the procedure shown in the image?",
+    "options": [
+      "The concept of the procedure was introduced by Goldmann.",
+      "It is used to treat after cataract",
+      "It is based on the Imbert-Fick law",
+      "It is used to investigate glaucoma"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The procedure shown uses an applanation tonometer to measure intraocular pressure (IOP).\n• It is based on the Imbert-Fick law and was introduced by Goldmann (P = W/A).\n• Types include Goldmann tonometer, Perkin's tonometer, pneumatic tonometer, pulse air tonometer, and tono-pen.",
+    "image": "/images/ophthalmology/ch25_fig4.png"
+  },
+  {
+    "id": 8,
+    "question": "A patient recently underwent LASIK surgery for his myopia. He is now complaining of headaches and eye pain. Identify the test being performed on him.",
+    "options": [
+      "Pachymetry",
+      "Tonometry",
+      "Auto Refractometry",
+      "A Scan"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The test/instrument shown is a dynamic contour tonometer (such as the Pascal tonometer), which measures IOP unaffected by corneal thickness, making it the tonometer of choice for post-LASIK patients.",
+    "image": "/images/ophthalmology/ch25_fig5.png"
+  },
+  {
+    "id": 9,
+    "question": "You can use any of the following to estimate the visual field of a patient except:",
+    "options": [
+      "Confrontation method",
+      "Campimetry",
+      "Octopus Fieldmaster",
+      "Optical coherence tomography"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Optical coherence tomography (OCT) is a non-invasive imaging technique used to visualize retinal cross-sections, not for estimating visual fields.\n• Perimetry tests are used for visual field estimation (e.g., Confrontation, Lister's, Campimetry, Goldmann, Octopus Fieldmaster, Humphrey Field Analyzer)."
+  },
+  {
+    "id": 10,
+    "question": "Which among the following phases indicate complete filling of the retinal arterioles and capillaries on fundus fluorescein angiography?",
+    "options": [
+      "Pre-arterial phase",
+      "Arterial phase",
+      "Arterio-venous phase",
+      "Venous phase"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Complete filling of retinal arterioles and capillaries is seen in the arterio-venous phase of fundus fluorescein angiography (FFA)."
+  },
+  {
+    "id": 11,
+    "question": "A 55-year-old patient with diabetes presents with complaints of dark floating spots and flashes of light in her left eye. Optical coherence tomography of the left eye is given in the image below. Identify the pathology.",
+    "options": [
+      "Vitreomacular adhesion",
+      "Partial thickness macular hole",
+      "Full thickness macular hole",
+      "Vitreomacular traction"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The OCT image shows vitreomacular traction with detached posterior vitreous membrane and foveal traction.",
+    "image": "/images/ophthalmology/ch25_fig6.png"
+  },
+  {
+    "id": 12,
+    "question": "A 50-year-old female, who is a known case of type 2 diabetes, is undergoing serial electroretinograms to monitor disease progression. The following finding was obtained from her recent test. What does the wave marked by the arrow indicate?",
+    "options": [
+      "Wave due to photoreceptors",
+      "Wave from rods and cones",
+      "Activity of bipolar cells",
+      "Metabolic activity of pigment epithelium"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The wave marked with the arrow is the \"B\" wave, which represents the activity of bipolar cells in electroretinography (ERG).",
+    "image": "/images/ophthalmology/ch25_fig7.png"
+  },
+  {
+    "id": 13,
+    "question": "You would classify the electrooculography (EOG) of a patient as subnormal if the Arden ratio is less than ________.",
+    "options": [
+      "< 185",
+      "< 150",
+      "< 125",
+      "< 100"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• An EOG Arden ratio of less than 150 is classified as subnormal.\n• Normal curve: 185 or above\n• Subnormal curve: < 150\n• Flat curve: < 125"
+  },
+  {
+    "id": 14,
+    "question": "You can use 'A' scan for all of the following except:",
+    "options": [
+      "IOL power calculation",
+      "Anterior chamber depth",
+      "Thickness of intra ocular mass",
+      "Assessment of vitreous hemorrhage"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Assessment of vitreous hemorrhage is performed using a B-scan, not an A-scan."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following is false regarding the instrument in the image?",
+    "options": [
+      "It is used to test macular function",
+      "It is used to measure vertical, horizontal tropias, and phorias",
+      "It cannot be used to measure cyclodeviation",
+      "It is based on diplopic projection"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The image shows a Maddox rod, which is used to test for horizontal and vertical deviations and, in conjunction with another Maddox rod, for cyclodeviations.",
+    "image": "/images/ophthalmology/ch25_fig8.png"
+  },
+  {
+    "id": 16,
+    "question": "A woman came to the OPD due to blurring of vision while working on her laptop. Retinoscopy was performed at 1 m without cycloplegia. The red reflex moves in the same direction as the retinoscope. Which of the following refractive errors is not possible in this patient?",
+    "options": [
+      "1D myopia",
+      "Hypermetropia",
+      "0.5D myopia",
+      "Emmetropia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A patient with 1D myopia would exhibit no movement of the red reflex when retinoscopy is performed from a distance of 1m without cycloplegia (since the far point corresponds to the 1m working distance)."
+  },
+  {
+    "id": 17,
+    "question": "You can use keratometry for all of the following except:",
+    "options": [
+      "Estimating corneal astigmatism",
+      "Measuring the curvature of cornea",
+      "Calculating the power of the intraocular lens (IOL)",
+      "Calculating the power of lens in spectacles"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Keratometry (ophthalmometry) is not used to calculate the power of lenses in spectacles."
+  },
+  {
+    "id": 18,
+    "question": "An old man comes to the OPD for an annual eye exam. The ophthalmologist examines his fundus as shown below. Identify the procedure.",
+    "options": [
+      "Direct ophthalmoscopy",
+      "Distant direct ophthalmoscopy",
+      "Indirect ophthalmoscopy",
+      "Retinoscopy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The procedure shown is direct ophthalmoscopy, which is used to visualize the fundus.",
+    "image": "/images/ophthalmology/ch25_fig9.png"
+  },
+  {
+    "id": 19,
+    "question": "Which of the following statements is false about direct ophthalmoscopy?",
+    "options": [
+      "Magnification is 15 times.",
+      "There is no stereopsis.",
+      "The type of image formed is real and inverted.",
+      "A condensing lens is not needed."
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Direct ophthalmoscopy produces a virtual and erect image rather than real and inverted.\n• It provides a magnification of approximately 15x.\n• Stereopsis is absent and no condensing lens is required."
+  },
+  {
+    "id": 20,
+    "question": "Which among the following statements is false regarding the procedure shown in the image?",
+    "options": [
+      "The principle is to make eye emmetropic.",
+      "Image is real, inverted, and magnified.",
+      "+20 D lens used.",
+      "It may be done even in patient's with a hazy media."
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The procedure shown is indirect ophthalmoscopy.\n• Its underlying optical principle is to make the examined eye highly myopic using a convex lens (commonly +20D).\n• The image formed is real, inverted, and magnified, and it can be performed in patients with hazy media due to strong inbuilt illumination."
+  },
+  {
+    "id": 21,
+    "question": "Which of the following can you assess using Holmgren's wool-matching test?",
+    "options": [
+      "Visual field",
+      "Visual acuity",
+      "Color vision",
+      "Refraction"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Holmgren's wool-matching test is used for the assessment of color vision.\n• Other tests for color vision include Ishihara pseudo-isochromatic charts, Hardy-Rand-Rittler test, City University test, and Farnsworth Munsell 100 hue test."
+  },
+  {
+    "id": 22,
+    "question": "What is the name of the dye in the strip?",
+    "options": [
+      "Fluorescein",
+      "Rose Bengal",
+      "Indocyanine Green",
+      "Lissamine Green"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The dye shown on the strip is lissamine green, typically used at 1% concentration.\n• Lissamine green stains dead and degenerate cells without staining healthy epithelial cells or causing stinging like Rose Bengal, making it useful to diagnose ocular surface disease."
+  },
+  {
+    "id": 23,
+    "question": "The device shown below cannot be used in the management of which of the following?",
+    "options": [
+      "Retinoblastoma",
+      "Retinal break",
+      "Impending corneal perforation",
+      "Pars planitis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The device shown is a cryoprobe, which is used in treatments such as peripheral retinopexy for retinal breaks, anterior retinoblastoma, and cyclocryotherapy for pars planitis and end-stage glaucoma.\n• It is not used for managing impending corneal perforation."
+  },
+  {
+    "id": 24,
+    "question": "The following image indicates:",
+    "options": [
+      "Trochlear nerve palsy",
+      "Lateral rectus palsy",
+      "Internuclear ophthalmoplegia",
+      "Occulomotor palsy"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The image demonstrates features characteristic of oculomotor nerve palsy.\n• Features include ptosis from LPS weakness, abduction and depression in primary position due to unopposed action of lateral and superior oblique muscles, and a dilated pupil with defective accommodation due to parasympathetic involvement.\n• Limited adduction, elevation, and depression result from ipsilateral paralysis of the medial rectus, inferior oblique, and inferior rectus."
+  },
+  {
+    "id": 25,
+    "question": "Photostress test is used to differentiate between:",
+    "options": [
+      "Macula and optic nerve disease",
+      "Cataract and glaucoma",
+      "Lens and cornea",
+      "Retina and vitreal pathologies"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The photostress test differentiates between diseases involving the macula and those involving the optic nerve.\n• In macular diseases, photopigments are damaged and pigment regeneration is delayed, prolonging recovery time after exposure to a bright light.\n• Recovery time is unaffected in normal individuals and those with optic nerve disease."
+  }
+]

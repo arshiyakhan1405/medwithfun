@@ -1,0 +1,255 @@
+[
+  {
+    "id": 1,
+    "question": "An adolescent male patient presented with pain in the calf muscles on exercise. On biopsy, an excessive amount of glycogen was found to be present in the muscle. What is the most likely enzyme deficiency?",
+    "options": [
+      "Muscle-debranching enzyme",
+      "Phosphofructokinase 1",
+      "Glucose 6 phosphatase",
+      "Muscle glycogen phosphorylase"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical presentation of exercise-induced calf pain and excessive muscle glycogen points to McArdle's disease.\n• McArdle's disease is caused by a deficiency of muscle glycogen phosphorylase.\n• This leads to an inability to break down glycogen in muscles, resulting in high glycogen content, vacuolar myopathy, poor exercise tolerance, and low blood lactate after exercise."
+  },
+  {
+    "id": 2,
+    "question": "Alkali disease of livestock is caused by an excess of which of the following minerals?",
+    "options": [
+      "Selenium",
+      "Manganese",
+      "Molybdenum",
+      "Iron"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Alkali disease is a form of chronic selenium poisoning in livestock.\n• It occurs when animals consume moderate levels of selenium over weeks to months.\n• Common clinical signs include loss of hair from the mane and tail, emaciation, hoof lesions, and lameness."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following types of collagens is involved in wound healing?",
+    "options": [
+      "Type II",
+      "Type III",
+      "Type IV",
+      "Type V"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Type III collagen is predominantly synthesized in the early stages of wound healing.\n• It is subsequently replaced by type I collagen as healing and remodeling progress.\n• Tensile strength increases as disorganized collagen is degraded and reformed with covalent cross-links."
+  },
+  {
+    "id": 4,
+    "question": "An infant is brought with a history of vomiting and poor feeding. A musty odor is noted in the baby. Guthrie test was done and it was found to be positive. All are true regarding this disease except",
+    "options": [
+      "Phenylalanine hydroxylase enzyme defect",
+      "White patch of hair due to tryptophan deficiency",
+      "Phenylacetate positive in urine",
+      "Mental retardation is present"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical presentation of vomiting, poor feeding, musty odor, and positive Guthrie test points to Phenylketonuria (PKU).\n• PKU is caused by a deficiency of phenylalanine hydroxylase, not tryptophan deficiency.\n• Findings include mental retardation, seizures, microcephaly, tremor, and hypopigmentation (fair hair and blue eyes)."
+  },
+  {
+    "id": 5,
+    "question": "In a reaction, the substrate is available in a concentration that is 1000 times the Km value of the enzyme. After 9 minutes of reaction, 1% of substrate is converted to product (12 microgram/ml). If the concentration of the enzyme is changed to 1/3 and concentration of substrate is doubled, what is the time taken to convert the substrate into the same amount of product i.e. 12 microgram/ml?",
+    "options": [
+      "9 minutes",
+      "4.5 minutes",
+      "27 minutes",
+      "13.5 minutes"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• At substrate concentrations 1000 times greater than Km, the reaction follows zero-order kinetics and proceeds at Vmax.\n• Doubling the substrate concentration does not change the velocity, which remains at Vmax.\n• When enzyme concentration is reduced to 1/3rd, the reaction velocity (Vmax) also decreases to 1/3rd.\n• Since velocity is inversely proportional to time for a fixed product amount, the time taken is tripled: 9 minutes × 3 = 27 minutes."
+  },
+  {
+    "id": 6,
+    "question": "The best method to measure HbA1C is ________",
+    "options": [
+      "Isoelectric focusing",
+      "Affinity chromatography",
+      "Ion exchange chromatography",
+      "Electrophoresis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Ion-exchange chromatography is considered the standard or best method to measure HbA1c.\n• It relies on charge-charge interactions between proteins and the stationary phase.\n• Glycated hemoglobin fractions separate based on differences in ionic charge compared to normal adult hemoglobin."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following is the best screening investigation for metabolic disorders?",
+    "options": [
+      "Western blot",
+      "Tandem mass spectrometry",
+      "PCR",
+      "Gel electrophoresis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Tandem mass spectrometry (MS-MS) is the gold standard and technique of choice for newborn screening of inherited metabolic disorders.\n• It allows simultaneous detection and quantification of multiple amino acids, fatty acids, and acylcarnitines.\n• It helps detect conditions like phenylketonuria, maple syrup urine disease, and organic acidemias."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following enzyme activity decreases in fasting?",
+    "options": [
+      "Hormone-sensitive lipase",
+      "Glycogen phosphorylase",
+      "Pyruvate carboxylase",
+      "Phosphofructokinase 1"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• During fasting, insulin levels are low, which leads to the downregulation and inhibition of phosphofructokinase-1, a key glycolytic enzyme.\n• Conversely, hormone-sensitive lipase, glycogen phosphorylase, and pyruvate carboxylase activities are increased during fasting to promote lipolysis, glycogenolysis, and gluconeogenesis."
+  },
+  {
+    "id": 9,
+    "question": "Fluoroacetate is a component of pesticides. Which of the following metabolic pathways is inhibited by this compound?",
+    "options": [
+      "TCA cycle",
+      "Glycolytic pathway",
+      "Oxidative phosphorylation",
+      "ETC"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Fluoroacetate is metabolized to fluoroacetyl-CoA, which condenses with oxaloacetate to form fluorocitrate.\n• Fluorocitrate non-competitively inhibits the TCA cycle enzyme aconitase.\n• This inhibition causes a massive accumulation of citrate and halts the citric acid cycle."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following does not require 5' capping?",
+    "options": [
+      "tRNA of Alanine",
+      "U6 snRNA",
+      "mRNA for Histone",
+      "siRNA"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Transfer RNA (tRNA) and ribosomal RNA (rRNA) do not undergo 5' capping.\n• Capping is a characteristic modification specific to mRNA molecules and certain snRNAs to protect them from exonuclease degradation.\n• tRNAs are structurally stable without a 5' cap."
+  },
+  {
+    "id": 11,
+    "question": "Vitamin K in its coenzyme form is regenerated by the enzyme _____",
+    "options": [
+      "Glutathione reductase",
+      "Quinone reductase",
+      "Vitamin K reductase",
+      "Epoxide reductase"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Vitamin K epoxide is converted back to its active hydroquinone coenzyme form by the enzyme epoxide reductase (vitamin K epoxide reductase).\n• This regeneration step is crucial for continuous gamma-carboxylation of clotting factors.\n• Epoxide reductase can also reduce quinone directly to hydroquinone."
+  },
+  {
+    "id": 12,
+    "question": "Identify the phenomenon shown below",
+    "options": [
+      "Translation",
+      "Transformation",
+      "Complementation",
+      "Conjugation"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The question refers to alpha-complementation used in blue-white screening assays for recombinant vectors.\n• In this process, mutant host cells expressing part of beta-galactosidase are complemented by the vector to restore enzyme activity.\n• Active enzyme cleaves X-gal to produce blue colonies, whereas disrupted genes form white colonies.",
+    "image": "/images/pyqs/ch32_fig1.png"
+  },
+  {
+    "id": 13,
+    "question": "A middle-aged woman presents with fissured tongue and peripheral neuropathy. Investigations showed reduced glutathione reductase activity. Which vitamin deficiency is the likely cause of this?",
+    "options": [
+      "Vitamin B1",
+      "Vitamin B2",
+      "Vitamin B6",
+      "Vitamin B12"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Riboflavin (Vitamin B2) deficiency manifests as cheilosis, glossitis (fissured tongue), corneal vascularization, and seborrheic dermatitis.\n• Erythrocyte glutathione reductase activity (stimulated by FAD in vitro) is the standard functional assay used to assess riboflavin nutritional status."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following enhances iron absorption?",
+    "options": [
+      "Vitamin A",
+      "Vitamin C",
+      "Thiamine",
+      "Riboflavin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Vitamin C (ascorbic acid) enhances iron absorption by reducing ferric iron (Fe3+) to its more soluble ferrous form (Fe2+).\n• This reduction facilitates uptake across the intestinal mucosal brush border.\n• Conversely, calcium, tannins, and phytates inhibit dietary iron absorption."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following does not favor euchromatin formation due to changes occurring at cytosine residues at CpG islands in DNA?",
+    "options": [
+      "Methylation",
+      "Phosphorylation",
+      "Alkylation",
+      "Sumoylation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• DNA methylation at CpG islands involves the addition of methyl groups to cytosine residues.\n• This epigenetic modification typically leads to transcriptional gene silencing and chromatin condensation into heterochromatin, hindering euchromatin formation."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following techniques is based on RNA?",
+    "options": [
+      "RT PCR",
+      "Sanger's technique",
+      "Next generation sequencing",
+      "Western blot"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Reverse transcription PCR (RT-PCR) is an RNA-based technique used to quantify mRNA levels.\n• It first converts mRNA into complementary DNA (cDNA) using reverse transcriptase before amplification.\n• Sanger sequencing and Southern blotting are DNA-based, Western blot is protein-based, and Northern blot is RNA-based."
+  },
+  {
+    "id": 17,
+    "question": "Vitamin C cannot be produced in humans due to lack of",
+    "options": [
+      "L- gulonolactone oxidase",
+      "Xylitol reductase",
+      "Pyruvate dehydrogenase",
+      "UDP glucose dehydrogenase"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Humans and other primates lack the enzyme L-gulonolactone oxidase required to synthesize ascorbic acid (Vitamin C).\n• As a result, ascorbic acid cannot be endogenously produced and must be obtained entirely through the diet."
+  },
+  {
+    "id": 18,
+    "question": "Klenow fragment lacks the activity of",
+    "options": [
+      "3'→5' Exonuclease",
+      "5'→3' Exonuclease",
+      "5'→3' DNA polymerase",
+      "3'→5' DNA polymerase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The Klenow fragment is a large protein fragment produced when DNA polymerase I is proteolytically cleaved.\n• It retains 5'→3' DNA polymerase activity and 3'→5' exonuclease (proofreading) activity.\n• It specifically lacks the 5'→3' exonuclease domain of native DNA polymerase I."
+  },
+  {
+    "id": 19,
+    "question": "Child presents with hypotonia and seizures. It was confirmed to be Zellweger syndrome. Which among the following accumulates in brain in this condition?",
+    "options": [
+      "Glucose",
+      "Lactic acid",
+      "Long chain fatty acid",
+      "Triglycerides"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Zellweger syndrome is a peroxisomal disorder caused by defective peroxisome biogenesis.\n• Due to the absence of functional peroxisomes, very long-chain fatty acids (VLCFAs) cannot undergo beta-oxidation.\n• This leads to a pathological accumulation of very long-chain polyenoic/fatty acids in the brain and other tissues."
+  },
+  {
+    "id": 20,
+    "question": "A 12-year-old girl suffers from an inadequately treated type 1 diabetes mellitus. She is currently hyperglycemic. Which of the following is most likely to occur?",
+    "options": [
+      "Glycogenesis in muscle",
+      "Increased protein synthesis",
+      "Increased conversion of fatty acids to acetyl-CoA",
+      "Decreased cholesterol synthesis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• An insulin-deficient state in type 1 diabetes causes uninhibited hormone-sensitive lipase activity in adipose tissue.\n• This results in massive lipolysis, releasing free fatty acids into the bloodstream.\n• The liver converts these excess fatty acids via beta-oxidation into large amounts of acetyl-CoA, which are subsequently routed into ketone bodies."
+  },
+  {
+    "id": 21,
+    "question": "What would be the respiratory quotient if someone is on an exclusive carbohydrate diet?",
+    "options": [
+      "0.7",
+      "0.8",
+      "1",
+      "1.2"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The respiratory quotient (RQ) is the ratio of carbon dioxide produced to oxygen consumed (VCO2 / VO2).\n• For an exclusive carbohydrate diet, the RQ is exactly 1.0 because equal moles of CO2 are produced for every mole of O2 consumed.\n• Protein RQ is ~0.81, and fat RQ is ~0.71."
+  }
+]

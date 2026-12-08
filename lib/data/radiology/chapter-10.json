@@ -1,0 +1,231 @@
+[
+  {
+    "id": 1,
+    "question": "Identify the investigation from the given image?",
+    "options": [
+      "Single-contrast barium meal follow through",
+      "Double-contrast barium enema",
+      "Double-contrast barium meal follow through",
+      "Single-contrast barium enema"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The given radiograph depicts a single-contrast barium enema used for visualizing the large bowel.\n• Single-contrast studies use a positive contrast agent like barium or gastrografin to outline the lumen and identify obstructions or fistulas.\n• Double-contrast studies utilize both positive and negative contrast agents (air/CO2) to enhance visualization of mucosal details and small lesions.",
+    "image": "/images/radiology/ch10_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "You are performing an ultrasound abdomen and notice the below finding. Which of the following conditions is it associated with?",
+    "options": [
+      "Maydel hernia",
+      "Meckel's diverticulum",
+      "Intussusception",
+      "Midgut volvulus"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The ultrasound demonstrates a target sign, which is highly suggestive of intussusception.\n• Intussusception occurs when a portion of the bowel telescopes into an adjacent segment, most commonly ileocolic.\n• Clinical features include cramping abdominal pain, a sausage-shaped mass, and red currant jelly stools.\n• Other ultrasound signs include the pseudokidney sign and the crescent-in-a-doughnut sign.",
+    "image": "/images/radiology/ch10_fig2.png"
+  },
+  {
+    "id": 3,
+    "question": "An infant was brought to the casualty with an incessant cry, abdominal distension, and a history of passing blood-stained stools. Target sign was noted in the right hypochondrium on ultrasonography. What would you expect to see in the barium enema study?",
+    "options": [
+      "Coiled spring appearance",
+      "Raspberry thorn appearance",
+      "Rose thorn appearance",
+      "Saw tooth appearance"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Based on the presentation and target sign, intussusception is diagnosed.\n• A barium enema in intussusception typically shows a coiled spring appearance caused by barium outlining the lumen of the intussusceptum and the surrounding intraluminal space.\n• Raspberry thorn and rose thorn appearances are seen in Crohn's disease, while saw tooth appearance is seen in colonic diverticulosis."
+  },
+  {
+    "id": 4,
+    "question": "A neonate was brought with bilious vomiting. A barium meal study was done and is shown below. What is the likely diagnosis?",
+    "options": [
+      "Midgut volvulus",
+      "Sigmoid volvulus",
+      "Jejunal atresia",
+      "Duodenal atresia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The given clinical scenario and corkscrew sign on barium meal study are suggestive of midgut volvulus.\n• Midgut volvulus is a complication of intestinal malrotation resulting in proximal bowel obstruction.\n• Infants present with bilious vomiting, abdominal pain, and failure to thrive.\n• The corkscrew sign describes the spiraling of the duodenum and jejunum around the mesenteric vessels.",
+    "image": "/images/radiology/ch10_fig3.png"
+  },
+  {
+    "id": 5,
+    "question": "Which of the following conditions is associated with the finding given in the CT abdomen?",
+    "options": [
+      "Midgut volvulus",
+      "Colonic atresia",
+      "Congenital hypertrophic pyloric stenosis",
+      "Duodenal atresia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The CT abdomen demonstrates the whirlpool sign, which is swirling of the mesentery and superior mesenteric vein around the superior mesenteric artery.\n• The whirlpool sign indicates bowel twisting upon itself and is commonly seen in midgut volvulus, caecal volvulus, sigmoid volvulus, and closed-loop bowel obstruction.",
+    "image": "/images/radiology/ch10_fig4.png"
+  },
+  {
+    "id": 6,
+    "question": "Given below is the CT abdomen of a patient who presented with diarrhea. He is most likely to be suffering from _____.",
+    "options": [
+      "Pseudomembranous colitis",
+      "Crohn's disease",
+      "Ulcerative colitis",
+      "Toxic megacolon"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The CT image depicts the accordion sign (or concertina sign), which is characteristic of pseudomembranous colitis.\n• Pseudomembranous colitis is typically caused by Clostridium difficile infection secondary to broad-spectrum antibiotic use.\n• Toxigenic C. difficile produces toxins A and B, causing epithelial damage, yellowish-white plaques, diarrhea, abdominal pain, and leukocytosis.",
+    "image": "/images/radiology/ch10_fig5.png"
+  },
+  {
+    "id": 7,
+    "question": "A 64-year-old man is rushed to the ER with severe abdominal pain, abdominal distension, and obstipation. His erect X-ray abdomen is as shown. Which of the following is the likely diagnosis?",
+    "options": [
+      "Sigmoid volvulus",
+      "Colonic diverticulosis",
+      "Cecal volvulus",
+      "Paralytic ileus"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical scenario and coffee bean sign on the abdominal X-ray are characteristic of sigmoid volvulus.\n• Sigmoid volvulus occurs when the sigmoid colon twists on the sigmoid mesocolon.\n• It can be differentiated from cecal volvulus by the location of the apex and the presence of the swirl sign on imaging.",
+    "image": "/images/radiology/ch10_fig6.png"
+  },
+  {
+    "id": 8,
+    "question": "An elderly man is being evaluated for constipation and the finding seen on imaging studies is given in the image below. What is the probable diagnosis?",
+    "options": [
+      "Sigmoid volvulus",
+      "Ceacal volvulus",
+      "Carcinoma colon",
+      "Intussusception"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical presentation of constipation along with the 'bird of prey' sign on barium enema is highly suggestive of sigmoid volvulus.\n• The bird of prey sign represents smooth tapered narrowing at the point of torsion of the sigmoid colon.\n• Sigmoid volvulus is a common cause of large bowel obstruction characterized by twisting of the sigmoid colon on its mesocolon.",
+    "image": "/images/radiology/ch10_fig7.png"
+  },
+  {
+    "id": 9,
+    "question": "Identify the artery marked by blue arrow.",
+    "options": [
+      "Superior mesenteric artery",
+      "Inferior mesenteric",
+      "Celiac artery",
+      "Intestinal artery"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The artery marked by the blue arrow is the superior mesenteric artery (SMA).\n• The SMA supplies branches to the small intestines, cecum, ascending colon, and part of the transverse colon.\n• It can also be involved in nutcracker syndrome, where the left renal vein is compressed between the abdominal aorta and SMA.",
+    "image": "/images/radiology/ch10_fig8.png"
+  },
+  {
+    "id": 10,
+    "question": "A 24-year-old woman presents with chronic bloody diarrhea and abdominal pain. A barium enema was done and is as shown. What is her likely diagnosis?",
+    "options": [
+      "Ulcerative colitis",
+      "Tuberculosis",
+      "Crohns disease",
+      "Sigmoid volvulus"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical scenario and lead pipe appearance of the colon on barium enema are suggestive of ulcerative colitis.\n• Ulcerative colitis is an inflammatory bowel disease involving superficial mucosal erosions starting from the rectum and extending proximally.\n• Barium studies show loss of haustral markings, resulting in a smooth-walled, cylindrical colon.",
+    "image": "/images/radiology/ch10_fig9.png"
+  },
+  {
+    "id": 11,
+    "question": "A young man presented with weight loss, and recurrent episodes of non-bloody diarrhea for the past 6 months. CT abdomen was done and is shown below. What is the likely diagnosis?",
+    "options": [
+      "Ulcerative colitis",
+      "Crohn's disease",
+      "Tuberculosis",
+      "Carcinoma caecum"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario and comb sign on the CT abdomen are suggestive of Crohn's disease.\n• The comb sign refers to the hypervascular appearance of the mesentery with fibrofatty proliferation and perivascular inflammatory infiltration of the intestinal arcades.",
+    "image": "/images/radiology/ch10_fig10.png"
+  },
+  {
+    "id": 12,
+    "question": "A 30-year-old woman presented with a low-grade fever associated with loss of appetite and weight loss. A barium meal follow-through was done and is as shown. What is the probable diagnosis?",
+    "options": [
+      "Ileocaecal TB",
+      "Colonic diverticulosis",
+      "Crohn's disease",
+      "Carcinoma caecum"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical scenario and barium study findings are suggestive of ileocaecal tuberculosis.\n• Barium meal follow-through features include dilatation of the proximal ileum, narrowed terminal ileum (string sign), gooseneck ileus, and shrunken caecum.\n• The ileocaecal junction is the most common site of gastrointestinal tuberculosis.",
+    "image": "/images/radiology/ch10_fig11.png"
+  },
+  {
+    "id": 13,
+    "question": "Which of the following signs is seen on barium studies in patients with ileocaecal TB?",
+    "options": [
+      "Fleischner sign",
+      "Frimann Dahl's sign",
+      "Diamond sign",
+      "Target sign"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Fleischner sign in ileocaecal tuberculosis describes a widely gaping, thickened, patulous ileocaecal valve alongside a narrowed and ulcerated terminal ileum.\n• Other findings include terminal ileum narrowing, proximal ileum dilatation, and a conical caecum.\n• Intestinal TB frequently affects the ileocaecal junction and presents with chronic right iliac fossa pain and weight loss."
+  },
+  {
+    "id": 14,
+    "question": "String sign on radiological imaging is seen in all of the following conditions except?",
+    "options": [
+      "Ileocaecal tuberculosis",
+      "Hypertrophic pyloric stenosis",
+      "Crohn's disease",
+      "Ulcerative colitis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• String sign is not seen in ulcerative colitis.\n• It refers to a thin, string-like appearance of a severely narrowed bowel loop caused by spasms, edema, inflammation, or ulceration.\n• It is commonly seen in Crohn's disease (string sign of Kantor), hypertrophic pyloric stenosis, and ileocaecal tuberculosis."
+  },
+  {
+    "id": 15,
+    "question": "A 59-year-old man is being evaluated for a change in bowel habits associated with abdominal discomfort. A barium enema study was done and is shown below. What is the likely diagnosis of this patient?",
+    "options": [
+      "Ileocaecal TB",
+      "Irritable bowel syndrome",
+      "Carcinoma colon",
+      "Sigmoid diverticulosis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical scenario and the 'apple core appearance' on barium enema are diagnostic of carcinoma colon.\n• Apple core sign describes a short segment of irregular circumferential stricture involving the large bowel with shouldered margins.\n• Colonoscopy is the investigation of choice, and CT is used for staging.",
+    "image": "/images/radiology/ch10_fig12.png"
+  },
+  {
+    "id": 16,
+    "question": "A barium enema study of a patient is given below. What is the likely diagnosis?",
+    "options": [
+      "Colonic diverticulosis",
+      "Crohn's disease",
+      "Colonic cancer",
+      "Ulcerative colitis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The barium enema study shows a saw tooth appearance suggestive of colonic diverticulosis.\n• Colonic diverticula are false diverticula formed by mucosa herniating through defects in the muscularis layer where nutrient arteries enter.\n• Diverticulosis is most common in the sigmoid colon and descending colon.",
+    "image": "/images/radiology/ch10_fig13.png"
+  },
+  {
+    "id": 17,
+    "question": "A two-day-old neonate with abdominal distension and failure to pass meconium underwent a barium enema study, as shown below. What is the most probable diagnosis?",
+    "options": [
+      "Anal atresia",
+      "Hirschsprung's disease",
+      "Meconium ileus",
+      "Toxic megacolon"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario and barium enema showing a dilated right colon with a transition zone in the mid-descending colon are suggestive of Hirschsprung's disease.\n• Hirschsprung's disease is characterized by agangliosis (absence of ganglion cells) in the distal colon and rectum.\n• Water-soluble contrast enema shows a narrow aganglionic segment, conical transition zone, and dilated proximal bowel."
+  },
+  {
+    "id": 18,
+    "question": "A newborn presented with severe respiratory distress soon after birth. A chest X-ray was done and is shown below. What is the most probable diagnosis?",
+    "options": [
+      "Bronchogenic cyst",
+      "Congenital diaphragmatic hernia",
+      "Congenital cystic adenomatoid malformation",
+      "Cystic teratoma"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A newborn presenting with respiratory distress and chest X-ray showing bowel loops in the thoracic cavity has a congenital diaphragmatic hernia (CDH).\n• CDH results from a failure to close the pleuroperitoneal canal during gestation, most commonly presenting as a Bochdalek hernia on the left side.\n• Findings include bowel loops in the thorax and mediastinal shift."
+  }
+]

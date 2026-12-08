@@ -1,0 +1,111 @@
+[
+  {
+    "id": 1,
+    "question": "What is 'mental retardation' now called according to the American Psychiatric Association in its revision of DSM-5?",
+    "options": [
+      "Feeble mindedness",
+      "Mental subnormality",
+      "Intellectual disability",
+      "Intellectually challenged"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to DSM-5 by the American Psychiatric Association, the term 'mental retardation' has been officially renamed to 'Intellectual disability'."
+  },
+  {
+    "id": 2,
+    "question": "A psychiatry resident is counseling the parents of a teenager with Fragile X syndrome. On evaluation, the boy has an IQ of 40. Which of the following is true?",
+    "options": [
+      "He will be classified as having mild intellectual disability",
+      "His mental age is between 6-8 years",
+      "He will require continous supervision and care",
+      "He will be able to study till about 4th grade"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• An IQ of 40 falls in the range of moderate intellectual disability (35-49).\n• Moderate intellectual disability is characterized by a mental age of 6-8 years (or 3-6 years depending on specific sub-classification benchmarks, but aligns with moderate ID categories such as trainability and education up to 2nd class, though specific text charts associate an IQ of 40 with a mental age of 6-8 years or equivalent developmental levels).\n• They can do unskilled and semiskilled work under supervision.\n• They are trainable and can study up to 2nd class."
+  },
+  {
+    "id": 3,
+    "question": "According to DSM-5, which of the following is not true about intellectual disability?",
+    "options": [
+      "Limitation in intellectual functioning",
+      "Limitation in adaptive behaviour",
+      "Has to have onset in the developmental period",
+      "Classification of severity based on IQ scores"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• According to DSM-5, the classification of severity of intellectual disability is assessed by deficits in adaptive functioning, not IQ scores.\n• The three core diagnostic criteria include limitations in intellectual functioning, limitations in adaptive behavior, and onset during the developmental period."
+  },
+  {
+    "id": 4,
+    "question": "A child with intellectual disability was found to have the following pedigree chart. Which of the following disorders is this child most likely to be suffering from?",
+    "options": [
+      "Klinefelter's syndrome",
+      "Fragile-X syndrome",
+      "Lesch-Nyhan syndrome",
+      "Hurler's syndrome"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The given pedigree chart describes an X-linked recessive disorder.\n• Lesch-Nyhan syndrome is an X-linked recessive disorder associated with intellectual disability, caused by a mutation in the HPRT gene leading to increased uric acid production and hyperuricemia.",
+    "image": "/images/psychiatry/ch28_fig1.png"
+  },
+  {
+    "id": 5,
+    "question": "A 2-year-old child with a history of developmental delay is referred for assessment of her cognitive skills. Which of the following intelligence tests will you use in this situation?",
+    "options": [
+      "Wechsler Intelligence Test for Children",
+      "Stanford-Binet Intelligence Scale",
+      "Wechsler Preschool and Primary Scale of Intelligence-Revised",
+      "Kaufman Assessment Battery for Children"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The Stanford-Binet Intelligence Scale, Fourth Edition can be administered to younger children starting from age 2 years.\n• Wechsler Preschool and Primary Scale of Intelligence (WPPSI) is used for ages 3 to 6 years.\n• Wechsler Intelligence Scale for Children (WISC) is used for ages 6 to 16 years."
+  },
+  {
+    "id": 6,
+    "question": "In a child with intellectual disability, which of the following therapies can be used to teach daily and basic activities?",
+    "options": [
+      "Cognitive behavioural therapy",
+      "Punishment or re-enforcement",
+      "Psychodynamic therapy",
+      "Contingency management"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Contingency management is used in children with intellectual disabilities to teach daily and basic activities.\n• It is based on reinforcing desired behaviors to modify and improve adaptive skills.\n• Punishment is not used."
+  },
+  {
+    "id": 7,
+    "question": "An 8-year-old boy is brought to OPD with complaints of difficulty in understanding written language, making frequent spelling mistakes and poor academic performance. Which of the following is the diagnosis?",
+    "options": [
+      "ADHD",
+      "Heller's syndrome",
+      "Autism",
+      "Learning disability"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical history of difficulty understanding written language, frequent spelling mistakes, and poor academic performance in an 8-year-old child is indicative of a specific learning disability.\n• According to ICD-11, these include impairments in reading (dyslexia), written expression (dysgraphia), and mathematics (dyscalculia)."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following is not included under specific learning disorder?",
+    "options": [
+      "Reading disorder",
+      "Expressive speech disorder",
+      "Disorder of written expression",
+      "Mathematics disorder"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Specific learning disorder does not include expressive speech disorders.\n• Expressive speech disorder is classified under communication disorders.\n• Reading disorder, mathematics disorder, and disorder of written expression are all components of specific learning disorders."
+  },
+  {
+    "id": 9,
+    "question": "A child in third grade was brought to the clinic with complaints of poor performance at school. On evaluation, the child was curious and bright and had a large oral vocabulary, but struggled to write even his name without reversing some of the letters. He wrote 'luc' for lunch, and 'sak' for snack. He also found it extremely difficult to read simple passages and to pronounce multi-syllable words. What is the most likely diagnosis?",
+    "options": [
+      "Dysphonia",
+      "Dyscalculia",
+      "Dyslexia",
+      "Dysmetria"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The given clinical scenario is suggestive of dyslexia, which involves significant deficits in reading fluency, word recognition, poor decoding, and spelling difficulties.\n• Dysphonia is a voice disorder related to physical problems with the vocal cords.\n• Dyscalculia is a deficit in learning arithmetic and mathematical processing."
+  }
+]

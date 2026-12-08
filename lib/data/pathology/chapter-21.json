@@ -1,0 +1,346 @@
+[
+  {
+    "id": 1,
+    "question": "The peripheral smear of a patient with chronic fatigue is shown below. This marked finding is seen in all of the conditions except",
+    "options": [
+      "Sickle cell anemia",
+      "Hereditary spherocytosis",
+      "Paroxysmal nocturnal hemoglobinuria",
+      "Thalassemia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The peripheral smear shows Howell-Jolly bodies which are nuclear remnants within red blood cells.\n• Howell-Jolly bodies are typically seen in asplenia or hyposplenism.\n• Conditions associated with Howell-Jolly bodies include sickle cell anemia (due to autosplenectomy), hereditary spherocytosis, and post-splenectomy states in thalassemia.\n• They are not a feature of paroxysmal nocturnal hemoglobinuria (PNH).",
+    "image": "/images/pathology/ch21_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "Match the types of thalassemia with their most common mutations.",
+    "options": [
+      "1-C, 2-A, 3-B",
+      "1-C, 2-B, 3-A",
+      "1-A, 2-B, 3-C",
+      "1-B, 2-A, 3-C"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Beta-plus thalassemia is commonly caused by splicing mutations.\n• Beta-zero thalassemia is commonly caused by chain terminator mutations (nonsense, frameshift).\n• Alpha-thalassemia is commonly caused by gene deletions."
+  },
+  {
+    "id": 3,
+    "question": "Which chromosome is affected in alpha-thalassemia?",
+    "options": [
+      "16",
+      "11",
+      "6",
+      "12"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Chromosome 16 contains a pair of alpha-globin genes which are affected in alpha-thalassemia resulting in decreased synthesis of alpha chains.\n• Beta-globin genes are located on chromosome 11."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following statements is false regarding alpha-thalassemia?",
+    "options": [
+      "Free beta and gamma chains are more soluble than free alpha chains",
+      "Beta tetramer is known as HbH",
+      "alpha chains are coded by a pair of genes",
+      "Hb Barts is the most severe form"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Alpha chains are coded by 4 genes (two pairs) located on chromosome 16, not just a pair.\n• Free beta and gamma chains are more soluble than free alpha chains and form more stable homotetramers (HbH and Hb Barts).\n• Hydrops fetalis caused by Hb Barts is the most severe form of alpha-thalassemia resulting from deletion of all 4 alpha-globin genes."
+  },
+  {
+    "id": 5,
+    "question": "A woman with an obstetric score of G3P2A0Lo, in a consanguineous marriage, delivered a hydropic stillborn at 32 weeks of gestation. Further evaluation revealed the presence of Hb Barts in the fetal blood. Which of the following globin chains tetramer is found in this condition?",
+    "options": [
+      "alpha 4",
+      "beta 4",
+      "gamma 4",
+      "delta 4"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Hb Barts is a tetramer of gamma-globin chains (gamma4).\n• It is seen in newborns with alpha-thalassemia major (hydrops fetalis), characterized by the complete absence of alpha chain production.\n• Hb Barts has a very high affinity for oxygen leading to severe intrauterine hypoxia and stillbirth."
+  },
+  {
+    "id": 6,
+    "question": "A 26-year-old Chinese translator presents with fever, jaundice and splenomegaly. His Hb is 6 g% and peripheral smear with brilliant cresyl blue is given below. Which of the following globin chains would you expect to see in this patient?",
+    "options": [
+      "alpha 4",
+      "beta 4",
+      "gamma 4",
+      "delta 4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario and peripheral smear showing golf ball cells (HbH inclusions) are suggestive of HbH disease, a form of alpha-thalassemia.\n• In HbH disease, there is an inactivation of 3 out of 4 alpha-globin alleles, causing an excess of beta-globin chains which form beta4 tetramers (HbH).\n• HbH precipitates inside red blood cells, forming inclusion bodies that lead to increased splenic sequestration and phagocytosis.",
+    "image": "/images/pathology/ch21_fig2.png"
+  },
+  {
+    "id": 7,
+    "question": "A patient has a HbA2 of 3% and HbF of 97%. A peripheral blood smear is taken. Which of the following blood pictures will be seen in this patient?",
+    "options": [
+      "1, 2 and 3",
+      "1 and 2",
+      "2 and 3",
+      "1 and 3"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The findings of HbA2 3% and HbF 97% are indicative of thalassemia major (beta-thalassemia major).\n• Hematological findings in thalassemia major include anisopoikilocytosis, target cells (codocytes), nucleated RBCs, dacrocytes, basophilic stippling, and polychromatophilic cells."
+  },
+  {
+    "id": 8,
+    "question": "Given below is the hemogram of a patient. Calculate the Mentzer index.",
+    "options": [
+      "10",
+      "12",
+      "30",
+      "6"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Mentzer index is calculated as MCV (fL) / TRBC (millions/mm3).\n• With MCV = 60 and TRBC = 6, the Mentzer index is 60/6 = 10.\n• A Mentzer index of less than 13 strongly suggests beta-thalassemia trait, while a value greater than 14 suggests iron deficiency anemia.",
+    "image": "/images/pathology/ch21_fig3.png"
+  },
+  {
+    "id": 9,
+    "question": "The following test was performed with blood sample from a patient with anaemia. What is this test used for?",
+    "options": [
+      "Detection of sickle cell trait",
+      "Screening of thalassemia",
+      "Confirmatory test for hereditary spherocytosis",
+      "Bedside diagnostic test for PNH"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The image depicts NESTROFT (Naked Eye Single Tube Red cell Osmotic Fragility test), which is a useful screening tool for thalassemia, especially in resource-limited settings.\n• The principle relies on the decreased osmotic fragility of red blood cells in thalassemia.",
+    "image": "/images/pathology/ch21_fig4.png"
+  },
+  {
+    "id": 10,
+    "question": "A couple with a family history of thalassemia comes for genetic counselling. Their HPLC reports are given below. What is the risk of their offspring having thalassemia major?",
+    "options": [
+      "0",
+      "25",
+      "50",
+      "75"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Based on typical HPLC patterns, if one partner is normal and the other has beta-thalassemia minor, the risk of their offspring having full-blown thalassemia major is 0%.\n• Beta-thalassemia minor is inherited in an autosomal recessive manner, requiring both parents to be carriers for an affected offspring.",
+    "image": "/images/pathology/ch21_fig5.png"
+  },
+  {
+    "id": 11,
+    "question": "A 25-year old man presents with chronic anemia and gall stones. His family history is significant for a similar illness. His peripheral blood smear is given below. What is the mode of the inheritance of the given clinical condition?",
+    "options": [
+      "Autosomal dominant",
+      "Autosomal recessive",
+      "X-linked dominant",
+      "X-linked recessive"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical presentation of chronic anemia, gallstones, family history, and spherocytes on peripheral smear points towards hereditary spherocytosis.\n• Hereditary spherocytosis is primarily inherited in an autosomal dominant manner.\n• It is characterized by structural red blood cell membrane defects leading to splenic sequestration and destruction.",
+    "image": "/images/pathology/ch21_fig6.png"
+  },
+  {
+    "id": 12,
+    "question": "What is the most common protein deficiency associated with hereditary spherocytosis?",
+    "options": [
+      "Spectrin",
+      "Ankyrin",
+      "Actin",
+      "Glycophorin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Ankyrin deficiency is the most common protein abnormality in hereditary spherocytosis (HS).\n• Spectrin is the chief protein component of the RBC membrane skeleton and its deficiency is the most severe.\n• Band 3 and protein 4.1 are other membrane proteins involved in structural linkages with the cytoskeleton."
+  },
+  {
+    "id": 13,
+    "question": "The peripheral smear of a patient with anaemia, jaundice and splenomegaly shows pincer cells. Which protein deficiency is responsible for this finding?",
+    "options": [
+      "α spectrin",
+      "Ankyrin",
+      "Band 3",
+      "Band 4.1"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Pincer cells or mushroom cells are characteristic red blood cell abnormalities seen in hereditary spherocytosis.\n• This specific cell morphology is commonly associated with a deficiency of cytoskeletal protein band 3.\n• Band 3 acts as an important transmembrane anion exchanger in red blood cells."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following features would you least expect to see in a patient with hereditary spherocytosis?",
+    "options": [
+      "Pallor",
+      "Gallstones",
+      "Splenomegaly",
+      "Hemoglobinuria"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Hereditary spherocytosis is characterized by extravascular hemolysis, resulting in anemia, jaundice, and splenomegaly.\n• Hemoglobinuria is a classic feature of intravascular hemolysis, not extravascular hemolysis.\n• Pigment gallstones commonly form due to chronic unconjugated hyperbilirubinemia from red cell destruction."
+  },
+  {
+    "id": 15,
+    "question": "What is the life span of affected red cells in patients with hereditary spherocytosis?",
+    "options": [
+      "10-20 days",
+      "20-30 days",
+      "30-60 days",
+      "60-90 days"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The lifespan of affected red blood cells in patients with hereditary spherocytosis is significantly reduced to 10 to 20 days.\n• This is substantially shorter than the normal red blood cell lifespan of approximately 120 days.\n• The premature destruction primarily occurs due to splenic macrophage phagocytosis."
+  },
+  {
+    "id": 16,
+    "question": "In a patient with hereditary spherocytosis, MCHC of 38 g/dL was noted. What could be the probable reason for this finding?",
+    "options": [
+      "Dehydration",
+      "Increased in Hb content",
+      "Compensatory erythropoiesis",
+      "Change in shape"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Increased MCHC in hereditary spherocytosis is primarily caused by cellular dehydration.\n• Dehydration results from the loss of potassium (K+) and water (H2O) across the compromised membrane.\n• This loss concentrates the intracellular hemoglobin, raising the mean corpuscular hemoglobin concentration above normal levels."
+  },
+  {
+    "id": 17,
+    "question": "In the following osmotic fragility curve, A occurs in _________.",
+    "options": [
+      "Beta thalassemia",
+      "Sickle-cell anaemia",
+      "Hereditary spherocytosis",
+      "Iron deficiency anaemia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The osmotic fragility curve shifts to the right in hereditary spherocytosis due to increased susceptibility to hypotonic hemolysis.\n• Spherocytic RBCs have a decreased surface-area-to-volume ratio, causing them to lyse at higher saline concentrations.\n• In contrast, thalassemia and sickle cell anemia show increased resistance, shifting the fragility curve to the left.",
+    "image": "/images/pathology/ch21_fig7.png"
+  },
+  {
+    "id": 18,
+    "question": "A 7-year-old girl presents with fever and jaundice for 5 days. On examination, splenomegaly is noted. Her lab reports are given below. What is the likely trigger to have caused this condition?",
+    "options": [
+      "Parvovirus",
+      "EBV",
+      "Plasmodium",
+      "Meningococcus"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical scenario described along with pancytopenia and spherocytes points to an aplastic crisis in hereditary spherocytosis.\n• Parvovirus B19 is the classic pathogen responsible for triggering transient aplastic crises by infecting and destroying red cell precursors.\n• This infection causes a temporary arrest in erythropoiesis lasting 1 to 2 weeks."
+  },
+  {
+    "id": 19,
+    "question": "Which amino acid lies at the sixth position of the beta chain of hemoglobin?",
+    "options": [
+      "Valine",
+      "Glutamine",
+      "Glutamate",
+      "Lysine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Glutamate normally occupies the sixth position of the beta chain in normal adult hemoglobin (HbA).\n• In sickle-cell disease, a point mutation causes the substitution of this glutamate residue with a valine residue.\n• This single amino acid alteration profoundly changes the biophysical properties of the hemoglobin molecule."
+  },
+  {
+    "id": 20,
+    "question": "A blood sample is taken from a suspected case of sickle cell anaemia. Which of the following properties can be used to differentiate HbS from HbA?",
+    "options": [
+      "Function",
+      "Stability",
+      "Affinity",
+      "Solubility"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Solubility is the primary property used to differentiate HbS from HbA because deoxygenated HbS has significantly reduced solubility.\n• Deoxygenation causes HbS molecules to polymerize and form rigid aggregates that gel the red cell cytosol.\n• Function, stability, and baseline oxygen affinity between HbA and HbS are otherwise very similar under normal conditions."
+  },
+  {
+    "id": 21,
+    "question": "A 35-year-old man was diagnosed to have heterozygous sickle cell trait. What will be the approximate percentage of HbS in this patient?",
+    "options": [
+      "40%",
+      "60%",
+      "50%",
+      "30%"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• In heterozygotes with sickle cell trait, approximately 40% of the hemoglobin is HbS and 60% is HbA.\n• Sickle cell trait is a largely asymptomatic condition because only a fraction of the hemoglobin is HbS, minimizing polymerization under normal oxygen tensions."
+  },
+  {
+    "id": 22,
+    "question": "Patients with which of the following combinations of beta-globin chains tend to have a more severe sickle cell disease?",
+    "options": [
+      "HbA and HbS",
+      "HbA2 and HbS",
+      "HbS and HbC",
+      "HbS and HbF"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Compound heterozygosity for HbS and HbC causes a more severe symptomatic sickling disorder (HbSC disease) compared to HbAS trait, though HbSS remains the most severe.\n• In HbC, lysine is substituted for glutamate, and HbSC cells tend to lose salt and water, increasing intracellular concentration and polymerization of HbS."
+  },
+  {
+    "id": 23,
+    "question": "In patients with sickle cell anaemia, which of the following factors promote sickling of RBC?",
+    "options": [
+      "Decreased MCHC",
+      "HbF type",
+      "HbC type",
+      "High pH"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Factors that promote sickling of RBCs in sickle cell anemia include increased MCHC, presence of HbC, acidic pH, and hypoxia.\n• HbF and HbA inhibit the polymerization of HbS, thereby protecting against sickling."
+  },
+  {
+    "id": 24,
+    "question": "Which of the following reagents is used for sickling test?",
+    "options": [
+      "Sodium thiocyanate",
+      "Sodium chloride",
+      "Sodium metabisulfite",
+      "Hydrochloric acid"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Sodium metabisulfite is an oxygen-consuming reagent used as a screening test (sickling test) for sickle cell anemia.\n• It induces the sickling of red blood cells in the presence of HbS by deoxygenating the environment."
+  },
+  {
+    "id": 25,
+    "question": "A 12-year-old girl presents with fever and severe pain in hands and feet. There is no history of trauma. Her lab reports reveal Hb to be 8.2 g/dL and peripheral smear as shown below. Which of the following parasitic infections is this condition protective against?",
+    "options": [
+      "P. falciparum",
+      "P. vivax",
+      "P. ovale",
+      "Babesia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical scenario and laboratory findings are suggestive of sickle cell anemia, which offers protection against Plasmodium falciparum malaria.\n• Sickle cells impair the formation of membrane knobs containing PfEMP-1, decreasing the adherence of infected red cells to the endothelium and enhancing splenic clearance of the parasite.",
+    "image": "/images/pathology/ch21_fig8.png"
+  },
+  {
+    "id": 26,
+    "question": "What happens to the severity of hemolytic anaemia in concurrent sickle cell anaemia and alpha-thalassemia?",
+    "options": [
+      "Increases",
+      "Decreases",
+      "No change",
+      "Both cannot co-exist"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The concurrence of sickle cell anaemia and alpha-thalassemia results in less severe hemolytic anaemia.\n• Alpha-thalassemia causes decreased synthesis of alpha-globin chains, which lowers the intracellular concentration of HbS and decreases its polymerization tendency, thereby reducing disease severity."
+  },
+  {
+    "id": 27,
+    "question": "A 23-year-old patient with sickle cell anaemia presents with fever and malaise. IgM ELISA confirms a parvovirus B19 infection. Which of the following crises will you expect to see in this patient?",
+    "options": [
+      "Aplastic",
+      "Sequestration",
+      "Vaso occlusion",
+      "Acute chest syndrome"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• An aplastic crisis in sickle cell anemia is caused by parvovirus B19 infection, which leads to a transient arrest of erythropoiesis by infecting and destroying red cell precursors.\n• Because the life span of RBCs in sickle cell anemia is already shortened, this infection causes a precipitous drop in hemoglobin levels."
+  },
+  {
+    "id": 28,
+    "question": "During USG examination in a patient with hemolytic anemia, the spleen was not visualized. There is no past history of trauma or surgery. What is the most probable diagnosis?",
+    "options": [
+      "Sickle cell anemia",
+      "G6PD deficiency",
+      "Beta-thalassemia",
+      "Hereditary spherocytosis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Non-visualisation of the spleen on routine USG is suggestive of autosplenectomy, which is characteristically seen in sickle cell anemia due to repeated microinfarctions and fibrosis over time.\n• Conversely, thalassemia and hereditary spherocytosis typically present with splenomegaly."
+  }
+]

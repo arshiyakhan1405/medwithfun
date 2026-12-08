@@ -1,0 +1,464 @@
+[
+  {
+    "id": 1,
+    "question": "A patient in emergency has the following lab parameters: creatinine 1.5 and BUN 45. The chest x-ray is shown below. In gram staining and culture, only rhinovirus was isolated. The patient is shifted to ICU. What is the treatment of choice in this patient?",
+    "options": [
+      "Azithromycin",
+      "Ceftriaxone plus azithromycin",
+      "Amoxicillin plus clavulanic acid",
+      "Piptaz plus ciprofloxacin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The chest radiograph is suggestive of pneumonia requiring ICU treatment.\n• Inpatient severe pneumonia management requires a beta-lactam combined with a macrolide (e.g., ceftriaxone plus azithromycin) or a respiratory fluoroquinolone.",
+    "image": "/images/pyqs/ch223_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "A patient presents with severe vomiting and diarrhea and has orthostatic hypotension. What metabolic abnormalities would you expect in this patient?",
+    "options": [
+      "2, 4 only",
+      "1, 3 only",
+      "1, 2, 3, 4",
+      "1, 2, 3"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Vomiting and diarrhea lead to extracellular fluid volume contraction, activating the renin-angiotensin-aldosterone system (RAAS).\n• This causes hypokalemia, hypochloremia, and metabolic alkalosis.\n• Compensatory response to metabolic alkalosis involves hypoventilation leading to respiratory acidosis, not respiratory alkalosis."
+  },
+  {
+    "id": 3,
+    "question": "Order in which the following heart sounds are heard from superior to inferior on the left chest wall?",
+    "options": [
+      "3 -> 1 -> 2",
+      "3 -> 2 -> 1",
+      "2 -> 1 -> 3",
+      "1 -> 2 -> 3"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The anatomical order of auscultation areas on the left chest wall from superior to inferior is: pulmonary area (2nd intercostal space), aortic area/Erb's point (3rd intercostal space), and mitral area (5th intercostal space)."
+  },
+  {
+    "id": 4,
+    "question": "A 35-year-old female presents with skin thickening, muscle weakness, and the peripheries becoming pale on exposure to cold. She is positive for ANA and anti-Scl-70 antibodies. Her creatinine kinase is elevated and muscle biopsy shows perifascicular infiltration. What is the antibody associated with this?",
+    "options": [
+      "Anti-U3 RNP",
+      "Anti-centromere antibody",
+      "Anti-PM-Scl antibody",
+      "Anti-Jo-1 antibody"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical features indicate an overlap syndrome involving diffuse systemic sclerosis (skin thickening, Raynaud's, anti-Scl-70) and dermatomyositis/polymyositis (muscle weakness, elevated CK, perifascicular infiltration).\n• Anti-PM-Scl antibodies are characteristic and found in up to 50% of patients with polymyositis-scleroderma overlap syndrome."
+  },
+  {
+    "id": 5,
+    "question": "During which phase of the cardiac cycle is an AR murmur likely to be heard?",
+    "options": [
+      "Ventricuar ejection",
+      "Throughout cardiac cycle",
+      "Isovolumetric contraction",
+      "Ventricular diastole"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Aortic regurgitation (AR) produces an early high-pitched decrescendo diastolic murmur heard best during ventricular diastole."
+  },
+  {
+    "id": 6,
+    "question": "Identify the given ECG.",
+    "options": [
+      "Torsades de pointes",
+      "Ventricular fibrillation",
+      "Atrial flutter",
+      "Monomorphic ventricular tachycardia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The ECG shows broad QRS tachycardia with shifting QRS morphology and axis, characteristic of polymorphic ventricular tachycardia or Torsades de pointes.",
+    "image": "/images/pyqs/ch223_fig2.png"
+  },
+  {
+    "id": 7,
+    "question": "Total plasma exchange is done in thrombotic thrombocytopenic purpura. How does TPE help in the management of TTP?",
+    "options": [
+      "TPE removes the von Willebrand factor",
+      "TPE removes the antiplatelet antibodies",
+      "TPE replenishes the coagulation factors",
+      "TPE removes anti-ADAMTS13 autoantibodies and thereby increases the ADAMTS protease activity"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Therapeutic plasma exchange removes circulating autoantibodies against ADAMTS13, restoring its metalloprotease activity to cleave large von Willebrand factor multimers."
+  },
+  {
+    "id": 8,
+    "question": "Identify the neurological test being performed.",
+    "options": [
+      "Babinski sign",
+      "Ankle jerk",
+      "Jendrassik",
+      "Normal plantar response"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The image demonstrates cutaneous stimulation of the sole of the foot eliciting an extensor plantar response, which corresponds to a positive Babinski sign indicative of an upper motor neuron lesion.",
+    "image": "/images/pyqs/ch223_fig3.png"
+  },
+  {
+    "id": 9,
+    "question": "Which among the following indicates severe COVID?",
+    "options": [
+      "RR >24/min",
+      "MAP 70 mmHg",
+      "Lung infiltrates >42% on CT",
+      "SpO2 <85% on room air"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Severe COVID-19 pneumonia is characterized by an oxygen saturation of less than 90% on room air.\n• A respiratory rate >24/min indicates moderate disease, whereas MAP of 70 mmHg satisfies sepsis criteria."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following are seen in iron deficiency anemia?",
+    "options": [
+      "1, 2",
+      "3, 4",
+      "1, 2, 3, 4",
+      "1, 3, 4"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Iron deficiency anemia is characterized by decreased serum iron, decreased transferrin saturation, increased total iron-binding capacity (TIBC), and decreased ferritin levels."
+  },
+  {
+    "id": 11,
+    "question": "A patient recovered from hepatitis B infection. Which of the following curve represents antibodies seen 4 weeks post-recovery?",
+    "options": [
+      "Anti-HBs",
+      "Anti-HBc",
+      "HBeAg",
+      "HBsAg"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• After clearance of HBsAg and recovery from acute Hepatitis B, anti-HBs appears and persists indefinitely in serum."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following is not a cause of reversible dementia?",
+    "options": [
+      "B12 deficiency",
+      "Normal pressure hydrocephalus",
+      "Lewy body dementia",
+      "Hypothyroidism"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Lewy body dementia is a progressive neurodegenerative disorder and a cause of irreversible dementia, unlike vitamin B12 deficiency, normal pressure hydrocephalus, and hypothyroidism which are reversible."
+  },
+  {
+    "id": 13,
+    "question": "A female presented with excessive daytime sleepiness and impaired concentration and memory for one year. On examination, the BMI was 43 kg/m2 and BP was 170/98 mmHg. ABG was done in awake state and the findings are given below. Which of the following is the likely diagnosis?",
+    "options": [
+      "Obesity hypoventilation syndrome",
+      "Obstructive sleep apnea",
+      "Central sleep apnea",
+      "Narcolepsy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Criteria for obesity hypoventilation syndrome include obesity (BMI ≥ 30 kg/m2), daytime hypercapnia (PaCO2 ≥ 45 mmHg), and sleep-disordered breathing, typically seen alongside OSA."
+  },
+  {
+    "id": 14,
+    "question": "A patient with chronic kidney disease has the following laboratory reports. Calculate the anion gap in this patient.",
+    "options": [
+      "25",
+      "68",
+      "35",
+      "43"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Anion Gap = Na+ - (Cl- + HCO3-).\n• Using standard values provided in the patient's context: 145 - (90 + 20) = 35 mEq/L."
+  },
+  {
+    "id": 15,
+    "question": "A person comes to the OPD with symptoms of not using his left side and not washing the left side of his body while bathing. On examination, he wasn't able to draw the left side of the images. Which of the following is the most likely location of the lesion?",
+    "options": [
+      "Left motor cortex",
+      "Left posterior parietal area",
+      "Right posterior parietal area"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Left hemispatial neglect occurs classically following a lesion in the non-dominant (right) posterior parietal cortex, which is responsible for directing attention to both sides of space."
+  },
+  {
+    "id": 16,
+    "question": "Identify the type of ANA staining pattern shown in the image below.",
+    "options": [
+      "Centromeric",
+      "Homogenous",
+      "Nucleolar",
+      "Speckled"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The image shows discrete speckles in interphase cells and aligned speckles in mitotic chromosome regions, characteristic of the centromeric ANA staining pattern seen in CREST syndrome.",
+    "image": "/images/pyqs/ch223_fig4.png"
+  },
+  {
+    "id": 17,
+    "question": "A chronic cigarette smoker now joined a construction company. His pulmonary function test results are given below. What is the most likely diagnosis for this patient?",
+    "options": [
+      "Vascular disease with bronchodilator reversibility",
+      "Restrictive lung disease with bronchodilator reversibility",
+      "Restrictive lung disease without bronchodilator reversibility",
+      "Obstructive disease with bronchodilator reversibility"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• FEV1/FVC < 0.7 indicates an obstructive defect. An increase in FEV1 by >12% and absolute increase >200 mL post-bronchodilator confirms reversibility."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following are true about subclinical myocarditis?",
+    "options": [
+      "1, 2",
+      "3, 4",
+      "1, 2, 3, 4, 5",
+      "2, 3, 4, 5"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Subclinical acute myocarditis presents without overt cardiac symptoms but has abnormal cardiac biomarkers, ECG abnormalities, regional wall motion abnormalities, and reduced left ventricular ejection fraction."
+  },
+  {
+    "id": 19,
+    "question": "A female with nephrotic syndrome underwent a renal biopsy. Which of the following statements is not correct?",
+    "options": [
+      "1, 2, 3, 4",
+      "4",
+      "1, 4",
+      "2, 3, 4"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Percutaneous kidney biopsy requires tissue diagnosis, and patients are monitored for 24 hours. Hematuria and hematoma are known potential complications, while systemic amyloidosis diagnosis uses fat pad or gingival biopsies rather than being excluded."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following will not be measured to diagnose metabolic syndrome?",
+    "options": [
+      "HDL levels",
+      "Hip circumference",
+      "Blood glucose",
+      "Blood pressure"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Waist circumference, not hip circumference, is part of the NCEP-ATP III criteria used to diagnose metabolic syndrome."
+  },
+  {
+    "id": 21,
+    "question": "An old man presents with dyspnea and swelling of his feet. On examination, rales are heard and he is found to have an enlarged heart on chest x-ray. Which of the following will delay the progression?",
+    "options": [
+      "Furosemide",
+      "Carvedilol",
+      "Digoxin",
+      "Captopril"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• ACE inhibitors (e.g., Captopril) are first-line disease-modifying agents that prevent cardiac remodeling and delay heart failure progression."
+  },
+  {
+    "id": 22,
+    "question": "A 27-year-old female patient presents with weight loss, anxiety, tachycardia, and restlessness. The resting pulse was 110 beats per minute. Which of the following tests should be done to evaluate her condition further?",
+    "options": [
+      "Total T3",
+      "TPO",
+      "Thyroid Scan",
+      "TSH and free T4"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Initial biochemical evaluation of suspected thyrotoxicosis requires measuring serum TSH and free T4 levels."
+  },
+  {
+    "id": 23,
+    "question": "A 65-year-old man was brought after a fall. He has a fever and confusion. On examination, he had a cough with rales. The patient was also tachypneic. How will you manage this patient?",
+    "options": [
+      "Admit and give Oral levofloxacin",
+      "Treat at home and oral augmentin",
+      "Admit and iv ceftriaxone",
+      "Admit and give IV levofloxacin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The patient has a CURB-65 score of 3 (confusion, tachypnea, age ≥65), indicating severe community-acquired pneumonia requiring ICU admission and intravenous respiratory fluoroquinolone therapy."
+  },
+  {
+    "id": 24,
+    "question": "A 60-year-old with a history of COPD is brought to the ER with worsening dyspnea. ABG was done and pH was 7.3, pCO2 was 60mmHg with HCO3- being 28 mEq/L. Which of the following is seen in this patient?",
+    "options": [
+      "Respiratory acidosis, hyperventilation, inadequate metabolic compensation",
+      "Respiratory alkalosis, hypoventilation, inadequate metabolic compensation",
+      "Respiratory acidosis, hypoventilation, inadequate metabolic compensation",
+      "Respiratory acidosis, hypoventilation, adequate metabolic compensation"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• An elevated pCO2 (60 mmHg) with a decreased pH (7.3) confirms respiratory acidosis due to hypoventilation.\n• The bicarbonate level (28 mEq/L) reflects inadequate metabolic compensation."
+  },
+  {
+    "id": 25,
+    "question": "A 60-year-old man presented with acute onset of chest pain radiating to the left arm and diaphoresis. His ECG and cardiac biomarkers show non-ST elevation myocardial infarction. Which of the following will be used in the treatment of this patient?",
+    "options": [
+      "2, 3",
+      "4, 5",
+      "1, 2, 3, 4, 5",
+      "1, 2, 3, 4"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• NSTEMI management includes dual antiplatelet therapy (DAPT), anticoagulants, beta-blockers, nitrates, and statins.\n• Thrombolytics (alteplase) are strictly contraindicated in NSTEMI."
+  },
+  {
+    "id": 26,
+    "question": "A patient with a history of consumption of 2-3 drinks per week comes with complaints of right upper quadrant discomfort. He has grade 2 steatosis. His BMI was 29kg/m2 and AST and ALT levels were slightly elevated. What would you advise him?",
+    "options": [
+      "Lifestyle modification and vitamin E",
+      "Ursodeoxycholic acid and lifestyle modification",
+      "Lifestyle modifications and weight loss",
+      "Pioglitazone and lifestyle modifications"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The presentation is consistent with non-alcoholic fatty liver disease (NAFLD).\n• First-line management consists of lifestyle modifications and vitamin E."
+  },
+  {
+    "id": 27,
+    "question": "The blood investigation of a patient is given below. What is the probabale diagnosis?",
+    "options": [
+      "Acute HBV infection in window period",
+      "Immune with recombinant HBV Vaccine",
+      "HBV infection in the remote past, completely recovered",
+      "Chronic HBV infection - inactive carrier"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Non-reactive HBsAg and IgM anti-HBc indicate past resolved HBV infection, with persistence of protective antibodies."
+  },
+  {
+    "id": 28,
+    "question": "The given image shows a normal graph on the left and the patient's graph on the right. Which of the following diagnoses can be inferred from the graph?",
+    "options": [
+      "Chest wall neuromuscular disease",
+      "Sarcoidosis",
+      "Idiopathic pulmonary fibrosis",
+      "Bronchiectasis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The spirometry loop shows reduced FVC and FEV1/FVC < 70%, diagnostic of an obstructive lung disease such as bronchiectasis.",
+    "image": "/images/pyqs/ch223_fig5.png"
+  },
+  {
+    "id": 29,
+    "question": "In which of the following malignancies, a liver transplantation is not contraindicated?",
+    "options": [
+      "Renal carcinoma",
+      "Breast carcinoma",
+      "Melanoma",
+      "Testicular cancer"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Testicular cancer carries a low recurrence risk (0-10%) following organ transplantation compared to renal cell carcinoma, breast cancer, and melanoma, making it a relative exception."
+  },
+  {
+    "id": 30,
+    "question": "A patient with CKD with refractory hypertension is brought to the casualty with dizziness. His BP was found to be 200/120mmHg. His BUN was 50mg/dl and creatinine was 3mg/dl. Potassium was 6mEq/L. Which of the following is an indication of emergency hemodialysis?",
+    "options": [
+      "Severe acidosis with elevated BUN and creatinine",
+      "Hypertension",
+      "Potassium level of 6mEq/L",
+      "Metabolic alkalosis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Emergency indications of dialysis include severe uremic symptoms, fluid overload, and severe metabolic acidosis with significantly elevated BUN and creatinine."
+  },
+  {
+    "id": 31,
+    "question": "What is the diagnosis in the ECG shown below?",
+    "options": [
+      "First degree heart block",
+      "Third degree heart block",
+      "Wenckebach heart block",
+      "Mobitz type 2 block"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The ECG reveals regular PR intervals accompanied by intermittent dropped QRS complexes, which is characteristic of Mobitz Type II second-degree AV block.",
+    "image": "/images/pyqs/ch223_fig6.png"
+  },
+  {
+    "id": 32,
+    "question": "A 60-year-old man with a known history of diabetes mellitus presents with a BP of 150/90 and dizziness. What is the best way to manage this patient?",
+    "options": [
+      "Diet, Exercise, Lifestyle modification + Metoprolol",
+      "Diet, Exercise, Lifestyle modification + amlodipine",
+      "Diet + prazosin",
+      "Diet, Exercise, Lifestyle modification"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Management of hypertension in diabetes requires lifestyle modifications combined with antihypertensive medication (such as a calcium channel blocker like amlodipine).\n• Prazosin is contraindicated due to dizziness/orthostatic hypotension."
+  },
+  {
+    "id": 33,
+    "question": "A 40-year-old male presents with increased thirst and increased frequency and volume of urination. He has no other symptoms. His random blood sugar was 205mg/dl. What appropriate investigations should be done?",
+    "options": [
+      "i, ii, iii, v",
+      "i, ii, iv, vi",
+      "i, ii, iii, iv",
+      "i, ii, iv, v"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Newly diagnosed diabetes requires comprehensive initial complication screening including HbA1c, urine albumin-creatinine ratio, dilated fundoscopy, and ECG evaluation."
+  },
+  {
+    "id": 34,
+    "question": "A young child presented with nocturnal chest pain and a history of syncope at school. ECG revealed a cove pattern of ST elevation in V2 and V3. What is the most probable diagnosis?",
+    "options": [
+      "Myocardial infarction",
+      "HOCM",
+      "Brugada syndrome",
+      "DCM"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Cove-type ST-segment elevation in precordial leads V1-V3 paired with syncope in a young patient is pathognomonic of Brugada syndrome."
+  },
+  {
+    "id": 35,
+    "question": "A 26-year-old female presents to the ER with menorrhagia. She mentions that her father and sister also suffer from bleeding disorders. Which of the following is an autosomal dominant bleeding disorder?",
+    "options": [
+      "Factor X deficiency",
+      "Factor VIII deficiency",
+      "Factor IX deficiency",
+      "Von Willebrand Disease"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Von Willebrand disease is predominantly an autosomal dominant inherited bleeding disorder, whereas hemophilias (Factors VIII and IX deficiencies) are X-linked recessive."
+  },
+  {
+    "id": 36,
+    "question": "A woman comes with complaints of hyperpigmentation of her palms after an adrenalectomy. She also has new onset vision deficits. What is the likely diagnosis?",
+    "options": [
+      "Nelson syndrome",
+      "Sheehan syndrome",
+      "Conn's syndrome",
+      "Addisons disease"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Post-adrenalectomy development of a corticotroph pituitary adenoma causing hyperpigmentation and visual field deficits describes Nelson syndrome."
+  },
+  {
+    "id": 37,
+    "question": "These findings are suggestive of which of the following conditions?",
+    "options": [
+      "Addison's disease",
+      "Gigantism",
+      "Acromegaly",
+      "Cushings syndrome"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Mandibular enlargement, prognathism, and acral bony overgrowth are clinical hallmarks of acromegaly resulting from growth hormone hypersecretion.",
+    "image": "/images/pyqs/ch223_fig7.png"
+  },
+  {
+    "id": 38,
+    "question": "A 60-year-old lady with diabetes mellitus comes with dizziness. Which of the following would be seen in a patient with hyperinsulinemia?",
+    "options": [
+      "Hyperketonemia",
+      "Increased amino acids",
+      "Raised glucose",
+      "Increased fatty acid synthesis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Insulin is an anabolic hormone that promotes lipogenesis and fatty acid synthesis in adipose tissue while suppressing ketogenesis and lipolysis."
+  }
+]

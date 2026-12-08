@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following investigations provides the most accurate prognostic information with respect to predicting risks of perioperative cardiac complications?",
+    "options": [
+      "Exercise ECG testing",
+      "Dobutamine stress echocardiography",
+      "Myocardial perfusion scintigraphy",
+      "Coronary angiography"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Dobutamine stress echocardiography provides the most accurate prognostic information among the given options for predicting perioperative cardiac complications due to its high positive likelihood ratio.\n• While coronary angiography is the gold standard for coronary anatomy, it may not risk-stratify patients as effectively for perioperative events related to noncritical lesions."
+  },
+  {
+    "id": 2,
+    "question": "A capnograph obtained from an intubated patient undergoing controlled ventilation is given below. Which of the following is a likely cause of the finding seen?",
+    "options": [
+      "Esophageal intubation",
+      "Inspiration with cardiac oscillations",
+      "Bronchospasm",
+      "Spontaneous respiratory effort"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The curare notch or cleft in the plateau phase of the capnograph indicates that the patient is making spontaneous respiratory efforts during controlled mechanical ventilation.\n• The patient's inspiratory effort suctions some fresh gas into the capnometer, resulting in a sudden drop in carbon dioxide concentration and the characteristic notch.",
+    "image": "/images/pyqs/ch157_fig1.png"
+  },
+  {
+    "id": 3,
+    "question": "A 50-year-old patient with a history of hypertension and diabetes mellitus developed the following rhythm. His blood pressure was 90/40 mm Hg and he had a feeble pulse. What is the next step of management?",
+    "options": [
+      "IV adenosine",
+      "IV diltiazem",
+      "DC cardioversion",
+      "Ibutilide"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical presentation indicates supraventricular tachycardia with hemodynamic instability (hypotension and feeble pulse).\n• The immediate management of hemodynamically unstable tachyarrhythmias is synchronized DC cardioversion (50-100J)."
+  },
+  {
+    "id": 4,
+    "question": "A patient is given a nicotinic receptor antagonist as a muscle relaxant. Which drug is given postoperatively to recover from muscle weakness?",
+    "options": [
+      "Physostigmine",
+      "Neostigmine",
+      "Carbachol",
+      "Succinylcholine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Non-depolarizing muscle relaxants are nicotinic receptor (Nm) antagonists causing muscle paralysis.\n• Neostigmine is an acetylcholinesterase inhibitor that increases synaptic acetylcholine concentration, which competes with and displaces the non-depolarizing relaxants to reverse neuromuscular blockade."
+  }
+]

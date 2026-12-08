@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "question": "You are working as the PHC Medical Officer in your village. Which of the following diseases would you not target under the National Vector Borne Disease Control Programme?",
+    "options": [
+      "Chikungunya",
+      "Japanese encephalitis",
+      "Visceral leishmaniasis",
+      "Cutaneous leishmaniasis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The National Vector Borne Disease Control Programme (NVBDCP) does not target cutaneous leishmaniasis.\n• NVBDCP targets Kala-azar (visceral leishmaniasis), malaria, dengue, lymphatic filariasis, Japanese encephalitis, and chikungunya."
+  },
+  {
+    "id": 2,
+    "question": "The insect shown below is a vector for a disease that is targetted under the National Vector Borne Disease Control Programme. Identify the disease.",
+    "options": [
+      "Chikungunya",
+      "Visceral leishmaniasis",
+      "Malayan filariasis",
+      "Japanese encephalitis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The image shows the Culex species mosquito, which acts as a vector for Japanese encephalitis and Bancroftian filariasis.\n• Mansonia species is the vector for Malayan filariasis.",
+    "image": "/images/psm/ch23_fig1.png"
+  },
+  {
+    "id": 3,
+    "question": "Which of the following is carried out by the Drug Distribution Centres under the National Vector Borne Disease Control Programme for Malaria?",
+    "options": [
+      "2 and 4",
+      "2 only",
+      "1, 2, and 3",
+      "1, 2, and 4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Drug Distribution Centres are strictly responsible for dispensing anti-malarial drugs under NVBDCP.\n• Fever Treatment Depots collect blood slides in addition to distributing anti-malarial drugs."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following statements is true regarding the surveillance system set up for malaria?",
+    "options": [
+      "Active case detection is carried out when patients report with fever to the peripheral health workers",
+      "Blood smears are collected fortnightly during house visits by Accredited Social Health Activists",
+      "Antibody detecting rapid diagnostic kits are used for passive case detection as part of surveillance",
+      "Passive case detection at the Primary Health Centre is done by examination of blood smears"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Passive case detection at Primary Health Centres (PHCs) is done by examining blood smears.\n• Active case detection is performed by MPHWs or ANMs during fortnightly house visits, whereas passive detection involves patients reporting to peripheral health workers or ASHAs."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following measures for controlling malaria is the Urban Malaria Scheme mainly based on?",
+    "options": [
+      "Measurement of Annual Parasite Index",
+      "Anti-adult measures",
+      "Anti-larval measures",
+      "Active surveillance"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The Urban Malaria Scheme mainly relies on anti-larval measures since urban areas with a population >50,000 and slide positivity rate >=5% are included where vectors breed in man-made containers.\n• Rural malaria control primarily depends on anti-adult measures like IRS."
+  },
+  {
+    "id": 6,
+    "question": "What is the most efficient anti-larval method to prevent urban malaria?",
+    "options": [
+      "Clean drainage systems and sewers",
+      "Cover overhead tanks properly",
+      "Filling cesspools and ditches",
+      "Use of larvivorous fishes"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Covering overhead tanks and other man-made containers properly is the most efficient anti-larval method in urban areas to prevent malaria.\n• Urban malaria vectors primarily breed in such artificial water containers."
+  },
+  {
+    "id": 7,
+    "question": "The blood smear slides (A) and (B) prepared from a patient suspected with malaria are shown below. Which of the following statements is incorrect regarding these tests?",
+    "options": [
+      "Slide (A) is used for estimating the parasite concentration",
+      "Slide (B) has been air dried for 10 minutes",
+      "Slide (B) cannot be used for detecting the species of the parasite",
+      "Jaswant Singh Bhattacharya stain is used for both"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Slide (A) is a thin blood smear, which is used for identifying the species of the parasite rather than estimating parasite concentration.\n• Slide (B) is a thick smear, used for detecting infection and estimating parasite concentration.",
+    "image": "/images/psm/ch23_fig2.png"
+  },
+  {
+    "id": 8,
+    "question": "The following two diagnostic techniques (A) and (B) were performed in a medical camp conducted for diagnosing malaria. Which is a true statement regarding these techniques?",
+    "options": [
+      "Image (A) - It is used for identifying the species of the malarial parasite",
+      "Image (A) - It is not the established method of choice for diagnosing malaria in urban areas",
+      "Image (B) - Antibody detection by this test is the method of choice for diagnosing malaria in inaccessible and tribal areas",
+      "Image (B) - Bivalent type of this test was used for detecting Plasmodium falciparum and Plasmodium vivax"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Image (A) is a thick blood smear and Image (B) is an RDT.\n• Bivalent RDTs detect Plasmodium falciparum and Plasmodium vivax.\n• Antibody-detecting RDTs are no longer recommended due to high false-positive rates; antigen-detecting RDTs and microscopy are preferred.",
+    "image": "/images/psm/ch23_fig3.png"
+  },
+  {
+    "id": 9,
+    "question": "Which of the following parameters would you use to check the efficiency of the surveillance system for malaria under the National Vector Borne Disease Control Programme?",
+    "options": [
+      "Annual Parasite Index",
+      "Annual Blood Examination Rate",
+      "Slide positivity rate",
+      "Slide falciparum rate"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The Annual Blood Examination Rate (ABER) measures the efficiency and coverage of the malaria surveillance system by tracking the number of blood slides examined relative to the population under surveillance."
+  },
+  {
+    "id": 10,
+    "question": "According to the National Framework for Malaria Elimination in India, states are classified based on which of the following parameters?",
+    "options": [
+      "Annual parasite incidence",
+      "Slide positivity rate",
+      "Annual falciparum incidence",
+      "Annual blood examination rate"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Annual Parasite Incidence (API) is the key parameter utilized to classify states and UTs under the National Framework for Malaria Elimination in India."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following is correct about the classification of malaria endemic states under the National Strategic Plan for Malaria?",
+    "options": [
+      "The states classified under Category 0 are in the elimination phase",
+      "The states with API <1 and all their districts reporting API <1 are in the elimination phase",
+      "The states with districts reporting API in between 1-2 per 1000 population are in the elimination phase",
+      "The states classified under category 2 are in the phase of intensified control"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Category 1 states under the National Strategic Plan for Malaria are those with an API <1 and all their individual districts reporting an API <1, placing them in the elimination phase."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following months is observed as the anti-malaria month in India?",
+    "options": [
+      "April",
+      "May",
+      "June",
+      "July"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• June is observed every year as the anti-malaria month in India, just before the onset of the monsoon season, to enhance public awareness."
+  },
+  {
+    "id": 13,
+    "question": "A rural medical officer implements Integrated Vector Management in his village. Which of the following measures of vector control would you prefer in a rural area?",
+    "options": [
+      "Source reduction",
+      "Indoor residual spray (IRS)",
+      "Biological control using gambusia affinis",
+      "Chemical control using mineral oils"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Indoor Residual Spray (IRS) is the primary anti-adult vector control measure preferred in rural areas under Integrated Vector Management."
+  },
+  {
+    "id": 14,
+    "question": "Select the correct option regarding Intergrated Vector Management:",
+    "options": [
+      "Malathion is the insecticide of choice used for vector management",
+      "Larvivorous fish and larvicides are the main methods of vector control in rural areas",
+      "Long Lasting Insecticide Nets are provided in areas with API >=5",
+      "Insecticide treated bed nets are supplied in areas with API >=3"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Under Integrated Vector Management (IVM), Long Lasting Insecticide Nets (LLIN) are distributed in areas with an Annual Parasite Index (API) >=5."
+  },
+  {
+    "id": 15,
+    "question": "You are working as a medical officer in Jharkhand, which is endemic to the disease transmitted by the vector shown below. Which of the following agents would you prefer to control this vector in view of resistance to commonly used agents?",
+    "options": [
+      "Dihydro Diphenyl Trichloro ethane",
+      "Synthetic pyrethroid",
+      "Malathion",
+      "Paris green"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The image depicts a sandfly, which is the vector for Kala-azar (visceral leishmaniasis).\n• Due to widespread vector resistance against DDT, synthetic pyrethroids are currently preferred.",
+    "image": "/images/psm/ch23_fig4.png"
+  },
+  {
+    "id": 16,
+    "question": "According to the revised strategy for the eradication of kala-azar, which of the following drugs would you use across all age groups in order to reduce the human reservoir of infection?",
+    "options": [
+      "Miltefosine",
+      "Sodium stibogluconate",
+      "Liposomal amphotericin B",
+      "Ivermectin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A single dose of intravenous liposomal amphotericin B is the drug of choice used across all age groups (including pregnant and HIV-infected patients) to treat kala-azar and reduce the human reservoir."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following statements regarding the elimination and eradication of lymphatic filariasis is true?",
+    "options": [
+      "It will be considered as eliminated when the number of microfilaria carriers are less than 5 percent",
+      "It will be considered as eliminated when children born after initiation of the programme are free from antigenemia",
+      "India has set the target of eliminating lymphatic filariasis by 2025",
+      "WHO recommends dual therapy with diethylcarbamazine and albendazole for elimination of transmission"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Lymphatic filariasis is considered eliminated when children born after the initiation of the programme are free from circulating antigenemia and microfilaria rate falls below 1%."
+  },
+  {
+    "id": 18,
+    "question": "As the medical officer in a Japanese encephalitis endemic area, which of the following measures would you not advocate for controlling its transmission?",
+    "options": [
+      "The use of Indoor Residual Sprays",
+      "The use of larvivorous fishes",
+      "Keeping pigs away from human dwellings",
+      "The use of malathion for outdoor fogging"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Indoor Residual Sprays (IRS) are not effective and thus not used for Japanese encephalitis because its vectors (Culex species) are outdoor resting mosquitoes."
+  }
+]

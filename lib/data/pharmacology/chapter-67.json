@@ -1,0 +1,363 @@
+[
+  {
+    "id": 1,
+    "question": "What is the mechanism of action of imatinib mesylate?",
+    "options": [
+      "Increase in metabolism of P glycoprotein",
+      "Blocking the action of P glycoprotein",
+      "Blocks the action of chimeric fusion protein of BCR-ABL",
+      "Non-competitive inhibition of ATP binding site"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Imatinib mesylate acts by blocking the action of the BCR-ABL chimeric fusion protein.\n• It specifically targets the BCR-ABL tyrosine kinase and inhibits its activity in chronic myelogenous leukemia (CML)."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following is not a BCR-ABL tyrosine kinase inhibitor?",
+    "options": [
+      "Bosutinib",
+      "Dasatinib",
+      "Erlotinib",
+      "Nilotinib"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Erlotinib is an epidermal growth factor receptor (EGFR) inhibitor.\n• Bosutinib, dasatinib, and nilotinib are all BCR-ABL tyrosine kinase inhibitors used in CML management."
+  },
+  {
+    "id": 3,
+    "question": "A patient presented with abdominal pain. Imaging revealed a mass in the small intestine and a lesion in the liver. A diagnosis of a c-KIT positive gastrointestinal stromal tumor with liver metastasis was made on further evaluation. What is the drug of choice?",
+    "options": [
+      "Imatinib",
+      "Bevacizumab",
+      "Denosumab",
+      "Rituximab"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Imatinib is the drug of choice for the management of gastrointestinal stromal tumors (GIST) with c-KIT mutations.\n• It acts by inhibiting tyrosine kinases activated due to fusion or mutations, making it effective for metastatic GIST."
+  },
+  {
+    "id": 4,
+    "question": "A patient with chronic myeloid leukemia was switched to nilotinib as he showed only partial response to imatinib therapy. What is the mechanism resulting in the loss of response?",
+    "options": [
+      "Amplification of wild-type kinase gene",
+      "Increased efflux",
+      "Point mutations in kinase domain",
+      "Overexpression of MDR gene"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Resistance to imatinib typically arises due to point mutations in the kinase domain of the BCR-ABL gene.\n• These mutations prevent the tight binding of the drug and lock the enzyme in an active configuration."
+  },
+  {
+    "id": 5,
+    "question": "Imatinib is indicated in which of the following patients?",
+    "options": [
+      "2 and 4 only",
+      "1, 2 and 4",
+      "1 and 5 only",
+      "1, 3 and 5"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Imatinib is indicated for BCR-ABL positive conditions like CML and ALL, c-KIT positive GIST, and PDGFR mutations such as hypereosinophilic syndrome and dermatofibrosarcoma protuberans."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following is a third generation BCR-ABL kinase inhibitor?",
+    "options": [
+      "Nilotinib",
+      "Bosutinib",
+      "Ponatinib",
+      "Dasatinib"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Ponatinib is a third-generation BCR-ABL kinase inhibitor effective against T315I mutant CML cases.\n• Nilotinib, dasatinib, and bosutinib are second-generation inhibitors."
+  },
+  {
+    "id": 7,
+    "question": "A patient with trastuzumab-refractory breast cancer is started on lapatinib. Which of the following statements is true regarding this drug?",
+    "options": [
+      "Dual inhibitor of VEGFR and HER 2 tyrosine kinase",
+      "Dual inhibitor of MET and HER 2 tyrosine kinase",
+      "Dual inhibitor of VEGFR and MET tyrosine kinase",
+      "Dual inhibitor of EGFR and HER 2 tyrosine kinase"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Lapatinib is a dual tyrosine kinase inhibitor targeting both EGFR (HER1) and HER2 receptors.\n• It is approved in combination with capecitabine for HER2-positive, trastuzumab-refractory breast cancer."
+  },
+  {
+    "id": 8,
+    "question": "Which among the following is an irreversible inhibitor of EGFR tyrosine kinase?",
+    "options": [
+      "Gefitinib",
+      "Erlotinib",
+      "Trametinib",
+      "Afatinib"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Afatinib binds covalently to the EGFR tyrosine kinase (HER1) and HER2, causing irreversible inhibition.\n• Gefitinib and erlotinib reversibly compete with ATP binding."
+  },
+  {
+    "id": 9,
+    "question": "A patient undergoing treatment for colon cancer develops hypertension. Which of the following drugs is most commonly implicated?",
+    "options": [
+      "Trastuzumab",
+      "Bevacizumab",
+      "Panitumumab",
+      "Cetuximab"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Bevacizumab, an angiogenesis inhibitor targeting VEGF, frequently causes hypertension as a characteristic side effect.\n• This is often related to decreased endothelial nitric oxide production."
+  },
+  {
+    "id": 10,
+    "question": "A patient with uncontrolled diabetes is diagnosed to have diabetic macular edema. Which of the following anti-VEGF therapies is effective in the treatment of this condition?",
+    "options": [
+      "Bevacizumab",
+      "Ranibizumab",
+      "Aflibercept",
+      "Ramucirumab"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Aflibercept is highly effective for diabetic macular edema, particularly in patients with worse baseline visual impairment compared to other agents.\n• All listed agents except ramucirumab are administered intravitreally for retinal conditions."
+  },
+  {
+    "id": 11,
+    "question": "A patient is referred to your center for the management of hepatocellular carcinoma. Imaging reveals a large lesion in the liver with multiple intrahepatic metastases. The tumor is found to be unresectable. Which of the following is considered as first-line treatment for this patient?",
+    "options": [
+      "Sunitinib",
+      "Sorafenib",
+      "Regorafenib",
+      "Thalidomide"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Sorafenib is an angiogenesis inhibitor approved as first-line therapy for unresectable hepatocellular carcinoma.\n• Regorafenib is used as a second-line option."
+  },
+  {
+    "id": 12,
+    "question": "Thalidomide should not be used in which of the following conditions?",
+    "options": [
+      "HIV-associated peripheral neuropathy",
+      "HIV-associated aphthous ulcers",
+      "Behcet syndrome",
+      "Erythema nodosum leprosum"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Thalidomide causes peripheral neuropathy as a major side effect, so it must be avoided in patients with HIV-associated peripheral neuropathy.\n• It is approved for multiple myeloma and erythema nodosum leprosum."
+  },
+  {
+    "id": 13,
+    "question": "Use of lenalidomide over thalidomide would lead to the reduction of incidence of the following side effects, except ___________.",
+    "options": [
+      "Constipation",
+      "Sedation",
+      "Neuropathy",
+      "Bone marrow suppression"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Lenalidomide is a thalidomide congener that reduces the incidence of sedation, constipation, and peripheral neuropathy.\n• However, it causes increased bone marrow suppression and significant leukopenia compared to thalidomide."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following is a proteasome inhibitor?",
+    "options": [
+      "Paclitaxel",
+      "Bortezomib",
+      "Cetuximab",
+      "Irinotecan"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Bortezomib is a boron-containing proteasome inhibitor that blocks proteolytic activity and disrupts signaling pathways like NF-kB.\n• It is primarily used in multiple myeloma."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following drugs can be used for the treatment of a patient with hormone-responsive breast cancer?",
+    "options": [
+      "Adriamycin",
+      "Clomiphene citrate",
+      "Diethylstilbestrol",
+      "Tamoxifen"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Tamoxifen is a selective estrogen receptor modulator (SERM) indicated for hormone-sensitive (ER-positive) breast cancer.\n• It is widely used for both adjuvant therapy and metastatic disease in pre- and post-menopausal women."
+  },
+  {
+    "id": 16,
+    "question": "A patient undergoing adjuvant radiotherapy for an oral malignancy is prescribed a radioprotective drug. Identify this drug.",
+    "options": [
+      "Cetuximab",
+      "Amifostine",
+      "Cisplatin",
+      "Gemcitabine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Amifostine is an organic thiophosphate cytoprotective agent used as a radioprotective drug.\n• It helps reduce xerostomia in head and neck cancer patients undergoing radiation and minimizes cisplatin-induced nephrotoxicity."
+  },
+  {
+    "id": 17,
+    "question": "Which among the following is a cyclin-dependent kinase (CDK) 4/6 inhibitor?",
+    "options": [
+      "Ruxolitinib",
+      "Palbociclib",
+      "Cobimetinib",
+      "Trametinib"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Palbociclib is a selective CDK 4/6 inhibitor used in ER-positive, HER2-negative advanced breast cancer.\n• Ruxolitinib is a JAK inhibitor, while trametinib and cobimetinib are MEK inhibitors."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following inhibits V600E mutated BRAF?",
+    "options": [
+      "Vemurafenib",
+      "Dabrafenib",
+      "Both A and B",
+      "Ibrutinib"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Both vemurafenib and dabrafenib are targeted kinase inhibitors specific for the V600E mutated BRAF found in melanomas.\n• Ibrutinib is a Bruton tyrosine kinase inhibitor."
+  },
+  {
+    "id": 19,
+    "question": "Which among the following is a hedgehog pathway inhibitor?",
+    "options": [
+      "Vemurafenib",
+      "Vismodegib",
+      "Olaparib",
+      "Neratinib"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Vismodegib acts as a competitive antagonist of the SMO (smoothens hedgehog) receptor in the hedgehog signaling pathway.\n• Hedgehog signaling plays a key role in stem cell regulation and tissue regeneration.\n• Basal cell carcinoma (BCC) is associated with dysregulation of this pathway, and vismodegib is indicated for metastatic or relapsed BCC."
+  },
+  {
+    "id": 20,
+    "question": "Evaluation of a patient with CLL showed evidence of 17p deletion. Which of the following is a BCL-2 inhibitor approved for use in this condition?",
+    "options": [
+      "Olaparib",
+      "Rucaparib",
+      "Venetoclax",
+      "Vismodegib"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Venetoclax is a small-molecule inhibitor of BCL-2 that is approved for use in CLL with a 17p deletion.\n• Overexpression of BCL-2 is demonstrated in CLL cells where it mediates tumor cell survival.\n• Venetoclax restores the process of apoptosis by binding directly to the BCL-2 protein, displacing proapoptotic proteins like BIM, triggering mitochondrial outer membrane permeabilization and the activation of caspases."
+  },
+  {
+    "id": 21,
+    "question": "Sipuleucel-T is the first vaccine approved for the treatment of cancer. This vaccine induces an immune response against which of the following?",
+    "options": [
+      "HER2 receptors",
+      "Prostatic acid phosphatase",
+      "Vascular endothelial growth factor",
+      "Vascular endothelial growth factor receptor"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Sipuleucel-T is a cell-based approach to induce an immune response against prostatic acid phosphatase (PAP) that is commonly expressed in prostatic cancer.\n• It is approved for use in minimally symptomatic, hormone-refractory, metastatic prostate cancer.\n• Preparation involves isolating a patient's peripheral blood cells by leukapheresis and exposing them to PAP-GM-CSF."
+  },
+  {
+    "id": 22,
+    "question": "Which of the following is not a histone deacetylase inhibitor?",
+    "options": [
+      "Vorinostat",
+      "Romidepsin",
+      "Panobinostat",
+      "Febuxostat"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Febuxostat is a uric acid synthesis inhibitor that acts by inhibiting the enzyme xanthine oxidase and it is indicated in gout management.\n• Vorinostat, romidepsin, and panobinostat are examples of histone deacetylase inhibitors used in various cutaneous and peripheral T-cell lymphomas or multiple myeloma."
+  },
+  {
+    "id": 23,
+    "question": "A 60-year-old woman was diagnosed with melanoma. Sentinel lymph node biopsy showed malignant cells. Which of the following drugs used in this condition is a MEK inhibitor?",
+    "options": [
+      "Dabrafenib",
+      "Vemurafenib",
+      "Trametinib",
+      "Ipilimumab"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Trametinib is a reversible inhibitor of the mitogen-activated extracellular signal-regulated kinase (MEK).\n• It inhibits the serine-threonine kinase domain of BRAF V600E mutant of MEK and is used in metastatic melanoma.\n• Dabrafenib and vemurafenib are BRAF inhibitors, while ipilimumab is a CTLA-4 blocking antibody."
+  },
+  {
+    "id": 24,
+    "question": "A 4-year-old child who was being evaluated for pancytopenia is diagnosed with acute lymphoblastic leukemia. Which of the following is the first gene therapy-based treatment approved for use in this condition?",
+    "options": [
+      "Trastuzumab",
+      "Tisagenlecleucel",
+      "Riociguat",
+      "Dinutuximab"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Tisagenlecleucel is the first gene therapy-based treatment approved for use in acute lymphoblastic leukemia (ALL).\n• The therapy involves reprogramming a patient's own T-cells with a transgene encoding a chimeric antigen receptor (CAR) to identify and eliminate CD19-expressing malignant and normal cells."
+  },
+  {
+    "id": 25,
+    "question": "A 67-year-old man presented with fatigue and weight loss. On examination, pallor and splenomegaly were noted. Peripheral blood smear examination findings are shown in the image. Which of the following BCR-ABL tyrosine kinase inhibitors is not a first-line agent for this condition?",
+    "options": [
+      "Imatinib",
+      "Dasatinib",
+      "Nilotinib",
+      "Bosutinib"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical scenario and peripheral smear findings are suggestive of chronic myelogenous leukemia (CML).\n• Bosutinib is approved for use in this condition only for resistant and/or intolerant cases and not in newly diagnosed cases.\n• Imatinib, dasatinib, and nilotinib can be used as first-line agents for CML.",
+    "image": "/images/pharmacology/ch67_fig1.png"
+  },
+  {
+    "id": 26,
+    "question": "A 63-year-old postmenopausal woman came to the OPD with a 12 cm adnexal mass. Her CA-125 levels were raised and her risk of malignancy index was calculated to be 250. PET scan revealed hepatic metastases. Which PARP inhibitor can you use in her treatment?",
+    "options": [
+      "Palbociclib",
+      "Rucaparib",
+      "Vorinostat",
+      "Romidepsin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario points towards a diagnosis of metastatic ovarian cancer.\n• Rucaparib is a poly ADP-ribose polymerase/PARP inhibitor approved for the treatment of advanced ovarian cancer.\n• PARP is a nuclear protein that transfers ADP-ribose from NAD+ to target proteins and plays an important role in the DNA damage response."
+  },
+  {
+    "id": 27,
+    "question": "Which of the following conditions has hydrogen peroxide been recently approved for?",
+    "options": [
+      "Psoriasis",
+      "Rosacea",
+      "Atopic eczema",
+      "Seborrheic keratoses"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A topical solution of hydrogen peroxide has been approved for the treatment of raised seborrheic keratoses.\n• Hydrogen peroxide is a keratolytic agent that causes oxidative damage and death to seborrheic keratosis cells at supraphysiologic concentrations.\n• It is also commonly used as a disinfectant and mouthwash."
+  },
+  {
+    "id": 28,
+    "question": "Which of the following conditions is apalutamide approved for?",
+    "options": [
+      "Breast cancer",
+      "Colon cancer",
+      "Prostate cancer",
+      "Gastric cancer"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Apalutamide is an androgen receptor inhibitor indicated for the treatment of patients with non-metastatic castration-resistant prostate cancer."
+  },
+  {
+    "id": 29,
+    "question": "A 60-year-old woman was diagnosed with melanoma. Sentinel lymph node biopsy showed malignant cells. Which among the following is a recombinant interleukin-2 preparation approved for use in this condition?",
+    "options": [
+      "Denileukin diftitox",
+      "Aldesleukin",
+      "Imatinib",
+      "Nilotinib"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario is suggestive of metastatic melanoma.\n• The recombinant interleukin-2 (IL-2) preparation that is approved for use in metastatic melanoma is aldesleukin.\n• It acts as an IL-2 agonist and is also approved for use in metastatic renal cell cancer."
+  },
+  {
+    "id": 30,
+    "question": "Denileukin diftitox, a drug approved for the treatment of recurrent/refractory cutaneous T-cell lymphomas, is an immunotoxin made of:",
+    "options": [
+      "Fusion protein of IL-2 and pertussis toxin",
+      "Fusion protein of IL-2 and diptheria toxin",
+      "Monoclonal antibody against CD33",
+      "Monoclonal antibody against CD30"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Denileukin diftitox is an immunotoxin made from the genetic recombination of IL-2 and the catalytically active fragment of diphtheria toxin.\n• It is indicated for advanced cutaneous T-cell lymphoma in patients with >20% of T cells expressing the surface marker CD25.\n• After binding to IL-2 receptors, it is internalized via endocytosis, releasing diphtheria toxin which inhibits protein synthesis through ADP ribosylation, leading to cell death."
+  }
+]

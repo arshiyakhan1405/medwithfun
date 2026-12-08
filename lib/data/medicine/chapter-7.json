@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following findings will you not expect to see in a patient with SIADH?",
+    "options": [
+      "Normal serum urea and creatinine levels",
+      "Low uric acid levels",
+      "Hypernatremia",
+      "Normal blood pressure"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• SIADH is the most common cause of euvolemic hyponatremia, not hypernatremia.\n• Excess ADH causes water retention and stimulates ANP release, leading to sodium loss in urine (urine sodium > 20 mEq/L).\n• Characteristic features include low serum uric acid, normal blood pressure, and normal urea/creatinine levels."
+  },
+  {
+    "id": 2,
+    "question": "A 66-year-old chronic smoker who was diagnosed with small cell carcinoma of the lung presents to the casualty with nausea, confusion, and dizziness. After the initial workup, he is diagnosed to have syndrome of inappropriate ADH secretion (SIADH). This condition is characterized by which of the following findings?",
+    "options": [
+      "Hyponatremia and urine sodium excretion > 20 mEq/L",
+      "Hypernatremia and urine sodium excretion > 20 mEq/L",
+      "Hyponatremia and urine sodium excretion < 20 mEq/L",
+      "Hypernatremia and urine sodium excretion < 20 mEq/L"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• SIADH is associated with hyponatremia and increased urinary sodium excretion (urine sodium > 20 mEq/L).\n• Small cell lung cancer is commonly associated with ectopic ADH release, leading to this presentation."
+  },
+  {
+    "id": 3,
+    "question": "SIADH is not observed in which of the following conditions?",
+    "options": [
+      "Multiple sclerosis",
+      "Oat cell carcinoma of lungs",
+      "Acute attack of porphyria",
+      "Primary pulmonary emphysema"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Primary pulmonary emphysema is not a cause of SIADH.\n• Known pulmonary causes of SIADH include infections, tuberculosis, and positive-pressure ventilation."
+  },
+  {
+    "id": 4,
+    "question": "A 47-year-old woman presented with headache and nausea. Examination did not reveal any signs of dehydration and investigations revealed the findings shown below. Which of the following drugs does not lead to this condition?",
+    "options": [
+      "Demeclocycline",
+      "Vincristine",
+      "Carbamazepine",
+      "Nicotine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Demeclocycline does not cause SIADH; instead, it causes nephrogenic diabetes insipidus and is used to treat chronic SIADH.\n• Diagnostic features for SIADH in the case include serum osmolality < 275 mOsm/Kg and inappropriate urine osmolality > 100 mOsm/Kg."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following tumors is not associated with syndrome of inappropriate ADH secretion (SIADH)?",
+    "options": [
+      "Ewing's sarcoma",
+      "Thymoma",
+      "Chromophobe adenoma",
+      "Carcinoid"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Chromophobe adenoma is a pituitary adenoma that can cause hypogonadism due to stalk compression, but it is not a cause of SIADH."
+  },
+  {
+    "id": 6,
+    "question": "A child who underwent ventriculoperitoneal shunt surgery for tuberculous meningitis with hydrocephalus, develops polyuria and hyponatremia. What could be the probable cause?",
+    "options": [
+      "Central diabetes insipidus",
+      "SIADH",
+      "Cerebral salt wasting",
+      "Shunt block"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Cerebral salt wasting presents with hyponatremia and polyuria, distinguishing it from SIADH which presents with normal or low urine output.\n• It results from hypersecretion of atrial natriuretic peptide following central nervous system disorders."
+  },
+  {
+    "id": 7,
+    "question": "A patient who presented with acute confusion and vomiting was diagnosed to have SIADH. This condition can be best treated by which of the following methods?",
+    "options": [
+      "Infusion of hypertonic (3%) saline",
+      "Infusion of hypotonic (0.45%) saline",
+      "Infusion of normal (0.9%) saline",
+      "Administration of DDAVP"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Acute symptomatic SIADH is best treated with infusion of hypertonic (3%) saline to correct the sodium deficit.\n• Alternatively, AVP receptor-2 antagonists like conivaptan can be used to increase free water clearance."
+  },
+  {
+    "id": 8,
+    "question": "What is the drug of choice for the treatment of chronic SIADH?",
+    "options": [
+      "Furosemide",
+      "Tolvaptan",
+      "Demeclocycline",
+      "Fludrocortisone"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Tolvaptan is a selective V2 receptor antagonist and the drug of choice for chronic SIADH, acting by increasing free water excretion."
+  },
+  {
+    "id": 9,
+    "question": "What causes central pontine myelinolysis?",
+    "options": [
+      "Hyponatremia",
+      "Hypokalemia",
+      "Rapid correction of hyponatremia",
+      "Rapid correction of hypokalemia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Rapid correction of chronic hyponatremia causes central pontine myelinolysis (osmotic demyelination syndrome).\n• It occurs when water is rapidly pulled out of cells that have adapted to a hypotonic state, leading to myelin sheath damage."
+  }
+]

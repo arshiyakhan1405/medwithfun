@@ -1,0 +1,316 @@
+[
+  {
+    "id": 1,
+    "question": "Who listed the four cardinal signs of inflammation?",
+    "options": [
+      "Joseph Lister",
+      "Claudius Galen",
+      "Aulus Celsus",
+      "Rudolph Virchow"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The four cardinal signs of inflammation (rubor/redness, tumor/swelling, calor/heat, and dolor/pain) were first listed by Aulus Celsus.\n• Rudolf Virchow later added the fifth sign, loss of function (functio laesa)."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following stimuli can trigger an inflammatory response?",
+    "options": [
+      "1, 2, 3, 5",
+      "1, 4",
+      "2, 3, 5",
+      "1, 2, 3, 4, 5"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Triggers of inflammation include infections, tissue necrosis, foreign bodies, trauma, and immune reactions.\n• The complement system itself reacts against microbes to produce inflammatory mediators, rather than being a direct physiological trigger for inflammation."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following are cytosolic pattern-recognition receptors?",
+    "options": [
+      "2, 4, 5",
+      "1, 3, 4",
+      "1, 3, 5",
+      "2, 4"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Cytosolic pattern-recognition receptors include NOD-like receptors (which detect bacterial peptidoglycan) and RIG-like receptors (which detect viral RNA).\n• Toll-like receptors and C-type lectin receptors are membrane-bound cellular receptors."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following is false about the acute inflammatory process?",
+    "options": [
+      "It is a mechanism of innate immunity",
+      "Monocytes and macrophages are mainly involved",
+      "Tissue injury is usually mild and self-limited",
+      "Local and systemic signs are prominent"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Acute inflammation is a rapid, short-lived innate immune response characterized predominantly by neutrophils, mild and self-limited tissue injury, and prominent local and systemic signs.\n• Monocytes and macrophages are predominantly involved in chronic inflammation."
+  },
+  {
+    "id": 5,
+    "question": "What is the most common mechanism of vascular leakage in acute inflammation?",
+    "options": [
+      "Contraction of endothelial cells",
+      "Direct endothelial injury",
+      "Complement mediated endothelial injury",
+      "Leukocyte-dependent endothelial injury"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The most common mechanism of vascular leakage in acute inflammation is the contraction of endothelial cells, resulting in increased interendothelial spaces.\n• This is an immediate, transient response mediated by histamine, bradykinin, and leukotrienes."
+  },
+  {
+    "id": 6,
+    "question": "A man is brought to the casualty with swelling after sustaining a bee sting over his face. Which of the following vascular changes is not observed in this condition?",
+    "options": [
+      "Increased hydrostatic pressure",
+      "Stasis of blood",
+      "Transcytosis",
+      "Increased oncotic pressure"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A bee sting causes acute inflammation with increased vascular permeability, leading to protein leakage into the extravascular space.\n• This protein loss decreases the vascular oncotic pressure rather than increasing it."
+  },
+  {
+    "id": 7,
+    "question": "During normal blood flow in venules, which cells occupy the central axial column?",
+    "options": [
+      "RBCs",
+      "Neutrophils",
+      "Platelets",
+      "Lymphocytes"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• In normal laminar blood flow, red blood cells (RBCs) occupy the central axial column.\n• This central movement displaces leukocytes toward the vessel wall (margination) during inflammation."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following is not true with regard to selectins?",
+    "options": [
+      "Involved in initial rolling interactions",
+      "There are L, E and P types of selectins",
+      "P-selectins are expressed on the endothelium",
+      "Selectins mediate high-affinity interactions"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Selectins mediate low-affinity, rolling interactions between leukocytes and the vascular endothelium.\n• They are easily disrupted by flowing blood and are categorized into L-selectin, E-selectin, and P-selectin."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following is not an integrin molecule?",
+    "options": [
+      "LFA-1",
+      "MAC-1",
+      "VLA-4",
+      "CD31"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• CD31 (PECAM-1) is a member of the immunoglobulin superfamily, not an integrin molecule.\n• LFA-1, MAC-1, and VLA-4 belong to the integrin family and are involved in firm adhesion."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following is not a ligand for integrins?",
+    "options": [
+      "CD 54",
+      "CD 102",
+      "CD 106",
+      "CD 34"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• CD34 is a ligand for L-selectin, not for integrins.\n• ICAM-1 (CD54), ICAM-2 (CD102), and VCAM-1 (CD106) act as ligands for integrins."
+  },
+  {
+    "id": 11,
+    "question": "Sialyl-Lewis X is linked to which of the following?",
+    "options": [
+      "Selectin",
+      "ICAM",
+      "CD31",
+      "LFA-1"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Sialyl-Lewis X refers to sialylated oligosaccharides bound to mucin-like glycoprotein.\n• These molecules function as ligands for selectins.\n• The expression of selectins and their ligands is regulated by cytokines produced in response to infection and injury."
+  },
+  {
+    "id": 12,
+    "question": "Which molecule plays a major role in the following phenomenon seen in leukocytes?",
+    "options": [
+      "CD31",
+      "CD62",
+      "CD102",
+      "CD54"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The image illustrates diapedesis by leukocytes.\n• CD31 or platelet endothelial cell adhesion molecule (PECAM-1) plays a major role in diapedesis.\n• Diapedesis or transmigration refers to the migration of the leukocytes through the endothelium, mainly occurring in postcapillary venules.",
+    "image": "/images/pathology/ch4_fig1.png"
+  },
+  {
+    "id": 13,
+    "question": "In patients with acute respiratory distress syndrome, which of the following cells are the major cause of tissue injury?",
+    "options": [
+      "Neutrophils",
+      "Eosinophils",
+      "Macrophages",
+      "Plasma cells"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Acute respiratory distress syndrome (ARDS) is a clinical syndrome manifested as a result of severe lung injury, particularly alveolar epithelial cell damage.\n• Neutrophils adhere to the activated endothelium and migrate into the interstitium and alveoli where they degranulate and release inflammatory mediators like proteases, reactive oxygen species, and cytokines.\n• Macrophages are primarily involved in the stage of resolution."
+  },
+  {
+    "id": 14,
+    "question": "Infection with which of the following organisms would produce an inflammatory infiltrate with neutrophilic predominance beyond 48 hours?",
+    "options": [
+      "Pseudomonas",
+      "Staphylococci",
+      "Fungi",
+      "Virus"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• In Pseudomonas infection, the inflammatory infiltrate has a neutrophilic predominance for several days.\n• Normally, in acute inflammation, neutrophils predominate during the first 6 to 24 hours but are short-lived and disappear within 24 to 48 hours.\n• Viral infections are dominated by lymphocytes, allergic reactions by eosinophils, and certain hypersensitivities by activated lymphocytes, macrophages, and plasma cells."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following is involved in inducing the migration of leukocytes to sites of injury?",
+    "options": [
+      "C5a",
+      "C3b",
+      "C3a",
+      "C5b"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• C5a induces the migration of leukocytes to the site of injury, functioning as an endogenous chemoattractant.\n• Exogenous and endogenous substances can act as chemoattractants (e.g., bacterial products with N-formylmethionine).\n• Endogenous chemoattractants include cytokines like IL-8, complement components (C5a), and arachidonic acid metabolites (leukotriene B4)."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following is an opsonin?",
+    "options": [
+      "C3a",
+      "C3b",
+      "C5a",
+      "C6"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• C3b functions as an opsonin, coating foreign particles to prepare them for phagocytosis.\n• Substances involved in opsonization include Mannose-binding lectin, C3b, C4b, C5b, IgM and Fc receptor of IgG, CRP, and Fibrinogen.\n• Elie Metchnikoff described phagocytosis and is known as the Father of Innate Immunity."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following does not have antioxidant action?",
+    "options": [
+      "Myeloperoxidase",
+      "Ceruloplasmin",
+      "Catalase",
+      "Glutathione peroxidase"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Myeloperoxidase is an oxidative enzyme with antimicrobial activity, not an antioxidant.\n• It is seen in azurophil granules of neutrophils and produces hypochlorous acid.\n• Antioxidants protect against oxygen-derived radicals and include catalase, superoxide dismutase, glutathione peroxidase, iron-free transferrin, carotenoids, and ceruloplasmin."
+  },
+  {
+    "id": 18,
+    "question": "Oxygen-dependent killing is done through which of the following?",
+    "options": [
+      "NADPH oxidase",
+      "Carotenoids",
+      "Transferrin",
+      "Glutathione peroxidase"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• NADPH oxidase is involved in the oxygen-dependent killing of microbes, generating reactive oxygen intermediates.\n• This process, termed the oxidative burst, involves generating H2O2 and subsequently hypochlorous acid.\n• The H2O2-MPO-halide system is the most efficient bactericidal system of neutrophils."
+  },
+  {
+    "id": 19,
+    "question": "A 7-month-old male infant was brought with a 2-day history of fever and abscess over the neck. The mother reveals that the child has had similar recurrent infections in the past. The result of the nitroblue tetrazolium dye reduction test was found to be abnormal. What is the most likely diagnosis?",
+    "options": [
+      "Leukocyte adhesion deficiency",
+      "Chronic granulomatous disease",
+      "Severe combined Immunodeficiency",
+      "Chediak Higashi syndrome"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario and abnormal NBT test are suggestive of chronic granulomatous disease (CGD).\n• CGD is a rare primary immunodeficiency due to a deficiency in the NADPH oxidase enzyme.\n• It manifests in the first year of life with recurrent pyogenic infections with catalase-positive organisms (e.g., Staphylococcus aureus, Aspergillus species)."
+  },
+  {
+    "id": 20,
+    "question": "A nitroblue tetrazolium test is performed in a child with recurrent infections. Functions of which of the following are assessed by this test?",
+    "options": [
+      "Phagocytes",
+      "Complement",
+      "T-cells",
+      "Neutrophils"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The nitroblue tetrazolium (NBT) test assesses the function of phagocytes.\n• The principle relies on the color change of colorless NBT to deep blue upon exposure to reactive oxygen species (ROS).\n• In chronic granulomatous disease, NADPH oxidase defect prevents ROS generation, resulting in a reduced color change."
+  },
+  {
+    "id": 21,
+    "question": "Patients with which of the following conditions have defective phagolysosome formation?",
+    "options": [
+      "Chronic granulomatous disease",
+      "Chediak-Higashi syndrome",
+      "Mannose-binding lectin deficiency",
+      "Glanzmann-Rinicker syndrome"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Chediak-Higashi syndrome is a rare autosomal recessive defect characterized by abnormal fusion of azurophilic lysosomes of neutrophils and cytoplasmic granules of monocytes and lymphocytes.\n• This leads to giant lysosomal granules and impaired post-phagocytic phagolysosomal fusion and degranulation.\n• Clinical features include recurrent pyogenic infections and albinism with neurological defects."
+  },
+  {
+    "id": 22,
+    "question": "What is frustrated phagocytosis?",
+    "options": [
+      "Release of lysosomal contents due to damaged membrane",
+      "Engulfment of infectious pathogens and degradation by phagolysosome",
+      "Release of lysosomal enzymes when phagocytes cannot engulf targets",
+      "Defective phagolysosome formation"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Frustrated phagocytosis occurs when immune complexes are deposited on relatively flat, immovable surfaces that phagocytes cannot surround and ingest.\n• Activation signals lead to the uncontrolled release of lysosomal contents into the extracellular environment despite the lack of successful phagocytosis."
+  },
+  {
+    "id": 23,
+    "question": "What does the following image show?",
+    "options": [
+      "Autophagy",
+      "Emperipolesis",
+      "Phagocytosis",
+      "Amoebic autophagy"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The image shows emperipolesis, a phenomenon where intact hematopoietic cells are seen within the cytoplasm of a host cell without any damage.\n• Both cells remain viable with no morphological consequences.\n• Frequently involved cells include neutrophils, lymphocytes, and plasma cells.",
+    "image": "/images/pathology/ch4_fig2.png"
+  },
+  {
+    "id": 24,
+    "question": "Which of the following is not present in the primary granules of neutrophils?",
+    "options": [
+      "Myeloperoxidase",
+      "Defensin",
+      "Acid hydrolases",
+      "Lactoferrin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Lactoferrin is a component of the secondary (specific) granules of neutrophils, not the primary (azurophilic) granules.\n• Primary granules contain antimicrobial molecules like myeloperoxidase, defensins, and BPI, along with neutral proteinases and acid hydrolases."
+  },
+  {
+    "id": 25,
+    "question": "In which of the following is major basic protein seen?",
+    "options": [
+      "Neutrophils",
+      "Eosinophils",
+      "Basophils",
+      "Macrophage"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Major basic protein is the predominant constituent of the crystalline core of eosinophil granules (also known as proteoglycan-2).\n• It functions as a cytotoxin and helminthotoxin in antiparasitic defense mechanisms and is involved in immune hypersensitivity reactions and lysis of epithelial cells."
+  },
+  {
+    "id": 26,
+    "question": "Which of the following statements is incorrect regarding neutrophil extracellular traps (NETs)?",
+    "options": [
+      "They prevent the spread of the microbes by trapping them in the fibrils",
+      "Nuclear chromatin in the NETs are the source of nuclear antigens in SLE",
+      "In sepsis, platelet activation is involved in NET formation",
+      "NETs play a major role in phagocytosis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Neutrophil extracellular traps (NETs) are not involved in phagocytosis; rather, they are extracellular fibrillar networks composed of nuclear chromatin that trap microbes.\n• The nuclei of the neutrophils are lost during NET formation, leading to cell death.\n• Nuclear chromatin in NETs serves as a source of nuclear antigens (histones and DNA) in systemic lupus erythematosus (SLE)."
+  }
+]

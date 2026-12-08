@@ -1,0 +1,123 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following drugs is not hepatotoxic?",
+    "options": [
+      "Pyrazinamide",
+      "Isoniazid",
+      "Cycloserine",
+      "Ethionamide"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Cycloserine is not a hepatotoxic drug; its adverse effects are primarily neurological, including headaches, psychosis, seizures, and suicidal ideation.\n• Ethionamide, rifampicin, isoniazid, and pyrazinamide are known hepatotoxic agents and require caution or are contraindicated in hepatitis."
+  },
+  {
+    "id": 2,
+    "question": "A 24-year-old woman who was started on treatment for MDR-TB 6 months back, presented with complaints of fatigue, amenorrhea, and constipation since the past 1 month. On examination, a swelling was noticed on the anterior aspect of her neck. Her lab reports show raised TSH levels with low free T3 and T4 levels. Which anti-tubercular drug is likely to cause this adverse effect?",
+    "options": [
+      "Streptomycin",
+      "Pyrazinamide",
+      "Cycloserine",
+      "Ethionamide"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical presentation of fatigue, amenorrhea, constipation, and a neck swelling with raised TSH and low T3/T4 indicates hypothyroidism, a known adverse effect of ethionamide.\n• Ethionamide is structurally related to thioamides and inhibits the organification of iodine in thyroid hormone synthesis.\n• Ethionamide/PAS-induced hypothyroidism is treated with thyroxine replacement therapy rather than changing the drug regimen."
+  },
+  {
+    "id": 3,
+    "question": "What is the mechanism of anti-mycobacterial action of bedaquiline?",
+    "options": [
+      "Inhibition of mycolic acid synthesis",
+      "Inhibition of protein synthesis",
+      "Inhibition of ATP synthase",
+      "Inhibition of RNA synthesis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Bedaquiline acts through the inhibition of ATP synthase in M. tuberculosis.\n• It specifically targets the subunit c of ATP synthase, inhibiting proton pump activity and leading to a failure in bacillary energy metabolism."
+  },
+  {
+    "id": 4,
+    "question": "A 68-year-old man with hypertension was diagnosed with drug-resistant pulmonary TB. One week after starting ATT he presented to the casualty following an episode of syncope. ECG showed a corrected QT interval of 477ms, which is shown below. Which drug used in his anti-tubercular therapy is responsible for this adverse effect?",
+    "options": [
+      "Clofazimine",
+      "Isoniazid",
+      "Bedaquiline",
+      "Para-amino salicylic acid"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical scenario showing syncope and a prolonged QTc interval of 477ms is an adverse effect associated with bedaquiline.\n• Bedaquiline carries a black box warning due to an increased risk of death compared to placebo and is contraindicated in patients under 18 years of age.",
+    "image": "/images/pharmacology/ch42_fig1.png"
+  },
+  {
+    "id": 5,
+    "question": "What is the mechanism of action of delamanid?",
+    "options": [
+      "Inhibition of ATP synthase",
+      "Inhibition of mycolic acid synthesis",
+      "Inhibition of DNA gyrase",
+      "Inhibition of alanine racemase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Delamanid and pretomanid are bicyclic nitroimidazoles that act by inhibiting mycolic acid synthesis, which is a component of the mycobacterial cell wall and protein synthesis.\n• Delamanid is approved in India specifically for the management of MDR-TB."
+  },
+  {
+    "id": 6,
+    "question": "A 30-year-old pregnant woman was diagnosed with tuberculosis. Which of the following antitubercular drugs should not be used in her?",
+    "options": [
+      "Isoniazid",
+      "Streptomycin",
+      "Rifampicin",
+      "Ethambutol"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Streptomycin should not be used in pregnant women because it can cause ototoxicity and permanent hearing loss in the newborn.\n• First-line treatment for tuberculosis in pregnancy consists of isoniazid (with pyridoxine), rifampicin, ethambutol, and pyrazinamide."
+  },
+  {
+    "id": 7,
+    "question": "An HIV-positive patient with a CD4 count of 40/mm3 requires prophylaxis against M. avium complex bacteremia. Which of the following drugs would you prefer?",
+    "options": [
+      "Azithromycin",
+      "Dapsone",
+      "Isoniazid",
+      "Rifabutin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Azithromycin 1200 mg given once a week is preferred for prophylactic therapy against MAC bacteremia in people living with AIDS when CD4 counts fall below 50/mm3.\n• Prophylaxis should be discontinued once the CD4 count rises above 100/mm3 for more than 3 months."
+  },
+  {
+    "id": 8,
+    "question": "An elderly woman on ART with a CD4 count of 35/uL and a high viral load presents with a 2 week history of cough, fever, and night sweats. She was diagnosed with pulmonary M. avium complex infection. Which of the following is not included in the triple-drug therapy for the management of her condition?",
+    "options": [
+      "Rifabutin",
+      "Isoniazid",
+      "Ethambutol",
+      "Clarithromycin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Triple drug therapy for pulmonary MAC infections includes a rifamycin (rifampicin or rifabutin), ethambutol, and a macrolide (clarithromycin or azithromycin).\n• Isoniazid is not included in the treatment regimen for MAC infections."
+  },
+  {
+    "id": 9,
+    "question": "A patient undergoing treatment for TB developed resistance to rifampicin and isoniazid after 3 months. He can be treated with all the following drugs except ___________.",
+    "options": [
+      "Tobramycin",
+      "Amikacin",
+      "Moxifloxacin",
+      "Ofloxacin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Tobramycin cannot be used for the treatment of MDR-TB as it is not considered a second-line antitubercular drug.\n• Injectable aminoglycosides like amikacin, kanamycin, and capreomycin, along with fluoroquinolones like moxifloxacin and ofloxacin, are valid second-line options."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following beta lactam class has shown activity against MDR-TB?",
+    "options": [
+      "Aminopenicillins",
+      "Monobactams",
+      "Carboxypenicillins",
+      "Carbapenems"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Carbapenems have shown activity against Mycobacterium tuberculosis.\n• While beta-lactams were previously thought to lack anti-mycobacterial action, carbapenems in conjunction with clavulanate have demonstrated efficacy against MDR-TB."
+  }
+]

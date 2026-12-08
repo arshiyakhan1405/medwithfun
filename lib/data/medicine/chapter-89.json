@@ -1,0 +1,281 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following will be seen in a patient with intravascular hemolytic anemia?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Intravascular hemolysis is characterized by high LDH, unconjugated bilirubin, and urinary urobilinogen.\n• Haptoglobin levels are characteristically low due to binding with free hemoglobin in circulation.\n• Hemoglobinuria and hemosiderinemia may also be present."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following is not due to an extracorpuscular defect in RBCs?",
+    "options": [
+      "Autoimmune hemolytic anemia",
+      "Paroxysmal nocturnal hemoglobinuria",
+      "Familial hemolytic uremic syndrome",
+      "Microangiopathic hemolytic anemia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Paroxysmal nocturnal hemoglobinuria (PNH) is an intracorpuscular defect caused by an acquired somatic mutation in the PIG-A gene.\n• AIHA, familial HUS, and microangiopathic hemolytic anemia are caused by extracorpuscular factors."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following is true about paroxysmal nocturnal hemoglobinuria?",
+    "options": [
+      "Inherited defect in PIG -A",
+      "Extravascular hemolysis",
+      "Deficiency of CD 55 and CD 59",
+      "Microcytic anaemia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• PNH is caused by an acquired mutation in the PIG-A gene, leading to a deficiency of GPI-anchored proteins including CD55 and CD59.\n• This renders RBCs sensitive to complement-mediated intravascular hemolysis.\n• It is typically associated with normocytic to macrocytic anemia, pancytopenia, and thrombosis."
+  },
+  {
+    "id": 4,
+    "question": "A patient with hemolytic anemia develops features of pancytopenia and venous thrombosis. What is the likely diagnosis?",
+    "options": [
+      "Shwachman-Diamond syndrome",
+      "Pyruvate kinase deficiency",
+      "G6PD anemia",
+      "Paroxysmal nocturnal hemoglobinuria"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• PNH is characterized by complement-mediated intravascular hemolysis, bone marrow failure resulting in pancytopenia, and venous thrombosis (cerebral, renal, or hepatic).\n• Other options are either inherited bone marrow failure syndromes or enzyme deficiencies without typical venous thrombosis presentation."
+  },
+  {
+    "id": 5,
+    "question": "A 31-year-old woman presents with a fever and cough. She also reports excessive tiredness and occasional dark-colored urine for the past 6 months. Chest X-ray reveals lower lobe pneumonia. Labs reveal the following. What is the investigation of choice for this condition?",
+    "options": [
+      "Acidified serum / HAM test",
+      "Eosin-5'-maleimide-binding test",
+      "Flow cytometry",
+      "Acidified glycerol lysis test"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Clinical presentation of intravascular hemolysis with dark urine points to paroxysmal nocturnal hemoglobinuria (PNH).\n• Flow cytometry is the gold standard investigation to detect the absence of CD55 and CD59 proteins on RBCs."
+  },
+  {
+    "id": 6,
+    "question": "A 46-year-old woman presents with abdominal pain and yellowish discoloration of her skin. She gives a history of dark-colored urine which is more pronounced in the early mornings. Imaging reveals hepatic venous thrombosis. Flow cytometry reveals the absence of GPI-anchored proteins. What is the drug of choice?",
+    "options": [
+      "Rituximab",
+      "Certolizumab",
+      "Eculizumab",
+      "Alemtuzumab"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The patient has PNH with venous thrombosis and documented flow cytometry findings.\n• Eculizumab or Ravulizumab (C5 complement inhibitors) are the drugs of choice for PNH to prevent membrane attack complex formation and hemolysis."
+  },
+  {
+    "id": 7,
+    "question": "A 10-year-old boy is brought for evaluation of fatigue. On examination, he is jaundiced and mild splenomegaly is noted. He was adopted and his family history is unknown. Peripheral smear findings are shown below. What is the most specific investigation for this condition?",
+    "options": [
+      "Eosin-5-maleimide test",
+      "Acidified glycerol lysis test",
+      "Osmotic fragility test",
+      "NESTROFT test"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Peripheral smear showing spherocytes suggests hereditary spherocytosis (HS).\n• Eosin-5-maleimide (EMA) binding test is the most specific flow cytometric test for hereditary spherocytosis, assessing band 3 protein interaction.",
+    "image": "/images/medicine/ch89_fig1.png"
+  },
+  {
+    "id": 8,
+    "question": "Which of the following is true regarding the treatment of hereditary spherocytosis?",
+    "options": [
+      "Cholecystectomy is only indicated for patients with clinical cholelithiasis at the time of splenectomy",
+      "Cholecystectomy cannot be performed via laparoscopic route for patients with HS and pigment gall stones",
+      "Splenectomy is indicated in patients with mild and asymptomatic disease only after puberty",
+      "Lifelong penicillin prophylaxis after splenectomy is mandatory for all adult patients"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Splenectomy is the definitive treatment for hereditary spherocytosis.\n• Cholecystectomy at the time of splenectomy is only indicated if there is symptomatic cholelithiasis.\n• Penicillin prophylaxis is recommended up to age 5 and for at least one year post-splenectomy, rather than mandatory lifelong in all adults."
+  },
+  {
+    "id": 9,
+    "question": "The peripheral smear of a patient is given below. What is the most common mutation associated with the hereditary form of this condition?",
+    "options": [
+      "Spectrin",
+      "Band 4.2",
+      "Band 4.1",
+      "Ankyrin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The peripheral smear features oval, elongated, or cigar-shaped RBCs characteristic of hereditary elliptocytosis.\n• The most common mutations involve the alpha-spectrin gene (SPTA1) followed by beta-spectrin (SPTB).",
+    "image": "/images/medicine/ch89_fig2.png"
+  },
+  {
+    "id": 10,
+    "question": "A young couple comes to you for genetic counseling. The husband is a known case of G6PD deficiency and is concerned about passing it on to his future children. What is the chance that his children will inherit the disease?",
+    "options": [
+      "Only male children will be affected",
+      "1 in 2 chance",
+      "Females can inherit the mutation",
+      "1 in 4 chance"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• G6PD deficiency is an X-linked recessive disorder.\n• Affected males pass their Y chromosome to sons (thus unaffected) and their X chromosome to all daughters, who become obligate carriers."
+  },
+  {
+    "id": 11,
+    "question": "A 35-year-old male with chronic bacterial prostatitis was treated with cotrimoxazole. Within a few days, he developed malaise, jaundice, abdominal pain, and dark urine. The blood picture is given below. What is the likely diagnosis?",
+    "options": [
+      "Hemolytic uremic syndrome",
+      "Autoimmune hemolytic anemia",
+      "Paroxysmal nocturnal hemoglobinuria",
+      "Glucose 6 phosphate dehydrogenase deficiency"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The acute hemolytic reaction following cotrimoxazole (sulfamethoxazole) administration in an adult male suggests G6PD deficiency.\n• Oxidative stress leads to hemoglobin denaturation, forming Heinz bodies and bite cells.",
+    "image": "/images/medicine/ch89_fig3.png"
+  },
+  {
+    "id": 12,
+    "question": "The peripheral smear of a patient is given below. It is characteristic of which of the following conditions?",
+    "options": [
+      "Glucose 6 Phosphate dehydrogenase deficiency",
+      "Pyruvate kinase deficiency",
+      "5' nucleotidase deficiency",
+      "Cytochrome b5 reductase deficiency"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Peripheral smear showing basophilic stippling is characteristic of pyrimidine 5'-nucleotidase deficiency, which causes hereditary hemolytic anemia.\n• It is also seen in lead poisoning and thalassemia."
+  },
+  {
+    "id": 13,
+    "question": "A patient with SLE is found to have warm autoimmune hemolytic anemia. Name the antibody and the site of hemolysis in this condition?",
+    "options": [
+      "IgM and Extavascular hemolysis",
+      "IgG and extravascular hemolysis",
+      "IgM and intravascular hemolysis",
+      "IgG and intravascular hemolysis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Warm autoimmune hemolytic anemia (AIHA) is typically mediated by IgG antibodies.\n• IgG acts as a warm antibody (reacting at 37 degrees C) and leads to extravascular hemolysis via splenic macrophages."
+  },
+  {
+    "id": 14,
+    "question": "Patients with which of the following are least likely to develop autoimmune hemolytic anemia?",
+    "options": [
+      "Infectious mononucleosis",
+      "Non-Hodgkin's lymphoma",
+      "Ulcerative colitis",
+      "Chronic myeloid leukemia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• AIHA is commonly associated with chronic lymphocytic leukemia (CLL), non-Hodgkin lymphoma, and infections like infectious mononucleosis, but it is not a typical feature of chronic myeloid leukemia (CML)."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following are associated with a positive Coombs test?",
+    "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "2, 4, 5",
+      "1, 3, 4"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Conditions with a positive direct Coombs test include warm AIHA, cold agglutinin disease, paroxysmal cold hemoglobinuria (PCH), and drug-induced hemolytic anemia.\n• PNH and hereditary spherocytosis are Coombs-negative."
+  },
+  {
+    "id": 16,
+    "question": "A 20-year-old woman presented with fatigue and intermittent dark-colored urine. Further evaluation revealed positive Donath Landsteiner antibodies. What is the likely diagnosis?",
+    "options": [
+      "Warm autoimmune hemolytic anemia",
+      "Cold autoimmune hemolytic anemia",
+      "Paroxysmal cold hemoglobinuria",
+      "Paroxysmal nocturnal hemoglobinuria"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Donath-Landsteiner antibodies are specific for paroxysmal cold hemoglobinuria (PCH).\n• PCH is a rare form of AIHA characterized by biphasic hemolysis (binding at 4 degrees C and complement-mediated lysis at 37 degrees C)."
+  },
+  {
+    "id": 17,
+    "question": "Microangiopathic hemolytic anemia is seen in all of the following except:",
+    "options": [
+      "Antiphospholipid antibody syndrome",
+      "Vasculitis",
+      "Prosthetic heart valves",
+      "Eclampsia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Microangiopathic hemolytic anemia (MAHA) involves red cell fragmentation in the microcirculation due to lesions, vasculitis, TTP, HUS, DIC, and eclampsia.\n• Prosthetic heart valves cause macroangiopathic mechanical hemolytic anemia rather than microangiopathic."
+  },
+  {
+    "id": 18,
+    "question": "In patients with atypical hemolytic uremic syndrome, which of the following mutations is associated with the best prognosis?",
+    "options": [
+      "Complement factor H",
+      "Complement factor I",
+      "Complement factor B",
+      "Membrane cofactor protein"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Mutations in membrane cofactor protein (MCP / CD46) are associated with the best prognosis in atypical HUS.\n• Complement factor H mutations are most common and have poorer outcomes."
+  },
+  {
+    "id": 19,
+    "question": "You have decided to prescribe an oral iron chelator for a 10-year-old girl with thalassemia. Which of the following will you not prefer?",
+    "options": [
+      "Deferiprone",
+      "Deferasirox",
+      "Deferoxamine",
+      "Both A and B"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Deferoxamine has poor oral bioavailability and must be administered parenterally via subcutaneous or intravenous routes.\n• Both deferiprone and deferasirox are available as oral iron chelators.\n• Deferiprone can cause agranulocytosis and neutropenia, while deferasirox can cause transaminitis and a mild rise in serum creatinine."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following is the best test to screen patients for thalassemia?",
+    "options": [
+      "Cellulose acetate hemoglobin electrophoresis",
+      "Naked eye single tube red-cell osmotic fragility test",
+      "Eosin 5' maleimide flow cytometry",
+      "Automated high performance liquid chromatography"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The naked eye single tube red-cell osmotic fragility test (NESTROFT) is the most sensitive and cost-effective test to screen for thalassemia in the population.\n• Confirmatory tests include hemoglobin electrophoresis, high-performance liquid chromatography (HPLC), and genetic testing.\n• Eosin 5' maleimide flow cytometry is specific for hereditary spherocytosis."
+  },
+  {
+    "id": 21,
+    "question": "During a master health check-up, a 25-year-old woman was found to have the following lab values. Which of the following will help in establishing a diagnosis in this patient?",
+    "options": [
+      "Free erythrocyte protoporphyrin levels",
+      "Hemoglobin electrophoresis",
+      "Schilling test",
+      "Bone marrow biopsy"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical picture and lab values are suggestive of beta-thalassemia minor.\n• Hemoglobin electrophoresis is the standard diagnostic test to establish beta-thalassemia trait.\n• Findings typically include HbA2 greater than or equal to 4% and HbF less than or equal to 5% with microcytic hypochromic anemia and normal iron profile."
+  },
+  {
+    "id": 22,
+    "question": "Which of the following clinical manifestations is not associated with sickle cell trait?",
+    "options": [
+      "Hyposthenuria",
+      "Painless hematuria",
+      "Papillary necrosis",
+      "Acute pain crisis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Acute pain crisis is classically seen in sickle cell disease, not in sickle cell trait.\n• Manifestations of sickle cell trait are usually asymptomatic but can include hyposthenuria, painless hematuria due to papillary necrosis, recurrent UTIs, and an increased risk of chronic kidney disease."
+  },
+  {
+    "id": 23,
+    "question": "Patients with sickle cell anemia most commonly present with which of the following?",
+    "options": [
+      "Acute pain crisis",
+      "Splenic sequestration crisis",
+      "Acute chest syndrome",
+      "Isosthenuria"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Acute pain crisis is the most common clinical presentation of sickle cell anemia, caused by intermittent episodes of vaso-occlusion in connective and musculoskeletal structures.\n• Other manifestations include hand-foot syndrome, priapism, chronic leg ulcers, splenic sequestration crisis, aplastic crisis, acute chest syndrome, and stroke."
+  }
+]

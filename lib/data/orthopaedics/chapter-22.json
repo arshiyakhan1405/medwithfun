@@ -1,0 +1,184 @@
+[
+  {
+    "id": 1,
+    "question": "Following a fall in the bathroom, an elderly lady is diagnosed with a fractured neck of the femur. Which of the following coexisting conditions is most likely to have predisposed to this injury?",
+    "options": [
+      "Osteoporosis",
+      "Osteopetrosis",
+      "Osteoarthritis",
+      "Osteomalacia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A fracture following a trivial fall indicates a pathological fracture.\n• Osteoporosis is the most common metabolic bone disorder characterized by abnormally low bone mass, making bones fragile and prone to fractures.\n• DEXA scans are routinely used to screen for osteoporosis in high-risk groups such as postmenopausal women and elderly individuals."
+  },
+  {
+    "id": 2,
+    "question": "A 65-year-old lady comes to you with a DEXA report showing T-score of -2.8 SD. Which of the following best describes the pathophysiology of the underlying condition in this lady?",
+    "options": [
+      "Decreased bone mineralization",
+      "Decreased bone mass",
+      "Increased bone turnover",
+      "Decreased bone quality"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A T-score of -2.5 SD or lower is diagnostic of osteoporosis.\n• Osteoporosis is primarily characterized by decreased bone mass and loss of structural connectivity in trabecular bone.\n• Bone mineralization remains normal in osteoporosis, unlike osteomalacia where mineralization is impaired.\n• Serum calcium, phosphate, and alkaline phosphatase levels are typically normal in uncomplicated osteoporosis."
+  },
+  {
+    "id": 3,
+    "question": "A 70-year-old lady with complaints of chronic back pain is noted to have kyphosis of the spine. MRI of the spine is shown below. Identify the given appearance.",
+    "options": [
+      "Lincoln log vertebrae",
+      "Picture frame vertebrae",
+      "Vertebrae plana",
+      "Cod fish vertebrae"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The MRI/X-ray showing biconcave appearance of vertebrae is known as 'cod fish vertebrae', commonly seen in osteoporosis due to compression fractures.\n• Osteoporosis frequently leads to kyphosis, loss of height, and compression fractures of the spine.\n• Lincoln log (H-shaped) vertebrae are seen in sickle cell anemia.\n• Picture frame vertebrae are characteristic of Paget's disease.",
+    "image": "/images/orthopaedics/ch22_fig1.png"
+  },
+  {
+    "id": 4,
+    "question": "Which of the following conditions does not cause osteoporosis?",
+    "options": [
+      "Hyperprolactinemia",
+      "Hyperparathyroidism",
+      "Systemic sclerosis",
+      "Thalassemia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Osteoporosis is not a feature of systemic sclerosis.\n• Secondary causes of osteoporosis include hypogonadal states, endocrine disorders (Cushing's, hyperparathyroidism, hyperthyroidism), hematological disorders (multiple myeloma, thalassemia), and nutritional or gastrointestinal disorders."
+  },
+  {
+    "id": 5,
+    "question": "X-ray spine of a patient with chronic back pain shows characteristic appearance of cod fish vertebrae. What is the investigation of choice to diagnose the underlying condition?",
+    "options": [
+      "DEXA",
+      "Serum calcium, ALP levels",
+      "Bone scan",
+      "Quantitative CT"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Cod fish vertebrae on spine X-ray are suggestive of osteoporosis.\n• Dual-energy X-ray absorptiometry (DEXA) is the gold standard investigation of choice for diagnosing osteoporosis by measuring bone mineral density at the lumbar spine or hip."
+  },
+  {
+    "id": 6,
+    "question": "At what age in women is a DEXA scan done routinely?",
+    "options": [
+      "At 50 years",
+      "At 55 years",
+      "At 60 years",
+      "At 65 years"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Routine DEXA screening for osteoporosis is recommended in all women aged 65 years or older.\n• Screening is also indicated in postmenopausal women under 65 with risk factors, and individuals with fragility fractures after age 50."
+  },
+  {
+    "id": 7,
+    "question": "An elderly lady diagnosed with osteoporosis was advised to start treatment with bisphosphonates. Since the patient refused to come to hospital frequently, she was prescribed a drug that is given on yearly basis. Which among the following is given to this lady?",
+    "options": [
+      "Risedronate",
+      "Zoledronate",
+      "Ibandronate",
+      "Alendronate"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Zoledronate is a potent bisphosphonate that is administered intravenously once a year.\n• Other bisphosphonates like alendronate and risedronate are given daily or weekly, while ibandronate can be given monthly or quarterly."
+  },
+  {
+    "id": 8,
+    "question": "A patient diagnosed with osteoporosis having a T-score of -4.5 SD is treated with synthetic parathyroid hormone. Which of the following drugs is given to this patient?",
+    "options": [
+      "Teriparatide",
+      "Romosozumab",
+      "Cinacalcet",
+      "Salcatonin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Teriparatide is a synthetic recombinant parathyroid hormone that stimulates bone formation when administered intermittently in low doses.\n• Romosozumab is a sclerostin inhibitor, cinacalcet is a calcimimetic, and salcatonin (calcitonin) inhibits osteoclast-mediated bone resorption."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following drugs decreases the bone resorption and increases bone formation?",
+    "options": [
+      "Teriparatide",
+      "Alendronate",
+      "Calcitonin",
+      "Strontium ranelate"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Strontium ranelate has a dual mechanism of action: it decreases bone resorption while simultaneously increasing bone formation.\n• Alendronate and calcitonin act mainly by inhibiting bone resorption, whereas teriparatide primarily stimulates bone formation."
+  },
+  {
+    "id": 10,
+    "question": "An elderly lady who is on bisphosphonate therapy for 4 years comes with complaints of hip pain. What is the next investigation to be done in this patient?",
+    "options": [
+      "Plain radiograph",
+      "Vitamin D levels",
+      "Serum ALP levels",
+      "DEXA scan"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Prolonged bisphosphonate therapy is associated with atypical femur fractures and osteonecrosis of the jaw.\n• Plain radiography of the femur is the first-line investigation to evaluate hip pain and rule out atypical subtrochanteric or shaft femur fractures."
+  },
+  {
+    "id": 11,
+    "question": "A 55 year old female complains of lower backache. The radiographic image of her lumbosacral spine is given below. What is the probable diagnosis?",
+    "options": [
+      "Osteoporosis",
+      "Ankylosing spondylitis",
+      "Diffuse idiopathic skeletal hyperostosis",
+      "Renal osteodystrophy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The radiological finding of biconcave vertebrae ('cod fish' appearance) combined with backache in an older female points directly to osteoporosis.\n• Osteoporosis results in loss of bone mass, trabecular destruction, and vertebral collapse.",
+    "image": "/images/orthopaedics/ch22_fig2.png"
+  },
+  {
+    "id": 12,
+    "question": "Which of the following tests are not commonly used in osteoporosis?",
+    "options": [
+      "1, 2 & 3",
+      "2 & 4",
+      "2 & 3",
+      "1, 3, 4 & 5"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Bone scan and quantitative CT (QCT) are not routinely or commonly used for diagnosing osteoporosis.\n• Bone scans are largely obsolete for primary osteoporosis, and QCT is expensive with higher radiation exposure compared to DEXA."
+  },
+  {
+    "id": 13,
+    "question": "Which of the following is a disorder of bone mineralization?",
+    "options": [
+      "Osteopetrosis",
+      "Osteomalacia",
+      "Osteogenesis imperfecta",
+      "Osteoporosis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Osteomalacia (and rickets in children) is characterized by defective or incomplete mineralization of the bone matrix (osteoid).\n• Osteoporosis is a reduction in bone mass, osteopetrosis is a defect in osteoclast function, and osteogenesis imperfecta is a collagen synthesis defect."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following conditions shows looser zones, codfish vertebrae, and champagne glass pelvis in radiographic images?",
+    "options": [
+      "Osteoporosis",
+      "Osteomalacia",
+      "Osteopetrosis",
+      "Paget's disease"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Looser zones (pseudofractures), codfish vertebrae, and champagne glass pelvis are classic radiographic hallmarks of osteomalacia.\n• Looser zones represent incomplete stress fractures healed by unmineralized osteoid."
+  },
+  {
+    "id": 15,
+    "question": "Which tumor does not cause osteomalacia and phosphaturia?",
+    "options": [
+      "Osteosarcoma",
+      "Hemangiopericytoma",
+      "Fibrosarcoma",
+      "Breast carcinoma"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Tumor-induced osteomalacia (TIO) is a rare paraneoplastic syndrome causing hypophosphatemia and renal phosphate wasting, typically associated with mesenchymal tumors.\n• Associated tumors include hemangiopericytoma, osteosarcoma, fibrosarcoma, and non-ossifying fibroma, whereas breast carcinoma does not cause TIO."
+  }
+]

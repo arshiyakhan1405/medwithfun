@@ -1,0 +1,87 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is seen in patients with brain stem injury?",
+    "options": [
+      "Low pO2 and high pCO2",
+      "Normal pO2 and high pCO2",
+      "Low pO2 and low pCO2",
+      "Low pO2 and normal pCO2"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Patients with brain stem injury develop type 2 respiratory failure.\n• Type 2 respiratory failure is characterized by alveolar hypoventilation leading to low pO2 and high pCO2."
+  },
+  {
+    "id": 2,
+    "question": "A 45-year-old man underwent emergency surgery following a road traffic accident. The surgery was performed under general anesthesia. Two days later, he developed features of respiratory failure. Which of the following types is likely to be present in him?",
+    "options": [
+      "Type 1",
+      "Type 2",
+      "Type 3",
+      "Type 4"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Type 3 respiratory failure occurs in the perioperative period due to lung atelectasis.\n• General anesthesia causes a decrease in functional residual capacity and muscular tone, leading to airway closure and alveolar collapse.\n• Treatment includes frequent positional changes, physiotherapy, and pain control."
+  },
+  {
+    "id": 3,
+    "question": "A patient is admitted for myocardial infarction complicated by severe mitral regurgitation. He suddenly develops shortness of breath, decreased urine output, and drowsiness. Blood pressure is 86/40 mmHg, pulse 120 bpm, and respiratory rate 24 per minute. Which of the following statements is false?",
+    "options": [
+      "Up to 40% of cardiac output may be distributed to the respiratory muscles",
+      "Patient will develop type 2 respiratory failure",
+      "Intubation and mechanical ventilation are treatment of choice",
+      "Batwing appearance can be expected on an x-ray"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario suggests cardiogenic shock complicated by acute pulmonary edema.\n• The patient develops type 4 respiratory failure, not type 2.\n• Increased work of breathing and hypoperfusion increase oxygen demand by respiratory muscles, which can consume up to 40% of cardiac output.\n• Intubation and mechanical ventilation are the treatment of choice."
+  },
+  {
+    "id": 4,
+    "question": "A 47-year-old construction site worker is admitted for fever, nausea, vomiting, and pain abdomen radiating to the back. The next day he develops sudden onset breathlessness and hypoxia. He has been drinking daily for the past 10 years. He had a myocardial infarction 6 months back. His chest X-ray is given below. What is the most probable diagnosis?",
+    "options": [
+      "Interstitial lung disease",
+      "ARDS",
+      "Hospital acquired pneumonia",
+      "Left ventricular failure"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical presentation and chest X-ray are suggestive of ARDS secondary to acute pancreatitis.\n• ARDS features include early normal or diffuse alveolar opacities progressing to extensive consolidation.\n• Common causes include direct lung injury (pneumonia, aspiration, contusion) and indirect injury (sepsis, pancreatitis, trauma).",
+    "image": "/images/medicine/ch47_fig1.png"
+  },
+  {
+    "id": 5,
+    "question": "According to the berlin definition, moderate ARDS is characterized by all, except",
+    "options": [
+      "PaO2/FiO2 200 - 300mm/Hg",
+      "Bilateral interstitial infiltrates",
+      "Symptom onset within a week",
+      "No cardiac failure on echocardiography"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Moderate ARDS is characterized by a PaO2/FiO2 ratio between 101 and 200 mmHg.\n• Mild ARDS has a PaO2/FiO2 ratio between 200 and 300 mmHg.\n• Berlin definition criteria include acute onset within 1 week, bilateral infiltrates not fully explained by cardiac failure, and impaired oxygenation."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following is least likely to be present in patients with ARDS?",
+    "options": [
+      "Decreased pulmonary compliance",
+      "Increased pulmonary artery pressure",
+      "Increased left atrial pressure",
+      "PCWP <18 mm Hg"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Increased left atrial pressure is not present in ARDS; ARDS is characterized by a normal left atrial pressure with pulmonary capillary wedge pressure (PCWP) <= 18 mmHg.\n• ARDS features include decreased pulmonary compliance, increased pulmonary artery pressure, and severe hypoxemia."
+  },
+  {
+    "id": 7,
+    "question": "A fisherman was rushed to the ED following a near-drowning incident. On arrival, he was unconscious and was not breathing. He was resuscitated and stabilized. A few hours later, he developed sudden onset breathlessness and low saturation. Chest X-ray showed diffuse alveolar opacities. He was started on mechanical ventilation. What will be the recommended ventilator setting for him?",
+    "options": [
+      "Low tidal volume and high PEEP",
+      "Low tidal volume and low PEEP",
+      "High tidal volume and high PEEP",
+      "High tidal volume and low PEEP"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Drowning causes direct lung injury and surfactant destruction, leading to ARDS.\n• Recommended ventilator settings in ARDS are low tidal volume (to avoid barotrauma and overdistension) and high PEEP (to prevent alveolar collapse at end-expiration and improve oxygenation)."
+  }
+]

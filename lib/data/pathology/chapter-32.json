@@ -1,0 +1,389 @@
+[
+  {
+    "id": 1,
+    "question": "What is the normal ratio between kappa and lambda light chains?",
+    "options": [
+      "70:30",
+      "60:40",
+      "40:60",
+      "30:70"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The normal ratio of kappa to lambda light chains is 60:40.\n• In multiple myeloma, this ratio is skewed due to the preferential secretion of one type of light chain over the other.\n• Serum-free light chain assay is recommended as part of the initial diagnostic workup for multiple myeloma."
+  },
+  {
+    "id": 2,
+    "question": "Patients with which of the following can be classified under smoldering multiple myeloma?",
+    "options": [
+      "Lack of symptoms and a high plasma M component with bone marrow plasma cells >10%",
+      "Plasma cells >10% in the bone marrow, no paraprotein in blood and presence of lytic bone lesions",
+      "Plasma cells >10% in bone marrow, abnormal serum free light chain ratio and hypercalcemia",
+      "Presence of symptoms and a low plasma M component with plasma cells <10%"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Smoldering multiple myeloma refers to an uncommon variant defined by a lack of symptoms and a high plasma M component.\n• It is distinguished from MGUS and active multiple myeloma by specific criteria including M-protein levels and bone marrow plasma cell percentage.\n• Patients with smoldering myeloma do not exhibit end-organ damage (CRAB criteria)."
+  },
+  {
+    "id": 3,
+    "question": "A 76-year-old man presents for a routine health check-up and is found to be mildly anemic. Physical examination reveals no abnormalities. Serum protein electrophoresis with immunofixation demonstrates an IgG-kappa monoclonal protein with markedly reduced IgM and IgA levels. Bone marrow biopsy shows 12% plasma cells. A skeletal survey reveals osteopenia and several punched-out lytic lesions, but no fractures. What is the most likely diagnosis?",
+    "options": [
+      "Plasma cell leukemia",
+      "Multiple myeloma",
+      "Plasmacytoma",
+      "MGUS"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario and diagnostic findings are classic for multiple myeloma.\n• Diagnostic criteria include clonal bone marrow plasma cells >=10% and myeloma-defining events (such as lytic bone lesions).\n• Typical signs and symptoms include hypercalcemia, lytic bone lesions, renal failure, and anemia."
+  },
+  {
+    "id": 4,
+    "question": "What is the most common cytogenetic abnormality in multiple myeloma?",
+    "options": [
+      "Translocation 14q",
+      "Deletion of 13q",
+      "Translocation 11q",
+      "Deletion of 17p"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The most common cytogenetic abnormality in multiple myeloma is translocation involving 14q (IGH on chromosome 14q).\n• Other abnormalities include monosomy or partial deletion of chromosome 13 (13q14) and deletions of chromosome 17p.\n• Translocations involving cyclin D1 are associated with a favorable outcome, whereas del(17p) and t(4;14) portend an aggressive course."
+  },
+  {
+    "id": 5,
+    "question": "Which cytokine is an important growth factor for plasma cells in multiple myeloma?",
+    "options": [
+      "IL-2",
+      "IL-6",
+      "Interferon γ",
+      "IL-1"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The proliferation and survival of plasma cells are dependent on several cytokines, most notably IL-6.\n• IL-6 acts as an important growth factor produced by tumor cells and resident marrow stromal cells.\n• High serum levels of IL-6 are associated with active disease and a poor prognosis."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following is the most common monoclonal immunoglobulin seen in patients with myeloma?",
+    "options": [
+      "IgM",
+      "IgA",
+      "IgE",
+      "IgG"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The most common monoclonal Ig (M protein) in multiple myeloma is IgG (approximately 55% of patients).\n• IgA is the second most common, seen in approximately 25% of cases.\n• Myelomas expressing IgM, IgD, or IgE occur but are rare."
+  },
+  {
+    "id": 7,
+    "question": "In patients with multiple myeloma, lytic lesions are most commonly seen in which bone?",
+    "options": [
+      "Skull",
+      "Ribs",
+      "Pelvis",
+      "Vertebrae"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Lytic bone lesions in multiple myeloma patients are most commonly seen in the vertebral column.\n• Multiple myeloma typically presents as destructive plasma cell tumors involving the axial skeleton.\n• Other commonly affected bones include the ribs, skull, and pelvis."
+  },
+  {
+    "id": 8,
+    "question": "Which substance is responsible for the marked increase in bone resorption and hypercalcemia in patients with multiple myeloma?",
+    "options": [
+      "IL 6",
+      "MIP 1α",
+      "NF- κB",
+      "ALP"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Macrophage inflammatory protein 1α (MIP1α) secreted by myeloma cells is responsible for bone resorption and hypercalcemia.\n• MIP1α upregulates the expression of RANKL by bone marrow stromal cells, which in turn activates osteoclasts.\n• Serum alkaline phosphatase levels are typically normal in multiple myeloma."
+  },
+  {
+    "id": 9,
+    "question": "A pathologist observed the following finding in a peripheral blood smear. In patients with which of the following conditions is this seen?",
+    "options": [
+      "1 and 4 only",
+      "2, 3, and 5",
+      "1, 2, and 5",
+      "3 and 4 only"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The peripheral smear shows rouleaux formation.\n• Conditions associated with rouleaux formation include multiple myeloma, connective tissue disorders like SLE, and early HIV infections.\n• Rouleaux formation is retarded by serum albumin.",
+    "image": "/images/pathology/ch32_fig1.png"
+  },
+  {
+    "id": 10,
+    "question": "Which of the following is least likely to be seen in patients with multiple myeloma?",
+    "options": [
+      "Dutcher bodies",
+      "Russell bodies",
+      "Mooser bodies"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Mooser bodies are seen in Typhus fever, not in multiple myeloma.\n• Histopathological findings seen in multiple myeloma include Dutcher bodies, Russell bodies, Mott cells, and Thesaurocytes.\n• Russell bodies are hyaline intracytoplasmic inclusions containing immunoglobulins."
+  },
+  {
+    "id": 11,
+    "question": "The peripheral smear of a patient diagnosed with multiple myeloma is shown below. What does the marked structure contain?",
+    "options": [
+      "Immunoglobulin",
+      "Golgi bodies",
+      "Rough endoplasmic reticulum",
+      "Apoptotic bodies"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The peripheral smear shows Mott cells which are plasma cells with globular cytoplasmic inclusions called Russell bodies.\n• These inclusions contain immunoglobulins and are frequently seen in the cytoplasm (Russell bodies) or the nucleus (Dutcher bodies) of some plasma cells in myeloma.",
+    "image": "/images/pathology/ch32_fig2.png"
+  },
+  {
+    "id": 12,
+    "question": "The marked finding in plasma cells is due to:",
+    "options": [
+      "Lysosomes",
+      "Golgi apparatus",
+      "Ig deposits",
+      "Cytoplasmic vacuole"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The marked finding is perinuclear hof (perinuclear clearing) in plasma cells.\n• It occurs due to a prominent Golgi apparatus.\n• Plasma cell characteristics include eccentric nuclei, moderate to abundant basophilic cytoplasm, and a pale perinuclear hof representing the Golgi zone.",
+    "image": "/images/pathology/ch32_fig3.png"
+  },
+  {
+    "id": 13,
+    "question": "A 60-year-old male presented with a history of intractable diarrhea. Based on the histological image shown below which of the following is the most appropriate diagnosis:",
+    "options": [
+      "Lymphoma",
+      "Leishmaniasis",
+      "Urate nephropathy",
+      "Multiple myeloma"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The given clinical scenario points to the diagnosis of multiple myeloma.\n• The image shows Russell bodies which are eosinophilic, large, homogeneous immunoglobulin-containing inclusions usually found in a plasma cell undergoing excessive synthesis of immunoglobulins.\n• Russell bodies are distended endoplasmic reticulum.",
+    "image": "/images/pathology/ch32_fig4.png"
+  },
+  {
+    "id": 14,
+    "question": "A patient with pallor and pathological fracture is diagnosed with multiple myeloma. Which of the following is not a kidney finding of such patients?",
+    "options": [
+      "Tubular casts",
+      "Nephrocalcinosis",
+      "Wire-loop lesions",
+      "Renal tubular necrosis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Wire-loop lesions are seen in systemic lupus erythematosus and not in multiple myeloma.\n• Renal insufficiency occurs in half the patients with multiple myeloma due to Bence-Jones proteinuria and cast nephropathy, amyloidosis, and light-chain deposition disease.\n• Hypercalcemia and nephrocalcinosis may also occur."
+  },
+  {
+    "id": 15,
+    "question": "What do Bence Jones proteins in the urine of multiple myeloma patients represent?",
+    "options": [
+      "Light chains",
+      "Heavy chains",
+      "Intact antibodies",
+      "Part of heavy chains"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Bence Jones proteins are immunoglobulin light chains (paraproteins) produced by neoplastic plasma cells.\n• They can be kappa or lambda and are excreted in the urine because of their small size.\n• Tests for Bence Jones protein include heat test, urine protein electrophoresis, and immunofixation."
+  },
+  {
+    "id": 16,
+    "question": "Hyperviscosity symptoms in patients with multiple myeloma occur due to which of the following types of M protein?",
+    "options": [
+      "IgG1",
+      "IgG2",
+      "IgG3",
+      "IgG4"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Symptoms related to hyperviscosity in multiple myeloma occur due to excessive production of M proteins, usually of IgG3 or IgA subtype.\n• Waldenstrom macroglobulinemia (IgM myeloma) is the most common cause for hyperviscosity syndrome due to excess IgM paraprotein.\n• Clinical features include visual impairment, neurologic problems, bleeding, and cryoglobulinemia."
+  },
+  {
+    "id": 17,
+    "question": "Multiple myeloma patients associated with which type of M protein has the highest risk of renal insufficiency?",
+    "options": [
+      "IgM",
+      "IgG",
+      "IgA",
+      "IgD"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• IgD type of multiple myeloma has the highest risk of renal insufficiency compared to other types.\n• IgG is most commonly involved in multiple myeloma overall, but the rarer IgD predominant multiple myeloma has a higher incidence of extramedullary involvement, amyloidosis, proteinuria, and renal insufficiency, along with a poor prognosis."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following tumor markers is least likely to be positive in a patient with multiple myeloma?",
+    "options": [
+      "CD 56",
+      "syndecan-1",
+      "CD 138",
+      "CD 21"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Plasma-cell tumors are least likely to show positivity for CD 21.\n• They are positive for CD138 (an adhesion molecule also known as syndecan-1), CD 38, and often express CD56."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following is not considered as a myeloma-defining event, according to the revised criteria for the diagnosis of multiple myeloma?",
+    "options": [
+      "More than one focal lesionon MRI of 5 mm or more",
+      "60% or more clonal plasma cells on bone marrow examination",
+      "Biopsy proven plasmacytoma",
+      "Serum involved/uninvolved free light-chain ratio of 100 or greater"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Biopsy-proven plasmacytoma is not considered as a myeloma-defining event (MDE).\n• Myeloma defining events include evidence of end-organ damage (hypercalcemia, renal insufficiency, anemia, bone lesions) or biomarkers of malignancy (clonal bone marrow plasma cells >=60%, serum involved/uninvolved FLC ratio >=100, >=1 focal lesion on MRI >= 5 mm)."
+  },
+  {
+    "id": 20,
+    "question": "A 60-year-old lady presents with complaints of pallor, recurrent UTI, and bone pain in lower limbs. Peripheral smear shows rouleaux formation. X-ray done is given below. Which is the best immunohistochemical marker for this condition?",
+    "options": [
+      "Annexin A1",
+      "CD20",
+      "Cyclin D1",
+      "Hep-par 1"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The given clinical scenario and X-ray showing lytic lesions on the bone are suggestive of multiple myeloma. The best immunohistochemical (IHC) marker for this condition is cyclin D1.\n• Multiple myeloma is associated with diverse translocations involving the IgH locus; overexpression of D cyclins—cyclin D1 and D3.\n• Plasma cell tumors are positive for CD138 and often express CD56."
+  },
+  {
+    "id": 21,
+    "question": "A patient diagnosed with multiple myeloma develops features of restrictive cardiomyopathy and macroglossia. Which of the following amyloid is responsible for this?",
+    "options": [
+      "AL",
+      "AA",
+      "A o 2m",
+      "A Cal"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical presentation of restrictive cardiomyopathy and macroglossia in multiple myeloma points to amyloidosis.\n• The amyloid of the AL type is produced from free Ig light chains secreted by a monoclonal population of plasma cells, characteristically associated with multiple myeloma."
+  },
+  {
+    "id": 22,
+    "question": "What is the most common cause of death in patients with myeloma?",
+    "options": [
+      "Renal failure",
+      "Infections",
+      "Cardiac failure",
+      "Hypercalcemic crisis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Infections are the most common cause of death in patients with multiple myeloma.\n• Other complications of multiple myeloma include renal failure, cardiac failure, hypercalcemia, and anemia."
+  },
+  {
+    "id": 23,
+    "question": "A 60-year-old man presents with complaints of fatigue, pain over the ribs, and confusion. Lab investigations reveal anemia, hypercalcemia, and increased serum creatinine. X-ray shows lytic lesions on the bones. Which of the following is the most powerful prognostic indicator of this condition at the time of diagnosis?",
+    "options": [
+      "Number of myeloma cells in the marrow",
+      "beta 2 microglobulin",
+      "Serum C-reactive protein",
+      "Serum creatinine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario and investigations are suggestive of multiple myeloma.\n• The most powerful prognostic indicator of this condition at the time of diagnosis is serum beta-2 microglobulin.\n• Beta-2 microglobulin is a low-molecular-weight protein found on the surface of all nucleated cells and acts as the light chain of the HLA histocompatibility complex."
+  },
+  {
+    "id": 24,
+    "question": "Which of the following is not associated with poor prognosis in a patient with multiple myeloma?",
+    "options": [
+      "t(4;14)",
+      "High serum beta-2 microglobulin",
+      "Low serum albumin",
+      "t(11;14)"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• t(11;14) is associated with a good prognosis in patients with myeloma.\n• Conversely, t(4;14), high serum beta-2 microglobulin, and low serum albumin are recognized poor prognostic factors in multiple myeloma."
+  },
+  {
+    "id": 25,
+    "question": "A 70-year-old man presents with chronic low back pain. On examination, he has pallor and bony tenderness. A skeletal radiographic survey reveals several punched-out lytic lesions. Serum protein electrophoresis shows an M band in the gamma globulin region. Which of the following is not associated with a poor prognosis in this condition?",
+    "options": [
+      "Translocation involving cyclin D1",
+      "t(14;16)",
+      "Deletions of 17p",
+      "t(14;20)"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical presentation points to multiple myeloma.\n• Translocations involving cyclin D1 (such as t(11;14)) are associated with a favorable or good outcome in this condition.\n• High-risk prognostic translocations and abnormalities include t(14;16), deletions of 17p, and t(14;20)."
+  },
+  {
+    "id": 26,
+    "question": "Which among these is not diagnostic of monoclonal gammopathy of undetermined significance?",
+    "options": [
+      "Serum M protein level < 3 g/dL",
+      "Bence-Jones proteins in urine",
+      "Bone marrow plasma cells < 10%",
+      "Absence of lytic bone lesions"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Bence-Jones proteinuria is not diagnostic of monoclonal gammopathy of undetermined significance (MGUS) because it can also be seen in multiple myeloma.\n• MGUS is defined by a serum M protein level < 3 g/dL, clonal bone marrow plasma cells < 10%, and the absence of end-organ damage (CRAB criteria)."
+  },
+  {
+    "id": 27,
+    "question": "A patient with complaints of blurred vision, bleeding gums, and tingling sensation over the extremities is diagnosed with lymphoplasmacytic lymphoma. Which of the following immunoglobulins is this condition associated with?",
+    "options": [
+      "IgG",
+      "IgA",
+      "IgE",
+      "IgM"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• High levels of IgM are seen in lymphoplasmacytic lymphoma, leading to Waldenstrom's macroglobulinemia.\n• IgM significantly increases blood viscosity, giving rise to hyperviscosity symptoms like visual impairment, neurologic problems, bleeding, and cryoglobulinemia."
+  },
+  {
+    "id": 28,
+    "question": "A 40-year-old man is diagnosed with lymphoplasmacytic lymphoma. Which of the following genes is mutated in this condition?",
+    "options": [
+      "MYC",
+      "MYD88",
+      "SOX",
+      "RUNX1"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Virtually all cases of lymphoplasmacytic lymphoma are associated with acquired mutations in MYD88.\n• The most common cytogenetic abnormality associated with lymphoplasmacytic lymphoma is deletion of 6q."
+  },
+  {
+    "id": 29,
+    "question": "Which of the following is not seen in patients with Waldenstrom macroglobulinemia?",
+    "options": [
+      "M spike in serum protein electrophoresis",
+      "Increased serum calcium",
+      "Features due to organ infiltration",
+      "Absence of lytic lesions on imaging"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Serum calcium levels remain normal in Waldenstrom macroglobulinemia.\n• Waldenstrom macroglobulinemia features a monoclonal IgM spike, hyperviscosity syndrome, diffuse bone marrow infiltration, absence of lytic bone lesions, and normal serum calcium levels."
+  },
+  {
+    "id": 30,
+    "question": "Which of the following is the most common site for extramedullary plasmacytoma?",
+    "options": [
+      "Gastrointestinal system",
+      "Upper respiratory tract",
+      "Genitourinary system",
+      "Central nervous system"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Extramedullary plasmacytomas are most commonly seen in the upper respiratory tract, particularly in the nasopharynx, oropharynx, sinuses, and larynx.\n• Plasmacytoma is a tumor of plasma cells that can occur in bone or soft tissue without evidence of systemic disease."
+  },
+  {
+    "id": 31,
+    "question": "What is Seligmann's disease?",
+    "options": [
+      "alpha- heavy chain disease",
+      "gamma- heavy chain disease",
+      "mu- heavy chain disease",
+      "delta- heavy chain disease"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Alpha-heavy chain disease is also known as Seligmann's disease.\n• Gamma-heavy chain disease is known as Franklin's disease.\n• Mu-heavy chain disease is associated with light-chain secretion (Bence-Jones proteinuria) in a few cases."
+  },
+  {
+    "id": 32,
+    "question": "A 60-year-old man presents with a history of bone pain, weakness, and loss of weight for 3 years. On examination, enlarged lymph nodes and organomegaly are noted. Peripheral smear shows 22% plasma cells, which are lambda-chain restricted. Serum IgE level is elevated. X-ray image of the lumbar vertebra shows lytic punched-out lesions. What is the diagnosis?",
+    "options": [
+      "Multiple myeloma",
+      "Plasmacytoma",
+      "Lymphoplasmacytic lymphoma",
+      "Plasma cell leukemia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical scenario and peripheral smear showing >20% clonal plasma cells point to the diagnosis of plasma cell leukemia.\n• Plasma cell leukemia is a rare and aggressive form of leukemia and plasma cell dyscrasia, defined by the presence of >20% clonal plasma cells in the peripheral blood or absolute plasma cell count > 2 x 10^9/L.\n• Patients with plasma cell leukemia are more likely to have extramedullary involvement of the liver and spleen, causing organomegaly than in multiple myeloma."
+  }
+]

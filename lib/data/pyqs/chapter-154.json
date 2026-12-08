@@ -1,0 +1,100 @@
+[
+  {
+    "id": 1,
+    "question": "A patient of blunt chest trauma has been started on mechanical ventilation. Which of the following is not correct about the initial setting?",
+    "options": [
+      "Respiratory rate - 12 Breaths/min",
+      "PEEP - 5cm H2O",
+      "FiO2- 100%",
+      "Tidal volume - 12ml/kg of actual BW"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Initial tidal volume should be set at 4-6 ml/kg of Ideal Body Weight (IBW), making 12 ml/kg of actual body weight incorrect.\n• Initial respiratory rate is typically 12 breaths/min.\n• FiO2 starts at 100% and is titrated down to prevent oxygen toxicity.\n• PEEP starts at 5 cm H2O and is carefully titrated, as high PEEP can impair ventricular filling in blunt chest trauma."
+  },
+  {
+    "id": 2,
+    "question": "Glycopyrrolate is used as a pre-anesthetic agent for:",
+    "options": [
+      "Reducing the secretions",
+      "Sedative effect",
+      "Skeletal muscle relaxant",
+      "Anxiolytic"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Glycopyrrolate is an anticholinergic drug administered to reduce upper and lower airway secretions before procedures.\n• Unlike atropine, it does not cross the blood-brain barrier and has fewer vagolytic effects at anti-secretory doses."
+  },
+  {
+    "id": 3,
+    "question": "Cardiac output can be determined using the following except?",
+    "options": [
+      "Thermal dilution technique",
+      "Capnography",
+      "Esophageal doppler",
+      "Echocardiography"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Capnography measures end-tidal CO2 to confirm tracheal intubation and assess ventilation, not cardiac output.\n• Thermal dilution, esophageal doppler, and echocardiography are established methods for measuring cardiac output."
+  },
+  {
+    "id": 4,
+    "question": "Identify the equipment shown in the image below.",
+    "options": [
+      "Mechanical ventilator",
+      "Infusion pump",
+      "CPAP machine",
+      "High flow nasal cannula"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The equipment shown is a High Flow Nasal Cannula (HFNC).\n• HFNC delivers heated, humidified oxygen at high flow rates to assist in acute respiratory failure by decreasing work of breathing and washing out dead space.",
+    "image": "/images/pyqs/ch154_fig1.png"
+  },
+  {
+    "id": 5,
+    "question": "The blue pipeline in the operation theatre is used for delivering which of the following gases?",
+    "options": [
+      "Oxygen",
+      "Nitrous oxide",
+      "Air",
+      "Vacuum"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• In medical gas pipeline systems, blue indicates nitrous oxide.\n• Oxygen pipelines are white, air pipelines are black, and vacuum/central suction lines are yellow."
+  },
+  {
+    "id": 6,
+    "question": "The given set of instruments are used in:",
+    "options": [
+      "Central line insertion",
+      "Arterial line insertion",
+      "Airway management",
+      "Umbilical catheter insertion"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The set of instruments shown (laryngoscope blades, ET tubes, stylets, LMA, and exhaled CO2 detector) belong to an airway cart used for airway management.",
+    "image": "/images/pyqs/ch154_fig2.png"
+  },
+  {
+    "id": 7,
+    "question": "On your morning walk in the park, you notice an unconscious man lying on the ground. Which of the following options would be the next best step?",
+    "options": [
+      "Check carotid pulse, start CPR, and call for help; Defibrillate if no pulse.",
+      "Call for help, check pulse, do CPR, defibrillate if no pulse",
+      "Observe",
+      "Ignore and continue to walk"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Scene safety and responsiveness are already established in the scenario.\n• The immediate next step in basic life support is to call for help, check for breathing and carotid pulse simultaneously for up to 10 seconds, and start CPR."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following can be considered as effective CPR?",
+    "options": [
+      "1, 2, 3, and 4",
+      "1, 2, and 4",
+      "2, 3, and 4",
+      "1 and 2 only"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Effective adult chest compressions involve a rate of 100-120 per minute, adequate depth (5-6 cm), and full chest recoil after every compression.\n• Ideal rescue breath rate for adults is 10 breaths/min, rendering general statement 1 inaccurate depending on the assumed age context."
+  }
+]

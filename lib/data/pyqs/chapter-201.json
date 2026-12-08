@@ -1,0 +1,100 @@
+[
+  {
+    "id": 1,
+    "question": "Match the following intracranial bleed:",
+    "options": [
+      "A-i B-ii C-iii D-iv",
+      "A-ii B-iv C-i D-iii",
+      "A-iv B-iii C-ii D-i",
+      "A-iv B-ii C-iii D-i"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Epidural hematoma typically occurs in the groove of the middle meningeal artery and does not cross suture lines.\n• Subdural hematomas can cross suture lines but do not cross the tentorium or falx.\n• Subarachnoid hemorrhage presents with a characteristic Texaco star pattern near the base of the brain.\n• Intracerebral hemorrhage shows a large area of hyperdense fresh blood that settles dependently."
+  },
+  {
+    "id": 2,
+    "question": "The following appearance in IVP is caused by:",
+    "options": [
+      "Horse shoe kidney",
+      "Ureterocoele",
+      "Bladder tumour",
+      "Posterior urethral valve"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The intravenous pyelography (IVP) depicts the 'cobra head', 'adder head', or 'spring onion sign' seen in bilateral ureterocoele.\n• This refers to a dilated, contrast-filled distal ureter surrounded by a thin rim of ureteric wall and bladder mucosa.\n• Ureterocoele is a cystic enlargement of the intramural portion of the ureter."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following investigations is shown in the radiograph?",
+    "options": [
+      "Barium swallow",
+      "Barium meal",
+      "Barium meal follow through",
+      "Barium enema"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The given image is a double-contrast radiograph of a barium meal.\n• Barium meal uses 95% BaSO4 and is used to examine the lower half of the esophagus, stomach, and entire duodenum.\n• It helps in identifying ulcers, polyps, and tumours.",
+    "image": "/images/pyqs/ch201_fig1.png"
+  },
+  {
+    "id": 4,
+    "question": "What is the best imaging study for earliest diagnosis of cerebral infarct?",
+    "options": [
+      "FLAIR MRI",
+      "Non-contrast CT",
+      "CECT",
+      "Diffusion weighted MRI"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Diffusion-weighted MRI (DWI) is the best imaging modality for the earliest diagnosis of cerebral infarction, detecting infarcts as early as 30 minutes of onset.\n• Non-contrast CT remains the initial investigation in suspected stroke to quickly rule out hemorrhage."
+  },
+  {
+    "id": 5,
+    "question": "During evaluation of PUO, a patient's chest X-ray is as seen below. What is your diagnosis?",
+    "options": [
+      "Miliary tuberculosis",
+      "Pulmonary edema",
+      "Necrobiotic nodules",
+      "Tuberculoma"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The chest radiography shows miliary tuberculosis, characterized by widespread dissemination of Mycobacterium tuberculosis via hematogenous spread.\n• It features millet-like (1-5 mm) seeding of TB bacilli with uniform size and distribution in the lung, known as the miliary shadow.",
+    "image": "/images/pyqs/ch201_fig2.png"
+  },
+  {
+    "id": 6,
+    "question": "Identify the structure marked in the following MRI scan:",
+    "options": [
+      "Midbrain",
+      "Cerebellum",
+      "Brainstem",
+      "Cerebrum"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The given image shows an MRI of the sagittal section of the brain.\n• The area marked with the red arrow corresponds to the cerebellum."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following is a water soluble contrast?",
+    "options": [
+      "Iohexol",
+      "Barium",
+      "Bromium",
+      "Calcium"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Iohexol is a nonionic, water-soluble radiographic contrast medium.\n• It is used to visualize arteries, veins, ventricles of the brain, the urinary system, and joints during CT scans or fluoroscopy."
+  },
+  {
+    "id": 8,
+    "question": "All of the following could be the cause of the following X-ray finding except:",
+    "options": [
+      "Duodenal ulcer perforation",
+      "Post laparoscopy",
+      "Chilaiditi syndrome",
+      "Acute intestinal obstruction"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The X-ray shows air under the diaphragm (pneumoperitoneum).\n• Causes include bowel perforation, post-surgery/laparoscopy, Chilaiditi syndrome, and sub-phrenic abscess.\n• Acute intestinal obstruction typically shows multiple dilated loops with air-fluid levels and does not directly cause pneumoperitoneum unless a late perforation occurs."
+  }
+]

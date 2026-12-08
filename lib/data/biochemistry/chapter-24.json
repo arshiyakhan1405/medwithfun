@@ -1,0 +1,206 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following nitrogenous base contain amino group on the 6th carbon?",
+    "options": [
+      "Adenine",
+      "Guanine",
+      "Cytosine",
+      "Thymine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Adenine has an amino (NH2) group on the 6th carbon of its purine ring."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following process do not contribute to purine nucleotide biosynthesis?",
+    "options": [
+      "Synthesis from amphibolic intermediates",
+      "Phosphoribosylation of purines",
+      "Phosphorylation of purine nucleosides",
+      "Phosphoribosylation of purine nucleosides"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Phosphoribosylation of purine nucleosides does not contribute to purine nucleotide biosynthesis.\n• The three main contributing processes in order of decreasing importance are: synthesis from amphibolic intermediates, phosphoribosylation of purine bases, and phosphorylation of purine nucleosides."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following molecule doesn't contribute to the synthesis of a purine ring?",
+    "options": [
+      "CO2",
+      "Aspartate",
+      "Glutamine",
+      "Lysine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Lysine does not contribute to the synthesis of a purine ring.\n• Glycine, aspartate, and glutamine are the amino acids that contribute to purine ring synthesis, alongside CO2, N10-Formyl-THFA, and N5N10-Methenyl-THFA."
+  },
+  {
+    "id": 4,
+    "question": "What is the rate-limiting step of de novo purine synthesis?",
+    "options": [
+      "PRPP to Phosphoribosyl amine by PRPP glutamyl amidotransferase",
+      "PRPP to Phosphoribosyl amine by PRPP synthetase",
+      "Ribose 5-phosphate to PRPP by PRPP synthetase",
+      "Ribose 5-phosphate to PRPP by PRPP glutamyl amidotransferase"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The rate-limiting step of de novo purine synthesis is the conversion of 5-phosphoribosyl-1-pyrophosphate (PRPP) to phosphoribosylamine by PRPP glutamyl amidotransferase."
+  },
+  {
+    "id": 5,
+    "question": "The parent purine nucleotide made from de novo purine synthesis is _______",
+    "options": [
+      "AMP",
+      "GMP",
+      "IMP",
+      "TMP"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Inosine monophosphate (IMP) is the parent purine nucleotide made from de novo purine synthesis, which then branches to form AMP and GMP."
+  },
+  {
+    "id": 6,
+    "question": "A 4-year-old girl is started on rasburicase before initiating chemotherapy for acute lymphoblastic leukemia. What is the end product of the breakdown of purine nucleotides in her?",
+    "options": [
+      "Allantoin",
+      "Amino acid",
+      "Ammonia",
+      "Uric acid"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Allantoin is the end product of purine catabolism in patients receiving rasburicase (a recombinant uricase).\n• Normally, uric acid is the end product in humans, but rasburicase converts uric acid into highly water-soluble allantoin for easy excretion."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following diseases is not associated with purine degradation?",
+    "options": [
+      "Gout",
+      "Severe combined immunodeficiency syndrome",
+      "Purine nucleoside phosphorylase deficiency",
+      "Orotic aciduria"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Orotic aciduria is an autosomal recessive disorder of pyrimidine synthesis (specifically UMP synthase deficiency), not purine degradation.\n• Gout, SCID, and PNP deficiency are all associated with purine metabolism/degradation defects."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following bases can't be salvaged to the corresponding nucleotide?",
+    "options": [
+      "Uracil",
+      "Adenine",
+      "Hypoxanthine",
+      "Guanine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Pyrimidine bases (like uracil) cannot be salvaged to their corresponding nucleotides via the same pathways as purines.\n• Purine bases that can be salvaged include adenine, hypoxanthine, and guanine."
+  },
+  {
+    "id": 9,
+    "question": "A 4-year-old child presents with hyperuricemia and delayed developmental milestones. He also has the habit of biting his lips, fingers, and feet because of which he is always strapped to the bed. Urine examined showed orange sands. Which is the most probable enzyme deficiency?",
+    "options": [
+      "Adenine phosphoribosyltransferase",
+      "Hypoxanthine-guanine phosphoribosyltransferase",
+      "Adenosine Deaminase",
+      "Purine nucleoside phosphorylase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical presentation of self-mutilation, hyperuricemia, developmental delay, and orange sand (uric acid crystals) in urine is classic for Lesch-Nyhan syndrome.\n• It is caused by a complete deficiency of Hypoxanthine-guanine phosphoribosyltransferase (HGPRTase)."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following is not required for pyrimidine ring synthesis?",
+    "options": [
+      "Aspartate",
+      "CO2",
+      "Glycine",
+      "Glutamine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Glycine is required for purine ring synthesis, not pyrimidine ring synthesis.\n• Pyrimidine ring synthesis requires aspartate, CO2, and glutamine."
+  },
+  {
+    "id": 11,
+    "question": "The only mitochondrial step in pyrimidine synthesis is catalyzed by the enzyme ________",
+    "options": [
+      "Carbamoyl phosphate synthetase-2",
+      "Aspartate transcarbamoylase",
+      "Dihydroorotase",
+      "Dihydroorotate dehydrogenase"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Dihydroorotate dehydrogenase catalyzes the only mitochondrial step in pyrimidine synthesis, while the rest occur in the cytoplasm."
+  },
+  {
+    "id": 12,
+    "question": "The rate-limiting enzyme for pyrimidine synthesis in human is ______",
+    "options": [
+      "Aspartate Transcarbamoylase",
+      "Carbamoyl Phosphate Synthetase I",
+      "Carbamoyl Phosphate Synthetase II",
+      "PRPP glutamyl amidotransferase"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Carbamoyl phosphate synthetase II (CPS-II) is the rate-limiting enzyme for de novo pyrimidine synthesis in humans."
+  },
+  {
+    "id": 13,
+    "question": "Which is the first true pyrimidine nucleotide formed in pyrimidine synthesis?",
+    "options": [
+      "UDP",
+      "CTP",
+      "UMP",
+      "TMP"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Uridine monophosphate (UMP) is the first true pyrimidine nucleotide formed during pyrimidine synthesis."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following is not a product of pyrimidine catabolism?",
+    "options": [
+      "NH3",
+      "β-alanine",
+      "β-aminoisobutyrate",
+      "Uric acid"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Uric acid is a product of purine catabolism, not pyrimidine catabolism.\n• Pyrimidine catabolism yields products like NH3, beta-alanine, and beta-aminoisobutyrate, which are highly water-soluble."
+  },
+  {
+    "id": 15,
+    "question": "The blood report of a patient shows increased uric acid levels. Which of the following diagnosis can be ruled out?",
+    "options": [
+      "von Gierke's disease",
+      "Xanthinuria",
+      "Lesch-Nyhan syndrome",
+      "Kelley-Seegmiller syndrome"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Xanthinuria is characterized by hypouricemia and hypoxanthuria due to xanthine oxidase deficiency, meaning uric acid levels are low rather than increased."
+  },
+  {
+    "id": 16,
+    "question": "An 11-month-old infant presented with growth failure and developmental delay. Her peripheral smear showed macrocytic anemia. Vitamin B12 or folic acid levels in plasma were normal. No evidence of Transcobalmin -2 deficiency was found. The compound given in the picture is excreted in the urine. What is the most likely diagnosis?",
+    "options": [
+      "Gout",
+      "Lesch Nyhan Syndrome",
+      "Xanthinuria",
+      "Orotic aciduria"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Orotic aciduria is characterized by megaloblastic anemia unresponsive to B12 or folate, along with urinary excretion of orotic acid and developmental delay, caused by UMP synthase deficiency."
+  },
+  {
+    "id": 17,
+    "question": "A 14 year old male is brought with the complaints of multiple hyperpigmented papules over the face and other sun exposed areas with persistent erythema. He had history of similar episodes since childhood. Which of the following mechanisms is likely to be defective in this condition?",
+    "options": [
+      "Removal of mismatched base during DNA replication",
+      "Removal of oligonucleotides containing damaged bases by endonuclease",
+      "Removal of the altered base by base specific glycosylase",
+      "Repair of double stranded breaks"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical features are characteristic of Xeroderma Pigmentosum (XP), which involves a defect in nucleotide excision repair (removal of oligonucleotides containing damaged bases by endonucleases)."
+  }
+]

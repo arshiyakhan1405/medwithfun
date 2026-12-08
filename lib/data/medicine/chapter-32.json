@@ -1,0 +1,148 @@
+[
+  {
+    "id": 1,
+    "question": "An upper GI endoscopy is performed in a patient with dyspeptic symptoms. It shows the presence of thickened gastric folds. Which of the following differential diagnoses would you not consider in this patient?",
+    "options": [
+      "Zollinger–Ellison syndrome",
+      "Lymphoma",
+      "Menetrier's disease",
+      "Pancreatic rests"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Pancreatic rests are ectopic pancreatic tissue that typically present as a single submucosal lump in the stomach, not as thickened/hypertrophied gastric folds.\n• Differential diagnoses for large gastric folds include Menetrier's disease, Zollinger-Ellison syndrome, and malignancies like lymphoma or infiltrating gastric cancer."
+  },
+  {
+    "id": 2,
+    "question": "Which part of the stomach is usually spared in Menetrier's disease?",
+    "options": [
+      "Body",
+      "Fundus",
+      "Antrum",
+      "Greater curvature"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Menetrier's disease is characterized by foveolar hyperplasia leading to giant rugal folds in the body and fundus of the stomach.\n• The antrum is characteristically spared."
+  },
+  {
+    "id": 3,
+    "question": "A 46-year-old man presented with a history of diarrhea for 5 months, occasional abdominal pain, and weight loss. Upper GI endoscopy showed the following finding. Which of the following is least likely to occur in this patient?",
+    "options": [
+      "Hypoproteinemia",
+      "Hypochlorhydria",
+      "Edema",
+      "Hematemesis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical scenario and endoscopic findings are suggestive of Menetrier's disease.\n• Patients commonly present with epigastric pain, nausea, diarrhea, vomiting, anorexia, peripheral edema, and weight loss due to protein-losing gastropathy and hypoproteinemia.\n• Gastric acid secretion is decreased (hypochlorhydria) due to loss of parietal cells.\n• Overt bleeding or hematemesis is unusual and only occurs rarely if superficial mucosal erosions are present.",
+    "image": "/images/medicine/ch32_fig1.png"
+  },
+  {
+    "id": 4,
+    "question": "A 6-year-old child with vomiting, abdominal pain, weight loss, and peripheral edema underwent an upper GI biopsy. Histology showed foveolar hyperplasia and glandular atrophy within the gastric mucosa. Which of the following is most commonly associated with this condition?",
+    "options": [
+      "Cytomegalovirus",
+      "Helicobacter pylori",
+      "Herpes simplex virus",
+      "Epstein Barr virus"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical and histopathological findings are characteristic of Menetrier's disease.\n• In the pediatric population, Menetrier's disease is frequently associated with Cytomegalovirus (CMV) infection.\n• Histological features include foveolar hyperplasia, reduction of oxyntic glands, and dilatation of gastric glands."
+  },
+  {
+    "id": 5,
+    "question": "Overexpression of which of the following causes Menetrier's disease?",
+    "options": [
+      "TNF-alpha",
+      "TGF-alpha",
+      "TNF-beta",
+      "TGF-beta"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Overexpression of transforming growth factor-alpha (TGF-alpha) is implicated in the pathogenesis of Menetrier's disease.\n• TGF-alpha overstimulation of the epidermal growth factor receptor (EGFR) pathway results in massive proliferation of mucous (foveolar) cells."
+  },
+  {
+    "id": 6,
+    "question": "A 24-year-old woman underwent extensive workup for unexplained weight loss, vomiting, and diarrhea. She was suspected to have Menetrier's disease. Which of the following investigations will confirm the diagnosis?",
+    "options": [
+      "Endoscopic full thickness biopsy",
+      "CECT abdomen",
+      "Endoscopic punch biopsy",
+      "MRI abdomen"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Menetrier's disease is confirmed by an endoscopic full-thickness biopsy to adequately visualize mucosal architecture and deep rugal changes.\n• Punch biopsies only sample the surface and are insufficient for definitive diagnosis."
+  },
+  {
+    "id": 7,
+    "question": "A middle-aged man presented with a history of dyspepsia. He has been taking pantoprazole for the last few months, however, his symptoms persisted. Upper GI endoscopy was done, and a full-thickness gastric biopsy was taken. The histopathological appearance is shown below. What is the treatment of choice?",
+    "options": [
+      "Partial gastrectomy",
+      "Lansoprazole",
+      "Cetuximab",
+      "Octreotide"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical findings and foveolar hyperplasia confirm Menetrier's disease.\n• Cetuximab, an EGFR inhibitor, targets the underlying pathway overstimulated by TGF-alpha and serves as the medical treatment of choice.\n• Symptomatic therapies include PPIs and octreotide, while total gastrectomy is reserved for refractory cases with severe protein loss.",
+    "image": "/images/medicine/ch32_fig2.png"
+  },
+  {
+    "id": 8,
+    "question": "What is the most common site for a MALToma?",
+    "options": [
+      "Duodenum",
+      "Stomach",
+      "Ileum",
+      "Cecum"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Mucosa-associated lymphoid tissue (MALT) lymphoma most commonly arises in the stomach.\n• It is an extranodal marginal zone lymphoma driven by chronic inflammation and B-cell proliferation."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following is false about MALTomas?",
+    "options": [
+      "Associated with autoimmune conditions",
+      "History of chronic gastritis usually seen",
+      "Usually diagnosed in elderly patients",
+      "Arises from T lymphocytes"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• MALTomas arise from B lymphocytes in the marginal zone of lymphoid tissue, not T lymphocytes.\n• They are strongly linked to Helicobacter pylori-induced chronic gastritis and autoimmune conditions like Sjögren's syndrome and Hashimoto's thyroiditis."
+  },
+  {
+    "id": 10,
+    "question": "A 62-year-old woman underwent an endoscopic biopsy of a gastric tumor. The biopsy shows dense lymphocytic infiltration with lymphoepithelial lesions in the gastric glands. Which of the following investigations will confirm your diagnosis?",
+    "options": [
+      "Cytogenetic testing",
+      "Immunophenotyping",
+      "Electron microscopy",
+      "Fluorescent microscopy"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Lymphoepithelial lesions and atypical lymphocytic infiltration point toward a gastric MALToma.\n• Immunophenotyping (showing positivity for CD19 and CD20, and negativity for CD5 and CD10) confirms the B-cell neoplasm."
+  },
+  {
+    "id": 11,
+    "question": "Immunophenotyping from a gastric tumor in an elderly man showed the following findings. The tumor was found to be limited to the gastric mucosa. What is the treatment of choice?",
+    "options": [
+      "Rituximab and cyclophosphamide",
+      "Three-dimensional conformal radiotherapy",
+      "Omeprazole, clarithromycin and amoxicillin",
+      "Radical gastrectomy"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• In low-grade gastric MALToma localized to the mucosa and linked to H. pylori, eradication therapy using an OCM regimen (omeprazole, clarithromycin, metronidazole/amoxicillin) is the treatment of choice, frequently leading to tumor regression."
+  },
+  {
+    "id": 12,
+    "question": "A 65-year-old smoker presents with postprandial abdominal pain and diarrhea for the past 1 year. On examination, she is malnourished, and a bruit is heard in the epigastric rum. What is the most probable diagnosis?",
+    "options": [
+      "Acute mesenteric ischemia",
+      "Chronic mesenteric ischemia",
+      "Wilkie's syndrome",
+      "Nutcracker syndrome"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Chronic mesenteric ischemia (intestinal angina) typically presents with postprandial abdominal pain, food fear, significant weight loss, and diarrhea.\n• It is commonly seen in older smokers with atherosclerosis, often manifesting with an epigastric bruit."
+  }
+]

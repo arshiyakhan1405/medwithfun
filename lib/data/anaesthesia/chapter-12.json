@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following statements is false regarding succinylcholine?",
+    "options": [
+      "It produces both phase I and phase II block",
+      "It raises intracranial pressure",
+      "Precurarization reduces fasciculations and myalgia associated with Sch",
+      "It is a non-depolarizing muscle relaxant"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Succinylcholine is a depolarizing muscle relaxant, not a non-depolarizing one.\n• It produces both phase I and phase II block (at higher doses).\n• It can cause a rise in intracranial pressure due to increased cerebral blood flow from muscle fasciculations.\n• Precurarization with a small dose of a non-depolarizing agent minimizes fasciculations, post-operative myalgia, and rise in ICP."
+  },
+  {
+    "id": 2,
+    "question": "Which is the shortest acting muscle relaxant?",
+    "options": [
+      "Vecuronium",
+      "Pancuronium",
+      "Suxamethonium",
+      "Pipecuronium"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Suxamethonium (succinylcholine) is the shortest-acting muscle relaxant.\n• It has a rapid onset (30-60 seconds) and short duration of action (typically less than 10 minutes) due to rapid hydrolysis by butyrylcholinesterase."
+  },
+  {
+    "id": 3,
+    "question": "In a road traffic accident victim with a GCS of 8/15, rapid sequence intubation is planned. Which of the following muscle relaxants is used here?",
+    "options": [
+      "Atracurium",
+      "Mivacurium",
+      "Rocuronium",
+      "Succinylcholine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Succinylcholine is the muscle relaxant of choice for rapid sequence intubation because of its rapid onset and short duration.\n• Although it causes an increase in ICP, it is still preferred unless contraindicated.\n• If succinylcholine is contraindicated, rocuronium can be used as an alternative non-depolarizing agent."
+  },
+  {
+    "id": 4,
+    "question": "Which drug produces phase II block?",
+    "options": [
+      "Atracurium",
+      "Pancuronium",
+      "D-tubocurarine",
+      "Suxamethonium"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Suxamethonium (succinylcholine) produces both phase I and phase II blocks.\n• Phase I block involves continuous endplate depolarization and subsequent muscle relaxation.\n• Phase II block occurs with single large doses, repeated doses, or continuous infusion, leading to receptor desensitization and prolonged neuromuscular blockade resembling non-depolarizing blockade."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following statements regarding depolarising muscle relaxants is false?",
+    "options": [
+      "Causes muscle fasciculations",
+      "Phase I block cannot be reversed by neostigmine",
+      "Depolarised muscle fibres are unresponsive to other stimuli",
+      "Fade is seen in phase I block"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Depolarising muscle relaxants result in prolonged depolarization with initial fasciculations and flaccid paralysis (phase I block).\n• Phase I block does not show fade during repetitive stimulation and cannot be reversed by neostigmine.\n• Fade is characteristic of non-depolarizing blockade or phase II block, not phase I block."
+  },
+  {
+    "id": 6,
+    "question": "A 70 kg athlete was posted for surgery on her injured rotator cuff. She was administered a total of 640mg of succinylcholine by intermittent dosing. During recovery, she was unable to respire spontaneously and move her limbs. What is the most likely reason for this?",
+    "options": [
+      "Muscular weakness due to fasciculation produced by succinylcholine",
+      "Undiagnosed muscular dystrophy and muscular weakness",
+      "Phase II blockade produced by succinyl choline",
+      "Pseudocholinesterase deficiency increasing action of succinylcholine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Phase II blockade typically occurs with large doses (>5 mg/kg), repeated doses, or continuous infusion, leading to receptor desensitization and prolonged neuromuscular blockade.\n• In this scenario, the patient received ~9 mg/kg of succinylcholine, making phase II blockade the most probable cause of prolonged apnea."
+  },
+  {
+    "id": 7,
+    "question": "The anesthetist asks you to administer succinylcholine to a patient in the OT and warns you to monitor the dose carefully to prevent the development of a phase II block. Which of the following is incorrect regarding this phase of the block?",
+    "options": [
+      "Presence of fade phenomenon",
+      "Presence of post tetanic facilitation",
+      "Preceded by muscle fasciculation",
+      "Can be reversed by cholinesterase inhibitor"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Phase I depolarizing block is preceded by muscle fasciculation, whereas phase II block resembles a non-depolarizing block.\n• Phase II block features fade phenomenon and post-tetanic facilitation.\n• Cholinesterase inhibitors are not routinely used to reverse phase II block due to unpredictable responses; instead, a wait-and-watch policy with mechanical ventilation is implemented."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following skeletal muscle relaxants exhibit the following response to the 'train of four protocol' used in the clinical assessment of neuromuscular blockade?",
+    "options": [
+      "d-Tubocurarine",
+      "Mivacurium",
+      "Succinylcholine",
+      "Atracurium"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Succinylcholine exhibits a phase I block initially (no fade during train of four) and a phase II block with prolonged exposure (fade and post-tetanic facilitation present).\n• The train of four protocol stimulates the ulnar nerve to assess neuromuscular blockade."
+  },
+  {
+    "id": 9,
+    "question": "Which drug stimulates the autonomic ganglia?",
+    "options": [
+      "D-tubocurarine",
+      "Succinylcholine",
+      "Pancuronium",
+      "Vecuronium"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Succinylcholine stimulates autonomic ganglia (both parasympathetic/vagal ganglion leading to bradycardia, and sympathetic ganglia leading to hypertension and tachycardia).\n• Pancuronium causes tachycardia by blocking cardiac muscarinic receptors.\n• D-tubocurarine blocks autonomic ganglia."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following muscle relaxants does not require the administration of a block reversal agent following surgery?",
+    "options": [
+      "Succinylcholine",
+      "Pancuronium",
+      "Rocuronium",
+      "Vecuronium"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Reversal of neuromuscular blockade is usually not needed with succinylcholine because it is rapidly metabolized by pseudocholinesterase, resulting in a short duration of action.\n• Non-depolarizing muscle relaxants require reversal agents like anticholinesterases."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following adverse effects are not attributed to succinylcholine?",
+    "options": [
+      "Hypokalemia",
+      "Masseter spasm",
+      "Increased intracranial pressure",
+      "Arrhythmias"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Succinylcholine produces hyperkalemia, not hypokalemia, by increasing plasma potassium levels by about 0.5 mEq/L.\n• It can also cause masseter spasm, increased intracranial pressure, intraocular pressure, and arrhythmias."
+  },
+  {
+    "id": 12,
+    "question": "While inducing anesthesia, you noticed the patient's eyelids were twitching. A few hours post-op, she complains of generalized body ache. Which muscle relaxant was likely administered to her?",
+    "options": [
+      "Atracurium",
+      "Mivacurium",
+      "Suxamethonium",
+      "Pancuronium"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Suxamethonium (succinylcholine) is associated with muscle fasciculations (eyelid twitching) and postoperative myalgia (generalized body ache).\n• Precurarization with a non-depolarizing muscle relaxant helps prevent these fasciculations."
+  },
+  {
+    "id": 13,
+    "question": "You are about to administer succinylcholine to a patient before intubating him when your senior asks you to administer a non-depolarizing muscle relaxant before doing so. He says this will prevent muscle fasciculations. Which drug do you choose for this?",
+    "options": [
+      "Pancuronium",
+      "Atracurium",
+      "Rocuronium",
+      "Vecuronium"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Rocuronium is ideal for precurarization because it has a rapid onset of action (90 seconds), comparable to succinylcholine, and effectively decreases fasciculations and postoperative myalgias."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following patients are not at risk of hyperkalemia from succinylcholine?",
+    "options": [
+      "Patient of muscle dystrophy",
+      "Patient with 45% burns",
+      "Patient of spinal cord injury",
+      "Patient of myasthenia gravis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Patients with myasthenia gravis are resistant to depolarizing muscle relaxants like succinylcholine and hypersensitive to non-depolarizing relaxants.\n• Conditions like burns, muscle dystrophy, and spinal cord injury have pre-existing upregulation of extrajunctional receptors, putting them at high risk for life-threatening succinylcholine-induced hyperkalemia."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following adverse effects would you not expect while using succinylcholine as a muscle relaxant for a surgery being done under general anesthesia?",
+    "options": [
+      "Increased intra ocular pressure",
+      "Increased intra cranial pressure",
+      "Hyperkalemia",
+      "Decreased intragastric pressure"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Succinylcholine increases intragastric pressure due to muscle fasciculations of the abdominal skeletal muscles, rather than decreasing it.\n• It is known to increase intraocular pressure, intracranial pressure, and serum potassium levels."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following conditions does not reduce the activity of butyrylcholinesterase?",
+    "options": [
+      "Liver disease",
+      "Pregnancy",
+      "Malnutrition",
+      "Renal disease"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Renal disease does not affect the activity of butyrylcholinesterase.\n• Butyrylcholinesterase, which degrades succinylcholine, is synthesized in the liver and found in plasma; its activity is reduced in liver disease, pregnancy, malnutrition, old age, and by certain drugs."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following drugs potentiate the action of succinylcholine?",
+    "options": [
+      "2, 3, 4, 5",
+      "1, 3, 5",
+      "1, 2, 4",
+      "1, 2, 3, 4"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Neostigmine (an anticholinesterase) inhibits acetylcholinesterase, leading to higher ACh concentrations at nerve terminals that intensify depolarization and potentiate succinylcholine paralysis.\n• Oral contraceptive pills, metoclopramide, and aminoglycosides (streptomycin) also potentiate succinylcholine action."
+  },
+  {
+    "id": 18,
+    "question": "What is the next line of management in a patient diagnosed with succinylcholine apnoea?",
+    "options": [
+      "Increase the dose of succinylcholine",
+      "Administer neostigmine",
+      "Fresh frozen plasma transfusion",
+      "Continue mechanical ventilation"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The mainstay of treatment for prolonged apnea due to atypical pseudocholinesterase after succinylcholine administration is to continue mechanical ventilation until muscle function normalizes.\n• Neostigmine effects can be transient and worsening, while FFP carries risks of viral infections."
+  },
+  {
+    "id": 19,
+    "question": "A 5-year-old child was given intravenous succinylcholine for rapid sequence intubation at a dose of 0.5 mg/kg. During intubation, a masseteric spasm was noted. Temperature and BP were normal. What would be your first line of management?",
+    "options": [
+      "IV dantrolene",
+      "Cool the child by using cooling blanket",
+      "Stop intubation",
+      "Increase the dose of succinylcholine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Muscle spasms without other symptoms often result from inadequate dosage of succinylcholine.\n• The recommended intubation dosage for children is 1-2 mg/kg.\n• Since only 0.5 mg/kg was given, the first line of management is to increase the dose of succinylcholine.\n• Conditions to rule out include inadequate time for onset, Duchenne muscular dystrophy, and temporomandibular joint dislocation."
+  },
+  {
+    "id": 20,
+    "question": "During a pre-op evaluation, a patient tells you he had been kept on a ventilator for 2 days following his previous surgery. There are similar instances in his family history. The reports from his previous surgery reveal his dibucaine number to be 20. What is this number used to assess?",
+    "options": [
+      "Concentration of butyrylcholinesterase",
+      "Concentration of acetyl cholinesterase",
+      "Genetic make up of an individual with respect to butyryl cholinesterase",
+      "Concentration of ACh receptors"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Dibucaine number measures the quality (genetic make-up) of butyrylcholinesterase rather than the quantitative amount of the enzyme.\n• A normal individual has a dibucaine number of 80, while a homozygote for atypical enzyme has a dibucaine number of 20.\n• It is a qualitative indicator of pseudocholinesterase function."
+  },
+  {
+    "id": 21,
+    "question": "In a patient with a Dibucaine number of 20, which of the following drug/s are to be avoided?",
+    "options": [
+      "Only 1",
+      "1, 2 & 5",
+      "1 & 4",
+      "1, 2 & 3"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Succinylcholine and mivacurium are eliminated through hydrolysis by plasma cholinesterase (pseudocholinesterase).\n• In patients with low dibucaine numbers, these drugs must be avoided to prevent prolonged apnea.\n• Dibucaine number measures the percentage inhibition of pseudocholinesterase activity."
+  },
+  {
+    "id": 22,
+    "question": "Which selective GABA-B receptor agonist is used as a muscle relaxant?",
+    "options": [
+      "Diazepam",
+      "Clonazepam",
+      "Flumazenil",
+      "Baclofen"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Baclofen is a centrally acting selective GABA-B receptor agonist used as a muscle relaxant.\n• Centrally acting muscle relaxants reduce skeletal muscle tone by selective action in the cerebrospinal axis without altering consciousness.\n• Other classes include mephenesin congeners, benzodiazepines, and alpha-2 receptor agonists like tizanidine."
+  },
+  {
+    "id": 23,
+    "question": "Which of the following muscle relaxants decreases calcium release from sarcoplasmic reticulum?",
+    "options": [
+      "Succinylcholine",
+      "Dantrolene",
+      "Vecuronium",
+      "Decamethonium"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Dantrolene is a direct-acting skeletal muscle relaxant that acts on RyR1 (ryanodine receptor) calcium channels in the sarcoplasmic reticulum.\n• It inhibits calcium-induced calcium release, uncoupling membrane depolarization and muscle contraction.\n• IV dantrolene is the drug of choice for malignant hyperthermia."
+  },
+  {
+    "id": 24,
+    "question": "You are planning to administer a non-depolarising muscle relaxant to a patient. Which of the following will you not choose?",
+    "options": [
+      "Pancuronium",
+      "Rocuronium",
+      "Suxamethonium",
+      "Vecuronium"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Suxamethonium (succinylcholine) is a depolarizing muscle relaxant.\n• All other options provided in the question are non-depolarising muscle relaxants and can be chosen when a non-depolarizing agent is required."
+  },
+  {
+    "id": 25,
+    "question": "A 72-year-old man with a history of a stroke 8 years prior presents with a displaced humerus fracture. He is planned for open reduction and fixation. Which muscle relaxant is to be avoided in him?",
+    "options": [
+      "Succinylcholine",
+      "Atracurium",
+      "Mivacurium",
+      "Cisatracurium"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Succinylcholine is contraindicated and must be avoided in patients with a history of stroke due to the high risk of severe hyperkalemia.\n• Non-depolarising muscle relaxants like atracurium, mivacurium, and cisatracurium are safe alternatives."
+  }
+]

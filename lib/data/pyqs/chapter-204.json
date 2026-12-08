@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "question": "A 15 year old patient with history of spinal tuberculosis was brought to the hospital with low grade fever, dull backache and persistent flexion of hip joint. Hip joint motion was limited and painful. Identify the muscle affected in the CT image.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical presentation of low-grade fever, back pain, and fixed flexion of the hip in a patient with spinal TB suggests a psoas abscess.\n• The CT scan shows a mass in the psoas muscle lateral to the vertebral column (marked as 2 in the image).\n• Psoas abscess is a collection of pus in the iliopsoas compartment, often resulting from hematogenous or contiguous spread of spinal infections like tuberculosis.",
+    "image": "/images/pyqs/ch204_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "A 12 week old child presented with fever, cyanosis and fatigue. His chest X ray is shown below. What is the most likely diagnosis?",
+    "options": [
+      "Total anomalous pulmonary venous circulation",
+      "Tetrology of Fallot",
+      "Transposition of great arteries",
+      "Pericardial effusion"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The chest X-ray shows the classic figure-of-8 or 'snowman' appearance characteristic of the supracraviac variant of total anomalous pulmonary venous connection (TAPVC).\n• TAPVC is a cyanotic congenital heart disease where pulmonary veins drain into systemic venous circulation instead of the left atrium.\n• The snowman appearance is formed by the dilated vertical vein on the left, brachiocephalic vein on top, superior vena cava on the right (head), and enlarged right atrium (body).",
+    "image": "/images/pyqs/ch204_fig2.png"
+  },
+  {
+    "id": 3,
+    "question": "A patient following a skid resulting in a motor traffic accident was brought to the emergency room 2 hours later. On examination, he was stable with GCS 15/15. The pupil was reactive to light. Tenderness and bruising over the left lower chest wall with petechiae was seen. Severe tenderness was elicited in the left hypochondriac region and BP- 90/50 mm of Hg. What is the best investigation used in the ER?",
+    "options": [
+      "FAST",
+      "X-ray",
+      "Diagnostic peritoneal lavage",
+      "CT scan"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• FAST (Focused Assessment with Sonography for Trauma) is the best initial investigation for a patient presenting with blunt abdominal trauma and borderline/low blood pressure in the ER.\n• It is a rapid, non-invasive bedside procedure to detect abnormal fluid or blood collection in key areas like the pericardial sac, hepatorenal fossa, splenorenal fossa, and Pouch of Douglas.\n• CT scan is too time-consuming for an unstable patient, and diagnostic peritoneal lavage is more invasive."
+  },
+  {
+    "id": 4,
+    "question": "A patient presents with abdominal pain and distension. An X ray was taken which showed dilated bowel loops as given in the image below. Identify the segment involved.",
+    "options": [
+      "Jejunum",
+      "Ileum",
+      "Duodenum",
+      "Transverse colon"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical scenario and X-ray showing centrally located dilated bowel loops with valvulae conniventes crossing the entire diameter suggest small bowel obstruction involving the jejunum.\n• Gas bubbles trapped between the valvulae conniventes create a characteristic string of beads or ladder appearance.\n• Ileum is typically featureless on imaging, whereas large bowel obstruction shows peripheral haustrations.",
+    "image": "/images/pyqs/ch204_fig3.png"
+  },
+  {
+    "id": 5,
+    "question": "A child with acute lymphoblastic leukemia undergoes prophylactic irradiation prior to autologous hematopoietic stem cell transplantation. Which of the following will be the least affected?",
+    "options": [
+      "Spermatogonia",
+      "Intestinal epithelial cells",
+      "Neurons",
+      "Bone marrow/ erythroid precursor cells"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• According to the Law of Bergonie and Tribondeau, the radiosensitivity of biological tissue is directly proportional to its mitotic activity and inversely proportional to its degree of differentiation.\n• Neurons are highly specialized, non-dividing, well-differentiated cells, making them the least susceptible to radiation.\n• Conversely, hematopoietic cells, spermatogonia, and intestinal crypt epithelial cells have high mitotic rates and are very radiosensitive."
+  }
+]

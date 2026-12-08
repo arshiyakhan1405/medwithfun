@@ -1,0 +1,255 @@
+[
+  {
+    "id": 1,
+    "question": "Spatial distribution from which a stimulus produces a response is called ______",
+    "options": [
+      "Receptive field",
+      "Motor unit",
+      "Dermatome",
+      "Sensory neuron"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Receptive field refers to the specific spatial area from which a stimulus can elicit a response in a sensory neuron.\n• Motor unit is a single motor neuron and all the muscle fibers it innervates.\n• Dermatome is the area of skin innervated by the sensory fibers of a single spinal nerve."
+  },
+  {
+    "id": 2,
+    "question": "Fast vibration sense is mediated by ______.",
+    "options": [
+      "Merkel's disc",
+      "Meissner's corpuscle",
+      "Pacinian corpuscles",
+      "Ruffini's end organ"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Pacinian corpuscles are rapidly adapting mechanoreceptors sensitive to high-frequency (30-500 Hz) vibratory stimuli and deep pressure.\n• Merkel's discs and Ruffini endings are slow-adapting receptors detecting sustained touch and pressure or skin stretch.\n• Meissner's corpuscles detect low-frequency flutter and tap."
+  },
+  {
+    "id": 3,
+    "question": "The phasic receptor is______",
+    "options": [
+      "Merkel's disc",
+      "Ruffini's end organs",
+      "Meissner's corpuscles",
+      "Muscle spindle"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Meissner's corpuscles are phasic (rapidly adapting) receptors.\n• Merkel's discs, Ruffini's end organs, and muscle spindles are tonic (slowly adapting) receptors."
+  },
+  {
+    "id": 4,
+    "question": "You are doing a CNS examination of a patient with a spinal injury. At which of the following sites would the distance of two-point discrimination be greatest?",
+    "options": [
+      "Lip",
+      "Palm of the hand",
+      "Back of scapula",
+      "Dorsum of hand"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Two-point discrimination threshold is inversely proportional to receptor density and tactile acuity.\n• The back has a very low density of touch receptors and large receptive fields, resulting in the greatest two-point threshold (about 65 mm).\n• The lips have the smallest threshold (~1 mm) due to high receptor density."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following is true about the nature of the sensory receptor given below:",
+    "options": [
+      "Slow adapting and not encapsulated",
+      "Fast adapting and encapsulated",
+      "Fast adapting and not encapsulated",
+      "Slow adapting and encapsulated"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The question refers to Pacinian corpuscles which are depicted in the source figure.\n• Pacinian corpuscles are classic rapidly adapting (phasic) receptors that are encapsulated.\n• Receptor adaptation describes the progressive decrease in action potential frequency during continuous sustained stimulation.",
+    "image": "/images/physiology/ch11_fig1.png"
+  },
+  {
+    "id": 6,
+    "question": "Which of the following classification of receptors is the same?",
+    "options": [
+      "Mechanoreceptors and exteroceptors",
+      "Interoceptors and nociceptors",
+      "Photoreceptors and proprioceptors",
+      "Telereceptors and interoceptors"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Mechanoreceptors and exteroceptors share overlapping classification as exteroceptors receive external stimuli, and cutaneous mechanoreceptors detect touch and pressure from the external environment.\n• Nociceptors are pain receptors, interoceptors monitor internal body conditions, and telereceptors detect stimuli originating at a distance."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following is true regarding sensory receptor properties?",
+    "options": [
+      "Magnitude of sensation felt is directly proportional to the intensity of the stimulus",
+      "A touch receptor will generate a constant rate of discharge of its axon for as long as the receptor is stimulated",
+      "Meissner's and Pacinian corpuscles adapt slowly, the others adapt rapidly",
+      "The frequency of a train of action potentials in an afferent fibre reflects the intensity of the stimulus given to its receptor"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The intensity of a stimulus applied to a sensory receptor is encoded by the frequency of generated action potentials and the number of active receptors.\n• Weber-Fechner law states that magnitude is proportional to the log of stimulus intensity.\n• Receptors show adaptation and do not fire at a constant rate indefinitely."
+  },
+  {
+    "id": 8,
+    "question": "Ad fibers do not transmit ______.",
+    "options": [
+      "Slow pain",
+      "Epicritic pain",
+      "Fast pain",
+      "First pain"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A-delta (Aδ) fibers transmit fast pain, first pain, and epicritic pain via the neospinothalamic tract using glutamate as a neurotransmitter.\n• Slow pain, dull pain, and protopathic pain are transmitted by unmyelinated C fibers via the paleospinothalamic tract using substance P."
+  },
+  {
+    "id": 9,
+    "question": "The most potent algogenic substance is ______.",
+    "options": [
+      "Serotonin",
+      "Bradykinin",
+      "Histamine",
+      "Prostaglandin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Algogenic substances are chemicals released at injury sites that mediate pain.\n• According to Guyton and Hall, bradykinin is considered the most potent algogenic chemical responsible for producing pain after tissue damage.\n• Prostaglandins and substance P enhance pain sensitivity but are not the primary direct activators."
+  },
+  {
+    "id": 10,
+    "question": "Vanilloid receptors are activated by all except ______.",
+    "options": [
+      "Heat",
+      "Thermal",
+      "Chemicals",
+      "Vibration"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Vanilloid receptors (TRPV1) are nonselective cation channels responsive to intense heat, acids, and chemical ligands like capsaicin.\n• They are not activated by mechanical vibration."
+  },
+  {
+    "id": 11,
+    "question": "Heat-pain fibers are stimulated at temperatures around _____.",
+    "options": [
+      "30 degrees C",
+      "49 degrees C",
+      "45 degrees C",
+      "35 degrees C"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Heat-pain fibers (warm nociceptors) begin to be stimulated at temperatures around 45 degrees C.\n• Cold receptors peak at 24 degrees C while warm receptors peak at 45 degrees C."
+  },
+  {
+    "id": 12,
+    "question": "Weber-Fechner law relates magnitude of sensation to _____.",
+    "options": [
+      "Strength of muscle contraction",
+      "Log of Intensity of stimulus",
+      "Amplitude of action potential",
+      "Duration of stimulus"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Weber-Fechner law states that the magnitude of sensation felt is proportional to the log of the intensity of the stimulus.\n• Other laws include the doctrine of specific nerve energies and the law of projection."
+  },
+  {
+    "id": 13,
+    "question": "A patient's right leg was amputated because it was unsalvageable after the motor vehicle accident. After 2 weeks of her surgery, she started feeling episodes of severe pain in the amputated area. This pain is most likely based on which of the following mechanisms?",
+    "options": [
+      "Muller's specific nerve energy",
+      "Principle of labeled line",
+      "Cortical plasticity",
+      "Weber-Fechner law"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The patient is experiencing phantom limb pain.\n• Cortical structures are capable of reorganization after the loss of a body part, leading to cortical plasticity where neighboring parts spread into the former cortical representation."
+  },
+  {
+    "id": 14,
+    "question": "Perception of normal sensory stimuli as painful is _____.",
+    "options": [
+      "Allodynia",
+      "Hyperalgesia",
+      "Analgesia",
+      "Causalgia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Allodynia refers to the perception of normal sensory stimuli as painful.\n• Hyperalgesia is an exaggerated response to a noxious stimulus, whereas causalgia is a type of neuropathic pain."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following is true about anandamide?",
+    "options": [
+      "It is not produced endogenously",
+      "It is a nociceptive agent",
+      "There are anandamide-containing neurons in the periaqueductal gray",
+      "It binds to opioid receptors"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Anandamide is an endogenous cannabinoid that binds to CB1 and CB2 receptors and has an anti-nociceptive effect.\n• There are anandamide-containing neurons in the periaqueductal gray and other areas concerned with pain."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following is true about visceral pain?",
+    "options": [
+      "It is poorly localised",
+      "It shows rapid adaptation",
+      "It is mediated by B fibers",
+      "It resembles fast pain"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Visceral pain is poorly localized, unpleasant, and often radiates or is referred to somatic structures.\n• It is transmitted through small unmyelinated C fibers and is slow pain that shows little to no adaptation."
+  },
+  {
+    "id": 17,
+    "question": "Pain insensitive structure is _____.",
+    "options": [
+      "Alveoli",
+      "Liver capsule",
+      "Parietal pleura",
+      "Arterial wall"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Alveoli of lungs and parenchyma of the liver are almost completely insensitive to pain of any type.\n• Conversely, structures like the liver capsule, bile ducts, arterial walls, and parietal pleura are very sensitive to pain."
+  },
+  {
+    "id": 18,
+    "question": "A patient with chronic pain is undergoing transcutaneous electrical nerve stimulation for pain relief. What is the basis of this procedure?",
+    "options": [
+      "Referred pain",
+      "Gate theory of pain",
+      "Allodynia",
+      "Pain relief by analgesics"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Transcutaneous electrical nerve stimulation (TENS) is based on the gate control theory of pain.\n• It activates large-diameter touch-pressure afferents (A-beta fibers) which inhibit transmission of pain pathways at the dorsal horn."
+  },
+  {
+    "id": 19,
+    "question": "Primary cutaneous hyperalgesia_____",
+    "options": [
+      "Develops in the normal skin region around the area of flare",
+      "Is an abnormal condition in the skin in which painful stimuli become less severe",
+      "Is due to changes in threshold of pain receptors",
+      "Is associated with throbbing type of pain"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Primary hyperalgesia is the excessive sensitivity of the pain receptors caused by sensitization of skin pain endings by local tissue products (like histamine and prostaglandins).\n• Secondary hyperalgesia develops in the normal skin region around the area of flare and is caused by central facilitation."
+  },
+  {
+    "id": 20,
+    "question": "The transient receptor potential (TRP) channel that is most active at normal skin temperature is _____.",
+    "options": [
+      "TRPV4",
+      "TRPV3",
+      "TRPM8",
+      "TRPA1"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• At normal skin temperatures, TRPV3 is the most active transient receptor potential channel.\n• Other TRP channels have different specific thermal and chemical sensitivities."
+  },
+  {
+    "id": 21,
+    "question": "A soldier posted in Siachen is brought to you in the ER. In order to rule out hypothermia, how do you best measure his temperature?",
+    "options": [
+      "Oral",
+      "Rectal",
+      "Infrared tympanic thermometer",
+      "Axillary"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• In extreme environments like Siachen, core body temperature is best measured rectally.\n• Axillary and oral temperatures are highly misleading during extreme cold stress, and infrared tympanic thermometers can be affected by cerumen or inadequate insertion."
+  }
+]

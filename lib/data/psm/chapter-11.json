@@ -1,0 +1,210 @@
+[
+  {
+    "id": 1,
+    "question": "Select the wrongly matched pair of excipients and vaccines.",
+    "options": [
+      "MMR- Neomycin",
+      "OPV- Magnesium Chloride",
+      "DPT- Thiomersal",
+      "BCG- Formaldehyde"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Formaldehyde is not used in the BCG vaccine.\n• It is commonly used in the production of IPV, diphtheria, and tetanus vaccines."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following is false about adjuvants in vaccines?",
+    "options": [
+      "Immune response is increased by degree or duration by their use",
+      "They are used in HPV vaccines",
+      "There is a high incidence of side effects with their use",
+      "They help in the reduction of amount of immunogens in vaccines"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Side effects are extremely rare with the use of adjuvants in vaccines.\n• Adjuvants enhance immunogenicity and reduce the required amount of immunogens or doses."
+  },
+  {
+    "id": 3,
+    "question": "Which adjuvant is used in the DPT vaccine?",
+    "options": [
+      "Hemagglutinin",
+      "Alpha Tocopherol",
+      "Aluminium",
+      "Tween 80"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Aluminium salts (such as aluminium phosphate or aluminium hydroxide) are the primary adjuvants used in DPT vaccines."
+  },
+  {
+    "id": 4,
+    "question": "A child has come to you for the administration of the IPV vaccine, as part of his routine immunisation schedule. Which of the following antibiotics may be found in this vaccine?",
+    "options": [
+      "Penicillin",
+      "Streptomycin",
+      "Amikacin",
+      "Erythromycin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• IPV may contain trace amounts of streptomycin, neomycin, or polymyxin B.\n• Antibiotics are added during manufacturing to prevent bacterial contamination of tissue culture cells."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following are the most and least heat-sensitive vaccines respectively?",
+    "options": [
+      "Sabin vaccine and hep B vaccine",
+      "Tetanus vaccine and meningococcal vaccine",
+      "Japanese encephalitis vaccine and pneumococcal vaccine",
+      "Salk vaccine and hep B vaccine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Oral polio (Sabin) vaccine is the most heat-sensitive vaccine.\n• Hepatitis B vaccines are among the least heat-sensitive."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following vaccines should be protected from sub-zero temperatures?",
+    "options": [
+      "BCG",
+      "OPV",
+      "Japanese encephalitis",
+      "Hepatitis B"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Hepatitis B vaccine is sensitive to freezing and must be protected from sub-zero temperatures to prevent loss of potency."
+  },
+  {
+    "id": 7,
+    "question": "What vaccines are supplied in the type of bottle given below?",
+    "options": [
+      "BCG and Measles",
+      "HPV and Tetanus",
+      "Rotavirus and JE",
+      "IPV and Hepatitis B"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The image shows an amber-colored vial.\n• Vaccines sensitive to light, such as BCG and measles, are supplied in amber vials to protect them from photodegradation.",
+    "image": "/images/psm/ch11_fig1.png"
+  },
+  {
+    "id": 8,
+    "question": "Which of the following is a non-electrical cold-chain equipment?",
+    "options": [
+      "Solar refrigerator battery drive",
+      "Cold box",
+      "Walk in coolers",
+      "Ice lined refrigerator"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Cold boxes, vaccine carriers, and ice packs are non-electrical components used for vaccine transport and temporary storage."
+  },
+  {
+    "id": 9,
+    "question": "What is the temperature maintained in the freezer compartment of the solar refrigerator battery drive?",
+    "options": [
+      "-10°C",
+      "8°C",
+      "-7°C",
+      "2°C"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The freezer compartment of the solar refrigerator battery drive is maintained at -7°C, primarily used for storing ice packs."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following statements is not true about the device shown in the image below?",
+    "options": [
+      "Smaller ones are given to PHCs and the larger ones to district vaccine stores",
+      "They have temperature zones for different vaccines",
+      "Kata thermometer is used to record temperature inside this device",
+      "These devices are provided with baskets to store vaccines"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The device shown is an Ice-Lined Refrigerator (ILR), which uses dial or digital thermometers, not Kata thermometers, to record internal temperatures.",
+    "image": "/images/psm/ch11_fig2.png"
+  },
+  {
+    "id": 11,
+    "question": "While working as a medical officer in a CHC, you experience a sudden power cut in your area due to which the ice-lined refrigerator loses power. What is the time taken for the temperature inside this equipment to rise to the maximum recommended temperature limit?",
+    "options": [
+      "Heating time",
+      "Hold over time",
+      "Catch up time",
+      "Watch down time"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Hold-over time is the time required for cold-chain equipment to rise to the upper temperature limit during a power failure."
+  },
+  {
+    "id": 12,
+    "question": "At what level is the risk of cold-chain failure the highest?",
+    "options": [
+      "District level",
+      "Regional level",
+      "PHC level",
+      "Sub-centre level"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The risk of cold chain failure is highest at the sub-centre and village levels where standard refrigeration is often absent."
+  },
+  {
+    "id": 13,
+    "question": "Open vial policy is not applicable to which of the following vaccines?",
+    "options": [
+      "Hepatitis B",
+      "BCG",
+      "Pentavalent vaccine",
+      "Rotavirus vaccine in New container"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The open vial policy is not applicable to BCG and measles vaccines, which must be discarded within a few hours of opening."
+  },
+  {
+    "id": 14,
+    "question": "What are the devices given below used to measure?",
+    "options": [
+      "Temperature changes in atmosphere",
+      "Cumulative heat exposure of vaccine",
+      "Cumulative heat and freeze exposure",
+      "Disintegration of vaccine constituents due to temperature"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The devices shown are Vaccine Vial Monitors (VVMs), which measure cumulative heat exposure over time.",
+    "image": "/images/psm/ch11_fig3.png"
+  },
+  {
+    "id": 15,
+    "question": "You are preparing to administer the BCG vaccine to a newborn at a PHC. Before administering the vaccine, you check the vaccine vial monitor. In which of the following observations on the VVM, will you discard the vaccine?",
+    "options": [
+      "Inner square is white",
+      "Inner square has the same color as the outer circle",
+      "Inner circle has the same color as the outer square",
+      "Inner circle is lighter than the outer square"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A vaccine must be discarded if the inner square matches or is darker than the outer circle."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following vaccine vials can be used based on the vaccine vial monitor (VVM) color changes shown?",
+    "options": [
+      "Only vial 1 can be used",
+      "Vials 1 and 2 can be used",
+      "Vials 1, 2, and 3 can be used",
+      "All vials can be used"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Vials where the inner square is lighter than the outer circle (such as vials 1 and 2) are safe to use.",
+    "image": "/images/psm/ch11_fig4.png"
+  },
+  {
+    "id": 17,
+    "question": "You are volunteering in a vaccination camp. You perform a shake test before administering a particular vaccine. Which of the following is checked by this test?",
+    "options": [
+      "Freeze damage to vaccine",
+      "Contamination of vaccine",
+      "Expiry of vaccine",
+      "Potency of vaccine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The shake test is performed to check for physical damage caused by accidental freezing in freeze-sensitive vaccines."
+  }
+]

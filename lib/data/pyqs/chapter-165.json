@@ -1,0 +1,172 @@
+[
+  {
+    "id": 1,
+    "question": "A patient undergoing surgery in the prone position is maintained on mechanical ventilation with PEEP. What is the significance of using PEEP in this scenario?",
+    "options": [
+      "Prevents alveoli collapse and atelectasis of lung",
+      "Decreases inspiratory pressure",
+      "Increases venous return and maintains cardiac output",
+      "Reduces CO2 in alveoli"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Positive end-expiratory pressure (PEEP) keeps alveoli open at the end of expiration.\n• Prevents atelectasis and alveolar collapse, which are particularly common in the prone position and in conditions like ARDS.\n• Improves gas exchange and increases blood oxygen levels."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following statements are true about eutectic mixture of local anesthetic (EMLA)?",
+    "options": [
+      "1gm of 0.5% of cream contains 50mg lignocaine",
+      "Methohemoglobinemia is a side effect",
+      "It is an equal mixture",
+      "It is made of Lignocaine and ropivacaine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• EMLA is a 1:1 fixed-proportion eutectic mixture of 2.5% lidocaine and 2.5% prilocaine.\n• High doses of prilocaine (>600 mg) can cause methemoglobinemia due to the metabolite o-toluidine.\n• It is used for dermal analgesia before superficial procedures."
+  },
+  {
+    "id": 3,
+    "question": "An anesthetist used the airway device shown in the image given below on a patient. Which among the following statements is true regarding the adjunct?",
+    "options": [
+      "It can cause damage to the teeth",
+      "It can be used in conscious patients",
+      "It does not cause laryngospasm",
+      "It can be safely used in facial trauma cases"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The image shows a nasopharyngeal airway.\n• Because it does not pass through the mouth, it bypasses the gag reflex and can be used in conscious or lightly anesthetized patients.\n• It is contraindicated in facial trauma, basal skull fractures, and severe coagulopathies due to risk of epistaxis or intracranial placement.",
+    "image": "/images/pyqs/ch165_fig1.png"
+  },
+  {
+    "id": 4,
+    "question": "In the following condition as shown in the radiograph, which of the following procedures would be difficult to perform?",
+    "options": [
+      "Nasogastric tube insertion",
+      "Laryngeal mask airway",
+      "Tracheostomy",
+      "Indirect laryngoscopy"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The radiograph demonstrates a pneumothorax with tracheal deviation.\n• Tracheostomy becomes technically challenging because the trachea is displaced from its midline position, making anatomical landmark identification difficult.\n• Nasogastric tubes, LMAs, and indirect laryngoscopy are less affected by tracheal deviation.",
+    "image": "/images/pyqs/ch165_fig2.png"
+  },
+  {
+    "id": 5,
+    "question": "Which of the following agents is appropriate for reversing vecuronium when renal function tests are normal?",
+    "options": [
+      "Physostigmine",
+      "Rivastigmine",
+      "Sugammadex",
+      "Succinyl choline"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Sugammadex is a modified gamma-cyclodextrin that selectively binds and encapsulates non-depolarizing neuromuscular blockers like rocuronium and vecuronium in a 1:1 ratio.\n• Provides rapid reversal of neuromuscular blockade.\n• Physostigmine and rivastigmine are acetylcholinesterase inhibitors; succinylcholine is a depolarizing blocker."
+  },
+  {
+    "id": 6,
+    "question": "A COVID-19 patient admitted to the ICU on mechanical ventilation suddenly develops hypoxia. The patient has decreased breath sounds on the left side and increased intrathoracic pressure. What is the most likely diagnosis?",
+    "options": [
+      "Pneumothorax",
+      "Left-Sided Pleural Effusion",
+      "Acute Respiratory Distress Syndrome",
+      "Left-Sided Pneumonia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Sudden onset hypoxia, decreased breath sounds on one side, and increased intrathoracic pressure in a mechanically ventilated patient strongly suggest a tension pneumothorax.\n• Positive pressure ventilation can worsen an underlying pleural defect, leading to rapid lung collapse and mediastinal shift."
+  },
+  {
+    "id": 7,
+    "question": "A 3-year-old child presents with drowsiness and refusal to feed. On examination, the child is in a stuporous state. The ECG is shown below. What is the next best step in the management of this patient?",
+    "options": [
+      "Immediate synchronized cardioversion @ 1 joule/kg",
+      "Defibrillate, check rhythm and then start CPR",
+      "Defibrillate followed by CPR for 2min, and check rhythm",
+      "Stop CPR and do cardioversion at 2 joules/ kg"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The ECG shows polymorphic ventricular tachycardia (a shockable pulseless/unstable rhythm in pediatrics).\n• Management involves immediate defibrillation followed by 2 minutes of CPR before rhythm reassessment.\n• Synchronized cardioversion is inappropriate for polymorphic VT or VF."
+  },
+  {
+    "id": 8,
+    "question": "At what pressure does the marked structure open?",
+    "options": [
+      "30-40 cm H2O",
+      "30-40 mm Hg",
+      "10-20 cm H2O",
+      "10-20 mm Hg"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The marked structure is the Adjustable Pressure-Limiting (APL) valve of a Mapelson-C anesthetic breathing system.\n• It typically opens at pressures between 30-40 cm H2O during manual ventilation to prevent barotrauma from excessive airway pressures."
+  },
+  {
+    "id": 9,
+    "question": "This recovery position is appropriate for:",
+    "options": [
+      "Unresponsive patient, pulse and breathing absent",
+      "Responsive patient, pulse and breathing present",
+      "Unresponsive patient, pulse and breathing present",
+      "Unresponsive with pulse, without breathing"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The recovery position is used for unresponsive patients who have a pulse and are breathing spontaneously.\n• It prevents airway obstruction by the tongue and reduces the risk of pulmonary aspiration.\n• It is not used for patients in cardiac arrest (needs CPR) or respiratory arrest alone (needs rescue breathing)."
+  },
+  {
+    "id": 10,
+    "question": "Following is the image of a normal capnograph. What is true about the segment 3-4?",
+    "options": [
+      "Inhalation of fresh gas",
+      "Exhalation of dead space air",
+      "Exhalation of mixed gases",
+      "Alveolar gas and plateau pressure"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• In a capnographic waveform, segment 3-4 represents Phase III (the alveolar plateau), reflecting CO2-rich alveolar gas and alveolar plateau pressure.\n• Phase I is the baseline (fresh gas), Phase II is the expiratory upstroke, and Phase 0 is inspiration."
+  },
+  {
+    "id": 11,
+    "question": "What is the procedure being done in the image?",
+    "options": [
+      "Bier Block",
+      "Axillary nerve block",
+      "Median nerve block",
+      "Wrist block"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The image illustrates intravenous regional anesthesia (IVRA), commonly known as a Bier block, using a tourniquet on an occluded limb.\n• It is used for short surgical procedures (<60 minutes) on the extremities."
+  },
+  {
+    "id": 12,
+    "question": "What is true about the following position?",
+    "options": [
+      "High rate of error",
+      "Ideal position for bougie insertion in emergencies",
+      "Ideal postion for neurosurgery",
+      "Sniffing position for intubation"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The image demonstrates the sniffing position used during endotracheal intubation.\n• It aligns the oral, pharyngeal, and laryngeal axes to optimize the line of sight for direct laryngoscopy."
+  },
+  {
+    "id": 13,
+    "question": "A patient presents with stridor after prolonged intubation. The endoscopic view is shown in the image below. What is the staging system for this condition?",
+    "options": [
+      "Cotton Meyer's",
+      "AJCC",
+      "Radkowski",
+      "TNM"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Post-intubation subglottic stenosis presents with stridor and dyspnea due to airway narrowing below the vocal cords.\n• The standard grading and staging system for subglottic stenosis is Cotton-Meyer grading."
+  },
+  {
+    "id": 14,
+    "question": "A patient is undergoing implant surgery for his upper limb. On giving general anaesthesia he develops tachycardia, sudden raise in body temperature and rigidity of muscles. What drug is most likely to have caused this?",
+    "options": [
+      "Propofol",
+      "Etomidate",
+      "Nitrous oxide",
+      "Halothane"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The combination of tachycardia, hyperthermia, and muscle rigidity triggered by general anesthesia suggests malignant hyperthermia.\n• Halothane (along with other volatile anesthetics and succinylcholine) is a classic trigger associated with ryanodine receptor (RYR1) mutations.\n• Treatment includes dantrolene sodium and cessation of triggering agents."
+  }
+]

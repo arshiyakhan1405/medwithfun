@@ -1,0 +1,290 @@
+[
+  {
+    "id": 1,
+    "question": "What is the porphyrin present in heme?",
+    "options": [
+      "Protoporphyrin",
+      "Uroporphyrin",
+      "Coproporphyrin",
+      "Benzoporphyrin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Heme consists of protoporphyrin combined with ferrous iron (Fe2+).\n• Porphyrins are cyclic compounds formed by four pyrrole rings linked by methenyl bridges.\n• Protoporphyrin is the least water-soluble of the porphyrins and serves as the precursor for heme."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following is not a site for heme synthesis?",
+    "options": [
+      "Osteocyte",
+      "Liver",
+      "Erythroid cells of bone marrow",
+      "Mature erythrocyte"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Mature erythrocytes lack mitochondria and nuclei, making them incapable of synthesizing heme.\n• Approximately 85% of heme synthesis occurs in erythroid precursor cells in the bone marrow, with the remainder occurring in hepatocytes.\n• Heme biosynthesis takes place across both the mitochondria and the cytosol."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following TCA cycle intermediate is a part of heme metabolism?",
+    "options": [
+      "Alpha ketoglutarate",
+      "Fumarate",
+      "Succinyl CoA",
+      "Malate"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Heme synthesis is initiated by the condensation of succinyl-CoA and glycine.\n• Succinyl-CoA is an essential intermediate of the tricarboxylic acid (TCA) cycle."
+  },
+  {
+    "id": 4,
+    "question": "Which step of heme synthesis requires pyridoxal phosphate?",
+    "options": [
+      "Succinyl CoA to alpha-amino-beta-ketoadipate",
+      "alpha-Amino-beta-ketoadipate to ALA",
+      "ALA to porphobilinogen",
+      "Porphobilinogen to hydroxymethylbilane"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The initial condensation of succinyl-CoA and glycine to form alpha-amino-beta-ketoadipate is catalyzed by mitochondrial ALA synthase.\n• This first step is dependent on pyridoxal phosphate (PLP) as a coenzyme.\n• Alpha-amino-beta-ketoadipate is subsequently decarboxylated to form delta-aminolevulinate (ALA)."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following is the rate-limiting enzyme in the hepatic biosynthesis of heme?",
+    "options": [
+      "ALA Synthase",
+      "Uroporphyrinogen III synthase",
+      "ALA dehydratase",
+      "Ferrochelatase"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• ALA synthase (ALAS) is the rate-limiting enzyme for hepatic heme biosynthesis, catalyzing the condensation of succinyl-CoA and glycine.\n• There are two isozymes: ALAS-1 is widely expressed and regulated by heme via negative feedback, whereas ALAS-2 is erythroid-specific and regulated differently."
+  },
+  {
+    "id": 6,
+    "question": "A 44-year-old man with a past medical history of acute intermittent porphyria is planned for neurosurgery. Considering the risk of potential complications, the anaesthetist decides not to use barbiturates for induction. What is the biochemical basis behind the worsening of porphyria by barbiturates?",
+    "options": [
+      "Repression of ALA synthase",
+      "De-repression of ALA synthase",
+      "Inhibiton of ferrochelatase",
+      "None of the above"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Barbiturates are metabolized by microsomal CYP450, a hemoprotein oxidase system found in the liver.\n• In patients with porphyria, barbiturates precipitate attacks by inducing (de-repressing) ALA synthase, which increases the production of pathway intermediates."
+  },
+  {
+    "id": 7,
+    "question": "A young patient came with complaints of acute abdominal pain on and off and tingling sensation of limbs and at times weakness of limbs. She had a history of eating paint from the wall of a newly built house. Which of the following enzyme defect will be the cause of her condition?",
+    "options": [
+      "ALA synthase",
+      "ALA dehydratase",
+      "Heme synthase",
+      "Coproporphyrinogen oxidase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical presentation of abdominal pain, neuropathy, and pica (eating paint) strongly suggests lead poisoning.\n• Lead is a potent inhibitor of both ALA dehydratase and ferrochelatase, with the greatest inhibitory action on ALA dehydratase.\n• Inhibition of these enzymes leads to the accumulation of ALA and protoporphyrin."
+  },
+  {
+    "id": 8,
+    "question": "What is the by-product of the reaction catalyzed by cytosolic hydroxymethylbilane synthase in heme synthesis?",
+    "options": [
+      "H2O",
+      "NH3",
+      "CO2",
+      "CoA.SH"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Hydroxymethylbilane (HMB) synthase, also known as porphobilinogen deaminase, catalyzes the condensation of 4 molecules of porphobilinogen.\n• This reaction releases hydroxymethylbilane and 4 molecules of ammonia (NH3) as a by-product."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following enzymes catalyzes the cyclization of hydroxymethylbilane?",
+    "options": [
+      "Uroporphyrinogen I synthase",
+      "Uroporphyrinogen II synthase",
+      "Uroporphyrinogen III synthase",
+      "Uroporphyrinogen decarboxylase"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Hydroxymethylbilane is cyclized to uroporphyrinogen III by the enzyme uroporphyrinogen III synthase.\n• Uroporphyrinogen III is the first physiological porphyrin precursor in the heme biosynthetic pathway."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following porphyrias is not inherited in an autosomal dominant mode?",
+    "options": [
+      "Erythropoietic protoporphyria",
+      "Variegate porphyria",
+      "Acute intermittent porphyria",
+      "Hereditary coproporphyria"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Erythropoietic protoporphyria is an autosomal recessive disease caused by a defect in ferrochelatase.\n• Most other porphyrias (such as acute intermittent porphyria, variegate porphyria, and hereditary coproporphyria) are inherited in an autosomal dominant manner."
+  },
+  {
+    "id": 11,
+    "question": "A 50-year-old man presents with a history of fatigue, dark-coloured urine and photosensitivity. He consumes alcohol regularly. On examination, hyperpigmentation and scarring are present on the face and dorsum of the hand. Lab findings are given below. Which of the following is the most likely diagnosis?",
+    "options": [
+      "Acute intermittent porphyria",
+      "Porphyria cutanea tarda",
+      "Hereditary coproporphyria",
+      "Variegate porphyria"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Porphyria cutanea tarda (PCT) is the most common porphyria, caused by a deficiency of uroporphyrinogen decarboxylase.\n• It is characterized by blistering skin lesions on sun-exposed areas like the face and hands, hyperpigmentation, and scarring.\n• It is often associated with hepatic disease and alcohol consumption."
+  },
+  {
+    "id": 12,
+    "question": "A middle-aged female patient presented with intermittent abdominal pain, nausea, vomiting, constipation and bilateral lower limb numbness for 3 days. On examination, she is thin and pale. Her vitals and lab findings are given below. Which of the following is the most likely diagnosis?",
+    "options": [
+      "Hereditary coproporphyria",
+      "Acute intermittent porphyria",
+      "Porphyria cutanea tarda",
+      "Variegate porphyria"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Acute intermittent porphyria (AIP) presents with neurovisceral symptoms such as abdominal pain, vomiting, constipation, and neuropathy without cutaneous photosensitivity.\n• AIP is caused by a defect in hydroxymethylbilane synthase, leading to elevated urinary ALA and porphobilinogen."
+  },
+  {
+    "id": 13,
+    "question": "Which of the following is not a hepatic porphyria?",
+    "options": [
+      "Variegate porphyria",
+      "Acute intermittent porphyria",
+      "Porphyria cutanea tarda",
+      "Erythropoietic protoporphyria"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Erythropoietic protoporphyria is an erythropoietic porphyria, characterized by overproduction of pathway intermediates primarily in bone marrow erythroid cells.\n• Hepatic porphyrias include acute intermittent porphyria, porphyria cutanea tarda, hereditary coproporphyria, and variegate porphyria."
+  },
+  {
+    "id": 14,
+    "question": "An infant presented with delayed eruption of her teeth. An image of her teeth are shown below. She also has history of blisters over the face, hands and feet on exposure to sunlight since the first week of birth. What is the most likely diagnosis?",
+    "options": [
+      "Congenital erythropoietic porphyria",
+      "Porphyria cutanea tarda",
+      "Erythropoietic protoporphyria",
+      "Acute intermittent porphyria"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Congenital erythropoietic porphyria (Gunther's disease) is an autosomal recessive disorder marked by severe cutaneous photosensitivity, blistering, and pink-to-red staining of teeth (erythrodontia).\n• It is caused by uroporphyrinogen III synthase deficiency, resulting in high levels of uroporphyrin I and coproporphyrin I accumulation."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following porphyria is caused by a mutation of ALA synthase-2?",
+    "options": [
+      "Acute intermittent porphyria",
+      "Congenital erythropoietic porphyria",
+      "X- linked protoporphyria",
+      "Erythropoietic protoporphyria"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• X-linked protoporphyria is caused by a gain-of-function mutation leading to increased activity of ALA synthase-2.\n• This leads to overproduction of protoporphyrin in erythroid cells."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following enzyme is defective in variegate porphyria?",
+    "options": [
+      "Coproporphyrinogen oxidase",
+      "Protoporphyrinogen oxidase",
+      "Uroporphyrinogen III synthase",
+      "Uroporphyrinogen decarboxylase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Variegate porphyria is an autosomal dominant disorder caused by a deficiency of protoporphyrinogen oxidase.\n• Patients present with both acute neurovisceral attacks and cutaneous photosensitivity."
+  },
+  {
+    "id": 17,
+    "question": "Carbon monoxide is released in which of the following reactions?",
+    "options": [
+      "Conversion of biliverdin to bilirubin",
+      "Conversion of heme to biliverdin",
+      "Conversion of bilirubin to bilirubin monoglucuronide",
+      "Conversion of bilirubin monoglucuronide to bilirubin diglucuronide"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Heme oxygenase catabolizes heme into biliverdin, releasing carbon monoxide and ferric iron in the process.\n• This serves as the primary endogenous source of carbon monoxide in the body."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following is the site of bilirubin conjugation within the cell?",
+    "options": [
+      "Cytoplasm",
+      "Endoplasmic reticulum",
+      "Mitochondria",
+      "Golgi apparatus"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Hepatocytes convert bilirubin to a polar, water-soluble form through conjugation with glucuronic acid.\n• This reaction is catalyzed by glucuronyl transferase (UGT1A1), which is located in the endoplasmic reticulum."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following is the rate-limiting step for hepatic bilirubin metabolism?",
+    "options": [
+      "Transport of bilirubin with albumin",
+      "Uptake of bilirubin by liver",
+      "Conjugation of bilirubin",
+      "Secretion of conjugated bilirubin into the bile"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The rate-limiting step of hepatic bilirubin metabolism is the secretion of conjugated bilirubin into the bile.\n• This active transport process is mediated by multidrug resistance-associated protein 2 (MRP-2), also known as multispecific organic anion transporter (MOAT).\n• MRP-2 is located in the plasma membrane of the bile canaliculi."
+  },
+  {
+    "id": 20,
+    "question": "In a patient with jaundice which of the following tests can be used to determine serum bilirubin?",
+    "options": [
+      "Ehrlich's test",
+      "Van den Bergh test",
+      "Hay's test",
+      "Benedict's test"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The Van den Bergh test is a colorimetric method used to measure serum bilirubin levels based on the formation of red-purple azodipyrroles when diazotized sulfanilic acid reacts with bilirubin.\n• Ehrlich's test determines urinary and fecal urobilinogen.\n• Hay's test detects bile salts in the urine.\n• Benedict's test detects reducing sugars."
+  },
+  {
+    "id": 21,
+    "question": "A 65 year old man was admitted with generalised weakness, easy fatigability, itching and jaundice since 1 month. On examination, he was emaciated and had scratch marks all over the body. A mass was palpable in the upper abdomen. Which of the following can be seen on Van den Bergh reaction?",
+    "options": [
+      "Direct positive",
+      "Indirect positive",
+      "Biphasic reaction",
+      "Negative"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical presentation of generalized weakness, weight loss, itching, jaundice, and a palpable upper abdominal mass suggests pancreatic malignancy leading to obstructive jaundice.\n• Obstructive jaundice causes regurgitation of conjugated bilirubin into the blood, giving a direct positive Van den Bergh reaction."
+  },
+  {
+    "id": 22,
+    "question": "An adult male patient presents with yellow discolouration of the sclera. There was a history of recurrent mild jaundice since childhood. His lab values are mentioned below. A liver biopsy was performed which revealed normal liver architecture with coarse granular black pigmentation. The mutation of which protein is involved in the following condition?",
+    "options": [
+      "OATP1B1",
+      "BSEP",
+      "MRP-3",
+      "MRP-2"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical findings of conjugated hyperbilirubinemia, recurrent jaundice, and coarse granular black pigmentation of the liver point toward Dubin-Johnson syndrome.\n• Dubin-Johnson syndrome is caused by a mutation in the MRP-2 gene (multidrug resistance-associated protein 2), impairing the active transport of bilirubin across the canalicular membrane."
+  },
+  {
+    "id": 23,
+    "question": "A young adult presents with yellowish discolouration of the skin and sclera for the last 3 days. He is otherwise asymptomatic. He had a viral fever one week ago which has now resolved. Investigations reveal unconjugated hyperbilirubinemia. Which of the following is true regarding this patient's condition?",
+    "options": [
+      "BSEP protein is mutated",
+      "Active transport of bilirubin is impaired due to MRP-2 mutation",
+      "Promoter defect of UGT1A1 enzyme is the most common cause",
+      "Missense mutation of transferase enzyme is the most common cause"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A young adult with mild unconjugated hyperbilirubinemia following a viral illness and stress likely has Gilbert syndrome.\n• Gilbert syndrome is most commonly caused by a promoter defect in the gene coding for the UGT1A1 enzyme, leading to reduced transcriptional activity (10-33% of normal)."
+  },
+  {
+    "id": 24,
+    "question": "Which of the following is false regarding jaundice?",
+    "options": [
+      "Urine bilirubin is absent in hemolytic jaundice",
+      "Urine urobilinogen is increased in obstructive jaundice",
+      "Criggler-Najjar syndrome presents with unconjugated hyperbilirubinemia",
+      "Hepatocellular jaundice can have normal or decreased urine urobilinogen"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• In obstructive jaundice, urine urobilinogen is absent or decreased (not increased) because conjugated bilirubin fails to reach the intestine to be converted into urobilinogen by intestinal flora.\n• Hemolytic jaundice features absent urine bilirubin because unconjugated bilirubin is water-insoluble.\n• Criggler-Najjar syndrome presents with marked unconjugated hyperbilirubinemia due to UGT1A1 deficiency."
+  }
+]

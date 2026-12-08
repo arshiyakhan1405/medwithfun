@@ -1,0 +1,278 @@
+[
+  {
+    "id": 1,
+    "question": "Pharmacovigilance refers to:",
+    "options": [
+      "Monitoring of drug safety",
+      "Monitoring of unethical trade of drugs",
+      "Monitoring of drug potency",
+      "Monitoring of drug efficacy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Pharmacovigilance deals with the monitoring of drug safety.\n• WHO definition includes science and activities related to the detection, assessment, understanding, and prevention of adverse effects or any other drug-related problems."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following organizations regulates the clinical trials and approval of investigational new drugs in India?",
+    "options": [
+      "CPCSEA",
+      "CDSCO",
+      "FDA",
+      "DCGI"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The Central Drug Standard Control Organisation (CDSCO) regulates clinical trials and approval of investigational new drugs in India.\n• The Drug Controller General of India (DCGI) is the head of the CDSCO.\n• CPCSEA regulates experiments on animals."
+  },
+  {
+    "id": 3,
+    "question": "You are working as a research associate on clinical trials of a new drug for migraine. What is the dose of the test drug that is usually not exceeded in phase 0 studies?",
+    "options": [
+      "1000 mcg",
+      "1000 mg",
+      "100 mcg",
+      "100 mg"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Phase 0 studies are micro-dosing studies where the dose does not exceed 100 mcg.\n• They use very low doses (1/100th of estimated human dose or max 100 mcg) to obtain early pharmacokinetic data in humans."
+  },
+  {
+    "id": 4,
+    "question": "Good clinical practice is not required in which phase of clinical trials?",
+    "options": [
+      "Preclinical phase",
+      "Phase 1 trial",
+      "Phase 2 trial",
+      "Phase 3 trial"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Good clinical practice (GCP) is an international ethical and scientific quality standard for clinical trials in humans.\n• Preclinical phase involves animal studies regulated by CPCSEA and Good Laboratory Practice (GLP), not GCP."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following is not a primary endpoint in phase 1 studies?",
+    "options": [
+      "Safety",
+      "Tolerability",
+      "Pharmacokinetic parameters",
+      "Efficacy"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Efficacy is not a primary endpoint in phase 1 studies, which are primarily designed for safety, tolerability, and pharmacokinetic parameters.\n• Phase 1 trials are generally conducted on healthy volunteers."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following phases of a clinical trial is also referred to as efficacy trial?",
+    "options": [
+      "Phase 1",
+      "Phase 2",
+      "Phase 3",
+      "Phase 4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Phase 2 clinical trials evaluate efficacy and appropriate dose range on a small group of patients (50-500) with the target disease."
+  },
+  {
+    "id": 7,
+    "question": "You read a news alert that mentions a novel drug has received marketing approval for diabetes mellitus and that it has shown positive results in a pivotal trial. This corresponds to which phase of clinical trials?",
+    "options": [
+      "Phase I",
+      "Phase II",
+      "Phase III",
+      "Phase IV"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Phase III trials are pivotal trials necessary for the approval of the majority of drugs, establishing treatment benefits.\n• Once complete, sponsors apply for marketing approval via an NDA or BLA."
+  },
+  {
+    "id": 8,
+    "question": "A pharmaceutical company has set up a team of physicians to oversee the Phase IV clinical trial of a new drug for SARS-CoV2 infection, to identify possible drug interactions. Which is the most appropriate statement about this phase of the clinical trial?",
+    "options": [
+      "Done in a group of 50-500 patients",
+      "Done after a drug is approved and marketed",
+      "Done for drugs used in rare diseases",
+      "Done for formulating guidelines for therapeutic use"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Phase IV trials are conducted after a drug is approved and marketed, involving post-marketing surveillance to detect uncommon adverse effects and drug interactions in a large patient population."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following statements are true?",
+    "options": [
+      "1, 3 and 4",
+      "2 and 4",
+      "2, 4 and 5",
+      "1, 2 and 3"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Orphan drugs are meant for rare diseases.\n• Special incentives are provided by governments to pharmaceutical companies for developing and marketing orphan drugs.\n• Examples include Liposomal amphotericin B, Digoxin antibody, and Fomepizole."
+  },
+  {
+    "id": 10,
+    "question": "A pharmacologically inert substance used along with an active ingredient in a formulation is known as the:",
+    "options": [
+      "Placebo",
+      "Nocebo",
+      "Excipient",
+      "Inducer"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• An excipient is an inert substance used along with an active ingredient to add bulk, increase stability, or mask unpleasant taste (e.g., starch, lactose).\n• Placebo is an inert medication given without an active ingredient."
+  },
+  {
+    "id": 11,
+    "question": "Which one of the following is a placebo?",
+    "options": [
+      "Herbal medication with no effect known",
+      "Physiotherapy",
+      "Sham surgery",
+      "Cognitive behavioural therapy"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Sham surgery (placebo surgery) is a faked surgical intervention that omits the step thought to be therapeutically necessary.\n• It is widely used as a control to blind patients and researchers in surgical trials."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following are not reasons for the alteration of drug dosage in the elderly?",
+    "options": [
+      "They have decreasing renal function with age",
+      "They have loss of lean body mass",
+      "They have increased baroreceptor sensitivity",
+      "Their total body water is decreased"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Elderly patients actually have decreased baroreceptor sensitivity due to age-related vascular stiffening, not increased sensitivity.\n• Other pharmacokinetic alterations include progressive decline of renal function, loss of lean body mass with increased fat-to-muscle ratio, and decreased total body water reducing volume of distribution for hydrophilic drugs."
+  },
+  {
+    "id": 13,
+    "question": "A patient started on an anti-epileptic for epilepsy developed toxic epidermal necrolysis. It was documented as a type A adverse drug reaction. Which of the following is not true regarding this adverse effect?",
+    "options": [
+      "These reactions occur due to genetically determined abnormal reactivity to a drug.",
+      "These reactions can be predicted from the drug's known pharmacological or toxicological effects",
+      "These reactions are generally dose-dependent",
+      "These reactions are usually common"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Genetically determined abnormal reactivity to a drug refers to Type B (bizarre/idiosyncratic) reactions, not Type A.\n• Type A (augmented) adverse drug reactions are predictable, dose-dependent, and common based on the drug's known pharmacology."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following drugs if taken during pregnancy can lead to this adverse effect?",
+    "options": [
+      "Tetracycline",
+      "Thalidomide",
+      "Warfarin",
+      "Alcohol"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical description points to phocomelia, which is characterized by underdeveloped limbs and absent pelvic bones.\n• Thalidomide causes phocomelia when consumed during pregnancy, though it was historically used for morning sickness and is currently used for erythema nodosum leprosum."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following drugs can be used in the first trimester of pregnancy?",
+    "options": [
+      "ACE inhibitors",
+      "Angiotensin receptor blockers",
+      "Propylthiouracil",
+      "Statins"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Propylthiouracil can be used safely in the first trimester of pregnancy for the management of hyperthyroidism.\n• ACE inhibitors and ARBs are teratogenic in the second and third trimesters, while statins are generally contraindicated throughout pregnancy."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following drugs cannot cross the placenta and can safely be used in a pregnant woman?",
+    "options": [
+      "Phenytoin",
+      "Diazepam",
+      "Morphine",
+      "Heparin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Heparin is a large molecule and cannot cross the placenta, making it a safe anticoagulant choice during pregnancy.\n• Phenytoin, diazepam, and morphine are smaller or lipophilic molecules that readily cross the placenta."
+  },
+  {
+    "id": 17,
+    "question": "'Me-too drugs' do not differ significantly in which of the following pharmacological features as compared to the prototypical drug?",
+    "options": [
+      "Absorption",
+      "Metabolism",
+      "Mechanism of action",
+      "Elimination"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Me-too drugs are chemically related to the prototype drug and share an identical mechanism of action.\n• They may differ significantly in pharmacokinetic parameters such as absorption, metabolism, and elimination."
+  },
+  {
+    "id": 18,
+    "question": "As a medical officer in a PHC, you anticipate a rise in infections following the worsening flood in your area. You write a letter to the district collector requesting to provide an additional supply of essential medicines. Which of the following best describes these medicines?",
+    "options": [
+      "These are drugs needed to treat emergency conditions",
+      "These are drugs needed to treat serious diseases",
+      "These are drugs that satisfy the priority health needs of the population",
+      "These are drugs that have been in use for a long time"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Essential medicines are those that satisfy the priority health care needs of the population.\n• They are selected based on public health relevance, evidence on efficacy and safety, and comparative cost-effectiveness."
+  },
+  {
+    "id": 19,
+    "question": "The schedule that deals with prescription drugs under the Drugs and Cosmetics Act is ______.",
+    "options": [
+      "Schedule P",
+      "Schedule H",
+      "Schedule Y",
+      "Schedule D"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Schedule H deals with prescription drugs under the Drugs and Cosmetics Act.\n• Drugs listed under Schedule H must be retailed only on the prescription of a registered medical practitioner."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following is a schedule X drug?",
+    "options": [
+      "Halothane",
+      "Thalidomide",
+      "Ketamine",
+      "Colistin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Ketamine is a schedule X drug due to its high abuse liability.\n• Schedule X drugs require strict storage, duplicate prescriptions, and special licensing requirements."
+  },
+  {
+    "id": 21,
+    "question": "A first-year resident administers an intramuscular injection to a patient by the Z track technique. What is the advantage of this technique?",
+    "options": [
+      "Increase absorption rate",
+      "Prevent staining of skin",
+      "Reduce allergic manifestations",
+      "Longer duration of action"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The Z-track technique prevents the leakage of medication into the subcutaneous tissue and skin.\n• It helps prevent skin staining through the tract to the surface of the skin.\n• Pain intensity is also reduced."
+  },
+  {
+    "id": 22,
+    "question": "Z track technique is used for?",
+    "options": [
+      "Administration of nicotine patches",
+      "Monitoring of carbamazepine therapy",
+      "Administration of long acting depot antipsychotics",
+      "Monitoring of lithium therapy"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The Z-track technique is used for the intramuscular administration of long-acting depot antipsychotics.\n• It prevents medication leakage into the subcutaneous tissue and skin staining.\n• Pain intensity is also reduced."
+  },
+  {
+    "id": 23,
+    "question": "A drug label suggests storage in a 'cool' place. What is the temperature at which this drug is to be stored?",
+    "options": [
+      "- 2 degree Celsius",
+      "o degree Celsius",
+      "2-6 degree Celsius",
+      "8-15 degree Celsius"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Storing at a cool place means to store at 8 to 15 degrees Celsius.\n• Examples of drugs to be stored under cool temperature include insulin and nicorandil.\n• Store frozen: -20°C; Store in a refrigerator: 2°C to 8°C; Store at room temperature: 15°C to 25°C."
+  }
+]

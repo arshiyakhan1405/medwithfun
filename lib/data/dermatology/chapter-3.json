@@ -1,0 +1,362 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is a primary skin lesion?",
+    "options": [
+      "Crust",
+      "Atrophy",
+      "Purpura",
+      "Induration"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Purpura is a primary skin lesion representing red or purple discolored spots caused by bleeding underneath the skin that do not blanch on pressure.\n• It is seen in conditions such as vasculitis, thrombocytopenia, and vitamin C deficiency.\n• Crust, atrophy, and induration are classified as secondary skin lesions."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following is a secondary skin lesion?",
+    "options": [
+      "Image 1",
+      "Image 2",
+      "Image 3",
+      "Image 4"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Image 4 demonstrates an ulcer with crusting, which represents a secondary skin lesion.\n• Images 1, 2, and 3 show bulla, papule, and patch respectively, all of which are primary skin lesions.",
+    "image": "/images/dermatology/ch3_fig1.png"
+  },
+  {
+    "id": 3,
+    "question": "Which of the following cannot be considered as a primary lesion of skin?",
+    "options": [
+      "1, 2 and 4",
+      "2 and 5",
+      "1, 3 and 4",
+      "3 and 5"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Primary skin lesions appear initially on normal skin (e.g., wheal, macule, pustule, papule, nodule, vesicle, bulla, patch).\n• Secondary skin lesions appear later in the course of a disease due to scratching, infection, or trauma (e.g., lichenification, erosion, excoriation, ulcer, crust, scar).\n• Excoriation and crusts are secondary lesions."
+  },
+  {
+    "id": 4,
+    "question": "A patient presents to the dermatology OPD with the following finding. How would you describe the morphology of this lesion?",
+    "options": [
+      "Plaque",
+      "Lichenification",
+      "Scale",
+      "Crust"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The given clinical image shows lichenification, characterized by hyperpigmentation, thickening of the skin, and exaggerated skin markings.\n• It is a hallmark secondary skin lesion typically associated with chronic eczema due to repetitive scratching.",
+    "image": "/images/dermatology/ch3_fig2.png"
+  },
+  {
+    "id": 5,
+    "question": "A patient presents with flat, circumscribed, non-palpable skin lesions that are less than 1 cm in diameter. Which of the following terms best describes them?",
+    "options": [
+      "Macule",
+      "Patch",
+      "Ecchymosis",
+      "Papule"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A macule is a flat, circumscribed, non-palpable lesion of less than 1 cm that differs in color from the surrounding skin.\n• A patch is a lesion of similar description but greater than 1 cm in size.\n• An ecchymosis is a macular area of hemorrhage greater than 1 cm, and a papule is a raised lesion less than 1 cm."
+  },
+  {
+    "id": 6,
+    "question": "A dermatology resident identified several flake-like lesions while examining a patient. Skin biopsy is shown below. What are these lesions?",
+    "options": [
+      "Scar",
+      "Crust",
+      "Scale",
+      "Excoriation"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The provided skin biopsy demonstrates parakeratosis, which is the presence of nucleated keratinocytes in the stratum corneum indicating high cellular turnover.\n• Parakeratosis clinically presents as visible scales, representing compacted desquamated layers of the stratum corneum shedding from the skin.",
+    "image": "/images/dermatology/ch3_fig3.png"
+  },
+  {
+    "id": 7,
+    "question": "A patient presents with the following rash. What is the diagnosis?",
+    "options": [
+      "Psoriasis",
+      "Seborrheic dermatitis",
+      "Pityriasis rosea",
+      "Ichthyosis vulgaris"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical photograph shows collarette scales, which are a characteristic feature of pityriasis rosea.\n• A collarette refers to a scale with an adherent outer border and a detachable inner border, creating a rim-like appearance around the lesion.",
+    "image": "/images/dermatology/ch3_fig4.png"
+  },
+  {
+    "id": 8,
+    "question": "A 50-year-old man with a chronic skin condition is noted to have areas of linear discontinuation over his skin. What is this finding called?",
+    "options": [
+      "Ulcer",
+      "Excoriation",
+      "Erosion",
+      "Fissure"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A linear crack or break extending from the epidermis into the dermis is defined as a fissure.\n• An ulcer involves loss of both epidermis and dermis with underlying tissue involvement; excoriation involves loss of skin substance caused by scratching; erosion is a partial loss of the epidermis."
+  },
+  {
+    "id": 9,
+    "question": "A 39-year-old woman is being evaluated for pale-colored stools. Further workup reveals elevated direct bilirubin, elevated ALP, and GGT. Which of the following skin lesions would you expect to see?",
+    "options": [
+      "Erosion",
+      "Macule",
+      "Fissure",
+      "Excoriation"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical picture indicates obstructive jaundice leading to severe pruritus secondary to cholestasis and bile salt deposition in the skin.\n• Deposition of bile salts irritates nerve endings, causing intense itching and subsequent self-induced scratch marks known as excoriations.\n• Excoriations involve loss of skin substance down to the epidermis or upper dermis resulting from scratching."
+  },
+  {
+    "id": 10,
+    "question": "A 26-year-old man presents with the following skin lesion. How will you describe it?",
+    "options": [
+      "Annular",
+      "Nummular",
+      "Arcuate",
+      "Polycyclic"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The provided image shows a round or coin-like lesion without central clearing, which is termed a nummular or discoid lesion.\n• Both the edge and center are uniformly active and colored, characteristic of conditions like discoid eczema and psoriasis.\n• Annular lesions possess central clearing with active raised borders, whereas arcuate lesions are incomplete circles.",
+    "image": "/images/dermatology/ch3_fig5.png"
+  },
+  {
+    "id": 11,
+    "question": "An 11-month-old infant is brought with the given finding for the past 1 month. The mother is concerned that the lesions are itchy as the baby has been fussy and not sleeping well. What is the diagnosis?",
+    "options": [
+      "X-linked ichthyosis",
+      "Seborrheic dermatitis",
+      "Atopic dermatitis",
+      "Ichthyosis vulgaris"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical presentation and fish-like scale appearance on the skin are diagnostic of ichthyosis vulgaris.\n• It is an autosomal dominant condition caused by filaggrin mutations leading to reduced natural moisturizing factors (NMF).\n• It typically presents after 3-12 months of life with generalized, light-grey scales primarily over extensor surfaces, while sparing flexural folds and the groin.",
+    "image": "/images/dermatology/ch3_fig6.png"
+  },
+  {
+    "id": 12,
+    "question": "A circumscribed elevation, greater than 1 cm in diameter containing clear fluid is known as a:",
+    "options": [
+      "Pustule",
+      "Vesicle",
+      "Wheal",
+      "Bulla"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A bulla is defined as a circumscribed fluid-filled elevation of the skin measuring greater than 1 cm in diameter.\n• Vesicles measure less than 1 cm, pustules contain purulent exudate, and wheals represent transient dermal edema."
+  },
+  {
+    "id": 13,
+    "question": "A 7-year-old girl develops the following lesions after a camping trip. They are mildly itchy. In which condition are they characteristically seen?",
+    "options": [
+      "Tinea corporis",
+      "Erythema multiforme",
+      "Contact dermatitis",
+      "Urticaria"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The characteristic target or iris lesions shown are classically seen in erythema multiforme.\n• Typical target lesions consist of three zones: a central dusky erythema or purpura, a middle paler zone of edema, and an outer ring of erythema with a well-defined edge.\n• Atypical target lesions with only two zones can be seen in Stevens-Johnson syndrome (SJS) and toxic epidermal necrolysis (TEN).",
+    "image": "/images/dermatology/ch3_fig7.png"
+  },
+  {
+    "id": 14,
+    "question": "Which of the following diseases has an intertriginous distribution?",
+    "options": [
+      "Herpes zoster",
+      "Hailey-Hailey Disease",
+      "Incontinentia pigmenti",
+      "Sporotrichosis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Hailey-Hailey disease classically manifests with an intertriginous distribution, affecting skin folds where two skin surfaces touch (such as axillae, inguinal folds, and inframammary regions).\n• Herpes zoster typically exhibits a dermatomal/zosteriform distribution, while incontinentia pigmenti follows lines of Blaschko."
+  },
+  {
+    "id": 15,
+    "question": "A 30-year-old professional mountain climber presents with the following lesions over his leg. What is the diagnosis?",
+    "options": [
+      "Scabies",
+      "Cutaneous larva migrans",
+      "Allergic contact dermatitis",
+      "Tinea corporis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The given image displays serpiginous or serpent-like larval tracks characteristic of cutaneous larva migrans (ground itch).\n• It is caused by hookworm larvae (such as Ancylostoma species) penetrating the skin via direct contact with contaminated soil.\n• The first-line treatment is oral ivermectin or albendazole.",
+    "image": "/images/dermatology/ch3_fig8.png"
+  },
+  {
+    "id": 16,
+    "question": "A 2-month-old infant is brought to the pediatrician with the following finding. His mother says that he is otherwise healthy. What is the diagnosis?",
+    "options": [
+      "Impetigo",
+      "Seborrheic dermatitis",
+      "Atopic dermatitis",
+      "Tinea capitis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The yellowish, greasy scales on the infant's scalp are characteristic of seborrheic dermatitis, commonly referred to as 'cradle cap' in infants.\n• Seborrheic dermatitis is a common inflammatory skin condition affecting sebum-rich areas like the scalp, face, and ears, characterized by flaky, white-to-yellowish greasy scales.",
+    "image": "/images/dermatology/ch3_fig9.png"
+  },
+  {
+    "id": 17,
+    "question": "Which of the following would not be seen in a patient with poikiloderma?",
+    "options": [
+      "Varied pigmentation",
+      "Loss of temperature sensation",
+      "Skin atrophy",
+      "Telangiectasia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Poikiloderma is a distinct skin lesion characterized by a clinical triad of features: altered pigmentation (both hypo- and hyperpigmentation), skin atrophy, and telangiectasia.\n• Loss of temperature sensation is not a feature of poikiloderma and is typically associated with neural or neuropathic conditions like leprosy."
+  },
+  {
+    "id": 18,
+    "question": "You have ordered a patch test for an 8-year-old boy with a history of allergic contact dermatitis. After the application of the patch, when should you ask him to return for removal?",
+    "options": [
+      "24 hours",
+      "72 hours",
+      "48 hours",
+      "96 hours"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• In standard patch testing for allergic contact dermatitis, the patches are removed after 48 hours for an initial reading to evaluate for delayed-type hypersensitivity reactions.\n• Final confirmatory readings are typically performed between 72 and 96 hours."
+  },
+  {
+    "id": 19,
+    "question": "A dermatology resident performing Wood's lamp examination on a patient notes a milky-white fluorescence. What is the diagnosis?",
+    "options": [
+      "Pityriasis versicolor",
+      "Vitiligo",
+      "Tinea capitis",
+      "Albinism"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Vitiligo is characterized by a lack or absence of epidermal melanin in affected patches.\n• Under Wood's lamp examination, vitiligo shows an ivory or milky-white fluorescence with sharp margins because normal melanin normally absorbs light.\n• This examination helps highlight hypopigmented or depigmented lesions that might be subtle to the naked eye."
+  },
+  {
+    "id": 20,
+    "question": "A 67-year-old diabetic comes to you with a rash over the intertriginous areas, which is more pronounced over his groin. Wood's lamp examination shows coral pink fluorescence. What is the diagnosis?",
+    "options": [
+      "Pityriasis versicolor",
+      "Erythrasma",
+      "Tinea cruris",
+      "Candidal intertrigo"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Erythrasma is a superficial skin infection caused by Corynebacterium minutissimum.\n• It is commonly seen in diabetics, immunocompromised patients, and individuals with poor hygiene or obesity.\n• The characteristic coral pink fluorescence under Wood's lamp is caused by the production of coproporphyrin III by the bacterium."
+  },
+  {
+    "id": 21,
+    "question": "Which of the following diseases cannot be diagnosed by Tzanck smear?",
+    "options": [
+      "Hansen's disease",
+      "Toxic epidermal necrolysis",
+      "Staphylococcal scalded skin syndrome",
+      "Pemphigus"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Hansen's disease (leprosy) is diagnosed using slit skin smears for acid-fast bacilli (AFB) with the modified Ziehl-Neelsen technique, not a Tzanck smear.\n• Tzanck smear is useful for diagnosing conditions such as pemphigus (showing acantholytic cells), herpes simplex and zoster (showing multinucleated giant cells), and varicella.\n• Toxic epidermal necrolysis and staphylococcal scalded skin syndrome can also show specific degenerative or dyskeratotic cells on Tzanck smear."
+  },
+  {
+    "id": 22,
+    "question": "What test is being performed in the image given below?",
+    "options": [
+      "Scratch test",
+      "Auspitz sign",
+      "Diascopy",
+      "Patch test"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Diascopy is performed by pressing a glass slide or clear plastic firmly against a skin lesion to assess blanching by emptying blood out of superficial vessels.\n• It is useful for identifying apple-jelly nodules in lupus vulgaris and sarcoidosis, evaluating spider naevi, and differentiating erythema (which disappears) from purpura (which remains unaltered).",
+    "image": "/images/dermatology/ch3_fig10.png"
+  },
+  {
+    "id": 23,
+    "question": "A pathologist is preparing paraffin sections of a skin biopsy sample. Which fixative is he likely to use in this process?",
+    "options": [
+      "Alcohol",
+      "Formal saline solution",
+      "2.5% glutaraldehyde",
+      "10% neutral buffered formalin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• 10% neutral buffered formalin is the most widely used fixative for routine diagnostic microscopy of paraffin-embedded tissue samples.\n• Glutaraldehyde is typically used for electron microscopy.\n• Fixatives preserve tissue architecture and prevent autolysis prior to processing."
+  },
+  {
+    "id": 24,
+    "question": "Scrapings from a patient's skin lesion are mounted in KOH and observed under Calcofluor white UV illumination. Hyphae and clusters of yeast are seen. What is the diagnosis?",
+    "options": [
+      "Pemphigus vulgaris",
+      "Candidiasis",
+      "Pityriasis versicolor",
+      "Bullous Pemphigoid"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The microscopic finding of short hyphae and spherical yeast cells (often described as 'spaghetti and meatballs' or 'bananas and grapes' appearance) is diagnostic of pityriasis versicolor (tinea versicolor).\n• A 10-30% potassium hydroxide (KOH) preparation speeds up clearing of skin scrapings.\n• Calcofluor white or Blankophor acts as a fluorescent brightener that specifically binds to polysaccharides in fungal cell walls, enhancing visualization."
+  },
+  {
+    "id": 25,
+    "question": "Which of the following statements is false about the test shown below?",
+    "options": [
+      "It is used for photoallergy",
+      "The covered side shows reaction",
+      "Reading is taken at 48 hours",
+      "Patients back is positioned 15 cm from the front panel of lamps"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The photo-patch test is used to evaluate photosensitive rashes and photoallergic contact dermatitis.\n• In a positive photoallergy test, the UV-exposed/uncovered side shows a reaction, whereas the covered side does not show a reaction.\n• Readings are typically evaluated at 48 hours, and the patient's back is positioned about 15 cm from the lamp source.",
+    "image": "/images/dermatology/ch3_fig11.png"
+  },
+  {
+    "id": 26,
+    "question": "Which of the following drugs used as nail lacquer belongs to morpholines?",
+    "options": [
+      "Amorolfine",
+      "Oxiconazole",
+      "Ciclopirox olamine",
+      "Tioconazole"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Amorolfine is a morpholine derivative available as a 5% nail lacquer used in the treatment of onychomycosis.\n• Oxiconazole and tioconazole belong to the imidazole class of antifungals.\n• Ciclopirox olamine is a hydroxypyridone antifungal compound."
+  },
+  {
+    "id": 27,
+    "question": "Identify the type of skin lesion.",
+    "options": [
+      "Nummular",
+      "Annular",
+      "Discoid",
+      "Target"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Annular lesions are ring-shaped with central clearing, where only the edges are active, raised, or have a different color.\n• They are characteristically seen in tinea corporis, granuloma annulare, borderline leprosy, and psoriasis.\n• Nummular lesions are coin-shaped without central clearing, whereas target lesions typically have three concentric zones.",
+    "image": "/images/dermatology/ch3_fig12.png"
+  },
+  {
+    "id": 28,
+    "question": "Identify the condition shown in the image below.",
+    "options": [
+      "Psoriasis",
+      "Seborrheic dermatitis",
+      "Pityriasis rubra pilaris",
+      "Pemphigus foliaceus"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The image demonstrates silvery or mica-like scales on the extensor aspect of the elbow, which is indicative of psoriasis.\n• Scales represent compacted desquamated layers of stratum corneum resulting from accelerated keratinocyte turnover and parakeratosis.\n• The silvery appearance is caused by the reflection of light at multiple air-keratin interfaces."
+  },
+  {
+    "id": 29,
+    "question": "Which of the following are primary lesions of skin?",
+    "options": [
+      "1,3,4",
+      "3,4,5",
+      "3",
+      "3,5"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Primary skin lesions are the initial, unaltered spontaneous manifestations of a disease process (e.g., macules, papules, vesicles, bullae, wheals, pustules, nodules).\n• Secondary lesions evolve from primary lesions or are a consequence of external factors like trauma, scratching, or healing (e.g., scales, crusts, scars, erosion, ulcer, excoriation, lichenification).\n• Purpura and vesicles are classified as primary skin lesions."
+  }
+]

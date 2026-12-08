@@ -1,0 +1,340 @@
+[
+  {
+    "id": 1,
+    "question": "Identify the correct 'organism- drug to which it is intrinsically resistant' pair:",
+    "options": [
+      "Aspergillus niger - Voriconazole",
+      "Aspergillus fumigatus - Micafungin",
+      "Candida albicans - Amphotericin B",
+      "Candida krusei - Fluconazole"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Candida krusei exhibits intrinsic resistance to fluconazole mediated through reduced susceptibility of the target enzyme lanosterol 14alpha-demethylase.\n• Aspergillus fumigatus is intrinsically resistant to fluconazole but is susceptible to echinocandins like micafungin.\n• Voriconazole is preferred for multi-drug resistant C. krusei infections.\n• Candida albicans resistance to amphotericin B is typically secondary, not intrinsic."
+  },
+  {
+    "id": 2,
+    "question": "A 45-year-old male patient presented with a history of bilateral lower limb weakness which progressed to his upper limbs in a year. On examination, he had weakness in both lower limbs and wasting in the left upper limb. Babinski sign was positive and the deep tendon reflexes were absent. He has no sensory loss or any autonomic dysfunction. What is the likely diagnosis?",
+    "options": [
+      "MS",
+      "ALS",
+      "GBS",
+      "Tropical spastic paraparesis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The combination of UMN findings (Babinski positive) and LMN findings (wasting, absent reflexes) without sensory or autonomic involvement is classic for Amyotrophic Lateral Sclerosis (ALS).\n• ALS is a progressive motor neuron disease affecting both upper and lower motor neurons.\n• Multiple sclerosis typically shows UMN signs without LMN wasting or areflexia.\n• Guillain-Barre syndrome is an acute/subacute purely LMN disorder."
+  },
+  {
+    "id": 3,
+    "question": "In a PHC, which of the following initial screening tests are used to diagnose diabetes?",
+    "options": [
+      "1 and 2",
+      "2 and 3",
+      "2 and 4",
+      "1, 2 and 3"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Fasting blood sugar (>126 mg/dL) and 2-hour postprandial blood sugar (>200 mg/dL) are standard, accessible initial screening tests for diabetes in a primary health center (PHC).\n• HbA1c is often unavailable at peripheral PHCs due to limited resources.\n• Random blood sugar >200 mg/dL is used for diagnosis only in symptomatic patients, making it a poor routine screening test."
+  },
+  {
+    "id": 4,
+    "question": "A newly diagnosed HIV patient presented with fever, cough, and hemoptysis. His sputum sample showed acid-fast bacilli. What is the appropriate management for this patient?",
+    "options": [
+      "Start ART if CD4<200",
+      "Start ART and then ATT after 2 weeks",
+      "Start ATT and then ART after 2 weeks",
+      "Start ATT and ART simultaneously"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• In patients with HIV and active tuberculosis, antitubercular therapy (ATT) should be initiated first, followed by antiretroviral therapy (ART) as soon as ATT is tolerated (between 2 weeks and 2 months).\n• This sequencing helps prevent Immune Reconstitution Inflammatory Syndrome (IRIS).\n• For TB meningitis, ART is delayed for at least 4 weeks."
+  },
+  {
+    "id": 5,
+    "question": "Identify the pathology from the given flow-volume loop:",
+    "options": [
+      "Fixed distal airway obstruction",
+      "Fixed central airway obstruction",
+      "Variable intrathoracic obstruction",
+      "Variable extrathoracic obstruction"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Flattening of both the inspiratory and expiratory limbs on a flow-volume loop is characteristic of a fixed central or upper airway obstruction (e.g., tracheal stenosis, tracheal tumor).\n• Variable extrathoracic obstruction shows inspiratory flattening.\n• Variable intrathoracic obstruction shows expiratory flattening.",
+    "image": "/images/pyqs/ch218_fig1.png"
+  },
+  {
+    "id": 6,
+    "question": "An elderly woman presented with symptoms of confusion, thirst, and abdominal pain. On examination, she had pallor and thoracic spine tenderness. X-ray spine showed osteolytic lesions. Her lab investigations showed the following findings. What is the most likely diagnosis?",
+    "options": [
+      "Metastatic breast cancer",
+      "Multiple myeloma",
+      "Primary hyperparathyroidism",
+      "Milk alkali syndrome"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The presentation of hypercalcemia (confusion, thirst), renal impairment, anemia, and osteolytic bone lesions represents classic CRAB features of Multiple Myeloma.\n• Electrophoresis typically shows an M-spike, and peripheral smear shows rouleaux formation.\n• Bence Jones proteins are found in urine analysis."
+  },
+  {
+    "id": 7,
+    "question": "A patient presented with sinusitis, ulcerative lesions on the nasopharynx, nodular lesions with cavitations of the lung, and renal failure. Which of the following is the most useful investigation in this patient?",
+    "options": [
+      "Test for ANCA",
+      "Biopsy to show granuloma",
+      "AFB staining of sputum",
+      "BAL"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The constellation of upper and lower respiratory tract involvement along with glomerulonephritis strongly suggests Granulomatosis with Polyangiitis (Wegener's granulomatosis).\n• Cytoplasmic ANCA (c-ANCA / PR3-ANCA) is highly sensitive and specific for this condition and is the most useful diagnostic investigation."
+  },
+  {
+    "id": 8,
+    "question": "Identify the urinary crystal shown below:",
+    "options": [
+      "Calcium oxalate",
+      "Calcium phosphate",
+      "Uric acid",
+      "Cysteine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The image shows bipyramidal or envelope-shaped crystals characteristic of calcium oxalate dihydrate.\n• Calcium oxalate stones are linked to hypercalciuria, hyperoxaluria, and hypocitraturia.\n• Dietary modification includes avoiding oxalate-rich foods and high-dose vitamin C.",
+    "image": "/images/pyqs/ch218_fig2.png"
+  },
+  {
+    "id": 9,
+    "question": "During the discharge of a COVID patient who was treated with steroids and remdesivir, which of the following will you inform him about?",
+    "options": [
+      "1, 3 and 4",
+      "2, 3 and 4",
+      "3, 4 and 5",
+      "1, 2, 3, 4 and 5"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Patients treated with steroids for COVID-19 are at risk for worsened hyperglycemia and secondary infections like mucormycosis.\n• They should be advised to monitor blood glucose levels and watch for headache, nasal discharge, or sinusitis symptoms.\n• Repeat PCR testing and persistence of mild anosmia do not require urgent medical alarm."
+  },
+  {
+    "id": 10,
+    "question": "A 50-year-old man suddenly developed right-sided weakness and aphasia within 2 hours. His BP recorded was 160/110mmHg and NCCT was clear. What is the next step in management?",
+    "options": [
+      "CT angiography to look for large vessel occlusion",
+      "MRI to look for infarct",
+      "Tab labetalol 10 mg stat",
+      "Thrombolysis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical presentation of acute ischemic stroke with a clear NCCT and large vessel occlusion symptoms warrants a concurrent CT angiography.\n• While thrombolysis is indicated within 4.5 hours, large vessel occlusions frequently fail to open with IV thrombolysis alone and require mechanical thrombectomy, guided by CT angiography."
+  },
+  {
+    "id": 11,
+    "question": "In atrial fibrillation, choose the correct statements:",
+    "options": [
+      "1, 2, 3 and 4 correct",
+      "1, 2, and 3 correct",
+      "2 and 3 correct",
+      "1 and 4 correct"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• DOACs are effective alternatives to warfarin for stroke prevention in non-valvular atrial fibrillation but are contraindicated in mechanical heart valves and moderate-to-severe mitral stenosis (Statements 2 and 3 are correct).\n• Beta-blockers and calcium channel blockers are first-line for rate control."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following is not a major diagnostic criterion of neuromyelitis optica?",
+    "options": [
+      "Area postrema syndrome",
+      "Acute Myelitis",
+      "Focal epilepsy",
+      "Optic neuritis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Major diagnostic criteria for Neuromyelitis Optica Spectrum Disorder (NMOSD) include acute optic neuritis, acute myelitis, area postrema syndrome, acute brainstem syndrome, and symptomatic cerebral/diencephalic syndromes.\n• Focal epilepsy is not a major criterion."
+  },
+  {
+    "id": 13,
+    "question": "Acid-base imbalance is suspected in a patient. Which of the following would you use to determine it?",
+    "options": [
+      "1, 2",
+      "1, 2, 3",
+      "1, 2, 4",
+      "1, 2, 3, 4"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Arterial blood gas (ABG) and venous blood gas (VBG) analyses are used to determine acid-base status (pH).\n• VBG pH is clinically acceptable as it closely approximates arterial pH (typically 0.03 higher).\n• PO2 and PCO2 values differ significantly between arterial and venous samples, making venous gases unsuitable for assessing oxygenation and respiratory components."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following does not show both hyperkinetic and hypokinetic movements?",
+    "options": [
+      "Parkinson's disease",
+      "Wilson's disease",
+      "Neurodegeneration with Brain Iron Accumulation",
+      "Huntington's chorea"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Huntington's disease primarily manifests with hyperkinetic movements (chorea) throughout most of its course, whereas Parkinson's disease, Wilson's disease, and NBIA feature mixtures of both hyperkinetic and hypokinetic signs."
+  },
+  {
+    "id": 15,
+    "question": "For the diagnosis of resistant hypertension, the patient should have uncontrolled hypertension despite taking three antihypertensive drugs. This should include at least one:",
+    "options": [
+      "Calcium channel blocker",
+      "Beta blocker",
+      "Alpha blocker",
+      "Diuretic"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Resistant hypertension is defined as blood pressure above goal despite concurrent use of three antihypertensive agents of different classes, one of which must be a diuretic to manage fluid retention."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following conditions is associated with hypokalemic metabolic alkalosis with hypertension?",
+    "options": [
+      "Bartter syndrome",
+      "Liddle syndrome",
+      "Gitelman syndrome",
+      "Gordon syndrome"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Liddle's syndrome is an autosomal dominant condition caused by gain-of-function mutations in ENaC channels, leading to sodium retention, hypertension, and hypokalemic metabolic alkalosis with suppressed renin and aldosterone.\n• Bartter and Gitelman syndromes present with normal or low blood pressure."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following is not true about syndrome of inappropriate antidiuretic hormone secretion (SIADH)?",
+    "options": [
+      "Urinary sodium <20 mEq/L",
+      "Serum sodium <135 mEq/L",
+      "Urine osmolality >100 mOsm/kg",
+      "Patient can be clinically euvolemic to hypervolemic"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• In SIADH, urinary sodium levels are typically inappropriately elevated, usually greater than 20 to 25 mEq/L due to continuing natriuresis despite hyponatremia.\n• Serum sodium is <135 mEq/L, urine osmolality is elevated (>100 mOsm/kg), and patients are euvolemic."
+  },
+  {
+    "id": 18,
+    "question": "A patient came with hypoxemia and a normal alveolar-arterial oxygen gradient. What can be the cause?",
+    "options": [
+      "Right to left shunt",
+      "Ventilation/Perfusion mismatch",
+      "Hypoventilation",
+      "Alveolar membrane damage"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Hypoventilation causes hypoxemia with a normal alveolar-arterial (A-a) oxygen gradient because both PAO2 and PaO2 decrease proportionally.\n• Shunts, V/Q mismatch, and alveolar membrane damage all result in an increased A-a gradient."
+  },
+  {
+    "id": 19,
+    "question": "Treatment of choice for an acute attack of cluster headache is :",
+    "options": [
+      "Oral sumatriptan",
+      "Subcutaneous sumatriptan",
+      "100% oxygen at 6 L/minute",
+      "100% oxygen at 8 L/minute"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Subcutaneous sumatriptan (6 mg) and 100% oxygen at high flow (10-12 L/min) are effective acute treatments for cluster headaches.\n• Among the choices listed, subcutaneous sumatriptan is a standard acute abortive therapy, whereas oxygen options listed use insufficient flow rates (6 or 8 L/min require 10-12 L/min)."
+  },
+  {
+    "id": 20,
+    "question": "All are true regarding heart failure except:",
+    "options": [
+      "Regardless of ejection fraction and the type of heart failure, the 5 year mortality rate is around 50%",
+      "Non-cardiovascular death is more in HFpEF -30-40% as compared to HFpEF -15%",
+      "Angiotensin converting enzyme (ACE) inhibitors cause cough in 15% and angioedema in 1%",
+      "Atrial fibrillation is common in elderly and is the cause of stroke in quarter of the stroke cases"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Non-cardiovascular deaths account for a significantly higher percentage of deaths in HFpEF (approx 52%) compared to HFrEF (approx 35%), making the statement comparing percentages internally contradictory or factually misstated in the options."
+  },
+  {
+    "id": 21,
+    "question": "A 35-year-old female patient with class II pulmonary hypertension presents with a negative vasoreactivity test. Which of the following is used in the next step of management?",
+    "options": [
+      "Iloprost",
+      "Ambrisentan",
+      "Nifedipine",
+      "Epoprostenol"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• In patients with WHO functional class II-III pulmonary arterial hypertension (low-to-intermediate risk) and a negative vasoreactivity test, oral therapy with endothelin receptor antagonists like ambrisentan or PDE-5 inhibitors is first-line."
+  },
+  {
+    "id": 22,
+    "question": "A 30-year-old female patient came to the outpatient department with complaints of neck swelling. She gives a history of weight loss and palpitations. On examination, she has exophthalmos and a diffusely enlarged thyroid gland. What are the essential investigations that should be done for the patient?",
+    "options": [
+      "1, 2, 3, 4, and 5",
+      "1, 3, 5 only",
+      "3, 4, 5 only",
+      "1, 3, 4 and 5 only"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Essential investigations for suspected Graves' disease include thyroid function tests, thyroid autoantibodies, ultrasound of the neck, and a radioactive iodine uptake scan.\n• FNAC is not an essential initial test unless suspicious cold nodules are present."
+  },
+  {
+    "id": 23,
+    "question": "Which of the following drugs is preferred in the management of primary progressive multiple sclerosis ?",
+    "options": [
+      "Natalizumab",
+      "Ocrelizumab",
+      "Fingolimod",
+      "Alemtuzumab"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Ocrelizumab is an anti-CD20 monoclonal antibody approved and preferred for the management of primary progressive multiple sclerosis (PPMS), showing efficacy in slowing disability progression."
+  },
+  {
+    "id": 24,
+    "question": "The blood investigation of a patient is given below. What is the probabale diagnosis?",
+    "options": [
+      "Acute hepatitis B",
+      "Chronic hepatitis B",
+      "Remote infection with hepatitis B",
+      "Core window period"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A non-reactive HBsAg excludes active acute or chronic hepatitis B infection.\n• A non-reactive IgM anti-HBc rules out the window period.\n• Presence of total/IgG anti-HBc along with cleared HBsAg typically points toward remote/past resolved infection with hepatitis B."
+  },
+  {
+    "id": 25,
+    "question": "A 60-year-old male patient with critical mitral stenosis presented with atrial fibrillation. He has a history of multiple episodes of transient ischemic attacks. Which of the following are true regarding the prevention of stroke in this patient?",
+    "options": [
+      "1 only",
+      "2 and 3",
+      "2, 3 and 4",
+      "1, 2, 3 and 4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Warfarin is the recommended anticoagulant for stroke prevention in patients with mitral stenosis and atrial fibrillation (Statement 2).\n• DOACs are not approved for moderate-to-severe mitral stenosis or mechanical valves (Statement 3).\n• Clopidogrel with aspirin is inferior to anticoagulation for cardiogenic embolic stroke prevention."
+  },
+  {
+    "id": 26,
+    "question": "True about electroencephalogram (EEG) is all except:",
+    "options": [
+      "1-5% of the population can have epileptiform discharges",
+      "Scalp EEG may be helpful in localizing frontal lobe epilepsy",
+      "Doing EEG is mandatory for diagnosis of seizures",
+      "Progressive multifocal leukoencephalopathy shows triphasic and slow waves on EEG"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Diagnosis of seizures is primarily clinical; an EEG is supportive and diagnostic evaluation tool, but doing an EEG is not strictly mandatory to clinically establish a seizure diagnosis."
+  },
+  {
+    "id": 27,
+    "question": "A 62-year-old male patient with heart failure is scheduled for a heart transplant. His renal function test is deranged and hemoglobin is 6 gm%. The physician ordered 2 units of whole blood. Four hours after transfusion, he developed severe respiratory distress. On examination, he is hypoxemic, has tachycardia and his mean arterial pressure is elevated. Which of the following are the best investigations for the above scenario?",
+    "options": [
+      "4 and 5",
+      "3 and 5",
+      "1 and 2",
+      "2 only"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical picture following transfusion (hypertension, respiratory distress, elevated MAP, history of heart failure) points toward Transfusion-Associated Circulatory Overload (TACO).\n• Best diagnostic investigations for TACO include chest X-ray (showing pulmonary edema/infiltrates) and BNP levels (typically elevated due to volume overload)."
+  },
+  {
+    "id": 28,
+    "question": "A chronic smoker presented with shortness of breath, bilateral pitting pedal edema, and abdominal distension. On examination, jugular venous pulse was found to be elevated and liver was palpable 8 cm below the costal margin. An abnormality in which of the following structures is responsible for the patient's symptoms?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical findings of elevated JVP, pedal edema, hepatomegaly, and chronic smoking history indicate cor pulmonale causing right ventricular (RV) failure.\n• Label 2 in standard anatomical diagrams points to the right ventricle."
+  }
+]

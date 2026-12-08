@@ -1,0 +1,283 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is the diluting segment of the kidney?",
+    "options": [
+      "PCT",
+      "Collecting duct",
+      "Ascending thick loop of Henle",
+      "Descending loop of Henle"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The ascending thick limb of the loop of Henle is called the diluting segment.\n• In this segment, Na+ and Cl- are reabsorbed out of the tubular lumen without water, making the tubular fluid increasingly dilute.\n• By the time the fluid reaches the top of the ascending limb, it is hypotonic to plasma."
+  },
+  {
+    "id": 2,
+    "question": "Identify the ions A and B based on conductance graph of a neuron shown below:",
+    "options": [
+      "Na, K",
+      "K, Na",
+      "Na, Ca",
+      "Ca, Na"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Channel A corresponds to Na+ and Channel B corresponds to K+.\n• Na+ channels activate rapidly during the upstroke of the action potential and are responsible for depolarization.\n• K+ channels activate more slowly and stay open longer, driving the repolarization and after-hyperpolarization phases.",
+    "image": "/images/pyqs/ch17_fig1.png"
+  },
+  {
+    "id": 3,
+    "question": "How is an electrical synapse different from a chemical synapse?",
+    "options": [
+      "No cytoplasmic continuity between presynaptic and postsynaptic membrane",
+      "Direction of impulse is unidirectional",
+      "Connexons are involved in electrical synapse",
+      "Electrical synapse has more latent period than chemical synapse"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Electrical synapses feature direct cytoplasmic continuity between adjacent cells formed by gap junctions containing connexons.\n• Transmission across electrical synapses is typically bidirectional and has virtually no synaptic delay compared to chemical synapses."
+  },
+  {
+    "id": 4,
+    "question": "Hormone degradation as an important mechanism for regulating local concentrations is seen in _________.",
+    "options": [
+      "11β-hydroxysteroid dehydrogenase inactivation of glucocorticoids",
+      "Thyroid hormone deiodinases inactivating T3",
+      "Degradation of retinoic acid by Cyp26b1 in primordial germ cells of males",
+      "All of the above"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• 11β-HSD inactivates glucocorticoids locally in renal tubular cells to prevent cross-activation of mineralocorticoid receptors.\n• Cyp26b1 degrades retinoic acid in male primordial germ cells to prevent premature meiosis.\n• Deiodinases interconvert and inactivate thyroid hormones locally, making all options valid examples of localized hormone degradation."
+  },
+  {
+    "id": 5,
+    "question": "The factors that can cause a person to drink water due to stimulation of thirst mechanism is/are ___________.",
+    "options": [
+      "Dehydration",
+      "Hemorrhage",
+      "Prandial Drinking",
+      "All of the above"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Dehydration increases plasma osmolality, stimulating anterior hypothalamic osmoreceptors.\n• Hemorrhage decreases blood volume, activating the renin-angiotensin system and cardiopulmonary baroreceptors to trigger thirst.\n• Prandial drinking occurs during meals via habit, osmolality changes, and gastrointestinal hormone actions."
+  },
+  {
+    "id": 6,
+    "question": "On performing a histamine test on an individual with brachial plexus trunk injury, you can expect ________.",
+    "options": [
+      "Central capillary dilatation → wheal → Surrounding flare",
+      "Central capillary dilatation → wheal without surrounding flare",
+      "Central capillary dilatation → wheal with exaggerated surrounding flare",
+      "Absent triple response"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Intradermal histamine normally produces a classic triple response: red reaction, flare, and wheal.\n• The flare response requires an intact axon reflex mediated by sensory nerve fibers and substance P.\n• A brachial plexus trunk injury causes local anesthesia and postganglionic/afferent interruption, resulting in a central capillary dilatation and wheal but an absent surrounding flare."
+  },
+  {
+    "id": 7,
+    "question": "GFR is increased by all except",
+    "options": [
+      "Increased renal blood flow",
+      "Efferent arteriolar constriction",
+      "Ureteric stone",
+      "Decreased oncotic pressure"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A ureteric stone causes ureteral obstruction, raising Bowman's capsule hydrostatic pressure and thereby reducing the glomerular filtration rate (GFR).\n• Increased renal blood flow, moderate efferent arteriolar constriction, and decreased peritubular/capillary oncotic pressure all serve to increase GFR."
+  },
+  {
+    "id": 8,
+    "question": "Baroreceptor provides _________",
+    "options": [
+      "Negative feedback",
+      "Positive feedback",
+      "Both negative and positive feedback",
+      "Feedforward control"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Baroreceptors function as part of a homeostatic negative feedback loop to maintain stable blood pressure.\n• An elevation in blood pressure increases baroreceptor discharge, which inhibits sympathetic outflow and enhances parasympathetic tone to lower heart rate and blood pressure."
+  },
+  {
+    "id": 9,
+    "question": "The diagram below shows the pressure-volume curves for 3 different lungs. Which of the following is the best representation of compliance between the three lungs?",
+    "options": [
+      "A<B<C",
+      "B>A>C",
+      "B>C>A",
+      "C>A>B"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Lung compliance is reflected by the steepness of the pressure-volume curve (change in volume per unit change in pressure).\n• Curve B is the steepest, representing the highest compliance, whereas curve C is the flattest (least compliant, stiffest lung).\n• Curve A represents the normal intermediate compliance, ordering the compliance as B > A > C.",
+    "image": "/images/pyqs/ch17_fig2.png"
+  },
+  {
+    "id": 10,
+    "question": "Identify the site which is responsible for relieving pain when pressure is applied to the painful area.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Site A represents the periaqueductal gray (PAG) matter in a cross section of the midbrain/pons.\n• Descending pathways from the PAG activate raphe nuclei in the ventromedial medulla, releasing endogenous opioids and serotonin to inhibit nociceptive transmission in the spinal cord.",
+    "image": "/images/pyqs/ch17_fig3.png"
+  },
+  {
+    "id": 11,
+    "question": "Inhibitory control by the hypothalamus is exerted on:",
+    "options": [
+      "Prolactin only",
+      "Prolactin and growth hormone",
+      "Growth hormone only",
+      "Neither"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The hypothalamus exerts tonic inhibitory control primarily over prolactin (via dopamine / PIH) and growth hormone (via somatostatin / GHIH)."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following hormones play a permissive role in the attainment of puberty?",
+    "options": [
+      "GnRH",
+      "Leptin",
+      "Insulin",
+      "GH"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Leptin, an adipocyte-derived hormone signaling energy stores, acts as a critical metabolic gatekeeper and permissive factor for the onset of puberty by accelerating GnRH pulsatility."
+  },
+  {
+    "id": 13,
+    "question": "Weber-Fechner law relates magnitude of sensation to _____.",
+    "options": [
+      "Strength of muscle contraction",
+      "Log of Intensity of stimulus",
+      "Amplitude of action potential",
+      "Duration of stimulus"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The Weber-Fechner law states that the subjective magnitude of a sensory experience is directly proportional to the logarithm of the stimulus intensity."
+  },
+  {
+    "id": 14,
+    "question": "The following Darrow Yannet diagram is suggestive of which condition? Note : The solid line is the original fluid compartment and the colour shaded compartment within the dotted line denotes the change caused by the condition.",
+    "options": [
+      "Excessive sweating",
+      "Adrenal Insufficiency",
+      "Diarrhoea",
+      "SIADH"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Adrenal insufficiency causes aldosterone deficiency, leading to renal sodium wasting and loss of hypertonic fluid.\n• This results in hypo-osmotic volume contraction where ECF volume and osmolarity decrease, prompting water to shift into the intracellular fluid (ICF).",
+    "image": "/images/pyqs/ch17_fig4.png"
+  },
+  {
+    "id": 15,
+    "question": "The mechanism by which glucose is absorbed in the intestine is:",
+    "options": [
+      "Primary active transport",
+      "Secondary active transport",
+      "Facilitated diffusion",
+      "Any of the above"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Glucose absorption across the intestinal luminal membrane occurs via sodium-glucose linked transporters (SGLT1), which utilize secondary active transport driven by the Na+ concentration gradient established by basolateral Na+/K+ ATPase pumps."
+  },
+  {
+    "id": 16,
+    "question": "The earliest stage at which erythropoietin is effective in red blood cell formation is?",
+    "options": [
+      "Burst forming units",
+      "Colony forming units",
+      "Late erythroblast stage",
+      "Normoblast stage"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Erythropoietin (EPO) acts on several erythroid progenitor stages, with the earliest primitive lineage-committed progenitor responsive to EPO being the Burst-Forming Unit-Erythroid (BFU-E)."
+  },
+  {
+    "id": 17,
+    "question": "Integrin connects with:",
+    "options": [
+      "Cadherin",
+      "Vitronectin",
+      "Fibronectin",
+      "Selectin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Integrins are transmembrane heterodimeric glycoproteins that link the intracellular cytoskeleton to extracellular matrix components such as fibronectin, laminin, and collagen."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following organelles is absent in the area of the cardiac muscle marked:",
+    "options": [
+      "Mitochondria",
+      "Lysosome",
+      "Golgi bodies",
+      "Endoplasmic reticulum"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The marked perinuclear/nuclear free zones of cardiac muscle fibers are devoid of nuclei and lack concentrations of lysosomes, which are typically restricted to the immediate perinuclear regions.",
+    "image": "/images/pyqs/ch17_fig5.png"
+  },
+  {
+    "id": 19,
+    "question": "Which of the following fibres reach the Purkinje cell directly?",
+    "options": [
+      "Inferior olivary nucleus",
+      "Raphe nucleus",
+      "Vestibular nucleus",
+      "Locus coeruleus"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Climbing fibers originating from the contralateral inferior olivary nucleus travel directly to synapse onto cerebellar Purkinje cells."
+  },
+  {
+    "id": 20,
+    "question": "Calculate the net filtration pressure across the GBM for a patient with Glomerular ultrafiltration coefficient = 6 Glomerular hydrostatic pressure =45 Glomerular capillary oncotic pressure =20 Bowman's capsule hydrostatic pressure =10 Bowman's capsule oncotic pressure =0",
+    "options": [
+      "90 mmHg",
+      "60 mmHg",
+      "30 mmHg",
+      "15 mmHg"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Net Filtration Pressure (NFP) = Glomerular Hydrostatic Pressure (PGC) - Bowman's Capsule Hydrostatic Pressure (PBS) - Glomerular Oncotic Pressure (πGC) + Bowman's Capsule Oncotic Pressure (πBS).\n• NFP = 45 - 10 - 20 + 0 = 15 mmHg."
+  },
+  {
+    "id": 21,
+    "question": "In a 100-m dash, most of the energy consumed by skeletal muscles to replenish ATP is derived from ________",
+    "options": [
+      "Phosphocreatine",
+      "Aerobic glycolysis",
+      "Oxidation of Fatty acids",
+      "None of the above"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• During a short, explosive 100-meter dash lasting around 10 seconds, the vast majority of anaerobic energy required to rapidly replenish ATP is derived from phosphocreatine hydrolysis."
+  },
+  {
+    "id": 22,
+    "question": "In the homunculus, which of the following has maximum representation?",
+    "options": [
+      "Low control and skilled movements",
+      "More muscle fibres are present",
+      "Increased preciseness of movements",
+      "None of the above"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• In both motor and sensory cortical homunculi, body parts capable of highly delicate, intricate movements (such as lips, hands, and thumb) have disproportionately larger cortical representation due to increased motor/sensory precision."
+  },
+  {
+    "id": 23,
+    "question": "What is the usual position of the Golgi apparatus in serous acinar cells?",
+    "options": [
+      "Supranuclear",
+      "Basal",
+      "Adjacent to nucleus",
+      "Apical"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• In secretory epithelial cells like pancreatic and salivary serous acinar cells, the Golgi complex is characteristically located in the supranuclear cytoplasm."
+  }
+]

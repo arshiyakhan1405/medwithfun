@@ -1,0 +1,244 @@
+[
+  {
+    "id": 1,
+    "question": "Which stage of sleep is called paradoxical sleep?",
+    "options": [
+      "Non-rapid eye movement sleep 1 (NREM-1)",
+      "Non-rapid eye movement sleep 2 (NREM-2)",
+      "Non-rapid eye movement sleep 3 (NREM-3)",
+      "Rapid eye movement sleep (REM)"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• REM sleep is known as paradoxical sleep because brain activity and physiological functions resemble wakefulness.\n• Pulse, respiration, and blood pressure are increased during this stage.\n• Brain oxygen consumption increases, thermoregulatory mechanisms are altered, and muscle tone is lost."
+  },
+  {
+    "id": 2,
+    "question": "While performing EEG on a sleeping patient, you observe patterns on the graph. The stage with the maximum duration, will be identified by the presence of which of the following waves?",
+    "options": [
+      "Theta waves",
+      "Sleep spindles",
+      "Delta waves",
+      "Beta waves"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• N2 (Stage 2) of NREM sleep is the longest sleep phase, making up about 45% of total sleep.\n• It is classically identified on EEG by the presence of sleep spindles and K-complexes."
+  },
+  {
+    "id": 3,
+    "question": "Identify the stage of sleep based on EEG finding highlighted in red.",
+    "options": [
+      "Stage 1",
+      "Stage 2",
+      "Stage 3",
+      "REM sleep"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Sawtooth waves on EEG are characteristic of REM sleep.\n• REM sleep accounts for approximately 25% of normal adult sleep and features active brain wave patterns despite muscle atonia.",
+    "image": "/images/psychiatry/ch22_fig1.png"
+  },
+  {
+    "id": 4,
+    "question": "What waves can be seen on the EEG when a person is awake but their eyes are closed?",
+    "options": [
+      "Alpha waves",
+      "Beta waves",
+      "Theta waves",
+      "Delta waves"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Alpha waves are prominently seen on the EEG when an individual is relaxed with their eyes closed."
+  },
+  {
+    "id": 5,
+    "question": "During polysomnography of a patient with unexplained daytime sleepiness, sawtooth waves are being recorded on EEG. Which of the following is associated with this stage of sleep?",
+    "options": [
+      "Dreaming",
+      "Decreased brain oxygen consumption",
+      "Increased muscle tone",
+      "Reduced pulse rate"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Sawtooth waves are indicative of REM sleep.\n• REM sleep is strongly associated with dreaming, increased brain oxygen consumption, elevated pulse and respiration, and loss of muscle tone."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following events would not occur in NREM sleep?",
+    "options": [
+      "Nightmares",
+      "Night terrors",
+      "Sleep walking",
+      "Bruxism"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Nightmares typically occur during REM sleep.\n• In contrast, night terrors, sleepwalking, and bruxism are NREM-related parasomnias."
+  },
+  {
+    "id": 7,
+    "question": "A college student complains that she is unable to sleep properly. This is making it hard for her to concentrate on her studies and has led to a fall in her grades. She lies on her bed for at least 8-9 hours but has difficulty falling asleep. She has no history of drug abuse. For how many months should the symptoms persist before you diagnose her with insomnia disorder?",
+    "options": [
+      "1 month",
+      "3 months",
+      "4 months",
+      "6 months"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• According to DSM-5 criteria, sleep disturbance must be present for at least 3 nights per week and persist for at least 3 months to diagnose insomnia disorder.\n• It is the most common sleep disorder."
+  },
+  {
+    "id": 8,
+    "question": "A 22-year-old woman complains of excessive daytime sleepiness and sudden bouts of sleep. The symptoms began at the age of 11 and have been worsening. She couldn't stay awake during her classes or exams and often dozed off standing up, while working. Eventually, she developed episodes of sudden loss of muscle tone, precipitated by strong emotions. What is most likely diagnosis?",
+    "options": [
+      "Insomnia",
+      "Narcolepsy",
+      "Absent seizures",
+      "Somnambulism"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical presentation of excessive daytime sleepiness, sudden sleep attacks, and cataplexy triggered by strong emotions is characteristic of narcolepsy.\n• Narcolepsy is classically defined by the tetrad of excessive daytime sleepiness, cataplexy, hypnagogic/hypnopompic hallucinations, and sleep paralysis."
+  },
+  {
+    "id": 9,
+    "question": "A patient with narcolepsy will have which of the following characteristic changes in sleep?",
+    "options": [
+      "Increased REM latency",
+      "Insomnia",
+      "Decreased REM latency",
+      "Increased NREM sleep"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Narcolepsy is characterized by a decreased REM latency (sleep-onset REM), meaning the first REM period occurs very rapidly (usually within 10 minutes) after sleep onset compared to the normal 90-100 minutes."
+  },
+  {
+    "id": 10,
+    "question": "A worried patient presents to the OPD for a health checkup. The previous night she went on a date and was enjoying his company. Once, she made her laugh so uncontrollably that she suddenly felt a loss of strength in her body and fell to the ground. Which of the following CSF findings would be diagnostic for her condition?",
+    "options": [
+      "Decreased hypocretin levels",
+      "Decreased GABA levels",
+      "Increased hypocretin levels",
+      "Increased GABA levels"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The patient experienced cataplexy following strong emotions, which is diagnostic of narcolepsy.\n• Narcolepsy with cataplexy is associated with decreased levels of hypocretin-1 (orexin-A) in the cerebrospinal fluid."
+  },
+  {
+    "id": 11,
+    "question": "A terrified computer engineer presents to the clinic with complaints of excessive daytime sleepiness and inability to move for a few seconds after waking in the morning. He has a recurring hallucination of being suffocated by a great hound just as he falls asleep, which further disturbs him. Which of the following is the drug of choice for this patient?",
+    "options": [
+      "Low dose benzodiazepines",
+      "Modafinil",
+      "Sertraline",
+      "Amphetamines"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The patient has narcolepsy, manifested by excessive daytime sleepiness, sleep paralysis, and hypnagogic hallucinations.\n• The drug of choice for wakefulness promotion in narcolepsy is modafinil, an alpha-1 adrenergic receptor agonist."
+  },
+  {
+    "id": 12,
+    "question": "What is included in Klein-Levin syndrome?",
+    "options": [
+      "Insomnia",
+      "Anxiety",
+      "Depression",
+      "Hypersomnia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Kleine-Levin syndrome is a primary hypersomnia characterized by recurrent episodes of severe hypersomnia (18-20 hours of sleep per day), hyperphagia, hypersexuality, and disinhibition."
+  },
+  {
+    "id": 13,
+    "question": "A scared mother brings her 6-year-old child to a psychiatrist. Her son wakes up at night screaming, sweating, and terrified. When she tries to console him, he does not respond. In the morning, he is unable to recall the episode. In which stage of sleep does this condition occur?",
+    "options": [
+      "N1",
+      "N2",
+      "N3",
+      "REM"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical scenario describes night terrors (pavor nocturnus), which are NREM parasomnias occurring during slow-wave delta sleep (N3).\n• Children typically do not respond to comforting during the episode and exhibit complete amnesia the next morning."
+  },
+  {
+    "id": 14,
+    "question": "A 5-year-old boy is brought to the psychiatrist by his parents. They say he wakes up at night screaming that someone is chasing him with a blunt axe. He feels a bit relaxed after they console him, but it is difficult for him to go to sleep again. In which stage of sleep do these episodes occur?",
+    "options": [
+      "REM",
+      "N1",
+      "N2",
+      "N3"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The child is experiencing nightmares, which characteristically occur during REM sleep.\n• Unlike night terrors, children can usually be consoled and often recall the dream content upon waking."
+  },
+  {
+    "id": 15,
+    "question": "A woman brings her 8-year-old son to you with complaints that the child wakes up at night and walks around the room for about 15 minutes every alternate day. Any attempt to communicate with him during the episode is unsuccessful. The child is unable to recall the episodes when he wakes up. What is the most probable diagnosis?",
+    "options": [
+      "Narcolepsy",
+      "Somniloquy",
+      "Somnambulism",
+      "Cataplexy"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The child's presentation of recurrent nocturnal wandering during sleep combined with unresponsiveness and complete amnesia is characteristic of somnambulism (sleepwalking).\n• Somnambulism is an NREM sleep arousal disorder."
+  },
+  {
+    "id": 16,
+    "question": "What is the false statement regarding somnambulism?",
+    "options": [
+      "Disorder of sleep arousal",
+      "Person will have full consciousness",
+      "Usually, terminates in awakening followed by confusion",
+      "There may be neurological condition associated"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Somnambulism (sleepwalking) is characterized by a sequence of complex behaviors performed without full consciousness.\n• Affected individuals are in a confused state and unresponsive to attempts at communication during the episode."
+  },
+  {
+    "id": 17,
+    "question": "An irritated wife brings her husband to the clinic. She says he grinds his teeth while sleeping and feels it is impossible to lie next to him. The patient feels jaw pain and headache the day following these episodes. Which of the following is false regarding his condition?",
+    "options": [
+      "May persist throughout life",
+      "Can occur during REM sleep",
+      "Botox can help prevent jaw joint complications",
+      "It is not precipitated by oromandibular dystonia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The patient's condition is bruxism (teeth grinding), which can indeed be precipitated by anxiety, stress, or oromandibular dystonia (making option d false).\n• Bruxism commonly occurs during N1 and N2 NREM sleep and can persist throughout life."
+  },
+  {
+    "id": 18,
+    "question": "A 25-year-old woman complains of a creepy crawling sensation in her legs. It is more at night and prevents her from sleeping. She is relieved of these symptoms by either walking or moving her legs. Which of the following drugs is used in treating the condition?",
+    "options": [
+      "Gabapentin",
+      "Pramipexole",
+      "Vitamin B12",
+      "Iron tablets"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical picture indicates restless legs syndrome (RLS).\n• Gabapentinoids (such as gabapentin) are preferred as first-line treatments due to lower rates of augmentation compared to dopamine agonists."
+  },
+  {
+    "id": 19,
+    "question": "What does the given image represent?",
+    "options": [
+      "Hypnogram",
+      "Electroencephalogram",
+      "Polysomnogram",
+      "Epworth sleep assessment"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A hypnogram is a graph that visually represents the stages of sleep as a function of time, used to diagnose sleep disorders.\n• An electroencephalogram (EEG) records the electrical activity of the brain's surface.\n• Polysomnography is a multi-parametric test recording physiological changes during sleep, including EEG, EOG, and EMG.",
+    "image": "/images/psychiatry/ch22_fig2.png"
+  },
+  {
+    "id": 20,
+    "question": "On performing polysomnography in a patient, the waves of EOG, EEG, and EMG respectively from above downwards are seen below. Which stage of sleep does the marked area represent?",
+    "options": [
+      "REM sleep",
+      "NREM I sleep",
+      "NREM II sleep",
+      "NREM III sleep"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• REM sleep is represented by the marked area in polysomnography.\n• The zones represent EOG, EEG, and EMG from top to bottom.\n• EOG shows positive activity, EEG shows mixed waves, and EMG shows minimal activity, which are characteristic findings of REM sleep."
+  }
+]

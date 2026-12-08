@@ -1,0 +1,292 @@
+[
+  {
+    "id": 1,
+    "question": "How many base pairs the human genome is made of?",
+    "options": [
+      "3.6 billion",
+      "3.2 billion",
+      "7.2 billion",
+      "4.2 billion"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The human genome consists of approximately 3.2 billion base pairs encoded across 23 haploid chromosomes.\n• Only about 2% of the genome codes for proteins, while the vast majority comprises non-protein-coding regions involved in regulatory functions."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following describes the non-coding regulatory RNAs?",
+    "options": [
+      "Transcribed from protein-coding regions of DNA and translated to regulatory proteins",
+      "Transcribed from protein-coding regions of DNA but never translated",
+      "Transcribed from non-protein-coding regions of DNA and translated to regulatory proteins",
+      "Transcribed from non-protein-coding regions of DNA but never translated"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Non-coding regulatory RNAs are transcribed from non-protein-coding regions of DNA.\n• They function directly at the RNA level and are never translated into proteins."
+  },
+  {
+    "id": 3,
+    "question": "What is the study of heritable changes in gene expression that are not caused by alterations in DNA sequence?",
+    "options": [
+      "Genomics",
+      "Phylogenetics",
+      "Epigenetics",
+      "Molecular genetics"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Epigenetics investigates heritable changes in gene expression without altering the underlying DNA sequence.\n• Key mechanisms include DNA methylation, histone modification, and chromatin organization."
+  },
+  {
+    "id": 4,
+    "question": "Micro-RNA are involved during which of the following stages?",
+    "options": [
+      "Pre-transcriptional",
+      "Post transcriptional",
+      "Post translational",
+      "Replication"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Micro-RNAs (miRNAs) function primarily at the post-transcriptional level.\n• They modulate the translation or stability of target messenger RNAs (mRNAs)."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following statements is false about microRNAs?",
+    "options": [
+      "They are coding RNAs",
+      "They are involved in cell differentiation and carcinogenesis",
+      "Mature forms of microRNAs are single stranded",
+      "They can suppress tumor suppressor genes"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• MicroRNAs are non-coding RNAs rather than coding RNAs.\n• They regulate gene expression and play critical roles in development, differentiation, and disease processes like cancer."
+  },
+  {
+    "id": 6,
+    "question": "What is the most common cause of cell injury?",
+    "options": [
+      "Hypoxia",
+      "Immunologic reactions",
+      "Drug-induced",
+      "Nutritional imbalance"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Hypoxia, frequently caused by ischemia, is the single most frequent cause of cell injury in clinical practice.\n• Other causes include physical agents, chemical agents, and genetic derangements."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following statements is false?",
+    "options": [
+      "Atrophy is a type of reversible cell injury",
+      "Plasma membrane blebbing occurs in reversible cell injury",
+      "On removal of stimulus, necrosis can be reversed",
+      "Chronic sublethal stimulus can cause cellular aging"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Necrosis represents irreversible cell injury and cannot be reversed upon removal of the offending stimulus.\n• Atrophy, hypertrophy, and hyperplasia are reversible adaptive cellular responses."
+  },
+  {
+    "id": 8,
+    "question": "Which among the following is not a feature of reversible cell injury?",
+    "options": [
+      "Large amorphous densities in the mitochondria",
+      "Decrease in ATP generation",
+      "Swelling of the endoplasmic reticulum",
+      "Detachment of ribosomes from granular ER"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Large amorphous densities in the mitochondria are a classic ultrastructural marker of irreversible cell injury.\n• Small amorphous densities can be seen in reversible injury along with cellular swelling and decreased ATP."
+  },
+  {
+    "id": 9,
+    "question": "Which is the most important light microscopic feature of irreversible cell injury?",
+    "options": [
+      "Amorphous densities in mitochondria",
+      "Cell membrane blebs and loss of microvilli",
+      "Ribosomal detachment from endoplasmic reticulum",
+      "Nuclear changes like pyknosis and karyolysis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Nuclear alterations such as pyknosis, karyorrhexis, and karyolysis are hallmark light microscopic features of irreversible cell injury.\n• Mitochondrial densities and membrane blebs are generally observed via electron microscopy."
+  },
+  {
+    "id": 10,
+    "question": "Thrombosis is initiated by:",
+    "options": [
+      "Platelet activation",
+      "Endothelial injury",
+      "Coagulation cascade",
+      "Vasoconstriction of vessels"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Endothelial injury is the most critical and initiating factor in Virchow's triad for thrombosis.\n• The other primary abnormalities in Virchow's triad are stasis or turbulence and hypercoagulability."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following statements about cellular adaptations is correct?",
+    "options": [
+      "Hyperplasia involves synthesis of intracellular components",
+      "Atrophy is defined as decrease in cell size",
+      "Atrophy is the decrease in number and size of cells",
+      "Metaplasia is an irreversible replacement of a cell by another cell type"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Atrophy is defined as a reduction in the size of an organ or tissue due to a decrease in cell size and number.\n• Hypertrophy involves an increase in organ size due to increased cell size and synthesis of intracellular structural components.\n• Hyperplasia is an increase in organ size due to an increase in cell number.\n• Metaplasia is a reversible change where one differentiated cell type is replaced by another."
+  },
+  {
+    "id": 12,
+    "question": "A patient with long-standing hypertension develops left ventricular hypertrophy. Which of the following transcription factors do not play a role in this?",
+    "options": [
+      "GATA4",
+      "NFAT",
+      "MEF2",
+      "HNF"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• HNF is a transcription factor involved in the development of maturity-onset diabetes of the young (MODY), not cardiac hypertrophy.\n• Cardiac hypertrophy involves transcription factors such as GATA4, NFAT, and MEF2 (myocyte enhancer factor-2)."
+  },
+  {
+    "id": 13,
+    "question": "How does myosin change during muscle hypertrophy?",
+    "options": [
+      "From alpha-heavy chain to beta-heavy chain",
+      "From beta-heavy chain to alpha-heavy chain",
+      "From beta-light chain to alpha-light chain",
+      "From alpha-light chain to beta-light chain"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• During muscle hypertrophy, the alpha-isoform of the myosin heavy chain is replaced by the beta-isoform.\n• This shift produces a slower and more energetically economic contraction, similar to fetal or infantile isoforms."
+  },
+  {
+    "id": 14,
+    "question": "Both physiological hyperplasia and hypertrophy are simultaneously seen in which of the following individuals?",
+    "options": [
+      "A 24-year-old man vigorously training for an athletic race",
+      "A 35-year-old woman regularly taking combined oral contraceptive pills",
+      "A 50-year-old man with proliferation of liver cells following transplantation",
+      "A 24-year-old pregnant woman at 22 weeks of gestation"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• In early pregnancy, uterine growth occurs via hyperplasia of smooth muscle cells.\n• After mid-gestation, the predominant growth of the uterus occurs via stretch-induced myometrial hypertrophy.\n• Thus, both physiological hyperplasia and hypertrophy occur simultaneously during pregnancy."
+  },
+  {
+    "id": 15,
+    "question": "Which among the following do not usually undergo hyperplasia?",
+    "options": [
+      "Skeletal muscle only",
+      "Skeletal and heart muscle",
+      "Heart and smooth muscle",
+      "Skeletal and smooth muscle"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Permanent tissues like skeletal muscle and heart muscle usually undergo hypertrophy, not hyperplasia.\n• Smooth muscle and glandular tissues are capable of undergoing both hyperplasia and hypertrophy."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following is an example of physiological atrophy?",
+    "options": [
+      "Atrophy of the legs of a bedridden patient",
+      "Atrophy of the arm muscles following a nerve injury",
+      "Muscle wasting in a child suffering from marasmus",
+      "Uterine atrophy after delivery by Cesarean-section"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Uterine atrophy following delivery is an example of physiological atrophy due to decreased hormonal stimulation.\n• Disuse, denervation, and inadequate nutrition (marasmus) are examples of pathological atrophy."
+  },
+  {
+    "id": 17,
+    "question": "The cross-section of the brain of an 84-year-old man with dyslipidemia is given below, in comparison with a normal brain. Which of the following is the most likely pathological change?",
+    "options": [
+      "Malnutrition atrophy",
+      "Pressure atrophy",
+      "Denervation atrophy",
+      "Ischemic atrophy"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Narrowing of gyri and widening of sulci in a senile brain are indicative of senile atrophy caused by atherosclerosis and reduced blood supply (ischemic atrophy).",
+    "image": "/images/pathology/ch1_fig1.png"
+  },
+  {
+    "id": 18,
+    "question": "Which of the following is the most common type of metaplasia?",
+    "options": [
+      "Columnar to squamous epithelium",
+      "Squamous to columnar epithelium",
+      "Squamous to transitional epithelium",
+      "Columnar to transitional epithelium"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Squamous metaplasia is the most common type of metaplasia, where normal columnar cells are replaced by stratified squamous epithelial cells (e.g., in the respiratory tract of smokers)."
+  },
+  {
+    "id": 19,
+    "question": "The lining epithelium of the respiratory tract of a middle-aged man who is a chronic smoker shows a change from columnar to stratified squamous epithelium, as depicted in the image below. The change is called:",
+    "options": [
+      "Dysplasia",
+      "Hypertrophy",
+      "Atrophy",
+      "Metaplasia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Metaplasia is defined as a reversible change in which one adult cell type is replaced by another adult cell type, often seen as a response to chronic irritation like smoking.",
+    "image": "/images/pathology/ch1_fig2.png"
+  },
+  {
+    "id": 20,
+    "question": "Which of the following conditions is an example of connective tissue metaplasia?",
+    "options": [
+      "Myositis ossificans",
+      "Dystrophic calcification",
+      "Atherosclerotic plaques",
+      "Keloid"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Myositis ossificans is a classic example of connective tissue metaplasia involving the formation of bone within muscle tissue following traumatic injury."
+  },
+  {
+    "id": 21,
+    "question": "Deficiency in which of the following vitamins can lead to metaplastic transformation in the lung?",
+    "options": [
+      "Vitamin A",
+      "Vitamin B",
+      "Vitamin C",
+      "Vitamin E"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Vitamin A (retinol or retinoic acid) plays a critical role in maintaining the differentiation of epithelial tissues.\n• Deficiency of vitamin A leads to the replacement of normal pseudostratified ciliated columnar epithelium of the respiratory tract with stratified squamous epithelium (squamous metaplasia)."
+  },
+  {
+    "id": 22,
+    "question": "Anaplasia refers to:",
+    "options": [
+      "Lack of differentiation",
+      "Variation in cell size and shape",
+      "Replacement of one type of cell by other",
+      "Disordered arrangement of tumor cells"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Anaplasia refers to the lack of differentiation, which is a hallmark of malignancy.\n• It implies a reversal of differentiation to a more primitive, undifferentiated state.\n• Other morphological features of malignancy include pleomorphism, increased nuclear-cytoplasmic ratio, hyperchromasia, increased mitosis, and loss of polarity."
+  },
+  {
+    "id": 23,
+    "question": "Which of the following is true regarding cellular adaptation?",
+    "options": [
+      "It represents a steady state",
+      "It is always irreversible",
+      "It is always pathological",
+      "It involves permanent genetic alteration"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Cellular adaptations are reversible functional and structural responses to changes in physiological or pathological stress, allowing cells to achieve a new altered steady state.\n• They do not involve permanent genetic mutations and are reversible once the stimulus is removed."
+  },
+  {
+    "id": 24,
+    "question": "Which of the following is considered an irreversible cell injury?",
+    "options": [
+      "Cellular swelling",
+      "Detachment of ribosomes",
+      "Mitochondrial vacuolization",
+      "Large amorphous densities in mitochondria"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Reversible cell injury is characterized by cellular swelling, detachment of ribosomes, and small amorphous densities in mitochondria.\n• Large amorphous densities (floccular densities) in the mitochondria along with severe membrane damage and nuclear changes (pyknosis, karyorrhexis, karyolysis) are hallmark signs of irreversible cell injury and cell death."
+  }
+]

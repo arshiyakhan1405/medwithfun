@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "question": "A patient with a history of frequent exacerbations of COPD is undergoing right heart catheterization for evaluation of pulmonary artery pressure. What is the mean pulmonary arterial pressure above which the diagnosis of pulmonary hypertension can be made?",
+    "options": [
+      ">20 mmHg",
+      ">25 mmHg",
+      ">32 mmHg",
+      ">30 mmHg"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Pulmonary hypertension is defined as a mean pulmonary arterial pressure (mPAP) >20 mmHg assessed by right heart catheterization.\n• The threshold was revised from >25 mmHg down to >20 mmHg to enable earlier detection and intervention."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following genes is the most commonly implicated in hereditary pulmonary arterial hypertension?",
+    "options": [
+      "Endothelin",
+      "PAX - 11",
+      "Bone morphogenetic protein receptor 2",
+      "Homebox gene"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Bone morphogenetic protein receptor 2 (BMPR2) mutation is the most commonly implicated gene in hereditary pulmonary arterial hypertension (PAH).\n• BMPR2 regulates growth, differentiation, and apoptosis in pulmonary arterial endothelial and smooth muscle cells, where mutations lead to enhanced cellular proliferation."
+  },
+  {
+    "id": 3,
+    "question": "Which among the following is not a feature of pulmonary arterial hypertension?",
+    "options": [
+      "Mean pulmonary arterial pressure >20 mm Hg",
+      "Pulmonary capillary wedge pressure ≤ 25 mm Hg",
+      "Left atrial pressure ≤ 15 mm Hg",
+      "Pulmonary vascular resistance ≥ 3 Wood units"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Pulmonary arterial hypertension (PAH) is characterized by a pulmonary capillary wedge pressure (PCWP) ≤ 15 mm Hg, not ≤ 25 mm Hg.\n• PAH belongs to WHO Group 1, requiring mPAP >20 mmHg, PCWP ≤ 15 mmHg, and PVR ≥ 3 Wood units."
+  },
+  {
+    "id": 4,
+    "question": "In a patient diagnosed with pulmonary hypertension, which of the following is an unlikely finding on a chest X-ray?",
+    "options": [
+      "Enlarged central pulmonary artery",
+      "Pruning of distal pulmonary vasculature",
+      "Right ventricular enlargement",
+      "Focal area of oligemia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A focal area of oligemia (Westermark's sign) is a classic finding in pulmonary embolism rather than pulmonary hypertension.\n• Common chest radiograph signs of pulmonary hypertension include enlarged central pulmonary arteries, rapid tapering of vessels (vascular pruning), and right ventricular enlargement."
+  },
+  {
+    "id": 5,
+    "question": "Echocardiography was done for a patient who presented with severe exertional dyspnea, chest pain, and occasional fainting spells. It revealed a mitral valve area of 1 sq cm, elevated LA pressure, and significant RV hypertrophy with TR. Which is the next best step in the evaluation of this patient?",
+    "options": [
+      "Cardiac MRI",
+      "CT pulmonary angiography",
+      "Right heart catheterization",
+      "Ventilation / perfusion scan"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A mitral valve area of 1 sq cm indicates severe mitral stenosis leading to elevated LA pressure and secondary pulmonary hypertension with RV hypertrophy.\n• Right heart catheterization remains the gold standard test to confirm and evaluate pulmonary hypertension."
+  },
+  {
+    "id": 6,
+    "question": "A 32-year-old female patient presents with gradually worsening shortness of breath, fatigue, and exertional chest pain. On auscultation, a loud P2 is heard. Pulmonary function tests reveal an isolated reduction in DLCO. Her family history is positive for similar findings in other members and genetic testing has revealed a mutation in the BMPR2 gene. Based on suspicion, which of the following therapies is this patient most likely to benefit from?",
+    "options": [
+      "Bronchodilator",
+      "Vasodilator",
+      "Nitric oxide inhibitor",
+      "Immunosuppressants"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario and genetic mutation suggest pulmonary arterial hypertension (PAH), which is a vascular disorder benefiting from vasodilator therapy.\n• Vasodilator classes for PAH include endothelin receptor antagonists, PDE-5 inhibitors, and prostacyclin derivatives."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following group of drugs can not be used in the management of a patient with pulmonary arterial hypertension?",
+    "options": [
+      "Phosphodiesterase type-5 inhibitors",
+      "Prostacyclin derivatives",
+      "ACE inhibitors",
+      "Endothelin receptor antagonists"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• ACE inhibitors are not used in the management of pulmonary arterial hypertension.\n• Approved classes include PDE-5 inhibitors, prostacyclin derivatives, and endothelin receptor antagonists."
+  }
+]

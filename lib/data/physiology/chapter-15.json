@@ -1,0 +1,243 @@
+[
+  {
+    "id": 1,
+    "question": "When dynamic gamma-motor neurons are activated at the same time as alpha-motor neurons to muscle, which of the following occurs?",
+    "options": [
+      "Prompt inhibition of discharge in spindle Ia afferents takes place.",
+      "The muscle will not contract.",
+      "The number of impulses in spindle Ia afferents is smaller than when gamma discharge alone is increased.",
+      "The number of impulses in spindle Ia afferents is greater than when gamma discharge alone is increased."
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Coactivation of alpha and gamma motor neurons causes both extrafusal and intrafusal fibers to shorten simultaneously, maintaining spindle sensitivity during contraction.\n• Stimulation of gamma-motor neurons increases discharge in spindle Ia afferents, leading to reflex contraction of the muscle.\n• If the whole muscle is stretched during gamma motor neuron stimulation, the rate of discharge in Ia fibers is further increased, serving as the physiological basis for the Jendrassik maneuver."
+  },
+  {
+    "id": 2,
+    "question": "The myogram below shows a slow onset and a longer after-discharge. Which type of reflex does it represent?",
+    "options": [
+      "Flexor withdrawal reflex",
+      "Stretch reflex",
+      "Crossed extensor reflex",
+      "Inverse stretch reflex"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The crossed extensor reflex exhibits a long latency and a prolonged after-discharge compared to the flexor reflex.\n• It occurs approximately 0.2 to 0.5 seconds after a painful stimulus is applied to one limb, causing the opposite limb to extend.\n• The prolonged after-discharge is due to extensive reverberating circuits among interneuronal pools in the spinal cord.",
+    "image": "/images/physiology/ch15_fig1.png"
+  },
+  {
+    "id": 3,
+    "question": "The bulboreticular facilitatory area of the brain stem excites the gamma efferent system. This bulboreticular area receives impulses from which of the following areas?",
+    "options": [
+      "Cerebellum",
+      "Basal Ganglia",
+      "Cerebral Cortex",
+      "All of the above"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The bulboreticular facilitatory region of the brain stem is responsible for exciting the gamma efferent system.\n• It receives direct neural inputs and facilitatory signals from the cerebellum, basal ganglia, and cerebral cortex.\n• These combined inputs help stabilize joint positions and posture during movement."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following describes components of the central pathway responsible for control of posture?",
+    "options": [
+      "The pontine reticulospinal pathway terminates on neurons in the dorsomedial area of the spinal ventral horn that innervate flexor muscles.",
+      "The tectospinal pathway terminates on neurons in the dorsolateral area of the spinal ventral horn that innervate limb muscles.",
+      "The medullary reticulospinal pathway terminates on neurons in the ventromedial area of the spinal ventral horn that innervate axial and proximal muscles.",
+      "None of the above"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The medullary reticulospinal tract descends in the lateral column and sends inhibitory signals to antigravity anterior motor neurons located in the ventromedial area.\n• The pontine reticulospinal tract is excitatory and terminates on medial motor neurons innervating axial and extensor muscles of the limbs.\n• The tectospinal pathway originates in the superior colliculus and controls head and eye movements."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following is not a medial pathway involved in maintenance of posture?",
+    "options": [
+      "Reticulospinal Tract",
+      "Rubrospinal Tract",
+      "Vestibulospinal Tract",
+      "Tectospinal Tract"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Medial brainstem pathways include the pontine and medullary reticulospinal, vestibulospinal, and tectospinal tracts, which descend in the ipsilateral ventral columns to control axial and proximal muscles.\n• The lateral brainstem pathways consist of the corticospinal tract and the rubrospinal tract.\n• The rubrospinal tract crosses the midline and projects to distal limb muscles, influencing flexor motor neurons."
+  },
+  {
+    "id": 6,
+    "question": "Increased neural activity before a skilled voluntary movement is first seen in _____.",
+    "options": [
+      "precentral motor cortex",
+      "midbrain",
+      "cerebellum",
+      "cortical association areas"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Voluntary movement commands originate in the cortical association areas before being planned and organized in the cortex, basal ganglia, and lateral cerebellum.\n• Basal ganglia and cerebellum funnel processed information to the premotor and primary motor cortex via the thalamus.\n• Motor commands are subsequently relayed down the spinal cord primarily via the corticospinal tracts."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following descending motor tracts is essential for rapid skilled movement?",
+    "options": [
+      "Anterior corticospinal tract",
+      "Rubrospinal tract",
+      "Lateral vestibulospinal tract",
+      "Medullary Reticulospinal tract"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The lateral corticospinal and rubrospinal tracts are classified as lateral motor pathways that control distal limb muscles and are essential for precise, skilled movements.\n• The ventral corticospinal tract and medial brainstem pathways are primarily concerned with axial muscles, postural adjustments, and gross movements.\n• The medial portion of the ventral horn typically innervates proximal muscles, whereas the lateral portion innervates distal muscles."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following is true about experimental sham rage?",
+    "options": [
+      "Occurs in decorticate animals",
+      "Is goal directed",
+      "Is caused by removing the hypothalamus",
+      "Appears and goes slowly"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Sham rage occurs in animals following the removal of the cerebral cortex (decorticate animals) due to the loss of cortical inhibition over the hypothalamus.\n• It is characterized by uncoordinated behavioral responses such as biting, clawing, and arching the back, and is entirely non-goal directed.\n• Removal of the hypothalamus completely abolishes sham rage, and the response is triggered rapidly by very mild stimuli."
+  },
+  {
+    "id": 9,
+    "question": "A 62-year-old known hypertensive woman presented to the emergency with spasticity of both lower limbs. Further neurological examination showed regular, repetitive, rhythmic contractions of a muscle subjected to sudden, maintained stretch. Which of the following is false regarding this phenomenon?",
+    "options": [
+      "Only sustained clonus with five or more beats is considered abnormal",
+      "Clonus may also occur in spinal cord injury that disrupts the descending cortical input to a spinal glycinergic inhibitory interneuron called the Renshaw cell",
+      "The stretch reflex-inverse stretch reflex sequence may contribute to this response",
+      "This is characteristic of states in which decreased gamma-motor neuron discharge is present"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Clonus is a neurological sign characterized by rhythmic, repetitive contractions when a muscle is subjected to a sudden, maintained stretch, and is typical of upper motor neuron lesions.\n• It occurs in states of hypertonia associated with increased (not decreased) gamma-motor neuron discharge.\n• Sustained clonus (five or more beats) is considered abnormal, and ankle clonus is a classic example."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following statements regarding a clasp knife effect is false?",
+    "options": [
+      "Hypertonia",
+      "Golgi Tendon Organ is involved",
+      "It is called Lengthening Reaction",
+      "Pacinian Corpuscle is involved"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clasp-knife effect (or lengthening reaction) is seen in hypertonic muscles where initial resistance to rapid passive stretch suddenly collapses into relaxation.\n• This protective mechanism involves the Golgi tendon organs, which detect extreme tension and cause sudden inhibition of the entire muscle to prevent tearing.\n• Pacinian corpuscles are mechanoreceptors sensitive to vibration and deep pressure and are not involved in this spinal reflex pathway."
+  },
+  {
+    "id": 11,
+    "question": "Fill in the blanks: Efferent axons from the dentate nucleus terminate in __________ thalamic nucleus and travel through ____________peduncle?",
+    "options": [
+      "Ventral anterior ---middle cerebellar",
+      "Ventral lateral---superior cerebellar",
+      "Ventral lateral ---middle cerebellar",
+      "Ventral posteromedial ---superior cerebellar"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Efferent axons from the dentate nucleus project through the superior cerebellar peduncle.\n• These fibers terminate in the ventral lateral (VL) nucleus of the thalamus.\n• This forms a key part of the cerebro-cerebellar loop involved in planning and executing precise motor activities."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following does not carry proprioceptive impulses?",
+    "options": [
+      "Olivo cerebellar tract",
+      "Tecto cerebellar tract",
+      "Spino cerebellar tract",
+      "Cuneo cerebellar tract"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The tectocerebellar tract transmits only auditory and visual impulses to the cerebellum.\n• In contrast, spinocerebellar tracts, cuneocerebellar tracts, and olivocerebellar pathways carry various types of proprioceptive and somatosensory feedback."
+  },
+  {
+    "id": 13,
+    "question": "A patient has developed an inability to control the distance, speed, and range of motion necessary to perform smoothly coordinated movements. His finger-to-nose test and heel-to-shin tests are abnormal. A lesion in which of the following sites is most likely to be found?",
+    "options": [
+      "Basal Ganglia",
+      "Spinocerebellar tract",
+      "Midbrain",
+      "Pons"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical findings described are characteristic of dysmetria.\n• Dysmetria is commonly caused by lesions involving the cerebellum or spinocerebellar tracts due to a failure in feedback transmission of movement range and timing."
+  },
+  {
+    "id": 14,
+    "question": "Dysdiadochokinesia refers to which of the following?",
+    "options": [
+      "Inability to perform the Tandem-Gait test",
+      "Inability to stand without swaying with eyes open",
+      "Inability to control vestibulo-ocular reflexes",
+      "Inability to perform rapid alternating movements with the hands"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Dysdiadochokinesia is defined as the inability to perform rapid alternating movements smoothly.\n• It typically occurs in cerebellar lesions where the motor system fails to correctly predict and alternate agonist-antagonist muscle contractions in a timely sequence."
+  },
+  {
+    "id": 15,
+    "question": "The patient exhibited an unsteady \"drunk like\" gait and the physician noted that he swayed while entering the examination room. Which region of the cerebellum was most likely affected by the bleed?",
+    "options": [
+      "Flocculonodular Lobe",
+      "Spinocerebellum",
+      "Cerebrocerebellum",
+      "Superior Vermis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• An unsteady, wide-based, drunk-like gait with truncal ataxia is classically associated with lesions of the flocculonodular lobe (vestibulocerebellum).\n• This region is primarily responsible for equilibrium and balance during stance and gait."
+  },
+  {
+    "id": 16,
+    "question": "The efferent fibres of the basal ganglia include which of the following? 1. Globus pallidus interna 2. Substantia nigra pars reticulata 3. Substantia nigra pars compacta 4. Subthalamic nucleus",
+    "options": [
+      "1, 2",
+      "1, 4",
+      "1, 2, 4",
+      "1, 2, 3, 4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The two major inhibitory (GABAergic) outputs/efferents of the basal ganglia originate from the Globus Pallidus interna (GPi) and Substantia Nigra pars reticulata (SNr).\n• Both structures project extensively to the ventral lateral and ventral anterior nuclei of the thalamus."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following describes a connection between components of the basal ganglia?",
+    "options": [
+      "The subthalamic nucleus releases glutamate to excite the globus pallidus, internal segment.",
+      "The substantia nigra pars reticulata releases dopamine to excite the globus pallidus, external segment.",
+      "The striatum releases acetylcholine to excite the substantia nigra pars reticulata.",
+      "The globus pallidus, external segment releases glutamate to excite the striatum."
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The subthalamic nucleus provides an excitatory (glutamatergic) projection to the globus pallidus internal segment (GPi) and external segment (GPe).\n• Other pathways involve GABAergic inhibitions from the striatum to the GPe, GPi, and SNr."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following is false regarding the functions of basal ganglia?",
+    "options": [
+      "Neurons in the basal ganglia, like those in the lateral portions of the cerebellar hemispheres, discharge before movements begin.",
+      "The putamen circuit has its inputs mainly from the parts of the brain adjacent to the primary motor cortex but not from the primary motor cortex itself.",
+      "The caudate nucleus plays a major role in this cognitive control of motor activity.",
+      "Substantia nigra pars reticulata is a major source of dopaminergic neurons to the corpus striatum."
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Substantia nigra pars compacta (not pars reticulata) is the major dopaminergic source providing input to the corpus striatum.\n• The basal ganglia participate in motor planning, cognitive control, and pre-movement neuronal discharge alongside lateral cerebellar hemispheres."
+  },
+  {
+    "id": 19,
+    "question": "In a patient suffering from parkinsons's disease, what is the most likely reason behind the gradual decline in the therapeutic effect of L-dopa?",
+    "options": [
+      "Antibodies to dopamine receptors develop.",
+      "Inhibitory pathways grow into the basal ganglia from the frontal lobe.",
+      "There is an increase in circulating alpha-synuclein.",
+      "The dopaminergic neurons in the substantia nigra continue to degenerate."
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The progressive loss of therapeutic efficacy in Parkinson's disease is primarily due to the ongoing degeneration of dopaminergic neurons in the substantia nigra pars compacta.\n• As endogenous dopamine production declines further, exogenous L-dopa alone becomes insufficient to maintain steady response levels."
+  },
+  {
+    "id": 20,
+    "question": "A 50-year-old gentleman who is a known patient of parkinson's disease, develops refractoriness to L-dopa therapy. An alternative treatment modality is being planned, which employs ablation of certain thalamic regions by neurosurgery. Which thalamic nucleus is the stereotaxic target for the neurosurgeons?",
+    "options": [
+      "Centromedian",
+      "Ventrolateral",
+      "Ventroposterolateral",
+      "Ventromedial"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The ventrolateral thalamic nucleus serves as the stereotaxic target for neurosurgical ablation to alleviate medication-refractory tremor and rigidity symptoms in Parkinson's disease.\n• It receives major inhibitory outflow from the basal ganglia pathway loops."
+  }
+]

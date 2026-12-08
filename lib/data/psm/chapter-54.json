@@ -1,0 +1,294 @@
+[
+  {
+    "id": 1,
+    "question": "You are conducting a study to determine the mean height of children visiting the local PHC. Which type of statistical study is being done here?",
+    "options": [
+      "Descriptive",
+      "Analytical",
+      "Inferential",
+      "Observational"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A study to determine the mean height of children is an example of a descriptive statistical study.\n• Descriptive statistics organize, describe, or summarize actual data available.\n• Analytical studies test a specific hypothesis, whereas observational studies investigate causes without controlled experimentation.\n• Inferential statistics involve generalizing observations from a sample to a population."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following statements about statistical terms is incorrect?",
+    "options": [
+      "Population is the universe about which an investigator wishes to draw conclusions",
+      "A sample is a representative subset of the population that is being studied",
+      "An element is a group of observations in the population",
+      "A population need not be only people but can be measurements too"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• An element is a single individual observation in a study, not a group of observations.\n• A population refers to the entire group about which information is to be gathered and can consist of measurements (e.g., blood glucose levels) rather than just people.\n• A sample is a subset of the population that is actually studied."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following statements about probability is true? (Probability of event occurring is p)",
+    "options": [
+      "2,3,4",
+      "1,3",
+      "1,2,3",
+      "2,4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A probability value of 1 indicates absolute certainty that the event will occur.\n• The addition rule is used for mutually exclusive events, and multiplication rule for independent events occurring together.\n• Probability values strictly range from 0 (no probability) to 1 (absolute certainty).\n• If p is the probability of an event occurring and q is the probability of it not occurring, then q = 1 - p."
+  },
+  {
+    "id": 4,
+    "question": "In which of the following processes is binomial distribution widely used?",
+    "options": [
+      "Marriage counseling",
+      "Genetic counseling",
+      "Treatment counseling",
+      "Differential diagnosis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Binomial distribution is widely used in genetic counseling to determine the probability of specific combinations of mutually exclusive independent events.\n• It is used for events with only two possible outcomes, such as Yes/No or having a genetic disease versus not having it.\n• Examples include calculating inheritance patterns like cystic fibrosis."
+  },
+  {
+    "id": 5,
+    "question": "If the events A and B are mutually exclusive events, what is the probability of either A or B occurring?",
+    "options": [
+      "p (A) + p (B)",
+      "p (A) x p (B)",
+      "p (A)+p (B)-p (A and B)",
+      "1 - [p (A) + p (B)]"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• For mutually exclusive events A and B, the probability of either occurring is the sum of their individual probabilities: p(A or B) = p(A) + p(B).\n• The multiplication rule p(A) x p(B) is used for the simultaneous occurrence of independent events.\n• For non-mutually exclusive events, the intersection probability is subtracted."
+  },
+  {
+    "id": 6,
+    "question": "You are conducting a study on birth weight. As per your data, the probability of a baby having birth weight <2500 grams is 0.50 and of having birth weight of 2500-2999 grams is 0.20. What is the probability that a baby will have a birth weight of <3kg?",
+    "options": [
+      "0.70",
+      "0.60",
+      "0.10",
+      "0.3"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Birth weight <3kg includes babies <2500 grams (p = 0.50) and those between 2500-2999 grams (p = 0.20).\n• Since these events are mutually exclusive, the addition rule applies.\n• Total probability = 0.50 + 0.20 = 0.70."
+  },
+  {
+    "id": 7,
+    "question": "You select 3 people from a population where the prevalence of anemia is 20%. What is the probability that all the three randomly selected people from the population would have anemia?",
+    "options": [
+      "0.002",
+      "0.004",
+      "0.6",
+      "0.008"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The prevalence of anemia is 20%, so the probability for one person is p = 20/100 = 0.2.\n• Selecting people randomly makes the events statistically independent.\n• Using the multiplication rule, the probability for all three is 0.2 x 0.2 x 0.2 = 0.008."
+  },
+  {
+    "id": 8,
+    "question": "There are 50 patients admitted in a ward of your medical college. Here 20 are girls and 30 are boys. Out of this, 10 girls and 20 boys require surgery. What is the probability that a randomly selected boy and girl both require surgery?",
+    "options": [
+      "1/6",
+      "3/5",
+      "6/25",
+      "1/3"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Probability of picking a girl requiring surgery: p(A) = 10/20 = 1/2.\n• Probability of picking a boy requiring surgery: p(B) = 20/30 = 2/3.\n• Using the multiplication rule for independent events: p(A and B) = (1/2) x (2/3) = 2/6 = 1/3."
+  },
+  {
+    "id": 9,
+    "question": "The chance of passing a genetic disease X by affected parents to their first child is 0.16. If they plan to have two children, what is the probability that both the children will have the disease?",
+    "options": [
+      "0.2944",
+      "0.32",
+      "0.0032",
+      "0.0256"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Each child inheriting the disease is an independent event with a probability of 0.16.\n• Applying the multiplication rule, the probability of both children having the disease is 0.16 x 0.16 = 0.0256."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following is not a measurement scale for data?",
+    "options": [
+      "Nominal",
+      "Ordinal",
+      "Ratio",
+      "Proportion"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A proportion is a ratio, not a measurement scale for data.\n• The four primary measurement scales used in data are represented by the mnemonic NOIR: Nominal, Ordinal, Interval, and Ratio."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following scales of data measurement do blood groups belong?",
+    "options": [
+      "Interval scale data",
+      "Ratio scale data",
+      "Categorical data",
+      "Ordinal Data"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Blood groups belong to nominal scale data or categorical data.\n• They serve purely as labels or categories without any numerical value or meaningful mathematical order."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following are examples of nominal scale data?",
+    "options": [
+      "1",
+      "4",
+      "1,2",
+      "1,2,3"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Nominal scale data includes categorical variables without a meaningful order, such as genders, types of anemia, and types of hospitals.\n• Kuppuswamy scale is an ordinal scale, and height is a ratio scale."
+  },
+  {
+    "id": 13,
+    "question": "A physician classifies a group of patients based on disease severity as normal, mild, moderate and severe. Which of the following scales of data does this classification system belong to?",
+    "options": [
+      "Nominal",
+      "Ordinal",
+      "Ratio",
+      "Interval"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Classifying disease severity as normal, mild, moderate, and severe belongs to the ordinal scale.\n• Ordinal data has qualitative categories with a meaningful order or ranking, but without fixed intervals between the ranks."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following are representative of ordinal scale data?",
+    "options": [
+      "1,2,3,4",
+      "2,3",
+      "1",
+      "2,3,4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• TNM staging, Likert scale, and severity of pain are measured on the ordinal scale.\n• They possess a qualitative, meaningful order, but the exact quantitative difference between variables cannot be measured."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following is not a continuous variable?",
+    "options": [
+      "Blood glucose value of a diabetic patient",
+      "Mid-arm circumference of a child",
+      "Number of visits to the hospital in a year",
+      "Birth weight of a baby"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The number of visits to the hospital in a year is a discrete variable because it takes only whole integer values with no intermediate fractions.\n• Blood glucose, mid-arm circumference, and birth weight are continuous variables that can take any value within a given range."
+  },
+  {
+    "id": 16,
+    "question": "Match the following.",
+    "options": [
+      "1-a, 2-b, 3-c, 4-b, 5-c",
+      "1-a, 2-c, 3-b, 4-c, 5-b",
+      "1-a, 2-c, 3-c, 4-b, 5-c",
+      "1-b, 2-c, 3-b, 4-c, 5-a"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Discrete data can only take specific separate values (e.g., number of cancer patients).\n• Interval scale data has meaningful order without an absolute zero (e.g., Celsius scale).\n• Ratio scale data features a true absolute zero and allows all arithmetic operations (e.g., Kelvin scale, height, weight)."
+  },
+  {
+    "id": 17,
+    "question": "Identify the following representation of data.",
+    "options": [
+      "Pictogram",
+      "Boxplot",
+      "Histogram",
+      "Stem and leaf plot"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The provided image represents a boxplot (or box-and-whisker plot).\n• It graphically depicts numerical data groups through their quartiles and highlights data variability and potential outliers.",
+    "image": "/images/psm/ch54_fig1.png"
+  },
+  {
+    "id": 18,
+    "question": "The following diagram charts the population change over years from 1983 to 1989 in a given place. What is the statistical diagram used here?",
+    "options": [
+      "Histogram",
+      "Line diagram",
+      "Component bar graph",
+      "Multiple bar graphs"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The provided diagram illustrates a component bar graph.\n• Component bar graphs are used to represent data where a total magnitude is subdivided into different components or sub-categories.",
+    "image": "/images/psm/ch54_fig2.png"
+  },
+  {
+    "id": 19,
+    "question": "Identify the following graphical representation of data.",
+    "options": [
+      "Ogive",
+      "Scattergram",
+      "Frequency polygon",
+      "Line diagram"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The given image is of a frequency polygon.\n• It is obtained by joining the midpoints of histogram blocks and is used to diagrammatically represent frequency distribution.",
+    "image": "/images/psm/ch54_fig3.png"
+  },
+  {
+    "id": 20,
+    "question": "During a cholera outbreak, you are asked to map the geographical distribution of the disease. What is the best method of doing this?",
+    "options": [
+      "Dot-density map",
+      "Bar diagram",
+      "Line diagram",
+      "Pie chart"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Dot-density maps are the best way to plot the geographical distribution of diseases.\n• They display individual cases across a map to show clusters or spread."
+  },
+  {
+    "id": 21,
+    "question": "What is the best way to plot the changes in incidence of a disease in a given area over time?",
+    "options": [
+      "Line graph",
+      "Histogram",
+      "Ogive",
+      "Tree diagram"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Line graphs or line diagrams are the best way to plot changes in incidence or trends over time."
+  },
+  {
+    "id": 22,
+    "question": "A doctor is taking history from a diabetic patient and decides to make a chart to assess joint involvement. Which chart should he make to explain this?",
+    "options": [
+      "Histogram",
+      "Line diagram",
+      "Pie chart",
+      "Tree diagram"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A tree diagram helps explain possible outcomes or pathways of a condition, such as diabetes and its associated joint involvement.\n• It is used mainly to chart possible outcomes of a sample event."
+  },
+  {
+    "id": 23,
+    "question": "What type of data does the image given below represent?",
+    "options": [
+      "Nominal",
+      "Discrete",
+      "Continuous",
+      "Ordinal"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The given image is of a histogram, which is used to represent frequency distributions of continuous quantitative data.\n• Nominal and ordinal data are represented by bar charts.",
+    "image": "/images/psm/ch54_fig4.png"
+  },
+  {
+    "id": 24,
+    "question": "Which of the following can be used to represent quantitative data?",
+    "options": [
+      "Only C",
+      "B and D",
+      "A, C and D",
+      "A, B and C"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• An ogive, a line diagram, and a histogram can all be used to represent quantitative data.\n• Bar graphs are used mostly for nominal or qualitative data and cannot represent continuous quantitative data."
+  }
+]

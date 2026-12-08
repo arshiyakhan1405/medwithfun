@@ -1,0 +1,255 @@
+[
+  {
+    "id": 1,
+    "question": "Anti-retroviral therapy in HIV-infected individuals should be initiated at ______",
+    "options": [
+      "CD4 count <200 cells/ul and/or WHO clinical stage 2/3",
+      "CD4 count <350 cells/ul and/or WHO clinical stage 3/4",
+      "CD4 count <250 cells/ul and/or WHO clinical stage 4",
+      "Any CD4 count regardless of WHO clinical stage"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• ART is recommended for all HIV-infected patients regardless of CD4 count or clinical stage to reduce morbidity and mortality.\n• Early initiation also helps to reduce the risk of secondary HIV transmission."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following is true about fourth-generation serological testing for HIV?",
+    "options": [
+      "It is used to confirm the diagnosis of HIV",
+      "It detects HIV antibodies and antigen",
+      "It has a lower sensitivity compared to first-generation HIV testing",
+      "It cannot be used to detect HIV-2 antibodies"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Fourth-generation tests simultaneously detect antibodies against HIV-1 and HIV-2 as well as the p24 antigen of HIV-1.\n• Inclusion of p24 antigen allows detection of infection earlier before seroconversion, shortening the window period.\n• It is highly sensitive (99.9%) and serves as the CDC-recommended initial screening test."
+  },
+  {
+    "id": 3,
+    "question": "A 46-year-old man, who is a chronic alcoholic, presented with acute dull and boring abdominal pain. His history is significant for ongoing treatment with ART. Serum lipase levels were noted to be grossly elevated. What is the most likely causative drug?",
+    "options": [
+      "Nevirapine",
+      "Didanosine",
+      "Emtricitabine",
+      "Stavudine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Didanosine is associated with pancreatitis as a dose-limiting side effect, particularly in alcoholic patients or those with hypertriglyceridemia.\n• Nevirapine can cause severe liver problems and skin reactions.\n• Emtricitabine is contraindicated in pregnancy and young children.\n• Stavudine causes peripheral neuropathy."
+  },
+  {
+    "id": 4,
+    "question": "An HIV-positive patient is upset because he has a high viral load despite good compliance with ART. The physician decides to start him on a parenteral drug. Which of the following drugs will be helpful for this patient?",
+    "options": [
+      "Emtricitabine",
+      "Elvitegravir",
+      "Enfuvirtide",
+      "Efavirenz"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Enfuvirtide is an antiretroviral drug administered parenterally for treatment-experienced patients with evidence of HIV replication despite ongoing ART.\n• It acts as a fusion inhibitor by binding to the gp41 subunit of the HIV-1 envelope, preventing viral entry.\n• Zidovudine is also available as a parenteral formulation."
+  },
+  {
+    "id": 5,
+    "question": "An HIV-positive patient has the following serology results. What is the management of this patient?",
+    "options": [
+      "Tenofovir + emtricitabine + abacavir",
+      "Tenofovir + lamivudine + dolutegravir",
+      "Lamivudine + emtricitabine + nevirapine",
+      "Tenofovir + lamivudine + efavirenz"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The scenario suggests an acute HIV and Hepatitis B co-infection.\n• The preferred first-line regimen for HIV-1 and HBV co-infection in adults is tenofovir + lamivudine (or emtricitabine) + dolutegravir.\n• Dolutegravir has replaced efavirenz as the preferred core agent in updated guidelines."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following antiretroviral drugs is not used in HIV & hepatitis B co-infection?",
+    "options": [
+      "Tenofovir",
+      "Abacavir",
+      "Lamivudine",
+      "Emtricitabine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Abacavir is not active against hepatitis B virus and is not used in co-infection regimens.\n• Nucleoside/nucleotide reverse transcriptase inhibitors like tenofovir, lamivudine, and emtricitabine have intrinsic activity against hepatitis B and are preferred components in co-infection treatment."
+  },
+  {
+    "id": 7,
+    "question": "Screening of patients for HLA- B5701 is recommended before initiation of which of the following antiretroviral drugs?",
+    "options": [
+      "Tenofovir",
+      "Abacavir",
+      "Zidovudine",
+      "Emtricitabine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Screening for HLA-B5701 is mandatory prior to starting abacavir to prevent severe hypersensitivity reactions.\n• The hypersensitivity syndrome includes fever, rash, gastrointestinal symptoms, and fatigue, which can be life-threatening if rechallenged."
+  },
+  {
+    "id": 8,
+    "question": "Evaluation of a patient with uncontrolled type 2 diabetes mellitus and hypertension has revealed moderately increased albuminuria. He has recently been diagnosed with HIV infection. Combination ART preparations including which of the following drugs should be avoided?",
+    "options": [
+      "Tenofovir",
+      "Lamivudine",
+      "Emtricitabine",
+      "Dolutegravir"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Tenofovir is primarily eliminated via renal excretion and is contraindicated or should be avoided in patients with renal impairment or early signs of diabetic nephropathy."
+  },
+  {
+    "id": 9,
+    "question": "A 36-year-old HIV-positive man on cART is presented with the following finding. What is the most likely cause?",
+    "options": [
+      "Abacavir",
+      "Entecavir",
+      "Nelfinavir",
+      "Adefovir"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Nelfinavir (a protease inhibitor) and other protease inhibitors are associated with fat redistribution (lipodystrophy) leading to a classic buffalo hump appearance and metabolic syndrome.\n• Atazanavir has the least propensity to cause these metabolic changes."
+  },
+  {
+    "id": 10,
+    "question": "A 54-year-old HIV-positive woman has a Hb of 8gm/dl. Combination ART preparations including which of the following drugs should be avoided?",
+    "options": [
+      "Zidovudine",
+      "Tenofovir",
+      "Raltegravir",
+      "Emtricitabine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Zidovudine causes bone marrow suppression as a primary toxicity, leading to anemia and neutropenia.\n• It should be avoided in patients with pre-existing low hemoglobin levels."
+  },
+  {
+    "id": 11,
+    "question": "During his routine counselling, a war veteran on cART for the past 2 weeks tells his therapist that he wishes to discontinue his HIV treatment. He explains that since starting them, he has been having extreme dizziness and intense nightmares leading to repeated wakening in the night. What is the likely cause?",
+    "options": [
+      "Tenofovir",
+      "Dolutegravir",
+      "Efavirenz",
+      "Lamivudine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Efavirenz commonly causes central nervous system side effects such as vivid dreams, nightmares, dizziness, insomnia, and psychiatric symptoms like frank psychosis.\n• These symptoms are usually self-limiting and tend to subside after a few weeks of therapy."
+  },
+  {
+    "id": 12,
+    "question": "A 38-year-old man is tested for HIV and the following band pattern is seen on a standard western blot. Protein gp36 is present on the immunoblotting assay. To which class of antiretroviral drug would he be intrinsically resistant?",
+    "options": [
+      "Nucleoside reverse transcriptase inhibitors",
+      "Nucleotide reverse transcriptase inhibitors",
+      "Non-nucleoside reverse transcriptase inhibitors",
+      "Integrase strand transfer inhibitors"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The presence of gp36 points to an HIV-2 infection.\n• HIV-2 is intrinsically resistant to non-nucleoside reverse transcriptase inhibitors (NNRTIs) like efavirenz and nevirapine, and to fusion inhibitors like enfuvirtide."
+  },
+  {
+    "id": 13,
+    "question": "An individual positive for HIV-1 infection was started on a combination ART regimen of tenofovir–emtricitabine–efavirenz. After 6 months, failure of treatment was established and attributed to efavirenz resistance. Which drug of the same class can be used instead?",
+    "options": [
+      "Delavirdine",
+      "Nevirapine",
+      "Nelfinavir",
+      "Etravirine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Etravirine is a second-generation NNRTI that remains active against many strains of HIV that are resistant to first-generation NNRTIs such as efavirenz and nevirapine."
+  },
+  {
+    "id": 14,
+    "question": "A woman is diagnosed to be positive for HIV in her first trimester. What is the appropriate management?",
+    "options": [
+      "Start ART immediately and continue till 6 weeks after delivery",
+      "Start ART after 1st trimester and continue life-long",
+      "Start ART immediately and continue life-long",
+      "Start ART after 1st trimester and continue till 6 weeks after delivery"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• ART should be initiated immediately upon diagnosis in pregnant women regardless of their WHO clinical stage or CD4 cell count, and continued lifelong."
+  },
+  {
+    "id": 15,
+    "question": "A newly diagnosed HIV patient presented with fever, cough, and hemoptysis. His sputum sample showed acid-fast bacilli. What is the appropriate management for this patient?",
+    "options": [
+      "Start ART if CD4<200",
+      "Start ART and then ATT after 2 weeks",
+      "Start ATT and then ART after 2 weeks",
+      "Start ATT and ART simultaneously"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• In patients with HIV and active tuberculosis, anti-tuberculosis therapy (ATT) should be started first, followed by ART as soon as ATT is tolerated (typically between 2 weeks and 2 months).\n• This sequencing helps prevent Immune Reconstitution Inflammatory Syndrome (IRIS)."
+  },
+  {
+    "id": 16,
+    "question": "What is the diagnostic test of choice for HIV in a baby born to an HIV-infected mother?",
+    "options": [
+      "HIV DNA PCR",
+      "Cord blood ELISA",
+      "Western blot",
+      "Third generation ELISA"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Virological testing using qualitative HIV DNA PCR is the diagnostic test of choice for early infant diagnosis in children under 18 months.\n• Antibody tests like ELISA are unreliable due to the transplacental transfer of maternal IgG antibodies."
+  },
+  {
+    "id": 17,
+    "question": "A 29-year-old HIV-positive woman presents to the OPD with fever, cough, and hemoptysis. Chest X-ray is given below. What is the diagnostic test for this condition in this patient?",
+    "options": [
+      "Cartridge based nucleic acid amiplification test",
+      "Sputum microscopy & AFB staining",
+      "Interferon gamma release assay",
+      "Bronchoalveolar lavage fluid cytology"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Cartridge-based nucleic acid amplification test (CBNAAT/GeneXpert) is the preferred diagnostic test for TB in HIV-positive individuals due to higher sensitivity compared to sputum microscopy."
+  },
+  {
+    "id": 18,
+    "question": "A 52-year-old man was admitted for multiple episodes of seizures following 7 months of neurocognitive decline. He also had weight loss, paranoia, and delusions. Clinical workup revealed HIV infection along with the following findings on MRI. What is the ideal timing of steroid therapy in this condition?",
+    "options": [
+      "1 day before performing a biopsy",
+      "Just before obtaining the sample for a biopsy",
+      "Only after obtaining a biopsy",
+      "There is no specific ideal timing"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical scenario and MRI findings are suggestive of primary CNS lymphoma (PCNSL).\n• Glucocorticoids should be administered only after obtaining a tissue biopsy because steroids can cause cytolytic regression of tumor cells and render the biopsy non-diagnostic."
+  },
+  {
+    "id": 19,
+    "question": "What is the WHO recommendation regarding the initiation of cotrimoxazole prophylaxis?",
+    "options": [
+      "Any CD4 count or WHO clinical stage",
+      "CD4 count <500 and/or WHO stage 3/4",
+      "CD4 count <350 and/or WHO stage 3/4",
+      "CD4 count <150 and/or WHO stage 3/4"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• WHO recommends cotrimoxazole prophylaxis at CD4 count <350 cells/uL and/or WHO stage 3/4.\n• In settings where malaria or severe bacterial infections are highly prevalent, co-trimoxazole prophylaxis should be initiated regardless of WHO clinical stage or CD4 counts."
+  },
+  {
+    "id": 20,
+    "question": "A cachexic man presented with a non-productive cough and shortness of breath. He was diagnosed with HIV 6 months ago but is non-adherent to ART. Serum LDH is 350 U/L. Giemsa-stained smears are seen below. At what CD4 count should the prophylaxis be started according to the CDC recommendation to prevent this disease?",
+    "options": [
+      "<100/mm3",
+      "<150/mm3",
+      "<400/mm3",
+      "<200/mm3"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical scenario and laboratory findings are suggestive of Pneumocystis jirovecii pneumonia (PCP).\n• According to CDC recommendations, primary prophylaxis for PCP is indicated when the CD4 count drops below 200/mm3.",
+    "image": "/images/medicine/ch100_fig1.png"
+  },
+  {
+    "id": 21,
+    "question": "You suffer a bleeding puncture wound on your finger while assisting with surgery on a patient infected with HIV. What regimen should you take in this situation?",
+    "options": [
+      "Zidovudine + Lamivudine for 4 weeks",
+      "Lamivudine + Tenofovir + Efavirenz for 4 weeks",
+      "Lamivudine + Tenofovir + Dolutegravir for 4 weeks",
+      "Tenofovir + Lamivudine + Nevirapine for 4 weeks"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Post-exposure prophylaxis (PEP) for high-risk occupational exposure involves a 3-drug antiretroviral regimen.\n• The preferred regimen includes Lamivudine, Tenofovir, and Dolutegravir for 4 weeks.\n• PEP should be initiated ideally within 2 hours and certainly within 72 hours of exposure."
+  }
+]

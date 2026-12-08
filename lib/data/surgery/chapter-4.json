@@ -1,0 +1,272 @@
+[
+  {
+    "id": 1,
+    "question": "An infant delivered at full-term by normal vaginal delivery, presented with respiratory distress immediately after birth. Chest X-ray showed the following picture. What is the probable diagnosis?",
+    "options": [
+      "Hyaline membrane disease",
+      "Meconium aspiration syndrome",
+      "Congenital diaphragmatic hernia",
+      "Transient tachypnea of the newborn"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The chest X-ray shows intra-thoracic bowel shadows and mediastinal shift, characteristic of congenital diaphragmatic hernia (CDH).\n• Clinical presentation includes respiratory distress, dextrocardia, and a scaphoid abdomen.\n• Prenatal diagnosis is established via ultrasonography, and a lung-to-head ratio (LHR) of < 1 indicates a poor prognosis while LHR > 1.4 suggests a favorable outcome.",
+    "image": "/images/surgery/ch4_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "Which of the following statements is false regarding congenital diaphragmatic hernia?",
+    "options": [
+      "Most CDH defects occur on the left side",
+      "Occurs due to failure of closure of the pleuroperitoneal canal in the developing fetus",
+      "Pulmonary hypoplasia and pulmonary hypertension significantly affects the prognosis",
+      "The posterolateral variant of this hernia is known as Morgagni hernia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The posterolateral variant of congenital diaphragmatic hernia (CDH) is known as Bochdalek hernia, whereas the anteromedian variant is known as Morgagni hernia.\n• CDH results from the failure of closure of the pleuroperitoneal canal in the developing fetus.\n• Approximately 80% of CDH defects occur on the left side, and pulmonary hypoplasia along with pulmonary hypertension are critical prognostic factors."
+  },
+  {
+    "id": 3,
+    "question": "Most common organ that herniates in Morgagni's hernia is ______",
+    "options": [
+      "Spleen",
+      "Liver",
+      "Stomach",
+      "Transverse colon"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Morgagni hernia is a defect in the anterior part of the diaphragm between the sternal and costal attachments.\n• The transverse colon is the most commonly involved and herniating viscus in Morgagni hernia."
+  },
+  {
+    "id": 4,
+    "question": "What is not true regarding a Bochdalek hernia?",
+    "options": [
+      "Early respiratory distress leading to early diagnosis and treatment is a good prognostic sign",
+      "The contents of hernial sac commonly includes retroperitoneal fat, left kidney or spleen",
+      "The condition is diagnosed prenatally by ultrasonography.",
+      "Pericardial cyst is a differential diagnosis."
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Early respiratory distress within 6 hours of birth is considered a poor prognostic sign, not a good one.\n• Contents of a Bochdalek hernia commonly include retroperitoneal fat, left kidney, spleen, or stomach.\n• Prenatal diagnosis is achieved by ultrasonography between 16 and 24 weeks of gestation, and differential diagnoses include pericardial cyst and eventration."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following is the most common Gastrointestinal atresia?",
+    "options": [
+      "Duodenal atresia",
+      "Colonic atresia",
+      "Ileal atresia",
+      "Jejunal atresia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Duodenal atresia is the most common gastrointestinal atresia (60%), followed by jejunal and ileal atresia (20%).\n• Colonic atresia is the least common type, accounting for 7-10% of cases.\n• Duodenal atresia is frequently associated with chromosomal abnormalities such as Down syndrome."
+  },
+  {
+    "id": 6,
+    "question": "A 3-day-old neonate presented with recurrent bilious vomiting. An X-ray erect abdomen is given below. What is the next best step in managing this condition?",
+    "options": [
+      "CT abdomen",
+      "Gastrograffin follow-through",
+      "USG abdomen",
+      "Explorative laparotomy"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The triple bubble sign on X-ray is suggestive of jejunal atresia, presenting with recurrent bilious vomiting soon after birth.\n• The next best diagnostic step is to perform a contrast study (e.g., Gastrograffin swallow/enema) to localize the site of obstruction.\n• Contrast studies can also differentiate atresia from meconium ileus and Hirschsprung disease.",
+    "image": "/images/surgery/ch4_fig2.png"
+  },
+  {
+    "id": 7,
+    "question": "Bishop-Koop anastomosis is done for which of the following conditions?",
+    "options": [
+      "Meconium ileus",
+      "Jejunal atresia",
+      "Duodenal atresia",
+      "Hirschsprung's disease"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Bishop-Koop anastomosis and Mikulicz enterostomy are performed for meconium ileus.\n• Meconium ileus (DIOS - Distal Intestinal Obstruction Syndrome) is defined as intestinal obstruction caused by inspissated meconium within the terminal ileum.\n• In the Bishop-Koop procedure, the proximal distended limb is joined to the side of the distal small bowel as a chimney to decompress the bowel."
+  },
+  {
+    "id": 8,
+    "question": "An infant presents with copious bilious vomiting and abdominal distension on the 5th day of life. He had not passed meconium for the first 3 days after birth. An abdominal radiograph shows the presence of dilated bowel loops. What is the gold standard investigation for the given condition?",
+    "options": [
+      "MRI",
+      "Contrast enema",
+      "Rectal biopsy",
+      "Rectal manometry"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical scenario and presentation of failure to pass meconium within 24 hours combined with abdominal distension point towards Hirschsprung's disease.\n• Rectal biopsy taken 2 cm above the dentate line is the gold standard diagnostic test, showing an absence of ganglion cells in the myenteric and submucosal plexuses.\n• Contrast enema serves as an initial investigation showing a transition zone and a narrowed aganglionic segment."
+  },
+  {
+    "id": 9,
+    "question": "A 2-year-old child is brought to the casualty with severe abdominal pain. On performing emergency exploratory laparotomy, the following finding is noted. Which of the following statements is false regarding this condition?",
+    "options": [
+      "Can be a lead point for intussusception",
+      "The most common presenting symptom is bleeding in younger children",
+      "It is a false diverticulum which extends from the anti-mesenteric side",
+      "Most common heterotopic tissue is gastric mucosa"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Meckel's diverticulum is a true diverticulum, meaning it contains all layers of the intestinal wall, and extends from the antimesenteric border of the small bowel.\n• It is caused by the failure of complete regression of the vitellointestinal duct between weeks 5-7 of gestation.\n• The rule of 2s applies: 2 inches long, within 2 feet of the ileocecal valve, 2% incidence, 2 types of heterotopic mucosa (gastric and pancreatic), and usually symptomatic by 2 years of age."
+  },
+  {
+    "id": 10,
+    "question": "A surgery resident is examining a child born with the following defect. Which of the following statements regarding this defect is false?",
+    "options": [
+      "The central defect of the abdominal wall may be more than 4 cm",
+      "This defect is usually not associated with other congenital anomalies",
+      "The overlying sac is made of amnion and peritoneum",
+      "This defect is a component of the Cantrell's pentalogy"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The question refers to omphalocele, which is typically associated with a high incidence (60-70%) of other congenital anomalies such as cardiac defects and chromosomal aberrations.\n• Omphalocele is a midline abdominal wall defect where viscera are covered by an intact sac of peritoneum and amnion.\n• In contrast, gastroschisis is rarely associated with other anomalies and has no covering sac."
+  },
+  {
+    "id": 11,
+    "question": "A 19-year-old lady delivered a neonate with the following defect. Which of the following statements about the defect is false?",
+    "options": [
+      "The defect is generally located to the right of the umbilical cord",
+      "Herniation of liver is commonly associated with this condition",
+      "The incidence of this defect is more in preterm babies",
+      "Serial reduction of eviscerated intestines maybe done for management"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The defect shown is gastroschisis, which is characterized by herniation of abdominal contents typically located to the right of an intact umbilical cord.\n• Unlike omphalocele, gastroschisis is rarely associated with liver herniation and lacks an overlying sac.\n• Management includes serial reduction of eviscerated intestines using a silo over 5 to 7 days followed by primary fascial closure."
+  },
+  {
+    "id": 12,
+    "question": "The most common extracranial solid tumour in infants and children is _______.",
+    "options": [
+      "Neuroblastoma",
+      "Nephroblastoma",
+      "Medulloblastoma",
+      "Rhabdomyosarcoma"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Neuroblastoma is the most common extracranial solid tumor in children and originates from neural crest cells in the adrenal medulla or sympathetic chain.\n• Brain tumors remain the most common solid tumors overall in childhood.\n• Classic signs include raccoon eyes due to orbital metastasis and Shimada classification for risk stratification."
+  },
+  {
+    "id": 13,
+    "question": "The most common site of rhabdomyosarcoma in children is ________.",
+    "options": [
+      "Genitourinary tract",
+      "Head and neck",
+      "Extremities",
+      "Abdomen"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Rhabdomyosarcoma is the most common pediatric soft tissue sarcoma, with the head and neck region being the most frequent site (35%).\n• Other sites include the genitourinary tract (24%), extremities (19%), and orbit (9%).\n• Embryonal is the most common histologic subtype among children."
+  },
+  {
+    "id": 14,
+    "question": "The most common malignant brain tumor in children is ________.",
+    "options": [
+      "Pilocytic astrocytoma",
+      "Oligodendroglioma",
+      "Ependymoma",
+      "Medulloblastoma"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Medulloblastoma is the most common malignant brain tumor in children, typically arising in the cerebellum and presenting with symptoms of increased intracranial pressure (ICP).\n• Pilocytic astrocytoma is the most common pediatric brain tumor overall, though it is usually benign."
+  },
+  {
+    "id": 15,
+    "question": "A female baby born at 30 weeks of gestation was admitted to NICU for prematurity and respiratory distress. She was placed on CPAP and enteric feeds were started. On day 5 of admission, she became lethargic and there was distension of the abdomen. A plain radiograph of the abdomen shows the following findings. Which statement about the condition is false?",
+    "options": [
+      "Antenatal steroids have shown to reduce the occurrence of this condition",
+      "The radiograph depicts pneumatosis intestinalis",
+      "Modified Bell's staging can be used for this condition",
+      "Surgery is the treatment of choice for all stages"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical and radiological findings are indicative of necrotizing enterocolitis (NEC).\n• Surgery is reserved for cases with intestinal perforation or clinical deterioration refractory to medical management, not for all stages.\n• Radiograph findings typically show pneumatosis intestinalis, and modified Bell's criteria is used for staging severity."
+  },
+  {
+    "id": 16,
+    "question": "A 5-year-old child presents with jaundice and abdominal pain. On examination, there is a palpable mass in the right hypochondrium. MRCP reveals multiple dilatations limited to the intrahepatic bile ducts. Which of the following statements about this condition is false?",
+    "options": [
+      "Todani classification is used for this condition",
+      "This condition is also known as Caroli's disease",
+      "Central dot sign is a characteristic CT finding associated with this condition",
+      "Endoscopic sphincterotomy followed by surveillance is the treatment of choice"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical vignette describes Caroli's disease, which corresponds to Type V choledochal cyst.\n• It is characterized by multiple dilatations limited to the intrahepatic bile ducts, diagnosed via MRCP showing the characteristic central dot sign on CT/HIDA scan.\n• Liver transplantation is often the preferred treatment of choice for diffuse disease, rather than simple endoscopic sphincterotomy alone."
+  },
+  {
+    "id": 17,
+    "question": "A 10-year-old child came with complaints of pain over the right lower quadrant and lower back pain. On examination, the patient had pain over the right side of the hip on passive extension with a mass in the right lumbar region pointing towards the groin. What is the most probable diagnosis?",
+    "options": [
+      "Pyelonephritis",
+      "Psoas abscess",
+      "Appendicitis",
+      "Torsion of right undescended testis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The presentation of lower back pain, a mass in the right lumbar region pointing towards the groin, and pain on passive extension of the hip (psoas sign) is characteristic of a psoas abscess.\n• Psoas abscess is a retroperitoneal collection secondary to conditions such as spinal tuberculosis or Crohn's disease.\n• Treatment involves percutaneous CT-guided drainage and appropriate antibiotic therapy."
+  },
+  {
+    "id": 18,
+    "question": "A 3-year child is brought to the pediatrician for the evaluation of the lateral neck mass. On examination, a painless, soft, fluctuating mass is found in the lateral side of the neck, as shown in the image. The slip sign is negative, and the swelling is brilliantly transilluminant. What is the most likely diagnosis?",
+    "options": [
+      "Cystic hygroma",
+      "Branchial cyst",
+      "Lipoma",
+      "Cervical lymphadenopathy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A soft, painless, brilliantly transilluminant, and fluctuating mass in the posterior triangle of the neck in a child is characteristic of a cystic hygroma (cystic lymphangioma).\n• It arises from obstruction or sequestration of developing lymphatic vessels and is typically managed with aspiration, sclerotherapy (e.g., OK-432), or surgical excision.\n• Lipomas present with a characteristic positive slip sign, whereas branchial cysts are usually found along the anterior border of the sternocleidomastoid muscle.",
+    "image": "/images/surgery/ch4_fig3.png"
+  },
+  {
+    "id": 19,
+    "question": "The most common location of cystic hygroma is",
+    "options": [
+      "Axila",
+      "Posterior triangle of neck",
+      "Anterior triangle of neck",
+      "Superior mediastinum"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Cystic hygroma (cystic lymphangioma) is a congenital multiloculated lymphatic lesion that results from sequestration or obstruction of developing lymphatic vessels.\n• It is most commonly present in the posterior triangle of the neck.\n• Other common sites include the axillary, mediastinal, inguinal, and retroperitoneal regions."
+  },
+  {
+    "id": 20,
+    "question": "A 15-year-old girl presented with a slow-growing, rubbery, non-tender swelling on the side of the neck as shown in the image. Examination shows the presence of freckles and skin patches over the face and trunk. What is the most likely diagnosis?",
+    "options": [
+      "Cystic hygroma",
+      "Chemodectoma",
+      "Neural tumor",
+      "Lipoma"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A lateral neck mass in a pediatric patient that is non-tender and associated with freckles and café-au-lait spots is suggestive of a neural tumor, i.e., neurofibroma.\n• Neurofibroma is a benign tumor arising from the connective tissue of the nerve containing ectodermal, neural, and mesodermal elements.\n• It can be single or multiple and is the most common intradural extramedullary spinal tumor, occasionally presenting with generalized von Recklinghausen's disease.",
+    "image": "/images/surgery/ch4_fig4.png"
+  },
+  {
+    "id": 21,
+    "question": "A first-born, 5-weeks-old male infant presents with non-bilious projectile vomiting. The abdominal radiograph shows the following finding. Which of the following will be the preferred investigation in this case?",
+    "options": [
+      "CT abdomen",
+      "Ultrasound examination",
+      "Barium studies",
+      "Rectal manometry"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical vignette and radiographic image showing an enlarged gastric gas bubble are suggestive of congenital hypertrophic pyloric stenosis (CHPS).\n• Ultrasound examination is the investigation of choice for this condition to measure pyloric muscle thickness and length.\n• CHPS is characterized by abnormal thickening of the pylorus muscles leading to gastric outlet obstruction, commonly presenting in first-born male infants between 3 and 6 weeks of age with projectile non-bilious vomiting.",
+    "image": "/images/surgery/ch4_fig5.png"
+  },
+  {
+    "id": 22,
+    "question": "A 2-month-old baby is brought to the outpatient department for a facial defect. On examination, the following findings were noticed. The soft and the hard palate are intact. Which of the following is the most appropriate management in this child?",
+    "options": [
+      "Cleft lip repair immediately",
+      "Cleft lip repair at 9 to 12 months",
+      "Cleft lip repair at 4 to 6 months",
+      "Cleft lip repair at 12-15 months"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical presentation and image show a unilateral cleft lip with intact palate.\n• The most appropriate management for this patient would be cleft lip repair at 4 to 6 months of age.\n• Millard's Rule of 10s is traditionally used to evaluate fitness for surgery: 10 pounds in weight, 10 weeks of age, and 10g% hemoglobin.",
+    "image": "/images/surgery/ch4_fig6.png"
+  }
+]

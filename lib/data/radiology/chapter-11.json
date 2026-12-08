@@ -1,0 +1,201 @@
+[
+  {
+    "id": 1,
+    "question": "The CT abdomen of a patient presenting with abdominal pain and vomiting is shown below. What is the probable diagnosis?",
+    "options": [
+      "Cholelithiasis",
+      "Acute cholecystitis",
+      "Gallbladder carcinoma",
+      "Gallbladder abscess"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The Mercedes-Benz sign (triradiate sign) seen on CT indicates cholelithiasis with central radiolucent gas within gallstones.\n• Gallstones are the most common gallbladder pathology, often asymptomatic but can cause biliary colic and vomiting when obstructing the cystic duct.\n• Ultrasonography is the primary imaging choice showing echogenic foci with posterior acoustic shadowing.",
+    "image": "/images/radiology/ch11_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "A middle-aged woman with chronic alcoholism presented with severe right-sided upper abdominal pain. On examination, her SOFA score was 3. An abdominal CT was done which is shown below. What is the probable diagnosis?",
+    "options": [
+      "Calculous cholecystitis",
+      "Acute pancreatitis",
+      "Choledocholithiasis",
+      "Emphysematous cholecystitis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The CT showing gas within the gallbladder wall or lumen is characteristic of emphysematous cholecystitis.\n• It is a rare, severe form of acute cholecystitis caused by gas-forming organisms (e.g., Clostridium, E. coli) associated with high mortality and risk of gangrene/perforation.\n• Emergency cholecystectomy is typically indicated.",
+    "image": "/images/radiology/ch11_fig2.png"
+  },
+  {
+    "id": 3,
+    "question": "USG in a 47-year-old woman showed the wall-echo-shadow sign. What is the most probable diagnosis?",
+    "options": [
+      "Acute cholecystitis",
+      "Chronic cholecystitis",
+      "GB adenomyomatosis",
+      "GB cancer"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The wall-echo-shadow (WES) sign is classically seen in chronic cholecystitis filled with gallstones.\n• USG features include a curvilinear hyperechogenic line of the GB wall, a thin hypoechoic space of bile, and a hyperechogenic line of the gallstone with distal acoustic shadowing."
+  },
+  {
+    "id": 4,
+    "question": "Abdominal USG in a patient with pruritic jaundice revealed the double-barrel sign. What is the most probable diagnosis?",
+    "options": [
+      "Cystic duct obstruction",
+      "CBD obstruction",
+      "Acute cholecystitis",
+      "Gall bladder cancer"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The double-barrel sign refers to dilation of the common bile duct (CBD) making its lumen size comparable to the portal vein.\n• It is a classic ultrasound finding indicative of CBD obstruction."
+  },
+  {
+    "id": 5,
+    "question": "The given finding on MRCP is characteristic of:",
+    "options": [
+      "Bile duct stone",
+      "Pancreatic duct stone",
+      "Stricture",
+      "Worm in biliary tree"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• MRCP showing a linear filling defect in the biliary tree is characteristic of a worm, such as Ascaris lumbricoides.\n• The parasite may also present with parallel filling defects known as the railway track sign.",
+    "image": "/images/radiology/ch11_fig3.png"
+  },
+  {
+    "id": 6,
+    "question": "A neonate was admitted to the NICU with persistent jaundice. A USG abdomen was done and is shown below. What is the probable diagnosis?",
+    "options": [
+      "Galactosemia",
+      "Biliary atresia",
+      "Hemangioma",
+      "Caroli's disease"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The triangular cord sign on abdominal USG is highly suggestive of biliary atresia, representing fibrous ductal remnants.\n• Clinical features include persistent jaundice, clay-colored stools, and hepatomegaly.\n• Definitive diagnosis is established via intraoperative cholangiography.",
+    "image": "/images/radiology/ch11_fig4.png"
+  },
+  {
+    "id": 7,
+    "question": "Abdominal USG in a 50-year-old male with right upper quadrant abdominal pain revealed the comet tail sign. What is the most probable diagnosis?",
+    "options": [
+      "Acute cholecystitis",
+      "Chronic cholecystitis",
+      "Gall bladder adenomyomatosis",
+      "Cholelithiasis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The comet-tail artifact (reverberation artifact) on USG is characteristic of gallbladder adenomyomatosis.\n• It is caused by cholesterol crystals trapped within the Rokitansky-Aschoff sinuses of a thickened gallbladder wall."
+  },
+  {
+    "id": 8,
+    "question": "An erect abdomen X-ray of a patient presenting with an acute abdomen is given below. What is the probable diagnosis?",
+    "options": [
+      "Acute pancreatitis",
+      "Large bowel obstruction",
+      "Sigmoid volvulus",
+      "Diverticulitis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The erect abdomen X-ray demonstrating the colon cut-off sign is suggestive of acute pancreatitis.\n• The colon cut-off sign represents an abrupt termination of gas in the left colon due to splenic flexure spasm from adjacent pancreatic inflammation.",
+    "image": "/images/radiology/ch11_fig5.png"
+  },
+  {
+    "id": 9,
+    "question": "A patient with chronic alcoholism presented with nausea, vomiting, and abdominal pain. His lab reports showed elevated serum amylase and lipase levels. Which of the following signs is unlikely to be seen in the radiograph of this patient?",
+    "options": [
+      "Colon cut off sign",
+      "Sentinel loop sign",
+      "Preserved renal halo sign",
+      "Grey Turner sign"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Grey Turner sign is a clinical finding (flank discoloration due to retroperitoneal hemorrhage), not a radiographic sign.\n• Radiographic findings of acute pancreatitis include the colon cut-off sign, sentinel loop sign, and preserved renal halo sign."
+  },
+  {
+    "id": 10,
+    "question": "What is the investigation of choice to assess the prognosis of patients with acute pancreatitis?",
+    "options": [
+      "MRCP",
+      "ERCP",
+      "CECT",
+      "EUS"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Contrast-enhanced computed tomography (CECT) is the imaging investigation of choice to assess severity and prognosis in acute pancreatitis.\n• Optimal timing for CECT is more than 72 hours from symptom onset to accurately evaluate pancreatic necrosis."
+  },
+  {
+    "id": 11,
+    "question": "MRCP of a patient being evaluated for anorexia and jaundice is given below. What is the probable diagnosis?",
+    "options": [
+      "Pancreatic head carcinoma",
+      "Chronic cholecystitis",
+      "CBD stone",
+      "Sclerosing cholangitis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The double-duct sign on MRCP (simultaneous dilation of the common bile duct and pancreatic duct) strongly points toward pancreatic head carcinoma or ampullary tumors.",
+    "image": "/images/radiology/ch11_fig6.png"
+  },
+  {
+    "id": 12,
+    "question": "A 54-year-old man presents with abdominal pain, anorexia, and weight loss. A barium study was performed and is as shown. What is the probable diagnosis?",
+    "options": [
+      "Carcinoma head of pancreas",
+      "Crohn's disease",
+      "Malignant duodenal ulcer",
+      "Carcinoma of pylorus"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Frostberg's inverted '3' sign on a barium meal study is characteristic of carcinoma of the head of the pancreas.\n• It reflects effacement, widening, and distortion of the mucosal pattern on the medial wall of the second part of the duodenum due to a local mass and edema.",
+    "image": "/images/radiology/ch11_fig7.png"
+  },
+  {
+    "id": 13,
+    "question": "Which of the following conditions is associated with a spongy appearance with sunburst calcification on the CT abdomen?",
+    "options": [
+      "Pancreatic adenocarcinoma",
+      "Mucinous cystadenocarcinoma",
+      "Adenosquamous carcinoma",
+      "Serous cystadenoma of pancreas"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Serous cystadenoma of the pancreas typically presents on CT as a lobulated, multycystic mass with a characteristic central scar and sunburst calcification."
+  },
+  {
+    "id": 14,
+    "question": "A 10-year old boy presented with jaundice and right upper abdominal pain. An abdominal CT was done and is as shown. What is the probable diagnosis?",
+    "options": [
+      "Hepatoma",
+      "Hemangioma",
+      "Caroli's disease",
+      "Hydatid cyst"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The central dot sign on CT is characteristic of Caroli's disease (congenital segmental cystic dilatation of intrahepatic bile ducts).\n• The central dot represents a fibrovascular bundle with a portal vein branch surrounded by dilated bile duct cysts."
+  },
+  {
+    "id": 15,
+    "question": "The following scan is of a young woman on oral contraceptives. The most likely diagnosis is:",
+    "options": [
+      "Hepatocellular carcinoma",
+      "Metastatic infiltrates",
+      "Hepatic adenoma",
+      "Hemangioma"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Hepatic adenoma is a benign liver tumor strongly associated with the use of oral contraceptive pills in young women.\n• On CT, uncomplicated adenomas appear homogeneous and well-defined, showing strong arterial enhancement that merges with surrounding liver in the portal phase."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following signs is unlikely to be seen in the radiograph of a patient suspected to have splenic rupture?",
+    "options": [
+      "Obliteration of splenic outline",
+      "Loss of psoas shadow",
+      "Elevation of left hemidiaphragm",
+      "Kehr's sign"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Kehr's sign is a clinical finding (referred pain to the left shoulder) seen in splenic rupture, not a radiographic sign.\n• Radiographic signs of splenic injury on plain X-ray include obliteration of the splenic outline, loss of the left psoas shadow, and elevation of the left hemidiaphragm."
+  }
+]

@@ -1,0 +1,255 @@
+[
+  {
+    "id": 1,
+    "question": "A 35-year-old lady presents with pulmonary TB is started on anti-tubercular therapy. What is the rationale for administering multi-drug therapy to her?",
+    "options": [
+      "To delay development of resistance",
+      "To reduce toxicity",
+      "To broaden antimicrobial spectrum",
+      "To prevent toxin release from the organism"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Multi-drug therapy in tuberculosis is primarily administered to prevent the emergence of drug resistance.\n• Spontaneous point mutations leading to resistance occur at a predictable rate (10⁻⁷ to 10⁻¹⁰) for individual drugs.\n• Monotherapy quickly selects for resistant mutants, whereas the probability of bacilli developing simultaneous spontaneous mutations to multiple drugs is exceptionally low."
+  },
+  {
+    "id": 2,
+    "question": "Which is the most effective drug against extracellular mycobacteria?",
+    "options": [
+      "Isoniazid",
+      "Rifampicin",
+      "Pyrazinamide",
+      "Ethambutol"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Rifampicin is the most effective bactericidal drug against extracellular mycobacteria, inhibiting them at significantly lower concentrations than isoniazid.\n• Isoniazid and rifampicin are active against both intracellular and extracellular organisms.\n• Pyrazinamide acts primarily against intracellular bacilli in acidic environments.\n• Ethambutol is bacteriostatic against extracellular bacilli and is less potent than rifampicin."
+  },
+  {
+    "id": 3,
+    "question": "A patient was diagnosed with pulmonary tuberculosis and was started on first-line antitubercular drugs. Which of the following drug acts by inhibiting the synthesis of the marked layer shown in the image?",
+    "options": [
+      "Isoniazid",
+      "Rifampicin",
+      "Pyrazinamide",
+      "Ethambutol"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Isoniazid inhibits the synthesis of mycolic acids, an essential component of the mycobacterial cell wall.\n• It is a prodrug activated by the mycobacterial catalase-peroxidase enzyme (encoded by the katG gene).\n• The active reactive species inhibits InhA (enoyl-ACP reductase) and KasA (beta-ketoacyl-ACP synthase), blocking mycolic acid elongation."
+  },
+  {
+    "id": 4,
+    "question": "A study was conducted to genotype NAT2 gene polymorphisms in patients receiving ATT. Among the 300 patients genotyped, 200 were slow acetylators (group A), 70 were intermediate (group B) and 30 were fast acetylators (group C). Patients in group A are prone to develop which of the following?",
+    "options": [
+      "Failure of therapy",
+      "Peripheral neuropathy",
+      "Hepatotoxicity",
+      "Allergic reactions"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Isoniazid is metabolized primarily via hepatic N-acetylation by N-acetyltransferase-2 (NAT2).\n• Slow acetylators clear isoniazid more slowly, leading to higher drug plasma concentrations and an increased risk of dose-related adverse effects, especially peripheral neuropathy.\n• Fast acetylators clear the drug more rapidly and carry a higher risk of treatment failure."
+  },
+  {
+    "id": 5,
+    "question": "Line probe assay done on sputum sample of a patient with TB revealed over-expression of InhA gene. This can lead to cross-resistance of isoniazid with which of the following drugs?",
+    "options": [
+      "Rifampicin",
+      "Ethionamide",
+      "Cycloserine",
+      "Ethambutol"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Both isoniazid and ethionamide target the enoyl-ACP reductase enzyme encoded by the inhA gene.\n• Mutations leading to inhA promoter overexpression confer low-level resistance to isoniazid along with cross-resistance to ethionamide.\n• High-level isoniazid resistance typically arises from katG mutations and does not cause ethionamide cross-resistance."
+  },
+  {
+    "id": 6,
+    "question": "A 4-month-old boy was brought to the ER with recurrent seizures. His mother informs you that he is receiving isoniazid prophylaxis as she was diagnosed with TB during pregnancy. ABG revealed a high anion gap metabolic acidosis. What would be the mainstay of treatment?",
+    "options": [
+      "Benzodiazepines",
+      "Barbiturates",
+      "Pyridoxine",
+      "Thiamine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Isoniazid overdose leads to functional pyridoxine (vitamin B6) deficiency by forming inactive hydrazones and inhibiting pyridoxine phosphokinase.\n• Pyridoxine deficiency impairs glutamic acid decarboxylase, reducing GABA synthesis and causing refractory seizures and high anion gap metabolic acidosis.\n• Intravenous pyridoxine serves as the specific antidote and mainstay of therapy."
+  },
+  {
+    "id": 7,
+    "question": "A 30-year-old man undergoing treatment for TB visits your OPD for follow-up. His wife states that recently he is forgetting the names of his colleagues and neighbors, but later recollects them correctly. Which drug is implicated to cause this condition?",
+    "options": [
+      "Ethionamide",
+      "Isoniazid",
+      "Ethambutol",
+      "Pyrazinamide"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Isoniazid crosses the blood-brain barrier and can induce central nervous system toxicities, including transient memory loss, euphoria, psychosis, and lack of self-control.\n• These neurocognitive adverse effects are related to pyridoxine depletion and can often be prevented or reversed with pyridoxine supplementation."
+  },
+  {
+    "id": 8,
+    "question": "A 66-year-old woman, on anti-tubercular therapy, presented with pain in the right hand and shoulder for the past 1 month. On physical examination, her wrist was swollen and her shoulder was extremely painful with a limited range of motion. Which drug is most likely associated with this condition?",
+    "options": [
+      "Levofloxacin",
+      "Isoniazid",
+      "Rifampin",
+      "Ethambutol"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Shoulder-hand syndrome (a form of complex regional pain syndrome/reflex sympathetic dystrophy) is a recognized adverse effect of isoniazid.\n• It typically presents with arthropathy, pain, and restricted range of motion in the shoulder along with swelling and tenderness of the ipsilateral wrist or hand.\n• Phenobarbital and phenytoin are other agents classically linked to this condition."
+  },
+  {
+    "id": 9,
+    "question": "Before initiating treatment for a sputum-positive TB patient, the physician orders for Cartridge Based Nucleic Acid Amplification Test in order to test for drug resistance. Which anti-tubercular drug resistance is he checking for?",
+    "options": [
+      "Isoniazid",
+      "Rifampicin",
+      "Pyrazinamide",
+      "Ethambutol"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• CBNAAT (Cartridge Based Nucleic Acid Amplification Test / GeneXpert MTB/RIF) detects M. tuberculosis DNA and mutations in the rpoB gene.\n• Mutations in the rpoB gene serve as a surrogate marker for multidrug-resistant tuberculosis (MDR-TB) by detecting rifampicin resistance directly within 2 hours."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following rifamycin drugs would you advise a patient to take on an empty stomach?",
+    "options": [
+      "Rifabutin and rifapentine",
+      "Rifabutin and rifampicin",
+      "Rifampicin only",
+      "Rifapentine only"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Rifampicin absorption is significantly diminished by food; thus, it should always be administered on an empty stomach (1 hour before or 2 hours after meals).\n• Rifabutin bioavailability is unaffected by food intake.\n• Rifapentine absorption is enhanced by meals, especially fatty food, so it is taken with food."
+  },
+  {
+    "id": 11,
+    "question": "An HIV-positive patient on ART with zidovudine, lamivudine, and indinavir develops pulmonary tuberculosis. Which of the following anti-tubercular drugs should be avoided in him?",
+    "options": [
+      "Isoniazid",
+      "Rifampicin",
+      "Streptomycin",
+      "Ethambutol"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Rifampicin is a potent inducer of hepatic cytochrome P450 enzymes (CYP3A4, CYP2C9, CYP2C19).\n• It drastically reduces serum concentrations of protease inhibitors (such as indinavir) and NNRTIs, causing virological failure.\n• Rifabutin is a much weaker CYP inducer and is preferred over rifampicin in HIV-infected patients on protease inhibitors."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following rifamycins is not used for mycobacterial infections?",
+    "options": [
+      "Rifampicin",
+      "Rifaximin",
+      "Rifapentine",
+      "Rifabutin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Rifaximin is a non-absorbable oral rifamycin derivative that remains within the gastrointestinal lumen.\n• It is indicated for traveler's diarrhea, irritable bowel syndrome with diarrhea (IBS-D), and hepatic encephalopathy.\n• Rifampicin, rifabutin, and rifapentine are the rifamycins utilized for mycobacterial infections."
+  },
+  {
+    "id": 13,
+    "question": "A Gene Xpert test was conducted on the sputum sample of a patient with suspected TB. The results were positive and showed resistance to rifampicin. What is the primary mechanism of resistance against this drug?",
+    "options": [
+      "Alteration in target enzyme",
+      "Induction of efflux pumps",
+      "Alteration in activation pathway",
+      "Drug inactivating enzymes"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Rifampicin binds to the beta-subunit of bacterial DNA-dependent RNA polymerase, halting transcription.\n• The primary mechanism of resistance involves point mutations in the rpoB gene, which encodes this beta-subunit, leading to target enzyme alteration.\n• Over 95% of rifampicin-resistant clinical isolates contain mutations within the 81-base-pair rifampicin resistance-determining region (RRDR) of rpoB."
+  },
+  {
+    "id": 14,
+    "question": "In which of the following conditions can rifampicin be used?",
+    "options": [
+      "1, 3 and 5",
+      "2 and 4 only",
+      "1, 3, 4 and 5",
+      "1, 2, 3 and 5"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Non-tubercular uses of rifampicin include chemoprophylaxis of N. meningitidis and H. influenzae meningitis, eradication of nasal staphylococcal carriage, brucellosis therapy (with doxycycline), and leprosy (as part of the WHO multidrug regimen).\n• Rifampicin is ineffective against Nocardia species; trimethoprim-sulfamethoxazole (cotrimoxazole) remains the treatment of choice for nocardiosis."
+  },
+  {
+    "id": 15,
+    "question": "You are prescribing first-line anti-tubercular therapy to a patient newly diagnosed with TB. Which of the following is incorrect about his therapy?",
+    "options": [
+      "Red green color impairment is an early sign of ethambutol induced optic neuritis",
+      "Ethambutol accumulates in renal failure",
+      "Flu-like syndrome is usually seen if rifampicin is taken on a daily basis",
+      "Hyperuricemia is a recognised side effect of pyrazinamide"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Rifampicin-induced flu-like syndrome (fever, chills, headache, arthralgia) is characteristically associated with intermittent dosing regimens (less than twice weekly), not daily administration.\n• Ethambutol can cause retrobulbar optic neuritis; red-green color blindness is typically the earliest clinical manifestation.\n• Ethambutol is eliminated mainly by the kidneys and accumulates in renal impairment, requiring dosage adjustment.\n• Pyrazinamide inhibits renal tubular excretion of uric acid, causing hyperuricemia."
+  },
+  {
+    "id": 16,
+    "question": "A young woman undergoing treatment for tuberculosis visits your OPD for a routine checkup. She informs you that recently she has noticed an orange-colored discoloration of her contact lenses. Which of the following drugs is most likely to be responsible for this?",
+    "options": [
+      "Isoniazid",
+      "Pyrazinamide",
+      "Ethambutol",
+      "Rifampicin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Rifampicin and its active metabolites are reddish-orange compounds excreted in bodily fluids.\n• Patients commonly exhibit harmless orange-red discoloration of urine, sweat, tears, saliva, and feces.\n• Soft contact lenses can become permanently stained orange-red due to tears containing the drug."
+  },
+  {
+    "id": 17,
+    "question": "You are planning to start treatment in a middle-aged man diagnosed with pulmonary tuberculosis. He has a history of chronic kidney disease and his current creatinine clearance is 25 mL/min. Which of the following drugs is least likely to require dose modification?",
+    "options": [
+      "Ethambutol",
+      "Streptomycin",
+      "Rifampicin",
+      "Isoniazid"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Rifampicin undergoes extensive hepatic metabolism and biliary excretion; less than 30% is eliminated by the kidneys.\n• Consequently, rifampicin requires no dosage adjustment in renal impairment or chronic kidney disease.\n• Ethambutol and streptomycin are renally excreted and readily accumulate in renal failure, necessitating dosing modifications."
+  },
+  {
+    "id": 18,
+    "question": "Pseudojaundice is an adverse effect of which of the following drugs?",
+    "options": [
+      "Phenytoin",
+      "Rifabutin",
+      "Pyrazinamide",
+      "Isoniazid"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Rifabutin therapy can cause pseudojaundice, characterized by yellow-orange skin discoloration in the presence of normal serum bilirubin levels.\n• This discoloration spontaneously resolves upon discontinuation of the drug.\n• Other recognized adverse reactions linked to rifabutin include uveitis and a polymyalgia/arthralgia syndrome."
+  },
+  {
+    "id": 19,
+    "question": "Mycobacterium tuberculosis nicotinamidase is involved in the activation of which of the following antitubercular drug?",
+    "options": [
+      "Isoniazid",
+      "Ethambutol",
+      "Pyrazinamide",
+      "Cycloserine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Pyrazinamide is a prodrug that gets converted into its active form, pyrazinoic acid, by the enzyme nicotinamidase (also called pyrazinase) produced by M. tuberculosis (encoded by the pncA gene).\n• Active pyrazinoic acid works by inhibiting fatty acid synthetase type 1, lowering intracellular pH, and disrupting membrane transport."
+  },
+  {
+    "id": 20,
+    "question": "A 47-year-old man on treatment for TB presents with complaints of severe pain and swelling in his left great toe since today morning, as shown in the image below. Which of the following drugs is most likely to cause this?",
+    "options": [
+      "1 and 2",
+      "2, 3 and 4",
+      "2 and 4",
+      "1, 3 and 5"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical history and findings of first metatarsophalangeal joint swelling (podagra) indicate an acute episode of gout.\n• Antitubercular drugs most likely to cause hyperuricemia and precipitate gout are pyrazinamide and ethambutol by inhibiting uric acid excretion in the kidney.",
+    "image": "/images/pharmacology/ch41_fig1.png"
+  },
+  {
+    "id": 21,
+    "question": "A 33-year-old woman receiving treatment for TB presents to your OPD with complaints of blurry vision and pain on movement of the left eye for the past 2 days. Examination showed Marcus Gunn pupil. Which anti-tubercular drug is most likely associated with this condition?",
+    "options": [
+      "Ethambutol",
+      "Isoniazid",
+      "Ethionamide",
+      "Cycloserine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical features including blurry vision, eye movement pain, and Marcus Gunn pupil are suggestive of optic neuritis, which is a dose-dependent adverse effect of ethambutol.\n• Optic neuritis results in decreased visual acuity and loss of red-green color discrimination; it is usually reversible when the offending drug is promptly discontinued."
+  }
+]

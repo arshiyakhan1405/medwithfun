@@ -1,0 +1,246 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following timelines would be included in the perinatal period as per WHO?",
+    "options": [
+      "37th week of gestation to 28 days after birth",
+      "20th week of gestation to 7 days after birth",
+      "28th week of gestation to 28 days after birth",
+      "22nd week of gestation to 7 days after birth"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The WHO defines the perinatal period from 22 completed weeks of gestation to 7 days after birth (154 days, corresponding to a fetus weighing 500g or more).\n• For perinatal mortality rate (PMR) calculations internationally, the period is considered from the 28th week of gestation (fetus weighing 1000g or more)."
+  },
+  {
+    "id": 2,
+    "question": "You would classify a baby as post-term if it is born after ______",
+    "options": [
+      "40 weeks of completed gestation",
+      "40 weeks and 2 days",
+      "41 weeks of completed gestation",
+      "42 weeks of completed gestation"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Post-term infants are defined as those born after 42 completed weeks of gestation (from the mother's last menstrual period), regardless of birth weight."
+  },
+  {
+    "id": 3,
+    "question": "You would classify a baby as a very low birth weight baby if the weight of the baby is found to be less than ______ kg.",
+    "options": [
+      "1",
+      "1.5",
+      "2",
+      "2.5"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Very low birth weight (VLBW) is defined as birth weight < 1.5 kg.\n• Low birth weight (LBW) is < 2.5 kg.\n• Extremely low birth weight (ELBW) is < 1 kg."
+  },
+  {
+    "id": 4,
+    "question": "Reena, a 34-year-old lady with gestation diabetes mellitus delivers an LGA baby at 37 weeks. What would the birth weight of this child be?",
+    "options": [
+      ">75th Percentile",
+      ">97th Percentile",
+      ">90th Percentile",
+      ">95th Percentile"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Infants with a birth weight greater than the 90th percentile for their gestational age are classified as large for gestational age (LGA) babies.\n• Maternal diabetes and obesity are predisposing factors for LGA babies, with increased risk of birth injuries, hypoglycemia, and polycythemia."
+  },
+  {
+    "id": 5,
+    "question": "As the intern assisting in the labor room, you are tasked with administering Vitamin K to the term newborns with no complications. Which of the following dose and route would you use for administration?",
+    "options": [
+      "0.5 - 1 mg IM",
+      "5 - 10 mg IV",
+      "1 - 5 mg IV",
+      "0.1 - 0.5 mg IM"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• All newborn infants receive Vitamin K at a dose of 0.5-1 mg intramuscularly to prevent hemorrhagic disease of the newborn (HDN).\n• For newborns with Vitamin K deficiency bleeding, the therapeutic dose is 1-5 mg intravenously."
+  },
+  {
+    "id": 6,
+    "question": "A term neonate born by normal vaginal delivery is diagnosed with hypothermia. Which of the following is not a physiological response for heat regulation in this baby?",
+    "options": [
+      "Shivering",
+      "Breakdown of brown fat with noradrenaline secretion",
+      "Increased muscular activity",
+      "Cutaneous vasoconstriction"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Neonates do not generate heat by shivering.\n• Heat production in neonates occurs through non-shivering thermogenesis via beta-oxidation of brown fat with sympathetic surge, causing cutaneous vasoconstriction and increased physical activity (crying and movements)."
+  },
+  {
+    "id": 7,
+    "question": "You are conducting the routine newborn assessment of a 2.3 kg baby born 10 minutes back. You would classify the neonate as having cold stress if you notice the body temperature to be:",
+    "options": [
+      "35.4-36.0 °C",
+      "33.4-34.0 °C",
+      "34.4-35.4 °C",
+      "36.0-36.4 °C"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Cold stress is categorized by an axillary temperature of 36.0 to 36.4 °C.\n• Normal infant body temperature is 36.5 to 37.5 °C.\n• Moderate hypothermia: 32.0 to 35.9 °C; Severe hypothermia: < 32 °C; Hyperthermia: > 37.5 °C."
+  },
+  {
+    "id": 8,
+    "question": "A 24-year-old primigravida delivers a preterm baby at 33 weeks of gestation with a birth weight of 2 kg. She is advised to hold her child as shown below. Which of the following statements about this method is false?",
+    "options": [
+      "Can be continued at home",
+      "Safety and thermal protection is equivalent to incubators",
+      "Reduces severe morbidity in the newborns",
+      "Should be performed only by the mother"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Kangaroo Mother Care (KMC) can be carried out by the mother or any other trained caregiver, making this statement false.\n• KMC involves skin-to-skin contact, adequate nutrition via breastfeeding, early discharge, and support for the family.\n• It is as safe as incubators, reduces severe morbidity, and promotes bonding.",
+    "image": "/images/pediatrics/ch1_fig1.png"
+  },
+  {
+    "id": 9,
+    "question": "You are the intern posted in the labor room and are tasked with calculating the gestational maturity of the infants delivered. As per the expanded New Ballard scoring, what will be the lowest and highest scores you can obtain?",
+    "options": [
+      "0 and 40",
+      "-10 and 50",
+      "-20 and 44",
+      "10 and 32"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The lowest score on the expanded New Ballard Score is -10 (corresponds to 20 weeks of gestation) and the highest score is 50 (corresponds to 44 weeks of gestation).\n• An increase of 5 points corresponds to an increase of 2 weeks of gestational age."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following is a component of the neuromuscular criteria for maturity according to the expanded New Ballard score?",
+    "options": [
+      "Heel-knee test",
+      "Finger-nose test",
+      "Scarf sign",
+      "Cubital angle"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Scarf sign is a component of the neuromuscular criteria for maturity in the New Ballard score.\n• Neuromuscular criteria include posture, square window, arm recoil, popliteal angle, scarf sign, and heel to ear.\n• Physical criteria include skin, lanugo, eye/ear, plantar surface, breast, and genitals."
+  },
+  {
+    "id": 11,
+    "question": "A 1.8 Kg neonate is born to a 24-year-old primigravida with no antenatal checkups. While calculating the physical maturity of the neonate by the new Ballard scoring, which of the following criteria would you not take into account?",
+    "options": [
+      "Skin",
+      "Lanugo hair",
+      "Palmar surface",
+      "Breast"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Palmar surface is not a component of the physical criteria; instead, plantar creases are evaluated.\n• Physical criteria for maturity under the Ballard score are skin, lanugo, eye/ear, plantar crease, breast, and genitals."
+  },
+  {
+    "id": 12,
+    "question": "While examining a healthy term neonate, you notice that the baby passes greenish-black colored stools. This color is due to -",
+    "options": [
+      "Bilirubin",
+      "Biliverdin",
+      "Meconium",
+      "Gut flora of neonate"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The greenish-black color of meconium is primarily due to biliverdin, a pigment formed from the oxidation of bilirubin.\n• Meconium is a dark, sticky material present in the intestine at birth, composed of swallowed amniotic fluid, intestinal secretions, and cellular debris."
+  },
+  {
+    "id": 13,
+    "question": "When does the parachute reflex disappear?",
+    "options": [
+      "At 3 months",
+      "At 6 months",
+      "At birth and reappears at 9 months",
+      "Never"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The parachute reflex appears around 7-8 months of age, becomes fully developed at 10-11 months, and remains throughout life (never disappears).\n• It is a protective reaction and a prerequisite to walking."
+  },
+  {
+    "id": 14,
+    "question": "A 6-day old infant is being examined. While checking the reflexes, a brisk Moro's reflex is noted. Which of the following conditions is a likely cause for this?",
+    "options": [
+      "Kernicterus",
+      "Stage III hypoxic ischemic encephalopathy (HIE)",
+      "Hypoglycemia",
+      "Erb's palsy"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A brisk Moro reflex can be seen in neonates with hypoglycemia due to autonomic system activation.\n• Kernicterus, Stage III HIE, and Erb's palsy typically present with an absent or impaired Moro reflex."
+  },
+  {
+    "id": 15,
+    "question": "You are demonstrating findings in a pediatric OSCE examination on a 4-day old neonate. On turning the baby's head to the left, you obtain the finding as shown below. At what age does this reflex normally disappear?",
+    "options": [
+      "6 months",
+      "9 months",
+      "4 months",
+      "5 months"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Asymmetric tonic neck reflex (ATNR) normally disappears by 6 months postnatally.\n• It is elicited by turning the infant's head to one side, resulting in extension of the arm and leg on the face side and flexion on the contralateral side (fencing posture).",
+    "image": "/images/pediatrics/ch1_fig2.png"
+  },
+  {
+    "id": 16,
+    "question": "A first-time mother rushes to the OPD with her 4-day old infant and worriedly points to the rash that appears as shown below. You reassure her of its harmless, transient nature. On microscopic examination, these papular lesions on an erythematous base will reveal ________",
+    "options": [
+      "Eosinophils",
+      "Neutrophils",
+      "Giant Cells",
+      "Lymphocytes"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical description corresponds to erythema neonatorum (toxic erythema of the newborn).\n• Wright-stained smear of the pustule contents shows an abundance of eosinophils.\n• Neutrophils are typically abundant in neonatal pustular melanosis.",
+    "image": "/images/pediatrics/ch1_fig3.png"
+  },
+  {
+    "id": 17,
+    "question": "A 5-month-old infant is brought to the OPD for a well-baby check-up. A lesion that was present since birth is noticed as given below. What is the most likely diagnosis?",
+    "options": [
+      "Dermal melanocytosis",
+      "Salmon patch",
+      "Neonatal pustular melanosis",
+      "Harlequin colour change"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The image shows Mongolian spots or dermal melanocytosis.\n• They appear as benign blue or slate-grey macular lesions with ill-defined margins, commonly over the presacral region, back, and buttocks, due to trapped melanocytes in the dermis during migration.",
+    "image": "/images/pediatrics/ch1_fig4.png"
+  },
+  {
+    "id": 18,
+    "question": "An infant is brought with delayed passage of meconium and abdominal distension. Which of the following is the most definitive diagnostic test?",
+    "options": [
+      "Rectal biopsy",
+      "Barium enema",
+      "Abdominal X-ray",
+      "Anorectal manometry"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Rectal biopsy demonstrating the absence of ganglion cells in the submucosal and myenteric plexuses is the gold standard definitive diagnostic test for Hirschsprung disease."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following timelines would be included in the perinatal period as per WHO?",
+    "options": [
+      "37th week of gestation to 28 days after birth",
+      "20th week of gestation to 7 days after birth",
+      "28th week of gestation to 28 days after birth",
+      "22nd week of gestation to 7 days after birth"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• As per the WHO, the perinatal period commences at 22 completed weeks of gestation and ends at 7 completed days after birth.\n• This corresponds to when the fetus weighs 500g or more.\n• For perinatal mortality rate (PMR) calculations internationally, the period from the 28th week of gestation to 7 days after birth with a birth weight > 1000g is traditionally used for comparison."
+  },
+  {
+    "id": 20,
+    "question": "You would classify a baby as post-term if it is born after ______",
+    "options": [
+      "40 weeks of completed gestation",
+      "40 weeks and 2 days",
+      "41 weeks of completed gestation",
+      "42 weeks of completed gestation"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Post-term infants are defined as those born after 42 completed weeks (geq 294 days) of gestation, calculated from the mother's last menstrual period.\n• This classification is independent of the baby's birth weight."
+  }
+]

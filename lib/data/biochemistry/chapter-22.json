@@ -1,0 +1,158 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following vitamins contains cobalt as a part of their structure?",
+    "options": [
+      "Vitamin B1",
+      "Vitamin B2",
+      "Vitamin B6",
+      "Vitamin B12"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Vitamin B12 contains a corrin ring system with a central cobalt atom, which is why its derivatives are known as cobalamins.\n• It is essential for human health and is primarily acquired from animal-derived food sources.\n• Deficiency in vitamin B12 leads to impaired DNA synthesis and megaloblastic anemia."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following patients is likely to develop vitamin B12 deficiency?",
+    "options": [
+      "A 40-year-old male with a segmental resection of primary duodenal cancer",
+      "An intestinal obstruction case with jejunectomy due to necrotic segment",
+      "A 30-year-old patient who got his ileum removed due to Crohn's disease",
+      "A 62-year-old patient who underwent colectomy for ulcerative colitis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Vitamin B12 absorption takes place in the terminal ileum via the cubulin receptor complex, requiring intrinsic factor.\n• Crohn's disease frequently affects the terminal ileum, leading to resection and subsequent malabsorption of vitamin B12.\n• Other key absorption sites include iron in the duodenum and folate in the jejunum."
+  },
+  {
+    "id": 3,
+    "question": "A 45-year-old patient came with complaints of easy fatiguability and palpitations. On examination, she had pallor. Methylmalonic acid excretion in the urine was estimated as a part of evaluation. This can be utilized to assess the nutritional status of which vitamin?",
+    "options": [
+      "Vitamin B12",
+      "Folic acid",
+      "Niacin",
+      "Iron"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Methylmalonyl-CoA mutase is a vitamin B12-dependent enzyme.\n• In vitamin B12 deficiency, the activity of this enzyme is impaired, leading to an accumulation of methylmalonic acid and its increased excretion in urine.\n• Urinary excretion of methylmalonic acid is also useful in clinically differentiating vitamin B12 deficiency from folate deficiency."
+  },
+  {
+    "id": 4,
+    "question": "Folate trap occurs due to the deficiency of which of the following vitamins?",
+    "options": [
+      "Pyridoxine",
+      "Vitamin B12",
+      "Niacin",
+      "Folic acid"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The 'folate trap' is a biochemical phenomenon caused by vitamin B12 deficiency.\n• Methionine synthase requires vitamin B12 to convert 5-methyl-tetrahydrofolate (5-methyl-THF) back into tetrahydrofolate (THF).\n• Without sufficient B12, folate becomes trapped as 5-methyl-THF, halting the folate cycle and causing functional folate deficiency."
+  },
+  {
+    "id": 5,
+    "question": "A young woman presents with increasing fatigue, numbness, and tingling in the legs. She started following a vegan diet 4 years ago. On examination, glossitis is seen, and hyperreflexia is present in the lower limbs. Lab investigations revealed the following. Which of the following findings is not seen in this condition?",
+    "options": [
+      "Decreased homocysteine levels",
+      "Positive Romberg sign",
+      "Optic atrophy",
+      "Dementia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Vitamin B12 deficiency causes elevated levels of homocysteine and methylmalonic acid, not decreased homocysteine levels.\n• Neurological manifestations include posterolateral cord degeneration, peripheral neuropathy, ataxia, and dementia.\n• Vegan diets lack natural sources of vitamin B12, predisposing individuals to these neurological and hematological deficits."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following are vitamin-B12 dependent enzymes?",
+    "options": [
+      "1, 2, 3 and 4",
+      "1 and 4 only",
+      "1 and 3 only",
+      "1, 2, and 3"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• There are two major human vitamin B12-dependent enzymes: Methionine synthase and Methylmalonyl-CoA mutase.\n• Methionine synthase catalyzes the conversion of homocysteine to methionine.\n• Methylmalonyl-CoA mutase converts methylmalonyl-CoA to succinyl-CoA during amino acid and odd-chain fatty acid catabolism."
+  },
+  {
+    "id": 7,
+    "question": "A patient presented with symptoms of peripheral neuropathy and macrocytic anemia. She was given folate 5mg and the blood picture improved. However, the neurologic manifestations were aggravated. What is the most likely cause?",
+    "options": [
+      "Malabsorption of folate",
+      "Treatment with folate unmasking pyridoxine deficiency",
+      "Deficiency of folate reductase in CNS",
+      "Folate therapy using the B12 stores"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Administration of folic acid to patients with unrecognized vitamin B12 deficiency can improve hematological parameters by utilizing remaining B12 stores.\n• However, folic acid does not correct the neurological damage associated with vitamin B12 deficiency and can actually worsen it.\n• Hence, B12 status must be evaluated and treated when administering folate therapy to prevent neurological progression."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following vitamins serves as a carrier for one carbon atom?",
+    "options": [
+      "Thiamine",
+      "Niacin",
+      "Folic acid",
+      "Pantothenic acid"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Folic acid (in the form of tetrahydrofolate) acts as a coenzyme that carries and transfers one-carbon units.\n• These carbon fragments are derived from donors like serine, glycine, and histidine.\n• They are essential for synthesis processes such as purines, pyrimidines, and amino acid interconversions."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following vitamins serves as a coenzyme in transamination reactions?",
+    "options": [
+      "Thiamine",
+      "Riboflavin",
+      "Pyridoxine",
+      "Biotin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Pyridoxal phosphate (PLP), the active form of vitamin B6 (pyridoxine), serves as a crucial coenzyme for transamination reactions.\n• It is also involved in decarboxylation, glycogenolysis, and transsulfuration pathways.\n• Dietary requirement of pyridoxine is closely linked to daily protein intake."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following vitamins is not required in the TCA cycle?",
+    "options": [
+      "Thiamine",
+      "Niacin",
+      "Riboflavin",
+      "Pyridoxine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Pyridoxine is not required in the Tricarboxylic Acid (TCA) cycle.\n• Thiamine is required as TPP in alpha-ketoglutarate dehydrogenase.\n• Riboflavin is required as FAD/FMN in succinate dehydrogenase, while Niacin is needed as NAD in multiple TCA enzymes."
+  },
+  {
+    "id": 11,
+    "question": "A 45-year-old man is undergoing treatment for pulmonary tuberculosis. During one of his follow-ups, it was noted that he is taking pyridoxine tablets in excess. Which of the following symptoms is he most likely to develop?",
+    "options": [
+      "Dementia",
+      "Hallucinations",
+      "Sensory neuropathy",
+      "Nystagmus"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Excessive intake of pyridoxine (vitamin B6) at very high doses can lead to sensory neuropathy.\n• Pyridoxine toxicity typically manifests when consumed in large therapeutic megadoses exceeding recommended limits.\n• Among B-complex vitamins, toxicity is primarily associated with niacin (flushing) and pyridoxine (sensory neuropathy)."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following enhances iron absorption?",
+    "options": [
+      "Vitamin A",
+      "Vitamin C",
+      "Thiamine",
+      "Riboflavin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Vitamin C (ascorbic acid) enhances dietary iron absorption by reducing ferric iron to its more soluble ferrous form.\n• Vitamin C deficiency consequently leads to impaired iron uptake and microcytic hypochromic anemia.\n• Other factors like alcohol and fructose also enhance iron absorption, whereas calcium inhibits it."
+  },
+  {
+    "id": 13,
+    "question": "Which of the following is false about scurvy?",
+    "options": [
+      "Microcytic anemia can be seen",
+      "The beading on ribs is non-tender and round",
+      "Patient can present with pseudoparalysis",
+      "There is impaired formation of mature connective tissue"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Vitamin C deficiency results in scurvy, characterized by defective collagen synthesis due to failure to hydroxylate proline and lysine residues.\n• Skeletal manifestations include a 'scorbutic rosary' where costochondral beading is sharp and tender, unlike the painless beading seen in rickets.\n• Clinical features also include bleeding tendencies, perifollicular hemorrhages, swollen joints, and pseudoparalysis."
+  }
+]

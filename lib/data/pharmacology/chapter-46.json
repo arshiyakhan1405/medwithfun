@@ -1,0 +1,170 @@
+[
+  {
+    "id": 1,
+    "question": "Levothyroxine/liothyronine acts by binding to thyroid receptors. Thyroid hormone receptors belong to which of the following class of receptors?",
+    "options": [
+      "Transmembrane receptor linked to tyrosine kinase",
+      "Nuclear receptor",
+      "Ion channel receptor",
+      "G protein coupled receptor"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Thyroid hormone receptors belong to the superfamily of nuclear hormone receptors, which function as ligand-activated transcription factors.\n• Nuclear receptors can reside in the cytoplasm bound to chaperones (e.g., glucocorticoid and vitamin D receptors) or located constitutively in the nucleus bound to specific response elements on DNA (e.g., thyroid hormone receptor, PPAR-gamma, retinoic acid receptor).\n• Binding of thyroid hormone modifies gene transcription and downstream protein expression."
+  },
+  {
+    "id": 2,
+    "question": "In comparison to thyroxine, liothyronine has ___________.",
+    "options": [
+      "Longer half life",
+      "Better absorption",
+      "Slower onset of action",
+      "Less potency"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Liothyronine (T3) is almost completely absorbed from the gastrointestinal tract (~100%), compared to ~80% oral absorption for levothyroxine (T4).\n• Liothyronine has a shorter half-life (18–24 hours vs. 7–8 days for T4), a faster onset of action, and higher potency relative to levothyroxine.\n• T3 is less bound to plasma proteins (0.2% unbound compared to 0.02% unbound for T4)."
+  },
+  {
+    "id": 3,
+    "question": "A 23-year-old hypothyroid patient taking levothyroxine regularly has now become pregnant. What would your advice be regarding levothyroxine?",
+    "options": [
+      "Switch to liothyronine as levothyroxine is teratogenic",
+      "Increase the dose as pregnancy causes an increased demand for levothyroxine",
+      "Continue the same dose but monitor the serum levels on a fortnightly basis",
+      "Stop levothyroxine till the end of the first trimester as it has teratogenic potential"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Levothyroxine requirements increase during pregnancy by approximately 30–50% (commonly achieved by taking two extra doses weekly).\n• The elevated demand is caused by estrogen-induced increases in thyroid-binding globulin (TBG), placental type 3 deiodinase activity, and transplacental transfer of thyroid hormone to the fetus.\n• Levothyroxine is safe and essential during pregnancy to avoid cognitive and developmental deficits; it is neither teratogenic nor replaced by liothyronine."
+  },
+  {
+    "id": 4,
+    "question": "A patient on levothyroxine supplementation would need to increase her dose if she is taking _______.",
+    "options": [
+      "Methylprednisolone",
+      "Aspirin",
+      "Estradiol",
+      "Furosemide"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Estrogens (such as estradiol) elevate thyroid-binding globulin (TBG) levels, reducing the active, free T4 fraction and necessitating an increased levothyroxine replacement dose.\n• Other agents increasing TBG levels include tamoxifen, methadone, and 5-fluorouracil.\n• In contrast, corticosteroids, androgens, and niacin decrease TBG, while aspirin and furosemide displace T4 from TBG binding sites."
+  },
+  {
+    "id": 5,
+    "question": "A 45-year-old patient suffering from Graves disease has been on treatment for the past three weeks. She has now developed fever and sore throat with an absolute neutrophil count of 80 neutrophils per microlitre of blood. The use of which of the following drugs can result in such a clinical picture?",
+    "options": [
+      "Only 1",
+      "1, 2 or 3",
+      "1 or 2",
+      "3, 4 or 5"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The scenario describes severe agranulocytosis (absolute neutrophil count < 500/µL), a known life-threatening side effect of thionamide antithyroid medications (methimazole, carbimazole, and propylthiouracil).\n• Patients on these medications presenting with sudden fever and sore throat require an urgent complete blood count.\n• Agranulocytosis typically occurs within the first few weeks to months and reverses upon immediate drug discontinuation."
+  },
+  {
+    "id": 6,
+    "question": "A patient developed thyroid storm in the post-operative ward and was immediately started on IV propranolol and a loading dose of propylthiouracil. The antithyroid drug acts by inhibiting which of the following deiodinases?",
+    "options": [
+      "D1 only",
+      "D2 only",
+      "D1 and D2",
+      "D3"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Propylthiouracil (PTU) selectively inhibits type 1 5'-deiodinase (D1), reducing the peripheral conversion of T4 into the more active T3.\n• PTU does not inhibit type 2 (D2) or type 3 (D3) deiodinases.\n• Note that amiodarone, in contrast, inhibits both D1 and D2 deiodinases."
+  },
+  {
+    "id": 7,
+    "question": "A 40-year-old man presented with complaints of increased sweating and weight loss over the past two months. On examination, he is tachycardic, has exophthalmos, and a diffusely enlarged thyroid gland. Which of the following is the drug of choice for the management of this condition?",
+    "options": [
+      "Methimazole",
+      "Propylthiouracil",
+      "Levothyroxine",
+      "Lugol's iodine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical findings (diffuse goiter, weight loss, tachycardia, and exophthalmos) are classic features of Graves' disease.\n• Methimazole is the first-line antithyroid drug of choice due to its once-daily dosing, superior efficacy, and lower risk of serious hepatotoxicity compared to propylthiouracil.\n• Propylthiouracil is reserved primarily for the first trimester of pregnancy and thyroid storm."
+  },
+  {
+    "id": 8,
+    "question": "A 23-year-old primiparous woman presented with features suggestive of thyrotoxicosis, at 7 weeks of gestation. Which of the following is the drug of choice for the treatment of her condition?",
+    "options": [
+      "Methimazole",
+      "Carbimazole",
+      "Propylthiouracil",
+      "Radioactive iodine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Propylthiouracil (PTU) is the preferred drug for thyrotoxicosis during the first trimester of pregnancy because methimazole and carbimazole carry a higher risk of teratogenicity (e.g., aplasia cutis congenita, choanal atresia, tracheoesophageal fistula).\n• PTU is typically switched back to methimazole during the second and third trimesters to reduce maternal hepatotoxicity risk.\n• Radioactive iodine is strictly contraindicated in pregnancy and breastfeeding."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following statements best describes the Wolff-Chaikoff effect?",
+    "options": [
+      "Decrease in thyroid hormone release due to low doses of iodine",
+      "Increase in thyroid hormone release due to high doses of iodine",
+      "Decrease in thyroid hormone synthesis due to high doses of iodine",
+      "Increase in thyroid hormone synthesis due to low iodine intake"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The Wolff-Chaikoff effect refers to the autoregulatory down-regulation and inhibition of thyroid hormone synthesis (organification of iodide) induced by an acute excess or high load of iodine.\n• It serves as a protective mechanism preventing thyrotoxicosis in the presence of massive iodine ingestion.\n• Most normal individuals demonstrate an 'escape' from this effect after about 10 days, restoring normal hormone synthesis."
+  },
+  {
+    "id": 10,
+    "question": "A patient suffering from Graves disease is posted for thyroidectomy. He is administered iodides preoperatively. What is the primary benefit of administrating iodides in this patient?",
+    "options": [
+      "To render the patient euthyroid",
+      "To make the gland firm and less vascular",
+      "To prevent hypothyroidism",
+      "To augment radioactive iodine uptake"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Preoperative administration of potassium iodide or Lugol's iodine for 10–14 days reduces glandular blood flow, rendering the thyroid firmer and less vascular, which significantly facilitates surgical resection and minimizes intraoperative bleeding.\n• Thionamides (methimazole/carbimazole) are used prior to this step to render the patient euthyroid."
+  },
+  {
+    "id": 11,
+    "question": "A patient suffering from hyperthyroidism is administered a drug that acts by inhibiting the release of thyroid hormone. Identify the drug.",
+    "options": [
+      "Propylthiouracil",
+      "Radioactive iodine",
+      "Thiocyanate",
+      "Potassium iodide"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Potassium iodide (and Lugol's iodine) rapidly inhibits the proteolysis of thyroglobulin and blocks the release of thyroid hormones into the circulation.\n• Due to their rapid action, iodides are described as thyroid 'constipating' agents, useful in thyroid storm and acute preoperative preparation.\n• Their clinical effect is temporary, often fading after 10–15 days due to tolerance and escape."
+  },
+  {
+    "id": 12,
+    "question": "A 43-year-old lady with papillary thyroid cancer is being treated with radioactive iodine 131. What is the half-life of this isotope?",
+    "options": [
+      "8 hours",
+      "8 days",
+      "8 weeks",
+      "8 years"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Iodine-131 (I-131) has a physical half-life of 8 days.\n• It emits both beta particles (which destroy thyroid tissue therapeutically) and gamma rays (which can be imaged diagnostically).\n• In contrast, I-123 is a pure gamma emitter with a short half-life of ~13 hours, used primarily for diagnostic scanning."
+  },
+  {
+    "id": 13,
+    "question": "Which of the following statements about Lugol's iodine is incorrect?",
+    "options": [
+      "Used to make thyroid gland less vascular",
+      "Used to block thyroid hormone release rapidly",
+      "Tolerance is an issue",
+      "Augments radioactive iodine uptake into thyroid gland"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Lugol's iodine decreases (rather than augments) radioactive iodine uptake by flooding and saturating the sodium-iodide symporter (NIS) in the thyroid follicular cells.\n• It rapidly blocks thyroid hormone release and makes the thyroid gland firm and less vascular before surgery.\n• The therapeutic effect is temporary because the thyroid gland typically escapes inhibition after 10–15 days (tolerance)."
+  },
+  {
+    "id": 14,
+    "question": "A 40-year-old lady who is a known case of Graves disease was posted for thyroidectomy. During the surgery, she developed hyperthermia, agitation and the monitors showed an arrhythmia. She was managed with aggressive IV fluid therapy, ice packs, and multiple drugs. Which of the following drugs that were used, do not inhibit the peripheral conversion of T4 to T3?",
+    "options": [
+      "Propranolol",
+      "Glucocorticoids",
+      "Iopanoic acid",
+      "Potassium iodide"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Potassium iodide rapidly inhibits the synthesis and release of stored thyroid hormones from the thyroid gland, but does not inhibit peripheral conversion of T4 to T3.\n• Agents that inhibit peripheral 5'-monodeiodination of T4 to T3 include propranolol (at high doses), glucocorticoids (e.g., dexamethasone, hydrocortisone), propylthiouracil, amiodarone, and iodinated contrast agents like iopanoic acid."
+  }
+]

@@ -1,0 +1,303 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is unlikely to be seen in patients with malabsorption syndrome?",
+    "options": [
+      "Anemia",
+      "Constipation",
+      "Tetany",
+      "Abdominal pain"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Constipation is not a feature of malabsorption syndrome.\n• Malabsorption syndrome is characterized by diminished absorption of dietary nutrients, leading to classical features such as abdominal pain, diarrhea, and steatorrhea.\n• Anemia can occur due to defective absorption of iron, folate, or vitamin B12.\n• Hypocalcemia and tetany can occur due to defective absorption of vitamin D."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following tests is useful for the assessment of intestinal mucosal function in a patient presenting with symptoms of malabsorption?",
+    "options": [
+      "D-xylulose test",
+      "D-xylose test",
+      "Galactomannan test",
+      "Schilling test"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• D-xylose test is useful for assessing intestinal mucosal function.\n• D-xylose is a monosaccharide that is directly absorbed by the intestinal mucosa without undergoing enzymatic digestion.\n• A low urinary excretion of D-xylose indicates abnormal small intestinal mucosal absorption."
+  },
+  {
+    "id": 3,
+    "question": "The result of a D-xylose test showed urinary excretion of the monosaccharide at 3.6g after 5 hours. Which of the following can be a differential diagnosis?",
+    "options": [
+      "Irritable bowel syndrome",
+      "Ulcerative colitis",
+      "Pancreatic insufficiency",
+      "Crohn's disease"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A urinary D-xylose excretion <4.5g after 5 hours of oral administration is considered abnormal and is seen in mucosal diseases such as Crohn's disease.\n• Normal D-xylose absorption is typically seen in pancreatic insufficiency.\n• D-xylose is a monosaccharide absorbed directly without enzymatic digestion, so its absorption tests small intestinal mucosal integrity."
+  },
+  {
+    "id": 4,
+    "question": "Patients with which of the following conditions are likely to suffer from malabsorption?",
+    "options": [
+      "Small bowel diverticulum",
+      "Anterior colon resection",
+      "Ulcerative colitis",
+      "Sigmoid volvulus"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A small bowel diverticulum is a blind pouch protruding from the small intestine that can cause bacterial overgrowth, leading to malabsorption, steatorrhea, and macrocytic anemia.\n• Conditions affecting the large intestine like anterior colon resection, ulcerative colitis, and sigmoid volvulus do not typically cause malabsorption of nutrients."
+  },
+  {
+    "id": 5,
+    "question": "What is the most common cause of short bowel syndrome in adults?",
+    "options": [
+      "Crohn's disease",
+      "Mesenteric vascular occlusion",
+      "Necrotizing enterocolitis",
+      "Small intestinal perforation"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Mesenteric vascular occlusion is the most common cause of short bowel syndrome in adults.\n• Short bowel syndrome is a malabsorption disorder caused by a lack of functional small intestine.\n• In children, necrotizing enterocolitis is the most common cause."
+  },
+  {
+    "id": 6,
+    "question": "Patients with which of the following conditions are unlikely to have protein malabsorption?",
+    "options": [
+      "Enterokinase deficiency",
+      "Hartnup syndrome",
+      "Cystinuria",
+      "Homocystinuria"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Homocystinuria is a disorder of methionine metabolism and does not cause protein malabsorption.\n• Protein malabsorption typically occurs in pancreatic insufficiency or specific genetic transport/enzyme disorders such as enterokinase deficiency, Hartnup syndrome, and cystinuria."
+  },
+  {
+    "id": 7,
+    "question": "A Schilling test was performed on a patient with vitamin B12 deficiency and the results are given below. What is the inference?",
+    "options": [
+      "Ileal disease",
+      "Pernicious anemia",
+      "Small intestinal bacterial overgrowth",
+      "Chronic pancreatitis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Reduced absorption of vitamin B12 on the Schilling test that remains uncorrected by all interventions is suggestive of an ileal disease."
+  },
+  {
+    "id": 8,
+    "question": "A patient presented with chronic diarrhea and steatorrhea. D-xylose test was normal and the Schilling test was abnormal. A duodenal biopsy was normal. What is the most likely diagnosis?",
+    "options": [
+      "Celiac disease",
+      "Ulcerative colitis",
+      "Intestinal lymphangiectasia",
+      "Pancreatic insufficiency"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A normal D-xylose test and normal duodenal biopsy rule out small intestinal mucosal diseases like celiac disease.\n• Steatorrhea rules out large bowel conditions like ulcerative colitis.\n• An abnormal Schilling test with normal mucosal architecture points towards pancreatic insufficiency."
+  },
+  {
+    "id": 9,
+    "question": "An 11-year-old boy presented with steatorrhea and chronic diarrhea. An evaluation revealed delayed intellectual development and ataxia. Acanthocytes were seen on the peripheral blood smear. Ophthalmological examination showed the following. Which of the following is the most likely diagnosis?",
+    "options": [
+      "Gaucher's disease",
+      "Abetalipoproteinemia",
+      "Whipple's disease",
+      "Protein losing enteropathy"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical picture of steatorrhea, delayed intellectual development, ataxia, retinitis pigmentosa, and acanthocytes on peripheral smear is characteristic of abetalipoproteinemia.\n• Abetalipoproteinemia is a rare genetic disorder characterized by defective chylomicron formation, leading to fat and fat-soluble vitamin malabsorption."
+  },
+  {
+    "id": 10,
+    "question": "The findings associated with abetalipoproteinemia are :",
+    "options": [
+      "Figure A,B & C",
+      "Figure B & C",
+      "Figure A & B",
+      "Figure A & C"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Figure A shows lipid vacuoles in the cytoplasm of enterocytes due to unabsorbed fat.\n• Figure B shows acanthocytes (abnormal red blood cells with spiked cell membranes).\n• These findings are classic for abetalipoproteinemia.",
+    "image": "/images/medicine/ch31_fig1.png"
+  },
+  {
+    "id": 11,
+    "question": "All are true about the types of celiac disease except :",
+    "options": [
+      "Latent type is associated with HLA DQ 2,8",
+      "Atypical type has a negative serology",
+      "Silent type has a positive serology",
+      "Classic type presents with diarrhea and steatorrhea"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Atypical celiac disease has a positive serology along with atypical extra-intestinal symptoms.\n• Serology in celiac disease includes anti-tissue transglutaminase (anti-tTG) or anti-endomysial antibodies.\n• Latent type features negative serology but is associated with HLA DQ 2,8."
+  },
+  {
+    "id": 12,
+    "question": "What is the most common extraintestinal manifestation of celiac disease?",
+    "options": [
+      "Dermatitis herpetiformis",
+      "Infertility",
+      "Anemia",
+      "Peripheral neuropathy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The most common extraintestinal manifestation of celiac disease is dermatitis herpetiformis (DH).\n• DH is characterized by intensely pruritic small papules and vesicles on extensor surfaces.\n• Other manifestations include low bone density, ataxia, neuropathy, and infertility."
+  },
+  {
+    "id": 13,
+    "question": "A 15-year-old girl presented with fatigue, chronic diarrhoea, weight loss, bone pain, and abdominal distension. Investigations revealed iron deficiency anemia and osteoporosis. Which of the following is the single best test to be done for her evaluation?",
+    "options": [
+      "TSH levels",
+      "C-peptide levels",
+      "Urine sugar and ketone",
+      "IgA tissue transglutaminase antibody"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The presentation of malabsorption with iron deficiency anemia and bone pain points strongly toward celiac disease.\n• Screening for celiac disease is best done by checking serum IgA tissue transglutaminase (anti-tTG) antibodies."
+  },
+  {
+    "id": 14,
+    "question": "A patient who presented with severe malabsorption is found to be positive for IgA tissue trans-glutaminase antibodies. What will be the next best step?",
+    "options": [
+      "Do an intestinal biopsy",
+      "Check for anti-endomysial antibodies",
+      "Check for anti-gliadin antibodies",
+      "Start gluten-free diet"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• In a patient with positive celiac serology, an intestinal biopsy should be performed next to confirm the diagnosis of celiac disease before initiating treatment."
+  },
+  {
+    "id": 15,
+    "question": "A 30-year-old man presented with chronic diarrhea, steatorrhea, and weight loss. IgA tissue trans-glutaminase antibodies were found to be positive. Duodenal biopsy revealed the following. Which of the following complications would you not expect in this patient?",
+    "options": [
+      "Intestinal lymphoma",
+      "Intestinal ulcers",
+      "Pancreatic insufficiency",
+      "Collagenous sprue"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Pancreatic insufficiency is not a recognized complication of celiac disease.\n• Complications of celiac disease include intestinal lymphomas, intestinal ulcers (ulcerative jejunoileitis), and collagenous sprue."
+  },
+  {
+    "id": 16,
+    "question": "A 46-year-old lady with celiac disease is recommended a gluten-free diet. Which among the following can she consume?",
+    "options": [
+      "Wheat",
+      "Barley",
+      "Rye",
+      "Rice"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Rice can be safely consumed on a gluten-free diet.\n• Grains to avoid in celiac disease include Barley, Rye, Oats, and Wheat (BROW)."
+  },
+  {
+    "id": 17,
+    "question": "When will you diagnose a patient with refractory celiac disease?",
+    "options": [
+      "No remission of disease despite gluten free diet",
+      "Intestinal ulcers on biopsy",
+      "No response to steroids",
+      "Development of a subepithelial collagen layer"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Refractory celiac disease is diagnosed when there is no clinical and histological remission of the disease despite a strict gluten-free diet for 6-12 months."
+  },
+  {
+    "id": 18,
+    "question": "Match the following disorders with their respective sites of involvement:",
+    "options": [
+      "1-ii , 2-i , 3-iii",
+      "1-iii , 2-ii , 3-i",
+      "1-i , 2-iii , 3-ii",
+      "1-ii, 2-iii, 3-i"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Celiac disease primarily involves the proximal small intestine.\n• Whipple's disease involves the proximal and distal small intestine.\n• Tropical sprue involves the whole small intestine."
+  },
+  {
+    "id": 19,
+    "question": "All are true about Whipple's disease except:",
+    "options": [
+      "Caused by gram positive organism Tropheryma whipplei",
+      "Culture of organism from biopsy specimen helps in early diagnosis",
+      "Males affected more than females",
+      "Multiple systems are affected"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Tropheryma whipplei is extremely difficult to culture from biopsy specimens, making culture unreliable for early diagnosis.\n• Whipple's disease is a chronic multisystem disorder caused by the gram-positive bacterium Tropheryma whipplei.\n• It predominantly affects men and typically presents with fever, diarrhea, weight loss, and arthralgia.\n• Diagnosis is established via a small bowel biopsy showing PAS-positive macrophages in the lamina propria."
+  },
+  {
+    "id": 20,
+    "question": "What is the most common CNS manifestation associated with Whipple's disease?",
+    "options": [
+      "Progressive dementia",
+      "Supranuclear ophthalmoplegia",
+      "Opsoclonus myoclonus syndrome",
+      "Oculomasticatory myorhythmia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The most common CNS manifestation of Whipple's disease is progressive dementia.\n• Other important CNS findings include personality and mood changes, progressive supranuclear ophthalmoplegia, and focal neurologic signs.\n• Oculomasticatory myorhythmia is pathognomonic for Whipple's disease but less common than dementia.\n• CNS involvement in Whipple's disease is associated with a poor overall prognosis."
+  },
+  {
+    "id": 21,
+    "question": "What is the most common cardiovascular presentation seen in patients with Whipple's disease?",
+    "options": [
+      "Endocarditis",
+      "Pericarditis",
+      "Myocarditis",
+      "Pericardial effusion"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The most common cardiovascular presentation in Whipple's disease is culture-negative endocarditis.\n• Other cardiac manifestations can include congestive heart failure, pericarditis, and myocarditis.\n• Cardiovascular involvement typically results from systemic inflammatory or infectious processes associated with Tropheryma whipplei."
+  },
+  {
+    "id": 22,
+    "question": "A 38-year-old man presented with chronic diarrhea, weight loss, and joint pains. A duodenal biopsy was done. Which of the following drug is used in the maintenance phase of treatment of this condition?",
+    "options": [
+      "Penicillin G",
+      "Ceftriaxone",
+      "Meropenem",
+      "Trimethoprim / Sulfamethoxazole"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical presentation and biopsy findings are characteristic of Whipple's disease.\n• The induction phase of treatment involves intravenous ceftriaxone, meropenem, or penicillin G plus streptomycin for 2 weeks.\n• The maintenance phase requires oral trimethoprim-sulfamethoxazole (TMP-SMX) given for 1 year.\n• TMP-SMX is chosen for maintenance due to its high CNS penetration, preventing neurological relapses."
+  },
+  {
+    "id": 23,
+    "question": "A 42-year-old man presented with diarrhea, floating stools, and weight loss for 3 months. Celiac serology was negative. Biopsy of the small intestinal mucosa revealed villous atrophy and crypt hyperplasia with normal mucosal thickness. What is the most likely diagnosis?",
+    "options": [
+      "Celiac disease",
+      "Whipple's disease",
+      "Tropical sprue",
+      "Radiation enteritis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The combination of malabsorptive symptoms, negative celiac serology, and mucosal biopsy findings points toward tropical sprue.\n• Tropical sprue is an acquired malabsorptive disorder seen in tropical regions (e.g., India, Southeast Asia).\n• It shares clinical, endoscopic, and histological features with celiac disease, including villous atrophy.\n• A negative celiac serology (anti-tTG and anti-endomysial antibodies) helps rule out celiac disease."
+  },
+  {
+    "id": 24,
+    "question": "Which of the following would you prescribe for a patient with tropical sprue?",
+    "options": [
+      "Tertacycline + Vitamin B12",
+      "Metronidazole + Folic acid",
+      "Amoxicillin + Vitamin B12",
+      "Tetracycline + Folic acid"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The standard treatment for tropical sprue consists of broad-spectrum antibiotics, typically tetracycline, combined with folic acid replacement.\n• Because of marked folate deficiency and bacterial overgrowth, folic acid is administered alongside antibiotics for up to 6 months to ensure complete recovery."
+  },
+  {
+    "id": 25,
+    "question": "Which of the following drug is used for the management of a patient with small intestinal bacterial overgrowth?",
+    "options": [
+      "Ciprofloxacin",
+      "Azithromycin",
+      "Rifaximin",
+      "Streptomycin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Rifaximin is the preferred and most commonly used antibiotic for the management of small intestinal bacterial overgrowth (SIBO).\n• Antibiotic courses are typically administered for approximately 2 to 3 weeks.\n• Alternative antibiotics that can be used include tetracyclines, cephalosporins, metronidazole, and amoxicillin-clavulanic acid."
+  }
+]

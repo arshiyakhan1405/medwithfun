@@ -1,0 +1,136 @@
+[
+  {
+    "id": 1,
+    "question": "A 6-month-old child has a history of recurrent skin and respiratory tract infections. Investigations are carried out and a disorder of phagocytosis is suspected. Which of the following will not be a differential diagnosis in this case?",
+    "options": [
+      "DiGeorge syndrome",
+      "Leukocyte adhesion deficiency",
+      "Chediak-Higashi syndrome",
+      "Chronic granulomatous disease"
+    ],
+    "correctAnswer": 0,
+    "explanation": "DiGeorge syndrome is a disorder of T-cell deficiency due to abnormal development of the 3rd and 4th pharyngeal pouches, not a disorder of phagocytosis. Leukocyte adhesion deficiency, Chediak-Higashi syndrome, and chronic granulomatous disease are all disorders of phagocytosis."
+  },
+  {
+    "id": 2,
+    "question": "A 1-year-old boy presents with meningococcal meningitis. He has a history of recurrent bacterial chest and ear infections. Family history reveals that he has a male cousin (maternal side) who died in infancy from infection. The physician suspects X-linked agammaglobulinemia. Which of the following is false regarding his condition?",
+    "options": [
+      "It is caused by a mutation of the BTK gene",
+      "Both humoral and cell mediated immunity are affected",
+      "All classes of immunoglobulin levels are reduced",
+      "Lymph node biopsy shows depletion of follicles"
+    ],
+    "correctAnswer": 1,
+    "explanation": "X-linked (Bruton's) agammaglobulinemia is primarily a disease of humoral immunity caused by a mutation in the Bruton tyrosine kinase (BTK) gene, whereas cell-mediated immunity remains unaffected. Patients show extremely low IgG, marked reduction in other immunoglobulins, absent peripheral B cells, and lymphoid hypoplasia."
+  },
+  {
+    "id": 3,
+    "question": "An immunologist orders a nitroblue tetrazolium test on a child suspected to have a primary immunodeficiency disease. What condition is she screening the child for?",
+    "options": [
+      "Tuftsin deficiency",
+      "Wiskott-Aldrich syndrome",
+      "Chronic granulomatous disease",
+      "Chediak-Higashi syndrome"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The nitroblue tetrazolium (NBT) test is used as a screening test for chronic granulomatous disease (CGD) to assess reactive oxygen species (ROS) production in phagocytes. In CGD, NADPH oxidase is defective, resulting in a negative NBT test where neutrophils fail to turn blue."
+  },
+  {
+    "id": 4,
+    "question": "A 1-year-old boy is brought with a history of recurrent pneumonia. He also has eczema and a history of prolonged bleeding after circumcision. Peripheral smear shows thrombocytopenia with small platelets. Which of the following is most likely to be deficient?",
+    "options": [
+      "IgM",
+      "IgG",
+      "IgA",
+      "IgE"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The clinical presentation is characteristic of Wiskott-Aldrich syndrome, which is an X-linked recessive immunodeficiency disorder characterized by recurrent bacterial infections, eczema, and bleeding due to thrombocytopenia with small platelets. Serum IgM levels are characteristically low.",
+    "image": "/images/microbiology/ch5_fig1.png"
+  },
+  {
+    "id": 5,
+    "question": "An 8-year-old boy was brought to the pediatric OPD with multiple cold abscess lesions as shown below on his face, chest, and back. The child has a history of recurrent respiratory infections. On examination, he has atopic excoriations over the skin folds. What is the most probable diagnosis?",
+    "options": [
+      "Hyper IgM syndrome",
+      "Wiskott-Aldrich syndrome",
+      "Hyper IgE syndrome",
+      "X-linked agammaglobulinemia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Hyper-IgE syndrome (Job syndrome or DOCK8 deficiency) presents with recurrent cold staphylococcal skin abscesses, recurrent pulmonary infections with pneumatoceles, atopic dermatitis, eosinophilia, and markedly elevated serum IgE levels (>2000 U/mL).",
+    "image": "/images/microbiology/ch5_fig2.png"
+  },
+  {
+    "id": 6,
+    "question": "Which of the following is a combined immunodeficiency disorder associated with both B-cell and T-cell defects?",
+    "options": [
+      "Louis-Bar syndrome",
+      "DiGeorge syndrome",
+      "Chediak-Higashi syndrome",
+      "Tuftsin deficiency"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Louis-Bar syndrome (Ataxia-telangiectasia) is a combined immunodeficiency disorder caused by mutations in the ATM gene located on chromosome 11, leading to humoral and cellular immunodeficiency alongside progressive cerebellar ataxia, oculocutaneous telangiectasias, and malignancy risks."
+  },
+  {
+    "id": 7,
+    "question": "A 2-year-old boy presents with reports showing fungal pneumonia, the causative organism is shown below. Parents give a history of recurrent bacterial infections. Laboratory analysis show markedly elevated IgM and low levels of IgG. Which of the following is the most likely cause of his illness?",
+    "options": [
+      "Defective cytokine signaling in T-cell precursors",
+      "Autosomal-dominant mutation in the STAT3 gene",
+      "Deficiency in CD40 ligand or CD40",
+      "Defect in the NADPH oxidative pathway"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Hyper-IgM syndrome is caused by a defect in CD40 ligand on T cells or CD40 on B cells, leading to failed class switching from IgM to IgG, IgA, and IgE, resulting in recurrent sinopulmonary and opportunistic infections like Pneumocystis jirovecii pneumonia."
+  },
+  {
+    "id": 8,
+    "question": "A 5-year-old boy is brought with complaints as shown below. The parents report that these complaints have been present for the last 2 years. Which of the following is found to be the most effective treatment for this disease?",
+    "options": [
+      "1 and 3",
+      "1 and 2",
+      "Only 2",
+      "2 and 3"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Chronic mucocutaneous candidiasis (CMC) is characterized by deficient cell-mediated immunity to Candida due to IL-17 pathway defects. Transfer factor therapy and Amphotericin B have been reported to be effective treatments for chronic mucocutaneous candidiasis."
+  },
+  {
+    "id": 9,
+    "question": "An infant with a history of delayed separation of the umbilical cord now presents with recurrent pneumonia. The total leukocyte count is 20,000/microlitre. Which of the following genetic defects is most likely present?",
+    "options": [
+      "Mutation of Bruton tyrosine kinase gene",
+      "Low levels of NADPH oxidase and negative DHR test",
+      "Reduced phagocyte surface expression of sialyl-Lewis x",
+      "Excessive IgM with reduced IgG and IgA"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Delayed umbilical cord separation, recurrent bacterial infections without pus formation, and peripheral leukocytosis (leukemoid reaction) are classical features of leukocyte adhesion deficiency (LAD). LAD type 2 involves reduced phagocyte surface expression of sialyl-Lewis x."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following statements is true about severe combined immunodeficiency disorders?",
+    "options": [
+      "Reticular dysgenesis of de Vaal is a mild form of combined immunodeficiency",
+      "They are inherited as autosomal dominant disorders",
+      "Adenosine deaminase deficiency is associated with chondrocyte abnormalities",
+      "The defect in Swiss type agammaglobulinemia is at the level of multipotent hemopoietic stem cell"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Severe combined immunodeficiency (SCID) encompasses profound defects in both T-cell and B-cell arms. Adenosine deaminase (ADA) deficiency is associated with characteristic chondrocyte abnormalities detectable radiologically. Reticular dysgenesis is the most severe form affecting stem cells."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following is an immunologically privileged site?",
+    "options": [
+      "Seminiferous tubule",
+      "Area postrema",
+      "Optic nerve",
+      "Loop of Henle"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Immunologically privileged sites, which include the anterior chamber of the eye, cornea, testes (seminiferous tubules), and brain, can tolerate antigen introduction without triggering a vigorous immune response due to blood-tissue barriers and lack of effective lymphatic drainage."
+  }
+]

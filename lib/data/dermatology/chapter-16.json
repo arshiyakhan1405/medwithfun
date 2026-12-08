@@ -1,0 +1,364 @@
+[
+  {
+    "id": 1,
+    "question": "A patient presented with itchy depigmented scaly macules on his upper back for 5 days. KOH mount shows the following appearance. What is the diagnosis?",
+    "options": [
+      "Pityriasis alba",
+      "Pityriasis versicolor",
+      "Tinea corporis",
+      "Candidiasis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Pityriasis versicolor is a mild, chronic superficial fungal infection caused by Malassezia globosa and M. furfur.\n• KOH mount demonstrates the classic 'spaghetti and meatballs' appearance (short hyphae and clusters of spores).\n• It presents with scaly hypopigmented or hyperpigmented macules on the trunk and upper back.",
+    "image": "/images/dermatology/ch16_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "A 35-year-old construction worker presented with a non-pruritic lesion for 4 weeks. KOH mount of the epidermal scrapings showed brown, branched, closely septate hyphae and elongated budding cells. What is the most likely causative organism?",
+    "options": [
+      "Hortaea werneckii",
+      "Malassezia globosa",
+      "Fusarium",
+      "Piedraia hortae"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical scenario and KOH findings are characteristic of tinea nigra, a rare superficial fungal infection.\n• It is caused by Hortaea werneckii and presents as deeply pigmented, non-scaly macules, typically on the palms.\n• First-line treatment consists of topical azoles such as econazole and ketoconazole."
+  },
+  {
+    "id": 3,
+    "question": "A 24-year-old woman presents with the following lesions over the chest. Identify the incorrect statement about the infection.",
+    "options": [
+      "Topical terbinafine is the first-line treatment",
+      "Besnier's sign is seen in this condition",
+      "Wood's lamp examination shows blue-green fluorescence",
+      "Recurrence is common even after complete treatment"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The lesions shown represent tinea versicolor (pityriasis versicolor).\n• Under Wood's lamp examination, tinea versicolor shows a pale yellow fluorescence, not blue-green (which is typically seen in erythrasma or tinea capitis).\n• Azoles and selenium sulfide are first-line topical treatments; recurrence is very common.",
+    "image": "/images/dermatology/ch16_fig2.png"
+  },
+  {
+    "id": 4,
+    "question": "Which of the following organisms causes hard black nodules over scalp hair?",
+    "options": [
+      "Piedraia hortae",
+      "Trichosporon beigelii",
+      "Corynebacterium tenuis",
+      "Trichophyton tonsurans"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Piedraia hortae is the causative agent of black piedra, a fungal infection of the hair shaft.\n• It forms hard, dark, gritty, and superficial nodules on the hair shaft that can lead to hair fracture.\n• Trichosporon beigelii causes white piedra, and Corynebacterium tenuis causes trichomycosis axillaris."
+  },
+  {
+    "id": 5,
+    "question": "An 65-year-old male comes with complaints of an intensely pruritic lesion that started 6 days back. What is the diagnosis?",
+    "options": [
+      "Tinea corporis",
+      "Pityriasis rubra pilaris",
+      "Pityriasis versicolor",
+      "Piedra"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• An intensely pruritic lesion with sharp margins and central clearing is characteristic of tinea corporis.\n• Central resolution is a frequent finding in dermatophyte infections of the body.\n• Other options have distinct clinical presentations such as salmon-red plaques or hair shaft nodules.",
+    "image": "/images/dermatology/ch16_fig3.png"
+  },
+  {
+    "id": 6,
+    "question": "Which layer of the epidermis is primarily infected by dermatophytes?",
+    "options": [
+      "Stratum corneum",
+      "Stratum granulosum",
+      "Stratum basale",
+      "Stratum spinosum"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Dermatophytes are keratinophilic fungi that infect and survive exclusively in the dead keratinized layers of the skin, hair, and nails.\n• Specifically, the stratum corneum is the primary layer of the epidermis affected.\n• They do not invade deeper viable layers of the epidermis."
+  },
+  {
+    "id": 7,
+    "question": "A 23 year old patient presents with lesions in the groin as shown in the image below. Which of the following cannot be a cause of these lesions?",
+    "options": [
+      "Trichophyton",
+      "Microsporum",
+      "Aspergillus",
+      "Epidermophyton"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical presentation and annular groin plaque indicate tinea cruris, a dermatophytosis.\n• Dermatophytes are classified into three genera: Trichophyton, Microsporum, and Epidermophyton.\n• Aspergillus is a mold that causes opportunistic deep or necrotic infections and is not a dermatophyte causing tinea cruris.",
+    "image": "/images/dermatology/ch16_fig4.png"
+  },
+  {
+    "id": 8,
+    "question": "Shown below is the trichogram of a patient suffering from tinea capitis. Which of the following fungi is implicated here?",
+    "options": [
+      "Microsporum ferrugineum",
+      "Trichophyton tonsurans",
+      "Trichophyton canis",
+      "Microsporum audouinii"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The trichogram showing numerous fungal spores inside the hair shaft is suggestive of an endothrix type of tinea capitis.\n• Trichophyton tonsurans is the primary causative organism for endothrix tinea capitis with black dots.\n• Ectothrix infections are typically caused by Microsporum species.",
+    "image": "/images/dermatology/ch16_fig5.png"
+  },
+  {
+    "id": 9,
+    "question": "A 32-year-old cattle farmer presents with a painful lesion of the scalp for 2 weeks. What is the most likely diagnosis?",
+    "options": [
+      "Favus",
+      "Ectothrix",
+      "Kerion",
+      "Endothrix"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A painful, severe inflammatory mass on the scalp with thick crusting and matting of hair is characteristic of a kerion.\n• It represents a severe zoophilic dermatophyte inflammatory response, most commonly caused by Trichophyton verrucosum and T. mentagrophytes.\n• Favus features cup-shaped yellow crusts called scutula.",
+    "image": "/images/dermatology/ch16_fig6.png"
+  },
+  {
+    "id": 10,
+    "question": "A 10-year-old child presents with hair loss. The hair loss is patchy as shown in the image below. Black dots are noted in areas of hair loss. Which of the following types of tinea is this child suffering from?",
+    "options": [
+      "Ectothrix",
+      "Endothrix",
+      "Kerion",
+      "Favus"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Patchy hair loss with black dots visible in the affected areas is diagnostic of endothrix tinea capitis.\n• Black dots are formed by hair shafts breaking off at the skin surface due to intrapilary fungal growth.\n• It is most commonly caused by Trichophyton tonsurans and T. violaceum.",
+    "image": "/images/dermatology/ch16_fig7.png"
+  },
+  {
+    "id": 11,
+    "question": "Which of the following is associated with tinea incognito?",
+    "options": [
+      "Trichophyton tonsurans",
+      "Corticosteroids",
+      "Antimycotic drugs",
+      "Microsporum canis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Tinea incognito is an atypical clinical presentation of a dermatophyte infection resulting from inappropriate treatment with topical corticosteroids.\n• Steroids suppress inflammation without clearing the fungus, altering the classical morphology and making diagnosis difficult.\n• Proper treatment requires stopping the corticosteroid and using appropriate antifungal agents."
+  },
+  {
+    "id": 12,
+    "question": "A college student presents to the dermatology OPD with a pruritic lesion on his left foot for 5 days. Which is the most common causative organism for this condition?",
+    "options": [
+      "Trichophyton rubrum",
+      "Trichophyton tonsurans",
+      "Epidermophyton floccosum",
+      "Trichophyton interdigitale"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The presentation is suggestive of tinea pedis (athlete's foot).\n• Trichophyton rubrum is the most common causative agent, responsible for approximately 70% of cases.\n• Other causes include Trichophyton interdigitale and Epidermophyton floccosum."
+  },
+  {
+    "id": 13,
+    "question": "Which of the following is known as Dhobi's itch?",
+    "options": [
+      "Tinea corporis",
+      "Tinea cruris",
+      "Tinea barbae",
+      "Tinea capitis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Dhobi's itch is the common clinical term for tinea cruris, a dermatophyte infection of the groin.\n• It is frequently caused by Trichophyton rubrum, T. interdigitale, and Epidermophyton floccosum.\n• It typically presents as an erythematous, pruritic, well-demarcated plaque in the crural folds."
+  },
+  {
+    "id": 14,
+    "question": "An 11-year-old child presented with a pruritic lesion as shown. Which of the following is the drug of choice for this condition?",
+    "options": [
+      "Terbinafine",
+      "Griseofulvin",
+      "Fluconazole",
+      "Selenium sulphide shampoo"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The presentation is consistent with tinea capitis affecting a child.\n• Griseofulvin is traditionally considered the drug of choice for tinea capitis in children, particularly when caused by Microsporum species.\n• Oral terbinafine serves as an alternative first-line option.",
+    "image": "/images/dermatology/ch16_fig8.png"
+  },
+  {
+    "id": 15,
+    "question": "What test is used to diagnose the given condition?",
+    "options": [
+      "Gram's stain",
+      "KOH mount",
+      "Tissue smear",
+      "Wood's lamp"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The condition described/shown is a superficial dermatophyte infection such as tinea faciei or corporis.\n• KOH mount is the rapid diagnostic test of choice to demonstrate fungal hyphae and elements from skin scrapings.\n• It dissolves keratin, leaving the fungal elements clearly visible under microscopy.",
+    "image": "/images/dermatology/ch16_fig9.png"
+  },
+  {
+    "id": 16,
+    "question": "A 33-year-old man presented with a circular, pruritic and scaly lesion on his trunk. A lactophenol cotton blue mount of the scrapings from the lesion showed the following. What is the most probable causative organism?",
+    "options": [
+      "Trichophyton",
+      "Microsporum",
+      "Epidermophyton",
+      "Any of the above"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The microscopic slide showing smooth-walled, club-shaped macroconidia without microconidia is indicative of Epidermophyton species.\n• Epidermophyton floccosum infects the skin and nails but characteristically does not infect hair.\n• It is a major etiologic agent of tinea cruris and tinea corporis.",
+    "image": "/images/dermatology/ch16_fig10.png"
+  },
+  {
+    "id": 17,
+    "question": "A patient who was diagnosed with kerion now presents with new-onset vesicular eruptions on his fingers. Which of the following is incorrect regarding these lesions?",
+    "options": [
+      "Lesions are extremely pruritic and maybe tender",
+      "It is a form of allergic response",
+      "Responds well to topical corticosteroids",
+      "Dermatophytes can't be demonstrated from this lesion"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The vesicular eruptions on the hands represent a dermatophytid (-id) reaction, which is an immune/allergic response to fungal antigens from a primary site of infection like a kerion.\n• Fungi cannot be cultured or demonstrated from these sterile id lesions.\n• While eruptions are refractory to topical corticosteroids alone, they resolve rapidly once the primary fungal infection is effectively treated."
+  },
+  {
+    "id": 18,
+    "question": "Tinea unguium is a dermatophyte infection of ______.",
+    "options": [
+      "Nail fold",
+      "Nail plate",
+      "Periungual region",
+      "Cuticle"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Tinea unguium refers specifically to a dermatophytic fungal infection of the nail plate.\n• Onychomycosis is a broader term encompassing all fungal nail infections, including those by non-dermatophytes and yeasts.\n• Trichophyton rubrum is the most common pathogen responsible for this condition."
+  },
+  {
+    "id": 19,
+    "question": "What is the correct treatment regimen for the condition shown?",
+    "options": [
+      "Oral griseofulvin for 3 weeks",
+      "Oral griseofulvin for 6 weeks",
+      "Oral terbinafine for 12 weeks",
+      "Oral terbinafine for 24 weeks"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The clinical presentation is onychomycosis of the toenails.\n• First-line systemic therapy for toenail onychomycosis is oral terbinafine 250 mg/day for 12 weeks.\n• Griseofulvin is a second-line option requiring longer treatment duration.\n• Topical treatments are reserved for mild distal subungual involvement or superficial white onychomycosis.",
+    "image": "/images/dermatology/ch16_fig11.png"
+  },
+  {
+    "id": 20,
+    "question": "Which of the following statements is correct with respect to Perlèche?",
+    "options": [
+      "Inflammation around the nail involving the nail folds",
+      "White creamy patch over tongue",
+      "Cobbled appearance of tongue",
+      "Soreness and cracking at the angles of the mouth"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Perlèche, also known as angular cheilitis, is a form of oral mucosal candidiasis.\n• It presents with soreness, erythema, and cracking at the angles of the mouth.\n• Predisposing factors include poor dental hygiene, nutritional deficiencies, and persistent moisture from drooling or licking lips.\n• Candida species are the most common causative organisms."
+  },
+  {
+    "id": 21,
+    "question": "Which type of oral mucosal candidiasis does not present with a white patch?",
+    "options": [
+      "Chronic atrophic candidiasis",
+      "Chronic hyperplastic candidiasis",
+      "Chronic pseudomembranous candidiasis",
+      "Acute pseudomembranous candidiasis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Oral candidiasis presents in various clinical forms.\n• Chronic atrophic candidiasis typically presents with red, erythematous patches rather than white plaques.\n• Acute and chronic pseudomembranous candidiasis as well as hyperplastic candidiasis present with characteristic white patches or plaques.\n• Denture-related stomatitis is a common manifestation of chronic atrophic candidiasis."
+  },
+  {
+    "id": 22,
+    "question": "A 32-year-old man presents with reddish-pink, non-scaly, itchy and moist patches in his left armpit. Small, superficial, white pustules are observed adjacent to the patches. What is the most likely diagnosis?",
+    "options": [
+      "Candidal Balanitis",
+      "Candidal Intertrigo",
+      "Oropharyngeal candidiasis",
+      "Candidal Paronychia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The clinical description of erythematous, moist patches with satellite pustules in intertriginous areas like the axilla is diagnostic of candidal intertrigo.\n• It commonly affects skin folds such as the axillae, inframammary folds, groin, and toe webs.\n• Marked maceration and superficial pustules that rupture to form erosions are characteristic.\n• Differential diagnoses like tinea corporis and psoriasis usually display prominent scaling."
+  },
+  {
+    "id": 23,
+    "question": "A patient presents with the following lesion. Which is the diagnosis?",
+    "options": [
+      "Oriental sore",
+      "Lupus vulgaris",
+      "Chromoblastomycosis",
+      "Kerion"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The lesion demonstrated is the classic 'volcano sign' seen in cutaneous leishmaniasis, also known as Oriental sore or Delhi boil.\n• The lesion typically begins as a non-tender papule that enlarges and central ulceration occurs with an erythematous raised border.\n• Old World leishmaniasis is caused by Leishmania donovani, L. major, and L. tropica.\n• Transmission occurs through the bite of infected Phlebotomus sandflies.",
+    "image": "/images/dermatology/ch16_fig12.png"
+  },
+  {
+    "id": 24,
+    "question": "A 30-year-old farmer presents with firm, painless nodules with purulent discharge on his left foot for 10 days. What is the likely diagnosis?",
+    "options": [
+      "Sporotrichosis",
+      "Chromoblastomycosis",
+      "Mycetoma",
+      "Oriental sores"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The clinical presentation of painless subcutaneous nodules with discharging sinuses containing granules is characteristic of mycetoma.\n• Mycetoma can be eumycetoma (caused by fungi) or actinomycetoma (caused by filamentous bacteria).\n• The lesions typically break down and form draining sinuses with purulent discharge.\n• Common sites of involvement include the foot and lower extremities in agricultural workers."
+  },
+  {
+    "id": 25,
+    "question": "A patient presents with multiple hypertrophic plaques on his left leg for 6 months. History reveals that the lesions started as warty papules and progressed to the current state. On examination, several satellite lesions noted. Skin biopsy from the lesion is shown below. What is the diagnosis?",
+    "options": [
+      "Chromoblastomycosis",
+      "Sporotrichosis",
+      "Phaeohyphomycosis",
+      "Mycetoma"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The skin biopsy showing golden-brown, thick-walled muriform or sclerotic cells (Medlar bodies) is pathognomonic for chromoblastomycosis.\n• Chromoblastomycosis is a chronic fungal infection of the skin and subcutaneous tissue caused by pigmented fungi like Fonsecaea and Phialophora.\n• Lesions typically begin as warty papules and progress slowly over months to years into hypertrophic, cauliflower-like plaques.\n• Satellite lesions often develop due to scratching and autoinoculation.",
+    "image": "/images/dermatology/ch16_fig13.png"
+  },
+  {
+    "id": 26,
+    "question": "A patient presents with the following lesions. What is the most likely diagnosis?",
+    "options": [
+      "Lichen planus",
+      "Sporotrichosis",
+      "Chromoblastomycosis",
+      "Tinea circinata"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The image demonstrates a linear chain of subcutaneous nodules along the lymphatic drainage, which is characteristic of sporotrichosis ('rose gardener's disease').\n• It is caused by the dimorphic fungus Sporothrix schenckii.\n• Infection typically occurs via minor skin trauma involving rose thorns or sphagnum moss.\n• The classic presentation involves a primary cutaneous lesion followed by nodular lymphangitis.",
+    "image": "/images/dermatology/ch16_fig14.png"
+  },
+  {
+    "id": 27,
+    "question": "Which of the following is the vector of Chiclero ulcer?",
+    "options": [
+      "Phlebotomus",
+      "Lutzomyia",
+      "Reduviid",
+      "Trombiculid"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Chiclero ulcer is a form of New World cutaneous leishmaniasis affecting forest workers.\n• The vector for New World leishmaniasis is the Lutzomyia sandfly.\n• In contrast, Phlebotomus sandflies are the vectors for Old World leishmaniasis.\n• Lesions frequently involve the ear pinna and can lead to cartilage destruction."
+  },
+  {
+    "id": 28,
+    "question": "A 20-year-old man from Jaipur presented with an erythematous nodule on the cheek with central crusting. What is the most likely diagnosis?",
+    "options": [
+      "Systemic lupus erythematosus",
+      "Lupus vulgaris",
+      "Chilblain",
+      "Cutaneous leishmaniasis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "An erythematous nodule with central crusting and ulceration in an endemic region like Jaipur is characteristic of cutaneous leishmaniasis.\n• Diascopy of the lesion typically reveals 'apple jelly nodules'.\n• The condition is transmitted by sandfly bites and presents as a chronic localized skin ulcer or plaque.\n• Central crusting over an indurated base is a hallmark sign."
+  },
+  {
+    "id": 29,
+    "question": "A 36-year-old male patient from Bihar comes with complaints of hypopigmented macules over the trunk and face. The nerves and sensations are found to be normal and there is no visible scaling. The patient gives a history of prolonged fever 2 years back for which was treated. What is the drug of choice for this condition?",
+    "options": [
+      "Multidrug therapy for leprosy",
+      "Amphotericin B deoxycholate",
+      "Sodium stibogluconate",
+      "Miltefosine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The clinical history of prior visceral leishmaniasis (kala-azar) treated 2 years ago followed by the development of hypopigmented macules and nodules indicates Post-Kala-Azar Dermal Leishmaniasis (PKDL).\n• Miltefosine is the preferred oral treatment option for PKDL.\n• The condition must be differentiated from leprosy (which features sensory loss) and tinea versicolor (which features scaling).\n• PKDL acts as a persistent reservoir for the parasite in endemic communities."
+  }
+]

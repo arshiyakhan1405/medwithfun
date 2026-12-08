@@ -1,0 +1,149 @@
+[
+  {
+    "id": 1,
+    "question": "An alcoholic patient presented with itchy lesions as shown in the image, He also has a red-colored beefy tongue. Which of the following histories would you like to additionally ask/elicit in this patient?",
+    "options": [
+      "Ask for diarrhea and history of memory loss",
+      "Ask for diarrhea, thiamine deficiency features, and detailed dietary history",
+      "History of allergy",
+      "Ask for diarrhea and conjunctivitis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The presentation of itchy lesions, a red beefy tongue, and a history of alcoholism is suggestive of pellagra (niacin/vitamin B3 deficiency).\n• Pellagra presents with 4 Ds: Diarrhea, Dermatitis, Dementia, and Death.\n• Eliciting a history of diarrhea and memory loss helps support the diagnosis alongside dietary history and alcoholism.",
+    "image": "/images/pyqs/ch39_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "A patient presented with symptoms of delayed adaptation to vision in dark places, gritty sensation in the eyes, dry eyes, and softening of the cornea. What is the likely deficiency in this case?",
+    "options": [
+      "Retinoic acid",
+      "Riboflavin",
+      "Niacin",
+      "Pantothenic acid"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Impaired dark adaptation (night blindness/nyctalopia), dry eyes (xerophthalmia), Bitot's spots, and corneal softening (keratomalacia) are classic signs of Vitamin A deficiency.\n• Retinoic acid is the active form of vitamin A involved in gene expression and tissue differentiation, while retinal is needed for vision."
+  },
+  {
+    "id": 3,
+    "question": "You are conducting an experiment on mitochondrial respiration. You add malate/pyruvate and respiration is normal. You add succinate and respiration is normal. When you add another substance in the presence of pyruvate/succinate and malate, respiration is blocked. Which of the following substances is most likely added?",
+    "options": [
+      "Rotenone",
+      "Antimycin A",
+      "Oligomycin",
+      "2,4-dinitrophenol"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Normal respiration with both Complex I substrates (pyruvate/malate) and Complex II substrates (succinate) means the entire electron transport chain and ATP synthesis are fully functioning.\n• Oligomycin is an ATP synthase (Complex V) inhibitor that blocks both oxidation and phosphorylation by preventing proton flow, thereby stopping respiration completely."
+  },
+  {
+    "id": 4,
+    "question": "A patient presented with tendon xanthomas. His lipid profile showed serum cholesterol levels to be 283 mg/dL and serum LDL to be 202 mg/dL. He was started on lovastatin. What is the likely diagnosis?",
+    "options": [
+      "Familial hypercholesterolemia",
+      "Tangier's disease",
+      "Lipoprotein lipase deficiency",
+      "Familial hyperchylomicronemia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical presentation of tendon xanthomas combined with significantly elevated serum cholesterol (>240 mg/dL) and elevated LDL (>190 mg/dL) is characteristic of familial hypercholesterolemia.\n• Familial hypercholesterolemia is an inherited disorder caused by defects in LDL receptors, leading to decreased clearance of LDL and cholesterol."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following glycosaminoglycans (GAGs) are responsible for corneal transparency?",
+    "options": [
+      "Keratan sulfate",
+      "Chondroitin sulfate",
+      "Heparan sulfate",
+      "Hyaluronic acid"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Keratan sulfate is a glycosaminoglycan found between collagen fibrils in the cornea and plays a major role in maintaining corneal transparency.\n• It is a mucopolysaccharide composed of repeating disaccharide units of N-acetylglucosamine and galactose without uronic acid."
+  },
+  {
+    "id": 6,
+    "question": "A person who had dinner at 8 pm the previous night, tested his blood glucose levels at 7 am the next morning. What is the source of blood glucose in this case?",
+    "options": [
+      "Hepatic glycogenolysis",
+      "Hepatic gluconeogenesis",
+      "Muscle glycogenolysis",
+      "Dietary glucose"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Following an overnight fast of roughly 11 hours (from 8 pm to 7 am), blood glucose levels are primarily maintained by hepatic glycogenolysis.\n• Liver glycogen stores typically provide blood glucose for up to 18 hours after a meal before becoming depleted, after which gluconeogenesis becomes the major source."
+  },
+  {
+    "id": 7,
+    "question": "A patient who has been diagnosed with multiple gastrointestinal polyps and carcinoma, with a positive family history/history of hereditary non-polyposis colon carcinoma has a defect in which of the following?",
+    "options": [
+      "Mismatch repair",
+      "Nucleotide excision repair",
+      "Base excision repair",
+      "Point mutation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Hereditary non-polyposis colon cancer (HNPCC or Lynch syndrome) is caused by mutations in DNA mismatch repair genes such as MLH1 and MSH2.\n• Mismatch repair corrects single-nucleotide mismatches, insertions, and deletions introduced during DNA replication."
+  },
+  {
+    "id": 8,
+    "question": "The enzymes that convert pyruvate to acetyl CoA are given in the diagram. What are the enzymes marked as E1 and E2 respectively?",
+    "options": [
+      "Pyruvate dehydrogenase and dihydrolipoyl transacetylase",
+      "Pyruvate carboxylase and dihydrolipoyl transacetylase",
+      "Pyruvate dehydrogenase and dihydrolipoyl dehydrogenase",
+      "Pyruvate carboxylase and dihydrolipoyl dehydrogenase"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The pyruvate dehydrogenase complex consists of three main enzyme components: E1 (pyruvate dehydrogenase), E2 (dihydrolipoyl transacetylase), and E3 (dihydrolipoyl dehydrogenase).\n• E1 catalyzes the decarboxylation of pyruvate, and E2 catalyzes the transfer of the acetyl group to coenzyme A via lipoamide.",
+    "image": "/images/pyqs/ch39_fig2.png"
+  },
+  {
+    "id": 9,
+    "question": "A young girl presented to the OPD for examination. She is tall and thin with slender fingers, and dislocated lenses. Workup revealed cystathionine beta-synthase deficiency. Which amino acid supplement is required in this case?",
+    "options": [
+      "Cysteine",
+      "Methionine",
+      "Serine",
+      "Tyrosine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical features of tall stature, arachnodactyly, dislocated lenses (ectopia lentis), and cystathionine beta-synthase deficiency point to classic homocystinuria.\n• Since cystathionine beta-synthase deficiency prevents the conversion of homocysteine into cystathionine and cysteine, cysteine becomes an essential amino acid that must be supplemented."
+  },
+  {
+    "id": 10,
+    "question": "A patient presented with joint pain and on evaluation, urine turns black on standing. What is the likely enzyme deficiency?",
+    "options": [
+      "Homogentisic acid 1, 2 - dioxygenase",
+      "Tyrosine transaminase",
+      "Fumarylacetoacetate hydrolase",
+      "4-hydroxy-phenyl pyruvate dioxygenase"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Dark or black discoloration of urine upon standing combined with arthropathy is characteristic of alkaptonuria.\n• Alkaptonuria is caused by a deficiency in homogentisic acid 1,2-dioxygenase, leading to the accumulation and excretion of homogentisic acid."
+  },
+  {
+    "id": 11,
+    "question": "A 5-year-old boy presented with easy fatigability, irritability and inability to concentrate. Labs revealed the following findings a and b (light and oil immersion respectively) on the bone marrow aspiration. Which of the following is the most likely enzyme deficient in this condition?",
+    "options": [
+      "Hexosaminidase",
+      "Glucocerebrosidase",
+      "Sphingomyelinase",
+      "N-acetylglucosaminidase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical presentation and bone marrow findings demonstrating lipid-laden macrophages with a crumpled tissue paper appearance (Gaucher cells) are diagnostic of Gaucher's disease.\n• Gaucher's disease is caused by a deficiency of beta-glucocerebrosidase (glucosylceramidase).",
+    "image": "/images/pyqs/ch39_fig3.png"
+  },
+  {
+    "id": 12,
+    "question": "A farmer presented with loose stools and rashes over the sun-exposed areas. Careful diet history reveals a diet rich in maize. Which of the following deficiencies would you suspect?",
+    "options": [
+      "Niacin",
+      "Pyridoxine",
+      "Thiamine",
+      "Biotin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A maize-rich diet is deficient in niacin and tryptophan, and high levels of leucine further inhibit the conversion of tryptophan to niacin, resulting in pellagra.\n• Clinical findings of pellagra classically include dermatitis over sun-exposed areas (Casal's necklace), diarrhea, glossitis, and dementia."
+  }
+]

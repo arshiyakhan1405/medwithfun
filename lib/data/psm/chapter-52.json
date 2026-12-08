@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following public health centers do First Referral Units (FRUs) and non-FRUs belong to?",
+    "options": [
+      "Health and Wellness Center - PHC",
+      "Health and Wellness Center - Sub-Center",
+      "Sub-District Hospital",
+      "Community Health Center"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• First Referral Units (FRUs) and non-FRUs belong to Community Health Centers (CHCs).\n• The Indian Public Health Standards (IPHS) guidelines establish facility standards under the National Health Mission to improve infrastructure, human resources, drugs, diagnostics, and quality of care.\n• The 2022 IPHS update emphasizes comprehensive primary healthcare, workforce expansion, decentralized access, and universal health coverage."
+  },
+  {
+    "id": 2,
+    "question": "A district has a population of 20 lakhs. According to the IPHS 2022 guidelines, approximately how many beds should the district public health system have for this population?",
+    "options": [
+      "2000 essential, 4000 desirable",
+      "1000 essential, 2000 desirable",
+      "4000 essential, 8000 desirable",
+      "3000 essential, 6000 desirable"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• For a district population of 20,00,000, the district public health system should have 2000 essential and 4000 desirable beds.\n• IPHS 2022 norms recommend 1 bed per 1000 population as essential and 2 beds per 1000 population as desirable for district hospitals.\n• Total bed capacity encompasses tertiary care (medical colleges), secondary care (DH, SDH, CHCs), and primary care facilities in the district."
+  },
+  {
+    "id": 3,
+    "question": "You are involved in the planning for a hospital in your district. If you decide that the minimum number of essential beds is 50, what should the population of your district be, according to the IPHS 2022 guidelines?",
+    "options": [
+      "4 lakhs",
+      "5-10 lakhs",
+      "Less than 2 lakhs",
+      "3 lakhs"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• According to IPHS 2022 guidelines, a minimum of 50 essential beds is required for a district with a population of less than 2 lakhs.\n• District health service categorization scales bed requirements based on population tiers (e.g., < 2 lakhs requires 50 essential beds plus 15 emergency/daycare beds and 100 desirable beds)."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following is not true about district and sub-district hospitals?",
+    "options": [
+      "All districts need at least two district hospitals.",
+      "The minimum essential number of beds in a sub-district hospital is 100.",
+      "All districts do not need a sub-district hospital.",
+      "DNB training can be done in district hospitals."
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Every district should have at least one comprehensively functioning District Hospital (DH), not two.\n• District and sub-district hospitals provide secondary care services.\n• Districts with populations under 5 lakhs and a functional DH do not require a sub-district hospital (SDH); populations of 5-10 lakhs can have one SDH, and > 10 lakhs can have 1 SDH per 10 lakh population."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following is the correct statement regarding Community Health Centers (CHCs)?",
+    "options": [
+      "Non-FRU CHCs should have 50 essential beds.",
+      "Non-FRU CHCs can be located in urban areas.",
+      "FRU-CHCs can be located in rural areas.",
+      "Elective surgeries will not be performed at FRU-CHCs."
+    ],
+    "correctAnswer": 2,
+    "explanation": "• FRU-CHCs (First Referral Unit - Community Health Centers) can be located in rural as well as urban areas.\n• Non-FRU CHCs are located in rural areas and provide preventive, promotive, and basic curative services.\n• FRU-CHCs provide specialized services, elective surgeries, and emergency care."
+  },
+  {
+    "id": 6,
+    "question": "What is the essential number of beds in a non-First Referral Unit CHC (non-FRU-CHC)?",
+    "options": [
+      "60",
+      "50",
+      "20",
+      "30"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The essential number of beds in a non-First Referral Unit CHC (non-FRU-CHC) is 30 beds.\n• Similarly, Rural FRU CHCs also maintain 30 essential beds, whereas FRU-Urban CHCs maintain 50 beds."
+  },
+  {
+    "id": 7,
+    "question": "A rural hilly area has a population of 40,000. How many Primary Health Centers (PHCs) should it have?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A rural hilly area with a population of 40,000 should have 2 Primary Health Centers (PHCs).\n• According to IPHS 2022 guidelines, hilly and tribal areas require one PHC for every 20,000 population (compared to 30,000 in plain areas)."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following health centers serves a population of 2.5-3 lakhs?",
+    "options": [
+      "Urban HWC-PHC",
+      "HWC-PHC in plain areas",
+      "Polyclinic",
+      "HWC-PHC in hilly areas"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A polyclinic (Specialist UPHC/Polyclinic) serves a catchment population of 2.5 to 3 lakhs, covering 5 to 6 urban health and wellness centers (UHWC).\n• Urban HWC-PHCs serve around 50,000 population, while rural HWC-PHCs serve 20,000 in hilly/tribal areas and 30,000 in plain areas."
+  },
+  {
+    "id": 9,
+    "question": "All of the following surgical procedures can be conducted in a Primary Health Center (PHC) except ________.",
+    "options": [
+      "Vasectomy",
+      "Cholecystectomy",
+      "Incision and drainage of abscesses",
+      "Hydrocelectomy"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Cholecystectomy is a major surgical procedure and is not conducted at a PHC.\n• PHC surgical procedures include minor procedures such as wound suturing, incision and drainage of abscesses, vasectomy, tubectomy, and hydrocelectomy (in PHCs with a functional minor OT)."
+  },
+  {
+    "id": 10,
+    "question": "You are a medical officer in an Urban Health and Wellness Center (UHWC). The population of the place is 10,000. How many ASHA workers are needed for your UHWC?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• For an urban area population of 10,000 associated with a UHWC, 5 ASHA workers are needed.\n• Urban Health and Wellness Centers (UHWCs) require 1 ASHA per 2,000 population and 1 ANM per 10,000 population."
+  },
+  {
+    "id": 11,
+    "question": "You are posted as a medical officer in a rural Health and Wellness Center - Primary Health Center (HWC-PHC). According to the IPHS 2022 guidelines, which of the following is incorrect regarding the essential manpower required for this PHC?",
+    "options": [
+      "2 staff nurses",
+      "1 pharmacist",
+      "1 laboratory technician",
+      "1 ophthalmologist"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Specialists like ophthalmologists are not part of the essential manpower for a standard PHC; they are included in polyclinics or higher-level hospitals.\n• Essential staff for an HWC-PHC under IPHS 2022 includes 1 Medical Officer (MBBS), 2 staff nurses, 1 pharmacist, 1 lab technician, and other supporting personnel."
+  }
+]

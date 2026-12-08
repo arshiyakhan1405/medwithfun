@@ -1,0 +1,499 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following disorders is caused due to abnormal folding of proteins?",
+    "options": [
+      "Cirrhosis",
+      "Creutzfeldt-Jakob disease",
+      "Nephritic syndrome",
+      "Sickle cell anemia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Creutzfeldt-Jakob disease (CJD) is a prion disease caused by the abnormal folding of proteins.\n• It leads to higher cortical function deficits and can be acquired through iatrogenic routes like corneal transplants, EEG electrode implantation, or contaminated human growth hormone."
+  },
+  {
+    "id": 2,
+    "question": "A 65-year-old male patient with chronic fatigue and lymphadenopathy presents to the outpatient department. His peripheral smear shows the presence of smudge cells. Which of the following additional investigations will you do to arrive at a diagnosis?",
+    "options": [
+      "Polymerase chain reaction",
+      "Fluorescent in situ hybridization",
+      "Flow cytometry",
+      "Cytogenetics"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Presence of smudge cells on a peripheral smear in an elderly patient points towards Chronic Lymphocytic Leukemia (CLL).\n• Immunophenotyping using flow cytometry is the gold standard investigation to confirm CLL (typically positive for CD19, CD20, CD23, and CD5)."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following statements is true about blood products?",
+    "options": [
+      "Platelets is stored between 20°C to 24°C with a shelf life of 5 days.",
+      "Cryoprecipitate is stored at -20°C with a shelf life of 6 months",
+      "Packed red cells stored with adenine, glucose, mannitol and saline is stored between -5°C to -15°C with a shelf life of 5 weeks",
+      "Fresh frozen plasma is stored between -5°C to -15°C with a shelf life of 2 years"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Platelet concentrates are stored at 20°C to 24°C with continuous gentle agitation and have a shelf life of 5 days.\n• Storage at room temperature necessitates agitation to maintain viability, prevent clumping, and facilitate gas exchange."
+  },
+  {
+    "id": 4,
+    "question": "A patient with lytic lesions on the skull is suspected of a diagnosis of Langerhan cell histiocytosis. Which of the following is a characteristic finding on electron microscopy?",
+    "options": [
+      "Histiocytes",
+      "Birbeck granules",
+      "Eosinophils",
+      "Giant cells"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Birbeck granules are characteristic tennis racket-like cytoplasmic organelles found on electron microscopy in Langerhans cell histiocytosis.\n• They contain the protein langerin (CD207) and are diagnostic for this condition."
+  },
+  {
+    "id": 5,
+    "question": "Identify the mode of inheritance from the pedigree chart given below.",
+    "options": [
+      "Autosomal dominant",
+      "Autosomal recessive",
+      "Pseudodominant inheritance",
+      "Incomplete penetrance"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The provided pedigree chart demonstrates an autosomal dominant mode of inheritance.\n• Autosomal dominant conditions manifest in the heterozygous state, with at least one affected parent, and both males and females being affected equally."
+  },
+  {
+    "id": 6,
+    "question": "Match the following disorders with their genetic abnormalities.",
+    "options": [
+      "1-a, 2-d, 3-b, 4-c",
+      "1-c, 2-a, 3-b, 4-d",
+      "1-b, 2-d, 3-a, 4-c",
+      "1-c, 2-b, 3-a, 4-d"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Trinucleotide repeat expansion is seen in Huntington chorea.\n• Trisomy 18 causes Edward syndrome.\n• Trisomy 13 causes Patau syndrome.\n• Hb beta chain Glu to Val mutation causes Sickle cell anemia."
+  },
+  {
+    "id": 7,
+    "question": "Most specific indicator of alcohol-induced liver dysfunction is",
+    "options": [
+      "Serum bilirubin",
+      "GGT",
+      "SGOT",
+      "SGPT"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Gamma-glutamyl transferase (GGT) is a sensitive and prominent marker used to screen and monitor alcohol-induced liver dysfunction due to induction of hepatic microsomal GGT by chronic alcohol intake."
+  },
+  {
+    "id": 8,
+    "question": "Most common cause of adrenal incidentaloma is",
+    "options": [
+      "Subclinical Cushing's syndrome",
+      "Aldosterone producing adenoma",
+      "Pheochromocytoma",
+      "Non-functioning adenoma"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The majority of adrenal incidentalomas discovered during imaging are benign, non-functioning cortical adenomas."
+  },
+  {
+    "id": 9,
+    "question": "A patient on long term hemodialysis due to renal failure is likely to develop which type of amyloidosis?",
+    "options": [
+      "Amyloid light chain (AL)",
+      "Amyloid A (AA)",
+      "Amyloid beta 2 microglobulin (Ab2M)",
+      "Amyloid transthyretin (ATTR)"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Patients on long-term hemodialysis accumulate beta2-microglobulin, which cannot be effectively filtered by certain dialysis membranes.\n• This leads to its deposition in joints, tendons, and ligaments, causing dialysis-related amyloidosis (e.g., carpal tunnel syndrome)."
+  },
+  {
+    "id": 10,
+    "question": "Given below is an electron microscopy image of a cell. Identify the cell.",
+    "options": [
+      "Target cell",
+      "Hairy cell",
+      "Gaucher cell",
+      "Sickle cell"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The electron microscopic image shows characteristic fine cytoplasmic projections (hair-like extensions) typical of a hairy cell in hairy cell leukemia.",
+    "image": "/images/pyqs/ch88_fig1.png"
+  },
+  {
+    "id": 11,
+    "question": "Which of the following statements is true regarding the immunological abnormality that is seen with the lack of CD40 in B cells is?",
+    "options": [
+      "Total lack of natural killer cells",
+      "Lack of CD8 mediated cytotoxicity",
+      "Decrease in IgG and increase in IgM",
+      "Inability of neutrophils to fight against infections"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Lack of CD40 or its ligand results in Hyper-IgM syndrome due to defective class switching in B cells.\n• Patients present with very low or absent IgG, IgA, and IgE, but normal or elevated IgM levels, leading to recurrent pyogenic infections."
+  },
+  {
+    "id": 12,
+    "question": "Match the following:",
+    "options": [
+      "1-b, 2-d, 3-a, 4-c",
+      "1-d, 2-b, 3-c, 4-a",
+      "1-a, 2-b, 3-c, 4-d",
+      "1-a, 2-b, 3-d, 4-c"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Silicosis is associated with a crazy-paving pattern on HRCT.\n• Mesothelioma is linked to malignant pleural effusion without mediastinal shift.\n• Caplan syndrome is rheumatoid pneumoconiosis initially described in coal workers."
+  },
+  {
+    "id": 13,
+    "question": "A 28-year-old female presenting with 36 weeks of gestation, underwent a C-Section for placenta accreta spectrum. During the procedure, there was profuse bleeding and she was transfused blood according to the massive blood transfusion protocol. Which of the following is not seen after a massive blood transfusion?",
+    "options": [
+      "Hypomagnesemia",
+      "Hypokalemia",
+      "Hypocalcemia",
+      "Hypothermia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Massive blood transfusion typically leads to hyperkalemia due to potassium leakage from stored RBCs over time, rather than hypokalemia.\n• Other recognized complications include hypocalcemia (due to citrate toxicity), hypothermia, and dilutional coagulopathy."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following are the true statements about amyloidosis?",
+    "options": [
+      "2,3,4",
+      "1,3,4",
+      "1,2,3",
+      "1,2,4"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Amyloidosis is characterized by extracellular deposition of misfolded fibrillar proteins with cross-beta-pleated sheet conformation.\n• The term 'amyloid' was originally coined due to a mistaken belief that these deposits were composed of starch."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following is an anti-apoptotic factor?",
+    "options": [
+      "PUMA",
+      "BAD",
+      "BAK",
+      "MCL1"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• MCL1, along with BCL2 and BCL-XL, belongs to the anti-apoptotic family of BCL-2 proteins.\n• PUMA, BAD, and BAK are pro-apoptotic factors."
+  },
+  {
+    "id": 16,
+    "question": "Thymus is designed to recognize the MHC molecules presented to it and distinguish the cells as self and foreign. Which gene is responsible for this?",
+    "options": [
+      "NOTCH1",
+      "E2A",
+      "Rag 1/2",
+      "AIRE"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The AIRE (AutoImmune REgulator) gene is essential for central tolerance in the thymus, facilitating negative selection of self-reactive T cells.\n• Mutations in AIRE result in autoimmune polyendocrinopathy-candidiasis-ectodermal dystrophy (APECED)."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following are the features of necrosis?",
+    "options": [
+      "1,2,4",
+      "1,2,3",
+      "2,3,4",
+      "1,3,4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Necrosis features disrupted cell membranes, cellular swelling, and induction of acute local inflammation.\n• Morphologically, it shows increased eosinophilia, nuclear pyknosis, karyorrhexis, and karyolysis."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following is not essential in the workup of a mosaic Turner syndrome?",
+    "options": [
+      "Anti-nuclear antibodies",
+      "Glucose tolerance test",
+      "Audiometry",
+      "Echocardiography"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Anti-nuclear antibodies (ANA) are not routinely indicated in the baseline workup of Turner syndrome.\n• Essential evaluations include screening for cardiac anomalies (echocardiography/MRI), renal anomalies, hearing deficits (audiometry), and metabolic screening."
+  },
+  {
+    "id": 19,
+    "question": "Most common genetic cause of hypercoagulability is",
+    "options": [
+      "Factor V Leiden mutation",
+      "Protein C deficiency",
+      "Antithrombin III deficiency",
+      "G20210A prothrombin gene mutation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Factor V Leiden mutation is the most frequent inherited cause of hypercoagulability, rendering Factor V resistant to inactivation by activated Protein C."
+  },
+  {
+    "id": 20,
+    "question": "Identify the histopathological image.",
+    "options": [
+      "Elastic fibres",
+      "Routine HPE",
+      "Amyloidosis",
+      "Collagen"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The provided histopathological slide demonstrates Congo red staining, characterized by apple-green birefringence under polarized light, diagnostic of amyloidosis.",
+    "image": "/images/pyqs/ch88_fig2.png"
+  },
+  {
+    "id": 21,
+    "question": "BRCA 1 gene is associated with",
+    "options": [
+      "1,2,3",
+      "1,3,4",
+      "2,3,4",
+      "1,2,4"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• BRCA1 is a tumor suppressor gene involved in homologous recombination and the repair of double-stranded DNA breaks.\n• Germline mutations significantly increase the lifetime risk of developing breast and ovarian cancers."
+  },
+  {
+    "id": 22,
+    "question": "A phlebotomist has been asked to take samples from a patient for multiple tests. Which of the following order of blood collection for testing will not contaminate the sample based on the additives present in the collecting tubes?",
+    "options": [
+      "Light blue -> Red -> Lavender -> Grey",
+      "Light blue -> Lavender -> Red -> Grey",
+      "Grey -> Red -> Light blue -> Lavender",
+      "Red -> Lavender -> Grey -> Light blue"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The CLSI-recommended order of draw prevents additive cross-contamination: blood cultures/citrate (light blue) -> serum tubes (red) -> heparin -> EDTA (lavender) -> glycolytic inhibitor (grey)."
+  },
+  {
+    "id": 23,
+    "question": "A transbronchial biopsy of a patient with fever, cough and weight loss shows the findings of the biopsy below. Which of the following chemical mediators are involved in its pathogenesis?",
+    "options": [
+      "IFN gamma",
+      "Bradykinin",
+      "C5a",
+      "Prostaglandin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Interferon-gamma (IFN-γ) is the principal cytokine driving macrophage activation, epithelioid cell transformation, and multinucleated giant cell formation in granulomatous inflammation.",
+    "image": "/images/pyqs/ch88_fig3.png"
+  },
+  {
+    "id": 24,
+    "question": "A patient with rapidly progressive renal failure (RPRF) presents with crescentic glomerulonephritis which is found to be pauci-immune. Which of the following antibodies are involved in this condition?",
+    "options": [
+      "ANA",
+      "ANCA",
+      "Anti-GBM",
+      "Anti-PLA2R"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Antineutrophil cytoplasmic antibodies (ANCA) are strongly associated with pauci-immune crescentic glomerulonephritis (e.g., granulomatosis with polyangiitis and microscopic polyangiitis)."
+  },
+  {
+    "id": 25,
+    "question": "Sickle cells have",
+    "options": [
+      "High mechanical fragility and high osmotic fragility",
+      "High mechanical fragility and low osmotic fragility",
+      "Low mechanical fragility and high osmotic fragility",
+      "Low mechanical fragility and low osmotic fragility"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Sickle red blood cells are rigid and less deformable, leading to high mechanical fragility and increased susceptibility to shear stress and destruction.\n• Conversely, they exhibit lower osmotic fragility due to increased resistance to swelling in hypotonic solutions."
+  },
+  {
+    "id": 26,
+    "question": "B cells express IgM and IgD antibodies at the same time due to which phenomenon?",
+    "options": [
+      "Somatic hypermutation",
+      "Alternative RNA splicing",
+      "Affinity maturation",
+      "Allelic exclusion"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Co-expression of surface IgM and IgD on mature naïve B cells is achieved through alternative RNA splicing of a primary mRNA transcript containing both Cμ and Cδ constant regions."
+  },
+  {
+    "id": 27,
+    "question": "A 75-year-old woman with diabetes and hypertension has a biopsy of her heart that is shown below. What is the diagnosis?",
+    "options": [
+      "Dilated cardiomyopathy",
+      "Restrictive cardiomyopathy",
+      "Hypertrophic obstructive cardiomyopathy",
+      "Atrial fibrillation"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Hyaline, eosinophilic extracellular deposits consistent with cardiac amyloidosis characteristically cause restrictive cardiomyopathy.",
+    "image": "/images/pyqs/ch88_fig4.png"
+  },
+  {
+    "id": 28,
+    "question": "A 62-year-old woman presents with a hard, irregular, fixed, and non-mobile lump in her breast. Her nipple is retracted, her skin is discolored, and her lymph nodes are enlarged. What does it mean if the tumor is luminal type A?",
+    "options": [
+      "ER+ / HER2 neu-, mild to moderate proliferation",
+      "ER+ / HER2 neu+",
+      "ER- / HER2 neu-",
+      "ER+ / HER2 neu-, high proliferation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Luminal A breast cancers are defined as ER-positive and/or PR-positive, HER2-negative, and characterized by a low Ki-67 proliferation index, making them hormone-responsive with a favorable prognosis."
+  },
+  {
+    "id": 29,
+    "question": "A 60-year-old vegetarian presents with fatigue and weakness that have been present for a few months. On physical examination, pallor is noted. Hemoglobin is 9 g/dL and MCV is increased at 110 fL. What is the most likely diagnosis?",
+    "options": [
+      "Iron deficiency anemia",
+      "Megaloblastic anemia",
+      "Aplastic anemia",
+      "Thalassemia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A vegetarian diet combined with macrocytic anemia (elevated MCV >100 fL) strongly suggests megaloblastic anemia, most commonly due to vitamin B12 deficiency."
+  },
+  {
+    "id": 30,
+    "question": "Which of the following proteins shows a marked increase in size in nephrotic syndrome on serum electrophoresis?",
+    "options": [
+      "Albumin",
+      "Alpha 2 globulin",
+      "Beta globulin",
+      "Gamma globulin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• In nephrotic syndrome, smaller plasma proteins are lost in urine while large globulins like alpha-2 macroglobulin are retained and increase in relative concentration, leading to a prominent alpha-2 band on serum protein electrophoresis."
+  },
+  {
+    "id": 31,
+    "question": "Seminomas are positive for which of the following immunohistochemistry markers?",
+    "options": [
+      "1, 2, 3",
+      "1, 2, 3, 4",
+      "2, 3, 4",
+      "1, 3, 4"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Seminomas are typically positive for germ cell and pluripotency markers including PLAP, OCT3/4, and KIT (CD117), while usually negative for cytokeratins and HCG (except for occasional syncytiotrophoblasts)."
+  },
+  {
+    "id": 32,
+    "question": "Match the following genes with their associated cancer types:",
+    "options": [
+      "1B, 2C, 3A, 4D",
+      "1C, 2D, 3A, 4B",
+      "1C, 2B, 3A, 4D",
+      "1A, 2B, 3D, 4C"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• KIT mutations are commonly associated with Gastrointestinal stromal tumors (GISTs).\n• KRAS mutations are prevalent in pancreatic cancer.\n• JAK2 mutations are linked to myeloproliferative disorders.\n• ALK rearrangements/mutations are found in certain lymphomas and lung cancers."
+  },
+  {
+    "id": 33,
+    "question": "Which of the following stains are used in the cervical smear below?",
+    "options": [
+      "Papanicolaou stain",
+      "Toluidene blue",
+      "H & E stain",
+      "Giemsa stain"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The Papanicolaou (Pap) stain is a polychromatic multichrome stain universally used for cervical cytology screening to highlight cellular maturation and abnormalities.",
+    "image": "/images/pyqs/ch88_fig5.png"
+  },
+  {
+    "id": 34,
+    "question": "A woman presents with a fixed nodule in her breast with nipple retraction. Biopsy shows HER2/neu positivity. What chromogen is responsible for the brown color in the immunohistochemical stain?",
+    "options": [
+      "FITC",
+      "Diaminobenzidine",
+      "Cyanate",
+      "Phycoerythrin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Diaminobenzidine (DAB) is the most widely utilized chromogen in immunohistochemistry, producing an insoluble brown precipitate upon reacting with horseradish peroxidase."
+  },
+  {
+    "id": 35,
+    "question": "Transferrin saturation is decreased in which of the following conditions?",
+    "options": [
+      "Hemosiderosis",
+      "Iron deficiency anemia",
+      "Hemochromatosis",
+      "Pernicious anemia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Transferrin saturation is characteristically decreased in iron deficiency anemia due to depleted iron stores and increased total iron-binding capacity (TIBC)."
+  },
+  {
+    "id": 36,
+    "question": "Post-orchiectomy, a patient's histopathology slide showed rods of Reinke's crystalloids. Which of the following conditions is associated with this?",
+    "options": [
+      "Gonadoblastoma",
+      "Sertoli cell tumor",
+      "Leydig cell tumor",
+      "Yolk sac tumor"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Reinke's crystalloids are eosinophilic, rod-shaped cytoplasmic inclusions found in Leydig cells and are pathognomonic when identified in Leydig cell tumors of the testis."
+  },
+  {
+    "id": 37,
+    "question": "Match the following genetic disorders with their inheritance patterns:",
+    "options": [
+      "A2, B4, C3, D1",
+      "A3, B4, C2, D1",
+      "A1, B4, C3, D2",
+      "A2, B4, C1, D3"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Cystic fibrosis is inherited in an autosomal recessive pattern.\n• Leber optic neuropathy follows mitochondrial inheritance.\n• Duchenne muscular dystrophy is X-linked recessive.\n• Myotonic dystrophy is autosomal dominant."
+  },
+  {
+    "id": 38,
+    "question": "Which of the following conditions will not show gastric acid secretion after the injection of pentagastrin?",
+    "options": [
+      "Normal healthy individual",
+      "Gastrinoma",
+      "Pernicious anemia",
+      "Duodenal ulcer"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Pernicious anemia involves autoimmune destruction of gastric parietal cells, resulting in achlorhydria and an absent acid secretory response to pentagastrin stimulation."
+  },
+  {
+    "id": 39,
+    "question": "You have a 55-year-old male patient with a history of infective endocarditis presents with high-grade fever, new-onset murmurs, and splinter hemorrhages. What is the correct way to collect blood culture samples?",
+    "options": [
+      "3 sets of culture samples, 2 from the peripheral lines and 1 from the affected valve with a gap of 30 minutes between the collection of each",
+      "2 samples, 1 from the periphery and 1 from atrium, with a gap of 30 minutes between the collection of each",
+      "1 from the periphery",
+      "1 from the blood and 1 from the urinary catheter"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• For suspected infective endocarditis, standard guidelines recommend collecting multiple sets of blood cultures (typically 3 sets) from separate peripheral venipuncture sites spaced over time to demonstrate continuous bacteremia."
+  },
+  {
+    "id": 40,
+    "question": "A 26-year-old patient presents with a history of headache, fever, and neck stiffness for several days. Cerebrospinal fluid (CSF) analysis reveals the following parameters: protein 62, glucose 20 mg/dl (plasma glucose 140 mg/dl), and white blood cells composed of lymphocytes. What is the most likely diagnosis?",
+    "options": [
+      "Coxsackievirus meningitis",
+      "HSV1 meningitis",
+      "Bacterial meningitis",
+      "Tubercular meningitis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A lymphocytic CSF pleocytosis coupled with markedly low CSF glucose relative to plasma glucose (hypoglycorrhachia) and elevated protein strongly points toward tubercular meningitis."
+  },
+  {
+    "id": 41,
+    "question": "The protease of V.cholera disrupts the extracellular part of which of the following proteins?",
+    "options": [
+      "Occludin",
+      "Integrin",
+      "Cadherin",
+      "Claudin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The protease of Vibrio cholerae cleaves occludin, which is a key transmembrane protein found in tight junctions (zonula occludens).\n• Disruption of tight junctions allows the leakage of fluids and electrolytes into the intestinal lumen, contributing to the profuse watery diarrhea characteristic of cholera.\n• Other tight junction proteins like claudins are not typically cleaved by this protease, and integrins or cadherins are involved in other forms of cell adhesion rather than tight junctions."
+  }
+]

@@ -1,0 +1,172 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following patients are at risk of developing chronic myeloid leukemia?",
+    "options": [
+      "A middle-aged man whose mother died of chronic myeloid leukemia",
+      "An oil-refinery worker with occupational benzene exposure for 20 years",
+      "A woman who underwent radiotherapy for carcinoma cervix",
+      "An elderly man who received chemotherapy for Hodgkin's lymphoma"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Exposure to a high dose of ionizing radiation is the only known risk factor for developing chronic myeloid leukemia (CML).\n• Radiation therapy for malignancy or nuclear accidents increases risk in a dose-dependent manner.\n• Low-dose radiation, familial associations, infections, or toxins (like benzene) are not known risk factors for CML."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following is true about the Philadelphia chromosome?",
+    "options": [
+      "Unbalanced translocation between short arm of chromosomes 9 and 22",
+      "Unbalanced translocation between long arm of chromosomes 9 and 22",
+      "Balanced translocation between short arm of chromosomes 9 and 22",
+      "Balanced translocation between long arm of chromosomes 9 and 22"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The Philadelphia chromosome is a balanced translocation between the long arm of chromosomes 9 and 22 [t(9;22)(q34;q11)].\n• It is present in the majority of patients with chronic myeloid leukemia (CML).\n• In this translocation, the ABL gene on chromosome 9 is translocated next to the BCR gene on chromosome 22, forming the BCR-ABL fusion gene."
+  },
+  {
+    "id": 3,
+    "question": "What is the most common sign in patients with chronic myeloid leukemia?",
+    "options": [
+      "Lymphadenopathy",
+      "Hepatomegaly",
+      "Splenomegaly",
+      "Weight loss"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Splenomegaly is the most common physical examination finding in patients with chronic myeloid leukemia (CML).\n• The majority of patients are initially asymptomatic and diagnosed incidentally on routine blood tests.\n• Clinical features can include anemia symptoms, hyperviscosity signs, high metabolism signs (night sweats, weight loss, gout), and organomegaly."
+  },
+  {
+    "id": 4,
+    "question": "Leukocyte alkaline phosphatase score is decreased in patients with all of the following except:",
+    "options": [
+      "Chronic myeloid leukemia",
+      "Paroxysmal nocturnal hemoglobinuria",
+      "Sickle cell anemia",
+      "Polycythemia vera"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Leukocyte alkaline phosphatase (LAP) score is increased in polycythemia vera and leukemoid reactions.\n• The LAP score is notably decreased in chronic myeloid leukemia and paroxysmal nocturnal hemoglobinuria.\n• A leukemoid reaction refers to extreme elevations in WBC (>50,000/mm3) due to reactive causes outside the marrow."
+  },
+  {
+    "id": 5,
+    "question": "In patients with chronic myeloid leukemia, which of the following are predominantly elevated in the peripheral smear?",
+    "options": [
+      "Segmented neutrophils",
+      "Metamyelocytes",
+      "Myelocytes",
+      "Band forms"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Myelocytes are predominantly elevated in the peripheral smear of patients with CML alongside other granulocytic precursors.\n• The clinical hallmark of CML is the uncontrolled production of mature and maturing granulocytes.\n• Granulocyte series in the smear include myeloblasts, myelocytes, metamyelocytes, band forms, and segmented neutrophils, with myelocytes often prominent."
+  },
+  {
+    "id": 6,
+    "question": "A 55-year-old man is found to have the following findings on a routine CBC. A subsequent peripheral smear is performed as shown below. A bone marrow aspiration study is planned for this patient. All of the following are likely to be seen on bone marrow except:",
+    "options": [
+      "Hypercellular bone marrow",
+      "Myeloid: Erythroid ratio of 15:1",
+      "Marrow blasts > 20%",
+      "Sea-blue histiocytes"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Marrow blasts greater than or equal to 20% indicate a blast crisis, not the chronic stable phase typically evaluated initially.\n• Bone marrow in CML characteristically shows marked hypercellularity due to increased granulocytic precursors.\n• The myeloid to erythroid (M/E) ratio is significantly increased, and features like sea-blue histiocytes or pseudo-Gaucher cells can be present.",
+    "image": "/images/medicine/ch94_fig1.png"
+  },
+  {
+    "id": 7,
+    "question": "A 48-year-old man presents to the clinic with easy fatigability and weight loss. After a detailed workup, he is diagnosed with chronic myeloid leukemia. What is the initial treatment of choice?",
+    "options": [
+      "Allogeneic stem cell transplantation",
+      "Monoclonal antibody against C5",
+      "Tyrosine kinase inhibitor",
+      "CD20 inhibitor"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The initial treatment of choice for chronic myeloid leukemia is tyrosine kinase inhibitors (e.g., imatinib, nilotinib, dasatinib, bosutinib, ponatinib).\n• Allogeneic stem cell transplantation is reserved for patients who are negative for the Philadelphia chromosome or non-responsive to TKI therapy."
+  },
+  {
+    "id": 8,
+    "question": "A 61-year-old with CML failed to respond to imatinib therapy. Further evaluation revealed a T315I mutation. What drug should he be started on?",
+    "options": [
+      "Bosutinib",
+      "Nilotinib",
+      "Omacetaxine",
+      "Ponatinib"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Ponatinib is effective in patients with CML who harbor the T315I mutation as it is a third-generation tyrosine kinase inhibitor.\n• The T315I mutation in BCR-ABL clones is specifically resistant to imatinib, dasatinib, nilotinib, and bosutinib."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following can be used to assess the prognosis in patients with chronic myeloid leukemia?",
+    "options": [
+      "Rai and Binet staging system",
+      "Ann Arbor staging system",
+      "Hasford scoring system",
+      "Matutes scoring system"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The Hasford scoring system (and Sokal score) can be used to assess the prognosis in patients with chronic myeloid leukemia.\n• Rai and Binet staging systems are used for chronic lymphocytic leukemia (CLL).\n• Ann Arbor staging is used for Hodgkin and non-Hodgkin lymphomas. Matutes scoring is used for CLL diagnosis by flow cytometry."
+  },
+  {
+    "id": 10,
+    "question": "All of the following patients with chronic myeloid leukemia are in the accelerated phase except:",
+    "options": [
+      "Patient 1",
+      "Patient 2",
+      "Patient 3",
+      "Patient 4"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A blast count >= 20% in peripheral blood or bone marrow indicates a blast crisis, not the accelerated phase.\n• Accelerated phase criteria include blasts comprising 10-19%, persistent thrombocytosis/thrombocytopenia unresponsive to therapy, basophils >= 20%, or additional clonal cytogenetic abnormalities."
+  },
+  {
+    "id": 11,
+    "question": "What is the classical immunophenotypic picture seen in patients with chronic lymphocytic leukemia?",
+    "options": [
+      "CD19+, CD20+, CD21+, CD22+, CD 23+, CD5 +",
+      "CD19+, CD20+, CD21+, CD22+, CD23-, CD5+",
+      "CD79b+, CD19+, CD10+, CD20+, CD22+",
+      "CD79b+, CD19+, CD20+, CD22+, CD5-, CD10-"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The classical immunophenotype of chronic lymphocytic leukemia (CLL) is CD19+, CD20+, CD21+, CD22+, CD23+, and CD5+.\n• CLL is notable for the coexpression of the B cell marker CD19 with the T cell marker CD5.\n• Mantle cell lymphoma shares a similar immunophenotype but is typically CD23-."
+  },
+  {
+    "id": 12,
+    "question": "A 68-year-old man with fever is found to have a WBC count of 1,50,000/cu.mm. His peripheral smear study is given below. Which of the following is true about this condition?",
+    "options": [
+      "It arises from the myeloid lineage",
+      "Radiation exposure is a risk factor",
+      "It arises from the T lymphocytes",
+      "Patient may have autoimmune hemolytic anemia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The peripheral smear shows small round lymphocytes with scant cytoplasm and smudge cells, characteristic of chronic lymphocytic leukemia (CLL).\n• CLL patients may develop autoimmune complications like autoimmune hemolytic anemia (AIHA) and immune thrombocytopenia (ITP).\n• CLL is a monoclonal proliferation of mature B lymphocytes and is not linked to radiation exposure.",
+    "image": "/images/medicine/ch94_fig2.png"
+  },
+  {
+    "id": 13,
+    "question": "What is the treatment of choice for a 71-year-old asymptomatic woman diagnosed with chronic lymphocytic leukemia?",
+    "options": [
+      "Fludarabine only",
+      "Fludarabine + Chlorambucil + Rituximab",
+      "Chlorambucil + Bendamustine",
+      "Expectant management"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Expectant management (watchful waiting) is the treatment of choice for asymptomatic patients with chronic lymphocytic leukemia (CLL).\n• Chemotherapy and monoclonal antibodies provide no clear survival benefit in asymptomatic patients and are reserved for progressive disease."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following is true about Richter syndrome?",
+    "options": [
+      "Lymphadenopathy is absent",
+      "Transformation to an aggressive lymphoma",
+      "Decreased serum lactate dehydrogenase",
+      "Has a good prognosis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Richter syndrome is the transformation of chronic lymphocytic leukemia (CLL) to an aggressive lymphoma, most commonly diffuse large B-cell lymphoma (DLBCL).\n• It is associated with a poor prognosis, rapidly enlarging lymph nodes, fever, weight loss, and elevated serum LDH."
+  }
+]

@@ -1,0 +1,247 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is the most common primary malignant brain tumor in children?",
+    "options": [
+      "Medulloblastoma",
+      "Oligodendroglioma",
+      "Pilocytic astrocytoma",
+      "Ependymoma"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Medulloblastoma is the most common primary malignant brain tumor in children.\n• It typically arises in the cerebellum and predominantly affects pediatric populations."
+  },
+  {
+    "id": 2,
+    "question": "A 6-year-old child is brought with complaints of unsteadiness and gait disturbance. On neurological examination, nystagmus, areflexia, and hypotonia are noted. Contrast-enhanced MRI of the brain shows enhancing nodule within the wall of a cystic mass. The mass is resected and histology shows the given finding. Which of the following statements is incorrect regarding this tumor?",
+    "options": [
+      "BRAF mutation is seen in this tumor",
+      "It is GFAP positive",
+      "It is usually slow growing",
+      "It belongs to WHO grade II tumors"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical presentation and imaging findings of a cystic mass with an enhancing mural nodule in a child are classic for pilocytic astrocytoma.\n• Pilocytic astrocytomas are WHO grade I tumors, not grade II.\n• Histology demonstrates Rosenthal fibers and eosinophilic granular bodies, and cells are GFAP positive and frequently harbor BRAF mutations.",
+    "image": "/images/pathology/ch70_fig1.png"
+  },
+  {
+    "id": 3,
+    "question": "A 65-year-old patient presents with headache, seizures, and focal neurological deficit. Imaging shows a tumor in the right frontal lobe which crosses the midline and the histological section of the resected tumor is shown below. Which of the following molecular subtypes does this tumor belong to?",
+    "options": [
+      "IDH - wild type",
+      "IDH - mutant type",
+      "P53 - wild type",
+      "P53 - mutant type"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical presentation in an elderly patient and the histological appearance of necrosis with pseudo-palisading and microvascular proliferation are diagnostic of glioblastoma.\n• Glioblastoma in older adults is predominantly IDH-wild type (primary glioblastoma), representing about 90% of cases.\n• IDH-mutant glioblastomas are more common in younger patients and typically arise from lower-grade diffuse gliomas.",
+    "image": "/images/pathology/ch70_fig2.png"
+  },
+  {
+    "id": 4,
+    "question": "A 40-year-old patient presents to the OPD with recurrent seizures, headache, and projectile vomiting. MRI brain reveals cortical-based heterogeneous tumor with calcification in the frontal lobe. The histological section of the resected tumor shows perineuronal satellitosis. Which of the following is the most common genetic alteration noted in this tumor?",
+    "options": [
+      "Mutation of the isocitrate dehydrogenase genes",
+      "Deletion of portions of chromosomes 1p and 19q",
+      "Loss of 9p",
+      "Mutation in CDKN2A"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical and histopathological findings (fried-egg appearance, perineuronal satellitosis) point toward oligodendroglioma.\n• The most common genetic alterations in oligodendrogliomas are mutations in the isocitrate dehydrogenase genes (IDH1 and IDH2), seen in up to 90% of cases.\n• Co-deletion of 1p and 19q is also a hallmark but IDH mutation is the most frequent overall alteration."
+  },
+  {
+    "id": 5,
+    "question": "The histological section of an intracranial space-occupying lesion resected from a patient is given below. Which of the following tumors shows this pattern?",
+    "options": [
+      "Pleomorphic Xanthoastrocytoma",
+      "Medulloblastoma",
+      "Oligodendroglioma",
+      "Ependymoma"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The 'fried-egg' appearance characterized by a clear halo of vacuolated cytoplasm surrounding a central round nucleus is classic for oligodendroglioma.\n• Oligodendrogliomas commonly occur in the cerebral hemispheres and involve the white matter with infiltration into the cortex showing perineuronal satellitosis.",
+    "image": "/images/pathology/ch70_fig3.png"
+  },
+  {
+    "id": 6,
+    "question": "Which of the following statements is incorrect regarding oligodendroglioma?",
+    "options": [
+      "It shows perinuclear halos and perineuronal satellitosis",
+      "Tumor showing IDH1 and IDH2 mutation carries good prognosis",
+      "It commonly involves the white matter of the cerebral hemispheres",
+      "Tumor showing co-deletion of 9p and 10q is chemosensitive"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Oligodendrogliomas are characterized by perinuclear halos (fried-egg appearance) and perineuronal satellitosis.\n• IDH1/IDH2 mutations and 1p/19q co-deletions are associated with a better prognosis and chemosensitivity.\n• Tumors with 9p loss, 10q loss, and CDKN2A mutations are chemoresistant, making option (d) incorrect."
+  },
+  {
+    "id": 7,
+    "question": "The spinal MRI of a 30-year-old patient with neurofibromatosis type 2 shows an ependymoma. Which of the following is true regarding this tumor?",
+    "options": [
+      "Ependymoma is predominantly a spinal tumor",
+      "Ependymoma in children commonly arises from the roof of the fourth ventricle",
+      "CSF seeding of metastasis is commonly seen",
+      "Posterior fossa ependymoma mostly presents with ataxia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Ependymoma is predominantly a spinal cord tumor in adults, whereas intracranial (posterior fossa) ependymomas are more common in children.\n• In children, ependymomas commonly arise from the floor (not the roof) of the fourth ventricle.\n• CSF dissemination is relatively uncommon in ependymomas."
+  },
+  {
+    "id": 8,
+    "question": "The fluorescence in situ hybridization done in a patient with supratentorial ependymoma shows positivity for RELA fusion protein. What is the prognosis of this molecular subtype?",
+    "options": [
+      "Excellent",
+      "Worst",
+      "Variable",
+      "Intermediate"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• RELA fusion-positive supratentorial ependymomas are associated with an aggressive clinical course and the worst prognosis among molecular subtypes of ependymoma.\n• Immunohistochemistry plays an important role in identifying this aggressive molecular subgroup."
+  },
+  {
+    "id": 9,
+    "question": "An obese patient is being evaluated for recurrent low back pain radiating to both the lower limbs. Imaging shows a myxopapillary ependymoma located in the spinal cord. Which of the following statements regarding this tumor is incorrect?",
+    "options": [
+      "It belongs to WHO grade 2 tumors",
+      "It commonly arises from the filum terminale",
+      "It consists of mucopolysaccharides and a papillary core consisting of blood vessels microscopically",
+      "It follows an aggressive clinical course"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Myxopapillary ependymoma is a slow-growing tumor and does not follow an aggressive clinical course.\n• It is classified as WHO grade 2 under recent classification systems, commonly arises in the filum terminale, and microscopically features papillary structures within a myxoid background containing mucopolysaccharides."
+  },
+  {
+    "id": 10,
+    "question": "A 12-year-old boy presents with complaints of headache, projectile vomiting, and blurring of vision. CT scan shows a mass lesion in the posterior cranial fossa. His medical records are unremarkable, except for a family history of colon cancer in three of his relatives. What is the probable syndrome that this patient has?",
+    "options": [
+      "Gorlin syndrome",
+      "Turcot syndrome",
+      "Lynch syndrome",
+      "Neurofibromatosis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Turcot syndrome is a rare hereditary disorder characterized by the association of primary colonic tumors and central nervous system tumors.\n• It features two main types: one associated with medulloblastoma (linked to APC gene mutations) and another associated with glioblastoma multiforme (linked to mismatch repair gene mutations).\n• The family history of colon cancer combined with a posterior fossa tumor (medulloblastoma) in a child points directly to Turcot syndrome."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following statements regarding medulloblastoma is incorrect?",
+    "options": [
+      "It belongs to WHO Grade II tumors",
+      "Drop metastases is a common complication",
+      "It is an extremely radiosensitive tumor",
+      "Isochromosome 17q signals a poor prognosis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Medulloblastoma is a WHO grade IV malignant brain tumor.\n• It accounts for about 20% of brain tumors in children and is exclusively located in the cerebellum.\n• Drop metastases through cerebrospinal fluid (CSF) dissemination are a common complication.\n• It is extremely radiosensitive, and isochromosome 17q signifies a poor prognosis."
+  },
+  {
+    "id": 12,
+    "question": "A 40-year-old smoker diagnosed with small cell carcinoma of the lung 1 year back now develops seizures, short-term memory loss, and psychiatric symptoms. Which of the following paraneoplastic conditions can be attributed to this presentation?",
+    "options": [
+      "Subacute cerebellar degeneration",
+      "Limbic encephalitis",
+      "Opsoclonus myoclonus",
+      "Lambert Eaton syndrome"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical presentation of subacute dementia, short-term memory loss, and psychiatric symptoms is characteristic of limbic encephalitis.\n• Limbic encephalitis is characterized histologically by perivascular inflammatory cuffs, microglial nodules, neuronal loss, and gliosis in the medial portions of the temporal lobes.\n• It is frequently associated with small cell carcinoma of the lung and circulating ANNA1 (anti-Hu) antibodies."
+  },
+  {
+    "id": 13,
+    "question": "A 28-year-old pregnant woman is diagnosed with a meningioma. Which of the following growth patterns does the tumor exhibit in the subsequent trimesters of her pregnancy?",
+    "options": [
+      "The tumor grows rapidly throughout her pregnancy",
+      "The tumor shrinks throughout her pregnancy",
+      "The tumor grows rapidly in first trimester and shrinks thereafter",
+      "The size of the tumor exhibits no change throughout her pregnancy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Meningiomas express progesterone receptors and tend to grow more rapidly during pregnancy.\n• Meningiomas are typically slow-growing tumors with a moderate female predominance.\n• Common sites of involvement include the parasagittal aspect of the brain convexity, dura over lateral convexity, sphenoid wings, olfactory groove, sella turcica, and foramen magnum."
+  },
+  {
+    "id": 14,
+    "question": "The MRI of a woman presenting with recurrent headaches is given below. Microscopy of the resected tumor shows psammoma bodies and the tumor cells express progesterone receptors. Which of the following is the most common cytogenetic abnormality noted in this tumor?",
+    "options": [
+      "22q deletion",
+      "9p deletion",
+      "17q deletion",
+      "1p deletion"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical and imaging findings along with psammoma bodies and progesterone receptor expression are characteristic of meningioma.\n• The most common cytogenetic abnormality in meningioma is a 22q deletion (loss of the NF2 gene), resulting in the absence of functional merlin protein.\n• 50-60% of sporadic meningiomas harbor mutations in the NF2 gene.",
+    "image": "/images/pathology/ch70_fig4.png"
+  },
+  {
+    "id": 15,
+    "question": "Which of the following tumors is most commonly associated with meningeal carcinomatosis?",
+    "options": [
+      "Breast carcinoma",
+      "Lymphoma",
+      "Malignant melanoma",
+      "Colon carcinoma"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Breast carcinoma is most commonly associated with meningeal carcinomatosis.\n• Meningeal carcinomatosis presents as tumor nodules studding the surface of the brain, spinal cord, and intradural nerve roots."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following types of herniation is characterised by duret hemorrhages?",
+    "options": [
+      "Transtentorial herniation",
+      "Subfalcine herniation",
+      "Tonsillar herniation",
+      "Cingulate herniation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Transtentorial (uncal, mesial temporal) herniation occurs when the medial aspect of the temporal lobe is compressed against the free margin of the tentorium.\n• It is often accompanied by secondary hemorrhagic lesions in the midbrain and pons termed Duret hemorrhages.\n• These linear or flame-shaped lesions are caused by the distortion or tearing of penetrating veins and arteries supplying the upper brainstem."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following structures is involved in tonsillar herniation?",
+    "options": [
+      "Brainstem",
+      "Cerebellum",
+      "Temporal lobe",
+      "Cingulate gyrus"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Tonsillar herniation refers to the displacement of the cerebellar tonsils through the foramen magnum.\n• This pattern of herniation is life-threatening because it causes brainstem compression and compromises vital respiratory and cardiac centers in the medulla."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following is the most common CNS neoplasm in immunosuppressed patients?",
+    "options": [
+      "Medulloblastoma",
+      "Astrocytoma",
+      "Glioblastoma",
+      "Lymphoma"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Primary central nervous system (PCNSL) lymphoma is the most common CNS neoplasm in immunosuppressed individuals, including those with AIDS and organ transplantation.\n• The vast majority of primary CNS lymphomas are of B-cell origin and have an aggressive clinical course.\n• Epstein-Barr virus plays an important role in the pathogenesis of HIV-related PCNSL."
+  },
+  {
+    "id": 19,
+    "question": "A 14-year-old patient presents with bilateral proptosis. The biopsy from the region shows this pattern. What is the likely diagnosis?",
+    "options": [
+      "Leiomyoma",
+      "Schwannoma",
+      "Rhabdomyosarcoma",
+      "Fibromatosis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The biopsy picture with hypocellular (Antoni B) and hypercellular (Antoni A) areas with Verocay bodies is characteristic of a schwannoma.\n• Antoni A areas show tumor cells aligned in palisading rows with nuclear-free zones between them (Verocay bodies).",
+    "image": "/images/pathology/ch70_fig5.png"
+  },
+  {
+    "id": 20,
+    "question": "CSF spread can occur in patients with all of the following tumors, except:",
+    "options": [
+      "Medulloblastoma",
+      "Ependymoma",
+      "Oligodendroglioma",
+      "Meningioma"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Most meningiomas are benign tumors and very rarely metastasize to the CSF.\n• Primary intracerebral malignancies that frequently cause drop metastases to the subarachnoid space include glioblastoma (GBM), anaplastic astrocytoma, medulloblastoma, ependymoma, pineoblastoma, and oligodendroglioma."
+  }
+]

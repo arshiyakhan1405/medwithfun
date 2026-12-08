@@ -1,0 +1,293 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following conditions is unlikely to lead to cirrhosis in a patient?",
+    "options": [
+      "Alpha 1 antitrypsin deficiency",
+      "Cystic fibrosis",
+      "Nonalcoholic steatohepatitis",
+      "Hepatitis A"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Hepatitis A is an acute, self-limiting infection and does not progress to cirrhosis.\n• Cirrhosis is characterized by chronic hepatic injury, fibrosis, and regenerative nodule formation.\n• Causes of cirrhosis include chronic viral hepatitis (B and C), alcoholic liver disease, nonalcoholic fatty liver disease, autoimmune hepatitis, biliary diseases, inherited metabolic disorders, and certain drugs."
+  },
+  {
+    "id": 2,
+    "question": "While examining a chronic alcoholic patient, you notice the given finding. Which of the following is false regarding it?",
+    "options": [
+      "Occurs due to alterations in the metabolism of estrogen",
+      "Presence of even 1 lesion is abnormal",
+      "Commonly seen over the superior vena cava territory",
+      "Compression results in blanching followed by reappearance after release"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The image shows spider telangiectasia.\n• The presence of 2 to 3 spider telangiectasias is considered abnormal, not just 1.\n• They consist of a dilated central arteriole with radiating vessels and are typically located within the superior vena cava distribution.\n• They blanch upon compression and refill upon release due to hyperestrogenism in chronic liver disease.",
+    "image": "/images/medicine/ch25_fig1.png"
+  },
+  {
+    "id": 3,
+    "question": "Clinically significant portal hypertension is defined as a hepatic venous pressure gradient greater than ____ mm Hg.",
+    "options": [
+      "3",
+      "10",
+      "5",
+      "12"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Clinically significant portal hypertension (CSPH) is defined as a hepatic venous pressure gradient (HVPG) equal to or greater than 10 mm Hg.\n• HVPG is the difference between wedged hepatic venous pressure and free hepatic venous pressure, reflecting portal-systemic pressure gradients.\n• An HVPG > 5 mm Hg indicates portal hypertension, >= 10 mm Hg indicates clinically significant portal hypertension with risk of varices, and >= 12 mm Hg indicates risk of variceal bleeding and ascites."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following is a posthepatic cause of portal hypertension?",
+    "options": [
+      "Budd-Chiari syndrome",
+      "Schistosomiasis",
+      "Portal vein thrombosis",
+      "Banti's syndrome"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Budd-Chiari syndrome is a classic posthepatic cause of portal hypertension resulting from hepatic venous outflow obstruction.\n• Prehepatic causes include portal vein thrombosis and splenic vein thrombosis.\n• Intrahepatic causes include cirrhosis, schistosomiasis, and congenital hepatic fibrosis."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following drugs is used to reduce the intrahepatic resistance in portal hypertension?",
+    "options": [
+      "Propranolol",
+      "Carvedilol",
+      "Octreotide",
+      "Terlipressin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Carvedilol is a non-selective beta-blocker that also possesses alpha-1 blocking properties, allowing it to reduce intrahepatic vascular resistance.\n• Propranolol and nadolol reduce portal blood flow but lack significant intrahepatic vasodilatory/anti-alpha effects.\n• Somatostatin analogs (octreotide, lanreotide) and vasopressin analogs (terlipressin) reduce portal blood flow via splanchnic vasoconstriction."
+  },
+  {
+    "id": 6,
+    "question": "Ascitic tap done on a patient with abdominal distension revealed a SAAG of 1.4g/dL. What is the likely cause of his ascites?",
+    "options": [
+      "Portal hypertension",
+      "Nephrotic syndrome",
+      "Peritoneal tuberculosis",
+      "Biliary leak"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A Serum-Ascites Albumin Gradient (SAAG) >= 1.1 g/dL indicates that ascites is due to portal hypertension (high SAAG).\n• A SAAG < 1.1 g/dL indicates non-portal hypertensive causes (low SAAG) such as peritoneal tuberculosis, nephrotic syndrome, or pancreatic ascites."
+  },
+  {
+    "id": 7,
+    "question": "A patient presented with massive abdominal swelling. Paracentesis fluid was sent for lab analysis and results show serum protein to be 3g/dL and ascitic fluid protein to be 1g/dL. What is the likely diagnosis?",
+    "options": [
+      "Congestive heart failure",
+      "Early Budd Chiari syndrome",
+      "Late Budd Chiari syndrome",
+      "Tuberculosis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• SAAG calculation = Serum Albumin - Ascitic Fluid Albumin. With serum protein 3 g/dL and ascitic protein 1 g/dL, SAAG is high (>= 1.1 g/dL), pointing to portal hypertension.\n• When high SAAG ascites is accompanied by an ascitic fluid protein < 2.5 g/dL, it typically suggests sinusoidal causes like cirrhosis or late Budd-Chiari syndrome where hepatic sinusoids are damaged and allow protein leakage.\n• Ascitic fluid protein >= 2.5 g/dL with high SAAG indicates normal sinusoids passing less protein, seen in early Budd-Chiari syndrome or congestive heart failure."
+  },
+  {
+    "id": 8,
+    "question": "A patient is said to have refractory ascites if the ascites does not resolve even after:",
+    "options": [
+      "1, 2 and 4",
+      "4 and 5",
+      "1, 3 and 5",
+      "2 and 3"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Refractory ascites is defined as fluid overload that cannot be mobilized despite strict dietary sodium restriction and maximum doses of diuretics (spironolactone 400 mg/day and furosemide 160 mg/day)."
+  },
+  {
+    "id": 9,
+    "question": "What is the minimum absolute neutrophilic count that should be present in the ascitic fluid to diagnose a patient with spontaneous bacterial peritonitis?",
+    "options": [
+      ">250/µL",
+      ">150/µL",
+      ">300/µL",
+      ">200/µL"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Spontaneous bacterial peritonitis (SBP) is diagnosed when the ascitic fluid absolute neutrophil count (ANC) is greater than 250 cells/µL in the absence of an intra-abdominal surgically treatable source."
+  },
+  {
+    "id": 10,
+    "question": "A cirrhotic patient admitted for ascites complained of abdominal pain on the 2nd day of his hospital stay. On examination, he was febrile. His lab reports are given below. Which of the following is false about his condition?",
+    "options": [
+      "E.coli is the most commonly isolated organism",
+      "Prophylaxis against this condition is recommended in upper GI bleed",
+      "Third generation cephalosporins are used for treatment",
+      "Weekly antibiotic prophylaxis is recommended to prevent recurrence"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical scenario and elevated ANC (> 250 cells/µL) indicate Spontaneous Bacterial Peritonitis (SBP).\n• E. coli is the most common causative organism.\n• Third-generation cephalosporins (like cefotaxime or ceftriaxone) are standard treatment.\n• Daily or long-term oral norfloxacin/ciprofloxacin/trimethoprim-sulfamethoxazole is used for secondary prophylaxis, not weekly antibiotic schedules."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following cannot be used to predict the risk of bleeding of oesophageal varices?",
+    "options": [
+      "Severity of cirrhosis",
+      "Size of the varices",
+      "Location of the varices",
+      "Number of varices"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The risk of variceal bleeding depends on the severity of cirrhosis (Child-Pugh class, MELD score), size and location of varices, presence of red wale markings on endoscopy, and variceal pressure.\n• The total number of varices present does not independently predict bleeding risk."
+  },
+  {
+    "id": 12,
+    "question": "In a patient with which of the following conditions would you not recommend a transjugular intrahepatic portosystemic shunt?",
+    "options": [
+      "Ectopic varices",
+      "Refractory ascites",
+      "Budd Chiari syndrome",
+      "Hepatic encephalopathy"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Transjugular intrahepatic portosystemic shunt (TIPS) is contraindicated in severe hepatic encephalopathy because diverting portal blood directly into the systemic circulation can precipitate or severely worsen encephalopathy symptoms.\n• TIPS is indicated for refractory ascites, variceal bleeding failing medical/endoscopic therapy, ectopic varices, and Budd-Chiari syndrome."
+  },
+  {
+    "id": 13,
+    "question": "A middle-aged man with hematemesis is rushed to the casualty. On examination, he is icteric, PR-122 /min and BP- 88/64 mmHg. The following finding is seen on his abdomen. Which of the following is false regarding his initial management?",
+    "options": [
+      "pRBC is used to maintain Hb between 7-9g/dL",
+      "Prophylactic antibiotics given before endoscopy",
+      "IV octreotide is used to acheive hemostasis",
+      "Upper GI endoscopy is only performed after 12 hours"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The presentation (hematemesis, hypotension, tachycardia, jaundice, and abdominal caput medusae) indicates acute variceal bleeding secondary to portal hypertension.\n• Initial management includes fluid resuscitation, maintaining hemoglobin between 7-9 g/dL, vasoactive drugs (octreotide, terlipressin), and prophylactic antibiotics.\n• Upper GI endoscopy must be performed ideally within 12 hours of fluid resuscitation, not delayed beyond 12 hours.",
+    "image": "/images/medicine/ch25_fig2.png"
+  },
+  {
+    "id": 14,
+    "question": "Which of the following is false about the given image?",
+    "options": [
+      "Esophageal balloon should be deflated for about 5 mins every 6 hours",
+      "Gastric balloon should be inflated first",
+      "Pressure in the oesophageal balloon should not exceed 60 mm Hg",
+      "Endotracheal intubation prior to tube insertion reduces the risk of pulmonary aspiration"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The image illustrates a Sengstaken-Blakemore tube used for balloon tamponade in variceal hemorrhage.\n• Pressure in the esophageal balloon should not exceed 45 mm Hg (not 60 mm Hg) to avoid mucosal necrosis.\n• Gastric balloon is inflated first (with 200-250 mL air) and pulled back against the GE junction.\n• Esophageal balloon is deflated for 5 minutes every 6 hours to prevent ischemia.\n• Endotracheal intubation protects against aspiration.",
+    "image": "/images/medicine/ch25_fig3.png"
+  },
+  {
+    "id": 15,
+    "question": "A patient with hereditary hemochromatosis shows marked confusion and gross disorientation. He is drowsy but responds to pain and voice stimuli. What is the most likely grading of hepatic encephalopathy in this patient?",
+    "options": [
+      "Grade 1",
+      "Grade 2",
+      "Grade 3",
+      "Grade 4"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Gross disorientation and confusion with preserved responsiveness to noxious and verbal stimuli correspond to Grade 3 hepatic encephalopathy.\n• Grade 1 involves mild confusion and sleep disturbances, Grade 2 involves lethargy and disorientation, and Grade 4 denotes coma."
+  },
+  {
+    "id": 16,
+    "question": "What is the earliest symptom of hepatic encephalopathy?",
+    "options": [
+      "Mood changes",
+      "Asterixis",
+      "Altered sleep pattern",
+      "Disorientation"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Altered sleep pattern (such as inversion of the sleep-wake cycle with daytime somnolence and nocturnal insomnia) is characteristically the earliest symptom of hepatic encephalopathy.\n• Other findings like asterixis, mood changes, and disorientation appear later in the disease spectrum."
+  },
+  {
+    "id": 17,
+    "question": "A cirrhotic patient was admitted following variceal bleeding. On the 3rd day of his hospital stay, he appears to be drowsy and confused. His wife reports that he had been awake throughout the previous night. On examination, flapping tremors were noticed. Which of the following is least likely to have precipitated his symptoms?",
+    "options": [
+      "Antibiotics",
+      "Peritoneal tap",
+      "Diuretics",
+      "Urinary tract infection"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical picture described is hepatic encephalopathy.\n• Common precipitating factors include gastrointestinal bleeding, infections (SBP, UTI), electrolyte imbalances, constipation, renal failure, and sedatives/diuretics.\n• Antibiotics (such as rifaximin or non-absorbable disaccharides) are used in the treatment of hepatic encephalopathy and do not precipitate it."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following antibiotics could be used in the treatment of patients with hepatic encephalopathy?",
+    "options": [
+      "Rifaximin",
+      "Azithromycin",
+      "Doxycycline",
+      "Rifampicin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Rifaximin is a non-absorbable oral antibiotic widely used in the management of hepatic encephalopathy to reduce gut ammonia-producing bacteria and lower blood ammonia levels.\n• Other treatments include lactulose and L-ornithine L-aspartate."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following is not part of the diagnostic criteria of hepatorenal syndrome?",
+    "options": [
+      "50% increase in creatinine from baseline within 7 days",
+      "Rise in creatinine of 0.3 mg/dl in 48 hours",
+      "Presence of shock",
+      "No recent use of nephrotoxic agent"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Hepatorenal syndrome is a progressive renal failure in patients with acute or chronic liver disease.\n• Diagnostic criteria include cirrhosis with ascites, diagnosis of acute kidney injury, serum creatinine increase of >= 0.3 mg/dL in 48 hours or >= 50% increase from baseline within 7 days.\n• Absence of shock, absence of intrinsic renal disease, and no recent use of nephrotoxic agents are also essential criteria."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following clinical features is most likely to be seen in patients with hepatopulmonary syndrome?",
+    "options": [
+      "Trepopnea",
+      "Nocturnal dyspnea",
+      "Orthopnea",
+      "Platypnea"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Hepatopulmonary syndrome is characterized by liver disease, hypoxemia, and intrapulmonary vascular dilatations.\n• Platypnea (increase in dyspnea when moving from supine to upright position) and orthodeoxia are classic clinical manifestations.\n• The hypoxemia is caused by a ventilation-perfusion mismatch leading to an increased A-a gradient, best diagnosed with contrast bubble echocardiography."
+  },
+  {
+    "id": 21,
+    "question": "A 52-year-old man presents with oliguria, abdominal distension, and pedal edema. His medical records show long-standing cirrhosis with multiple hospitalisations for ascites and hepatic encephalopathy. His lab reports are given below. What is the best treatment for his condition?",
+    "options": [
+      "Midodrine",
+      "Liver transplant",
+      "Intravenous albumin",
+      "TIPS"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario and laboratory findings are suggestive of hepatorenal syndrome.\n• Hepatorenal syndrome is characterized by a rise in AST, ALT, total bilirubin, serum creatinine, and BUN.\n• The definitive treatment for hepatorenal syndrome is liver transplantation, while medical management includes vasoconstrictors and intravenous albumin."
+  },
+  {
+    "id": 22,
+    "question": "Which of the following conditions is not a MELD exception?",
+    "options": [
+      "Hepatopulmonary syndrome",
+      "Portopulmonary hypertension",
+      "Primary hyperoxaluria",
+      "Chronic Hepatitis B"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• MELD (Model for End-stage Liver Disease) score is used to prioritize patients awaiting liver transplantation.\n• Certain conditions impair patient survival that are not accounted for in standard MELD scores, qualifying for MELD exceptions.\n• MELD exceptions include portopulmonary hypertension, hepatocellular carcinoma, familial amyloid polyneuropathy, primary hyperoxaluria, cystic fibrosis with liver disease, hilar cholangiocarcinoma, hepatopulmonary syndrome, and hepatic artery thrombosis post-transplant. Chronic Hepatitis B is not an exception."
+  },
+  {
+    "id": 23,
+    "question": "Which among the following is false?",
+    "options": [
+      "Components of MELD (Model for end stage liver disease) scoring system are creatinine, bilirubin, International normalized ratio (INR), serum sodium (mEq/L).",
+      "Components of CTP(Child Turcotte Pugh) score are albumin, bilirubin, INR, ascites, encephalopathy",
+      "Components of CTP (Child Turcotte Pugh ) are creatinine, bilirubin, International normalized ratio (INR)",
+      "MELD score is used to assess and prioritize patients awaiting liver transplantation"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The Child-Turcotte-Pugh (CTP) score does not include creatinine.\n• The components of the CTP score are albumin, bilirubin, INR, ascites, and encephalopathy.\n• The MELD 3.0 scoring system includes female sex, bilirubin, albumin, serum sodium, INR, and creatinine."
+  },
+  {
+    "id": 24,
+    "question": "What is the Child-Turcotte-Pugh class for the patient who has a serum bilirubin 2.5 mg/dl, serum albumin 3 g/dl, prothrombin time increased by 5 seconds (INR = 2), no encephalopathy, and mild ascites?",
+    "options": [
+      "Class A",
+      "Class B",
+      "Class C",
+      "Class D"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Serum bilirubin 2.5 mg/dl gives a score of 2.\n• Serum albumin 3 g/dl gives a score of 2.\n• Prothrombin time increased by 5 seconds (INR = 2) gives a score of 2.\n• No encephalopathy gives a score of 1.\n• Mild ascites gives a score of 2.\n• Total CTP score = 2 + 2 + 2 + 1 + 2 = 9, which places the patient in Child-Turcotte-Pugh Class B."
+  }
+]

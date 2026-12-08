@@ -1,0 +1,218 @@
+[
+  {
+    "id": 1,
+    "question": "What is the approximate time interval between HIV infection & manifestation of AIDS?",
+    "options": [
+      "7.5 years",
+      "10 years",
+      "12 years",
+      "5 years"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Following primary HIV infection and an acute HIV syndrome, there is a prolonged period of clinical latency.\n• During this asymptomatic period, infected individuals have progressive CD4+ T cell loss, lasting for a median of 10 years before the onset of AIDS.\n• Long-term non-progressors and elite controllers may have much longer intervals or undetectable viral loads."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following case scenarios depict a mode of transmission that carries the highest risk of acquiring HIV?",
+    "options": [
+      "A 23-year-old drug addict sharing syringes during intravenous drug abuse",
+      "A 15-year-old thalassemic adolescent undergoing blood transfusion",
+      "A 30-year-old man engaging in unprotected sexual intercourse with multiple partners",
+      "A 27-year-old nurse accidentally injuring herself while drawing blood"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Blood transfusion carries the highest risk of acquiring HIV per exposure (approx 90-100%).\n• In contrast, needle-sharing during IV drug abuse carries about 0.63% risk, needle-stick injury carries about 0.23% risk, and unprotected sexual intercourse carries even lower per-act risks.\n• However, worldwide, the most common overall mode of transmission remains sexual intercourse."
+  },
+  {
+    "id": 3,
+    "question": "Which statement regarding HIV infection is true?",
+    "options": [
+      "HIV-2 is more pathogenic than HIV-1",
+      "HIV-1 subtype C is the most common form worldwide",
+      "HIV-2 is prevalent worldwide",
+      "Donated blood is not screened for HIV-2"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• HIV-1 has two main groups (M, N, O, P) where Group M comprises multiple subtypes (A through K).\n• Subtype C is the most common form of HIV-1 worldwide and is heavily associated with heterosexual transmission.\n• HIV-2 is less pathogenic than HIV-1 and is predominantly confined to West Africa, not prevalent worldwide.\n• Donated blood is universally screened for both HIV-1 and HIV-2."
+  },
+  {
+    "id": 4,
+    "question": "A 47-year-old phlebotomist suffered a needle-stick injury while drawing blood from a patient with HIV. Which of the following mutations in him can cause a resistance to acquiring HIV infection?",
+    "options": [
+      "CXCR4 2q21 mutation",
+      "HLA B*35",
+      "CCR5 delta 32 mutation",
+      "DC-SIGN"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• CCR5 delta 32 mutation confers resistance to HIV infection by preventing surface expression of the CCR5 coreceptor.\n• Homozygous individuals show complete resistance, while heterozygous individuals show partial resistance.\n• CXCR4 and CCR5 are key chemokine co-receptors necessary for HIV entry into CD4+ T cells.\n• DC-SIGN is a C-type lectin receptor on dendritic cells that actually enhances HIV infectivity."
+  },
+  {
+    "id": 5,
+    "question": "A 19-year-old woman presents to the casualty with a 24-hour history of fever, sore throat, and diffuse erythematous macular rash. Past history is positive for unprotected intercourse with a new partner. What is true about the likely diagnosis?",
+    "options": [
+      "Incubation period is around 1 week",
+      "Weight loss is not seen",
+      "Virus is transmissible",
+      "Opportunistic infections do not occur"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical picture is characteristic of acute HIV syndrome, occurring 2-4 weeks after exposure.\n• The virus is highly transmissible during this early phase due to peak viremia and widespread dissemination.\n• The incubation period is typically 3 to 6 weeks, and systemic symptoms like fever, lymphadenopathy, rash, and anorexia/weight loss can be seen.\n• Opportunistic infections generally reflect advanced immunodeficiency in later stages, though transient CD4+ drops can occur."
+  },
+  {
+    "id": 6,
+    "question": "What is the correct WHO staging for an HIV-infected child with unexplained persistent parotid enlargement?",
+    "options": [
+      "Stage 1",
+      "Stage 2",
+      "Stage 3",
+      "Stage 4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• According to WHO clinical staging for HIV-infected children, unexplained persistent parotid enlargement is categorized under Clinical Stage 2.\n• Stage 1 includes asymptomatic and persistent generalized lymphadenopathy.\n• Stage 3 and Stage 4 include more severe opportunistic infections and advanced wasting/malignancies."
+  },
+  {
+    "id": 7,
+    "question": "An HIV-positive individual presents with the following finding. What is the diagnosis & WHO staging?",
+    "options": [
+      "Oral candidiasis & WHO stage 2",
+      "Oral hairy leukoplakia & WHO stage 3",
+      "Oral candidiasis & WHO stage 3",
+      "Oral hairy leukoplakia & WHO stage 2"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Oral candidiasis (thrush) is categorized as WHO clinical stage 3.\n• It typically occurs in patients with CD4+ T cell counts <300/µL.\n• Oral candidiasis presents as white plaque-like lesions that can be easily brushed off, whereas oral hairy leukoplakia (caused by EBV) cannot be brushed off and is also a stage 3 lesion."
+  },
+  {
+    "id": 8,
+    "question": "What is the most common opportunistic infection in HIV-infected individuals?",
+    "options": [
+      "Tuberculosis",
+      "Disseminated candidiasis",
+      "Herpes zoster",
+      "Pneumocystis jiroveci pneumonia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Tuberculosis is the most common opportunistic infection in HIV-infected individuals globally and particularly in countries like India.\n• It can occur across a wide range of CD4+ counts.\n• Primary prophylaxis for TB includes isoniazid and pyridoxine in specific high-risk conditions such as positive PPD or close contact with active TB."
+  },
+  {
+    "id": 9,
+    "question": "A previously untreated HIV-positive patient is diagnosed with tuberculosis and treatment is initiated for both the diseases. Two weeks into treatment, he suddenly complains of high fever, severe malaise and worsening cough. What is the likely explanation?",
+    "options": [
+      "Resistance to anti-tubercular therapy",
+      "Concurrent treatment with anti-retroviral therapy",
+      "Bacterial endotoxin release due to death of TB bacilli",
+      "Hypersensitivity reaction to isoniazid"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• This clinical scenario is classic for Immune Reconstitution Inflammatory Syndrome (IRIS) triggered by starting combined anti-retroviral therapy (cART) alongside anti-tubercular treatment.\n• It presents as a temporary paradoxical worsening of symptoms due to immune system recovery and enhanced inflammatory response against mycobacterial antigens.\n• It typically occurs weeks following the initiation of ART in patients with low baseline CD4 counts (<50/µL).\n• Isoniazid hypersensitivity is rare and typically presents with a maculopapular rash rather than worsening pulmonary infiltrates."
+  },
+  {
+    "id": 10,
+    "question": "An HIV-positive man presents with a high-grade fever. Examination reveals the following finding. CSF shows reduced glucose, increased protein, and increased leukocytes. What is the most common cause of this condition in such patients?",
+    "options": [
+      "Streptococcus pneumoniae",
+      "Herpes simplex virus",
+      "Toxoplasma gondii",
+      "Cryptococcus neoformans"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical presentation with meningeal signs and abnormal CSF (reduced glucose, increased protein, elevated white cells) in an advanced HIV patient points towards meningitis.\n• Cryptococcus neoformans is the leading infectious cause of meningitis in patients with AIDS, typically occurring when CD4 counts are <100/µL.\n• Diagnosis is confirmed via India ink stain, cryptococcal antigen (CrAg) latex agglutination, or CSF culture.\n• Treatment involves induction with amphotericin B and flucytosine, followed by maintenance with oral fluconazole."
+  },
+  {
+    "id": 11,
+    "question": "AIDS-defining malignancies include all except :",
+    "options": [
+      "Kaposi's sarcoma",
+      "Melanoma",
+      "Invasive cervical carcinoma",
+      "Non hodgkins lymphoma"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Melanoma is not an AIDS-defining malignancy.\n• Classic AIDS-defining malignancies include Kaposi's sarcoma (associated with HHV-8), Non-Hodgkin's lymphoma, and invasive cervical carcinoma.\n• Development of any of these malignancies in an HIV-infected person automatically establishes a diagnosis of AIDS regardless of CD4 count."
+  },
+  {
+    "id": 12,
+    "question": "A 45-year-old HIV-positive woman presented with fever and malaise. She gives a history of bleeding from the following lesions. Warthin-Starry staining of a biopsy sample taken from the lesion showed which organism?",
+    "options": [
+      "Bartonella henselae",
+      "Human Herpes virus - 8",
+      "Bartonella bacilliformis",
+      "Ebstein Barr Virus"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical scenario describes bacillary angiomatosis, an infectious vascular proliferative lesion seen in immunocompromised patients.\n• It is caused by Bartonella henselae (or Bartonella quintana).\n• Warthin-Starry silver stain demonstrates tangled pleomorphic bacilli of Bartonella.\n• HHV-8 is associated with Kaposi's sarcoma, which can present similarly clinically but has distinct histological features."
+  },
+  {
+    "id": 13,
+    "question": "An HIV-positive woman was rushed to the ICU following an episode of generalized tonic-clonic seizures. There was no history of fever, night sweats or weight loss. MRI scan is shown below. What is the most likely diagnosis?",
+    "options": [
+      "Cryptococcal meningitis",
+      "Primary central nervous system lymphoma",
+      "Cerebral toxoplasmosis",
+      "Progressive multifocal leukoencephalopathy"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Cerebral toxoplasmosis is the most common AIDS-defining opportunistic CNS infection, typically occurring at CD4 counts <200/µL.\n• MRI typically shows multiple ring-enhancing lesions with surrounding edema, often in the basal ganglia or corticomedullary junction.\n• It usually presents as a reactivation of latent tissue cysts.\n• Treatment includes sulfadiazine, pyrimethamine, and leucovorin."
+  },
+  {
+    "id": 14,
+    "question": "All of the following are AIDS defining illnesses except:",
+    "options": [
+      "Encephalopathy attributed to HIV",
+      "Invasive cervical cancer",
+      "Mycobacterium tuberculosis of any site",
+      "Oral candidiasis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Oral candidiasis, while common in HIV patients, is categorized as a WHO stage 3 clinical event but is not an AIDS-defining illness by itself.\n• Candidiasis of the esophagus, trachea, bronchi, or lungs represents an AIDS-defining illness (Stage 4).\n• HIV encephalopathy, invasive cervical cancer, and pulmonary or extrapulmonary tuberculosis are established AIDS-defining conditions."
+  },
+  {
+    "id": 15,
+    "question": "An HIV-positive woman was referred to the ophthalmology OPD for decreased visual acuity. She described her vision as blurry with apparent flies floating in her field of vision. Fundoscopy revealed the following finding. What is the CD4+T cell count at which majority of such cases occur?",
+    "options": [
+      "< 200/µL",
+      "< 50/µL",
+      "< 150/µL",
+      "< 250/µL"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical presentation of painless vision loss with 'pizza pie appearance' or 'scrambled eggs and ketchup' appearance on fundoscopy is characteristic of Cytomegalovirus (CMV) retinitis.\n• CMV retinitis typically occurs in advanced immunosuppression, specifically when CD4+ T cell counts fall below 50/µL.\n• Treatment includes IV ganciclovir or oral valganciclovir."
+  },
+  {
+    "id": 16,
+    "question": "An unemployed HIV-positive patient, resident of a missionary home, presents with 2 weeks of fever, cough and night sweats. He was devastated after getting fired from his job because of his diagnosis and has since been non-compliant to cART. His CD4 count is <10/ µL. CT scan shows the following finding. What is the likely diagnosis?",
+    "options": [
+      "Cytomegalovirus infection",
+      "Candidiasis",
+      "Mycobacterium avium complex infection",
+      "Pneumocystis jiroveci pneumonia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Mycobacterium avium complex (MAC) infection is an AIDS-defining opportunistic infection occurring predominantly at very low CD4+ counts of <50/µL.\n• The typical presentation includes disseminated disease with fever, weight loss, and night sweats.\n• CT scan may show peribronchial inflammation and tree-in-bud appearance.\n• Treatment consists of clarithromycin or azithromycin combined with ethambutol."
+  },
+  {
+    "id": 17,
+    "question": "A 50-year-old man with HIV presents with lab reports showing: Low albumin, massive proteinuria. Renal ultrasound shows large, echogenic kidneys. Blood pressure is normal. Which of the following is the most likely cause?",
+    "options": [
+      "Minimal change disease",
+      "Focal segmental glomerulosclerosis",
+      "Membranoproliferative glomerulonephritis",
+      "IgA nephropathy"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The patient presents with nephrotic syndrome (massive proteinuria, hypoalbuminemia) in the setting of HIV.\n• The most common cause is HIV-associated nephropathy (HIVAN), which is a collapsing form of focal segmental glomerulosclerosis (FSGS).\n• Renal ultrasound characteristically demonstrates large, echogenic kidneys despite chronic disease.\n• Hypertension and edema are often absent or minimal compared to other nephrotic etiologies."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following is the most common form of heart disease associated with HIV?",
+    "options": [
+      "Dilated cardiomyopathy",
+      "Thrombotic endocarditis",
+      "Coronary heart disease",
+      "Pericardial effusion"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The most common form of heart disease associated with HIV infection is coronary heart disease.\n• In HIV patients, accelerated atherosclerosis results from chronic inflammation, immune activation, and metabolic side effects of antiretroviral therapy (protease inhibitors).\n• While HIV-associated cardiomyopathy and pericardial effusion also occur, coronary artery disease and associated myocardial infarction are increasingly prevalent."
+  }
+]

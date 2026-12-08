@@ -1,0 +1,416 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is true about celiac disease?",
+    "options": [
+      "Most common cause of malnutrition in developing countries",
+      "Can be diagnosed with CECT",
+      "Improves with food rich in carbohydrates",
+      "Increased risk of GI lymphoma"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Celiac disease is an immune-mediated enteropathy triggered by gluten in genetically susceptible individuals.\n• It typically causes chronic diarrhea, malabsorption, and partial or total villous atrophy.\n• Diagnosis is confirmed by serology and small bowel biopsy; CECT is not a primary diagnostic modality.\n• Patients with celiac disease have a significantly increased risk of developing gastrointestinal malignancy, particularly enteropathy-associated T-cell lymphoma (EATL)."
+  },
+  {
+    "id": 2,
+    "question": "Cells lining the isthmus of the gastric pits",
+    "options": [
+      "Chief cells",
+      "Stem cells",
+      "Parietal cells",
+      "Mucous cells"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The isthmus is the narrow, upper-third segment of the gastric gland.\n• This region houses adult stem cells along with mucous neck cells.\n• Stem cells continuously proliferate and differentiate to replace both surface mucous cells (migrating upwards) and glandular cells (migrating downwards)."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following is not true about stem cells?",
+    "options": [
+      "They can differentiate",
+      "They can replicate",
+      "They can divide without any regulatory stimulus",
+      "They can regenerate damaged tissues"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Stem cells possess the properties of self-renewal, asymmetric division, and the capacity to differentiate into various specialized cell types.\n• They do not divide autonomously without regulatory stimuli; their proliferation and differentiation are tightly controlled by the microenvironment (stem cell niche) and growth factors."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following is true regarding liquid-based cytology?",
+    "options": [
+      "Urine specimen is used",
+      "Sanger sequencing is used",
+      "Study of fluid in tumour microenvironment",
+      "DNA is collected in microvessels"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Liquid-based cytology is widely used for cervical cancer screening and non-gynecologic cytopathology.\n• It can be performed using various body fluid specimens, including urine, pleural effusion, and fine-needle aspiration (FNA).\n• Advantages include the reduction of obscuring elements (blood, mucus, inflammatory cells) and deposition of cells in a clear monolayer."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following is true regarding glucose-6-phosphate dehydrogenase deficiency?",
+    "options": [
+      "Spectrin defect",
+      "Cells are spherical",
+      "Cells don't lyse in hypotonic solution",
+      "Cells lyse in hypertonic solution"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• G6PD deficiency impairs NADPH production, leading to reduced glutathione depletion and oxidative damage.\n• Oxidized hemoglobin precipitates within RBCs to form Heinz bodies, which are plucked out by splenic macrophages, forming bite cells or less severely damaged spherocytes.\n• Spherocytes have reduced surface area-to-volume ratios and show increased osmotic fragility (lysis in hypotonic solutions)."
+  },
+  {
+    "id": 6,
+    "question": "A woman who had undergone total knee replacement surgery comes with complaints of knee pain with the loosening of implants. The following histopathological slide was obtained which showed foreign body giant cells along with the appearance highlighted in the image below. What is your diagnosis?",
+    "options": [
+      "Ochronisis",
+      "Metallosis",
+      "Malignant melanoma",
+      "Rosai dorffman disease"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Metallosis is a rare complication following joint arthroplasty involving high-wear surfaces (like knee and hip).\n• It occurs due to the infiltration of metallic debris from prosthesis wear into the surrounding bone and soft tissue.\n• Histology typically demonstrates foreign-body giant cells, macrophages containing metallic debris, and characteristic dark fluid or radiographic signs.",
+    "image": "/images/pyqs/ch79_fig1.png"
+  },
+  {
+    "id": 7,
+    "question": "A 24-year-old man met with an RTA and was brought to the casualty after 6 hours. His B.P. was 90/60 mm Hg, heart rate was 110/min, and SpO2 was 92%. A blood transfusion was done. After a few hours, the patient is febrile, tachypneic, and starts bleeding from the IV and NG tube sites. His SpO2 levels started falling. What could be the cause?",
+    "options": [
+      "Transfusion reaction",
+      "Acute adrenal crisis",
+      "Fat embolism",
+      "Hemorrhagic shock"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The onset of fever, hypoxia, and signs of disseminated intravascular coagulation (DIC such as bleeding from IV and NG sites) shortly after blood transfusion points towards an acute hemolytic transfusion reaction.\n• This is typically mediated by pre-existing IgM antibodies against ABO blood group antigens, causing complement-mediated intravascular hemolysis and consumption coagulopathy."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following is not a component of Papanicolaou stain?",
+    "options": [
+      "Light green SF",
+      "Orange G",
+      "Eosin B",
+      "Hematoxylin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Papanicolaou (Pap) stain is a polychromatic stain used in cytology containing hematoxylin, orange G, and EA (Eosin Y and Light green SF).\n• Hematoxylin is a basic dye that stains the nuclei.\n• Orange G and EA series act as acidic counterstains.\n• Eosin B is not a component of the Pap stain formulation."
+  },
+  {
+    "id": 9,
+    "question": "The vacutainer tube shown in the given image contains:",
+    "options": [
+      "Na-EDTA",
+      "Trisodium citrate",
+      "NAF-heparin",
+      "Clot activator"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Vacutainer tubes with red stoppers (plastic tubes) contain silica particles serving as a clot activator.\n• They are primarily utilized in serum chemistry tests, serological assays, and blood banking.\n• The tube needs to be gently inverted several times to initiate the coagulation cascade before centrifugation.",
+    "image": "/images/pyqs/ch79_fig2.png"
+  },
+  {
+    "id": 10,
+    "question": "All of the following are crosslinking fixatives except?",
+    "options": [
+      "Glutaraldehyde",
+      "Formaldehyde",
+      "Methanol",
+      "Osmium tetraoxide"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Crosslinking fixatives (e.g., formaldehyde, glutaraldehyde) form covalent chemical bonds and crosslinks between proteins and nucleic acids.\n• Methanol and ethanol are dehydrant/coagulant fixatives that precipitate proteins by removing water, rather than forming crosslinks."
+  },
+  {
+    "id": 11,
+    "question": "All of the following conditions are related to the same core pathology except",
+    "options": [
+      "Parkinson's disease",
+      "Alzheimers disease",
+      "Lewy body dementia",
+      "Multisystem atrophy"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Parkinson's disease, Lewy body dementia, and multisystem atrophy are all classified as alpha-synucleinopathies, characterized by the abnormal accumulation and aggregation of alpha-synuclein.\n• Alzheimer's disease is a beta-amyloidopathy and tauopathy, characterized by extracellular Aβ amyloid plaques and intracellular neurofibrillary tangles."
+  },
+  {
+    "id": 12,
+    "question": "Isotype switching is seen in ____________",
+    "options": [
+      "Helper T cells",
+      "Activated B cells",
+      "Cytotoxic t cells",
+      "B cells"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Isotype (class) switching is the process by which activated B cells change the constant region of their heavy chain (e.g., from IgM to IgG, IgA, or IgE) via genetic recombination.\n• This process requires both antigenic stimulation and cytokine signals derived from helper T cells."
+  },
+  {
+    "id": 13,
+    "question": "Which of the following caspase binds to Cyt c and APAF-1 complex?",
+    "options": [
+      "Caspase 1",
+      "Caspase 8",
+      "Caspase 9",
+      "Caspase 4"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• During mitochondrial (intrinsic) apoptosis, cytochrome c is released into the cytosol where it binds to APAF-1 to form the apoptosome.\n• The apoptosome specifically recruits and activates caspase-9, which acts as the critical initiator caspase for the intrinsic apoptotic cascade."
+  },
+  {
+    "id": 14,
+    "question": "During rounds, you come across the urinalysis report of the 30-year-old male diagnosed with Fabry's disease. What type of urinary casts would you expect to see in the report?",
+    "options": [
+      "Waxy cast",
+      "RBC cast",
+      "WBC cast",
+      "Maltese cross cast"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Urinalysis in Fabry's disease may reveal oval fat bodies and birefringent glycolipid globules under polarized light, exhibiting a characteristic Maltese cross appearance.\n• A similar Maltese cross appearance can also be observed in nephrotic syndrome due to free lipid droplets."
+  },
+  {
+    "id": 15,
+    "question": "JAK2 mutation is most commonly associated with _____",
+    "options": [
+      "Polycythemia vera",
+      "Essential thrombocytosis",
+      "CML",
+      "PMF"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• JAK2 point mutations (such as V617F) are hallmark genetic aberrations found in approximately 90-95% of patients with Polycythemia vera (PV).\n• PV is characterized by panmyelosis, low serum erythropoietin levels, and elevated red cell mass."
+  },
+  {
+    "id": 16,
+    "question": "A 20-year-old female with easy fatiguability and pallor presented to the OPD. The image of her hand is as given below. What is the most likely diagnosis?",
+    "options": [
+      "Aplastic anemia",
+      "Vitamin B12 deficiency",
+      "Iron deficiency anemia",
+      "Hypoalbuminemia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Skin hyperpigmentation, especially over the dorsal aspects of the hands and knuckles, is a classic cutaneous finding in Vitamin B12 or folate deficiency (megaloblastic anemia).\n• Other systemic features include macro-ovalocytes in peripheral blood and hypersegmented neutrophils.",
+    "image": "/images/pyqs/ch79_fig3.png"
+  },
+  {
+    "id": 17,
+    "question": "Rees and Ecker diluting fluid is used in ________",
+    "options": [
+      "Wintrobe tube",
+      "WBC Pipette",
+      "RBC Pipette",
+      "Hemoglobin pipette"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Rees and Ecker's solution is a specialized diluting fluid used in the RBC pipette for performing manual platelet counts.\n• It contains sodium citrate, formaldehyde, and brilliant cresyl blue to preserve and stain platelets for hemocytometer counting."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following conditions will have the least chances of a dry tap on bone marrow aspiration?",
+    "options": [
+      "Hairy cell leukemia",
+      "Follicular lymphoma",
+      "AML M7",
+      "Myelodysplastic syndrome"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Conditions characterized by extensive marrow fibrosis, dense leukemic infiltration, or packing (such as hairy cell leukemia, acute megakaryoblastic leukemia/AML M7, and myelofibrosis) frequently result in a dry tap.\n• Follicular lymphoma is less likely to cause marrow fibrosis or a dry tap compared to the other listed disorders."
+  },
+  {
+    "id": 19,
+    "question": "The most common lung finding in COVID 19 infection is?",
+    "options": [
+      "Pulmonary infarction",
+      "Diffuse alveolar damage",
+      "Endothelial injury",
+      "Fibrin clots"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The hallmark and most common histopathological lung finding in severe COVID-19 infection is diffuse alveolar damage (DAD).\n• Associated features include hyaline membrane formation, pneumocyte desquamation, intra-alveolar fibrin deposits, and inflammatory infiltrates."
+  },
+  {
+    "id": 20,
+    "question": "A patient presented to the OPD with long hands and feet, and a protruding lower jaw. Which of the following genes is most likely implicated in this scenario?",
+    "options": [
+      "GATA1",
+      "PIT1",
+      "TPIT",
+      "SF1"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario describes features of acromegaly, caused by a growth hormone-secreting pituitary somatotroph adenoma.\n• PIT-1 is a pituitary-specific transcription factor essential for the differentiation and development of somatotrophs, lactotrophs, and thyrotrophs."
+  },
+  {
+    "id": 21,
+    "question": "What is your diagnosis with respect to the findings shown in the peripheral smear given below?",
+    "options": [
+      "Iron deficiency anemia",
+      "B12 deficiency",
+      "Hereditary spherocytosis",
+      "Acute myeloid leukemia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Peripheral smear findings of macro-ovalocytes and hypersegmented neutrophils are diagnostic of megaloblastic anemia, commonly caused by Vitamin B12 or folate deficiency.",
+    "image": "/images/pyqs/ch79_fig4.png"
+  },
+  {
+    "id": 22,
+    "question": "Which of the following is not true about nodular lymphocyte-predominant Hodgkin lymphoma?",
+    "options": [
+      "EBV Negative",
+      "CD 30 Negative",
+      "CD 20 positive",
+      "Poor prognosis compared to classical HL"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Nodular lymphocyte-predominant Hodgkin lymphoma (NLPHL) contains lymphocytic and histiocytic (L&H) variants of Reed-Sternberg cells (popcorn cells).\n• NLPHL is typically EBV-negative, CD30-negative, and CD20-positive.\n• It is associated with an indolent clinical course and an excellent prognosis, superior to classical Hodgkin lymphoma."
+  },
+  {
+    "id": 23,
+    "question": "Which fixation technique is used for fat in the histopathological examination?",
+    "options": [
+      "IHC",
+      "Frozen section",
+      "Liquid paraffin",
+      "Formalin fixed"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Routine tissue processing steps involving alcohol dehydration and xylene clearing dissolve and wash away tissue lipids.\n• Frozen sectioning avoids organic solvents and preserves tissue fats, which are then typically demonstrated using special lipid stains like Oil Red O."
+  },
+  {
+    "id": 24,
+    "question": "Identify the cells marked in the given image.",
+    "options": [
+      "Lymphocyte- 1, Monocyte-4, Eosinophil-2, Basophil-3",
+      "Lymphocyte- 2, Monocyte-4, Eosinophil-1, Basophil-3",
+      "Lymphocyte- 1, Monocyte-2, Eosinophil-3, Basophil-4",
+      "Lymphocyte- 2, Monocyte-1, Eosinophil-3, Basophil-4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Peripheral blood smear features typical leukocytes:\n• Eosinophils are distinguished by bilobed/spectacle-shaped nuclei with bright-red granules.\n• Basophils contain dense, large bluish granules obscuring the nucleus.\n• Lymphocytes are slightly larger than RBCs with scant cytoplasm, while monocytes are larger with indented or kidney-shaped nuclei.",
+    "image": "/images/pyqs/ch79_fig5.png"
+  },
+  {
+    "id": 25,
+    "question": "Which of the following clotting factor deficiency will not affect clotting in vivo?",
+    "options": [
+      "Factor VII",
+      "Factor V",
+      "Factor XII",
+      "Factor IX"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• In vivo hemostasis is primarily initiated by the tissue factor pathway, bypassing the contact activation system.\n• Deficiencies in contact activation factors such as Factor XII do not cause bleeding disorders in vivo and only prolong in vitro clotting tests like the aPTT."
+  },
+  {
+    "id": 26,
+    "question": "A child was brought to the emergency department with a big lesion on his forearm. As a surgery resident you decide to excise the lesion in the emergency operation theatre. Which of the following investigations will test the entire coagulation pathway?",
+    "options": [
+      "Activated partial thromboplastin time",
+      "Prothrombin time",
+      "Thromboelastography",
+      "Bleeding time"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Thromboelastography (TEG) is a point-of-care test that provides a global, comprehensive assessment of whole-blood hemostasis.\n• It evaluates the entire coagulation process, including the coagulation cascade, platelet function, clot strength, and fibrinolysis in real time."
+  },
+  {
+    "id": 27,
+    "question": "The absence of the structure marked as A will present with all except:",
+    "options": [
+      "Pernicious anemia",
+      "Carcinoid syndrome",
+      "Vit B12 Deficiency",
+      "Zollinger ellison syndrome"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Structure A represents gastric parietal cells, which secrete intrinsic factor and hydrochloric acid.\n• Loss or dysfunction of parietal cells leads to vitamin B12 deficiency and pernicious anemia.\n• Zollinger-Ellison syndrome is characterized by gastrin-secreting tumors leading to parietal cell hyperplasia, not parietal cell absence.",
+    "image": "/images/pyqs/ch79_fig6.png"
+  },
+  {
+    "id": 28,
+    "question": "The most appropriate biopsy specimen in case of a thyroid biopsy is?",
+    "options": [
+      "15 follicular cell clusters contain 10-12 cells",
+      "10 follicular cell clusters contain 6-8 cells",
+      "3 follicular cell clusters contain 10-15 cells",
+      "6 follicular cell clusters contain 10-15 cells"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Specimen adequacy criteria for fine needle aspiration (FNA) of the thyroid typically require a minimum of at least 6 distinct groups of well-preserved follicular cells, with each group containing approximately 10 to 15 cells."
+  },
+  {
+    "id": 29,
+    "question": "Identify the correct statement regarding immune surveillance.",
+    "options": [
+      "Anti CTLA 4 Ab is a new modality in the treatment of advanced cancers",
+      "Mutation of tumor supressor genes decreases antigen toxicity",
+      "PD1/ PDL1 activation leading to tumor supression",
+      "Binding of CD28 leads to immune tolerance"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• CTLA-4 is an inhibitory immune checkpoint receptor that downregulates T-cell activation.\n• Blockade of CTLA-4 using monoclonal antibodies (such as ipilimumab) successfully enhances antitumor T-cell responses and is established in the treatment of advanced melanoma."
+  },
+  {
+    "id": 30,
+    "question": "Membranoproliferative glomerulonephritis is seen in:",
+    "options": [
+      "1, 2, 3",
+      "1, 2, 3, 4",
+      "2, 3, 4",
+      "1, 2"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Membranoproliferative glomerulonephritis (MPGN) can be idiopathic (primary) or secondary.\n• Secondary causes include systemic lupus erythematosus (SLE), chronic infections (like Hepatitis B, Hepatitis C, HIV, endocarditis), alpha-1 antitrypsin deficiency, and chronic lymphocytic leukemia (CLL)."
+  },
+  {
+    "id": 31,
+    "question": "Match the following:",
+    "options": [
+      "1-b, 2-d, 3-a, 4-c",
+      "1-d, 2-b, 3-c, 4-a",
+      "1-a, 2-b, 3-c, 4-d",
+      "1-a, 2-b, 3-d, 4-c"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Silicosis is classically associated with a crazy-paving pattern on HRCT and eggshell calcification of lymph nodes.\n• Asbestosis primarily involves the basal lobes with subpleural fibrotic lines and honeycombing.\n• Malignant mesothelioma presents with malignant pleural effusion without mediastinal shift."
+  },
+  {
+    "id": 32,
+    "question": "Blood examination shows pancytopenia, which can be correct?",
+    "options": [
+      "B, D",
+      "A, B, C",
+      "B, C, D",
+      "A, B, D"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Pancytopenia with a hypocellular or cellular bone marrow can be seen in various conditions including megaloblastic anemia, hairy cell leukemia, and myelodysplastic syndrome (MDS).\n• Acute promyelocytic leukemia typically presents with cytopenias but is characterized by hypercellular marrow and abnormal promyelocytes."
+  },
+  {
+    "id": 33,
+    "question": "Which of the following statements is correct regarding Peutz Jeghers syndrome?",
+    "options": [
+      "2, 4, and 5",
+      "1, 2, and 3",
+      "1, 3, and 4",
+      "2, 3, and 5"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Peutz-Jeghers syndrome is an autosomal dominant disorder caused by STK11 mutations, characterized by mucocutaneous melanin pigmentation and hamartomatous polyps with an arborizing network of smooth muscle.\n• It is associated with a significantly increased lifetime risk of gastrointestinal and extra-intestinal malignancies (e.g., breast, pancreas, ovary, uterus)."
+  },
+  {
+    "id": 34,
+    "question": "A patient with cervical lymphadenopathy has t(11;14) positive. Which of the following markers should be done to confirm the diagnosis? A. CD10 B. CD 200 C. Sox11 D. Cyclin D1",
+    "options": [
+      "A,B",
+      "B,D",
+      "A,C",
+      "C,D"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The presence of t(11;14) translocation is characteristic of Mantle cell lymphoma (MCL).\n• This translocation places the CCND1 gene next to the IgH locus, resulting in overexpression of Cyclin D1.\n• Immunohistochemistry markers specific for confirming mantle cell lymphoma include Cyclin D1 and SOX11 overexpression."
+  }
+]

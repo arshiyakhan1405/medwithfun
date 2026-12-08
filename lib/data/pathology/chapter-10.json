@@ -1,0 +1,258 @@
+[
+  {
+    "id": 1,
+    "question": "At what stage of mitosis is standard karyotyping performed?",
+    "options": [
+      "Anaphase",
+      "Metaphase",
+      "Prophase",
+      "Telophase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Standard karyotyping involves analyzing chromosomes from cells in metaphase because they are maximally condensed and distinct. At other mitotic stages, chromosomes are insufficiently condensed or too dispersed. Standard G-banding typically detects around 400 to 800 bands per haploid set."
+  },
+  {
+    "id": 2,
+    "question": "In cytogenetic terminology, how are the following marked structures designated?",
+    "options": [
+      "1-q, 2-s",
+      "1-p, 2-r",
+      "1-q, 2-p",
+      "1- p, 2- q"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The short arm of a chromosome is designated as p (for petite), and the long arm is designated as q. Each arm is further subdivided into regions, bands, and sub-bands numbered from the centromere outward.",
+    "image": "/images/pathology/ch10_fig1.png"
+  },
+  {
+    "id": 3,
+    "question": "What aberration occurs when a break occurs at both ends of a chromosome with the fusion of the damaged ends?",
+    "options": [
+      "Translocation",
+      "Ring chromosome",
+      "Inversion",
+      "Iso-chromosome formation"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A ring chromosome is formed when breaks occur at both ends of a chromosome and the damaged ends fuse together. Ring chromosomes behave abnormally during mitosis and meiosis. In human genetics, a ring chromosome is denoted by the symbol r."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following is not associated with the change in genetic material?",
+    "options": [
+      "Inversion",
+      "Insertion",
+      "Deletion",
+      "Transversion"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Inversion involves a rearrangement of genetic material within a single chromosome without any net gain or loss of genetic material. Transversion is a point mutation where a purine is replaced by a pyrimidine or vice versa."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following is incorrect about Down's syndrome?",
+    "options": [
+      "Leukemia is the major cause of death in early childhood",
+      "It is the most common chromosomal disorder",
+      "Robertsonian translocations of chromosome 21 are less common",
+      "These children are prone to develop autoimmune diseases"
+    ],
+    "correctAnswer": 0,
+    "explanation": "In Down's syndrome, congenital heart disease (cardiac anomalies) is the major cause of death in infancy and early childhood, not leukemia. Down's syndrome is the most common chromosomal disorder and is associated with flat facial profile, epicanthal folds, and increased risk of acute megakaryoblastic leukemia (AML-M7) in children under 2 years."
+  },
+  {
+    "id": 6,
+    "question": "A 1-year-old child was brought by the mother with complaints of delay in reaching motor milestones. Examination revealed oblique palpebral fissures, epicanthal folds, and the following finding. Auscultation revealed a pan-systolic murmur in the left sternal border. This child is at risk of developing which of the following?",
+    "options": [
+      "Acute monoblastic leukemia",
+      "Acute promyelocytic leukemia",
+      "Acute myelomonocytic leukemia",
+      "Acute megakaryoblastic leukemia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The clinical presentation (single palmar crease, epicanthal folds, oblique palpebral fissures) is characteristic of Down's syndrome. Children with trisomy 21 have a 10 to 20-fold increased risk of developing acute leukemia. Specifically, acute megakaryoblastic leukemia (AML-M7) is most common in children under 2 years of age.",
+    "image": "/images/pathology/ch10_fig2.png"
+  },
+  {
+    "id": 7,
+    "question": "A 7-month-old infant is being evaluated for failure to thrive. Examination reveals low-set ears, a short neck, and the following findings. Auscultation reveals a holosystolic murmur over the pulmonic area. Which of the following statements about this condition is false?",
+    "options": [
+      "Incidence is 1 in 8000 births",
+      "Karyotype of this child is 47, XY + 18",
+      "It may be associated with horseshoe kidney",
+      "There is increased risk of leukemia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The clinical features including rocker-bottom feet and overlapping fingers indicate Edwards' syndrome (Trisomy 18). Edwards syndrome has an incidence of approximately 1 in 8000 live births and is due to a complete extra copy of chromosome 18. Leukemia is not a feature of Edwards syndrome.",
+    "image": "/images/pathology/ch10_fig3.png"
+  },
+  {
+    "id": 8,
+    "question": "Which of the following is not seen in children with Patau syndrome?",
+    "options": [
+      "Cleft palate",
+      "Umbilical hernia",
+      "Rocker-bottom feet",
+      "High-set ears"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Patau syndrome (Trisomy 13) is characterized by low-set ears, not high-set ears. Other features include microphthalmia, polydactyly, microcephaly, cleft lip and palate, cardiac defects, umbilical hernia, renal defects, and rocker-bottom feet."
+  },
+  {
+    "id": 9,
+    "question": "What hypothesis states that one X chromosome, maternal or paternal, is randomly inactivated during development?",
+    "options": [
+      "Lyon",
+      "Hardy",
+      "Maxwell",
+      "Barr"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Lyon's hypothesis (Lyonization) states that only one X chromosome is genetically active, and the other X undergoes heteropyknosis and is rendered inactive as a Barr body. This inactivation occurs randomly at about day 5.5 of embryonic life."
+  },
+  {
+    "id": 10,
+    "question": "A 25-year-old man was referred for infertility evaluation. On examination, he was tall with a lack of body hair. Gynecomastia and micropenis were also noted. Karyotyping analysis revealed an XXY karyotype. Which of the following statements is not true about the condition?",
+    "options": [
+      "Levels of follicle-stimulating hormone are reduced",
+      "Testosterone levels are reduced",
+      "Plasma estradiol levels are elevated",
+      "Risk of SLE is increased"
+    ],
+    "correctAnswer": 0,
+    "explanation": "In Klinefelter's syndrome (XXY), follicle-stimulating hormone (FSH) and luteinizing hormone (LH) levels are elevated, not reduced. Key features include eunuchoid body habitus, small atrophic testes, gynecomastia, male infertility, and increased risk of extragonadal germ cell tumors and systemic lupus erythematosus."
+  },
+  {
+    "id": 11,
+    "question": "A 16-year-old girl is referred for evaluation of primary amenorrhea and short stature. Examination shows a webbed neck, widely spaced nipples, and absent secondary sexual characteristics. USG abdomen shows a small uterus and streak ovaries. What is the most common karyotypic abnormality seen in individuals with this condition?",
+    "options": [
+      "Missing entire X chromosome",
+      "Isochromosome of the long arm of X chromosome",
+      "Deletion of portions of long arm of X chromosome",
+      "Deletion of ends of long and short arm of X chromosome"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical scenario is highly suggestive of Turner's syndrome (45,XO).\n• The most common karyotypic abnormality in Turner's syndrome is a missing entire X chromosome, seen in more than half of the cases.\n• Structural abnormalities of the X chromosome and mosaicism are less common causes."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following conditions is not caused by trinucleotide-repeat mutations involving non-coding regions?",
+    "options": [
+      "Huntington disease",
+      "Fragile X syndrome",
+      "Myotonic dystrophy",
+      "Friedreich ataxia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Huntington disease is caused by CAG trinucleotide repeat expansion in the coding region (exon) of the huntingtin gene.\n• Fragile X syndrome, myotonic dystrophy, and Friedreich ataxia are caused by trinucleotide repeat expansions in non-coding regions.\n• Expansions in non-coding regions typically result in a loss of function mutation."
+  },
+  {
+    "id": 13,
+    "question": "All of the following are features of fragile X syndrome except:",
+    "options": [
+      "Trinucleotide mutation in FMR-1 gene",
+      "Mental retardation",
+      "Micro-orchidism",
+      "Large everted ears"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Fragile X syndrome is characterized by macro-orchidism (large testicles), not micro-orchidism.\n• It is the second most common genetic cause of mental retardation, caused by CGG trinucleotide repeat expansion in the FMR1 gene.\n• Characteristic phenotypic features include long face with large mandible, large everted ears, macro-orchidism, and hyperextensible joints."
+  },
+  {
+    "id": 14,
+    "question": "70 CGG premutations in the FMR1 gene are characteristic of which of the following?",
+    "options": [
+      "Fragile X syndrome",
+      "Prader Willi syndrome",
+      "Fragile X ataxia",
+      "Friedreich ataxia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• CGG premutations (55-200 repeats) in the FMR1 gene are characteristic of Fragile X-associated tremor/ataxia syndrome (FXTAS).\n• Normal individuals have less than 55 CGG repeats.\n• Full mutation for Fragile X syndrome involves 200-4000 repeats, leading to loss of function."
+  },
+  {
+    "id": 15,
+    "question": "What is the mode of inheritance of Leber hereditary optic neuropathy?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Leber hereditary optic neuropathy (LHON) is an example of mitochondrial inheritance.\n• Mitochondrial disorders are inherited exclusively along the maternal line because the ovum contributes almost all mitochondria to the zygote, whereas spermatozoa contribute very few.\n• It presents with progressive bilateral loss of central vision, typically starting between ages 15 and 35."
+  },
+  {
+    "id": 16,
+    "question": "Which chromosome is involved in myotonic dystrophy?",
+    "options": [
+      "Chromosome 19",
+      "Chromosome 20",
+      "Chromosome 21",
+      "Chromosome 22"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Myotonic dystrophy is an autosomal dominant disorder caused by a CTG trinucleotide repeat expansion.\n• The defective gene is located on chromosome 19.\n• It is characterized by muscle wasting, cataracts, and testicular atrophy."
+  },
+  {
+    "id": 17,
+    "question": "Maltese cross crystals in the urine are seen in which of the following diseases other than nephrotic syndrome?",
+    "options": [
+      "Friedreich ataxia",
+      "Felty syndrome",
+      "Fanconi anemia",
+      "Fabry's disease"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Maltese cross crystals and oval fat bodies in the urine are characteristic of Fabry's disease under polarized light.\n• They are also commonly seen in nephrotic syndrome due to lipiduria.\n• Fabry disease is an X-linked lysosomal storage disorder caused by alpha-galactosidase A deficiency."
+  },
+  {
+    "id": 18,
+    "question": "A young male patient as shown below presents with complaints of infertility. On examination, he lacked pubic and facial hair. The genital examination was consistent for a micropenis. Further investigations reveal elevated LH and FSH levels. What is the most common cardiac lesion associated with this condition?",
+    "options": [
+      "Mitral valve prolapse",
+      "Ventricular septal defect",
+      "Mitral regurgitation",
+      "Patent ductus arteriosus"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical picture described is characteristic of Klinefelter's syndrome (47,XXY).\n• Systemic and cardiac manifestations include mitral valve prolapse, which is seen in nearly half of adult patients.\n• Other features include eunuchoid habitus, gynecomastia, small atrophic testes, and azoospermia/infertility.",
+    "image": "/images/pathology/ch10_fig4.png"
+  },
+  {
+    "id": 19,
+    "question": "Which of the following is the correct statement regarding Huntington's chorea?",
+    "options": [
+      "It is a trinucleotide repeat disorder",
+      "There is loss of function type of mutation",
+      "There are abnormal repeats of CUG",
+      "Abnormality is seen due to mutation in chromosome 6"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Huntington's disease is an autosomal dominant trinucleotide repeat disorder caused by CAG expansions (>40 repeats) in the huntingtin gene on chromosome 4p.\n• It involves a gain-of-function mutation leading to progressive neurodegeneration, particularly affecting the caudate and putamen.\n• It exhibits genetic anticipation, typically showing earlier onset when inherited from the father."
+  },
+  {
+    "id": 20,
+    "question": "Which amongst the following is true about Turner's syndrome?",
+    "options": [
+      "Webbing of hands and toes are associated with risk of visceral anomalies",
+      "Noonan syndrome is more associated with cardiac defects",
+      "Absence of neck webbing is associated with higher risk of co-arctation of aorta",
+      "Webbing of neck is associated with higher risk of cardiac anomalies"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• In Turner's syndrome, webbing of the neck (pterygium colli) is associated with a significantly higher risk of congenital cardiac anomalies, particularly coarctation of the aorta.\n• Turner syndrome is characterized by a 45,X karyotype (monosomy X).\n• Clinical features include short stature, webbed neck, shield chest, and primary amenorrhea."
+  },
+  {
+    "id": 21,
+    "question": "A 5-year-old girl is brought for evaluation of intellectual disability. She also has difficulty in walking and balancing, and her speech is delayed for her age. The parents also say that she frequently has sudden bouts of laughter. She is a known case of seizure disorder since the age of 3. This condition is associated with which of the following chromosomal abnormalities?",
+    "options": [
+      "2, 3",
+      "2, 4",
+      "1, 3",
+      "1, 4"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical scenario describes Angelman syndrome, which is characterized by intellectual disability, ataxia, jerky gait, inappropriate laughter, and seizures.\n• Angelman syndrome is caused by a microdeletion of the maternal chromosome 15q11-q13.\n• Other causes include paternal uniparental disomy and imprinting defects.\n• Chromosome 15 diseases can be remembered using the mnemonic MAP: M for Marfan syndrome, A for Angelman syndrome, and P for Prader-Willi syndrome."
+  }
+]

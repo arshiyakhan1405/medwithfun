@@ -1,0 +1,194 @@
+[
+  {
+    "id": 1,
+    "question": "A patient with a history of myocardial infarction has been on 75 mg aspirin OD for two years. The drug primarily acts by inhibiting which enzyme?",
+    "options": [
+      "Cyclooxygenase 1",
+      "Cyclooxygenase 2",
+      "Both a and b",
+      "Lipoxygenase"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Low-dose aspirin (75–150 mg/day) produces an antiplatelet effect by selectively and irreversibly inhibiting platelet cyclooxygenase-1 (COX-1).\n• COX-1 inhibition blocks thromboxane A2 (TXA2) synthesis, which is crucial for platelet aggregation.\n• Because platelets are anucleate, they cannot synthesize new COX-1 enzymes, leading to irreversible inhibition lasting the lifespan of the platelet (7–10 days).\n• High doses (~1 g/day) inhibit COX-2 as well, reducing endothelial prostacyclin (PGI2) synthesis and potentially counteracting the beneficial antiplatelet effect."
+  },
+  {
+    "id": 2,
+    "question": "A 55-year-old underwent coronary stent implantation. He was prescribed dual antiplatelet therapy for 6 months in which clopidogrel is one of the components. Which of the following is not true about this drug?",
+    "options": [
+      "It inhibits Gp IIb/IIIa receptors",
+      "The onset of action is slow",
+      "It is activated by the hepatic CYP2C19",
+      "It has a long duration of action"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Clopidogrel exerts its antiplatelet effect by irreversibly antagonizing the P2Y12 purinergic ADP receptors on platelets, not Gp IIb/IIIa receptors.\n• It is an oral prodrug that requires bioactivation by hepatic cytochrome P450 enzymes, primarily CYP2C19.\n• The onset of action is relatively slow (maximal platelet inhibition takes about 4 hours even after a loading dose).\n• Because the receptor modification is irreversible, clopidogrel has a prolonged duration of action lasting 5–7 days."
+  },
+  {
+    "id": 3,
+    "question": "The efficacy of which of the following antiplatelet drugs will be reduced, if omeprazole is used concurrently?",
+    "options": [
+      "Clopidogrel",
+      "Prasugrel",
+      "Ticagrelor",
+      "Vorapaxar"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Clopidogrel is an inactive prodrug that requires metabolic conversion to its active metabolite via the hepatic CYP2C19 enzyme.\n• Omeprazole is a potent inhibitor of CYP2C19; concurrent administration impairs clopidogrel activation and significantly diminishes its antiplatelet efficacy.\n• Prasugrel is bioactivated primarily by other CYP enzymes (CYP3A4 and CYP2B6), so omeprazole does not notably interfere with it.\n• Ticagrelor is directly active without requiring metabolic activation, and vorapaxar is metabolized predominantly by CYP3A4."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following is not a prodrug?",
+    "options": [
+      "Clopidogrel",
+      "Prasugrel",
+      "Ticagrelor",
+      "Ticlopidine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Ticagrelor is an active drug that directly and reversibly inhibits the platelet P2Y12 ADP receptor without requiring hepatic metabolic activation.\n• Clopidogrel, prasugrel, and ticlopidine are all thienopyridine prodrugs that must undergo hepatic CYP-mediated bioactivation to yield active metabolites."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following statements is true about prasugrel?",
+    "options": [
+      "It is a reversible inhibitor of ADP receptor",
+      "Has a slower onset of action than clopidogrel",
+      "It is contraindicated in cerebrovascular accidents",
+      "Dose adjustment is needed in renal impairment"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Prasugrel is contraindicated in patients with a prior history of stroke, transient ischemic attack (TIA), or cerebrovascular accidents due to a significantly increased risk of fatal and life-threatening intracranial bleeding.\n• Prasugrel is an irreversible P2Y12 receptor antagonist with a more rapid onset and greater potency than clopidogrel.\n• No dose adjustments are required for patients with moderate hepatic or renal impairment."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following drugs does not act by blocking Gp IIb/ IIIa receptors?",
+    "options": [
+      "Abciximab",
+      "Eptifibatide",
+      "Tirofiban",
+      "Vorapaxar"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Vorapaxar is a competitive antagonist of protease-activated receptor-1 (PAR-1), thereby blocking thrombin-induced platelet aggregation.\n• Abciximab, eptifibatide, and tirofiban are parenteral glycoprotein IIb/IIIa (Gp IIb/IIIa) receptor inhibitors used mainly in acute coronary syndromes and PCI."
+  },
+  {
+    "id": 7,
+    "question": "A patient with a urine output of 0.4ml/Kg per hour in the last 6 hours can be safely administered which of the following GP IIb/IIIa antagonists?",
+    "options": [
+      "Abciximab",
+      "Eptifibatide",
+      "Tirofiban",
+      "All of the above"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A urine output < 0.5 mL/kg/h for 6 hours defines acute kidney injury (oliguria).\n• Abciximab is a monoclonal antibody cleared predominantly by the reticuloendothelial system and does not rely on renal excretion, making it safe in renal failure.\n• Eptifibatide and tirofiban depend on renal clearance; eptifibatide is contraindicated in severe renal impairment, and tirofiban requires dose adjustment."
+  },
+  {
+    "id": 8,
+    "question": "A 60-year-old male patient requires percutaneous coronary intervention. He was given an IV infusion of a reversible ADP receptor inhibitor. Which of the following drugs was used?",
+    "options": [
+      "Abciximab",
+      "Eptifibatide",
+      "Cangrelor",
+      "Tirofiban"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Cangrelor is an intravenous, direct-acting, and reversible P2Y12 (ADP) receptor antagonist indicated as an adjunct during percutaneous coronary intervention (PCI).\n• Abciximab, eptifibatide, and tirofiban are parenteral glycoprotein IIb/IIIa inhibitors, not ADP receptor antagonists."
+  },
+  {
+    "id": 9,
+    "question": "After suffering from a myocardial infarction, a patient was started on two drugs X and Y. The drug X inhibits the COX-1 enzyme and drug Y inhibits thrombin-induced platelet aggregation. Identify the drugs.",
+    "options": [
+      "X- Aspirin, Y- Clopidogrel",
+      "X- Clopidogrel, Y- Vorapaxar",
+      "X- Aspirin, Y- Vorapaxar",
+      "X- Aspirin, Y- Cangrelor"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Drug X is Aspirin, which selectively inhibits COX-1 at low doses and reduces platelet thromboxane A2 formation.\n• Drug Y is Vorapaxar, a PAR-1 antagonist that blocks thrombin-mediated platelet activation and aggregation.\n• Vorapaxar can be added to standard therapy (such as aspirin) to decrease subsequent atherothrombotic events."
+  },
+  {
+    "id": 10,
+    "question": "How is alteplase differentiated from streptokinase?",
+    "options": [
+      "It is longer acting",
+      "It is cheap",
+      "It is derived from human kidney",
+      "It has more affinity towards plasminogen bound to fibrin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Alteplase is a recombinant tissue plasminogen activator (tPA) displaying high 'fibrin specificity'; it preferentially binds and activates plasminogen that is already bound to fibrin clots.\n• Streptokinase lacks clot specificity and activates both circulating and fibrin-bound plasminogen, causing widespread systemic lytic state.\n• Alteplase is more expensive, shorter-acting, and synthesized using recombinant DNA technology derived from human endothelial cell lines."
+  },
+  {
+    "id": 11,
+    "question": "In patients with which of the following conditions would fibrinolytic therapy be an absolute contraindication?",
+    "options": [
+      "1, 3 and 5",
+      "2 and 4",
+      "3 and 4",
+      "1 and 2"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Absolute contraindications to fibrinolytic therapy include suspected aortic dissection and prior ischemic stroke within the preceding 3 months (as well as any history of hemorrhagic stroke).\n• Active peptic ulcer disease and severe uncontrolled hypertension are relative contraindications.\n• Menstruation is not considered a contraindication to thrombolysis."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following is not a recombinant tissue-type plasminogen activator?",
+    "options": [
+      "Alteplase",
+      "Anistreplase",
+      "Tenecteplase",
+      "Reteplase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Anistreplase (anisoylated plasminogen streptokinase activator complex [APSAC]) is a preformed chemical complex composed of human lys-plasminogen and bacterial streptokinase.\n• Alteplase, reteplase, and tenecteplase are genetically engineered recombinant tissue plasminogen activators (rtPA)."
+  },
+  {
+    "id": 13,
+    "question": "Which of the following plasminogen activator can be administered as a single bolus dose for a patient who requires coronary thrombolysis?",
+    "options": [
+      "Alteplase",
+      "Tenecteplase",
+      "Reteplase",
+      "Anistreplase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Tenecteplase is a genetically modified tPA that has a longer half-life and greater fibrin specificity, enabling it to be administered as a single intravenous bolus over 5 seconds.\n• Reteplase is administered as two IV bolus injections given 30 minutes apart.\n• Alteplase requires continuous intravenous infusion over 90 minutes."
+  },
+  {
+    "id": 14,
+    "question": "A 35-year-old woman came to the gynecology OPD with a history of heavy menstrual bleeding. She complained of having to change 4-5 pads in a day and an increase in bleeding to more than 7 days since the last few months. Which of the following is the preferred drug that can be given to this patient?",
+    "options": [
+      "Mefenamic acid",
+      "Tranexamic acid",
+      "Epsilon amino caproic acid",
+      "Acetylsalicylic acid"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Tranexamic acid is a synthetic lysine analogue antifibrinolytic specifically approved and preferred as first-line non-hormonal medical therapy for heavy menstrual bleeding (menorrhagia).\n• It competitively blocks lysine-binding sites on plasminogen, preventing its activation to plasmin and stabilizing fibrin clots.\n• Epsilon-aminocaproic acid works similarly but is less potent and not standardly indicated for menorrhagia; aspirin is contraindicated due to antiplatelet bleeding risks."
+  },
+  {
+    "id": 15,
+    "question": "A 55-year-old man admitted with ischemic stroke was given IV alteplase. After 8 hours, the ICU staff noticed decreasing mental status and acute hypertension in the patient. A repeat CT revealed the following, Which of the following drugs can be used to manage this patient?",
+    "options": [
+      "Protamine",
+      "Streptokinase",
+      "Heparin",
+      "ε-Aminocaproic acid"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The deterioration in neurologic status and hypertension following tPA therapy indicates hemorrhagic transformation (post-thrombolytic intracranial hemorrhage).\n• ε-Aminocaproic acid (or tranexamic acid) is an antifibrinolytic agent that acts as an antidote by competitively blocking plasminogen activation to halt ongoing clot breakdown.\n• Protamine reverses heparin, not fibrinolytics; heparin and streptokinase would exacerbate active bleeding."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following statements is true about prasugrel?",
+    "options": [
+      "It acts as an P2 Y12 agonist",
+      "It is 10 times less potent than clopidogrel",
+      "It is a pro drug",
+      "Omeprazole interferes in its activation to an active metabolite"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Prasugrel is an oral thienopyridine prodrug that undergoes rapid intestinal esterase cleavage followed by a single hepatic CYP-dependent oxidation step (CYP3A4/CYP2B6) to generate its active metabolite.\n• Because CYP2C19 plays a minor role in its bioactivation, omeprazole does not reduce prasugrel's antiplatelet action.\n• Prasugrel is an irreversible P2Y12 receptor antagonist and is roughly 10 times more potent than clopidogrel with a faster onset of action."
+  }
+]

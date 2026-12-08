@@ -1,0 +1,269 @@
+[
+  {
+    "id": 1,
+    "question": "A patient is brought to the casualty following a head injury. He is unconscious and is not able to open his eyes. He also has no verbal or motor responses. What will be his GCS score?",
+    "options": [
+      "0",
+      "1",
+      "3",
+      "2"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The lowest possible Glasgow Coma Scale (GCS) score is 3.\n• A GCS score can never be zero, even in completely unresponsive patients."
+  },
+  {
+    "id": 2,
+    "question": "A patient is confused, opens his eyes on painful stimuli, flexes one limb on painful stimuli, and can localize the stimulus with the other limb. His Glasgow Coma Score is ________",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Eye opening response score is 2 because eyes open only to painful stimuli.\n• Verbal response score is 4 because the patient is confused.\n• Motor response score is 5 because the patient can localize pain.\n• Total GCS score = 2 + 4 + 5 = 11."
+  },
+  {
+    "id": 3,
+    "question": "An 18-month-old child is brought to the ER after sustaining a head injury from a fall. On examination, she moans to pain. What is her verbal response score on the GCS scale?",
+    "options": [
+      "4",
+      "2",
+      "3",
+      "1"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• For a child less than 2 years of age, the verbal response score for moaning to pain is 2.\n• Pediatric GCS scales adjust verbal responses from adult scales to account for developmental stages."
+  },
+  {
+    "id": 4,
+    "question": "After assessing a patient with a traumatic head injury, a score of 3 was given for motor response. According to the Glasgow Coma Scale, what does the score indicate?",
+    "options": [
+      "Decorticate posture",
+      "Decerebrate posture",
+      "Withdrawal to pain",
+      "Extension"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A motor response score of 3 on the GCS indicates decorticate posturing or abnormal flexion to painful stimuli."
+  },
+  {
+    "id": 5,
+    "question": "A 35-year-old woman is brought to the casualty ward with a history of road traffic accident and head trauma. She opens her eyes to pain, moans, can localize her limb towards the pain stimulus on the left hand and away from the pain stimulus on the right hand and both the legs are in extended posture. Calculate her GCS.",
+    "options": [
+      "11",
+      "9",
+      "7",
+      "3"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Eye opening score is 2 for opening to pain.\n• Verbal response score is 2 for moaning.\n• Motor response score is 5 for localizing pain on the best-performing limb.\n• Total GCS = E2 + V2 + M5 = 9."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following head injury patients need not undergo head CT at this point in time?",
+    "options": [
+      "An RTA victim with GCS score of 12",
+      "A patient with an episode of vomiting",
+      "A child with an episode of seizure post-trauma",
+      "A biker with suspected skull fracture"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A single episode of vomiting after a head injury is not an immediate indication for a CT scan.\n• Persistent vomiting, GCS < 15, seizures, or suspected skull fractures mandate immediate neuroimaging."
+  },
+  {
+    "id": 7,
+    "question": "A 26-year-old batsman was rushed to the ER when he fell unconscious after a cricket ball hit his head. He regained consciousness later but started to deteriorate rapidly. A plain CT of the patient is shown below. What is the diagnosis?",
+    "options": [
+      "Extradural hematoma",
+      "Subdural hematoma",
+      "Subarachnoid hemorrhage",
+      "Intraparenchymal bleed"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The history of a lucid interval following trauma combined with a biconvex/lentiform hyperdense lesion on CT is characteristic of an extradural hematoma (EDH).\n• EDH is typically caused by arterial bleeding, most commonly from the middle meningeal artery near the pterion.",
+    "image": "/images/surgery/ch44_fig1.png"
+  },
+  {
+    "id": 8,
+    "question": "An alcoholic patient was brought to the casualty after he was found lying near a ditch. He had a laceration over his scalp. His GCS on arrival was 13 and after a few minutes, it dropped to 10. A plain CT scan was done and given below. What will be your diagnosis?",
+    "options": [
+      "Extradural hematoma",
+      "Subdural hematoma",
+      "Acute on chronic subdural hemorrhage",
+      "Subarachnoid hemorrhage"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A concavo-convex (crescent-shaped) hyperdense collection on CT in an elderly or alcoholic patient with head trauma indicates acute subdural hematoma (SDH).\n• SDH is typically caused by the rupture of bridging veins.",
+    "image": "/images/surgery/ch44_fig2.png"
+  },
+  {
+    "id": 9,
+    "question": "A 70-year-old man presents with headache, vomiting, and altered sensorium for the past 6 hours. His wife reports him having a fall in the bathroom 4 weeks ago. On evaluation, the following funduscopic findings are noted. What will be your provisional diagnosis?",
+    "options": [
+      "Extradural hematoma",
+      "Chronic subdural hematoma",
+      "Subacute subdural hematoma",
+      "Intraventricular hemorrhage"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A history of minor trauma several weeks prior combined with progressive symptoms and signs of raised intracranial pressure suggests chronic subdural hematoma.\n• Chronic SDH appears as a hypodense collection on CT that develops more than 21 days after the initial injury."
+  },
+  {
+    "id": 10,
+    "question": "A 50-year-old man presented with a sudden onset severe headache and vomiting. His medical record revealed he has autosomal dominant polycystic kidney disease. On examination, pulse - 100 bpm, BP - 190/110 mm Hg, marked neck rigidity was present and no neurological deficits were noted. What could be the most likely cause of the symptoms?",
+    "options": [
+      "Acute subdural hematoma",
+      "Chronic subdural hematoma",
+      "Intraparenchymal bleed",
+      "Subarachnoid hemorrhage"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Sudden onset thunderclap headache, meningeal signs, and association with autosomal dominant polycystic kidney disease point toward subarachnoid hemorrhage (SAH) secondary to a ruptured berry aneurysm."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following statements is false regarding delayed ischemic neurological deficit?",
+    "options": [
+      "It is seen in subarachnoid haemorrhage",
+      "It usually occurs after 14 days",
+      "It is attributed to cerebral vasospasm",
+      "Nimodipine is used for prophylaxis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Delayed ischemic neurological deficit (DIND) typically occurs between 3 and 10 days following subarachnoid hemorrhage, not after 14 days.\n• It is caused by cerebral vasospasm and treated/prevented using nimodipine and triple-H therapy."
+  },
+  {
+    "id": 12,
+    "question": "A 26-year-old formula one driver was rushed to the casualty, unconscious, following a heavy crash from a side-impact collision during a racing event. The CT scan was normal. However, MRI showed multiple small hemorrhages, especially in the corpus callosum and the dorsolateral midbrain, with no midline shift. What is the most likely diagnosis?",
+    "options": [
+      "Diffuse ischemic injury",
+      "Subdural hematoma",
+      "Diffuse axonal injury",
+      "Subarachnoid Hemorrhage"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A normal CT scan in the presence of severe coma following high-speed rotational deceleration injury strongly suggests diffuse axonal injury (DAI).\n• MRI is the investigation of choice, classically showing punctate hemorrhages in the corpus callosum and dorsolateral midbrain."
+  },
+  {
+    "id": 13,
+    "question": "According to the Glasgow Outcome Score, what score will you give to a patient who is in a persistent vegetative state following a head injury?",
+    "options": [
+      "5",
+      "3",
+      "2",
+      "1"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The Glasgow Outcome Score assigns a score of 2 to a persistent vegetative state.\n• GOS scores range from 5 (good recovery) to 1 (death)."
+  },
+  {
+    "id": 14,
+    "question": "A patient is recovering from a spinal shock after a fall from height. Which of the following is the first reflex that you will expect to reappear in him?",
+    "options": [
+      "Cremasteric reflex",
+      "Bulbocavernosus reflex",
+      "Knee jerk",
+      "Ankle reflex"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The bulbocavernosus reflex is the first somatic reflex to return as spinal shock resolves, marking the transition from areflexia to hyperreflexia."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following is not used for managing a patient with raised intracranial pressure following a head injury?",
+    "options": [
+      "Reverse trendelenburg position",
+      "IV Dexamethasone",
+      "Sedation",
+      "Mannitol infusion"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Corticosteroids (such as IV dexamethasone) are not used in severe head injury as they are associated with increased mortality.\n• Standard management includes head elevation, mannitol, hypertonic saline, and sedation."
+  },
+  {
+    "id": 16,
+    "question": "In patients with head trauma, which of the following is least likely to cause secondary brain injuries?",
+    "options": [
+      "Hypoxia",
+      "Hypotension",
+      "Hypocapnia",
+      "Hyperglycemia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Hypercapnia causes cerebral vasodilation and raises ICP, worsening secondary brain injury, whereas hypocapnia is sometimes used cautiously for acute ICP reduction.\n• Standard systemic causes of secondary injury include hypoxia, hypotension, hyperthermia, and metabolic disturbances."
+  },
+  {
+    "id": 17,
+    "question": "A patient with a head injury presents to the casualty with rapidly deteriorating sensorium and progressive dilatation and fixation of the pupil. Neurosurgeon and CT scan are not available. The duty surgeon decides to make a burr hole. What will be the management plan?",
+    "options": [
+      "Make a hole in the temporal region, contralateral to the side of pupillary dilatation.",
+      "Make a hole in the midline, if both pupils are equal or it is not known which side dilated first.",
+      "If no localizing sign is found, make a hole in the left temporal region.",
+      "Refer to higher center if both pupils are equal or it is not known which side dilated first"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• In the absence of localizing signs or known sequence of pupillary dilation, a burr hole is typically placed in the dominant hemisphere (left temporal region) as a primary life-saving exploration."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following is true regarding post-traumatic seizures in patients with head injury?",
+    "options": [
+      "Use of antiepileptics in late post-traumatic seizure patients is recommended",
+      "Prolonged seizures cause primary brain injury post head trauma",
+      "Occurrence of seizures after 2 weeks of head injury is called late post-traumatic seizures",
+      "Initiation of antiepileptics in early post traumatic seizure patients reduces the likelihood of developing post-traumatic epilepsy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Late post-traumatic seizures carry a high risk of recurrence, and long-term antiepileptic treatment is recommended following even a single late seizure episode."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following is true regarding basilar skull fractures?",
+    "options": [
+      "Racoon eyes is one of the earliest signs to develop",
+      "Battle sign is associated with posterior cranial fossa fractures",
+      "CSF leaks should be promptly managed by surgical intervention",
+      "Noninvasive positive pressure ventilation should be avoided"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Noninvasive positive pressure ventilation should be avoided in basilar skull fractures due to the risk of pneumocephalus.\n• Battle sign (retroauricular ecchymosis) is associated with middle cranial fossa fractures and typically appears 6 hours to 3 days after injury.\n• Raccoon eyes (periorbital ecchymosis) is associated with anterior cranial fossa fractures.\n• Most CSF leaks are managed conservatively; persistent leaks >7 days have a heightened risk of meningitis and may require surgical repair."
+  },
+  {
+    "id": 20,
+    "question": "A man is brought to the ER with a depressed skull fracture and a clean overlying scalp laceration. There are no focal neurological deficits. CT scan revealed that the degree of depression was less than the thickness of the adjacent skull bone. What is the next step in the management of the patient?",
+    "options": [
+      "Surgically elevate the depressed segment and close the laceration with sutures",
+      "Provide prophylactic antibiotics and discharge the patient",
+      "Close the laceration with suture",
+      "Apply dressing and discharge the patient"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• In the given scenario, since the degree of depression is less than the thickness of the adjacent skull bone and there are no focal neurological deficits, the next appropriate step is simply to close the laceration with sutures.\n• Surgical elevation of a depressed skull fracture is indicated if the depression is greater than the thickness of the skull, the wound is open and grossly contaminated, or focal neurological deficits are present."
+  },
+  {
+    "id": 21,
+    "question": "Identify the type of herniation labelled as '1' in the given image.",
+    "options": [
+      "Midline shift herniation",
+      "Central herniation",
+      "Subfalcine herniation",
+      "Uncal herniation"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The type of herniation labelled as '1' shows herniation of the cingulate gyrus under the falx cerebri, which is known as subfalcine herniation.\n• Subfalcine herniation is characterized by herniation of the cingulate gyrus across the midline under the falx cerebri.\n• Uncal herniation involves the medial temporal lobe compressing the ipsilateral third nerve.\n• Tonsillar herniation involves the cerebellar tonsils herniating through the foramen magnum.",
+    "image": "/images/surgery/ch44_fig3.png"
+  },
+  {
+    "id": 22,
+    "question": "A 25-year-old football player had a fall followed by one episode of vomiting, a day before his final match. When brought to the casualty, he was awake and conscious but could not recall events after the fall. Which of the following is the most appropriate next step in the management of this patient?",
+    "options": [
+      "Obtain NCCT of Brain",
+      "Discharge home and advice adequate rest before playing the final match",
+      "Observe for 6 hours in the ED and refrain from playing for one week",
+      "Admit to intensive care for intracranial pressure monitoring"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical history of fall and anterograde amnesia with no focal neurologic deficits points towards the diagnosis of concussion.\n• Observation in the emergency department for 6 hours is essential to look for alterations in mental status or focal neurological signs.\n• Patients are advised not to return to contact sports for at least a week after a concussion, followed by a gradual stepwise increase in physical activity.\n• NCCT of the brain is not indicated in the absence of indications such as GCS drop, focal deficits, or skull fracture."
+  }
+]

@@ -1,0 +1,150 @@
+[
+  {
+    "id": 1,
+    "question": "A patient comes with long-standing non-pitting edema in the legs. What is the most probable cause?",
+    "options": [
+      "Lymphedema",
+      "Arterial Disorders",
+      "Venous Disorders",
+      "Coronary heart disease"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Lymphedema is the accumulation of protein-rich fluid in the interstitial spaces due to lymphatic system dysfunction.\n• It typically presents as chronic non-pitting edema in the limbs.\n• It can be classified as primary (congenital, praecox, tarda) or secondary (most commonly caused by surgery, trauma, radiation, or malignancy).\n• Complications include infections, skin changes, cellulitis, and lymphangiosarcoma."
+  },
+  {
+    "id": 2,
+    "question": "A patient comes to you with complaints of long-standing swelling of the left leg, as shown in the image. The swelling disappears in the morning and on examination, pitting is seen. What grade of lymphedema is this?",
+    "options": [
+      "Grade II",
+      "Subclinical grade",
+      "Grade III",
+      "Grade I"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• According to Brunner's classification, Grade I lymphedema presents with edema that pits on pressure and completely disappears upon elevation and bed rest.\n• Subclinical grade has no visible swelling yet.\n• Grade II does not pit and does not significantly reduce on elevation.\n• Grade III presents with irreversible skin changes, fibrosis, and papillae.",
+    "image": "/images/surgery/ch53_fig1.png"
+  },
+  {
+    "id": 3,
+    "question": "While examining a patient with lymphoedema, you are unable to pinch the skin of the patient on the base of the toes. What is this sign called?",
+    "options": [
+      "Stemmer's sign",
+      "Frank's sign",
+      "Levine's sign",
+      "Winterbottom's sign"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Stemmer's sign is the inability to pinch a fold of skin on the dorsum of the toes due to subcutaneous fibrosis in lymphedema.\n• Frank's sign is a diagonal crease in the earlobe associated with coronary artery disease.\n• Levine's sign is a clenched fist over the chest for ischemic chest pain.\n• Winterbottom's sign is posterior cervical lymphadenopathy seen in African trypanosomiasis."
+  },
+  {
+    "id": 4,
+    "question": "An 8-month-old girl child was brought to the hospital with complaints of swelling of both feet as shown in the image. On examination pitting is seen. Her ECG, RFT, and urine analysis were normal. What is the true statement regarding this condition?",
+    "options": [
+      "Inherited as a recessive trait",
+      "Known as Meige's disease",
+      "Only conservative management is done",
+      "Onset before 2nd year of life"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The patient has congenital lymphedema (Milroy disease), which presents with onset before 2 years of age (typically at birth or infancy).\n• It is inherited as an autosomal dominant trait.\n• Milroy disease involves multiple limbs, genitalia, and/or face.\n• Lymphedema praecox (Meige disease) has an onset between 2 and 35 years of age.",
+    "image": "/images/surgery/ch53_fig2.png"
+  },
+  {
+    "id": 5,
+    "question": "Which of the following will you perform when asked to do a lymphangiography of the leg?",
+    "options": [
+      "Inject sodium diatrizoate subcutaneously on the dorsum of the foot",
+      "Inject sodium diatrizoate retrogradely under pressure into a small vein on the dorsum of foot",
+      "Dissect the lymphatics through an incision on the dorsum of foot and injecting contrast",
+      "Insertion of guidewire into the lymphatic system of the leg and inject contrast"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Direct contrast lymphangiography is an invasive procedure where lymphatics are exposed and cannulated via an incision on the dorsum of the foot.\n• A contrast medium like ethiodized oil is slowly injected to visualize the lymphatic system.\n• Complications include damage to visualized lymphatics, allergic reactions, and pulmonary embolism if oil enters the venous system."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following complications are least likely to develop, in patients with chronic lymphoedema?",
+    "options": [
+      "Thickening of the skin",
+      "Recurrent soft tissue infections",
+      "Marjolin's ulcer",
+      "Sarcoma"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Marjolin's ulcers are malignant ulcers that develop over chronic scars, most commonly from burns, and are not seen in chronic lymphedema.\n• Chronic lymphedema complications include skin thickening, non-pitting edema, recurrent cellulitis, and lymphangiosarcoma (Stewart-Treves syndrome).\n• Long-standing venous ulcers may develop Marjolin's ulcers, but lymphedema does not."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following statements regarding mediastinal lymphoma is false?",
+    "options": [
+      "Middle mediastinum is the most common site of mediastinal lymphoma",
+      "Can cause SVC syndrome",
+      "Chemotherapy is the treatment of choice",
+      "Video assisted thoracoscopy is used to diagnose the condition"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The anterior compartment is the most common site of lymphoma in the mediastinum, not the middle mediastinum.\n• Primary mediastinal lymphomas can cause superior vena cava (SVC) syndrome due to vascular compression.\n• Chemotherapy (such as R-CHOP) is the treatment of choice.\n• Video-assisted thoracoscopy (VATS) is used for biopsy and diagnosis."
+  },
+  {
+    "id": 8,
+    "question": "A 5-month-old boy is brought to the hospital with complaints of swelling in the neck as given in the image. Which of the following is true regarding this condition?",
+    "options": [
+      "It is a malignant tumor",
+      "It is a congenital sequestration of lymphatic channel",
+      "Laser excision is done",
+      "Sclerotherapy is not used in treatment"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The given image depicts a lymphangioma (cystic hygroma), which is a congenital benign tumor of the lymphatic system characterized by brilliant translucency.\n• They represent sequestered lymphatic channels that enlarge over time due to lymph accumulation.\n• Common sites include the head, neck, and axilla.\n• Treatment includes surgical excision and image-guided sclerotherapy.",
+    "image": "/images/surgery/ch53_fig3.png"
+  },
+  {
+    "id": 9,
+    "question": "Where is lymphangiosarcoma most commonly seen?",
+    "options": [
+      "Cystic hygroma",
+      "Milroy disease",
+      "Post mastectomy edema of arm",
+      "Filarial lymphedema"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Lymphangiosarcoma is a rare malignant tumor that develops as a complication of long-standing lymphedema, most commonly post-mastectomy edema of the arm (Stewart-Treves syndrome).\n• Patients present with acute worsening of edema and bleeding/ulcerating subcutaneous nodules.\n• Overall prognosis is very poor despite aggressive chemotherapy and radical surgery."
+  },
+  {
+    "id": 10,
+    "question": "A patient underwent surgery for breast carcinoma. She now presents with painless swelling involving the arm as shown in the image below. What is the most likely diagnosis?",
+    "options": [
+      "Lymphedema",
+      "Lymphangiosarcoma",
+      "Venous thrombosis",
+      "Cellulitis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical presentation and image suggest post-mastectomy lymphedema involving the upper limb.\n• Lymphedema results from defective lymphatic drainage due to axillary lymph node dissection and radiotherapy.\n• Diagnosis is clinical, confirmed by a significant girth increase compared to the normal limb.\n• Management includes arm elevation, compression stockings, manual lymphatic drainage, and pneumatic compression.",
+    "image": "/images/surgery/ch53_fig4.png"
+  },
+  {
+    "id": 11,
+    "question": "Which of the following is not a part of decongestive lymphedema therapy (DLT)?",
+    "options": [
+      "ii, iv",
+      "iii, v",
+      "i, ii",
+      "iii, iv"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Decongestive lymphedema therapy (DLT) is the standard method for controlling swelling in lymphedema in two phases (intensive and maintenance).\n• Intensive phase includes skin care, limb elevation, manual lymphatic drainage (MLD), and multilayer lymphedema bandaging (MLLB).\n• Diuretics and surgical procedures like Homan's procedure are not part of DLT (they belong to drug therapy and surgical management)."
+  },
+  {
+    "id": 12,
+    "question": "Which among the following is not a limb reduction surgery for lymphedema?",
+    "options": [
+      "Sistrunk procedure",
+      "Homan procedure",
+      "Charles procedure",
+      "Kinmonth procedure"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Kinmonth procedure is a bypass surgery (using ileal mucosal patch) for lymphedema, not a limb reduction surgery.\n• Limb reduction procedures include Sistrunk procedure, Homan's procedure, Thompson's procedure, and Charles procedure.\n• Bypass procedures include Nelubowicz procedure and Kinmonth procedure."
+  }
+]

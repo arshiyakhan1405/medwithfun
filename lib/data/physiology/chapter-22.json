@@ -1,0 +1,241 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is correct?",
+    "options": [
+      "PT = nRV",
+      "V = PnRT",
+      "P = VnRT",
+      "PV = nRT"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Boyle's law states that, at a given temperature, the product of pressure and volume for a gas is constant.\n• Expressed by the ideal gas law equation: PV = nRT."
+  },
+  {
+    "id": 2,
+    "question": "Transport of CO is diffusion limited because______",
+    "options": [
+      "Alveolar membrane is less permeable to CO",
+      "High affinity of CO to hemoglobin",
+      "CO crosses epithelial barrier slowly",
+      "None"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Carbon monoxide rapidly binds to hemoglobin, preventing the partial pressure of dissolved CO from rising in the pulmonary capillaries.\n• Because the partial pressure gradient for CO diffusion is maintained throughout transit, uptake is entirely limited by the rate of diffusion rather than blood flow."
+  },
+  {
+    "id": 3,
+    "question": "What is the percentage of O2 carried, chemically bound to Hb?",
+    "options": [
+      "97%",
+      "3%",
+      "37%",
+      "66%"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Oxygen is transported in the blood in two main physical and chemical forms.\n• Approximately 3% is dissolved directly in plasma.\n• The vast majority, about 97%, is chemically bound to hemoglobin in red blood cells."
+  },
+  {
+    "id": 4,
+    "question": "The presence of hemoglobin in normal arterial blood increases its O2 concentration approximately by how many times?",
+    "options": [
+      "70",
+      "10",
+      "30",
+      "40"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Normal arterial blood with a PaO2 of 100 mmHg carries only about 0.3 mL of dissolved O2 per 100 mL of plasma.\n• With hemoglobin bound oxygen included, total O2 content rises to about 20 mL per 100 mL of blood.\n• This represents roughly a 70-fold increase in oxygen concentration compared to plasma alone."
+  },
+  {
+    "id": 5,
+    "question": "O2 delivery to tissues depends on all except_____",
+    "options": [
+      "Type of fluid administered",
+      "Hemoglobin",
+      "Ventilation",
+      "Cardiac output"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Oxygen delivery to tissues is defined as the volume of oxygen delivered to the systemic vascular bed per minute.\n• It is the product of cardiac output and arterial oxygen concentration (which depends on hemoglobin and oxygen saturation).\n• The type of fluid administered does not directly determine systemic oxygen delivery."
+  },
+  {
+    "id": 6,
+    "question": "Each molecule of hemoglobin carries ______ molecules of O2.",
+    "options": [
+      "2",
+      "4",
+      "8",
+      "16"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Hemoglobin consists of four protein subunits, each containing a heme group and a polypeptide chain.\n• Each ferrous iron atom within a heme group can reversibly bind one molecule of oxygen.\n• Therefore, a single hemoglobin molecule can carry a maximum of four oxygen molecules."
+  },
+  {
+    "id": 7,
+    "question": "Most of the CO2 transported in the arterial blood is in the form of______",
+    "options": [
+      "HCO3-",
+      "Attached to haemoglobin",
+      "Carbamino compounds",
+      "Carbonic acid (H2CO3)"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Carbon dioxide is transported in the blood in three major forms.\n• The majority (about 70%) is transported as bicarbonate (HCO3-) dissolved in plasma.\n• About 23% is transported as carbaminohemoglobin and 7% as dissolved CO2 gas."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following statements about hemoglobin is false?",
+    "options": [
+      "The T configuration of Hb does not favor O2 binding",
+      "The R configuration of Hb does not favor O2 binding",
+      "The R configuration of Hb favors O2 binding"
+    ],
+    "correctAnswer": 1,
+    "explanation": "In deoxygenated blood, hemoglobin is in a tense (T) configuration which has a low affinity for oxygen and discourages binding.\n• Binding of the first oxygen molecule induces a conformational shift to the relaxed (R) configuration.\n• The relaxed (R) configuration greatly exposes O2 binding sites and favors high oxygen affinity."
+  },
+  {
+    "id": 9,
+    "question": "The oxygen-haemoglobin dissociation curve is sigmoid shape because_____",
+    "options": [
+      "Binding of one O2 molecule increases the affinity of binding of subsequent O2 molecules",
+      "Binding of one O2 molecule decreases the affinity of binding of subsequent O2 molecules",
+      "Bohr effect",
+      "Haldane effect"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The oxygen-hemoglobin dissociation curve exhibits a characteristic sigmoid shape due to positive co-operative effect.\n• The binding of the first oxygen molecule to a heme group alters the quaternary structure and increases the affinity of the remaining hemes for subsequent oxygen molecules."
+  },
+  {
+    "id": 10,
+    "question": "Hb would be expected to become 100% saturated with oxygen at Po2 of (in mmHg)______",
+    "options": [
+      "75",
+      "90",
+      "100",
+      "760"
+    ],
+    "correctAnswer": 2,
+    "explanation": "When blood is equilibrated in vitro with 100% O2, hemoglobin becomes 100% saturated at a PO2 of 100 mmHg.\n• In vivo, normal arterial blood typically reaches about 97% saturation due to normal physiological shunts, even with a PO2 around 100 mmHg."
+  },
+  {
+    "id": 11,
+    "question": "The normal value of P50 in an adult is(mm Hg)______",
+    "options": [
+      "27",
+      "45",
+      "10",
+      "100"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• P50 represents the partial pressure of oxygen at which hemoglobin is 50% saturated.\n• Normal adult P50 is approximately 27 mm Hg.\n• A higher P50 indicates lower oxygen affinity and shifts the dissociation curve to the right.\n• A lower P50 indicates higher oxygen affinity and shifts the curve to the left."
+  },
+  {
+    "id": 12,
+    "question": "Decrease in pH shifts the oxygen dissociation curve to______",
+    "options": [
+      "Right",
+      "Left",
+      "Doesn't affect",
+      "On either side depending on other factors"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A decrease in blood pH (acidosis) shifts the oxygen-hemoglobin dissociation curve to the right.\n• This phenomenon is part of the Bohr effect, which facilitates increased oxygen release to metabolically active tissues.\n• Other factors shifting the curve to the right include increased temperature, increased PCO2, and increased 2,3-DPG."
+  },
+  {
+    "id": 13,
+    "question": "Four molecules of myoglobin will bind how many molecules of oxygen?",
+    "options": [
+      "4",
+      "16",
+      "1",
+      "8"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Myoglobin is a monomeric oxygen-binding protein found primarily in skeletal muscle.\n• Each single molecule of myoglobin binds exactly one molecule of oxygen.\n• Therefore, four molecules of myoglobin will bind a total of four molecules of oxygen.\n• Its dissociation curve is hyperbolic rather than sigmoidal."
+  },
+  {
+    "id": 14,
+    "question": "Bohr effect",
+    "options": [
+      "Facilitates O2 transport",
+      "Facilitates CO2 transport",
+      "Facilitates chloride transport",
+      "None"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The Bohr effect describes how an increase in blood PCO2 and hydrogen ion concentration (decrease in pH) reduces hemoglobin's affinity for oxygen.\n• This shifts the oxygen-hemoglobin dissociation curve to the right, facilitating the unloading of oxygen to the tissues.\n• Conversely, in the lungs, lower PCO2 and higher pH shift the curve to the left, increasing oxygen affinity."
+  },
+  {
+    "id": 15,
+    "question": "The level of 2,3-DPG is decreased in______",
+    "options": [
+      "Anemia",
+      "Acidosis",
+      "High altitude",
+      "Exercise"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• 2,3-DPG (2,3-diphosphoglycerate) is a byproduct of glycolysis in red blood cells.\n• Acidosis inhibits red blood cell glycolysis, leading to decreased production and lower levels of 2,3-DPG.\n• Conversely, conditions like chronic hypoxia, anemia, and high altitude increase 2,3-DPG levels."
+  },
+  {
+    "id": 16,
+    "question": "High affinity of HbF to O2 is due to______",
+    "options": [
+      "Decreased binding with 2,3-DPG",
+      "Increased binding with 2,3-DPG",
+      "Increase in pH",
+      "Decrease in concentration of Hb"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Fetal hemoglobin (HbF) contains two gamma chains instead of the beta chains found in adult hemoglobin (HbA).\n• Gamma chains bind less avidly to 2,3-DPG compared to adult beta chains.\n• Lower 2,3-DPG binding increases hemoglobin's affinity for oxygen, shifting the dissociation curve to the left.\n• This higher affinity facilitates oxygen transfer from maternal blood to fetal blood across the placenta."
+  },
+  {
+    "id": 17,
+    "question": "Haldane effect is ______",
+    "options": [
+      "Binding of O2 to Hb favours release of CO2",
+      "Binding of CO2 to Hb favours release of O2",
+      "HCO3- leaving RBC in exchange for Cl-",
+      "None of the above"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The Haldane effect states that the binding of oxygen to hemoglobin tends to displace carbon dioxide from the blood.\n• Oxygenation of blood in the lungs makes hemoglobin a stronger acid, which promotes the release of CO2 into the alveoli.\n• This mechanism is crucial for enhancing carbon dioxide transport and elimination in the lungs."
+  },
+  {
+    "id": 18,
+    "question": "You are comparing the packed cell volume (PCV) obtained from an arterial and venous blood sample of the same patient. Why is PCV higher in venous blood?",
+    "options": [
+      "Haldane effect",
+      "Bohr effect",
+      "Chloride shift",
+      "Affinity of Hb to 2,3-DPG"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The packed cell volume (PCV) or hematocrit of venous blood is typically about 3% higher than that of arterial blood.\n• This difference is primarily caused by the chloride shift and the lymphatic return of fluid.\n• As CO2 enters red blood cells in peripheral tissues and forms bicarbonate, chloride ions shift into the cells (chloride shift).\n• The resulting osmotic influx of water causes red blood cells to swell slightly, increasing the venous hematocrit."
+  },
+  {
+    "id": 19,
+    "question": "What makes CPDA superior than ACD for blood storage:",
+    "options": [
+      "The fall in 2, 3 DPG is less",
+      "Decreased release of O2",
+      "Has less P50",
+      "It is less acidic"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• CPDA (Citrate, Phosphate, Dextrose, Adenine) is superior to ACD (Acid Citrate Dextrose) because the decline in intracellular 2,3-DPG is significantly less during storage.\n• Adenine helps maintain ATP levels in stored red blood cells.\n• Maintaining higher 2,3-DPG levels ensures better oxygen delivery to tissues upon transfusion."
+  },
+  {
+    "id": 20,
+    "question": "The oxygen carrying capacity of a 18 year old boy with haemoglobin of 14g/dl is",
+    "options": [
+      "22",
+      "16",
+      "14",
+      "18"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Each gram of hemoglobin can combine with approximately 1.34 mL of oxygen when 100% saturated (though in vivo Hufner's constant is often calculated as ~1.31 mL/g).\n• Using 1.31 mL O2/g of Hb, multiplying by the hemoglobin concentration (14 g/dL) yields an oxygen capacity of approximately 18.34 mL/dL (~18 mL/dL).\n• Therefore, the correct option matching standard calculations in the key is 18."
+  }
+]

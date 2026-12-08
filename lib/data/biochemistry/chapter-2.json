@@ -1,0 +1,542 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following glucose transporter in the myocytes is under the influence of insulin?",
+    "options": [
+      "GLUT 1",
+      "GLUT 2",
+      "GLUT 3",
+      "GLUT 4"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• GLUT 4 is the primary glucose transporter in skeletal muscle and adipocytes that is insulin-sensitive.\n• Insulin promotes the translocation of intracellular GLUT 4 vesicles to the plasma membrane to facilitate glucose uptake.\n• GLUT 1, 2, and 3 function largely independent of insulin for basal uptake."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following glucose transporter is specific to the transport of fructose from the intestine to enterocytes?",
+    "options": [
+      "GLUT 1",
+      "GLUT 3",
+      "GLUT 5",
+      "GLUT 7"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• GLUT 5 is uniquely specific for the facilitated diffusion of fructose across the brush border membrane of the enterocytes in the small intestine.\n• It is also expressed in the testes and sperm, primarily serving fructose transport needs."
+  },
+  {
+    "id": 3,
+    "question": "Insulin was administered in a patient with severe hyperglycemia. This drug will stimulate glucose uptake in all the following except:",
+    "options": [
+      "Heart",
+      "Skeletal muscle",
+      "Liver",
+      "Adipose tissue"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Insulin stimulates glucose uptake primarily in tissues possessing GLUT 4, such as the heart, skeletal muscle, and adipose tissue.\n• The liver utilizes GLUT 2 for glucose transport, which is an insulin-independent transporter."
+  },
+  {
+    "id": 4,
+    "question": "Which glucose transporter is present in erythrocytes?",
+    "options": [
+      "GLUT 1",
+      "GLUT 2",
+      "GLUT 3",
+      "GLUT 4"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• GLUT 1 is the major glucose transporter responsible for basal glucose uptake in erythrocytes.\n• It is also widely distributed and serves as a major transporter in the brain and placenta."
+  },
+  {
+    "id": 5,
+    "question": "In a patient after overnight fasting, which of the following will have reduced levels of glucose transporters?",
+    "options": [
+      "Brain cells",
+      "Adipocytes",
+      "Hepatocytes",
+      "RBCs"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Adipocytes and skeletal muscle exhibit reduced levels of active cell-surface glucose transporters (GLUT 4) during fasting due to low insulin levels.\n• In the absence of insulin, GLUT 4 is sequestered in intracellular vesicles."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following is false about glycolysis?",
+    "options": [
+      "Occurs in the cytoplasm",
+      "Conversion of glucose to 3-carbon units",
+      "Complete breakdown of glucose",
+      "2 ATPs are utilized in the pathway"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Glycolysis is the partial breakdown of glucose into two molecules of 3-carbon pyruvate (or lactate).\n• Complete breakdown of glucose requires the Krebs cycle and oxidative phosphorylation in the mitochondria.\n• The pathway consumes 2 ATP molecules in the early investment phase."
+  },
+  {
+    "id": 7,
+    "question": "The step involving which of the following enzyme is reversible in glycolysis?",
+    "options": [
+      "Enolase",
+      "Phosphofructokinase",
+      "Pyruvate kinase",
+      "Hexokinase"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Enolase catalyzes the reversible conversion of 2-phosphoglycerate to phosphoenolpyruvate.\n• Hexokinase, phosphofructokinase-1 (PFK-1), and pyruvate kinase catalyze the irreversible, rate-limiting steps of glycolysis."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following substances inhibits the rate-limiting enzyme in glycolysis?",
+    "options": [
+      "AMP",
+      "Glucose-6-PO4",
+      "Citrate",
+      "Insulin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Phosphofructokinase-1 (PFK-1) is the rate-limiting enzyme of glycolysis.\n• It is allosterically inhibited by ATP and citrate, while being activated by AMP, ADP, and fructose-2,6-bisphosphate."
+  },
+  {
+    "id": 9,
+    "question": "All of the following statements about glucokinase are true in comparison to other hexokinases, except:",
+    "options": [
+      "Higher Km value",
+      "Phosphorylates multiple hexose substrates",
+      "An inducible enzyme",
+      "Higher Vmax value"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Glucokinase is specific for glucose, whereas regular hexokinase can phosphorylate multiple hexoses (e.g., fructose, mannose).\n• Glucokinase has a higher Km (lower affinity for glucose), a higher Vmax, and is inducible by insulin."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following is the first committed step of glycolysis?",
+    "options": [
+      "Glucose to glucose 6 PO4",
+      "Fructose 6 phosphate to Fructose 1, 6 bisphosphate",
+      "1,3 bisphosphoglycerate to 3-phosphoglycerate",
+      "Phosphoenolpyruvate to pyruvate"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The conversion of fructose-6-phosphate to fructose-1,6-bisphosphate by PFK-1 is the first unique, committed step of glycolysis.\n• Glucose phosphorylation to glucose-6-phosphate can still enter alternative pathways like the HMP shunt."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following is a false statement regarding anaerobic glycolysis?",
+    "options": [
+      "End product is lactic acid",
+      "Net production of ATP is 2",
+      "Pyruvate dehydrogenase enzyme is needed",
+      "Occurs in places like the eye lens and RBCs"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Anaerobic glycolysis ends with the formation of lactate via lactate dehydrogenase, not pyruvate dehydrogenase.\n• Pyruvate dehydrogenase requires oxygen and links glycolysis to the Krebs cycle.\n• Net ATP yield under anaerobic conditions is 2."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following glycolytic enzymes catalyze the step where an inorganic phosphate is utilized?",
+    "options": [
+      "Phosphoglyceromutase",
+      "Phosphohexose isomerase",
+      "Glyceraldehyde-3-phosphate dehydrogenase",
+      "Phosphofructokinase"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Glyceraldehyde-3-phosphate dehydrogenase incorporates inorganic phosphate into glyceraldehyde-3-phosphate to form 1,3-bisphosphoglycerate.\n• Other kinases typically utilize ATP as the phosphate donor rather than inorganic phosphate."
+  },
+  {
+    "id": 13,
+    "question": "Which of the following enzymes takes part in substrate-level phosphorylation in glycolysis?",
+    "options": [
+      "Pyruvate kinase",
+      "PFK-1",
+      "Hexokinase",
+      "Pyruvate dehydrogenase"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Pyruvate kinase and phosphoglycerate kinase catalyze substrate-level phosphorylation steps in glycolysis, directly producing ATP.\n• Substrate-level phosphorylation refers to ATP synthesis via the direct transfer of a phosphoryl group from a metabolic intermediate."
+  },
+  {
+    "id": 14,
+    "question": "How many net ATPs are generated in aerobic glycolysis?",
+    "options": [
+      "2",
+      "7",
+      "10",
+      "9"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Aerobic glycolysis yields a net of 7 ATP (or up to 8 depending on the shuttle system used).\n• Gross production is 9-10 ATP, but 2 ATP are consumed during the initial hexokinase and PFK-1 steps."
+  },
+  {
+    "id": 15,
+    "question": "You are collecting a blood sample from a patient for blood glucose estimation. You put the sample in a vacutainer containing sodium fluoride. Which of the following enzyme is inhibited by this compound?",
+    "options": [
+      "Glyceraldehyde 3 PO4 dehydrogenase",
+      "Enolase",
+      "Pyruvate kinase",
+      "1, 3 bisphosphoglycerate kinase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Sodium fluoride is a well-known inhibitor of enolase, thereby halting glycolysis in blood samples.\n• This prevents ongoing cellular consumption of glucose in vitro, ensuring accurate blood glucose estimation."
+  },
+  {
+    "id": 16,
+    "question": "What is fructose 2,6 bisphosphate?",
+    "options": [
+      "Intermediate metabolite of glycolysis",
+      "Positive allosteric regulator of PFK1",
+      "Negative allosteric regulator of PFK2",
+      "Positive allosteric regulator of PFK2"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Fructose-2,6-bisphosphate is the most potent positive allosteric activator of phosphofructokinase-1 (PFK-1).\n• It is synthesized by PFK-2 and signals a well-fed state to accelerate glycolysis while inhibiting gluconeogenesis."
+  },
+  {
+    "id": 17,
+    "question": "A patient with anemia and hepatosplenomegaly is diagnosed with hemolytic anemia. Deficiency of which of the following glycolytic enzymes is most likely associated with this presentation?",
+    "options": [
+      "Enolase",
+      "Pyruvate kinase",
+      "Aconitase",
+      "Phosphofructokinase-1"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Pyruvate kinase deficiency is the second most common enzyme deficiency causing hereditary hemolytic anemia (after G6PD deficiency).\n• Because RBCs lack mitochondria, they rely exclusively on glycolysis for ATP; impaired glycolysis compromises membrane integrity and leads to premature destruction by the spleen."
+  },
+  {
+    "id": 18,
+    "question": "Where does the Rapaport Leubering cycle occur?",
+    "options": [
+      "Liver",
+      "RBCs",
+      "Kidney",
+      "Brain"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The Rapaport-Leubering cycle (2,3-BPG shunt) occurs exclusively in erythrocytes (RBCs).\n• It bypasses the phosphoglycerate kinase step to produce 2,3-BPG, which decreases hemoglobin's affinity for oxygen and enhances oxygen delivery to tissues."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following pathways act as a major energy source for cancer cells?",
+    "options": [
+      "Glycolysis",
+      "Oxidative phosphorylation",
+      "Krebs cycle",
+      "beta-oxidation of fatty acids"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Cancer cells predominantly rely on glycolysis for energy even in the presence of oxygen, a phenomenon known as the Warburg effect.\n• This metabolic shift supports rapid cell proliferation by providing carbon sources for anabolic processes like nucleotide and lipid synthesis."
+  },
+  {
+    "id": 20,
+    "question": "In which of the following tissues does gluconeogenesis take place?",
+    "options": [
+      "Mature RBC's",
+      "Kidney",
+      "Adipocytes",
+      "Myocyte"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Gluconeogenesis primarily takes place in the liver and kidney.\n• The kidneys become a major site of gluconeogenesis during periods of prolonged fasting."
+  },
+  {
+    "id": 21,
+    "question": "Which of the following is not a substrate for gluconeogenesis?",
+    "options": [
+      "Glucogenic amino acids",
+      "Propionate",
+      "Glycerol",
+      "Acetyl CoA"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Acetyl CoA cannot be used as a net substrate for gluconeogenesis because the pyruvate dehydrogenase reaction is irreversible.\n• Glucogenic amino acids, propionate, glycerol, and lactate serve as precursors for gluconeogenesis."
+  },
+  {
+    "id": 22,
+    "question": "What is the process of reconversion of lactate formed in the muscles and RBC's, back into glucose inside the liver called?",
+    "options": [
+      "Cahill cycle",
+      "Cori cycle",
+      "Kreb's cycle",
+      "Dicken-Horecker cycle"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The Cori cycle describes the metabolic pathway in which lactate produced by anaerobic glycolysis in muscles and RBCs is transported to the liver and converted back to glucose.\n• The Cahill cycle refers to the glucose-alanine cycle operating between muscle and liver."
+  },
+  {
+    "id": 23,
+    "question": "Which of the following organ pairs is involved in the Cahill cycle?",
+    "options": [
+      "Liver and Muscle",
+      "Liver and Kidney",
+      "Muscle and Kidney",
+      "Brain and Liver"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The Cahill cycle (glucose-alanine cycle) involves the liver and skeletal muscle.\n• Alanine is synthesized in muscles via transamination of pyruvate and transported to the liver for gluconeogenesis."
+  },
+  {
+    "id": 24,
+    "question": "Malate shuttle is important in which of the following processes?",
+    "options": [
+      "Glycolysis only",
+      "Gluconeogenesis and glycolysis",
+      "Glycogenolysis",
+      "Glycogen synthesis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The malate-aspartate shuttle is important in both glycolysis and gluconeogenesis.\n• It transfers reducing equivalents (NADH) or key intermediates like oxaloacetate across the impermeable inner mitochondrial membrane."
+  },
+  {
+    "id": 25,
+    "question": "Which of the following is a repressor of the enzyme pyruvate carboxylase?",
+    "options": [
+      "Cortisol",
+      "Glucagon",
+      "Insulin",
+      "Adrenaline"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Insulin acts as a repressor of key gluconeogenic enzymes such as pyruvate carboxylase.\n• Glucocorticoids, glucagon, and epinephrine act as inducers of gluconeogenic enzymes during fasting states."
+  },
+  {
+    "id": 26,
+    "question": "All of the following enzymes are involved in gluconeogenesis except:",
+    "options": [
+      "Phosphoglucomutase",
+      "Fructose 1,6 bisphosphatase",
+      "Pyruvate carboxylase",
+      "Phosphoglycerate kinase"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Phosphoglucomutase is involved in glycogen synthesis and glycogenolysis rather than gluconeogenesis, converting glucose-1-phosphate and glucose-6-phosphate.\n• Fructose-1,6-bisphosphatase, pyruvate carboxylase, and phosphoglycerate kinase are key enzymes operating in gluconeogenesis."
+  },
+  {
+    "id": 27,
+    "question": "Which of the following is a step in the gluconeogenic pathway?",
+    "options": [
+      "Pyruvate to Lactate",
+      "Glucose-6-PO4 to Fructose-6-PO4",
+      "Pyruvate to Acetyl CoA",
+      "Oxaloacetate to Phosphoenolpyruvate"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The conversion of oxaloacetate to phosphoenolpyruvate by PEP carboxykinase is an essential, irreversible step in gluconeogenesis.\n• GTP is consumed and carbon dioxide is released during this reaction."
+  },
+  {
+    "id": 28,
+    "question": "Which of the following is not seen in low insulin-glucagon ratio?",
+    "options": [
+      "Glycogen breakdown",
+      "Ketogenesis",
+      "Glycogen storage",
+      "Gluconeogenesis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A low insulin-to-glucagon ratio is characteristic of the fasting state, which stimulates glycogen breakdown, ketogenesis, and gluconeogenesis.\n• Glycogen storage (glycogenesis) is favored during the fed state when the insulin-to-glucagon ratio is high."
+  },
+  {
+    "id": 29,
+    "question": "Which of the following enzyme activity decreases in fasting?",
+    "options": [
+      "Hormone-sensitive lipase",
+      "Glycogen phosphorylase",
+      "Pyruvate carboxylase",
+      "Phosphofructokinase 1"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Phosphofructokinase-1 (PFK-1), a key regulatory enzyme of glycolysis, decreases in activity during fasting due to hormonal and allosteric inhibition.\n• Conversely, enzymes involved in gluconeogenesis, lipolysis, and glycogenolysis have increased activity during fasting."
+  },
+  {
+    "id": 30,
+    "question": "Enzyme activated by a decrease in insulin: glucagon ratio is:",
+    "options": [
+      "Glucokinase",
+      "Hexokinase",
+      "Phosphofructokinase",
+      "Glucose 6-phosphatase"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Glucose-6-phosphatase is a key enzyme of gluconeogenesis that gets activated in a low insulin-to-glucagon ratio typical of the fasting state.\n• Glucokinase, hexokinase, and PFK-1 are glycolytic enzymes inhibited during fasting."
+  },
+  {
+    "id": 31,
+    "question": "Which of the following enzyme deficiency is most commonly associated with non-spherocytic hemolytic anemia?",
+    "options": [
+      "Hexokinase",
+      "Pyruvate kinase",
+      "Glucose-6-phosphate dehydrogenase",
+      "Phosphofructokinase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Pyruvate kinase deficiency is the second most common enzyme deficiency causing hemolytic anemia and the most common glycolytic enzyme defect.\n• Erythrocytes depend entirely on glycolysis for ATP, and its deficiency leads to loss of membrane integrity and premature destruction."
+  },
+  {
+    "id": 32,
+    "question": "Which of the following substances acts as a negative allosteric regulator of PFK-1?",
+    "options": [
+      "AMP",
+      "Fructose-2,6-bisphosphate",
+      "ATP",
+      "ADP"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• ATP and citrate act as negative allosteric regulators (inhibitors) of phosphofructokinase-1 (PFK-1).\n• AMP, ADP, and fructose-2,6-bisphosphate serve as positive allosteric regulators (activators)."
+  },
+  {
+    "id": 33,
+    "question": "Which enzyme catalyzes the committed step of glycolysis?",
+    "options": [
+      "Hexokinase",
+      "Phosphofructokinase-1",
+      "Aldolase",
+      "Pyruvate kinase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Phosphofructokinase-1 (PFK-1) catalyzes the phosphorylation of fructose-6-phosphate to fructose-1,6-bisphosphate, which is the rate-limiting and first committed step of glycolysis."
+  },
+  {
+    "id": 34,
+    "question": "What is the net ATP production in anaerobic glycolysis per mole of glucose?",
+    "options": [
+      "2 ATP",
+      "4 ATP",
+      "7 ATP",
+      "8 ATP"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Anaerobic glycolysis yields a net production of 2 ATP per mole of glucose.\n• Although 4 ATP are produced via substrate-level phosphorylation, 2 ATP are consumed in the initial phosphorylation steps."
+  },
+  {
+    "id": 35,
+    "question": "Which of the following is an irreversible step in glycolysis?",
+    "options": [
+      "Glucose-6-phosphate to Fructose-6-phosphate",
+      "Fructose-6-phosphate to Fructose-1,6-bisphosphate",
+      "1,3-Bisphosphoglycerate to 3-Phosphoglycerate",
+      "2-Phosphoglycerate to Phosphoenolpyruvate"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The conversion of fructose-6-phosphate to fructose-1,6-bisphosphate by PFK-1 is one of the three major irreversible steps of glycolysis.\n• Other irreversible enzymes include hexokinase and pyruvate kinase."
+  },
+  {
+    "id": 36,
+    "question": "Which hormone stimulates glycolysis by inducing key glycolytic enzymes?",
+    "options": [
+      "Glucagon",
+      "Insulin",
+      "Epinephrine",
+      "Cortisol"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Insulin stimulates glycolysis by inducing the synthesis of key enzymes such as glucokinase, PFK-1, and pyruvate kinase in the fed state.\n• Glucagon and epinephrine generally inhibit glycolysis and promote gluconeogenesis."
+  },
+  {
+    "id": 37,
+    "question": "Which of the following pairs correctly represents the primary glycosidic bond linkage and the branch-point bond linkage in glycogen, respectively?",
+    "options": [
+      "alpha(1-4) linkage; alpha(1-6) linkage",
+      "alpha (1-6) linkage; alpha (1-4) linkage",
+      "alpha (1-4) linkage; alpha (1-4) linkage",
+      "alpha (1-6) linkage; alpha(1-6) linkage"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Glycogen is a branched polymer of glucose residues.\n• The primary linear chains are connected by alpha-1,4-glycosidic bonds.\n• The branch points are created by alpha-1,6-glycosidic bonds."
+  },
+  {
+    "id": 38,
+    "question": "In which of the following organs does glycogen synthesis take place?",
+    "options": [
+      "Liver and kidney",
+      "Liver and muscle",
+      "Muscle and RBC",
+      "Muscle and kidney"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Glycogen synthesis (glycogenesis) primarily occurs in tissues that store and regulate glucose.\n• The liver and skeletal muscle are the major sites for glycogen storage and synthesis in the human body."
+  },
+  {
+    "id": 39,
+    "question": "Where does the process of glycogen synthesis take place?",
+    "options": [
+      "Mitochondria",
+      "Golgi apparatus",
+      "Cytosol",
+      "Endoplasmic reticulum"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Glycogenesis is an anabolic pathway occurring intracellularly.\n• The enzymes responsible for glycogen synthesis are located in the cytosol of the cell."
+  },
+  {
+    "id": 40,
+    "question": "Which of the following is a primer acting as an acceptor of glucose residues in the process of glycogen synthesis?",
+    "options": [
+      "Protein",
+      "Lipid",
+      "RNA",
+      "DNA"
+    ],
+    "correctAnswer": 0,
+    "explanation": "De novo synthesis of glycogen requires a specific protein primer.\n• Glycogenin is a self-glucosylating protein that acts as a primer, accepting initial glucose residues before glycogen synthase takes over."
+  },
+  {
+    "id": 41,
+    "question": "Which of the following is the rate-limiting enzyme of glycogenolysis?",
+    "options": [
+      "Hexokinase",
+      "Glycogen phosphorylase",
+      "Glycogen synthase",
+      "Phosphofructokinase 1"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Glycogenolysis is the breakdown of glycogen into glucose-1-phosphate.\n• Glycogen phosphorylase is the key regulatory and rate-limiting enzyme that catalyzes the phosphorolytic cleavage of alpha-1,4-glycosidic bonds."
+  },
+  {
+    "id": 42,
+    "question": "Which of the following is the rate-limiting enzyme of glycogenesis?",
+    "options": [
+      "Glycogen synthase",
+      "Glycogen phosphorylase",
+      "Branching enzyme",
+      "Hexokinase"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Glycogenesis is regulated at the step of glucose addition to the growing polymer chain.\n• Glycogen synthase is the rate-limiting enzyme for glycogen synthesis, acting under allosteric and hormonal control."
+  },
+  {
+    "id": 43,
+    "question": "Which of the following is a positive allosteric regulator of glycogen synthase in liver?",
+    "options": [
+      "Glucose 6-phosphate",
+      "ATP",
+      "AMP",
+      "Glucagon"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Glycogen synthase exists in active (dephosphorylated) and inactive (phosphorylated) forms.\n• Glucose 6-phosphate acts as a potent positive allosteric activator of glycogen synthase, signaling high intracellular glucose abundance."
+  },
+  {
+    "id": 44,
+    "question": "Which of the following is a positive allosteric regulator of glycogen phosphorylase?",
+    "options": [
+      "ATP",
+      "Glucose 6-phosphate",
+      "AMP",
+      "Insulin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Glycogen phosphorylase degrades glycogen during energy demand.\n• AMP acts as an allosteric activator for the muscle form of glycogen phosphorylase, signaling low energy levels to stimulate breakdown."
+  },
+  {
+    "id": 45,
+    "question": "Von Gierke's disease is caused by the deficiency of which of the following enzymes?",
+    "options": [
+      "Glucose 6-phosphatase",
+      "Acid maltase",
+      "Liver glycogen phosphorylase",
+      "Muscle glycogen phosphorylase"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Glycogen storage disease Type I is known as Von Gierke disease.\n• It is caused by a deficiency of glucose 6-phosphatase, impairing both gluconeogenesis and glycogenolysis, leading to severe fasting hypoglycemia and hepatomegaly."
+  }
+]

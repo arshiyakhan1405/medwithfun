@@ -1,0 +1,220 @@
+[
+  {
+    "id": 1,
+    "question": "What is the most common symptom seen in patients with multiple myeloma?",
+    "options": [
+      "Easy fatigability",
+      "Bone pain",
+      "Oliguria",
+      "Fever"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Bone pain is the most common symptom of multiple myeloma.\n• It is caused by the proliferation of tumor cells, activation of osteoclasts, and suppression of osteoblasts.\n• Other clinical features include hypercalcemia, renal failure, amyloid deposits, and recurrent infections."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following is true about multiple myeloma?",
+    "options": [
+      "Increased monoclonal IgG1 causes hyperviscosity syndrome",
+      "Monoclonal gammopathy of undetermined significance mostly progresses to multiple myeloma",
+      "There is decreased anion gap",
+      "Radioisotope bone scanning can be used for diagnosis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• There is a decreased anion gap in multiple myeloma due to the cationic M protein causing chloride retention.\n• Only 1% of MGUS patients progress to multiple myeloma per year.\n• Waldenstrom's macroglobulinemia is the most common cause of hyperviscosity syndrome.\n• Bone lesions in multiple myeloma are lytic, making radioisotope bone scans less useful."
+  },
+  {
+    "id": 3,
+    "question": "A 72-year-old man presented with complaints of fatiguability and chronic lower back pain. Laboratory findings are as follows. What is the most likely diagnosis?",
+    "options": [
+      "Multiple myeloma",
+      "Monoclonal gammopathy of unknown significance",
+      "Smoldering multiple myeloma",
+      "Non-secretory myeloma"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The patient has M protein >30 g/L, bone marrow clonal plasma cells >10%, and evidence of end-organ damage (fatiguability and bone pain).\n• These findings meet the diagnostic criteria for multiple myeloma.\n• Solitary plasmacytoma has a single area of bone destruction with normal bone marrow and no end-organ damage."
+  },
+  {
+    "id": 4,
+    "question": "What is the most common cause of renal failure in patients with multiple myeloma?",
+    "options": [
+      "Light chain deposition",
+      "Amyloidosis",
+      "Recurrent infections",
+      "Hypercalcemia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Hypercalcemia is the most common cause of acute kidney injury and renal failure in multiple myeloma.\n• The second most common cause is light chain cast nephropathy.\n• Other mechanisms include amyloidosis, hyperuricemia, recurrent infections, and tubular damage."
+  },
+  {
+    "id": 5,
+    "question": "A patient was brought to the hospital with dehydration and generalised weakness. He was diagnosed with multiple myeloma 2 years ago. Investigations revealed metabolic acidosis and hypokalemia. Urine analysis showed a pH of 5.1, glycosuria, and proteinuria. What is the most likely diagnosis?",
+    "options": [
+      "Renal tubular acidosis type 1",
+      "Adult Fanconi's syndrome",
+      "Renal tubular acidosis type 4",
+      "Alport syndrome"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The patient presents with hypokalemia, urine pH of 5.1, metabolic acidosis, glycosuria, and aminoaciduria, which are classic for adult Fanconi's syndrome.\n• It is commonly associated with multiple myeloma due to light chain overload in proximal tubules causing direct toxic or indirect lysosomal enzyme-mediated damage."
+  },
+  {
+    "id": 6,
+    "question": "What is the immunophenotype of tumor cells in multiple myeloma?",
+    "options": [
+      "CD19",
+      "CD38",
+      "CD 20",
+      "CD 5"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The immunophenotype of tumor cells in multiple myeloma is CD38 and CD138.\n• Multiple myeloma is derived from plasma cells which lose B cell markers (CD19, CD20).\n• Lymphoplasmacytic lymphoma / Waldenstrom's macroglobulinemia retains B cell markers (CD19, CD20, surface IgM+) and carries plasma cell markers."
+  },
+  {
+    "id": 7,
+    "question": "A 45-year-old patient presented with multiple fractures and bone pain. Serum electrophoresis revealed elevated serum M protein. What does it most likely to constitute?",
+    "options": [
+      "Ig M",
+      "Ig G",
+      "Albumin",
+      "Lamda light chains"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The patient has multiple myeloma with pathological fractures and elevated M protein.\n• Serum M component is IgG in 53% of patients, IgA in 25%, and IgD in 1%."
+  },
+  {
+    "id": 8,
+    "question": "A 60-year-old man presented with fatigue and back pain since 3 months. Investigations were done and are as follows. What is the most likely diagnosis?",
+    "options": [
+      "Multiple myeloma",
+      "Lymphoplasmacytic lymphoma",
+      "Monoclonal gammopathy of undetermined significance",
+      "Non-secretory myeloma"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The patient has normal SPEP with clonal plasmacytosis, indicating non-secretory myeloma.\n• Non-secretory myeloma is characterized by the absence of M protein in serum or urine, bone marrow clonal plasmacytosis >10%, and myeloma-defining symptoms."
+  },
+  {
+    "id": 9,
+    "question": "A 69-year-old business tycoon is diagnosed with multiple myeloma. He is worried about his business empire and asks you how long he will survive. Which of the following is the best predictor for this?",
+    "options": [
+      "Durie-Salmon staging system",
+      "Percentage of circulating plasma cells",
+      "Beta-2 microglobulin levels",
+      "Plasma cell labeling index"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Serum beta-2 microglobulin levels combined with albumin are the best modality to predict median survival time and risk stratification.\n• Patients with beta-2 microglobulin <3.5 mg/L and albumin >3.5 g/dl have a median survival of 5 years.\n• Durie-Salmon staging is outdated for newer agents."
+  },
+  {
+    "id": 10,
+    "question": "In patients with multiple myeloma, the presence of which of the following is associated with a poor prognosis?",
+    "options": [
+      "t (11,14)",
+      "t (6,14)",
+      "17p deletion",
+      "13q deletion"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• 17p deletion is associated with a poor prognosis (high risk) in multiple myeloma.\n• Standard risk translocations include t(11;14), t(6;14), and 13q deletion.\n• Other high-risk abnormalities include t(4;14), t(14;16), and t(14;20)."
+  },
+  {
+    "id": 11,
+    "question": "An X-ray skull of a patient with marked hypercalcemia is shown below. Which of the following laboratory parameters is consistent with his diagnosis?",
+    "options": [
+      "High alkaline phosphatase and normal ESR",
+      "High alkaline phosphatase and elevated ESR",
+      "Normal alkaline phosphatase and normal ESR",
+      "Normal alkaline phosphatase and elevated ESR"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Multiple myeloma presents with punched-out lytic bone lesions, normal alkaline phosphatase, and elevated ESR.\n• Alkaline phosphatase is a marker of bone growth and remains normal because multiple myeloma features osteoclast activation without osteoblast activity.",
+    "image": "/images/medicine/ch93_fig1.png"
+  },
+  {
+    "id": 12,
+    "question": "A 68-year-old male patient presented with multiple fractures. He has been suffering from recurrent infections for the past 6 months. Bone marrow biopsy showed the following. What is the treatment of choice in this condition?",
+    "options": [
+      "Lenalidomide + bortezomib + dexamethasone",
+      "Thalidomide + cyclophosphamide",
+      "Rituximab + cyclophosphamide",
+      "Bortezomib + cyclophosphamide + dexamethasone"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Lenalidomide + bortezomib + dexamethasone is the treatment of choice and preferred induction regimen for transplant-eligible multiple myeloma patients.\n• This combination achieves close to a 100% response rate."
+  },
+  {
+    "id": 13,
+    "question": "Which of the following is a proteasome inhibitor?",
+    "options": [
+      "Lenalidomide",
+      "Rituximab",
+      "Cyclophosphamide",
+      "Bortezomib"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Bortezomib is a proteasome inhibitor with a rapid response, effective in poor-prognosis myeloma.\n• Other proteasome inhibitors include carfilzomib and ixazomib.\n• Lenalidomide is an immunomodulatory agent, rituximab is anti-CD20, and cyclophosphamide is an alkylating agent."
+  },
+  {
+    "id": 14,
+    "question": "A 64-year-old male patient is admitted with complaints of weakness of the extremities, blurry vision, and nose-bleeds. On examination, there is lymphadenopathy and dilatation of the retinal veins. Peripheral smear is given below. Which of the following is false regarding this condition?",
+    "options": [
+      "Bone marrow >10% lymphoplasmacytoid cells",
+      "Lytic bone lesions",
+      "M component in serum >30g/L",
+      "Increased viscosity of blood"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario and peripheral smear (rouleaux formation) point to Waldenstrom's macroglobulinemia, which does not cause lytic bone lesions.\n• Waldenstrom's macroglobulinemia is characterized by high levels of circulating IgM antibodies, hyperviscosity symptoms, and bone marrow infiltration with lymphoplasmacytoid cells.",
+    "image": "/images/medicine/ch93_fig2.png"
+  },
+  {
+    "id": 15,
+    "question": "A 19-year-old boy presented with progressive shortness of breath, and easy fatigability for 3 years. His older brother died of cardiac arrest during a football match a few years ago. Further evaluation revealed hypertrophic cardiomyopathy. Biopsy and staining of subcutaneous fat showed the following. What mutation is likely in this patient?",
+    "options": [
+      "Leukocyte chemotactic factor",
+      "Transthyretin",
+      "Light chain",
+      "Beta 2 microglobulin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The presentation of hypertrophic cardiomyopathy, family history of sudden cardiac arrest, and subcutaneous fat biopsy positive for amyloid with Congo red staining points to familial amyloidosis (AF).\n• It is most commonly due to a mutation of the transthyretin gene (TTR)."
+  },
+  {
+    "id": 16,
+    "question": "A 60-year-old man presented with progressive weight loss, generalized edema. On evaluation, he had nephrotic range proteinuria, macroglossia, and raccoon eyes. What is the most probable diagnosis?",
+    "options": [
+      "Solitary plasmacytoma",
+      "Waldenstrom's macroglobulinemia",
+      "Amyloidosis",
+      "IgA nephropathy"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Macroglossia, raccoon eyes, and nephrotic-range proteinuria are classic features of amyloidosis.\n• Amyloidosis is characterized by the accumulation of abnormal fibrillar proteins in various organs leading to dysfunction."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following is the most commonly involved organ in amyloidosis?",
+    "options": [
+      "Heart",
+      "Kidneys",
+      "Liver",
+      "Spleen"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The kidneys are the most frequently involved organ in amyloidosis, affected in 70-80% of patients.\n• The heart is the second most commonly affected organ (50-60% of patients)."
+  },
+  {
+    "id": 18,
+    "question": "What is the leading cause of death in patients with primary amyloidosis?",
+    "options": [
+      "Renal failure",
+      "Cardiac disease",
+      "Liver failure",
+      "Recurrent infections"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Cardiac disease is the leading cause of death in primary amyloidosis due to restrictive cardiomyopathy and arrhythmias."
+  }
+]

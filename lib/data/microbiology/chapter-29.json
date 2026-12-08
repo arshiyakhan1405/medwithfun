@@ -1,0 +1,176 @@
+[
+  {
+    "id": 1,
+    "question": "What is the stain used for identifying cryptococcus?",
+    "options": [
+      "Giemsa stain",
+      "Ziehl-Nielsen stain",
+      "Gram staining",
+      "Mucicarmine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Mucicarmine stain is specifically used for the identification of Cryptococcus.\n• It stains the fungal capsule of Cryptococcus in infected tissues such as lung specimens."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following is a false statement regarding Cryptococcus neoformans?",
+    "options": [
+      "It is laccase negative",
+      "It most commonly causes meningitis in AIDS patients",
+      "There are 3 serotypes based on capsular polysaccharide",
+      "Niger seed agar is used to demonstrate melanin production"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Pathogenic varieties of Cryptococcus including C. neoformans and C. gattii are laccase positive, not negative.\n• They can grow at 37 degrees Celsius which helps differentiate them from non-pathogenic cryptococci.\n• C. neoformans and C. gattii produce brown colonies on niger seed agar due to melanin production from laccase."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following organisms cannot be grown on any culture media?",
+    "options": [
+      "Rhinosporidium seeberi & Pneumocystis jirovecii",
+      "Pneumocystis jirovecii, Lacazia loboi & Rhizopus oryzae",
+      "Rhinosporidium seeberi, Lacazia loboi & Rhizopus oryzae",
+      "Lacazia loboi & Pneumocystis jirovecii"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Rhinosporidium seeberi and Pneumocystis jirovecii are non-cultivable organisms and cannot be grown on any culture media.\n• Lacazia loboi is another non-cultivable fungus that causes Jorge Lobo's disease.\n• Rhizopus oryzae and other dimorphic fungi are easily cultivable on Sabouraud dextrose agar (SDA)."
+  },
+  {
+    "id": 4,
+    "question": "A patient with HIV presented complaining of cough and progressively worsening breathing difficulty. Chest X-ray showed bilateral interstitial infiltrates. The findings of microscopic examination of his bronchoalveolar lavage is given below. Which is the most probable causative organism?",
+    "options": [
+      "Pneumocystis jirovecii",
+      "Histoplasma capsulatum",
+      "Cryptococcus neoformans",
+      "Rhinosporidium seeberi"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical picture and GMS stained smear showing black-colored cysts resembling crushed ping pong balls are suggestive of Pneumocystis pneumonia (PCP) caused by Pneumocystis jirovecii.\n• Treatment of choice is trimethoprim-sulfamethoxazole (cotrimoxazole) and pentamidine isethionate.\n• Cotrimoxazole can also be used for prophylaxis in patients having AIDS.",
+    "image": "/images/microbiology/ch29_fig1.png"
+  },
+  {
+    "id": 5,
+    "question": "A middle-aged immunocompromised patient presents with complaints of pain during swallowing. She describes it as a burning sensation that radiates to her back every time she swallows. Oral examination reveals creamy white patches on the oral mucosa. The wet mount microscopy of the scraping obtained from the patches is given below. Identify the organism.",
+    "options": [
+      "Candida albicans",
+      "Cryptococcus neoformans",
+      "Aspergillus fumigatus",
+      "Histoplasma capsulatum"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical scenario of odynophagia and creamy white patches on the oral mucosa with budding yeasts and pseudohyphae seen on microscopy is indicative of oral candidiasis caused by Candida albicans.\n• It is an opportunistic infection commonly seen in immunocompromised states like AIDS and diabetes mellitus.\n• Treatment includes topical azoles or nystatin.",
+    "image": "/images/microbiology/ch29_fig2.png"
+  },
+  {
+    "id": 6,
+    "question": "The following test is positive for identification of _______",
+    "options": [
+      "Candida albicans",
+      "Candida glabrata",
+      "Candida parapsilosis",
+      "Candida tropicalis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The image shows the germ tube test used for identifying Candida albicans.\n• Yeast cells of Candida albicans form germ tubes after incubation in serum maintained at 37 degrees Celsius for about 90 minutes (Reynolds-Brande phenomenon).\n• This test is also positive for Candida dubliniensis.",
+    "image": "/images/microbiology/ch29_fig3.png"
+  },
+  {
+    "id": 7,
+    "question": "A 35-year-old HIV positive patient presents with mucosal lesions in the mouth as shown in the image below. On microscopy, budding yeasts and pseudohyphae are seen. What is the likely diagnosis?",
+    "options": [
+      "Oral candidiasis",
+      "Hairy leukoplakia",
+      "Lichen planus",
+      "Diphtheria"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Oral candidiasis or thrush is a patchy pseudomembranous lesion composed of epithelial cells, yeasts, and pseudohyphae, typically caused by Candida albicans.\n• It occurs in almost all individuals with AIDS and is treated with topical nystatin or oral ketoconazole or fluconazole.\n• Hairy leukoplakia is caused by Epstein Barr virus, lichen planus is an inflammatory condition, and diphtheria is caused by Corynebacterium diphtheriae.",
+    "image": "/images/microbiology/ch29_fig4.png"
+  },
+  {
+    "id": 8,
+    "question": "Galactomannan in serum is seen in:",
+    "options": [
+      "1 & 2 only",
+      "1 & 3 only",
+      "1 only",
+      "1, 2 & 3 only"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The galactomannan assay is used for the diagnosis of invasive mycoses caused by Aspergillus species.\n• Galactomannan is a component of the cell wall of Aspergillus and can be detected in serum or bronchoalveolar lavage by ELISA.\n• It is especially useful in hematopoietic stem cell transplant recipients or patients with hematologic malignancies."
+  },
+  {
+    "id": 9,
+    "question": "Identify the organism in the given slide stained with Gomori methenamine silver stain.",
+    "options": [
+      "Obtuse angled mucor",
+      "Acute angled penicillium",
+      "Acute angled branching aspergillus",
+      "Obtuse angled rhizopus"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The slide stained with GMS shows acute-angled uniform branching septate hyphae suggestive of Aspergillus species.\n• Aspergillus species grow rapidly, producing aerial hyphae that bear characteristic conidial structures with terminal vesicles and phialides.\n• Mucor produces nonseptate broad hyphae, while Penicillium produces septate hyphae with branched brush-like conidiophores.",
+    "image": "/images/microbiology/ch29_fig5.png"
+  },
+  {
+    "id": 10,
+    "question": "A young lady complains of recurrent rhinitis, nasal discharge and bilateral nasal blockage for two years. She has a history of allergic rhinitis. On rhinoscopy, multiple ethmoidal polyps with mucosal thickening and impacted secretions are seen in both the nasal cavities. A tissue biopsy is taken and sent for culture, which on microscopic examination shows the following appearance. What is the most probable organism implicated here?",
+    "options": [
+      "Aspergillus fumigatus",
+      "Aspergillus flavus",
+      "Aspergillus niger",
+      "Penicillium chrysogenum"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical picture and microscopic appearance are suggestive of fungal rhinosinusitis caused most commonly by Aspergillus fumigatus.\n• Fungal rhinosinusitis can present as allergic, non-invasive, invasive, or fulminant types.\n• Aspergillus fumigatus features conical vesicles with phialides arranged in a single row."
+  },
+  {
+    "id": 11,
+    "question": "What is the drug of choice for invasive pulmonary aspergillosis?",
+    "options": [
+      "Itraconazole",
+      "Voriconazole",
+      "Lyophilised Amphotericin B",
+      "Posaconazole"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Voriconazole is the drug of choice in the treatment of invasive pulmonary aspergillosis.\n• It can also be used against Candida species, Scedosporium, and Fusarium when other treatments are unavailable."
+  },
+  {
+    "id": 12,
+    "question": "beta 1-3 glucan assay is used to diagnose all except?",
+    "options": [
+      "Candidiasis",
+      "Aspergillosis",
+      "Pneumocystis pneumonia",
+      "Mucormycosis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The beta 1-3 glucan assay detects (1-3)-beta-d-glucan (BDG), an abundant cell wall polysaccharide found in most fungi.\n• Fungi that do not contain BDG in their cell walls include Cryptococcus neoformans, zygomycetes like Rhizopus and mucor, and Blastomyces dermatitidis.\n• Since mucormycosis lacks (1-3)-beta-d-glucan, the assay cannot be used for its diagnosis."
+  },
+  {
+    "id": 13,
+    "question": "Which fungus is most commonly associated with orbital cellulitis in patients with diabetic ketoacidosis?",
+    "options": [
+      "Candida",
+      "Rhizopus",
+      "Aspergillus",
+      "Trichophyton"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Rhizopus is the most common fungus associated with orbital cellulitis in patients with diabetic ketoacidosis.\n• Diabetic patients are immunocompromised, and Rhizopus can cause fatal angioinvasive infections leading to septicaemia and thrombosis."
+  },
+  {
+    "id": 14,
+    "question": "A 68-year-old post-COVID-19 patient presented with a black, foul-smelling nasal discharge and blurred vision. On examination, a blackish necrotic mass eroding the septum and hard palate was visualised. Lactophenol cotton blue mount from the culture is given below. Which of the following statements is false regarding the condition?",
+    "options": [
+      "It is a fatal condition",
+      "Iron administration to patients with active infection should be avoided",
+      "Posaconazole can be used to treat it",
+      "Pulmonary form is the most common"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical scenario and LPCB mount showing aseptate hyphae branching at right angles are indicative of mucormycosis.\n• Rhino-orbito-cerebral mucormycosis is the most common form, whereas pulmonary mucormycosis is the second most common.\n• Mucormycosis is an invasive, potentially fatal disease associated with conditions like diabetes mellitus and elevated free iron levels.",
+    "image": "/images/microbiology/ch29_fig6.png"
+  }
+]

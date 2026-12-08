@@ -1,0 +1,270 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is false regarding mosquitoes?",
+    "options": [
+      "It is the definitive host in malaria",
+      "Mansonia is a vector for Malayan filariasis",
+      "Life span of mosquitoes is around 8 to 34 days",
+      "All mosquitoes can travel only for 100 metres"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Most mosquitoes can travel or fly for distances up to 11 kms.\n• Anopheles is the definitive host for the malaria parasite.\n• Mansonia transmits Malayan filariasis.\n• The average life span of mosquitoes ranges between 8 to 34 days."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following species of mosquitoes breed in dirty water and water bodies containing aquatic vegetation respectively?",
+    "options": [
+      "Anopheles and Aedes",
+      "Culex and Mansonia",
+      "Aedes and Anopheles",
+      "Mansonia and Culex"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Culex species mosquitoes prefer breeding in dirty and polluted water sources.\n• Mansonia species breed primarily in water bodies containing abundant aquatic vegetation."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following statements is false about larva of mosquitoes?",
+    "options": [
+      "Anopheles larva has siphon tube",
+      "Culex larva lies in water with head faced downwards",
+      "Anopheles larva lies parallel to the undersurface of water",
+      "Culex larva has siphon tube"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Anopheles larvae do not possess a siphon tube; instead, they lie parallel to the water's surface.\n• Culex larvae have a well-developed siphon tube and hang head downwards in the water."
+  },
+  {
+    "id": 4,
+    "question": "Identify the species of mosquito shown in the image below.",
+    "options": [
+      "Anopheles",
+      "Culex",
+      "Aedes",
+      "Mansonia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The image shows an Aedes mosquito, commonly identified by distinct white and black stripes on its legs and body.\n• Aedes mosquitoes are often referred to as tiger mosquitoes due to this striped pattern.",
+    "image": "/images/psm/ch42_fig1.png"
+  },
+  {
+    "id": 5,
+    "question": "A 25-year-old lady from a tribal area presented with fever, chills, vomiting, and abdominal pain for 4 days. The peripheral smear of the patient is given below. Which of the following is true about the mosquito which transmits this disease?",
+    "options": [
+      "Wings are spotted",
+      "Breeds in polluted water",
+      "Larva has siphon tube",
+      "Keeps its body horizontal while feeding"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical presentation and ring forms/early trophozoites on the peripheral smear indicate Plasmodium falciparum malaria, transmitted by Anopheles mosquitoes.\n• Anopheles mosquitoes have spotted wings and breed in clean water.\n• Their larvae lack a siphon tube and lie parallel to the water surface.\n• They rest with their heads low and rear ends raised high during feeding.",
+    "image": "/images/psm/ch42_fig2.png"
+  },
+  {
+    "id": 6,
+    "question": "A patient presented with fever, headache, and retro-orbital pain for 3 days. He tested positive for the NS1 antigen. Which of the following mosquitoes transmits the disease he's suffering from?",
+    "options": [
+      "Tiger mosquito",
+      "Nuisance mosquito",
+      "Anopheles stephensi",
+      "Anopheles culicifacies"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A positive NS1 antigen test with fever, headache, and retro-orbital pain points to dengue fever.\n• Dengue is transmitted by the Aedes mosquito, also known as the tiger mosquito."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following diseases is not transmitted by Aedes mosquito?",
+    "options": [
+      "2, 4, and 5",
+      "3 and 5 only",
+      "1 and 3 only",
+      "1, 2, and 4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Japanese encephalitis and West Nile fever are transmitted primarily by Culex mosquitoes.\n• Chikungunya, yellow fever, and dengue are transmitted by Aedes mosquitoes."
+  },
+  {
+    "id": 8,
+    "question": "A banker who is scheduled to travel to Congo is advised to take the yellow fever vaccine. What is the flight range of the mosquito which transmits this disease?",
+    "options": [
+      "1 kilometre",
+      "100 metres",
+      "400 metres",
+      "11 kilometres"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Yellow fever is transmitted by the Aedes mosquito.\n• The flight range of Aedes mosquitoes is typically limited to about 100 metres."
+  },
+  {
+    "id": 9,
+    "question": "A patient with fever and mucosal bleeding is diagnosed with dengue fever. Which of the following is false about the mosquito which transmits this disease?",
+    "options": [
+      "It is a day biter",
+      "Development of larva from egg does not require water",
+      "It also transmits yellow fever",
+      "It has a striped body pattern"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Dengue fever is transmitted by the Aedes mosquito.\n• Conversion from egg to larval stage strictly requires water; however, Aedes eggs can remain dormant in dry conditions for up to 9 months and hatch when exposed to water."
+  },
+  {
+    "id": 10,
+    "question": "A 10-year-old boy is brought to the OPD with complaints of fever and headache for 5 days. Serological examination shows the presence of IgM antibodies to the JE virus. Which of the following mosquitoes transmits this disease?",
+    "options": [
+      "Anopheles sundaicus",
+      "Culex tritaeniorhynchus",
+      "Aedes albopictus",
+      "Anopheles culicifacies"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario and positive IgM antibodies indicate Japanese encephalitis (JE).\n• JE is transmitted by Culex mosquitoes, notably Culex tritaeniorhynchus."
+  },
+  {
+    "id": 11,
+    "question": "Match the following diseases and the mosquitoes which transmit them.",
+    "options": [
+      "I - c, II - a, III - d, IV - b",
+      "I - a, II - b, III - c, IV - d",
+      "I - b, II - c, III - d, IV - a",
+      "I - d, II - a, III - b, IV - c"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Yellow fever is transmitted by Aedes.\n• Bancroftian filariasis is transmitted by Culex.\n• Malaria is transmitted by Anopheles.\n• Malayan filariasis is transmitted by Mansonia."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following is true about pathogenic mosquitoes?",
+    "options": [
+      "Anopheles has spotted abdomen",
+      "Mansonia lays eggs singly",
+      "Culex transmits yellow fever",
+      "Aedes lays eggs singly"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Aedes and Anopheles both lay eggs singly, whereas Culex lays eggs in rafts and Mansonia in star-shaped clusters.\n• Anopheles is characterized by spotted wings rather than a spotted abdomen.\n• Aedes transmits yellow fever, dengue, and chikungunya, while Culex transmits filariasis and Japanese encephalitis."
+  },
+  {
+    "id": 13,
+    "question": "You are posted in a PHC in a coastal region as a part of your rural postings. Which of the following Anopheles species is most commonly found here?",
+    "options": [
+      "Anopheles philippinensis",
+      "Anopheles stephensi",
+      "Anopheles fluviatilis",
+      "Anopheles culicifacies"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Anopheles stephensi and Anopheles sundaicus are commonly found in coastal regions.\n• Anopheles stephensi is also the primary vector for urban malaria.\n• Anopheles culicifacies and Anopheles philippinensis are typically found in plain regions."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following species of Anopheles mosquitoes transmits urban malaria?",
+    "options": [
+      "Anopheles philippinensis",
+      "Anopheles stephensi",
+      "Anopheles fluviatilis",
+      "Anopheles culicifacies"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Urban malaria is predominantly transmitted by Anopheles stephensi."
+  },
+  {
+    "id": 15,
+    "question": "What is the distance around an airport or seaport that has to be kept free of all mosquitoes?",
+    "options": [
+      "1 kilometre",
+      "500 metres",
+      "400 metres",
+      "100 metres"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The designated buffer zone around airports and seaports must be kept free of mosquitoes for a distance of 400 metres to prevent the international spread of vector-borne diseases."
+  },
+  {
+    "id": 16,
+    "question": "Identify the following vector.",
+    "options": [
+      "Phlebotomus argentipes",
+      "Phlebotomus papatasi",
+      "Musca domestica",
+      "Triatoma infestans"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The given image shows a housefly, scientifically known as Musca domestica.",
+    "image": "/images/psm/ch42_fig3.png"
+  },
+  {
+    "id": 17,
+    "question": "Which of the following is not a method of disease transmission by houseflies?",
+    "options": [
+      "Biting",
+      "Defecation",
+      "Vomit drop",
+      "Mechanical transmission"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Houseflies do not bite or pierce skin to transmit diseases.\n• They transmit pathogens mechanically via their feet, body hair, vomit drops, and defecation."
+  },
+  {
+    "id": 18,
+    "question": "Which disease is transmitted by the following vector that is found in cracks and crevices of walls in the day time?",
+    "options": [
+      "Japanese encephalitis",
+      "Visceral leishmaniasis",
+      "Dengue",
+      "Trypanosomiasis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The vector is a sandfly, which transmits visceral leishmaniasis (Kala-azar).\n• Sandflies also act as vectors for oriental sore, sandfly fever, and oroya fever.\n• Japanese encephalitis is transmitted by Culex, dengue by Aedes, and trypanosomiasis by tsetse flies.",
+    "image": "/images/psm/ch42_fig4.png"
+  },
+  {
+    "id": 19,
+    "question": "Sandfly does not transmit:",
+    "options": [
+      "Kala azar",
+      "Oriental sore",
+      "Oraya fever",
+      "Trench fever"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Trench fever is not transmitted by sandflies.\n• It is transmitted by lice and caused by Bartonella quintana.\n• Sandflies act as a vector for Kala-azar, Oriental sore, Sandfly fever, and Oroya fever."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following diseases is transmitted by the vector shown in the image given below?",
+    "options": [
+      "Onchocerciasis",
+      "Kyasanur forest disease",
+      "Oroya fever",
+      "Sleeping sickness"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The vector shown in the image is a tsetse fly.\n• Tsetse flies transmit African sleeping sickness (African human trypanosomiasis).\n• They belong to the genus Glossina and are controlled via methods like DDT spraying, clearing of vegetation, and destruction of wild game."
+  },
+  {
+    "id": 21,
+    "question": "A patient presents with blurring of vision and a painless swelling over his left elbow which has gradually been increasing in size over the past 1 year. On examination, he is noted to have patchy depigmentation on his legs. Which of the following vectors transmits the disease he's suffering from?",
+    "options": [
+      "Sandfly",
+      "Blackfly",
+      "Rat flea",
+      "Tsetse fly"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical presentation is suggestive of onchocerciasis (river blindness), transmitted by blackflies (Simulium).\n• Blackflies have a flight range of almost 100 miles, making control of adult flies difficult.\n• Microfilaria in the eye can cause photophobia, keratitis, chorioretinitis, and blindness."
+  },
+  {
+    "id": 22,
+    "question": "Spot the wrongly matched arthropod and disease.",
+    "options": [
+      "Housefly - Poliomyelitis",
+      "Louse - Epidemic typhus",
+      "Sandfly - Oriental sore",
+      "Blackfly - Chagas disease"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Blackflies (Simulium) are the vector for onchocerciasis, not Chagas disease.\n• Chagas disease is transmitted by reduviid bugs or kissing bugs (triatomines).\n• Housefly transmits polio, typhus is transmitted by lice, and sandfly transmits oriental sore."
+  }
+]

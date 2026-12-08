@@ -1,0 +1,170 @@
+[
+  {
+    "id": 1,
+    "question": "A child presents with a high fever, acute abdominal pain, and malaise. The child passes small amounts of bloody mucopurulent stools with increasing tenesmus and cramps. What is the most likely causative organism?",
+    "options": [
+      "Vibrio cholerae",
+      "Rotavirus",
+      "Shigella dysenteriae",
+      "Entamoeba histolytica"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Shigella dysenteriae causes acute bacillary dysentery characterized by fever, severe abdominal cramps, tenesmus, and frequent passage of scanty bloody mucopurulent stools.\n• Vibrio cholerae causes painless, profuse watery diarrhea ('rice water' stools) without tenesmus.\n• Rotavirus causes watery non-bloody diarrhea through mucosal destruction.\n• Entamoeba histolytica typically has a more gradual, insidious onset over 1 to 3 weeks."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following toxins acts by inhibiting protein synthesis?",
+    "options": [
+      "Cholera toxin",
+      "Shiga toxin",
+      "Pertussis toxin",
+      "Labile toxin of ETEC"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Shiga toxin (and Shiga-like toxin/verotoxin) consists of an A subunit and five B subunits.\n• The B subunit binds to Gb3 receptors on host endothelial cells, leading to internalization of the A subunit.\n• The A subunit inactivates the 60S ribosomal subunit by cleaving adenine from 28S rRNA, halting protein synthesis and causing cell death.\n• Cholera, pertussis, and ETEC heat-labile toxins act by modifying adenylate cyclase activity via ADP-ribosylation."
+  },
+  {
+    "id": 3,
+    "question": "A 4-year-old boy developed bloody diarrhea and abdominal cramps. The bacteria isolated from the stool specimen did not ferment lactose or mannitol. Which of the following organisms is implicated here?",
+    "options": [
+      "Shigella dysenteriae",
+      "Shigella flexneri",
+      "Shigella boydii",
+      "Shigella sonnei"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Shigella species are categorized into four serogroups based on biochemical properties and O-antigens.\n• Shigella dysenteriae (Group A) is unique among Shigella species because it is non-mannitol fermenting and non-lactose fermenting.\n• Shigella flexneri (Group B) and Shigella boydii (Group C) are mannitol fermenters but non-lactose fermenters.\n• Shigella sonnei (Group D) ferments mannitol and is a late lactose fermenter."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following salmonellae is non-motile?",
+    "options": [
+      "Salmonella typhi",
+      "Salmonella enteridis",
+      "Salmonella gallinarum",
+      "Salmonella chester"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Most Salmonella species are motile by means of peritrichous flagella.\n• The two notable non-motile exceptions are Salmonella gallinarum and Salmonella pullorum, which cause infections in poultry."
+  },
+  {
+    "id": 5,
+    "question": "A Greek patient with travel history to India is diagnosed with enteric fever. What is the minimum amount of pathogen required to cause this condition?",
+    "options": [
+      "1-10 bacilli",
+      "100 bacilli",
+      "10^3 -10^6 bacilli",
+      "10^8 -10^10 bacilli"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Enteric fever requires an infectious dose of approximately 10^3 to 10^6 organisms of Salmonella typhi or paratyphi.\n• In comparison, Shigella and EHEC (O157:H7) have very low infective doses (10 to 100 organisms), whereas standard pathogenic E. coli requires a larger inoculum (10^6 to 10^8 organisms)."
+  },
+  {
+    "id": 6,
+    "question": "What is the incubation period of Salmonella typhi?",
+    "options": [
+      "2-5 days",
+      "5-21 days",
+      "14-25 days",
+      "20-30 days"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The incubation period of Salmonella typhi generally ranges from 5 to 21 days (averaging around 10 to 14 days).\n• The duration depends largely on the inoculum size ingested and the host's gastric acidity and immune status."
+  },
+  {
+    "id": 7,
+    "question": "A 25-year-old man presented to the ER with fever, splenomegaly, and a rash as shown in the image below. After admission, he developed intestinal perforation and an exploratory laparotomy revealed several longitudinal ulcers in the small bowel. What is the probable diagnosis?",
+    "options": [
+      "Enteric fever",
+      "Tuberculosis",
+      "Amoebiasis",
+      "Hemorrhagic colitis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Enteric fever classically presents with fever, relative bradycardia (Faget's sign), splenomegaly, and blanching rose spots on the trunk.\n• Salmonella typhi proliferates in Peyer's patches, causing hyperplasia followed by necrosis and longitudinal ulcers aligned along the long axis of the intestine, predisposing to perforation and hemorrhage in the 3rd week.\n• Intestinal tuberculosis typically causes transverse ulcers oriented circumferentially, while amoebiasis produces flask-shaped ulcers."
+  },
+  {
+    "id": 8,
+    "question": "While evaluating a patient suspected to have enteric fever, you order a widely used tube agglutination test in the second week of his illness. Which of the following statements regarding this test is false?",
+    "options": [
+      "H agglutinin titer > 160 and O agglutinin titer > 80 is considered significant",
+      "O antibody cannot differentiate between Salmonella types.",
+      "O antibody lasts longer and hence is not indicative of recent infection.",
+      "High titer value in a single test is not confirmative."
+    ],
+    "correctAnswer": 2,
+    "explanation": "• O (somatic) antibodies appear early and disappear within a few months, making them indicative of recent or active infection.\n• H (flagellar) antibodies appear later and persist for a prolonged duration (years), representing past infection or immunization.\n• O antigen cross-reacts among Salmonella species (sharing factor 12), so O antibody cannot differentiate Salmonella serotypes.\n• A fourfold rise in titer between acute and convalescent sera is required for definitive confirmation."
+  },
+  {
+    "id": 9,
+    "question": "A young man with fever for 2 weeks has the following serology findings. Which of the given statements is true about the disease he has?",
+    "options": [
+      "Intestinal perforation following infection with S.typhi occurs in the 1st week.",
+      "Faget's sign is seen in enteric fever.",
+      "In Widal test, Felix tube is used to detect H antigen.",
+      "Blood culture is the gold standard of diagnosis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Enteric fever classically displays Faget's sign, which is relative bradycardia in the presence of high fever.\n• Intestinal ulceration and perforation typically occur during the 3rd week of illness, not the 1st week.\n• In the Widal test, Dreyer's tubes (conical bottom) are used for H antigen and Felix tubes (round bottom) are used for O antigen.\n• Bone marrow culture is the gold standard diagnostic method, possessing the highest sensitivity (>80%)."
+  },
+  {
+    "id": 10,
+    "question": "A patient, suspected to have enteric fever, has been started on ceftriaxone by his local village healer 2 days ago. Which investigation will confirm his diagnosis at this stage?",
+    "options": [
+      "Blood culture",
+      "Bone marrow culture",
+      "Stool culture",
+      "Urine culture"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Bone marrow culture has the highest sensitivity (>80-90%) for enteric fever and remains positive for up to 5 days even after antibiotic therapy has been initiated.\n• Blood culture sensitivity drops rapidly following antibiotic administration.\n• Stool cultures become positive primarily from the 2nd to 3rd week onwards and have lower sensitivity."
+  },
+  {
+    "id": 11,
+    "question": "You are administering a Vi capsular polysaccharide vaccine to a child in Germany before his trip to India. Which of the following is false about the antigen used in this vaccine?",
+    "options": [
+      "It is a capsular antigen",
+      "It is polysaccharide in nature",
+      "It is heat stable",
+      "It is alcohol stable"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The Vi antigen is a surface capsular polysaccharide that functions as a virulence factor by resisting phagocytosis and complement lysis.\n• Vi antigen is heat-labile and destroyed by heating, but it is alcohol-stable.\n• The purified Vi polysaccharide vaccine is administered parenterally as a single dose to individuals aged 2 years and above."
+  },
+  {
+    "id": 12,
+    "question": "A man living in the UK is planning to travel to India. His doctor prescribes the necessary vaccines prior to travel including an oral typhoid vaccine. What is the schedule for this vaccine?",
+    "options": [
+      "Day 1,3,5,7",
+      "Day 1,3,7,14",
+      "Day 1,7,14",
+      "Day 1,7,14,21"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Ty21a is a live attenuated oral typhoid vaccine administered as four doses taken every other day on days 1, 3, 5, and 7.\n• Concomitant antibiotics should be avoided during vaccination, and protective immunity develops about 7 days after the last dose, lasting around 3-5 years."
+  },
+  {
+    "id": 13,
+    "question": "Which of the following drugs is not used for typhoid fever in adults?",
+    "options": [
+      "Azithromycin",
+      "Ciprofloxacin",
+      "Ceftriaxone",
+      "Amikacin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Aminoglycosides like amikacin and first/second-generation cephalosporins are clinically ineffective in treating enteric fever despite showing in vitro activity, because they fail to penetrate intracellularly into macrophages.\n• Effective clinical agents include third-generation cephalosporins (ceftriaxone), macrolides (azithromycin), and fluoroquinolones (ciprofloxacin)."
+  },
+  {
+    "id": 14,
+    "question": "A patient developed fever and diarrhoea after consumption of undercooked eggs. Which of the following statements is false about this condition?",
+    "options": [
+      "Gastroenteritis due to non-typhoidal salmonellosis is usually self limited.",
+      "Stool cultures remain positive for 4-5 weeks after infection.",
+      "Most common isolate from stool culture is Salmonella enteritidis.",
+      "Non-typhoidal salmonellosis can be acquired from multiple animal reservoirs."
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The most common isolate from stool culture in non-typhoidal salmonellosis (NTS) is Salmonella typhimurium (followed by S. enteritidis).\n• NTS is zoonotic, acquired from poultry, eggs, and various animal reservoirs.\n• It typically presents as a self-limited gastroenteritis lasting 4 to 7 days, though stool shedding persists for 4 to 5 weeks."
+  }
+]

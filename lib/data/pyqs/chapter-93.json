@@ -1,0 +1,329 @@
+[
+  {
+    "id": 1,
+    "question": "Scope of modern concept of family planning services include all of the following except:",
+    "options": [
+      "Screening for cervical cancer",
+      "Providing services for unmarried mothers",
+      "Screening for HIV infection",
+      "Providing adoption services"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Screening for HIV infection is not included under the scope of family planning services.\n• Modern concepts of family planning include proper spacing and limitation of birth, advice on sterility, sex education, screening for cervical cancer, genetic counselling, premarital consultation, pregnancy tests, marriage counselling, and providing services to unmarried mothers."
+  },
+  {
+    "id": 2,
+    "question": "Sandfly does not transmit:",
+    "options": [
+      "Kala azar",
+      "Oriental sore",
+      "Oraya fever",
+      "Trench fever"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Trench fever is transmitted by body lice and caused by Bartonella quintana.\n• Sandflies transmit Kala-azar, Oriental sore, and Oraya fever (bartonellosis)."
+  },
+  {
+    "id": 3,
+    "question": "The seasonal variations of a disease were studied in children, in a group from June to July and in another group of similar characteristics from August to September. The test of significance that should be used to compare the data is:",
+    "options": [
+      "Chi square",
+      "Paired t test",
+      "Wilcoxan test",
+      "ANOVA"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Chi-square test is used to test the significance of the difference between two or more proportions or qualitative/nominal variables.\n• The seasonal data expressed as proportions of affected children represents categorical/nominal variables, making the Chi-square test appropriate."
+  },
+  {
+    "id": 4,
+    "question": "The bone marrow density along with the gestational age is plotted from two different studies. Which of the following is true for the relation between bone marrow density and gestational age?",
+    "options": [
+      "Strength of correlation is same in A and B",
+      "Strength of the correlation is more in A than in B",
+      "Strength of the variation is more in B than A",
+      "Variation in variables is more with A than B"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Graph A shows data points closer to the line of best fit, indicating a strong positive correlation.\n• Graph B shows scattered data points further away from the line, representing a weaker correlation.",
+    "image": "/images/pyqs/ch93_fig1.png"
+  },
+  {
+    "id": 5,
+    "question": "A study was conducted to assess the effect of an intervention for certain disease. The p values for two similar studies A and B with 95% confidence limits, was found to be 0.02 and 0.001 respectively using interventions \"X\" and \"Y\" with a control group. Based on preliminary analysis, the result may be interpreted as:",
+    "options": [
+      "If A, B and C are correct",
+      "If A and C are correct",
+      "If B and D are correct",
+      "If all (A, B, C and D) are correct"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Both p-values (0.02 and 0.001) are less than 0.05, meaning both studies are statistically significant and reject the null hypothesis.\n• Study B has a lower p-value, showing greater significance and precision."
+  },
+  {
+    "id": 6,
+    "question": "In a study, group A received placebo while group B received a new drug. In group A, 36 deaths were reported out of a sample of 120. In group B, 26 deaths were reported out of a sample size of 130. How many patients should be treated to avert 1 death?",
+    "options": [
+      "100",
+      "10",
+      "250",
+      "160"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Absolute risk in group A = (36/120) * 100 = 30%\n• Absolute risk in group B = (26/130) * 100 = 20%\n• Absolute Risk Reduction (ARR) = 30% - 20% = 10%\n• Number Needed to Treat (NNT) = 100 / ARR = 100 / 10 = 10."
+  },
+  {
+    "id": 7,
+    "question": "Regarding ASHA, all are true except:",
+    "options": [
+      "Malaria slide preparation",
+      "Ensure immunization as per schedule",
+      "Accompany pregnant women to hospital",
+      "Spread awareness about contraception"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Preparation of malaria slides is the responsibility of the Health Worker Male (HWM), not an ASHA worker.\n• ASHA duties include health education, facilitating maternal and child health services, accompanying pregnant women to hospitals, and acting as a depot holder for essential supplies."
+  },
+  {
+    "id": 8,
+    "question": "A study was conducted on two different samples for comparing variation between DBP and Vitamin D. The mean diastolic blood pressure is 110 with standard deviation 11 and the mean vitamin D level is 18 with standard deviation 3. Which of the following statement is true regarding the coefficient of variation (CV)?",
+    "options": [
+      "CV of DBP is more than Vitamin D",
+      "CV of Vitamin D is more than DBP",
+      "Both DBP and Vitamin D have equal variability",
+      "It cannot be ascertained from information provided"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• CV = (SD / Mean) * 100\n• CV of DBP = (11 / 110) * 100 = 10%\n• CV of Vitamin D = (3 / 18) * 100 = 16.67%\n• Therefore, the CV of Vitamin D is greater than the CV of DBP."
+  },
+  {
+    "id": 9,
+    "question": "Which is the study design of choice for finding out circadian variation of fat content in expressed breast milk of mother of preterm babies?",
+    "options": [
+      "Prospective Cohort",
+      "Ambispective Cohort",
+      "Case control",
+      "Cross sectional"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A prospective cohort study follows groups forward in time from exposure/baseline characteristics to monitor outcomes or variations.\n• Breast milk samples are collected at specific time intervals over several days and analyzed prospectively."
+  },
+  {
+    "id": 10,
+    "question": "Mass vaccination is most effective in which of the following outbreaks?",
+    "options": [
+      "Cholera",
+      "Typhoid",
+      "Polio",
+      "Measles"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Mass immunization/vaccination response is the standard protocol for controlling a poliomyelitis outbreak as per WHO guidelines.\n• Rapid response and supplementary immunization activities are critical components to interrupt poliovirus transmission."
+  },
+  {
+    "id": 11,
+    "question": "Program for improvement of quality of labor room comes under:",
+    "options": [
+      "LaQshya",
+      "Ayushman Bharat",
+      "Janani Shishu Suraksha Karyakram",
+      "Pradhan Mantri Surakshit Matritva Abhiyan"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The LaQshya initiative was launched by the Government of India specifically for labor room and maternity operation theatre quality improvement."
+  },
+  {
+    "id": 12,
+    "question": "Look at the image below and select the linear regression equation corresponding to the graph.",
+    "options": [
+      "y=10-x",
+      "x=10+y",
+      "y=11+2x",
+      "x=11+2y"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Linear regression follows the equation y = alpha + beta * x, where alpha is the intercept and beta is the slope.\n• The correct equation corresponding to the provided positive correlation graph is y = 11 + 2x.",
+    "image": "/images/pyqs/ch93_fig2.png"
+  },
+  {
+    "id": 13,
+    "question": "All of the following can be done to remove confounders except:",
+    "options": [
+      "Randomization",
+      "Blinding",
+      "Restriction",
+      "Matching"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Blinding is used to eliminate bias (such as subject, observer, or investigator bias), not confounding factors.\n• Confounders are removed or controlled using techniques such as randomization, matching, restriction, and stratified randomization."
+  },
+  {
+    "id": 14,
+    "question": "A study was done to assess the risk factors for breast cancer in 100 females from urban cities. A statistical group and analysis are shown below. The values indicate the odds ratio and the 95% confidence interval. How many risk factors may be ascertained from the statistical analysis of the research?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A factor is considered a significant risk factor if its Odds Ratio > 1 and the 95% confidence interval does not include 1.0.\n• Early menarche, BRCA mutation, and obesity meet these criteria, totaling 3 risk factors."
+  },
+  {
+    "id": 15,
+    "question": "In a town of 20,000 populations, total 456 births were there in a year out of which 56 were dead born. The total death were 247 out of which 56 deaths were within 28 days of life and another 34 had dies after 28 days and before completing the first birthday. Calculate the infant mortality rate of the area?",
+    "options": [
+      "197",
+      "392",
+      "225",
+      "344"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Total live births = Total births - Stillbirths = 456 - 56 = 400.\n• Total infant deaths (under 1 year) = Early neonatal deaths + Post-neonatal/infant deaths = 56 + 34 = 90.\n• IMR = (Number of infant deaths / Total live births) * 1000 = (90 / 400) * 1000 = 225 per 1000 live births."
+  },
+  {
+    "id": 16,
+    "question": "A nurse sustained a needle stick injury while sampling the blood of a patient who is HIV-positive. Which of the following is incorrect?",
+    "options": [
+      "Washing hands with soap and water",
+      "Administration of tenofovir monotherapy",
+      "Measure baseline viral markers of health care worker immediately",
+      "Measure viral markers after 6 weeks"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Post-exposure prophylaxis (PEP) for HIV requires triple drug therapy (e.g., tenofovir, lamivudine, and dolutegravir), not monotherapy."
+  },
+  {
+    "id": 17,
+    "question": "The renal feed of a patient suffering from end-stage renal disease (stage 5) should ideally be:",
+    "options": [
+      "Low volume, high calories",
+      "High volume, low calories",
+      "High volume, high calories",
+      "Low volume, low calories"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A low-volume feed prevents fluid overload, hyperkalemia, and hyperphosphatemia.\n• A high-calorie feed is essential to combat the risk of malnutrition and wasting seen in end-stage renal disease."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following is best method to survey the injection practices of health workers?",
+    "options": [
+      "Direct observation with a structured checklist",
+      "Closed circuit camera surveillance",
+      "In-depth interview with the patient",
+      "In-depth interview with the healthcare provider"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Direct observation using a structured checklist is the most objective and accurate method to evaluate actual injection practices and safety compliance among healthcare workers."
+  },
+  {
+    "id": 19,
+    "question": "A polysaccharide vaccine against Streptococcus pneumoniae has 23 serotypes. In which of the following patients is this vaccine most beneficial?",
+    "options": [
+      "A child < 2 years",
+      "A patient with sickle cell disease",
+      "A patient with cystic fibrosis",
+      "A patient with recurrent otitis media"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Patients with sickle cell disease suffer from functional hyposplenism due to splenic infarction, increasing their susceptibility to encapsulated organisms like Streptococcus pneumoniae.\n• Pneumococcal polysaccharide vaccine (PPSV-23) is highly beneficial for them."
+  },
+  {
+    "id": 20,
+    "question": "A 5-year-old boy had received a full course rabies vaccine taken in December 2018. His pet dog which has been fully vaccinated now (November 2019) bit him on the toe. Bleeding was present at the site of the bite. What would be the line of treatment?",
+    "options": [
+      "No treatment",
+      "2 doses of vaccine on Day 0 & 3",
+      "5 doses of vaccine with Immunoglobulin",
+      "5 doses of vaccine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• For a previously immunized individual presenting with a new Category II or III bite > 3 months later, the recommended treatment is 2 doses of anti-rabies vaccine on Days 0 and 3, without rabies immunoglobulin."
+  },
+  {
+    "id": 21,
+    "question": "Mass drug administration is not done for which of the following conditions?",
+    "options": [
+      "Worm infestation",
+      "Vitamin A deficiency",
+      "Scabies",
+      "Filariasis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Vitamin A prophylaxis is administered under the National Immunization Schedule exclusively to children under 5 years, rather than as a community-wide Mass Drug Administration (MDA).\n• MDA is utilized for worm infestation, scabies, and filariasis."
+  },
+  {
+    "id": 22,
+    "question": "Primary level of prevention for specific protection includes all of the following except:",
+    "options": [
+      "Meningitis prophylaxis in exposed contacts/relatives",
+      "Hand washing",
+      "Vaccination",
+      "Adding iron to wheat flour"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Hand washing is a general health promotion measure rather than a specific protection measure under primary prevention."
+  },
+  {
+    "id": 23,
+    "question": "The treatment of paucibacillary leprosy consists of MDT (which comprises rifampicin, dapsone, and clofazimine). The latest recommended regimen is:",
+    "options": [
+      "2 drug therapy for 6 months",
+      "3 drug therapy for 12 months",
+      "2 drug therapy for 12 months",
+      "3 drug therapy for 6 months"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The WHO and updated national guidelines recommend a uniform 3-drug therapy (rifampicin, dapsone, and clofazimine) for 6 months to treat paucibacillary (PB) leprosy."
+  },
+  {
+    "id": 24,
+    "question": "The pathogen transmitted by the vector is ?",
+    "options": [
+      "Kyasanur forest disease virus",
+      "Orientia tsutsugamushi",
+      "Chandipura virus",
+      "Anaplasma phagocytophilia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The vector shown is a Trombiculid mite, which transmits Orientia tsutsugamushi, the causative agent of scrub typhus.",
+    "image": "/images/pyqs/ch93_fig3.png"
+  },
+  {
+    "id": 25,
+    "question": "The numerator of perinatal mortality rate includes ___________",
+    "options": [
+      "Post-neonatal period death",
+      "Early neonatal death of fetus > 1000 g",
+      "Stillbirth of fetus < 500 g",
+      "Abortion after 16 weeks"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Perinatal mortality rate includes late fetal deaths (stillbirths) and early neonatal deaths weighing over 1000 grams at birth."
+  },
+  {
+    "id": 26,
+    "question": "What is the cornerstone of treatment for a patient of dengue with warning signs?",
+    "options": [
+      "IV Fluids",
+      "Platelets",
+      "Cryoglobulins",
+      "FFP"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The primary pathology in dengue is plasma leakage leading to intravascular volume depletion and shock.\n• IV crystalloid fluids are the mainstay and cornerstone of treatment."
+  },
+  {
+    "id": 27,
+    "question": "When can a patient with dengue hemorrhagic shock be discharged?",
+    "options": [
+      "No episode of fever for more than 24 hours with paracetamol",
+      "After the return of appetite",
+      "Urine output more than 200ml",
+      "After 24hrs from recovery of shock"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Criteria for discharge in recovering dengue patients include absence of fever for 24 hours without antipyretics, platelet count > 50,000/cu.mm, return of appetite, adequate urine output, and clinical improvement."
+  }
+]

@@ -1,0 +1,230 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following study designs is the best to prove causation?",
+    "options": [
+      "Case control studies",
+      "Randomized controlled trials",
+      "Cohort studies",
+      "Ecological studies"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Randomized controlled trials (RCTs) are the gold standard and provide the strongest evidence to prove causation.\n• Case-control and cohort studies have a moderate ability to show causality.\n• Ecological studies are considered the weakest study design for causal inference."
+  },
+  {
+    "id": 2,
+    "question": "In a clinical trial to evaluate a drug, randomisation was done before starting the trial. What is the purpose behind this?",
+    "options": [
+      "The two groups will be similar in prognostic factors",
+      "The clinician has no control over the allocation of participants in each group",
+      "The clinician can predict in advance which treatment the subjects will receive",
+      "The sample may be referenced to a known population"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The primary purpose of randomisation is to eliminate selection bias and ensure comparability between groups.\n• It removes both known and unknown confounding factors by ensuring random allocation of participants to study and control groups."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following statements is false about randomised control trial?",
+    "options": [
+      "Baseline characteristics are similar in both arms",
+      "Investigator's bias is minimized by double blinding",
+      "The sample size required depends upon the hypothesis",
+      "The dropouts from the trial are not included in the analysis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• In an intention-to-treat (ITT) analysis, dropouts from an RCT are included in the final analysis.\n• Excluding dropouts can introduce selection bias and violate the randomisation process."
+  },
+  {
+    "id": 4,
+    "question": "A researcher decided to use double-blinding in his trial evaluating two new therapies for cystic fibrosis. What is the characteristic feature of this concept?",
+    "options": [
+      "Study and control groups are blinded",
+      "Observer and analyzer are blinded",
+      "Observer and group being observed are blinded",
+      "Group members and analyzer are blinded"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• In a double-blind trial, neither the participants (study and control groups) nor the observers/investigators are aware of the treatment allocation."
+  },
+  {
+    "id": 5,
+    "question": "In a clinical trial, what would be the best study design that ensures comparability between experimental and control groups?",
+    "options": [
+      "Cross-over study design",
+      "Concurrent parallel study design",
+      "Quasi trial",
+      "Per protocol analysis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A cross-over study design ensures maximum comparability because each patient serves as their own control after groups are switched.\n• In parallel designs, comparisons are made between separate randomly assigned groups."
+  },
+  {
+    "id": 6,
+    "question": "A new drug for multiple sclerosis is undergoing clinical trials where its therapeutic efficacy is being confirmed and adverse reactions are being monitored. Which of the following phases is the drug most likely in?",
+    "options": [
+      "Phase I",
+      "Phase II",
+      "Phase III",
+      "Phase IV"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Phase III clinical trials focus on confirming the therapeutic efficacy of the drug in patients with the target disease and monitoring adverse reactions."
+  },
+  {
+    "id": 7,
+    "question": "In which of the following phases is the maximum drug failure rate seen?",
+    "options": [
+      "Phase I",
+      "Phase II",
+      "Phase IV",
+      "Phase o"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The maximum drug failure rate occurs in Phase II clinical trials, followed by Phase III, due to lack of efficacy or unexpected toxicity."
+  },
+  {
+    "id": 8,
+    "question": "The maximum tolerable dose of a new drug for Alzheimer's disease is to be evaluated. In which of the following phases is this done?",
+    "options": [
+      "Phase I",
+      "Phase II",
+      "Phase III",
+      "Phase IV"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Phase I clinical trials evaluate safety, pharmacokinetic properties, and determine the maximum tolerated dose, usually conducted on healthy volunteers."
+  },
+  {
+    "id": 9,
+    "question": "A hypothesis stating that people who continue to smoke are at a higher risk of developing lung carcinoma than those who quit is to be tested. Which of the following study designs would you choose for this purpose?",
+    "options": [
+      "Trial of etiological agents",
+      "Clinical trial",
+      "Cessation experiment",
+      "Uncontrolled trial"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A cessation experiment evaluates the outcome of removing a suspected causal agent or habit (such as quitting smoking) to see if disease risk decreases."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following is not an example of a randomised controlled trial?",
+    "options": [
+      "Trial of aetiological agent",
+      "Before and after comparison studies",
+      "Preventive trials",
+      "Evaluation of health services"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Before and after comparison studies are a type of non-randomized trial often used in community interventions without random allocation."
+  },
+  {
+    "id": 11,
+    "question": "What is the suspected cause preceding the observed effect an example of?",
+    "options": [
+      "Consistency",
+      "Specificity",
+      "Plausibility",
+      "Temporality"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Temporality refers to the condition where the suspected cause must precede the observed effect in time, forming a key part of Bradford Hill's criteria."
+  },
+  {
+    "id": 12,
+    "question": "While investigating a new disease, you are trying to establish the aetiological agent. Which of the following criterion is the most difficult to establish?",
+    "options": [
+      "Temporality",
+      "Specificity",
+      "Coherence",
+      "Plausibility"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Specificity is often the most difficult criterion to establish in chronic and acute diseases because many diseases are multifactorial and a single cause can produce multiple diseases."
+  },
+  {
+    "id": 13,
+    "question": "What does evidence-based medicine refer to?",
+    "options": [
+      "Use of experiments to prove the cause of a disease",
+      "Use of clinical trials to prove safety of drugs",
+      "Use of research findings for taking decisions about patient care",
+      "Use of behavioral modification to prevent disease"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Evidence-based medicine (EBM) integrates clinical expertise and patient values with the best available research evidence to guide clinical decision-making."
+  },
+  {
+    "id": 14,
+    "question": "In the hierarchy of evidence, which of the following rankings is correct?",
+    "options": [
+      "3 > 1 > 4 > 2 > 5",
+      "4 > 3 > 1 > 5 > 2",
+      "3 > 4 > 1 > 2 > 5",
+      "4 > 3 > 2 > 5 > 1"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Systematic reviews/meta-analyses rank at the top of the hierarchy, followed by randomized controlled trials, cohort studies, case-control studies, and case reports."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following is incorrect about systematic reviews?",
+    "options": [
+      "Meta-analysis is always performed",
+      "Search for literature is compulsory",
+      "Critical appraisal is criteria based",
+      "Research question is always focused"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A meta-analysis is a statistical technique used within many systematic reviews, but it is not compulsory for every systematic review."
+  },
+  {
+    "id": 16,
+    "question": "A meta-analysis is being performed to evaluate the relationship between obesity and endometrial carcinoma. Which among the following is false regarding this technique?",
+    "options": [
+      "File drawer effect can be seen here",
+      "It increases the statistical power by increasing sample size",
+      "Apples and oranges effect can be seen here",
+      "Its validity does not depend on the quality of the systematic review"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The validity of a meta-analysis directly depends on the methodological quality of the underlying systematic review."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following is not a use of epidemiology?",
+    "options": [
+      "Ensuring community participation",
+      "Community diagnosis",
+      "Syndrome identification",
+      "Evaluation of individual risk"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Ensuring community participation is a core principle of primary health care, not a direct use of epidemiological science."
+  },
+  {
+    "id": 18,
+    "question": "For what purpose were knowledge, attitude, and practice (KAP) studies first used in India?",
+    "options": [
+      "HIV",
+      "Family planning",
+      "Diabetes mellitus",
+      "Malaria"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Knowledge, attitude, and practice (KAP) studies were initially introduced and used in India to evaluate and understand community perspectives regarding family planning."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following quantitative methods is the best to study previous research studies?",
+    "options": [
+      "Cohort study",
+      "Systematic review",
+      "Meta-analysis",
+      "RCT"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Meta-analysis is the best quantitative method to combine and analyze results from multiple previous research studies on a selected topic.\n• A systematic review is a qualitative technique used to collect, review, and present information from earlier research, which may or may not include a meta-analysis."
+  }
+]

@@ -1,0 +1,400 @@
+[
+  {
+    "id": 1,
+    "question": "Identify the image representing the National Leprosy eradication program:",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The NLEP emblem includes a lotus symbolizing beauty and purity.\n• It features a partially affected thumb, a normal forefinger, and a house shape showing leprosy is curable.\n• The rising sun symbolizes hope and optimism in eradicating leprosy.",
+    "image": "/images/pyqs/ch105_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "What is calculated with the following information?",
+    "options": [
+      "Maternal Mortality Rate",
+      "Maternal Mortality Ratio",
+      "Death rate in reproductive women",
+      "Total fertility rate"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The provided formula calculates the Maternal Mortality Rate.\n• It is expressed as the number of maternal deaths in a given period per 100,000 women in the reproductive age group.\n• Maternal mortality ratio uses live births as the denominator instead of women in reproductive age."
+  },
+  {
+    "id": 3,
+    "question": "Every pregnant woman receives a free antenatal check-up on the 9th of each month, along with free medicines and delivery services, including cesarean sections, under the JSSK program. What does JSSK stand for?",
+    "options": [
+      "Janani Shishu Swasthya Karyakram",
+      "Janani Shishu Suraksha Kendra",
+      "Janani Shishu Suraksha Karyakram",
+      "Janani Shishu Swasthya kendra"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• JSSK stands for Janani Shishu Suraksha Karyakram.\n• It is an initiative by the Government of India aimed at eliminating out-of-pocket expenses for pregnant women and sick newborns.\n• Provisions include free drugs, diagnostics, blood, and transport."
+  },
+  {
+    "id": 4,
+    "question": "What is the communication barrier if interpretation of a words are understood in a different manner?",
+    "options": [
+      "Linguistic barrier",
+      "Semantic barrier",
+      "Psychological barrier",
+      "Cultural barrier"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Semantic barriers arise from misunderstandings due to differences in the meaning of words, phrases, or symbols.\n• They can cause confusion and misinterpretation, leading to ineffective communication.\n• Example includes misinterpreting 'herd immunity' as avoiding vaccination."
+  },
+  {
+    "id": 5,
+    "question": "30 young volunteers with previous lifestyle modifications were contributing to drug trial for cholesterol levels based on statin therapy for 9 months. Which of the following tests is performed?",
+    "options": [
+      "Chi-square test",
+      "Paired t-test",
+      "McNemar's test",
+      "Unpaired T-test"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• This study involves a quantitative variable (blood cholesterol) and compares the before and after results of the same group.\n• A paired t-test is used for comparing means from the same group at two different time points.\n• Other tests like chi-square and unpaired t-test are not suited for paired quantitative continuous data."
+  },
+  {
+    "id": 6,
+    "question": "A case-control study is conducted on the association between intake of Vitamin C and the occurrence of respiratory illness. What is the order in which the following steps are conducted?",
+    "options": [
+      "3-2-1-4",
+      "1-2-3-4",
+      "4-3-2-1",
+      "3-1-2-4"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The correct steps in a case-control study are: (3) Selecting case and control groups -> (2) Matching -> (1) Measurement of exposure -> (4) Analysis.\n• Case-control studies proceed from effect to cause and look backward at exposure.\n• They are less time-consuming and require no follow-up."
+  },
+  {
+    "id": 7,
+    "question": "Which among the following diseases will be the best representation of the submerged portion?",
+    "options": [
+      "Tetanus",
+      "Influenza",
+      "Chicken Pox",
+      "Rabies"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Influenza is a classic example showing the iceberg phenomenon because it has a large number of asymptomatic or mild cases.\n• Tetanus, chickenpox, and rabies are typically acute and symptomatic with few subclinical presentations.\n• The submerged portion of the iceberg represents subclinical, asymptomatic, or undiagnosed cases."
+  },
+  {
+    "id": 8,
+    "question": "What does line B represent in the graph given?",
+    "options": [
+      "Death rate",
+      "Birth rate",
+      "Total population",
+      "Population growth rate"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• In standard demographic cycle graphs, line B represents the death rate.\n• Line A represents the birth rate.\n• Line C represents the total population."
+  },
+  {
+    "id": 9,
+    "question": "In a sudden onset disaster, the 'recovery' phase consists of which of the following?",
+    "options": [
+      "i, ii, iii and iv",
+      "ii, iii and iv only",
+      "ii and iii only",
+      "i, ii and iv only"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The recovery phase of disaster management primarily consists of response and rehabilitation.\n• Response involves immediate search, rescue, triage, and tagging.\n• Rehabilitation involves restoring pre-disaster conditions like water supply, food safety, and sanitation."
+  },
+  {
+    "id": 10,
+    "question": "A pharmacist randomly selects from three groups of medicines: plant-based, animal-derived, and synthetic. What type of sampling is this?",
+    "options": [
+      "Simple random sampling",
+      "Stratified sampling",
+      "Systemic sampling",
+      "Cluster sampling"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Stratified random sampling involves dividing the population into distinct subgroups or strata (such as plant, animal, and synthetic) and taking a random sample from each.\n• Simple random sampling gives every individual an equal chance without grouping.\n• Cluster sampling selects entire groups rather than individuals from each group."
+  },
+  {
+    "id": 11,
+    "question": "The children in a school underwent a health check-up whose ages were 2,3,4,4,5,6,7,8. What is their median age?",
+    "options": [
+      "4",
+      "4.5",
+      "4.8",
+      "5"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The given ages are: 2, 3, 4, 4, 5, 6, 7, 8 (total 8 elements, an even number).\n• For an even number of elements, the median is the average of the two middle values.\n• The two middle values are 4 and 5, so median = (4 + 5) / 2 = 4.5."
+  },
+  {
+    "id": 12,
+    "question": "Identify the use of this image",
+    "options": [
+      "Cooling power of air",
+      "Air temperature",
+      "Air humidity",
+      "Radiant heat"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The image shows a Kata thermometer.\n• It is a specialized device used to measure the cooling power of air in microclimate assessment.",
+    "image": "/images/pyqs/ch105_fig2.png"
+  },
+  {
+    "id": 13,
+    "question": "A student was making a presentation with charts but lost titles while editing. What could be the heading for the following chart?",
+    "options": [
+      "Physical Quality of Life Index",
+      "Multidimensional Poverty Index",
+      "Disability-adjusted life years",
+      "Human Development Index"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The Human Development Index (HDI) is calculated using life expectancy at birth, mean and expected years of schooling, and per capita income.\n• It assesses three dimensions: a long and healthy life, knowledge, and a decent standard of living.\n• Other indices like PQLI and MPI use different specific components."
+  },
+  {
+    "id": 14,
+    "question": "A mother delivers a baby in a rural area with the assistance of a skilled birth attendant. The attendant cuts the umbilical cord cleanly, ties the ends with new threads, bathes the baby with warm water, wipes the baby's eyes with a sterile wet cloth from the medial to lateral corner, and then hands the baby to the mother for skin-to-skin contact. Which of these steps is incorrect?",
+    "options": [
+      "Using new threads to tie the ends of the umbilical cord",
+      "Wiping the baby's eyes from medial to lateral corner",
+      "Skin-to-skin contact with the mother",
+      "Bathing the child with warm water"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Bathing the newborn immediately after birth is incorrect because it can lead to hypothermia.\n• Bathing should be delayed in the immediate newborn period to preserve vernix caseosa and maintain body temperature.\n• Skin-to-skin contact, clean cord cutting, and eye wiping from medial to lateral are correct practices."
+  },
+  {
+    "id": 15,
+    "question": "A homeless man comes with diarrhea, dementia, and dermatitis. He consumes alcohol occasionally. He admits to having 'X' as his staple diet. Which of the following is X most likely to be?",
+    "options": [
+      "Maize",
+      "Wheat",
+      "Milk",
+      "Peanuts"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical presentation of diarrhea, dementia, and dermatitis describes pellagra caused by niacin (Vitamin B3) deficiency.\n• Maize-based diets are notoriously low in bioavailable niacin and tryptophan, predisposing individuals to pellagra.\n• Excess leucine in jowar or maize can also interfere with the conversion of tryptophan to niacin."
+  },
+  {
+    "id": 16,
+    "question": "In the Motivation model of health education, there are three stages for the adoption of new ideas. What is the third one other than awareness & motivation?",
+    "options": [
+      "Contemplation",
+      "Reflection",
+      "Action",
+      "Dedication"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The three stages in the motivational model of health education are awareness, motivation, and action.\n• Awareness involves gaining general information, motivation involves weighing pros and cons, and action involves implementing the new behavior.\n• Action leads to the permanent integration of the habit into lifestyle."
+  },
+  {
+    "id": 17,
+    "question": "An unvaccinated 5-year-old child presents with a sore throat and difficulty in swallowing. On examination, she has a greyish membrane over her tonsils. She has a fully vaccinated 2-year-old brother who was asymptomatic. What is the appropriate management of this contact?",
+    "options": [
+      "No intervention",
+      "Booster dose of toxoid",
+      "Single dose of immunoglobulin",
+      "Prophylactic dose of penicillin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• All household contacts of a diphtheria case must receive antibiotic prophylaxis (penicillin or erythromycin) regardless of their immunization status.\n• They should also be closely monitored for 7 days.\n• Additional vaccine doses or boosters are given depending on their specific prior immunization timeline."
+  },
+  {
+    "id": 18,
+    "question": "A disease has an incubation period of 3-14 days. It has a median incubation of 10 days. A person had to travel abroad and he was not vaccinated. As the disease is of international significance, how long will he have to be quarantined?",
+    "options": [
+      "20 days",
+      "14 days",
+      "28 days",
+      "10 days"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Quarantine duration for a communicable disease of international significance is set to the longest usual incubation period.\n• Given an incubation period of 3 to 14 days, the quarantine period should be 14 days.\n• Quarantine restricts the movement of well persons exposed to infectious diseases."
+  },
+  {
+    "id": 19,
+    "question": "The image shown corresponds to which health program and disease?",
+    "options": [
+      "AROHI for HIV",
+      "AMITHA for polio",
+      "SAPANA for leprosy",
+      "GAURI for cataract"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The poster features SAPANA, which is associated with the National Leprosy Eradication Programme (NLEP).\n• 'Sapana' represents a local school-going girl who helps spread awareness regarding leprosy in the community.\n• Other NLEP initiatives include Nikusth and MiP vaccine projects."
+  },
+  {
+    "id": 20,
+    "question": "A study is investigating the relationship between diet and the incidence of a particular disease. Among 100 vegetarians, 30 individuals are found to have the disease, while among 100 non-vegetarians, 50 individuals are affected. Which biostatistical method is most appropriate to determine if there is no significant association between diet and disease incidence?",
+    "options": [
+      "Mann-Whitney test",
+      "Correlation coefficient",
+      "T-squared test",
+      "Chi-square test"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The Chi-square test is used to test for significant association between two categorical variables (diet: vegetarian vs non-vegetarian, and disease status: present vs absent).\n• Mann-Whitney is for continuous/ordinal variables in independent groups.\n• Correlation coefficient measures linear relationships between two continuous variables."
+  },
+  {
+    "id": 21,
+    "question": "Which of the following options best defines the correct sequence of the phases of the demographic cycle?",
+    "options": [
+      "High expanding → Early stationary → Late expanding → Low stationary → Declining",
+      "High stationary → Early expanding → Late expanding → Low stationary → Declining",
+      "Low stationary → Early expanding → Declining",
+      "Late expanding → High stationary → Declining"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The correct sequence of demographic transition stages is: High stationary → Early expanding → Late expanding → Low stationary → Declining.\n• India is currently in the late expanding stage.\n• High stationary features high birth and death rates, while low stationary features low rates for both."
+  },
+  {
+    "id": 22,
+    "question": "A man presents with sudden onset bilateral leg swelling, diarrhea, and difficulty breathing. He reports consuming mustard oil purchased from a local vendor prior to the onset of symptoms. A health inspector is investigating the cause of his condition. Which test is the most appropriate to detect the adulterant in the mustard oil?",
+    "options": [
+      "Paper Chromatography Test",
+      "Methylene Blue Test",
+      "Phosphatase Test",
+      "Nitric Acid Test"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical presentation points to epidemic dropsy caused by sanguinarine from Argemone mexicana seed oil adulteration in mustard oil.\n• Paper chromatography is the most sensitive test to detect argemone oil.\n• Nitric acid test is another chemical test used for detection."
+  },
+  {
+    "id": 23,
+    "question": "In a population of 30,000, there were 500 live births & 14 still births in the year 2023. There were 18 children that died before the age of 1 year, 12 before 28 days of life & among that, 9 died in the first 7 days of life. Calculate the early neonatal mortality rate?",
+    "options": [
+      "24",
+      "18",
+      "32",
+      "36"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Early neonatal mortality rate = (Number of deaths in the first 7 days of life / Total live births) x 1,000.\n• Here, early neonatal deaths = 9, and live births = 500.\n• Calculation: (9 / 500) x 1000 = 18 per 1,000 live births."
+  },
+  {
+    "id": 24,
+    "question": "A 37-year-old woman from Bihar presents with fever and unexplained weight loss over the past 6 months. Examination reveals massive splenomegaly and blood investigations show anemia, thrombocytopenia, and hypergammaglobulinemia. What is the vector of the organism causing this condition?",
+    "options": [
+      "Phlebotomus species",
+      "Aedes mosquito",
+      "Mite",
+      "Female anopheles mosquito"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical picture of visceral leishmaniasis (Kala-azar) is caused by Leishmania donovani.\n• The vector transmitting the parasite is the female Phlebotomus sandfly.\n• Diagnosis is confirmed by demonstrating amastigotes (LD bodies) in splenic or bone marrow aspirates."
+  },
+  {
+    "id": 25,
+    "question": "A hospital collected nasopharyngeal swabs from 1000 patients every day from the onset of the disease. The organism count was found to be maximum on the 5th day, which also showed the maximum infectivity (infecting 825 patients). What is this period of 5 days from the onset of the disease known as?",
+    "options": [
+      "Generation time",
+      "Median Incubation period",
+      "Serial interval",
+      "Lead time"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Generation time is defined as the time interval between the receipt of infection by a host and the maximal infectivity of that host.\n• It reflects the kinetics of pathogen replication and shedding within the host.\n• It differs from serial interval which measures time between symptom onset in primary and secondary cases."
+  },
+  {
+    "id": 26,
+    "question": "Which of the following are not included in the School Health Programme under Ayushman Bharat?",
+    "options": [
+      "Monthly IFA tablets for all children",
+      "Health screening",
+      "Deworming for school going children",
+      "Sanitary napkins for adolescent girls"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Weekly Iron Folic Acid Supplementation (WIFS) is included in school health programs, not monthly tablets.\n• School health services under Ayushman Bharat include health screenings, deworming, micronutrient management, and provision of sanitary napkins.\n• PHCs manage school health visits and interventions."
+  },
+  {
+    "id": 27,
+    "question": "Which of the following is true about longevity dividend?",
+    "options": [
+      "The intervention can delay the onset of the disease",
+      "Small amounts of damage is accumulated over time",
+      "The older you are the more prone you are to disease",
+      "Economic and health benefit for the society"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The longevity dividend model focuses on health promotion and disease prevention to delay the root causes of age-related diseases.\n• By targeting biological aging, interventions can delay the onset of chronic diseases.\n• It fosters healthy aging across generations."
+  },
+  {
+    "id": 28,
+    "question": "For standards of ventilation, the widely quoted standard is that of De Chaumont who advocated a fresh air supply of 3000 cubic feet per person per hour. It is calculated based on which parameter?",
+    "options": [
+      "Humidity of air",
+      "O2 content of air",
+      "Temperature of air",
+      "CO2 content of air"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• De Chaumont's ventilation standard is based on the carbon dioxide (CO2) content of air.\n• It ensures that respiratory CO2 does not exceed 2 parts in 1,000 parts of air indoors.\n• Maintaining this standard ensures fresh indoor air quality and thermal comfort."
+  },
+  {
+    "id": 29,
+    "question": "Which vaccine will be placed at zone 3 in the device shown below?",
+    "options": [
+      "Pentavalent",
+      "Hep B",
+      "OPV",
+      "DPT"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The device shown is an Ice-Lined Refrigerator (ILR) used in the cold chain.\n• Heat-sensitive vaccines like OPV and measles are placed at the bottom (zone 3/lower zone).\n• Freeze-sensitive vaccines like DPT, TT, Hep B, and Pentavalent are stored in the upper zone."
+  },
+  {
+    "id": 30,
+    "question": "Pick the correct statement regarding the Sanchol cholera vaccine",
+    "options": [
+      "Bivalent vaccine given in 2 liquid doses orally to children >= 1 year of age",
+      "Bivalent given in single dose orally to children > 1 years of age",
+      "Monovalent given in 2 liquid doses orally with a bicarbonate buffer",
+      "Monovalent given in a single dose orally with a bicarbonate buffer"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Sanchol is a bivalent oral cholera vaccine (OCV) targeting Vibrio cholerae O1 and O139.\n• It is administered in 2 liquid doses orally, given 14 days apart for individuals aged 1 year and above.\n• It does not require a separate bicarbonate buffer for administration."
+  },
+  {
+    "id": 31,
+    "question": "In a town, there were 1000 live births in a period of 6 months. During the same period, 12 women died due to the following causes. What is the maternal mortality ratio?",
+    "options": [
+      "800 per 100000 live births",
+      "20 per 1000 live births",
+      "125 per 1000 live births",
+      "400 per 100000 live births"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Maternal deaths exclude incidental causes like traffic accidents and snake bites, leaving 8 maternal deaths out of the 12.\n• Maternal Mortality Ratio (MMR) = (Maternal deaths / Live births) x 100,000.\n• MMR = (8 / 1,000) x 100,000 = 800 per 100,000 live births."
+  },
+  {
+    "id": 32,
+    "question": "Which of the following steps of disaster management is in correct order?",
+    "options": [
+      "Disaster impact – Mitigation – Rehabilitation – Response",
+      "Rehabilitation – Response – Disaster Impact – Mitigation",
+      "Disaster impact – Response – Rehabilitation – Mitigation",
+      "Response – Disaster impact – Rehabilitation – Mitigation"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The correct chronological order of disaster management components following an event is: Disaster impact → Response → Rehabilitation → Mitigation.\n• Response involves immediate rescue, triage, and search operations.\n• Rehabilitation and mitigation follow to restore infrastructure and prevent future hazards."
+  },
+  {
+    "id": 33,
+    "question": "Which of the following are components of the physical quality of life index (PQLI)?",
+    "options": [
+      "1,3 and 5",
+      "2 and 5",
+      "1,2 and 4",
+      "1,3 and 4"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• PQLI is calculated using three composite indicators: infant mortality rate, literacy rate, and life expectancy at age 1.\n• It measures the overall wellbeing and physical quality of life in a population.\n• Gross domestic product is notably excluded from PQLI calculations."
+  }
+]

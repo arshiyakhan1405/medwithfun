@@ -1,0 +1,243 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following does not cause insulin release?",
+    "options": [
+      "Rosiglitazone",
+      "Nateglinide",
+      "Glimepiride",
+      "Tolbutamide"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Rosiglitazone is a thiazolidinedione (TZD) that acts as a PPAR-gamma agonist, reducing insulin resistance rather than stimulating insulin release.\n• Nateglinide, glimepiride, and tolbutamide are insulin secretagogues that stimulate insulin release by closing ATP-sensitive K+ channels in pancreatic beta cells."
+  },
+  {
+    "id": 2,
+    "question": "Insulin release due to the closure of K+ channels is seen with?",
+    "options": [
+      "Repaglinide",
+      "Metformin",
+      "Exenatide",
+      "Sitagliptin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Repaglinide stimulates insulin secretion by blocking ATP-sensitive potassium channels in pancreatic beta cells, causing depolarization and insulin release.\n• Sulfonylureas and meglitinides share this mechanism.\n• Metformin acts as an insulin sensitizer, exenatide is a GLP-1 analog, and sitagliptin is a DPP-4 inhibitor."
+  },
+  {
+    "id": 3,
+    "question": "A diabetic patient being treated with an oral hypoglycemic agent develops dilutional hyponatremia. Which one of the following could be responsible for the effect?",
+    "options": [
+      "Tolbutamide",
+      "Chlorpropamide",
+      "Glyburide",
+      "Glimepiride"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Chlorpropamide, a first-generation sulfonylurea, is well-known for causing SIADH resulting in dilutional hyponatremia.\n• It can also cause a disulfiram-like reaction with alcohol."
+  },
+  {
+    "id": 4,
+    "question": "A 62-year-old woman presents with complaints of fatigue. She is a known case of type 2 diabetes mellitus on treatment. On examination, there is pallor and knuckle pigmentation. Which of the following drugs could have caused her condition?",
+    "options": [
+      "Gliclazide",
+      "Acarbose",
+      "Metformin",
+      "Rosiglitazone"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Metformin can cause vitamin B12 deficiency presenting with megaloblastic anemia (pallor, fatigue) and characteristic knuckle pigmentation.\n• Common GI side effects of metformin include nausea, bloating, abdominal cramps, and diarrhea."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following is incorrect regarding metformin?",
+    "options": [
+      "Causes little or no hypoglycemia in non-diabetic patients",
+      "Acts by increased insulin secretion",
+      "Increases peripheral utilization of glucose and decreases absorption of glucose from the intestine",
+      "Increase intake of calcium may prevent metformin induced B12 malabsorption"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Metformin does not increase insulin secretion; it acts primarily by reducing hepatic glucose production and increasing insulin sensitivity.\n• It causes no significant hypoglycemia in non-diabetic individuals.\n• Calcium supplementation can help reverse metformin-induced B12 malabsorption as it is calcium-dependent."
+  },
+  {
+    "id": 6,
+    "question": "What is the central pharmacological action of metformin in type 2 diabetes?",
+    "options": [
+      "Reduction in glucose absorption",
+      "Reduction in insulin resistance",
+      "Reduction in hepatic glucose production",
+      "Reduction in effects of glucagon"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The primary and central mechanism of metformin is the reduction of hepatic glucose production via AMPK activation.\n• While it also reduces insulin resistance and decreases intestinal absorption of glucose, hepatic glucose output reduction is its main pharmacological action."
+  },
+  {
+    "id": 7,
+    "question": "A 58-year-old woman with chronic kidney disease with recently diagnosed Type 2 DM was started on metformin therapy. Her repeat eGFR was 40/min/1.73 m2. Which of the following is not true regarding the further management of this lady?",
+    "options": [
+      "Metformin dose has to be decreased.",
+      "Metformin should be discontinued and replaced with insulin.",
+      "eGFR should be measured at least annually in her.",
+      "eGFR is preferred over serum creatinine concentration to assess renal function for metformin therapy."
+    ],
+    "correctAnswer": 1,
+    "explanation": "• According to KDIGO guidelines, metformin only needs to be discontinued when eGFR is below 30 ml/min/1.73 m2.\n• For an eGFR between 30 and 45 ml/min/1.73 m2, the metformin dose should be reduced, not necessarily discontinued.\n• Renal function monitoring using eGFR should be done at least annually."
+  },
+  {
+    "id": 8,
+    "question": "A 13-year-old boy is diagnosed with type 2 diabetes mellitus. Which of the following drugs can be prescribed?",
+    "options": [
+      "Glimepiride",
+      "Metformin",
+      "Sitagliptin",
+      "Pioglitazone"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Metformin is FDA approved for the medical treatment of type 2 diabetes in pediatric patients aged 10 years and older, and is available in liquid oral formulation."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following is incorrect regarding pioglitazone?",
+    "options": [
+      "Metabolised in the liver by CYP3A4",
+      "Selective agonist for the nuclear peroxisome proliferator activated receptor",
+      "It can modulate the transcription of genes for carbohydrate and fat metabolism in the absence of insulin",
+      "It should be avoided in any patient with cardiovascular disease"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Pioglitazone does not need to be avoided in all cardiovascular diseases; it is specifically avoided in patients with heart failure due to fluid retention and edema.\n• It is metabolized by CYP3A4 and CYP2C8, acts as a selective PPAR-gamma agonist, and modulates gene transcription independently of insulin presence."
+  },
+  {
+    "id": 10,
+    "question": "A 55-year-old diabetic man on treatment presents with complaints of difficulty reading. Fundoscopy shows the following findings. Which antidiabetic drug class is likely to cause this?",
+    "options": [
+      "Thiazolidinediones",
+      "DPP-4 inhibitors",
+      "SGLT-2 inhibitors",
+      "Sulfonylureas"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The fundoscopy finding described is diabetic macular edema with hard exudates, a rare adverse effect associated with thiazolidinediones (like pioglitazone/rosiglitazone) that resolves upon drug discontinuation.",
+    "image": "/images/pharmacology/ch49_fig1.png"
+  },
+  {
+    "id": 11,
+    "question": "An elderly man was diagnosed with hypertension 2 years ago and has been on losartan. During a routine health checkup, his HbA1c was found to be 7.3%. Which of the following is a better alternative to losartan for this patient?",
+    "options": [
+      "Irbesartan",
+      "Telmisartan",
+      "Candesartan",
+      "Olmesartan"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Telmisartan is an ARB with additional partial PPAR-gamma agonist activity, making it a better alternative in patients with hypertension and type 2 diabetes."
+  },
+  {
+    "id": 12,
+    "question": "A 60-year-old woman with a known history of hypertension and dyslipidemia was admitted for evaluation of recurrent TIA. On workup, she was diagnosed with diabetes mellitus. Which of the following drugs should be avoided in the management of this patient?",
+    "options": [
+      "Pioglitazone",
+      "Rosiglitazone",
+      "Metformin",
+      "Troglitazone"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Rosiglitazone should be avoided due to an increased risk of cardiovascular events like myocardial infarction and stroke, and it carries a black box warning."
+  },
+  {
+    "id": 13,
+    "question": "A professional boxer is diagnosed with diabetes mellitus. He is concerned about weight changes as a side effect of anti-diabetic drugs and explains that he has to maintain his current weight category. Which of the following will you prescribe?",
+    "options": [
+      "Pioglitazone",
+      "Saxagliptin",
+      "Liraglutide",
+      "Gliclazide"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Saxagliptin is a DPP-4 inhibitor, which is weight-neutral, making it suitable for a patient who must maintain a specific weight category.\n• Sulfonylureas and TZDs cause weight gain, whereas GLP-1 analogues cause weight loss."
+  },
+  {
+    "id": 14,
+    "question": "In a middle-aged diabetic patient with chronic kidney disease stage 5, which of the following drugs can be given safely without altering the dose?",
+    "options": [
+      "Vildagliptin",
+      "Linagliptin",
+      "Saxagliptin",
+      "Sitagliptin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Linagliptin is primarily eliminated via the hepatobiliary route and does not require dosage adjustment in renal failure or severe chronic kidney disease."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following is not true about dapagliflozin?",
+    "options": [
+      "It is indicated in heart failure",
+      "It causes weight gain",
+      "It is effective orally",
+      "It will increase the risk of fractures"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Dapagliflozin causes weight loss, not weight gain, by inducing glucosuria via SGLT2 inhibition.\n• It is effective orally, indicated for heart failure and chronic kidney disease, and is associated with an increased risk of fractures."
+  },
+  {
+    "id": 16,
+    "question": "A patient with diabetes mellitus came to the OPD with a history suggestive of recurrent episodes of hypoglycemia. She was recently put on combination therapy. Her symptoms are least likely to be caused by which of the following drugs?",
+    "options": [
+      "Acarbose",
+      "Insulin",
+      "Gliclazide",
+      "Repaglinide"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Acarbose is an alpha-glucosidase inhibitor that delays carbohydrate absorption and does not stimulate insulin secretion, making it least likely to cause hypoglycemia as monotherapy."
+  },
+  {
+    "id": 17,
+    "question": "While at a bakery, a man complains of giddiness and palpitations. As the only doctor there, you're asked for help. The man says he had just taken his diabetic medications and shows a prescription listing insulin and acarbose. What would you give for immediate management?",
+    "options": [
+      "Honey",
+      "Bread",
+      "Sugar",
+      "Cake"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• In a patient taking acarbose and experiencing hypoglycemia, complex carbohydrates or disaccharides may not break down properly.\n• Monosaccharides like those in honey or glucose tablets are directly absorbed and recommended for immediate management."
+  },
+  {
+    "id": 18,
+    "question": "A 52-year-old diabetic patient presented to the ED with complaints of chest pain on exertion. Laboratory tests showed dyslipidemia and features of metabolic syndrome. Which of the following drugs was recently approved for this condition?",
+    "options": [
+      "Aleglitazar",
+      "Saroglitazar",
+      "Muraglitazar",
+      "Rosiglitazone"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Saroglitazar is a dual PPAR alpha/gamma agonist approved for diabetic dyslipidemia, effectively reducing triglycerides and improving insulin sensitivity."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following is approved as an adjunctive treatment for type 2 diabetes mellitus?",
+    "options": [
+      "Bromocriptine",
+      "Phenytoin",
+      "Ropinirole",
+      "Metoclopramide"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Bromocriptine is a dopamine agonist approved as an adjunctive treatment for type 2 diabetes mellitus to improve glycemic control.\n• The exact mechanism is unknown but may involve alteration in circadian (hypothalamic) control of blood glucose levels.\n• A fast-release, low-dose formulation of bromocriptine is approved for type 2 diabetes that must be administered within 3 hours of awakening."
+  },
+  {
+    "id": 20,
+    "question": "A 54-year-old woman comes to the diabetic clinic for follow up. Her lipid profile shows high LDL cholesterol. Which bile acid sequestrant would you prescribe for her?",
+    "options": [
+      "Colesevelam",
+      "Colestipol",
+      "Cholestyramine",
+      "Ezetimibe"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Colesevelam can be prescribed as it is the only bile acid sequestrant specifically approved for the treatment of type 2 diabetes mellitus.\n• It is used to reduce LDL cholesterol and improve glycemic control in diabetics."
+  }
+]

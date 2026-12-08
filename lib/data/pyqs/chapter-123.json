@@ -1,0 +1,136 @@
+[
+  {
+    "id": 1,
+    "question": "A patient presented with painless decrease in vision and metamorphopsia. Fundus examination revealed the lesion shown in the image. What is the expected finding on angiography?",
+    "options": [
+      "Smoke-stack appearance",
+      "Inkblot appearance",
+      "Collarstud appearance",
+      "Double circulation"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical presentation and fundus findings are characteristic of choroidal melanoma.\n• Angiography typically shows a 'double circulation' pattern, consisting of an internal circulation within the lesion along with the normal retinal vasculature.\n• Collarstud appearance is seen on B-scan ultrasound, whereas smoke-stack and inkblot appearances are typically seen in central serous retinopathy (CSR).",
+    "image": "/images/pyqs/ch123_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "The test given below in the image is used for:",
+    "options": [
+      "Ocular deviation",
+      "Stereopsis test",
+      "Refractive errors",
+      "Colour Blindness"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The image shows the Titmus stereotest.\n• It is used for the assessment of stereopsis (perception of depth) using polarized glasses and standardized vectographic targets like the housefly for children and circles for adults.",
+    "image": "/images/pyqs/ch123_fig2.png"
+  },
+  {
+    "id": 3,
+    "question": "A patient presents to the emergency and his ocular examination reveals the following. Which of the following is not done initially?",
+    "options": [
+      "Removal of the foreign body",
+      "Check for visual acuity",
+      "Give antibiotics",
+      "Do primary survey"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• In penetrating eye injuries with a retained foreign body, the object is never removed immediately in the initial emergency setting.\n• Management includes primary survey, visual acuity assessment, and getting a CT scan to localize the foreign body before surgical exploration under OT conditions."
+  },
+  {
+    "id": 4,
+    "question": "An Intraocular lens was placed uneventfully in a young patient during cataract surgery. What should be done then?",
+    "options": [
+      "IOL replaced every 10 years",
+      "Never replaced",
+      "Replaced when secondary cataract develops",
+      "Replaced when presbyopia develops"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• An uneventful primary intraocular lens (IOL) placement is permanent and does not need to be routinely replaced.\n• Indications for IOL exchange include incorrect power, dislocation, hyphema, or decentration, but an uncomplicated placement remains in place indefinitely."
+  },
+  {
+    "id": 5,
+    "question": "What is the first step in the management of an 18-month-old child with both eyes deviated medially:",
+    "options": [
+      "Forced ductions test",
+      "Examination under anaesthesia",
+      "Refractive error testing",
+      "Examination of fundus"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Medial deviation (convergent squint or esotropia) in young children is commonly associated with hypermetropia (accommodative esotropia).\n• The first step in management is checking visual acuity and determining the refractive error for appropriate correction with glasses."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following is correct regarding the image given below:",
+    "options": [
+      "It is called Argyl Robertson pupil",
+      "Both eyes are abnormal",
+      "The vision is normal in right eye",
+      "Seen in optic neuritis, the pupil can paradoxically dilate in the both eyes"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The image demonstrates the swinging flashlight test used to detect a relative afferent pupillary defect (RAPD) or Marcus Gunn pupil.\n• In optic neuritis or optic nerve lesions, stimulating the affected eye causes a paradoxical dilation of both pupils due to impaired afferent signaling."
+  },
+  {
+    "id": 7,
+    "question": "A person is diagnosed to have diabetes on his 45th birthday. When will you recommend a dilated fundus examination for him?",
+    "options": [
+      "Immediately",
+      "Before his 50th birthday",
+      "After his 50th birthday",
+      "When he complains of decrease in vision"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• For patients diagnosed with Type 2 diabetes mellitus, a dilated fundus examination and screening for diabetic retinopathy should be performed immediately upon diagnosis.\n• Type 1 diabetes screening is recommended within 3 to 5 years of diagnosis."
+  },
+  {
+    "id": 8,
+    "question": "ETDRS study was related to?",
+    "options": [
+      "Central retinal artery occlusion",
+      "Diabetic macular edema",
+      "Primary open angle glaucoma",
+      "Non-infectious uveitis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The Early Treatment Diabetic Retinopathy Study (ETDRS) was a major clinical trial evaluating the benefits of focal photocoagulation for clinically significant diabetic macular edema."
+  },
+  {
+    "id": 9,
+    "question": "A patient with a history of diabetes and hypertension underwent fundus fluorescent angiography (FFA) to evaluate his decreasing vision. The FFA yields an image as shown below, which is characteristic of:",
+    "options": [
+      "Macular ischemia",
+      "Macular edema",
+      "Submacular haemorrhage",
+      "Premacular haemorrhage"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The fundus fluorescein angiogram shows an enlarged foveal avascular zone with surrounding capillary non-perfusion areas.\n• These findings are classic diagnostic indicators of macular ischemia in diabetic patients."
+  },
+  {
+    "id": 10,
+    "question": "Causes for expanding blind spot are all except __________",
+    "options": [
+      "POAG",
+      "Hypoplasia of optic disc",
+      "Papilledema",
+      "Medullated nerve fibres"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Optic disc hypoplasia features an abnormally small disc with a double-ring sign and does not cause an enlarged physiological blind spot.\n• Primary open-angle glaucoma (POAG), papilledema, and medullated nerve fibers are well-known causes of an enlarged blind spot."
+  },
+  {
+    "id": 11,
+    "question": "Identify the structure marked with red arrow",
+    "options": [
+      "Outer limiting membrane",
+      "Inner plexiform layer",
+      "Outer plexiform layer",
+      "Outer nuclear layer"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The structure marked by the red arrow on the retinal histology slide is the outer plexiform layer (outer synaptic layer).\n• It lies between the outer nuclear layer and inner nuclear layer, containing axons of rods and cones synapsing with bipolar and horizontal cells."
+  }
+]

@@ -1,0 +1,259 @@
+[
+  {
+    "id": 1,
+    "question": "A patient underwent gastrectomy for gastric adenocarcinoma. Which of the following vitamins needs to be supplemented in this patient?",
+    "options": [
+      "Vitamin B12",
+      "Vitamin B1",
+      "Vitamin A",
+      "Vitamin D"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Gastrectomy removes parietal cells that produce intrinsic factor, which is essential for vitamin B12 absorption in the terminal ileum.\n• Deficiency leads to pernicious anemia and neurological complications.\n• Thus, lifelong vitamin B12 supplementation is required following gastrectomy."
+  },
+  {
+    "id": 2,
+    "question": "A 10-year-old child from a southern Indian state, hailing from a poor family, presents with rough and scaly skin. The child's diet lacks vegetables and fruits. After treatment with linseed oil, Vitamin A, and Vitamin B, the symptoms subsided. What is the most likely diagnosis?",
+    "options": [
+      "Lichen planus",
+      "Erythroderma",
+      "Phrynoderma",
+      "Keratosis pilaris"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Phrynoderma (toad skin) is characterized by keratotic follicular papules over extensor surfaces like elbows and knees.\n• It is caused by deficiencies in essential fatty acids (such as alpha-linolenic acid in linseed oil), Vitamin A, and B-complex vitamins.\n• Dietary lack of vegetables and fruits and response to supplementation confirm this diagnosis."
+  },
+  {
+    "id": 3,
+    "question": "A patient presents to the emergency department with severe abdominal pain, nausea, and vomiting. The laboratory results show serum triglyceride levels > 2000 mg/dl. Which deficiency could be contributing to the patient's condition?",
+    "options": [
+      "Apolipoprotein C II",
+      "Apolipoprotein B48",
+      "Apolipoprotein B100",
+      "Apolipoprotein A I"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Extremely high triglycerides (>2000 mg/dl) with acute pancreatitis points to Type I hyperlipoproteinemia (familial chylomicronemia syndrome).\n• Apolipoprotein C-II acts as a cofactor for lipoprotein lipase, which hydrolyzes triglycerides in chylomicrons and VLDL.\n• Deficiency of Apo C-II impairs triglyceride clearance, leading to chylomicron accumulation and pancreatitis."
+  },
+  {
+    "id": 4,
+    "question": "After the age of 12, the boy had an intellectual disability. On examination, fingernail abrasions, excessive biting of lips, and increased levels of serum uric acid were observed. What is the likely diagnosis?",
+    "options": [
+      "Hurler syndrome",
+      "Lesch-Nyhan disease",
+      "Hunter syndrome",
+      "Von Gierke syndrome"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Lesch-Nyhan syndrome is an X-linked recessive disorder due to hypoxanthine-guanine phosphoribosyltransferase (HGPRT) deficiency.\n• It manifests with hyperuricemia, intellectual disability, and characteristic self-mutilation behaviors such as lip and finger biting.\n• Salvage pathway impairment increases PRPP and purine degradation into excess uric acid."
+  },
+  {
+    "id": 5,
+    "question": "A neonate was brought with features of lethargy, and poor oral intake. On examination, a cataract was seen. Urine Benedict's test was positive but negative for Glucose. What will be the enzyme deficiency in this condition?",
+    "options": [
+      "Hexokinase",
+      "Galactokinase",
+      "Galactose-1-phosphate uridyl transferase",
+      "Phosphofructokinase"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Classic galactosemia is caused by a deficiency of galactose-1-phosphate uridyltransferase.\n• It presents in neonates with vomiting, lethargy, jaundice, hepatomegaly, and oil-drop cataracts due to galactitol accumulation.\n• Urine contains reducing sugars other than glucose (positive Benedict's, negative glucose oxidase test)."
+  },
+  {
+    "id": 6,
+    "question": "A patient diagnosed with a rare homozygous recessive condition presented with ectopia lentis. In the peripheral smear, there was no megaloblastic anemia. Later, he was found to have elevated homocysteine levels in the blood. Which of the following supplementations will help the patient?",
+    "options": [
+      "Thiamine",
+      "Pyridoxine",
+      "Biotin",
+      "Riboflavin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Classic homocystinuria is typically caused by cystathionine beta-synthase deficiency, leading to elevated homocysteine, ectopia lentis, and Marfanoid features without megaloblastic anemia.\n• About 50% of cases are pyridoxine (Vitamin B6)-responsive, where large doses enhance residual enzyme activity."
+  },
+  {
+    "id": 7,
+    "question": "You received a text message from your friend JOHN DOE about occupational exposure after he visited his doctor as shown below. What is the test used to diagnose?",
+    "options": [
+      "Anthracosis",
+      "Lead poisoning",
+      "Silicosis",
+      "Asbestosis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Lead poisoning inhibits enzymes like ALA dehydratase and ferrochelatase in heme synthesis.\n• Coproporphyrin in urine and ALA levels serve as screening/diagnostic tests for lead poisoning.\n• Chronic lead poisoning features include basophilic stippling, microcytic anemia, and Burton's lines on gums.",
+    "image": "/images/pyqs/ch45_fig1.png"
+  },
+  {
+    "id": 8,
+    "question": "A 3-year-old child is brought to the OPD with complaints of persistent delayed developmental milestones, and hyperpigmented macular lesions on the body which are more pronounced on exposure to sunlight. What is the error in DNA multiplication?",
+    "options": [
+      "Base excision repair",
+      "Nucleotide excision repair",
+      "DNA mismatch repair",
+      "Homologous recombination"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical presentation of extreme UV hypersensitivity, freckle-like hyperpigmented macules, and skin cancers points to Xeroderma pigmentosum (XP).\n• XP is caused by a defect in nucleotide excision repair, which normally corrects UV-induced pyrimidine dimers."
+  },
+  {
+    "id": 9,
+    "question": "A patient with a family history of coronary heart disease presented with tendon xanthomas. His lipid profile showed serum LDL to be 280 mg/dL and triglyceride levels was 398 mg/dL. What is the likely defect in this patient?",
+    "options": [
+      "LDL receptor defect",
+      "LDL metabolism",
+      "VLDL metabolism",
+      "Lipoprotein lipase deficiency"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Familial hypercholesterolemia (Type IIa) is characterized by severely elevated LDL (>190 mg/dl), tendon xanthomas, and premature coronary heart disease.\n• It is caused by mutations or defects in the LDL receptor or Apo B100, reducing cellular clearance of LDL."
+  },
+  {
+    "id": 10,
+    "question": "Which food item among these is the primary source of thiamine in Indians?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• In Indian diets, cereals like wheat (chapati) and rice serve as the primary dietary sources of thiamine (Vitamin B1).\n• Thiamine is crucial for carbohydrate metabolism as a coenzyme for pyruvate dehydrogenase and alpha-ketoglutarate dehydrogenase."
+  },
+  {
+    "id": 11,
+    "question": "A young female comes to the emergency department after ingesting 10 tablets of Phenobarbital. Which of the following components of the ETC is inhibited by this drug?",
+    "options": [
+      "Succinate - Fe",
+      "Cytochrome I-II",
+      "Complex I to Q",
+      "Complex IV"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Phenobarbital is a barbiturate that inhibits Complex I (NADH-Q oxidoreductase) of the electron transport chain.\n• This blockade prevents electrons from passing from NADH to coenzyme Q, decreasing ATP production and oxygen consumption."
+  },
+  {
+    "id": 12,
+    "question": "A child presents to you with bone pain, hepatosplenomegaly, and pancytopenia. A trephine biopsy aspirate shows the following finding. Which of the following is the most likely enzyme deficient in this patient?",
+    "options": [
+      "Galactocerebrosidase",
+      "Glucocerebrosidase",
+      "Sphingomyelinase",
+      "Alpha 1,4-glucosidase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Gaucher's disease is the most common lysosomal storage disorder, caused by a deficiency of glucocerebrosidase (beta-glucosidase).\n• It leads to the accumulation of glucocerebrosides in macrophages, forming Gaucher cells with a classic 'crumpled tissue paper' appearance.\n• Clinical features include hepatosplenomegaly, bone pain, and pancytopenia.",
+    "image": "/images/pyqs/ch45_fig2.png"
+  },
+  {
+    "id": 13,
+    "question": "A 32-year-old lady comes with complaints of erythematous scaly rash, loose stools, and cognitive dysfunction. The rash involved her forearm, neck, and face. She seems to have difficulty remembering things from the recent past. Her electrolytes are within normal range. She admits to having shifted to a corn-based diet due to economic reasons. Which of the following would improve her symptoms?",
+    "options": [
+      "Oral Nicotinamide supplementation",
+      "High dose of IV thiamine",
+      "High Dose Vitamin C",
+      "Stop corn diet"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The classic triad of dermatitis, diarrhea, and dementia (the 4Ds) indicates pellagra (niacin deficiency), commonly triggered by corn-based diets low in bioavailable niacin and tryptophan.\n• Oral nicotinamide supplementation rapidly and effectively resolves the active symptoms."
+  },
+  {
+    "id": 14,
+    "question": "A 3-month-old child was brought to the clinic with a history of difficulty in feeding and failure to thrive. On examination, the child is floppy, 48 cm in length and weighs 2.8 kg. There is generalized hypotonia, macroglossia and hepatomegaly. The chest x-ray of the child is given below. What is the most likely diagnosis?",
+    "options": [
+      "Ebstein's anomaly",
+      "Pompe's disease",
+      "Transposition of great arteries",
+      "Von- Gierke's disease"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Pompe's disease (Glycogen storage disease Type II) is caused by a deficiency of lysosomal acid alpha-glucosidase.\n• It leads to massive glycogen accumulation in cardiac and skeletal muscle, causing cardiomegaly, profound hypotonia, macroglossia, and failure to thrive.",
+    "image": "/images/pyqs/ch45_fig3.png"
+  },
+  {
+    "id": 15,
+    "question": "A patient presented with multiple yellowish raised plaques on eyelids, xanthomas on the achilles tendon. What is the likely cause for the patient's presentation?",
+    "options": [
+      "Familial hypercholesterolemia",
+      "Tangier's disease",
+      "Xanthomatosis",
+      "Fabry's disease"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Tendon xanthomas and xanthelasma combined with very high LDL levels are pathognomonic of familial hypercholesterolemia.\n• It results from genetic mutations in the LDL receptor or Apo B100 gene, impairing receptor-mediated clearance of LDL."
+  },
+  {
+    "id": 16,
+    "question": "A child presented to the OPD with complaints of fatigue and muscle weakness while exercising. Laboratory investigations found that LCFA oxidation was affected. A muscle biopsy was done which revealed the presence of fat vacuoles. What is the probable diagnosis?",
+    "options": [
+      "LDL defect",
+      "LPL defect",
+      "Fatty acid synthase defect",
+      "Carnitine deficiency"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Carnitine deficiency impairs the transport of long-chain fatty acids (LCFA) into mitochondria for beta-oxidation.\n• This leads to muscle weakness during exertion, hypoketotic hypoglycemia, and lipid accumulation (fat vacuoles) seen on muscle biopsy."
+  },
+  {
+    "id": 17,
+    "question": "A mother came back home to see her child suffering from difficulty breathing. The child had contact with rotenone while trying to bathe their pet. The child was taken to the emergency department and she later passed away. Inhibition of which of the following enzymes was the likely cause of her death?",
+    "options": [
+      "Cytochrome c reductase",
+      "Succinate dehydrogenase",
+      "NADH-Q oxidoreductase",
+      "Cytochrome oxidase"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Rotenone is a classic inhibitor of Complex I (NADH-Q oxidoreductase) in the mitochondrial electron transport chain.\n• Its toxicity halts oxidative phosphorylation and ATP generation, resulting in cellular energy collapse and rapid death."
+  },
+  {
+    "id": 18,
+    "question": "A child suffering from phenylketonuria was started on necessary dietary modifications but the neurological symptoms persisted. Phenylalanine hydroxylase levels in the serum are normal. Which of the following enzymes is likely to be deficient in this case?",
+    "options": [
+      "Tyrosine hydroxylase",
+      "Homogentisate oxidase",
+      "Tetrahydrobiopterin synthase",
+      "Dopa decarboxylase"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Non-classical (malignant) phenylketonuria occurs due to tetrahydrobiopterin (BH4) deficiency (often via BH4 synthase or reductase defects).\n• Since BH4 is an essential cofactor for phenylalanine, tyrosine, and tryptophan hydroxylases, simple dietary restriction of phenylalanine does not prevent progressive neurological deterioration."
+  },
+  {
+    "id": 19,
+    "question": "Which micronutrient is most likely deficient in a patient with the radiographic findings given below along with anemia, neutropenia, depigmented hair and skin?",
+    "options": [
+      "Iron",
+      "Zinc",
+      "Copper",
+      "Fluoride"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Menkes disease is an X-linked recessive disorder of copper transport caused by ATP7A mutations.\n• Copper deficiency impairs lysyl oxidase (collagen cross-linking), ceruloplasmin/hephaestin (iron metabolism), and tyrosinase (pigmentation), leading to kinky hair, bone changes, anemia, and neutropenia.",
+    "image": "/images/pyqs/ch45_fig4.png"
+  },
+  {
+    "id": 20,
+    "question": "A child presented with recurrent abdominal pain, vomiting, and diarrhea following ingestion of milk-based products. Which enzyme is likely to be deficient?",
+    "options": [
+      "Lipase",
+      "Maltase",
+      "Amylase",
+      "Lactase"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Ingestion of milk-based products leading to osmotic diarrhea, abdominal cramps, and bloating points to lactase deficiency (lactose intolerance).\n• Lactase is a brush-border disaccharidase that hydrolyzes lactose into glucose and galactose."
+  },
+  {
+    "id": 21,
+    "question": "In the given Lineweaver-Burk plot, the blue line represents the action of an enzyme, and the red line represents the action of the same enzyme in the presence of an inhibitor. What is the type of inhibition shown here?",
+    "options": [
+      "Competitive inhibition",
+      "Non-competitive inhibition",
+      "Uncompetitive inhibition",
+      "Allosteric inhibition"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• In competitive inhibition, the inhibitor binds to the active site, increasing the apparent Km while leaving Vmax unchanged.\n• On a Lineweaver-Burk plot, this is represented by intersecting lines on the y-axis with a steeper slope and shifted x-intercept.",
+    "image": "/images/pyqs/ch45_fig5.png"
+  }
+]

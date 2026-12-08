@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following organisms can cause both typical and atypical pneumonia?",
+    "options": [
+      "Legionella",
+      "Pneumococcus",
+      "Mycoplasma",
+      "Staphylococcus aureus"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Legionella pneumonia presents as both typical and atypical pneumonia.\n• Pneumonia is an infection of the lung parenchyma, commonly divided into community-acquired pneumonia (CAP) categories such as typical and atypical pneumonia."
+  },
+  {
+    "id": 2,
+    "question": "There is an outbreak of legionella pneumonia in the hospital. Which of the following is least likely to have played a role in the transmission of the organism?",
+    "options": [
+      "Home split air conditioners",
+      "Cooling towers",
+      "Evaporative condensers",
+      "Humidifiers"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Home split air-conditioning units do not use water to cool the air, so they are not a risk factor for legionella transmission.\n• Risk factors for Legionella transmission include water supplies in large facilities (hospitals, hotels), contaminated water sources (hot tubs, birthing pools, fountains), and machinery using water like cooling towers, evaporative condensers, and humidifiers."
+  },
+  {
+    "id": 3,
+    "question": "A 55-year-old smoker presents with high-grade fever, shortness of breath, diarrhea, and confusion. Gram-staining of the sputum revealed neutrophilia with no organisms. Chest x-ray showed bilateral multilobar infiltrates. Lab values are given below. Which pathogenic agent is suspected?",
+    "options": [
+      "Legionella",
+      "Pneumocystis jirovecii",
+      "Klebsiella pneumoniae",
+      "Streptococcus pneumoniae"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Clinical features strongly suggest Legionella pneumonia.\n• Key features include high-grade fever (>104°F), cough with scanty sputum, extrapulmonary manifestations (diarrhea, abdominal pain, nausea, vomiting), and neurological signs (most commonly confusion).\n• Lab findings include hyponatremia and elevated liver enzymes, with numerous neutrophils and no organisms on Gram stain."
+  },
+  {
+    "id": 4,
+    "question": "Urinary antigen detection test is recommended for diagnosing patients with?",
+    "options": [
+      "Mycoplasma pneumonia",
+      "Chlamydia pneumonia",
+      "Streptococcus pneumoniae",
+      "Legionella pneumonia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Urinary antigen detection test is recommended for the diagnosis of Legionella pneumonia, having high sensitivity (70%) and specificity (99%).\n• Although it can detect Streptococcus pneumoniae, it is typically not the preferred test due to better alternatives.\n• Other investigations for Legionella include DFA (direct fluorescent antibody), culture on BCYE media, and PCR."
+  },
+  {
+    "id": 5,
+    "question": "A middle-aged man presents with fever, cough with scanty sputum, and fatigue. He had a throat infection a week ago. His blood investigations and chest X-ray are given below. Which is the most likely causative agent for his condition?",
+    "options": [
+      "Pneumococcus",
+      "Mycoplasma",
+      "Legionella",
+      "Chlamydia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario and chest X-ray suggest atypical pneumonia caused by Mycoplasma pneumoniae.\n• Mycoplasma is the most common cause of atypical pneumonia and the second most common cause of pneumonia overall.\n• Extrapulmonary manifestations can include cold agglutinin disease (autoimmune hemolytic anemia) and erythema multiforme."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following is not true for patients with Mycoplasma pneumonia?",
+    "options": [
+      "Causative organism cannot be cultured routinely",
+      "Diffuse infiltrates in the lung are seen",
+      "Cefotaxime is the drug of choice",
+      "Serology is useful in diagnosis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Cefotaxime is a cell-wall synthesis inhibitor and is ineffective against Mycoplasma pneumoniae because these organisms lack a cell wall.\n• Azithromycin is the drug of choice for management."
+  },
+  {
+    "id": 7,
+    "question": "A chronic alcoholic presents to the OPD with fever, shortness of breath, chest pain, and productive cough. On examination, there is bronchial breathing on the right side and a dull note on percussion. A chest x-ray is done. What is the most likely causative agent?",
+    "options": [
+      "Streptococcus pneumoniae",
+      "Klebsiella pneumoniae",
+      "Pseudomonas aeruginosa",
+      "Pneumocystis jirovecii"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario and chest X-ray are suggestive of lobar pneumonia caused by Klebsiella pneumoniae.\n• Klebsiella is associated mostly with alcoholics and shows upper lobe involvement with classic red-currant jelly sputum.\n• Chest X-ray findings include cavitation and the characteristic bulging fissure sign."
+  },
+  {
+    "id": 8,
+    "question": "A 3-month-old male child was brought with a history of fever and respiratory distress. Suspecting pneumonia, a chest X-ray was ordered. Which of the following is the most likely causative organism?",
+    "options": [
+      "Klebsiella pneumoniae",
+      "Streptococcus pneumoniae",
+      "Mycoplasma pneumoniae",
+      "Staphylococcus aureus"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• In newborns and infants, Staphylococcus aureus is a significant cause of severe respiratory tract infections presenting with dyspnea, fever, and respiratory failure.\n• It often causes necrotizing pneumonitis associated with complications like pneumatoceles (air-filled cysts within lung parenchyma), pneumothorax, and empyema."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following is the best biomarker for lobar pneumonia?",
+    "options": [
+      "C-reactive protein",
+      "Procalcitonin",
+      "Fibrinogen",
+      "Serum amyloid A"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Procalcitonin (PCT) is the best biomarker for lobar pneumonia.\n• PCT testing distinguishes between bacterial (mostly lobar pneumonia) and viral infections to guide the need for antibacterial therapy or discontinuation."
+  },
+  {
+    "id": 10,
+    "question": "All are components of CURB65 except",
+    "options": [
+      "Confused state",
+      "Respiratory rate of > 30 /min",
+      "Blood urea nitrogen value greater than 7 mmol/L",
+      "Systolic blood pressure less than 100 mm Hg"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Systolic blood pressure less than 100 mm Hg is not part of CURB-65.\n• CURB-65 criteria include Confusion (C), urea > 7 mmol/L (U), respiratory rate >= 30/min (R), blood pressure systolic <= 90 mmHg or diastolic <= 60 mmHg (B), and age >= 65 years."
+  },
+  {
+    "id": 11,
+    "question": "A 71-year-old man presents to the OPD with high-grade fever, productive cough. On examination, the respiratory rate was found to be 32/ min, heart rate of 102/ min, and blood pressure of 90/60 mmHg. How will you manage this patient?",
+    "options": [
+      "Admit to ICU and treat with azithromycin and ceftriaxone",
+      "Admit to the ward and treat with levofloxacin and doxycycline",
+      "Treat him on OP basis with azithromycin and ceftriaxone",
+      "Admit to the ward and treat with azithromycin and levofloxacin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The patient's clinical scenario is indicative of lobar pneumonia with a CURB-65 score of 3, requiring ICU admission.\n• Management includes a combination of azithromycin and a beta-lactam like ceftriaxone in an ICU setting."
+  },
+  {
+    "id": 12,
+    "question": "A patient in the ICU is diagnosed with community acquired-MRSA. What is the best line of management?",
+    "options": [
+      "Ceftriaxone + Azithromycin + Ampicillin",
+      "Ceftriaxone + Moxifloxacin + Linezolid + Clindamycin",
+      "Ceftriaxone + Carbenepem + Moxifloxacin",
+      "Ceftriaxone + Linezolid"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Empiric treatment for ICU patients with suspected CA-MRSA includes a beta-lactam (e.g., ceftriaxone) plus a fluoroquinolone/azithromycin, plus linezolid or vancomycin (with or without clindamycin) to cover CA-MRSA."
+  },
+  {
+    "id": 13,
+    "question": "An epileptic patient presented with fever, breathlessness, and productive cough for 2 days. The last episode of seizures occurred a week ago. On examination, PR-102/min, RR-30/min, and oral cavity revealed a gingival infection. Bronchial breath sounds were heard on auscultation on the right side. What is the drug of choice for his condition?",
+    "options": [
+      "Clindamycin",
+      "Azithromycin",
+      "Moxifloxacin",
+      "Ceftriaxone"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical scenario points toward aspiration pneumonia where anaerobes are implicated.\n• Clindamycin is the drug of choice for anaerobic pulmonary infections associated with aspiration."
+  },
+  {
+    "id": 14,
+    "question": "A 30-year-old HIV-positive man presents with fever for 3 weeks, dry cough, and significant weight loss. He complains of retrosternal chest pain that is worse on inspiration. His chest X-ray is given below. What is the most likely diagnosis?",
+    "options": [
+      "Staphylococcal pneumonia",
+      "Pneumococcal pneumonia",
+      "Tuberculosis",
+      "Pneumocystis jirovecii pneumonia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The presentation of fever, non-productive cough, and bilateral interstitial infiltrates in an HIV-positive patient is characteristic of Pneumocystis jirovecii pneumonia (PCP).\n• A classic feature of PCP is retrosternal chest pain worsening on inspiration."
+  },
+  {
+    "id": 15,
+    "question": "In an immunocompromised patient, which of the following is the drug of choice for prophylaxis of pneumocystis jirovecii?",
+    "options": [
+      "Clotrimazole",
+      "Sulfadiazine-Pyrimethamine",
+      "Trimethoprim-Sulfamethoxazole",
+      "Sulfadoxine-Pyrimethamine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Trimethoprim-Sulfamethoxazole combination (cotrimoxazole) is the first-line drug for both prophylaxis and treatment of Pneumocystis jirovecii infections in immunocompromised patients."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following is false regarding patients with Pneumocystis jirovecii pneumonia?",
+    "options": [
+      "Glucocorticoids are indicated if PaO2 <70 mmHg",
+      "Recent oropharyngeal candidiasis is an indication for prophylaxis",
+      "Elevation of LDH is a common finding",
+      "Aerosolized pentamidine is used in the treatment"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Aerosolized pentamidine is used for PCP prophylaxis, not treatment.\n• Treatment for severe disease involves intravenous pentamidine or trimethoprim-sulfamethoxazole."
+  },
+  {
+    "id": 17,
+    "question": "A 36-year-old male HIV patient presents to the ED with a cough with bloody sputum. He also has night sweats, chills, and difficulty in breathing. A chest X-ray and examination of the sputum show the following findings. Which of the following is the drug of choice for his condition?",
+    "options": [
+      "Amikacin",
+      "Cotrimoxazole",
+      "Minocycline",
+      "Linezolid"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario, chest X-ray, and Gram-staining findings are suggestive of Nocardiosis.\n• Nocardia is a gram-positive and acid-fast bacterium causing sub-acute presentations.\n• The drug of choice for Nocardiosis is cotrimoxazole (trimethoprim-sulfamethoxazole)."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following drugs is commonly used for treating community-acquired pneumonia in OPD?",
+    "options": [
+      "Vancomycin",
+      "Ceftriaxone",
+      "Azithromycin",
+      "Streptomycin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Azithromycin (a macrolide) is commonly used as a first-line outpatient oral therapy for community-acquired pneumonia (CAP).\n• Other options like vancomycin, ceftriaxone, and streptomycin are administered parenterally."
+  },
+  {
+    "id": 19,
+    "question": "What is the most likely causative organism of ventilator-associated pneumonia among the following?",
+    "options": [
+      "Clostridium",
+      "Klebsiella",
+      "Acinetobacter",
+      "Hemophilus"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Acinetobacter species are among the most common organisms isolated in ventilator-associated pneumonia (VAP).\n• VAP typically develops in mechanically ventilated patients >48 hours after endotracheal intubation.\n• Risk factors include longer duration of mechanical ventilation, heavy sedation, and underlying comorbidities."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following statements is false regarding patients with parapneumonic effusion?",
+    "options": [
+      "Diabetes is a risk factor",
+      "pH <7.2 may be a finding in pleural fluid analysis",
+      "Pleural fluid protein >4 gm/dL is an indication of tube thoracostomy",
+      "USG is helpful in characterizing the effusion"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Parapneumonic effusions are associated with bacterial pneumonia, lung abscess, or bronchiectasis.\n• Risk factors include diabetes, immunosuppression, alcoholism, and poor dental hygiene.\n• Indications for tube thoracostomy include pleural fluid pH <7.2, low glucose, high LDH, or frank pus, not simply protein >4 gm/dL."
+  }
+]

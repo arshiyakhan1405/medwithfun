@@ -1,0 +1,254 @@
+[
+  {
+    "id": 1,
+    "question": "A 4-month-old child was brought with a history of recurrent episodes of jaundice. Blood investigations were suggestive of hereditary spherocytosis. Which of the following liver function test findings is likely to be seen here?",
+    "options": [
+      "Direct bilirubin >50% of total bilirubin",
+      "Direct bilirubin >85% of total bilirubin",
+      "Direct bilirubin >15% of total bilirubin",
+      "Direct bilirubin <15% of total bilirubin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Hereditary spherocytosis is a hemolytic condition characterized by accelerated erythrocyte destruction and pre-hepatic jaundice.\n• In pure hemolytic disorders, elevated serum bilirubin is predominantly unconjugated (indirect).\n• Conjugated (direct) bilirubin remains within normal limits, accounting for less than 15% of total circulating bilirubin.\n• Normal physiological parameters include a total bilirubin level of 1 to 1.5 mg/dL, with direct bilirubin typically <0.3 mg/dL."
+  },
+  {
+    "id": 2,
+    "question": "A 2-week-old baby presented with yellowish discoloration of the skin. Investigations revealed markedly elevated direct bilirubin levels. Which of the following conditions should be suspected in the newborn?",
+    "options": [
+      "Biliary atresia",
+      "Physiological jaundice",
+      "Breast milk jaundice",
+      "Hemolytic disease of the newborn"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Conjugated (direct) hyperbilirubinemia in a neonate indicates cholestasis or biliary outflow obstruction.\n• Biliary atresia is characterized by idiopathic progressive obliteration or agenesis of the extrahepatic biliary system, resulting in conjugated hyperbilirubinemia, pale acholic stools, and dark urine.\n• Physiological jaundice, breast milk jaundice, and hemolytic disease of the newborn (e.g., Rh/ABO incompatibility) all present with predominantly unconjugated hyperbilirubinemia."
+  },
+  {
+    "id": 3,
+    "question": "Investigations performed in a patient with recurrent jaundice gave the following results. What is the possible cause of jaundice in this patient?",
+    "options": [
+      "Hemolytic anaemia",
+      "Gilbert syndrome",
+      "Criggler-Najjar syndrome",
+      "Dubin Johnson syndrome"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Presence of bilirubin in the urine signifies elevated conjugated (direct) bilirubin, as conjugated bilirubin is water-soluble and can be filtered through the glomeruli.\n• Unconjugated bilirubin is tightly bound to albumin, lipid-soluble, and cannot pass into urine.\n• Dubin-Johnson syndrome is an autosomal recessive condition causing conjugated hyperbilirubinemia due to impaired hepatobiliary transport.\n• Hemolytic anemia, Gilbert syndrome, and Crigler-Najjar syndrome are causes of unconjugated hyperbilirubinemia."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following is a cause of unconjugated hyperbilirubinemia?",
+    "options": [
+      "Probenecid",
+      "Amoxicillin-clavulanate",
+      "Acute hepatitis",
+      "Stone in the common bile duct"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Probenecid interferes with hepatic uptake of unconjugated bilirubin, resulting in unconjugated hyperbilirubinemia.\n• Rifampin similarly impairs organic anion uptake by hepatocytes, yielding unconjugated bilirubinemia.\n• Amoxicillin-clavulanate typically produces drug-induced cholestatic liver injury.\n• Acute hepatitis and choledocholithiasis cause elevated conjugated or mixed hyperbilirubinemia."
+  },
+  {
+    "id": 5,
+    "question": "A 24-year-old woman presents with jaundice. She had been on OCPs for the past month. Her LFT and liver biopsy findings are given below. What is the probable diagnosis?",
+    "options": [
+      "Gilbert syndrome",
+      "Crigler- Najjar syndrome",
+      "Rotor syndrome",
+      "Dubin Johnson syndrome"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Dubin-Johnson syndrome (DJS) is an autosomal recessive conjugated hyperbilirubinemia caused by mutations in the ABCC2 gene, encoding the canalicular multidrug resistance-associated protein 2 (MRP2).\n• It is classically exacerbated by triggers such as oral contraceptive pills (OCPs) or pregnancy.\n• Histopathology reveals characteristic dark black or coarse brown melanin-like pigment accumulation within centrilobular hepatocytes.\n• Rotor syndrome does not display hepatocyte pigmentation on biopsy."
+  },
+  {
+    "id": 6,
+    "question": "What is the defect seen in patients with Rotor syndrome?",
+    "options": [
+      "Absent UDP glucuronosyl transferase",
+      "Mutation in organic anion transport protein",
+      "Mutation in multidrug resistance-associated protein 2",
+      "Reduced UDP glucuronosyl transferase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Rotor syndrome is an autosomal recessive disorder caused by biallelic loss-of-function mutations affecting organic anion transporting polypeptide 1B1 (OATP1B1) and 1B3 (OATP1B3).\n• This causes impaired hepatic re-uptake and storage of conjugated bilirubin, producing conjugated hyperbilirubinemia.\n• Defects in MRP2/ABCC2 underlie Dubin-Johnson syndrome.\n• Absent or reduced UDP-glucuronosyltransferase (UGT1A1) causes Crigler-Najjar and Gilbert syndromes."
+  },
+  {
+    "id": 7,
+    "question": "While evaluating a patient with jaundice, all of the following investigations would help you to differentiate between Dubin Johnson syndrome and Rotor syndrome except:",
+    "options": [
+      "Oral cholecystography",
+      "Total urinary coproporphyrin",
+      "Serum bilirubin levels",
+      "Bromsulphalein clearance test"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Both Dubin-Johnson syndrome (DJS) and Rotor syndrome present with mild conjugated hyperbilirubinemia, making total and fractionated serum bilirubin levels insufficient to differentiate them.\n• In DJS, the gallbladder is not visualized on oral cholecystography, whereas in Rotor syndrome it is visualized.\n• Total urinary coproporphyrin is normal in DJS (with coproporphyrin I >80%) but elevated in Rotor syndrome.\n• Bromsulphalein (BSP) testing shows a secondary reflux rise at 90 minutes in DJS, whereas Rotor syndrome shows delayed retention without reflux."
+  },
+  {
+    "id": 8,
+    "question": "In a patient with unconjugated hyperbilirubinemia, which feature helps confirm the diagnosis of Crigler- Najjar syndrome?",
+    "options": [
+      "Presence of kernicterus",
+      "Absence of hemolysis",
+      "UGT1A1 mutation",
+      "Autosomal recessive inheritance"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Severe unconjugated hyperbilirubinemia capable of crossing the blood-brain barrier and causing bilirubin encephalopathy (kernicterus) is characteristic of Crigler-Najjar syndrome (especially type 1).\n• Gilbert syndrome involves milder decreases in UGT1A1 enzyme activity and never reaches bilirubin concentrations high enough to cause kernicterus.\n• Both conditions can feature UGT1A1 mutations, normal hemolytic parameters, and autosomal recessive inheritance."
+  },
+  {
+    "id": 9,
+    "question": "An infant presented with yellow discolouration of the skin, poor feeding, and seizures. Investigations revealed total bilirubin- 40 mg/dL and unconjugated bilirubin- 34 mg/dL. Phenobarbitone was administered while blood was being arranged for an exchange transfusion. However, there was no improvement. What is the most probable diagnosis?",
+    "options": [
+      "Gilbert syndrome",
+      "Crigler-Najjar syndrome type 1",
+      "Crigler-Najjar syndrome type 2",
+      "Rotor syndrome"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Crigler-Najjar syndrome type 1 is characterized by complete absence of hepatic UDP-glucuronosyltransferase (UGT1A1) activity.\n• Marked unconjugated hyperbilirubinemia (>20–45 mg/dL) manifests early in life with kernicterus, neurological impairment, and seizures.\n• Administration of phenobarbital (a microsomal enzyme inducer) has no effect on serum bilirubin in type 1 because enzyme synthesis cannot be induced.\n• Crigler-Najjar type 2 retains partial activity and demonstrates a >25% reduction in bilirubin following phenobarbital administration."
+  },
+  {
+    "id": 10,
+    "question": "An 8-year-old child presents with jaundice and easy fatiguability. He had a history of ear infection which was treated with amoxicillin-clavulanic acid. Investigations done are shown below. What is the most likely diagnosis?",
+    "options": [
+      "Drug induced hepatitis",
+      "Hemolytic jaundice",
+      "Obstructive jaundice",
+      "Gilbert syndrome"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The combination of low hemoglobin, fatigue, unconjugated hyperbilirubinemia, and pigment gallstones points directly to chronic hemolysis.\n• Inherited hemolytic disorders (such as spherocytosis or enzymopathies) present with pre-hepatic jaundice, normal aminotransferases, and reticulocytosis.\n• Absence of transaminase elevation rules out acute drug-induced hepatitis, while isolated unconjugated elevation excludes primary extrahepatic cholestasis."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following conditions is associated with increased activity of 5'- nucleotidase?",
+    "options": [
+      "Bone diseases",
+      "Prostate cancer",
+      "Chronic renal failure",
+      "Cholestatic disorders"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• 5'-nucleotidase is an intrinsic canalicular enzyme that rises specifically during biliary obstruction and cholestatic disorders.\n• Its main utility lies in differentiating an elevated alkaline phosphatase (ALP) of hepatobiliary origin from that of skeletal or osseous origin.\n• Unlike ALP, 5'-nucleotidase does not increase in physiologic bone growth, pregnancy, or metabolic bone diseases."
+  },
+  {
+    "id": 12,
+    "question": "Which among the following is the most specific indicator of liver cell injury?",
+    "options": [
+      "Alkaline phosphatase",
+      "Gamma glutamyl transpeptidase",
+      "Alanine aminotransferase",
+      "Aspartate aminotransferase"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Alanine aminotransferase (ALT) is predominantly localized in hepatocyte cytoplasm, making it a highly specific biomarker for hepatocellular injury.\n• Aspartate aminotransferase (AST) is present in liver, cardiac tissue, skeletal muscle, kidneys, and erythrocytes, thus having lower hepatic specificity.\n• ALP and GGT predominantly indicate cholestasis or biliary tract injury rather than acute parenchymal necrosis."
+  },
+  {
+    "id": 13,
+    "question": "In a patient with acute viral hepatitis, what level of serum transaminases will you expect?",
+    "options": [
+      "10-40 IU/L",
+      "<500 IU/L",
+      "40-300 IU/L",
+      ">1000 IU/L"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Acute viral hepatitis, severe ischemic hepatopathy (shock liver), and acute toxic/acetaminophen necrosis characteristically cause extreme elevations of serum transaminases (>1000 IU/L).\n• Normal reference range for aminotransferases is approximately 10 to 40 IU/L.\n• Mild-to-moderate elevations (up to 300–500 IU/L) are nonspecific and commonly seen in chronic hepatitis, alcoholic liver disease, or biliary obstruction."
+  },
+  {
+    "id": 14,
+    "question": "A 64-year-old man with jaundice and abdominal pain was found to have an ALP level of 200 mg/dL. His LFT reports from a month ago had shown an ALP level of 50 mg/dL. What is your inference?",
+    "options": [
+      "Normal finding for age",
+      "Could be due to fatty meal intake",
+      "Indicative of hemolysis",
+      "Suggestive of cholestatic liver disease"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A 4-fold acute rise in alkaline phosphatase accompanied by jaundice and right upper quadrant abdominal pain strongly indicates cholestatic or obstructive hepatobiliary pathology.\n• Intestinal ALP surges following a fatty meal or placental/bone increases are milder and do not cause symptomatic clinical jaundice.\n• Corroboration with GGT or 5'-nucleotidase further confirms hepatobiliary origin over bone pathology."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following statements regarding liver enzymes is true?",
+    "options": [
+      "ALT is raised to >1000 IU/L in cirrhosis",
+      "Absolute levels of aminotransferases correlate with the prognosis",
+      "AST:ALT ratio <1 is seen in nonalcoholic fatty liver disease",
+      "AST:ALT ratio >1 is seen in chronic viral hepatitis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• In non-alcoholic fatty liver disease (NAFLD) and uncomplicated chronic viral hepatitis, the AST:ALT ratio is characteristically <1 (ALT > AST).\n• Progression to cirrhosis or alcoholic liver disease typically reverses the pattern to AST:ALT >1 (or >2 in alcohol-induced injury due to pyridoxal-5'-phosphate depletion).\n• Cirrhosis without active necrosis usually exhibits normal or only mildly elevated transaminases.\n• Absolute aminotransferase magnitudes reflect hepatocellular injury at that moment, not liver reserve or patient prognosis."
+  },
+  {
+    "id": 16,
+    "question": "Liver function tests of a patient show isolated elevation of gamma-glutamyltransferase with other liver enzymes within normal limits. All of the following drugs could be responsible for this finding except:",
+    "options": [
+      "Barbiturates",
+      "Griseofulvin",
+      "Penicillin",
+      "Phenytoin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Gamma-glutamyltransferase (GGT) is a sensitive microsomal enzyme inducible by hepatic cytochrome P450 enzyme inducers.\n• Barbiturates, phenytoin, carbamazepine, griseofulvin, rifampin, and ethanol frequently induce GGT synthesis in the absence of liver injury.\n• Penicillin is not a recognized microsomal enzyme inducer and does not cause isolated GGT elevation."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following statements regarding prothrombin time is false?",
+    "options": [
+      "Indicates prognosis in acute liver disease",
+      "Indicates prognosis in chronic liver disease",
+      "Measures factors II, V, VIII, X",
+      "Measures factors II, V, VII, X"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Prothrombin time (PT) evaluates the extrinsic and common pathways of the coagulation cascade, depending on clotting factors II, V, VII, and X.\n• Factor VIII is produced by vascular endothelial cells (not hepatocytes) and is evaluated by activated partial thromboplastin time (aPTT), not PT.\n• Because clotting factor VII has a very short half-life (~6 hours), PT/INR serves as a critical prognostic indicator of acute and chronic hepatic synthetic failure."
+  },
+  {
+    "id": 18,
+    "question": "Which among the following is a marker of chronic liver disease?",
+    "options": [
+      "Prothrombin",
+      "Albumin",
+      "5'- nucleosidase",
+      "Alkaline phosphatase (ALP)"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Serum albumin has a long biological half-life (~20 days), making it a specific parameter for chronic hepatic synthetic failure (e.g., cirrhosis).\n• In contrast, prothrombin time rapidly reflects acute changes in liver synthetic function.\n• 5'-nucleotidase and ALP are primarily markers of cholestatic or biliary disorders rather than parenchymal chronicity."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following can be seen in a patient with chronic liver disease?",
+    "options": [
+      "Hypergammaglobulinemia",
+      "Hypogammaglobulinemia",
+      "Rise in beta globulin levels",
+      "Rise in alpha globulin levels"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Chronic liver disease is associated with hypergammaglobulinemia due to impaired clearance of bacterial antigens by reticuloendothelial cells in hepatic sinusoids.\n• Increased production of gamma globulins by B cells is a classic finding in advanced liver disease."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following is not a marker for liver fibrosis?",
+    "options": [
+      "Procollagen peptide III (PIINP)",
+      "Hyaluronic acid",
+      "Tissue inhibitor of metalloproteinase 1(TIMP1)",
+      "Telopeptide"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Telopeptide is a biochemical marker for bone resorption, not liver fibrosis.\n• Non-invasive markers for liver fibrosis include Procollagen peptide III (PIINP), Hyaluronic acid, and Tissue inhibitor of metalloproteinase 1 (TIMP-1)."
+  },
+  {
+    "id": 21,
+    "question": "In which of the following patients planned for a liver biopsy, would you not be required to use the transjugular approach?",
+    "options": [
+      "A patient with prolonged INR",
+      "A patient with significant ascites",
+      "A patient with splenomegaly",
+      "A morbidly obese patient"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Transjugular liver biopsy is indicated when the percutaneous approach is contraindicated, such as in patients with prolonged INR, coagulopathies, significant ascites, or morbid obesity.\n• Splenomegaly alone is not a contraindication for a percutaneous liver biopsy, meaning the transjugular approach is not strictly required."
+  }
+]

@@ -1,0 +1,212 @@
+[
+  {
+    "id": 1,
+    "question": "Identify the condition associated with the murmur depicted in the image below.",
+    "options": [
+      "Mitral regurgitation",
+      "Aortic regurgitation",
+      "Aortic stenosis",
+      "Mitral stenosis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The given image shows a pansystolic murmur, which is classically associated with mitral regurgitation.\n• It is best heard at the apex and radiates to the axilla.\n• S1 is generally absent or soft, and wide splitting of S2 may occur due to premature closure of the aortic valve.",
+    "image": "/images/pyqs/ch222_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "A young man came to the medical OPD with complaints of early morning backache and stiffness, which improves on exercise, and persistent red eyes. On examination, lung expansion was less than 3 cm. X-ray is shown in the image given below. What is the most probable diagnosis?",
+    "options": [
+      "Ankylosing spondylitis",
+      "Paget's disease",
+      "Healed tuberculosis",
+      "Osteopetrosis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical presentation of early morning backache improving with exercise, decreased chest expansion, and anterior uveitis (red eyes) in a young man points towards ankylosing spondylitis.\n• It is strongly associated with HLA-B27.\n• X-ray findings characteristically show early erosion of sacroiliac joints and later squaring of vertebrae leading to the classic 'bamboo spine' appearance.",
+    "image": "/images/pyqs/ch222_fig2.png"
+  },
+  {
+    "id": 3,
+    "question": "A patient with hyperkalemia and elevated urea levels underwent dialysis. Towards the end of the session, she became drowsy and had a sudden seizure episode. On examination, the patient was hypotensive. What is the treatment for this condition?",
+    "options": [
+      "Bumetanide",
+      "Ethacrynic acid",
+      "Nesiritide",
+      "IV Mannitol"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The patient's presentation of drowsiness, seizures, and hypotension during or after the first hemodialysis session indicates dialysis disequilibrium syndrome (DDS).\n• DDS is caused by rapid removal of urea from the blood compared to the brain, leading to an osmotic gradient and cerebral edema.\n• Management includes slowing dialysis, increasing dialysate sodium, and administering intravenous mannitol to reduce intracranial pressure."
+  },
+  {
+    "id": 4,
+    "question": "A female patient presents with severe restlessness, palpitations, and tremors to the emergency department. She is a known case of bronchial asthma. On examination, the neck looks swollen. Blood pressure is elevated, and tachycardia is noted. ECG shows atrial fibrillation. Which of the following drugs is used for immediate management in this patient?",
+    "options": [
+      "Diltiazem",
+      "Propranolol",
+      "Esmolol",
+      "Propylthiouracil"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical scenario describes thyroid storm presenting with atrial fibrillation and tachycardia.\n• Rate control is the immediate management strategy for atrial fibrillation.\n• Beta-blockers (such as propranolol and esmolol) are generally used for rate control but are contraindicated in bronchial asthma; therefore, a calcium channel blocker like diltiazem is preferred."
+  },
+  {
+    "id": 5,
+    "question": "A 30-year-old male is found to be positive for HBsAg and HBeAg and is diagnosed with chronic hepatitis B. The viral load of the patient was 2 x 100000 and SGPT is found to be doubled. What is the appropriate management in this patient?",
+    "options": [
+      "Lamivudine for 30+ weeks",
+      "Tenofovir for > 40 weeks",
+      "Pegylated interferon for 52 weeks",
+      "Combined pegylated interferon with lamivudine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The patient has active chronic hepatitis B characterized by HBsAg and HBeAg positivity, high viral load, and elevated SGPT.\n• Tenofovir disoproxil fumarate (TDF) is a preferred first-line oral antiviral therapy for chronic hepatitis B and is administered for more than 40 weeks (commonly 48 weeks).\n• It effectively suppresses viral replication and reduces long-term liver fibrosis and cirrhosis progression."
+  },
+  {
+    "id": 6,
+    "question": "A 25-year-old male patient came with complaints of palpitations, sweating, and restlessness. He has a complaint of sweaty palms. Clinical findings are depicted in the image given below. What is the diagnostic finding seen in this patient?",
+    "options": [
+      "Anti-thyroglobulin antibody",
+      "Anti-thyroid peroxidase antibody",
+      "Thyroid receptor antibody",
+      "Elevated ultrasensitive thyrotropin levels"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical findings of palpitations, sweating, tremors, and ophthalmopathy indicate Graves' disease.\n• Graves' disease is an autoimmune condition caused by thyroid-stimulating immunoglobulins (TSI) that stimulate the thyroid gland.\n• Elevated levels of thyroid receptor-stimulating antibodies (TSI/TRAb) are diagnostic for Graves' disease.",
+    "image": "/images/pyqs/ch222_fig3.png"
+  },
+  {
+    "id": 7,
+    "question": "A 50-year-old HIV patient presented with a painful lesion, as shown in the image. What is the most likely diagnosis?",
+    "options": [
+      "Basal cell carcinoma",
+      "Kaposi sarcoma",
+      "Malignant melanoma",
+      "Squamous cell carcinoma"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The image shows a violaceous/red-purple plaque or nodule on the palate/skin in an HIV-positive patient, which is characteristic of Kaposi sarcoma.\n• Kaposi sarcoma is an AIDS-defining vascular malignancy caused by human herpesvirus 8 (HHV-8).\n• Oral cavity involvement is very common and frequently affects the hard and soft palate.",
+    "image": "/images/pyqs/ch222_fig4.png"
+  },
+  {
+    "id": 8,
+    "question": "A patient is brought to the OPD by his wife complaining about difficulty in expressing emotions and not taking part in daily activities. On examination, resting tremors and rigidity are noted. Given the possible diagnosis, which part of the brain is affected in this patient?",
+    "options": [
+      "Basal ganglia",
+      "Hippocampus",
+      "Cerebellum",
+      "Premotor cortex"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical features of resting tremors, rigidity, and psychomotor slowing point to Parkinson's disease.\n• Parkinson's disease involves the degeneration of dopamine-secreting neurons in the pars compacta of the substantia nigra, which is a key component of the basal ganglia.\n• The basal ganglia are responsible for the control and coordination of voluntary movement."
+  },
+  {
+    "id": 9,
+    "question": "A 45-year-old HIV-positive male came with complaints of persistent cough and weight loss. He has skin lesions that appear as umbilicated papules and nodules predominantly on the face, trunk, and upper extremities. Chest x-ray showed multiple bilateral nodular infiltrates. His sputum CBNAAT for tuberculosis was negative and he has a low CD4 count. What is the probable diagnosis?",
+    "options": [
+      "HIV with disseminated histoplasmosis",
+      "HIV with disseminated cryptococcosis",
+      "HIV with molluscum contagiosum",
+      "HIV with tuberculosis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The combination of a low CD4 count, bilateral nodular lung infiltrates, negative TB CBNAAT, and characteristic skin papules/nodules in an HIV patient strongly points to disseminated histoplasmosis.\n• Progressive disseminated histoplasmosis occurs in immunocompromised individuals and frequently affects the lungs, reticuloendothelial system, and skin.\n• Diagnosis is confirmed by detecting Histoplasma antigen or through fungal cultures and biopsies."
+  },
+  {
+    "id": 10,
+    "question": "A male patient presented to the emergency room with seizures. He has a history of fever, headache, and confusion. An MRI brain was done, and it showed inflammation involving the bitemporal lobe. What is the most likely etiology for this presentation?",
+    "options": [
+      "Cytomegalovirus",
+      "Toxoplasma gondii",
+      "Herpes simplex virus",
+      "Mycobacterium tuberculosis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical triad of fever, headache, and altered mental status accompanied by seizures and striking bitemporal lobe inflammation on MRI is classic for Herpes simplex virus (HSV) encephalitis.\n• HSV type 1 has a marked predilection for the temporal lobes.\n• PCR detection of HSV DNA in the cerebrospinal fluid (CSF) is the diagnostic investigation of choice."
+  },
+  {
+    "id": 11,
+    "question": "A male patient presents with sensory loss and weakness of limbs for 3 months. He also has angular stomatitis. On examination, there is loss of proprioception, vibration sensations, UMN type of lower limb weakness, and absent ankle reflex. What is the most probable diagnosis?",
+    "options": [
+      "Extradural cord compression",
+      "Amyotrophic lateral sclerosis",
+      "Multiple sclerosis",
+      "Subacute combined degeneration of cord"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The triad of posterior column signs (loss of vibration and proprioception), pyramidal tract signs (upper motor neuron leg weakness), and peripheral neuropathy (absent ankle reflexes) points to subacute combined degeneration (SACD).\n• SACD is caused by vitamin B12 deficiency.\n• Findings like angular stomatitis can also accompany nutritional deficiencies associated with megaloblastic anemia and malabsorption states."
+  },
+  {
+    "id": 12,
+    "question": "A 40-year-old female patient came with complaints of chest pain, palpitation, and shortness of breath. On examination, a mid-diastolic murmur was heard, and a prominent 'a' wave was found on JVP. What is the most likely diagnosis?",
+    "options": [
+      "Mitral stenosis",
+      "Tricuspid stenosis",
+      "Mitral regurgitation",
+      "Tricuspid regurgitation"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A mid-diastolic murmur accompanied by a prominent 'a' wave in the jugular venous pulse (JVP) is indicative of tricuspid stenosis.\n• Tricuspid stenosis results in impaired right atrial emptying during diastole, causing right atrial hypertrophy and prominent 'a' waves.\n• The murmur is characteristically heard along the left sternal border and xiphoid region, and it increases with inspiration (Carvallo's sign)."
+  },
+  {
+    "id": 13,
+    "question": "A patient who is a known case of hypertension on multiple anti-hypertensive medications came to OPD. His ECG finding is given below. Which of the following drugs is responsible for the ECG finding?",
+    "options": [
+      "Prazosin",
+      "Metoprolol",
+      "Hydrochlorothiazide",
+      "Spironolactone"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The ECG shows tall, peaked T waves, which are classic for hyperkalemia.\n• Among the choices, spironolactone is a potassium-sparing diuretic that blocks mineralocorticoid receptors in the distal nephron, reducing potassium excretion.\n• Spironolactone use frequently carries a risk of elevating serum potassium levels and inducing hyperkalemia.",
+    "image": "/images/pyqs/ch222_fig5.png"
+  },
+  {
+    "id": 14,
+    "question": "A 78-year-old woman presents with a progressive decline in daily activity. She gives a history of convulsions and visual hallucinations. She does not talk to anyone and keeps looking at the sky. Pathological examination shows the presence of Lewy bodies within the neurons. What is the most probable diagnosis?",
+    "options": [
+      "Parkinson's disease",
+      "Prion disease",
+      "Huntington's chorea",
+      "Alzheimer's disease"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The presence of intracellular proteinaceous inclusions known as Lewy bodies composed of aggregated alpha-synuclein is characteristic of Parkinson's disease and related alpha-synucleinopathies.\n• Patients present with features including parkinsonism, cognitive decline, visual hallucinations, and neuropsychiatric symptoms.\n• While dementia with Lewy bodies shares overlapping pathology, Parkinson's disease is the standard primary diagnostic entity for neuronal Lewy body inclusions when presenting with core motor and cognitive features."
+  },
+  {
+    "id": 15,
+    "question": "A patient came to medical OPD with complaints of polyuria. He has a history of undergoing total hypophysectomy. His Na+ levels are found to be 155 mEq/L, urine osmolarity was 200 mOsm/L. What is the definitive management in this patient?",
+    "options": [
+      "DDAVP for 2 weeks and then discontinue",
+      "DDAVP supplementation for lifelong",
+      "Upsetting of receptors so no treatment is required",
+      "Thiazides for 2 weeks"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The patient presents with hypernatremia, polyuria, and very low urine osmolarity following total hypophysectomy, indicating central diabetes insipidus due to antidiuretic hormone (ADH/vasopressin) deficiency.\n• Since the patient underwent a total hypophysectomy resulting in permanent lack of posterior pituitary hormone production, definitive management requires lifelong desmopressin (DDAVP) supplementation.\n• Partial hypophysectomies may only cause transient diabetes insipidus, but total resections require permanent replacement therapy."
+  },
+  {
+    "id": 16,
+    "question": "A 65-year-old chronic smoker came to the medicine outpatient department with complaints of upper chest discomfort and drooping of an eyelid. He also complained of pain radiating to the upper arm and a tingling sensation in the 4th and 5th digits of his right hand. The chest X-ray is given below. What is the following is the most likely diagnosis?",
+    "options": [
+      "Pancoast tumor",
+      "Upper lobe pneumonia",
+      "Superior vena cava obstruction",
+      "Aspergilloma"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A superior sulcus tumor (Pancoast tumor) typically presents with apical lung mass extension affecting the C8, T1, and T2 nerve roots, causing ulnar arm pain, paresthesias, and Horner's syndrome (ptosis, miosis, enophthalmos).\n• It is most commonly associated with heavy smokers and malignant lung neoplasms arising in the lung apex.\n• Chest X-ray and MRI confirm the apical mass and local soft-tissue invasion.",
+    "image": "/images/pyqs/ch222_fig6.png"
+  },
+  {
+    "id": 17,
+    "question": "A chronic alcoholic patient presents with acute pain and swelling of the left great toe. There is no history of trauma. Synovial fluid analysis shows raised leukocytes. Lab investigations show normal serum uric acid levels. What is the most likely diagnosis?",
+    "options": [
+      "Pseudogout",
+      "Acute gout",
+      "Reactive arthritis",
+      "Septic arthritis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The presentation of acute monoarthritis involving the first metatarsophalangeal joint (podagra) with elevated synovial leukocytes is typical of acute gout.\n• Serum uric acid levels can frequently be normal or even low during an acute gout flare due to the uricosuric effect of inflammatory cytokines.\n• Synovial fluid analysis typically confirms diagnosis by revealing negatively birefringent needle-shaped monosodium urate crystals under polarized microscopy."
+  }
+]

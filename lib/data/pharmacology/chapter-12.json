@@ -1,0 +1,314 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is the most appropriate first-line medication for an elderly patient with hypertension?",
+    "options": [
+      "Hydrochlorothiazide",
+      "Furosemide",
+      "Chlorthalidone",
+      "Spironolactone"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Chlorthalidone is preferred over hydrochlorothiazide for elderly patients due to its longer duration of action and greater potency.\n• First-line agents for uncomplicated hypertension include ACE inhibitors/ARBs, calcium channel blockers, and thiazide diuretics.\n• Loop diuretics are less effective for routine hypertension management."
+  },
+  {
+    "id": 2,
+    "question": "Chlorthalidone is being prescribed to an elderly patient for the management of hypertension. Which of the following side effects would not be expected in this patient?",
+    "options": [
+      "Hyperuricemia",
+      "Hypercalcemia",
+      "Hyperkalemia",
+      "Hyperglycemia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Thiazide diuretics typically cause hypokalemia, not hyperkalemia.\n• Common adverse effects of thiazides include hyperuricemia, hypercalcemia, hyperglycemia, and hyperlipidemia.\n• Hypokalemia is a well-known electrolyte disturbance associated with this class."
+  },
+  {
+    "id": 3,
+    "question": "A patient on lithium therapy developed hypertension. He was started on thiazides for hypertension. After few days, he developed coarse tremors and other symptoms suggestive of lithium toxicity. Explain the likely mechanism of this interaction.",
+    "options": [
+      "Thiazide inhibits the metabolism of lithium",
+      "Thiazides act as an add on drug to lithium",
+      "Thiazides increase the tubular reabsorption of lithium",
+      "Thiazides cause water loss therby increase lithium levels"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Thiazide use causes sodium loss, which leads to a compensatory increase in proximal tubular reabsorption of sodium.\n• Because the kidney handles lithium similarly to sodium, lithium reabsorption is also increased.\n• This enhanced reabsorption results in decreased renal excretion of lithium and subsequent toxicity."
+  },
+  {
+    "id": 4,
+    "question": "A hypertensive patient on losartan requires an add on drug to achieve his blood pressure goal. Which of the following drugs will not increase the risk of hyperkalemia when added to his current medication?",
+    "options": [
+      "Atenolol",
+      "Amiloride",
+      "Indapamide",
+      "Aliskiren"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Indapamide is a thiazide-like diuretic that promotes potassium excretion, thereby decreasing the risk of hyperkalemia associated with ARBs or ACE inhibitors.\n• Beta-blockers, potassium-sparing diuretics (like amiloride), and direct renin inhibitors (like aliskiren) all increase the risk of hyperkalemia."
+  },
+  {
+    "id": 5,
+    "question": "Long term reduction of blood pressure by thiazide diuretics is mainly by which of the following mechanisms?",
+    "options": [
+      "Reduction in extracellular volume",
+      "Reduction in sympathetic activity",
+      "Reduction in peripheral vascular resistance",
+      "Increase in extracellular volume"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Thiazide diuretics initially lower blood pressure by reducing extracellular fluid volume via Na+/Cl- cotransporter inhibition in the distal convoluted tubule.\n• Over the long term, extracellular volume returns close to baseline, but persistent reduction in peripheral vascular resistance maintains the antihypertensive effect."
+  },
+  {
+    "id": 6,
+    "question": "A diabetic patient is diagnosed with hypertension during his annual health check-up. What is the treatment of choice for him?",
+    "options": [
+      "Chlorthalidone",
+      "Carvedilol",
+      "Captopril",
+      "Nifedipine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• ACE inhibitors (such as captopril) or ARBs are the treatment of choice for hypertensive patients with diabetes due to their established renoprotective effects.\n• They help slow the progression of diabetic nephropathy and delay renal failure.\n• Thiazides and non-selective beta-blockers can negatively impact glycemic control."
+  },
+  {
+    "id": 7,
+    "question": "A patient is diagnosed with hypertension during routine health evaluation. Which of the following is not recommended as first-line therapy for him?",
+    "options": [
+      "Verapamil",
+      "Doxazosin",
+      "Metolazone",
+      "Quinapril"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Alpha-1 blockers like doxazosin are not recommended as first-line therapy for uncomplicated essential hypertension due to higher rates of cardiovascular events.\n• Standard first-line drug classes include ACE inhibitors, ARBs, calcium channel blockers, and thiazide diuretics."
+  },
+  {
+    "id": 8,
+    "question": "Which class of antihypertensive drugs has a favourable effect on lipid profile?",
+    "options": [
+      "Thiazide diuretics",
+      "Beta blockers",
+      "Alpha 1 selective blockers",
+      "Calcium channel blockers"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Alpha-1 selective blockers have a favorable lipid profile effect, decreasing triglycerides and LDL while increasing HDL cholesterol.\n• Thiazides and non-selective beta-blockers generally increase triglycerides and LDL levels.\n• Calcium channel blockers are typically neutral regarding lipid profiles."
+  },
+  {
+    "id": 9,
+    "question": "Methyldopa is primarily used for which of the following conditions?",
+    "options": [
+      "Hypertension in pregnancy",
+      "Renovascular hypertension",
+      "Hypertension with gout",
+      "Refractory hypertension"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Methyldopa is a preferred agent for treating chronic hypertension in pregnancy due to extensive safety data supporting fetal and maternal outcomes.\n• Safe alternatives also include hydralazine and labetalol.\n• ACE inhibitors and ARBs are strictly contraindicated during pregnancy."
+  },
+  {
+    "id": 10,
+    "question": "A pregnant woman with hypertension, on treatment with methyldopa, comes for routine evaluation. She is found to have a positive Coombs test but is asymptomatic. What is the next course of action for this patient?",
+    "options": [
+      "Immediately stop methyldopa",
+      "Taper the dose of methyldopa",
+      "Monitor for signs of hemolysis",
+      "Switch to labetalol"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A positive Coombs test occurs in up to 20% of patients receiving methyldopa, but only 1-5% develop hemolytic anemia.\n• Asymptomatic patients with a positive Coombs test do not need to immediately discontinue the drug but must be closely monitored for signs of hemolysis.\n• Discontinuation is only necessary if clinical hemolytic anemia manifests."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following is not true about clonidine?",
+    "options": [
+      "Reduction in central sympathetic flow",
+      "Prazosin completely antagonizes its action",
+      "Sedation and xerostomia are common side effects",
+      "It can be combined with vasodilators"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Clonidine is an alpha-2 receptor partial agonist that decreases central sympathetic flow and reduces blood pressure.\n• Prazosin is an alpha-1 antagonist and does not completely antagonize clonidine's central action.\n• Common side effects include sedation, xerostomia (dry mouth), and rebound hypertension upon abrupt withdrawal."
+  },
+  {
+    "id": 12,
+    "question": "A patient presents with complaints of multiple episodes of intermittent palpitations, throbbing headache, and sweating. Blood pressure measured during one of these episodes is 210/120 mm Hg. The results of 24-hour urinary metanephrines were inconclusive. Which of the following could be used for diagnosis?",
+    "options": [
+      "Phentolamine",
+      "Phenoxybenzamine",
+      "Clonidine",
+      "Prazosin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical presentation of episodic hypertension, palpitations, headache, and sweating suggests pheochromocytoma.\n• When 24-hour urinary metanephrines are inconclusive, a clonidine suppression test can be used for diagnosis.\n• Clonidine suppresses catecholamine release in normal patients, whereas catecholamine levels remain elevated in patients with pheochromocytoma."
+  },
+  {
+    "id": 13,
+    "question": "Which of the following is a selective imidazoline receptor agonist?",
+    "options": [
+      "Clonidine",
+      "Methyldopa",
+      "Moxonidine",
+      "Brimonidine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Moxonidine and rilmenidine are selective imidazoline (I1) receptor agonists used for the management of hypertension.\n• Clonidine is an alpha-2 agonist with additional imidazoline receptor activity.\n• Methyldopa acts via alpha-2 receptors, and brimonidine is a congener of clonidine."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following antihypertensives are not used in pregnancy?",
+    "options": [
+      "Alpha methyldopa",
+      "Hydralazine",
+      "Propranolol",
+      "Labetalol"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Propranolol is a non-selective beta-blocker and is not safe or recommended for routine use during pregnancy.\n• Safe antihypertensives in pregnancy include methyldopa, hydralazine, and labetalol.\n• ACE inhibitors, ARBs, diuretics, and non-selective beta-blockers are generally avoided in pregnancy."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following drugs reduces blood pressure primarily by directly decreasing the heart rate?",
+    "options": [
+      "Propranolol",
+      "Prazosin",
+      "Alpha methyl dopa",
+      "Nitroprusside sodium"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Propranolol is a non-selective beta-blocker that blocks beta-1 receptors in the heart (SA node), directly reducing heart rate and cardiac output.\n• It also decreases renin release from juxtaglomerular cells.\n• Other agents like prazosin and nitroprusside reduce blood pressure via vasodilation and may cause reflex tachycardia."
+  },
+  {
+    "id": 16,
+    "question": "The blood pressure of a patient undergoing a coronary artery bypass surgery suddenly rises to 170/110mm Hg. Which of the following can you administer intravenously for immediate management?",
+    "options": [
+      "Nifedipine",
+      "Amlodipine",
+      "Clevidipine",
+      "Felodipine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Clevidipine is an intravenous short-acting dihydropyridine calcium channel blocker with a very short half-life (1-2 minutes) and rapid onset, making it ideal for perioperative hypertension.\n• Nifedipine is a short-acting oral/sublingual agent no longer recommended due to unpredictable and precipitous blood pressure drops.\n• Amlodipine and felodipine are long-acting oral agents."
+  },
+  {
+    "id": 17,
+    "question": "An elderly hypertensive patient is diagnosed with bilateral renal artery stenosis. He is also on treatment for diabetes mellitus. Which among the following drugs would be the most appropriate him?",
+    "options": [
+      "Enalapril",
+      "Verapamil",
+      "Metoprolol",
+      "Metolazone"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Verapamil is a non-dihydropyridine calcium channel blocker that has a neutral effect on glycemic control and does not cause adverse renal effects in bilateral renal artery stenosis.\n• ACE inhibitors like enalapril are contraindicated in bilateral renal artery stenosis because they cause efferent arteriolar dilation and precipitate acute kidney injury.\n• Beta-blockers and thiazides can worsen glycemic control in diabetic patients."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following is a direct renin inhibitor?",
+    "options": [
+      "Captopril",
+      "Sacubitril",
+      "Aliskiren",
+      "Losartan"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Aliskiren is a direct oral renin inhibitor used in the management of hypertension.\n• Captopril is an ACE inhibitor, losartan is an ARB, and sacubitril is a neprilysin inhibitor combined with valsartan."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following statements is incorrect about diazoxide?",
+    "options": [
+      "It acts by causing prolonged opening of ATP dependent K+ channels in beta cells",
+      "It can cause severe hypoglycaemia",
+      "It can be used to treat patients with insulinoma",
+      "It is used as an antihypertensive agent"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Diazoxide causes hyperglycemia, not hypoglycemia, by inhibiting insulin release from pancreatic beta cells.\n• It acts as a potent K+ channel opener on ATP-sensitive channels in beta cells, inhibiting depolarization and insulin secretion.\n• It is used to treat hypoglycemia associated with insulinoma and was historically used intravenously for hypertensive emergencies."
+  },
+  {
+    "id": 20,
+    "question": "A pregnant woman with preeclampsia and is started on hydralazine. Which of the following statements is incorrect about the drug?",
+    "options": [
+      "It decreases cerebral vascular resistance",
+      "It causes equal dilatation of both arteries and veins",
+      "Postural hypotension is not a common problem",
+      "It increases plasma renin activity"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Hydralazine causes preferential relaxation of arteriolar smooth muscle over veins, thereby reducing systemic vascular resistance.\n• Because it predominantly dilates arterioles rather than veins, postural hypotension is uncommon.\n• Its vasodilatory effect leads to reflex activation of the sympathetic nervous system and increased plasma renin activity."
+  },
+  {
+    "id": 21,
+    "question": "The efficacy of an antihypertensive agent is being studied in a clinical trial. During the course of the trial, the researchers observed hair regrowth and generalized hypertrichosis in balding patients. What is the mechanism of action of the drug being studied?",
+    "options": [
+      "Closes K+ channels in vascular smooth muscle",
+      "Activates K+ channels in vascular smooth muscle",
+      "Activates Ca2+ channels in vascular smooth muscle",
+      "Closes Ca2+ channels in vascular smooth muscle"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The drug described is minoxidil, which causes hypertrichosis as an adverse effect.\n• Minoxidil acts as an ATP-sensitive K+ channel opener in smooth muscle cells.\n• This leads to hyperpolarization, relaxation of vascular smooth muscle in arterioles, and vasodilation."
+  },
+  {
+    "id": 22,
+    "question": "A patient presented to the ER with severe headache and vomiting. On examination, the blood pressure was found to be 220/130 mm Hg and papilledema was also seen. What is the mechanism of the drug of choice for the condition?",
+    "options": [
+      "Increased cAMP",
+      "Calcium channel blockage",
+      "Stimulation of guanylyl cyclase",
+      "K+ channel opener"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical presentation of severe hypertension with papilledema indicates malignant hypertension, for which IV nicardipine is a drug of choice.\n• Nicardipine is a calcium channel blocker that prevents the influx of extracellular calcium across vascular and myocardial smooth muscle cells.\n• Calcium channel blockade causes dilation of coronary and systemic arteries."
+  },
+  {
+    "id": 23,
+    "question": "A patient with malignant hypertension is being managed with sodium nitroprusside infusion. He is at risk of developing all of the following adverse effects except?",
+    "options": [
+      "Methhemobinemia",
+      "Cyanide toxicity",
+      "Drug-induced lupus syndrome",
+      "Thiocyanate toxicity"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Sodium nitroprusside infusion can cause adverse effects such as methemoglobinemia, cyanide toxicity, and thiocyanate toxicity due to its metabolism.\n• Drug-induced lupus syndrome is associated with drugs like hydralazine, procainamide, and isoniazid, not nitroprusside.\n• Prolonged infusion increases the risk of thiocyanate toxicity, especially in patients with renal failure."
+  },
+  {
+    "id": 24,
+    "question": "A patient with gout develops hypertension. The uric acid level was found to be elevated. Which of the following is not administered?",
+    "options": [
+      "Hydrochlorothiazide",
+      "Atenolol",
+      "Enalapril",
+      "Prazosin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Hydrochlorothiazides are thiazide diuretics that increase direct urate reabsorption in the proximal renal tubules and raise serum uric acid levels.\n• This effect can precipitate or worsen gout attacks.\n• Therefore, thiazide diuretics are avoided in patients with gout and hypertension."
+  },
+  {
+    "id": 25,
+    "question": "You will counsel patients regarding first-dose phenomenon while prescribing which of the following drugs?",
+    "options": [
+      "Propranolol",
+      "Prazosin",
+      "Metoprolol",
+      "Hydralazine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• First-dose phenomenon is a characteristic adverse effect of alpha-1 blockers like prazosin.\n• Within 30-90 minutes of the initial dose, patients may experience marked orthostatic hypotension or syncope.\n• Initiating low doses at bedtime helps minimize this phenomenon."
+  },
+  {
+    "id": 26,
+    "question": "Which of the following drugs can be given safely in a patient with chronic renal failure?",
+    "options": [
+      "Aluminium hydroxide",
+      "Candesartan",
+      "Telmisartan",
+      "Sucralfate"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Telmisartan is an ARB that is mainly cleared from circulation by biliary excretion, making it safe to use in chronic renal failure (CRF).\n• Candesartan clearance is affected by renal insufficiency since it undergoes renal excretion.\n• Aluminium hydroxide and sucralfate can lead to dangerous accumulation of aluminum and magnesium ions in CRF patients due to reduced renal clearance."
+  }
+]

@@ -1,0 +1,148 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following statements is incorrect?",
+    "options": [
+      "The most common cancer worldwide is lung cancer",
+      "The most common malignant tumors of the lung are metastases",
+      "The most common cause of cancer mortality worldwide is lung cancer",
+      "The lung is the most common site of metastatic neoplasms"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• According to Globocan, breast cancer is the most common cancer worldwide.\n• Lung cancer is the leading overall cause of cancer mortality.\n• The most common malignant tumors of the lung are metastases, and the lung is the most common site for metastatic spread."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following is the most common symptom seen in patients with lung cancer?",
+    "options": [
+      "Cough",
+      "Dyspnea",
+      "Weight loss",
+      "Chest pain"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Cough is the major presenting complaint in lung cancer patients (75%).\n• Other common symptoms include weight loss (40%), chest pain (40%), and dyspnea (20%)."
+  },
+  {
+    "id": 3,
+    "question": "Histopathological findings of a lung tumor biopsy are shown below. Which of the following is the most sensitive and specific marker of this tumor?",
+    "options": [
+      "P40",
+      "P63",
+      "P53",
+      "TTF-1"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The given image shows keratin pearls and islands of large polygonal malignant cells, indicating squamous cell carcinoma.\n• P40 is the most sensitive and specific immunohistochemical marker for squamous cell carcinoma of the lung.\n• TTF-1 and napsin-A are markers for adenocarcinoma.",
+    "image": "/images/pathology/ch60_fig1.png"
+  },
+  {
+    "id": 4,
+    "question": "Which is the most aggressive type of lung cancer?",
+    "options": [
+      "Small cell carcinoma",
+      "Squamous cell carcinoma",
+      "Adenocarcinoma",
+      "Broncho alveolar carcinoma"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Small cell carcinoma of the lung is the most aggressive type of lung cancer and originates from neuroendocrine progenitor cells (Kulchitsky cells).\n• It is characterized histologically by clusters of small cells with scant cytoplasm, ill-defined borders, and finely granular nuclear chromatin (salt and pepper pattern)."
+  },
+  {
+    "id": 5,
+    "question": "A 53-year-old man who is a chronic smoker is diagnosed with lung carcinoma. Histopathology of the lung tissue is shown in the image below. What is the most likely diagnosis?",
+    "options": [
+      "Small-cell carcinoma",
+      "Squamous cell carcinoma",
+      "Adenocarcinoma",
+      "Broncho alveolar carcinoma"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical features and histopathology showing the Azzopardi effect are suggestive of small cell carcinoma of the lung.\n• The Azzopardi effect is described as basophilic staining of vascular walls due to encrustation by DNA from necrotic tumor cells.",
+    "image": "/images/pathology/ch60_fig2.png"
+  },
+  {
+    "id": 6,
+    "question": "Non-smoker patients with lung carcinoma are most likely to have a mutation in which of the following genes?",
+    "options": [
+      "KRAS",
+      "EGFR",
+      "TP53",
+      "ALK"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Non-smoker patients with lung adenocarcinoma are most likely to harbor mutations in receptor tyrosine kinase genes, most commonly EGFR.\n• Other mutated genes in adenocarcinomas include ALK, ROS1, MET, and RET."
+  },
+  {
+    "id": 7,
+    "question": "A woman presents to the OPD with complaints of bloody cough, dyspnea, and weight loss. During the evaluation, a CT-guided lung biopsy reveals the following picture. What is the most likely diagnosis?",
+    "options": [
+      "Squamous cell cancer",
+      "Small-cell cancer",
+      "Adenocarcinoma",
+      "Carcinoid"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical presentation and lepidic growth pattern with glandular differentiation point toward lung adenocarcinoma.\n• Adenocarcinoma is the most common form of lung cancer overall and frequently presents with mutations in EGFR, ALK, and KRAS."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following immunohistochemical markers would be positive in a patient with adenocarcinoma lung?",
+    "options": [
+      "Fibrillary protein",
+      "Chromogranin",
+      "Synaptophysin",
+      "Thyroid transcription factor"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Thyroid transcription factor-1 (TTF-1), mucin, and napsin-A are positive in lung adenocarcinoma.\n• TTF-1 helps distinguish primary lung adenocarcinoma from other metastatic adenocarcinomas and mesotheliomas.\n• P40 and P63 mark squamous cell carcinoma, while chromogranin and synaptophysin mark small cell carcinoma."
+  },
+  {
+    "id": 9,
+    "question": "A 75-year-old man presents with a cough and shortness of breath. He has been working in a shipping factory for 30 years. On x-ray, a mass is seen in the right apical region of the lung. A biopsy sample is taken from the mass. Which of the following tumor markers is likely to be positive in this tumor?",
+    "options": [
+      "Calretinin",
+      "Napsin A",
+      "PSA",
+      "CA-19-9"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical scenario of asbestos exposure and an apical pleural-based mass points toward malignant mesothelioma.\n• Calretinin is the most sensitive and specific immunohistochemical marker for malignant mesothelioma.\n• Mesothelioma is strongly linked to heavy asbestos exposure with a long latency period."
+  },
+  {
+    "id": 10,
+    "question": "A 59-year-old man presented with persistent wheezing, episodes of hemoptysis, and dry cough. Bronchoscopy revealed a mass occluding the left bronchus. Biopsy of the specimen revealed polygonal cells with fine stippled chromatin and eosinophilic cytoplasm arranged in nests. The tumor was positive for CD 56, synaptophysin, and chromogranin. What is the cell of origin of this tumor?",
+    "options": [
+      "Type 2 pneumocyte",
+      "Clara cell",
+      "Paneth cells",
+      "Kulchitsky cell"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical scenario and positive neuroendocrine markers (CD56, synaptophysin, chromogranin) indicate a bronchial carcinoid or neuroendocrine tumor.\n• Bronchial neuroendocrine tumors (NETs) arise from Kulchitsky cells located in the bronchial epithelium."
+  },
+  {
+    "id": 11,
+    "question": "What percentage of patients with bronchial carcinoids present with carcinoid syndrome?",
+    "options": [
+      "10%",
+      "30%",
+      "70%",
+      "20%"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Approximately 10% of patients with bronchial carcinoids present with carcinoid syndrome.\n• Most bronchial carcinoids follow a relatively benign course, lack secretory activity, and do not metastasize.\n• Classic carcinoid syndrome involves intermittent flushing, diarrhea, bronchospasm, and cyanosis driven by excess serotonin.\n• Urinary 5-HIAA levels exceeding 25 mg/day help confirm the diagnosis of carcinoid syndrome."
+  },
+  {
+    "id": 12,
+    "question": "A solitary coin lesion was seen on a routine X-ray of a patient. After evaluation, he was diagnosed with lung hamartoma. Which of the following is the most common tissue seen in these lesions?",
+    "options": [
+      "Bone",
+      "Cartilage",
+      "Fat",
+      "Smooth muscle"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Cartilage is the most common connective tissue found in pulmonary hamartomas.\n• Pulmonary hamartomas are benign clonal neoplasms characterized by intersecting clefts of epithelial tissue containing islands of cartilage, fat, and smooth muscle.\n• They typically appear as asymptomatic incidental coin lesions on routine chest radiographs.\n• Chromosomal aberrations frequently involve regions 6p21 or 12q14-q15."
+  }
+]

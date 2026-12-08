@@ -1,0 +1,292 @@
+[
+  {
+    "id": 1,
+    "question": "Calculate the therapeutic index of a drug whose dose-response curves are plotted as shown below:",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "8"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Therapeutic index (TI) is calculated as the ratio of median lethal dose (LD50) to median effective dose (ED50).\n• From the graph, LD50 = 400 and ED50 = 100.\n• TI = LD50 / ED50 = 400 / 100 = 4.",
+    "image": "/images/pyqs/ch51_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "Which of the following statements is true regarding the dose-response curve shown in the image below?",
+    "options": [
+      "C is competitive antagonist",
+      "C is more potent than A",
+      "B is more potent than A",
+      "B is competitive antagonist"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Drug B is a competitive antagonist as it shifts the dose-response curve (DRC) to the right without flattening it.\n• Potency is higher when the curve is shifted further to the left (A > C > B).\n• Efficacy is maximum effect produced by the drug (A = B > C).",
+    "image": "/images/pyqs/ch51_fig2.png"
+  },
+  {
+    "id": 3,
+    "question": "Which of the following antiglaucoma medications is unsafe in infants?",
+    "options": [
+      "Timolol",
+      "Brimonidine",
+      "Latanoprost",
+      "Dorzolamide"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Brimonidine is an alpha-2 adrenergic agonist that readily crosses the blood-brain barrier in neonates and infants.\n• It can cause severe central nervous system depression and apnea.\n• Therefore, it is contraindicated in children less than 2 years of age."
+  },
+  {
+    "id": 4,
+    "question": "Apparent volume of distribution of a drug is very high (6L/kg). Which of the following is true regarding the distribution of that drug?",
+    "options": [
+      "Highly bound to plasma proteins",
+      "Confined to vascular compartment",
+      "Sequestered in body tissues",
+      "Both A and B"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A volume of distribution (Vd) of 6 L/kg (approx. 420 L in a 70 kg adult) significantly exceeds total body water, indicating extensive tissue sequestration and accumulation.\n• Low Vd values typically reflect high plasma protein binding or restriction to the vascular compartment."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following phases of a clinical trial is also referred to as efficacy trial?",
+    "options": [
+      "Phase 1",
+      "Phase 2",
+      "Phase 3",
+      "Phase 4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Phase 2 clinical trials evaluate the therapeutic efficacy and appropriate dose range on a small group of patients with the target disease.\n• Phase 3 trials are large-scale pivotal studies that establish definitive clinical treatment benefits."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following is an oral factor Xa inhibitor?",
+    "options": [
+      "Bivalirudin",
+      "Dabigatran",
+      "Rivaroxaban",
+      "Enoxaparin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Rivaroxaban is a direct oral factor Xa inhibitor that acts on the final common pathway of clotting without routine monitoring requirements.\n• Dabigatran is an oral direct thrombin inhibitor, whereas bivalirudin and enoxaparin are parenteral anticoagulants."
+  },
+  {
+    "id": 7,
+    "question": "What is the drug of choice for diphtheria carrier state?",
+    "options": [
+      "Amoxicillin",
+      "Erythromycin",
+      "Rifampicin",
+      "Tetracycline"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Erythromycin administered for 7 days is the established drug of choice for eradicating the diphtheria carrier state and acute infections."
+  },
+  {
+    "id": 8,
+    "question": "What is the mechanism of action of oseltamivir and zanamivir?",
+    "options": [
+      "DNA polymerase inhibition",
+      "Protein synthesis inhibition",
+      "Nucleotide analogue",
+      "Neuraminidase inhibition"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Oseltamivir and zanamivir act by competitively and reversibly inhibiting viral neuraminidase.\n• This prevents the release of progeny virions from infected host cells and restricts viral spread."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following is a synthetic PGF2 alpha derivative used as an abortifacient?",
+    "options": [
+      "Dinoprost",
+      "Dinoprostone",
+      "Misoprostol",
+      "Carboprost"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Carboprost is a 15-methyl synthetic derivative of PGF2 alpha used clinically as an abortifacient and for refractory postpartum hemorrhage.\n• Dinoprost is natural PGF2 alpha, dinoprostone is natural PGE2, and misoprostol is a synthetic PGE1 analogue."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following drugs causes activation of K+-ATP channels?",
+    "options": [
+      "Nicorandil",
+      "Molsidomine",
+      "Isosorbide dinitrate",
+      "Nitroglycerin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Nicorandil opens K+-ATP channels, leading to membrane hyperpolarization and smooth muscle relaxation (vasodilation).\n• It also possesses a cGMP-dependent nitrate-like action, reducing both preload and afterload."
+  },
+  {
+    "id": 11,
+    "question": "Most effective antiemetic for chemotherapy-induced vomiting is__________.",
+    "options": [
+      "Domperidone",
+      "Tegaserod",
+      "Granisetron",
+      "Doxylamine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• 5-HT3 receptor antagonists such as granisetron and ondansetron are the most potent and effective antiemetics for chemotherapy-induced and post-operative nausea and vomiting."
+  },
+  {
+    "id": 12,
+    "question": "True statement about teduglutide is :",
+    "options": [
+      "It is a GLP-2 analogue",
+      "It's half life is 6 - 8 hours",
+      "It is administered orally",
+      "It is recommended for patients with colorectal cancer"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Teduglutide is a GLP-2 analogue used for short bowel syndrome, enhancing mucosal growth and fluid absorption.\n• It has a short half-life of 1-2 hours, is administered subcutaneously, and is contraindicated in active malignancies."
+  },
+  {
+    "id": 13,
+    "question": "Cisatracurium is preferred over atracurium because?",
+    "options": [
+      "It has rapid onset of action",
+      "It has less depressant action on heart",
+      "It has short duration of action",
+      "It causes less release of histamine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Cisatracurium is an isomer of atracurium that undergoes organ-independent Hofmann elimination and causes significantly less histamine release compared to atracurium."
+  },
+  {
+    "id": 14,
+    "question": "Which one of the following drugs inhibits neutrophil recruitment?",
+    "options": [
+      "Montelukast",
+      "Sodium cromolyn",
+      "Colchicine",
+      "Febuxostat"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Colchicine binds to tubulin, inhibits microtubule polymerization, and suppresses neutrophil recruitment and chemotactic factor release in inflammatory disorders like gout."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following fluoroquinolones has maximum bioavailability?",
+    "options": [
+      "Ciprofloxacin",
+      "Levofloxacin",
+      "Gatifloxacin",
+      "Norfloxacin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Levofloxacin and ofloxacin exhibit exceptionally high oral bioavailability (near 90-100%), allowing oral and intravenous doses to be equivalent."
+  },
+  {
+    "id": 16,
+    "question": "What is the mechanism of triazoles?",
+    "options": [
+      "Interferes with DNA and RNA synthesis",
+      "Inhibition of ergosterol synthesis",
+      "Forms pores in fungal membranes",
+      "Inhibits epoxidation of squalene in fungi"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Triazoles inhibit fungal cytochrome P450 14-alpha-sterol demethylase, blocking the conversion of lanosterol to ergosterol and depleting fungal cell membranes."
+  },
+  {
+    "id": 17,
+    "question": "A dermatologist wants to prescribe acitretin to a patient with psoriasis. Which of the following statements is false regarding the drug?",
+    "options": [
+      "Contraindicated in persons with hyperlipidemia",
+      "It can cause increased sensitivity to sunlight",
+      "Female patients should avoid getting pregnant for 6 months after therapy",
+      "Acitretin has a half life of about 50 hours"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Female patients must avoid conception for 3 years after stopping acitretin (due to risk of conversion to etretinate and prolonged tissue persistence) rather than 6 months."
+  },
+  {
+    "id": 18,
+    "question": "Cilastatin is administered to prolong the action of which of the following drugs?",
+    "options": [
+      "Meropenem",
+      "Imipenem",
+      "Cefazolin",
+      "Piperacillin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Imipenem is rapidly inactivated by renal brush-border dehydropeptidase-I. Cilastatin is a specific dehydropeptidase inhibitor co-administered to protect and prolong its duration of action."
+  },
+  {
+    "id": 19,
+    "question": "What is the drug used to differentiate myasthenia gravis from cholinergic crisis?",
+    "options": [
+      "Obidoxime",
+      "Edrophonium",
+      "Donepezil",
+      "Atropine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Edrophonium is a short-acting acetylcholinesterase inhibitor used in the edrophonium test; transient improvement in muscle strength confirms myasthenia gravis, whereas weakness worsens in cholinergic crisis."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following is true about pegylated-filgrastim?",
+    "options": [
+      "Duration of action is shorter than normal filgrastim",
+      "Added advantage is that it can be taken orally",
+      "It should not be administered in sickle cell patients",
+      "It is not effective in the treatment of severe neutropenia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Pegfilgrastim is a long-acting recombinant G-CSF administered subcutaneously, but it is strictly contraindicated in sickle cell disease because it can provoke life-threatening sickle cell crises."
+  },
+  {
+    "id": 21,
+    "question": "The best approach in the treatment of chronic SIADH is ______",
+    "options": [
+      "Tolvaptan",
+      "Reducing fluid intake to <500 ml per day",
+      "Demeclocycline",
+      "Fludrocortisone"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Tolvaptan is an oral selective V2 vasopressin receptor antagonist that effectively increases electrolyte-free water clearance and corrects hyponatremia in chronic SIADH without burdensome fluid restriction."
+  },
+  {
+    "id": 22,
+    "question": "Intravenous mannitol is used in ____?",
+    "options": [
+      "Pulmonary edema",
+      "Congestive cardiac failure",
+      "Acute kidney injury with anuria",
+      "Glaucoma"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Intravenous mannitol is an osmotic diuretic used to reduce intraocular pressure in acute glaucoma attacks and to reduce cerebral edema."
+  },
+  {
+    "id": 23,
+    "question": "Which of the following carbapenems has increased risk of causing seizures?",
+    "options": [
+      "Meropenem",
+      "Imipenem",
+      "Ertapenem",
+      "Doripenem"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Imipenem carries a significantly higher risk of inducing neurotoxicity and seizures, especially at high doses or in patients with underlying central nervous system lesions or renal impairment."
+  },
+  {
+    "id": 24,
+    "question": "Which of the following helps in maintaining the patency of ductus arteriosus?",
+    "options": [
+      "PGF2alpha",
+      "PGE1",
+      "PGH2",
+      "PGI2"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Prostaglandin E1 (PGE1) maintains the physiological patency of the ductus arteriosus, which is clinically utilized in ductal-dependent cyanotic congenital heart defects in neonates."
+  }
+]

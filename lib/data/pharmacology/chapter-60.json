@@ -1,0 +1,435 @@
+[
+  {
+    "id": 1,
+    "question": "A patient with sustained atrial fibrillation was given heparin cover. What is the primary mechanism of action of the drug?",
+    "options": [
+      "Activation of thrombin",
+      "Activation of antithrombin",
+      "Inhibition of antithrombin",
+      "Direct inhibition of thrombin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Heparin exerts its primary anticoagulant effect indirectly by binding to antithrombin, causing a conformational change that accelerates its ability to inhibit clotting proteases, mainly thrombin (Factor IIa) and Factor Xa.\n• Antithrombin acts as a 'suicide substrate'.\n• Unfractionated heparin and LMWHs have no intrinsic anticoagulant activity on their own."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following is not true about heparin?",
+    "options": [
+      "It is the weakest acid found in the body",
+      "It is commonly obtained from pig intestine",
+      "It acts by activation of antithrombin",
+      "It can lead to thrombocytopenia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Heparin is known as the strongest organic acid found in the body due to its multiple sulfate and carboxylic acid groups.\n• Commercial preparations are primarily extracted from porcine intestinal mucosa.\n• Heparin acts by activating antithrombin and can cause heparin-induced thrombocytopenia (HIT)."
+  },
+  {
+    "id": 3,
+    "question": "A patient is receiving low dose heparin infusions after hip replacement surgery to prevent thromboembolism. Which of the following abnormalities are least likely to be expected in this patient?",
+    "options": [
+      "Prolonged aPTT",
+      "Alopecia",
+      "Hypokalemia",
+      "Thrombocytopenia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Heparin therapy commonly prolongs aPTT and is monitored using it.\n• Other recognized side effects of heparin can be remembered by the mnemonic OATH: Osteoporosis, Alopecia (reversible), Thrombocytopenia (HIT), and Hemorrhage/Hyperkalemia.\n• Hypokalemia is not expected because heparin causes hypoaldosteronism, which leads to hyperkalemia, not hypokalemia."
+  },
+  {
+    "id": 4,
+    "question": "For the action of heparin as an anticoagulant, availability of which of the following chemical substances is mandatory?",
+    "options": [
+      "Thrombin",
+      "Plasmin",
+      "Antithrombin-III",
+      "Thrombomodulin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Antithrombin-III (ATIII) is mandatory for the anticoagulant action of heparin; reduced ATIII levels lead to resistance.\n• Heparin resistance is defined as the failure to achieve therapeutic aPTT despite daily doses of 35,000 units or more.\n• Causes of true heparin resistance include low ATIII levels, increased heparin-binding plasma proteins, and increased heparin clearance."
+  },
+  {
+    "id": 5,
+    "question": "A patient scheduled for a CABG procedure receives preoperative heparin for anticoagulation. During the surgery, the patient starts bleeding massively and there is a drop in BP. Which of the following would you use to manage this patient?",
+    "options": [
+      "Protamine sulfate",
+      "Prothrombin complex concentrate",
+      "Aminocaproic acid",
+      "Tranexamic acid"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Protamine sulfate is the specific reversal agent used to treat life-threatening, heparin-induced bleeding.\n• It is a mixture of basic polypeptides isolated from salmon sperm that binds to highly acidic heparin to neutralize its anticoagulant activity.\n• Protamine partially reverses LMWH and has no effect on fondaparinux."
+  },
+  {
+    "id": 6,
+    "question": "Life-threatening bleeding in a patient receiving heparin is treated immediately with a drug X that reverses its effects. Identify the type of antagonism between X and heparin.",
+    "options": [
+      "Chemical",
+      "Physical",
+      "Physiological",
+      "Competitive"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The antagonism between heparin and protamine sulfate (Drug X) is a classic example of chemical antagonism.\n• Positively charged basic polypeptides of protamine bind strongly to negatively charged acidic heparin, forming an inactive stable complex that is cleared."
+  },
+  {
+    "id": 7,
+    "question": "Predominant activity of low-molecular-weight heparin is seen against which clotting factor?",
+    "options": [
+      "IIa",
+      "IXa",
+      "XIIa",
+      "Xa"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Low-molecular-weight heparin (LMWH) has a shorter chain length compared to unfractionated heparin, giving it a predominant anti-factor Xa activity.\n• LMWH inhibits both Xa and IIa, but has a significantly greater effect on Factor Xa."
+  },
+  {
+    "id": 8,
+    "question": "LMWH is given by which route?",
+    "options": [
+      "Intravenous",
+      "Subcutaneous",
+      "Intramuscular",
+      "Intradermal"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• LMWH, unfractionated heparin, and fondaparinux are not absorbed through the gastrointestinal mucosa and must be administered parenterally.\n• LMWH and fondaparinux are administered via subcutaneous injection."
+  },
+  {
+    "id": 9,
+    "question": "As compared to unfractionated heparin, which of the following is true about enoxaparin?",
+    "options": [
+      "Is absorbed more uniformly when given subcutaneously",
+      "Requires more frequent laboratory monitoring",
+      "Can be given to patients with heparin induced thrombocytopenia",
+      "Predisposes to a higher risk of osteopenia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Enoxaparin is an LMWH that has very high bioavailability and predictable subcutaneous absorption.\n• Because of its predictable pharmacokinetics, routine laboratory monitoring is not required.\n• LMWH can also cause HIT and should be avoided in patients with a history of HIT."
+  },
+  {
+    "id": 10,
+    "question": "Which is the anticoagulant of choice for the management of cancer-associated thromboembolism?",
+    "options": [
+      "Unfractionated Heparin",
+      "Warfarin",
+      "Low molecular weight heparin",
+      "Dabigatran"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Low-molecular-weight heparin (LMWH) is the preferred anticoagulant for managing cancer-associated VTE due to superior efficacy and convenience without routine monitoring.\n• Guidelines established by landmark trials like CLOT support LMWH over oral anticoagulants for long-term treatment in cancer patients."
+  },
+  {
+    "id": 11,
+    "question": "Fondaparinux can be best described as which of the following?",
+    "options": [
+      "Low molecular weight heparin",
+      "Antithrombin activator",
+      "Direct thrombin inhibitor",
+      "Direct factor Xa inhibitor"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Fondaparinux is a synthetic pentasaccharide analogue of heparin that acts as a selective antithrombin activator.\n• Binding to antithrombin results in the specific inactivation of factor Xa.\n• It is an indirect factor Xa inhibitor, unlike direct oral inhibitors such as rivaroxaban."
+  },
+  {
+    "id": 12,
+    "question": "A 65-year-old patient has been scheduled for cardiopulmonary bypass surgery. Which is the anticoagulant of choice for this patient?",
+    "options": [
+      "Unfractionated heparin",
+      "LMWH",
+      "Fondaparinux",
+      "Warfarin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Unfractionated heparin (UFH) is the anticoagulant of choice for patients undergoing cardiopulmonary bypass.\n• Cardiopulmonary bypass circuits activate Factor XII, and UFH is superior to LMWH or fondaparinux in blocking this pathway.\n• UFH anticoagulation can also be easily and completely reversed using protamine sulfate."
+  },
+  {
+    "id": 13,
+    "question": "Lab reports of a 45-year-old female patient, who was recently started on heparin, showed rapidly falling platelet counts. She was suspected to have heparin-induced thrombocytopenia. What is the most common presentation seen in this condition?",
+    "options": [
+      "Bleeding",
+      "Venous thrombosis",
+      "Skin necrosis",
+      "Arterial thrombosis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Heparin-induced thrombocytopenia (HIT) is an immune-mediated complication caused by IgG antibodies against the heparin-platelet factor 4 complex.\n• Despite low platelet counts, HIT paradoxically creates a hypercoagulable state.\n• The most common clinical presentation is venous thrombosis (such as DVT or pulmonary embolism)."
+  },
+  {
+    "id": 14,
+    "question": "A 64-year-old man was started on heparin postoperatively for thromboprophylaxis. After a week he developed sudden difficulty in breathing. His platelet count was found to be 70,000/microliter. Which of the following is incorrect regarding the management of this patient?",
+    "options": [
+      "Heparin should be discontinued immediately",
+      "Alternative anticoagulant such as argatroban should be administered",
+      "Low molecular weight heparins should be avoided",
+      "Heparin should be replaced with warfarin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical scenario describes HIT, which requires immediate cessation of all heparin and LMWH products.\n• Non-heparin alternative anticoagulants like argatroban, lepirudin, or fondaparinux should be used.\n• Warfarin should be avoided or delayed until platelet counts return to baseline, as acute warfarin administration in the setting of HIT can precipitate protein C depletion, worsening thrombosis and causing skin necrosis."
+  },
+  {
+    "id": 15,
+    "question": "A patient on anticoagulant therapy presented to the casualty with an uncontrolled bleeding episode and was given IV protamine sulfate. However, the patient did not respond to the treatment. Which of the following anticoagulant agents was most likely being used by the patient?",
+    "options": [
+      "Unfractionated heparin",
+      "Enoxaparin",
+      "Dalteparin",
+      "Fondaparinux"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Protamine sulfate binds tightly and reverses unfractionated heparin, and partially reverses LMWH.\n• However, protamine sulfate has no effect on fondaparinux because it cannot bind to it.\n• Overdose or bleeding complications with fondaparinux require discontinuation, supportive care, and potentially plasma products or plasmapheresis."
+  },
+  {
+    "id": 16,
+    "question": "A clinical trial is done to compare the safety profile of a certain direct thrombin inhibitor (drug X) with that of heparin in patients undergoing coronary angioplasty. Identify drug X.",
+    "options": [
+      "Enoxaparin",
+      "Bivalirudin",
+      "Fondaparinux",
+      "Dalteparin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Bivalirudin is a parenteral direct thrombin inhibitor (DTI) frequently used for anticoagulation during percutaneous coronary intervention (PCI).\n• Unlike other DTIs, it undergoes predominant non-organ elimination (proteolysis) and has a very short half-life of about 25 minutes.\n• It can be safely used in patients with or at risk for heparin-induced thrombocytopenia."
+  },
+  {
+    "id": 17,
+    "question": "The oral thrombin inhibitor which can be used for prevention of stroke in patients with non-valvular atrial fibrillation is?",
+    "options": [
+      "Dabigatran",
+      "Ximelagatran",
+      "Lepirudin",
+      "Saxagliptin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Dabigatran is an oral direct thrombin inhibitor approved for stroke prevention in non-valvular atrial fibrillation.\n• It is contraindicated in patients with mechanical heart valves.\n• Ximelagatran was discontinued due to hepatotoxicity risks, while lepirudin is parenteral."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following is a parenteral direct thrombin inhibitor?",
+    "options": [
+      "Apixaban",
+      "Argatroban",
+      "Dabigatran",
+      "Enoxaparin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Argatroban is a parenteral direct thrombin inhibitor that reversibly binds to thrombin.\n• It is metabolized in the liver and excreted in bile, making it safe for use in patients with renal impairment.\n• It is commonly indicated for the prophylaxis and treatment of heparin-induced thrombocytopenia (HIT)."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following is an oral factor Xa inhibitor?",
+    "options": [
+      "Bivalirudin",
+      "Dabigatran",
+      "Rivaroxaban",
+      "Enoxaparin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Rivaroxaban is an oral direct factor Xa inhibitor.\n• It inhibits factor Xa in the final common pathway of blood clotting.\n• It is administered in fixed doses and does not require routine laboratory coagulation monitoring."
+  },
+  {
+    "id": 20,
+    "question": "A patient on apixaban for nonvalvular atrial fibrillation requires urgent aortic surgery for a pseudoaneurysm. Identify the decoy factor Xa used for reversal of apixaban action before the surgery.",
+    "options": [
+      "Dornase alfa",
+      "Andexanet alfa",
+      "Idarucizumab",
+      "Protamine sulfate"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Andexanet alfa is a recombinant modified human factor Xa decoy protein that binds and sequesters oral factor Xa inhibitors.\n• It is used for the reversal of life-threatening or uncontrolled bleeding associated with apixaban or rivaroxaban.\n• Dornase alfa is used in cystic fibrosis to reduce mucus viscosity."
+  },
+  {
+    "id": 21,
+    "question": "A patient with a history of regular oral anticoagulant therapy suffers a traumatic injury. He receives idarucizumab before damage control surgery to reverse the anticoagulant effect. Identify the oral anticoagulant that was used by the patient.",
+    "options": [
+      "Heparin",
+      "Warfarin",
+      "Dabigatran",
+      "Rivaroxaban"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Idarucizumab is a humanized monoclonal antibody fragment that specifically binds to dabigatran and reverses its anticoagulant effect.\n• It binds irreversibly to dabigatran with high affinity.\n• It is the specific reversal agent for dabigatran overdose or emergent surgical procedures."
+  },
+  {
+    "id": 22,
+    "question": "Which of the following drugs is under clinical trials and shows a reversal in the action of all direct anticoagulants?",
+    "options": [
+      "Protamine",
+      "Idarucizumab",
+      "Andexanet alfa",
+      "Ciraparantag"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Ciraparantag is a synthetic small molecule that binds to both direct oral anticoagulants (factor Xa inhibitors and direct thrombin inhibitors) as well as indirect anticoagulants (heparin and LMWH).\n• It acts as a universal reversal agent for multiple classes of anticoagulants and is currently under clinical investigation.\n• Protamine reverses heparin/LMWH, idarucizumab reverses dabigatran, and andexanet alfa reverses factor Xa inhibitors."
+  },
+  {
+    "id": 23,
+    "question": "Coagulation profile monitoring is needed in therapy with which of the following drugs?",
+    "options": [
+      "Fondaparinux",
+      "Enoxaparin",
+      "Dabigatran",
+      "Lepirudin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Lepirudin is a direct thrombin inhibitor that carries a significant bleeding risk and requires regular monitoring of the activated partial thromboplastin time (aPTT).\n• Fondaparinux, enoxaparin, and dabigatran typically have predictable pharmacokinetics and do not require routine coagulation monitoring in standard clinical practice."
+  },
+  {
+    "id": 24,
+    "question": "Which of the following anticoagulants can be safely used in a pregnant patient?",
+    "options": [
+      "Heparin",
+      "Warfarin",
+      "Dicumarol",
+      "Phenindione"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Heparin, LMWH, and fondaparinux do not cross the placenta due to their high molecular weight and polarity, making them safe during pregnancy.\n• Warfarin and other vitamin K antagonists cross the placenta and are teratogenic, causing fetal abnormalities and embryopathy (fetal warfarin syndrome)."
+  },
+  {
+    "id": 25,
+    "question": "A patient is on DVT prophylaxis with warfarin. It has an inhibitory action on which of the following enzymes?",
+    "options": [
+      "Gamma glutamyl carboxylase",
+      "Vitamin K epoxide reductase",
+      "Thrombin",
+      "HMG-CoA reductase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Warfarin inhibits the enzyme vitamin K epoxide reductase complex 1 (VKORC1).\n• This prevents the recycling of vitamin K epoxide back to its reduced hydroquinone form, which is an essential cofactor for gamma-glutamyl carboxylase.\n• Decreased reduced vitamin K impairs gamma-carboxylation of vitamin K-dependent clotting factors."
+  },
+  {
+    "id": 26,
+    "question": "Which of the following is vitamin K dependent clotting factor?",
+    "options": [
+      "Factor I",
+      "Factor VII",
+      "Factor XI",
+      "Factor XII"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The vitamin K-dependent clotting factors include Factors II, VII, IX, and X, along with anticoagulant proteins C and S.\n• Factor VII is one of these vitamin K-dependent factors and possesses the shortest half-life among them.\n• Factors I, XI, and XII are not vitamin K-dependent."
+  },
+  {
+    "id": 27,
+    "question": "A patient suffering from non-valvular atrial fibrillation is prescribed warfarin tablets. Which of the following clotting factors would you expect to decline the earliest in this patient after drug administration?",
+    "options": [
+      "Factor II",
+      "Factor VII",
+      "Factor IX",
+      "Factor X"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Factor VII has the shortest plasma half-life (approximately 6 hours) among all vitamin K-dependent clotting factors.\n• Consequently, its activity and levels decline most rapidly following the initiation of warfarin therapy.\n• Other factors like Factor II have much longer half-lives (around 50 hours)."
+  },
+  {
+    "id": 28,
+    "question": "In a patient receiving warfarin tablets, which enzyme primarily metabolizes the drug?",
+    "options": [
+      "CYP2C19",
+      "CYP2C9",
+      "CYP3A4",
+      "CYP1A2"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Warfarin (specifically the more potent S-enantiomer) is primarily metabolized in the liver by the cytochrome P450 enzyme CYP2C9.\n• Genetic polymorphisms of CYP2C9 and interacting drugs that inhibit or induce this enzyme can significantly alter the therapeutic response to warfarin."
+  },
+  {
+    "id": 29,
+    "question": "Which of the following drugs does not increase the risk of bleeding in patients undergoing warfarin therapy?",
+    "options": [
+      "Cimetidine",
+      "Carbamazepine",
+      "Isoniazid",
+      "Amiodarone"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Carbamazepine is a potent CYP450 enzyme inducer that increases the metabolism of warfarin, thereby reducing its anticoagulant effect and decreasing the risk of bleeding.\n• Cimetidine, isoniazid, and amiodarone are CYP2C9 inhibitors that decrease warfarin metabolism, leading to increased plasma levels and a higher risk of bleeding."
+  },
+  {
+    "id": 30,
+    "question": "While prescribing warfarin, a decreased effect of the drug is expected in patients with which of the following conditions?",
+    "options": [
+      "Nephrotic syndrome",
+      "Hepatic impairment",
+      "Gastroenteritis on treatment with metronidazole",
+      "Congestive heart failure"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• In nephrotic syndrome, massive proteinuria leads to urinary loss of proteins, including albumin.\n• Since warfarin is highly bound to plasma proteins, a loss of carrier proteins results in more free drug being cleared, decreasing the overall therapeutic effect.\n• Hepatic impairment, heart failure, and CYP inhibitors typically enhance warfarin's effect."
+  },
+  {
+    "id": 31,
+    "question": "A patient with splanchnic vein thrombosis has been started on warfarin therapy. Which of the following can be used to monitor the treatment in this patient?",
+    "options": [
+      "Prothrombin time",
+      "Activated partial thromboplastin time",
+      "Bleeding time",
+      "Clotting time"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Warfarin therapy is monitored using the Prothrombin Time (PT) and its standardized form, the International Normalized Ratio (INR).\n• PT is sensitive to reductions in vitamin K-dependent factors (Factors II, VII, and X) inhibited by warfarin.\n• aPTT is primarily used to monitor unfractionated heparin therapy."
+  },
+  {
+    "id": 32,
+    "question": "A 50-year-old patient admitted with atrial fibrillation was started on bisoprolol and warfarin. After 4 days of admission, she started experiencing painful ecchymoses on her right lower limb. It progressed to the condition shown in the image over the next few days. Deficiency in which of the following can lead to this condition?",
+    "options": [
+      "Protein C",
+      "Protein S",
+      "Either a or b",
+      "Thrombin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical presentation describes warfarin-induced skin necrosis, a rare complication occurring early in therapy due to a rapid drop in endogenous anticoagulants Protein C or Protein S.\n• Protein C and Protein S have shorter half-lives than clotting factors, creating a transient hypercoagulable state when warfarin is initiated without adequate heparin bridging.\n• Deficiency in either Protein C or Protein S can predispose to or be involved in this phenomenon.",
+    "image": "/images/pharmacology/ch60_fig1.png"
+  },
+  {
+    "id": 33,
+    "question": "A 27-year-old male patient on anticoagulant therapy for his DVT started coughing up blood. He has a history of irregular warfarin intake. Workup revealed elevated INR and diffuse alveolar hemorrhage. Which of the following agents would be the best choice for immediate reversal of bleeding?",
+    "options": [
+      "Cryoprecipitate",
+      "Fresh frozen plasma",
+      "Prothrombin complex concentrates",
+      "Vitamin K1"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Prothrombin complex concentrates (PCC) provide rapid restoration of vitamin K-dependent clotting factors (II, VII, IX, X) and are the treatment of choice for immediate reversal of severe warfarin-induced bleeding.\n• While Vitamin K1 is an antidote, it takes 6 to 24 hours to synthesize new clotting factors, making it too slow for emergency reversal."
+  },
+  {
+    "id": 34,
+    "question": "Which among the following is not a fetal abnormality expected after warfarin administration to a pregnant patient?",
+    "options": [
+      "Nasal hypoplasia",
+      "Fetal hemorrhage",
+      "Stippled epiphyses",
+      "Macrocephaly"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Macrocephaly is not a feature of fetal warfarin syndrome.\n• Fetal warfarin syndrome classically includes nasal hypoplasia and stippled epiphyses due to abnormal bone formation.\n• Other potential complications include fetal hemorrhage and central nervous system abnormalities, particularly when exposure occurs during the first trimester."
+  },
+  {
+    "id": 35,
+    "question": "In patients with indications for warfarin usage, what is the recommended range of INR necessary for safe administration of the drug?",
+    "options": [
+      "1.0 - 1.5",
+      "2.0 - 3.0",
+      "2.5 - 3.5",
+      "3.5 - 4.5"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The standard therapeutic range for INR in most indications of warfarin therapy (such as DVT prophylaxis and atrial fibrillation) is 2.0 to 3.0.\n• An INR range of 2.5 to 3.5 is typically targeted for specific high-risk scenarios like patients with mechanical heart valves.\n• An INR below 2.0 is usually subtherapeutic, while above 3.5 significantly increases bleeding risks."
+  },
+  {
+    "id": 36,
+    "question": "Apixaban belongs to which of the following class of drugs?",
+    "options": [
+      "Antifibrinolytic",
+      "Factor Xa inhibitor",
+      "Oral direct thrombin inhibitor",
+      "Parenteral direct thrombin inhibitor"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Apixaban is a novel oral anticoagulant (NOAC) that acts as a direct, selective inhibitor of clotting factor Xa.\n• Other oral factor Xa inhibitors include rivaroxaban and edoxaban.\n• Dabigatran is an example of an oral direct thrombin inhibitor."
+  }
+]

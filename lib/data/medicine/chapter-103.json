@@ -1,0 +1,158 @@
+[
+  {
+    "id": 1,
+    "question": "The airport authority sent a COVID-19 suspect patient to the designated district hospital for a consultation. He came positive on RT-PCR testing. As the duty doctor, you observe that he has mild symptoms that can be treated on an outpatient basis. What will be your recommendation?",
+    "options": [
+      "Home isolation for 7 days from testing positive",
+      "Home quarantine for 10 days from testing positive",
+      "Home isolation for 10 days from testing positive",
+      "Home quarantine for 7 days from testing positive"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Mild COVID-19 cases can be managed with home isolation for 7 days from testing positive and no fever for 3 successive days.\n• Patients must monitor health regularly and report red-flag signs.\n• Quarantine refers to restricting movement of healthy individuals exposed to a contagious disease."
+  },
+  {
+    "id": 2,
+    "question": "A COVID-19 positive man is rushed to the casualty due to severe breathlessness. Examination findings are suggestive of pneumonia and his vitals are- PR: 90/min, BP: 134/88 mmHg, RR: 22/min and SpO2: 86%. What will you advise this patient?",
+    "options": [
+      "Home isolation",
+      "Admit to COVID care center",
+      "Admit to ward",
+      "Admit to ICU"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Severe COVID-19 requires immediate ICU admission.\n• Severity is indicated by respiratory rate >30/min, breathlessness, or SpO2 <90% on room air."
+  },
+  {
+    "id": 3,
+    "question": "A man presents with fever and cough for 2 days. His wife recently tested positive for COVID-19 and has been under home isolation. Examination findings are given below. What is not recommended in his management?",
+    "options": [
+      "Awake proning",
+      "Administration of paracetamol",
+      "Oxygen support",
+      "Prophylactic LMW heparin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical scenario suggests moderate COVID-19 (SpO2 ≤94%, RR ≥24).\n• Awake proning helps improve oxygenation in patients with SpO2 <94% by keeping alveolar units open.\n• Contraindications to awake proning include hemodynamic instability, recent meals, DVT, cardiac conditions, and spine/femur/pelvis fractures."
+  },
+  {
+    "id": 4,
+    "question": "A 42-year-old COVID-19 positive man under home isolation develops breathing difficulty. SpO2 is 86%. He is administered oxygen via a face mask with a reservoir bag with a flow rate of 10 L/min. After a trial of one hour, his SpO2 is 88%. What is the next step?",
+    "options": [
+      "Increase flow rate to 15 L/min",
+      "High-flow nasal cannula oxygen therapy",
+      "Endotracheal intubation",
+      "No specific intervention necessary"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Patients with persistent hypoxia despite standard oxygen therapy should be started on high-flow nasal cannula (HFNC) oxygen therapy.\n• HFNC reduces the need for intubation compared to standard oxygen therapy.\n• Monitor closely and intubate if acute deterioration occurs."
+  },
+  {
+    "id": 5,
+    "question": "An 84-year-old man is being treated in the ICU for sepsis induced respiratory failure secondary to COVID-19. What is the maximum tidal volume setting permissible for his mechanical ventilation? (PBW-predicted body weight)",
+    "options": [
+      "4 ml/kg PBW",
+      "6 ml/kg PBW",
+      "8 ml/kg PBW",
+      "10 ml/kg PBW"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A maximum tidal volume of up to 8 ml/kg PBW is allowed in ARDS patients on mechanical ventilation.\n• Standard lung-protective ventilation recommends lower tidal volumes (4-8 ml/kg PBW) and lower inspiratory pressures."
+  },
+  {
+    "id": 6,
+    "question": "An elderly diabetic man with COVID-19 is desaturating on non-invasive ventilation. You intubate him and place him on a mechanical ventilator. He improves briefly but the SpO2 suddenly drops. You suspect a tubal block and perform closed suctioning. Despite this, he goes into cardiac arrest and you start CPR. You would not expect aerosol generation in:",
+    "options": [
+      "Non-invasive ventilation",
+      "Manual ventilation",
+      "Closed suctioning",
+      "CPR"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Open suctioning of the respiratory tract generates significant aerosols, whereas closed suctioning does not.\n• Common aerosol-generating procedures include open suctioning, bronchoscopy, CPR, non-invasive ventilation, and intubation/extubation."
+  },
+  {
+    "id": 7,
+    "question": "A 67-year-old patient with end-stage renal disease is tested positive for COVID-19. Which anticoagulation agent would you recommended for him?",
+    "options": [
+      "Unfractionated heparin",
+      "LMWH",
+      "Warfarin",
+      "Dabigatran"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Prophylactic anticoagulation is used in moderate and severe COVID-19 cases.\n• Unfractionated heparin is preferred in patients with end-stage renal disease to prevent thromboembolism."
+  },
+  {
+    "id": 8,
+    "question": "Which case scenarios along with the drugs prescribed are inappropriate?",
+    "options": [
+      "1, 2, 3, 4, 5",
+      "1, 2, 3, and 4 only",
+      "3, 4 and 5",
+      "1 and 2 only"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Tocilizumab is contraindicated in HIV-positive patients and active infections.\n• Bamlanivimab is not authorized for mild COVID-19 pneumonia without high-risk factors.\n• Remdesivir is contraindicated in postnatal lactating women and severe renal impairment.\n• Convalescent plasma therapy is no longer recommended in COVID-19 guidelines."
+  },
+  {
+    "id": 9,
+    "question": "A G2P1 woman presents to the clinic at 36 weeks of gestation. Her husband was COVID positive and now she has also been tested positive. What is true regarding her management?",
+    "options": [
+      "C-section is the preferred mode of delivery",
+      "Awake proning is not recommended",
+      "CT scan is absolutely contraindicated",
+      "Aim to keep oxygen saturation more than 94% during labour"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Management of pregnant COVID-19 patients includes aiming to keep oxygen saturation above 94% during labour.\n• There is no evidence favoring one mode of birth over another due to COVID-19 alone.\n• Awake proning is feasible and recommended when needed."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following is a criterion for discharge in a patient with mild COVID-19 infection?",
+    "options": [
+      "Discharge after 10 days from testing positive & no fever for 3 days",
+      "Discharge after 7 days from testing positive & no fever for 3 days",
+      "Discharge if SpO2>98% on room air for 3 consecutive days",
+      "Discharge if repeat RT-PCR testing is negative"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Mild COVID-19 cases can be discharged from home isolation after 7 days from testing positive if there is no fever for 3 successive days.\n• Repeat RT-PCR testing is not required prior to discharge."
+  },
+  {
+    "id": 11,
+    "question": "A 33-year-old delivery boy tested COVID-19 positive. He started experiencing worsening breathlessness and cough and rushed to the hospital when his pulse oximeter reading was 87%. Following treatment, he showed signs of improvement. What is correct before discharging him?",
+    "options": [
+      "Discharge after 7 days from symptom onset & no fever for 3 days",
+      "Discharge if repeat RT-PCR testing is negative after recovery",
+      "Discharge if SpO2>98% on room air for 3 consecutive days",
+      "Discharge at the discretion of the treating medical officer"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Severe cases of COVID-19 are discharged based on their clinical recovery at the discretion of the treating medical officer."
+  },
+  {
+    "id": 12,
+    "question": "A 10-year-old boy with COVID-19 presents with sore throat, rhinorrhea and cough. He does not have fast breathing. What is recommended for this child?",
+    "options": [
+      "2 and 5",
+      "3 only",
+      "2 and 4",
+      "1 only"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Mild symptoms like sore throat, rhinorrhea, and cough without fast breathing indicate mild COVID-19 infection.\n• Home isolation along with supportive care is recommended."
+  },
+  {
+    "id": 13,
+    "question": "FDA has recently sanctioned emergency use authorization to the first oral antiviral drug combination for the treatment of COVID-19. This drug combination contains:",
+    "options": [
+      "Nirmatrelvir and Ritonavir",
+      "Molnupiravir and Ritonavir",
+      "Nirmatrelvir and Indinavir",
+      "Molnupiravir and Indinavir"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Nirmatrelvir and ritonavir (Paxlovid) is the first oral antiviral combination authorized for mild-to-moderate COVID-19.\n• Nirmatrelvir inhibits SARS-CoV-2 main protease (Mpro), and ritonavir slows its metabolism to maintain plasma concentrations."
+  }
+]

@@ -1,0 +1,123 @@
+[
+  {
+    "id": 1,
+    "question": "A newborn presented with chest retractions, dyspnea, and lethargy. The pediatrician diagnosed the baby with respiratory distress syndrome. This occurs due to the deficiency of:",
+    "options": [
+      "Dipalmitoyl inositol",
+      "Lecithin",
+      "Sphingomyelin",
+      "Dipalmitoylphosphatidylethanolamine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Respiratory distress syndrome (RDS) in neonates is caused by surfactant deficiency.\n• Surfactant is a lipoprotein complex primarily composed of dipalmitoylphosphatidylcholine (lecithin).\n• It is produced by type II pneumocytes to reduce alveolar surface tension and prevent collapse during expiration."
+  },
+  {
+    "id": 2,
+    "question": "A 10-year-old child weighing 30 kg presents with a history of loose stools for 2 days. On examination, there is severe dehydration. Laboratory investigations are as follows. What is the initial management as per ISPAD guidelines?",
+    "options": [
+      "Manage ABC, NS 20 mL/kg and start insulin after 1 hour",
+      "Manage ABC, NS 20 mL/kg along with insulin 0.1 IU/kg/hr",
+      "Manage ABC, NS 10 mL/kg along with insulin 0.1 IU/kg/hr",
+      "Manage ABC, NS 10 mL/kg and start insulin after 1 hour"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical picture indicates diabetic ketoacidosis (DKA).\n• ISPAD guidelines recommend airway, breathing, circulation (ABC) management and fluid resuscitation with a 20 mL/kg normal saline (NS) bolus.\n• Insulin therapy (0.05-0.1 U/kg/hr) must be initiated at least 1 hour after starting fluid replacement therapy."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following is the best sign to indicate adequate growth in an infant with a birth weight of 2.8 kg?",
+    "options": [
+      "Increase in length of 25 centimeters in the first year",
+      "Weight gain of 300 grams per month till 1 year",
+      "Anterior fontanelle closure by 6 months of age",
+      "Weight under 75th percentile and height under 25th percentile"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The best sign of adequate infant growth is an increase in length by approximately 25 cm during the first year of life.\n• Growth velocity varies with age, averaging 25 cm/year in the first year to reach around 75 cm at 1 year of age."
+  },
+  {
+    "id": 4,
+    "question": "A child is brought to the hospital with respiratory distress and biphasic stridor. The radiograph is shown below. What is the diagnosis?",
+    "options": [
+      "Acute epiglottitis",
+      "Acute laryngotracheobronchitis",
+      "Foreign body aspiration",
+      "Laryngomalacia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Clinical presentation of respiratory distress and biphasic stridor along with subglottic narrowing (steeple sign) on radiography points to acute laryngotracheobronchitis (croup).\n• It is typically caused by parainfluenza virus and affects children between 6 months and 6 years of age.",
+    "image": "/images/pyqs/ch267_fig1.png"
+  },
+  {
+    "id": 5,
+    "question": "A 3-month-old baby comes with complaints of deafness, cataract, and patent ductus arteriosus. Which of the following is the most likely diagnosis?",
+    "options": [
+      "Congenital herpes simplex virus infection",
+      "Congenital toxoplasmosis",
+      "Congenital cytomegalovirus infection",
+      "Congenital rubella syndrome"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The classic triad of congenital rubella syndrome (Gregg's triad) consists of sensorineural hearing loss, cataract, and congenital heart disease (most commonly patent ductus arteriosus).\n• It occurs due to maternal rubella infection, particularly in the first trimester of pregnancy."
+  },
+  {
+    "id": 6,
+    "question": "Chloride level in sweat is used in the diagnosis of which disease?",
+    "options": [
+      "Phenylketonuria",
+      "Cystic fibrosis",
+      "Gaucher's disease",
+      "Osteogenesis imperfecta"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The sweat chloride test is the standard diagnostic test for cystic fibrosis.\n• A sweat chloride concentration greater than 60 mmol/L is considered diagnostic of cystic fibrosis, an autosomal recessive disorder caused by mutations in the CFTR gene."
+  },
+  {
+    "id": 7,
+    "question": "A 3-month-old baby presents with jaundice and clay-colored stools. Lab investigation reveals that the baby has conjugated hyperbilirubinemia. The liver biopsy shows periductal proliferation. What is the most likely diagnosis?",
+    "options": [
+      "Crigler-Najjar syndrome",
+      "Rotor syndrome",
+      "Dubin-Johnson syndrome",
+      "Biliary atresia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Biliary atresia presents with persistent acholic/clay-colored stools, progressive conjugated hyperbilirubinemia, and hepatomegaly.\n• Liver biopsy classically demonstrates periductal proliferation, bile plugs, and portal fibrosis with intact lobular architecture."
+  },
+  {
+    "id": 8,
+    "question": "A child presents with fever and a rash spreading from the face, behind cheeks, and buccal mucosa to other body parts. On examination, Koplik's spot is present. What is the likely diagnosis?",
+    "options": [
+      "Measles",
+      "Rubella",
+      "Varicella",
+      "Mumps"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Measles is characterized by fever, cough, coryza, conjunctivitis, and pathognomonic Koplik's spots on the buccal mucosa.\n• This is followed by a maculopapular rash that starts on the face and spreads downwards to the trunk and extremities."
+  },
+  {
+    "id": 9,
+    "question": "An infant presents with hepatosplenomegaly and thrombocytopenia. Neuroimaging with CT shows periventricular calcifications. What is the most likely diagnosis?",
+    "options": [
+      "Congenital rubella syndrome",
+      "Congenital herpes simplex virus infection",
+      "Congenital toxoplasmosis",
+      "Congenital cytomegalovirus infection"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Congenital cytomegalovirus (CMV) infection commonly presents with hepatosplenomegaly, petechial rash/thrombocytopenia, jaundice, and microcephaly.\n• Neuroimaging characteristically demonstrates periventricular intracranial calcifications."
+  },
+  {
+    "id": 10,
+    "question": "A 3-week-old infant presents with a cough and sore throat. The mother reports that the infant develops a paroxysm of cough followed by apnea. The total leucocyte count is >50,000 cells/uL. Which of the following drugs will you prescribe for this patient?",
+    "options": [
+      "Azithromycin",
+      "Amoxicillin",
+      "Cotrimoxazole",
+      "Clarithromycin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical presentation of paroxysmal cough, apnea, and marked leukocytosis in a neonate is characteristic of pertussis.\n• Azithromycin is the recommended macrolide antibiotic of choice for treatment and post-exposure prophylaxis across all age groups, including infants under 1 month."
+  }
+]

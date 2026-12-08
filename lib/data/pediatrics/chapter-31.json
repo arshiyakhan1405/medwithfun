@@ -1,0 +1,270 @@
+[
+  {
+    "id": 1,
+    "question": "The parents of a neonate diagnosed with congenital adrenal hyperplasia come with queries about the disease. They have been told that it's an inherited condition and ask you how is it possible for the baby to be affected when neither of the parents are. What is the mode of inheritance of the disease?",
+    "options": [
+      "Autosomal recessive",
+      "Autosomal dominant",
+      "X-linked recessive",
+      "X-linked dominant"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Congenital adrenal hyperplasia / adrenogenital syndrome follows an autosomal recessive inheritance pattern.\n• Patients commonly exhibit mineralocorticoid deficiency or excess, incomplete virilization or precocious puberty in males, and virilization or sexual infantilism in females."
+  },
+  {
+    "id": 2,
+    "question": "A baby delivered at home was born with ambiguous genitalia. The parents could not identify the sex of the child. The baby was diagnosed with congenital adrenal hyperplasia. Which of the following enzyme deficiencies is this child most likely to have?",
+    "options": [
+      "3β-Hydroxysteroid dehydrogenase deficiency",
+      "17-Hydroxylase deficiency",
+      "11β-Hydroxylase deficiency",
+      "21-Hydroxylase deficiency"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• 21-hydroxylase deficiency is the most common enzyme deficiency implicated in congenital adrenal hyperplasia, followed by 11 beta-hydroxylase deficiency.\n• 21-hydroxylase hydroxylates progesterone and 17-hydroxyprogesterone to yield 11-deoxycorticosterone and 11-deoxycortisol.\n• Accumulated steroid precursors are diverted into androgen production pathways."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following types of congenital adrenal hyperplasia is not due to 21-hydroxylase deficiency?",
+    "options": [
+      "Salt-wasting type",
+      "Simple virilizing type",
+      "Non-classic type",
+      "Under virilizing type"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Under virilizing type is not due to 21-hydroxylase deficiency.\n• CAH due to 21-hydroxylase deficiency is broadly classified into classic (salt-wasting and simple virilizing) and non-classic forms.\n• Salt-wasting type has severe cortisol and aldosterone deficiency with excess androgen production, while non-classic involves partial deficiency."
+  },
+  {
+    "id": 4,
+    "question": "A concerned mother brings her 15-day old baby to you with complaints of decreased activity and vomiting. On examination, the baby is hypotensive, has depressed fontanelles and reduced skin turgor. The image of the external genitalia of the baby is shown below. Which electrolyte abnormality can you expect to see in this baby?",
+    "options": [
+      "Hypokalemia",
+      "Hyperkalemia",
+      "Hypocalcemia",
+      "Hypercalcemia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario and genital findings suggest CAH due to 21-hydroxylase deficiency.\n• Hyperkalemia and hyponatremia due to mineralocorticoid deficiency are hallmark electrolyte abnormalities.\n• Affected infants present at 10-14 days with weight loss, weakness, anorexia, vomiting, dehydration, hypoglycemia, and hypotension.",
+    "image": "/images/pediatrics/ch31_fig1.png"
+  },
+  {
+    "id": 5,
+    "question": "Investigation of choice to diagnose congenital adrenal hyperplasia due to 21-hydroxylase deficiency is estimation of ________ levels.",
+    "options": [
+      "21-Hydroxylase",
+      "17-Hydroxyprogesterone",
+      "3β-Hydroxysteroid dehydrogenase",
+      "11-Deoxycortisol"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• 17-hydroxyprogesterone level estimation is the investigation of choice to diagnose CAH due to 21-hydroxylase deficiency.\n• Findings include elevated androstenedione and testosterone in females, and low cortisol and aldosterone."
+  },
+  {
+    "id": 6,
+    "question": "You see Sanjay who is a known case of congenital adrenal hyperplasia, on steroid therapy in the ER with vomiting and fever. You administer double the regular dose of steroids. Which drug is being referred to here?",
+    "options": [
+      "Dexamethasone",
+      "Betamethasone",
+      "Prednisolone",
+      "Hydrocortisone"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Hydrocortisone is the mainstay treatment and the most common drug used in CAH.\n• Double or triple doses are indicated during stress periods such as infection or surgery.\n• Oral replacement therapy is continued lifelong."
+  },
+  {
+    "id": 7,
+    "question": "The autopsy image of a baby who died during the neonatal period is shown below. Parents of the child undergo genetic counseling regarding future pregnancies. When should the mother be started on steroids in a future pregnancy?",
+    "options": [
+      "As soon as pregnancy is diagnosed",
+      "At 28 weeks of pregnancy",
+      "Before conception",
+      "After karyotyping and determination of sex of the baby"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Mothers with a previously affected child with CAH should be started on steroid therapy as soon as pregnancy is diagnosed.\n• Dexamethasone is started to suppress fetal adrenal steroid secretion and prevent external genitalia virilization in affected females.\n• Chorionic villus biopsy follows to determine fetal sex and genotype.",
+    "image": "/images/pediatrics/ch31_fig2.png"
+  },
+  {
+    "id": 8,
+    "question": "You see Sathya, an adolescent in the endocrinology clinic referred by his family physician. He was told by his parents that he was a boy, but he felt differently. As he grew up, he felt increasingly uncomfortable with his identity and this caused him a great deal of sadness and isolation. On examination, he is hypertensive and has genitalia resembling a female phenotype. After karyotyping, you diagnose him with 46XY DSD. Which of the following enzyme deficiency would be in your differential?",
+    "options": [
+      "21-Hydroxylase",
+      "11β-Hydroxylase",
+      "17-Hydroxylase",
+      "3β-Hydroxysteroid dehydrogenase"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• 46XY DSD with female phenotype and hypertension points towards congenital adrenal hyperplasia due to 17-hydroxylase deficiency.\n• 17-hydroxylase deficiency causes mineralocorticoid excess, hypertension, hypokalemia, and sex steroid deficiency resulting in incomplete virilization in males (male pseudohermaphroditism)."
+  },
+  {
+    "id": 9,
+    "question": "An infant with hypospadias, bifid scrotum presents with signs and symptoms of salt wasting. Lab reports reveal elevated levels of 17-hydroxy pregnenolone and dehydroepiandrosterone. Which of the following deficiency would you suspect in this patient?",
+    "options": [
+      "3β-Hydroxysteroid dehydrogenase",
+      "11β-Hydroxylase",
+      "17-Hydroxylase",
+      "21-Hydroxylase"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Incomplete virilization (hypospadias, bifid scrotum), salt wasting, and elevated DHEA and 17-hydroxypregnenolone are indicative of 3 beta-hydroxysteroid dehydrogenase deficiency.\n• It causes mineralocorticoid and cortisol deficiency combined with excess weak androgens."
+  },
+  {
+    "id": 10,
+    "question": "The most common enzyme deficiency leading to childhood hypertension among the following is ______.",
+    "options": [
+      "17-Hydroxylase deficiency",
+      "21-Hydroxylase deficiency",
+      "3β-Hydroxysteroid dehydrogenase deficiency",
+      "11β-Hydroxylase deficiency"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The most common enzyme deficiency leading to childhood hypertension in CAH is 11β-hydroxylase deficiency, followed by 17-hydroxylase deficiency.\n• Cortisol and aldosterone deficiency are absent because precursors are shunted into mineralocorticoid pathways."
+  },
+  {
+    "id": 11,
+    "question": "A boy presents with precocious puberty and hypertension to your OPD. The estimation of ______ will help in the diagnosis of CAH.",
+    "options": [
+      "17-Hydroxy progesterone",
+      "Cortisol",
+      "Aldosterone",
+      "11 Deoxycortisol"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Precocious puberty with hypertension suggests CAH due to 11β-hydroxylase deficiency.\n• 11β-hydroxylase catalyzes the conversion of deoxycortisol to cortisol, hence its deficiency causes an accumulation and increase in 11-deoxycortisol levels."
+  },
+  {
+    "id": 12,
+    "question": "On a vacation trip to Hawaii, a father was helping his 7-year-old son change into swimming trunks. He noticed the presence of pubic and axillary hair. He knew it was abnormal and brought the child to the pediatrician. Which of the following is the least likely diagnosis?",
+    "options": [
+      "17-Hydroxylase deficiency",
+      "21-Hydroxylase deficiency",
+      "11β-Hydroxylase Deficiency",
+      "None of the above"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Premature pubic and axillary hair in a 7-year-old boy indicates precocious puberty, which is least likely caused by 17-hydroxylase deficiency.\n• In 17-hydroxylase deficiency, sex hormones cannot be synthesized, leading to incomplete virilization and phenotypic females."
+  },
+  {
+    "id": 13,
+    "question": "Congenital adrenal hyperplasia most commonly presents as _______.",
+    "options": [
+      "Male pseudohermaphroditism",
+      "Female pseudohermaphroditism",
+      "True hermaphroditism",
+      "46, XY intersex"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Congenital adrenal hyperplasia most commonly presents as female pseudohermaphroditism due to 21-hydroxylase deficiency.\n• A female pseudohermaphrodite is a genotypically normal female (46, XX) whose external genitalia resemble a male's."
+  },
+  {
+    "id": 14,
+    "question": "A postgraduate examines a female baby in late infancy with failure to thrive. The genitalia appears normal. Reports reveal serum sodium of 125 MEq/L and serum K+ of 6.5 MEq/L. Estimation of which of the following hormones will be helpful in the diagnosis?",
+    "options": [
+      "Aldosterone",
+      "DHEA",
+      "17-hydroxyprogesterone",
+      "Cortisol"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Normal female genitalia rules out CAH due to 21-hydroxylase and 3β-HSD deficiency, while hyponatremia and hyperkalemia rule out 17- and 11β-hydroxylase deficiencies.\n• The clinical picture points towards aldosterone synthase deficiency."
+  },
+  {
+    "id": 15,
+    "question": "A 12-year-old boy presents with obesity and short stature, with signs of abnormal masculinization as shown below. Which statement regarding this condition is false?",
+    "options": [
+      "Most common cause is adrenocortical tumor",
+      "Hypertension seen here can occasionally lead to heart failure",
+      "Hyperglycemia is a finding.",
+      "Generalized obesity is a common finding in younger children."
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical scenario and image show features of Cushing's syndrome (moon facies, obesity, abnormal masculinization).\n• In children older than 7 years, the most common endogenous cause is an ACTH-producing pituitary adenoma (Cushing's disease), not an adrenocortical tumor.",
+    "image": "/images/pediatrics/ch31_fig3.png"
+  },
+  {
+    "id": 16,
+    "question": "A high school girl Meenu presents to you with anorexia, vomiting, and muscle weakness for the past few months. On examination, she had the finding shown in the image. Which of the following will not be seen in this condition?",
+    "options": [
+      "Hyponatremia",
+      "Hypoglycemia",
+      "Hypotension",
+      "Hypertension"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical scenario points toward Addison's disease, where hypertension is not seen (instead, hypotension occurs).\n• Addison's disease is primary adrenal insufficiency characterized by hyponatremia, hyperkalemia, hypotension, hypoglycemia, and increased ACTH causing hyperpigmentation.",
+    "image": "/images/pediatrics/ch31_fig4.png"
+  },
+  {
+    "id": 17,
+    "question": "You have been called to see a 10-year-old child in the emergency room with complaints of fever and vomiting for the past three days. On examination the child had tachycardia and there was significant postural hypotension. Upon investigation, hyponatremia and hyperkalemia were present. You suspect adrenal insufficiency. Which of the following is the most likely organism grown in blood culture?",
+    "options": [
+      "Haemophilus influenzae",
+      "Neisseria meningitidis",
+      "Mycobacterium tuberculosis",
+      "Corynebacterium diphtheriae"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario indicates acute adrenal crisis due to Waterhouse-Friderichsen syndrome.\n• The most common infectious etiology for adrenal insufficiency in children is meningococcemia caused by Neisseria meningitidis."
+  },
+  {
+    "id": 18,
+    "question": "In the pediatric ward, a resident is evaluating a case of primary adrenal insufficiency who has failure to thrive, recurrent emesis, and hepatosplenomegaly. Bilateral adrenal calcification is noted radiologically. The most likely diagnosis is ______.",
+    "options": [
+      "Pheochromocytoma",
+      "Nelson's disease",
+      "Wolman's disease",
+      "Adrenal hemorrhage"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical scenario points to Wolman's disease, a rare lipid disorder caused by lysosomal acid lipase deficiency.\n• It leads to accumulation of cholesterol esters and triglycerides, presenting in infancy with failure to thrive, vomiting, hepatosplenomegaly, and extensive bilateral adrenal calcifications."
+  },
+  {
+    "id": 19,
+    "question": "You are evaluating a case of hyperpigmentation. The patient reports having undergone bilateral adrenalectomy a few years back for Cushing's disease. MRI shows an enlargement of the pituitary adenoma. What is the diagnosis?",
+    "options": [
+      "Nelson syndrome",
+      "Steele-Richardson-Olszewski syndrome",
+      "Hamman-Rich syndrome",
+      "Job's syndrome"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Nelson syndrome is a rare complication following total bilateral adrenalectomy performed for Cushing's disease.\n• The loss of negative feedback from cortisol increases corticotropin-releasing hormone (CRH) and ACTH secretion, leading to corticotroph cell proliferation and pituitary tumor enlargement.\n• Clinical features include hyperpigmentation, excessive ACTH secretion, and a pituitary adenoma."
+  },
+  {
+    "id": 20,
+    "question": "Using novel chemiluminescence immunoassay techniques, you measure the hormonal profile of the adrenal gland of a normal fetus. Which of the following would be present in higher concentrations?",
+    "options": [
+      "DHEA",
+      "Cortisol",
+      "Corticosterone",
+      "Progesterone"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The fetal adrenal gland primarily produces large amounts of DHEA (dehydroepiandrosterone) and DHEA-S, which serve as precursors for placental estrogen synthesis during pregnancy."
+  },
+  {
+    "id": 21,
+    "question": "A woman has a previous child with congenital adrenal hyperplasia. In the present pregnancy, steroid therapy should be started ________",
+    "options": [
+      "As soon as pregnancy is diagnosed",
+      "At 28 weeks of pregnancy",
+      "Before conception",
+      "After karyotyping and determination of sex of the baby"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• In pregnancies at risk for congenital adrenal hyperplasia (previous affected child), maternal dexamethasone therapy should be initiated as soon as the pregnancy is diagnosed.\n• This helps suppress fetal adrenal androgen production and prevents virilization of external genitalia in affected female fetuses."
+  },
+  {
+    "id": 22,
+    "question": "You see a newborn with an enlarged clitoris and partially fused labia. You also note features such as frontal bossing, brachycephaly, midface hypoplasia, slender fingers, medial bowing of ulna, and heart abnormalities. Investigation reveals a deficiency of P450 oxidoreductase. What is your diagnosis?",
+    "options": [
+      "Antley Bixler syndrome",
+      "Waterhouse-Friderichsen syndrome",
+      "Nelson syndrome",
+      "Lipoid adrenal hyperplasia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Antley-Bixler syndrome is caused by P450 oxidoreductase (POR) deficiency, leading to combined deficiencies of 17alpha-hydroxylase and 21-hydroxylase.\n• Clinical features include craniosynostosis, midface hypoplasia, radio-ulnar synostosis, bowed femora, and ambiguous genitalia or virilization in both mother and child due to altered steroidogenesis pathways."
+  }
+]

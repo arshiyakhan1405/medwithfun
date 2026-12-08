@@ -1,0 +1,209 @@
+[
+  {
+    "id": 1,
+    "question": "A newborn baby has a characteristic rash as shown below. On examination, bilateral pearly white nuclear cataracts are noted, and a continuous murmur is auscultated. What family does the virus implicated in this syndrome belong to?",
+    "options": [
+      "Rhabdoviridae",
+      "Filoviridae",
+      "Matonaviridae",
+      "Calciviridae"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical scenario describes congenital rubella syndrome featuring cataracts, blueberry muffin rash, and patent ductus arteriosus.\n• Rubella virus previously belonged to Togaviridae but has been reassigned by the ICTV to the sole genus under the family Matonaviridae.\n• Rhabdoviridae includes Rabies virus; Filoviridae includes Ebola and Marburg viruses; Calciviridae includes Norwalk agent.",
+    "image": "/images/microbiology/ch27_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "A brain biopsy done at the time of autopsy shows spongiform encephalopathy. Which of the following is unlikely to be the diagnosis?",
+    "options": [
+      "Creutzfeldt Jakob Disease",
+      "Kuru",
+      "Mad cow disease",
+      "Sub acute sclerosing pan-encephalitis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Spongiform encephalopathy is the characteristic feature of prion diseases.\n• Subacute sclerosing panencephalitis (SSPE) is a chronic progressive brain inflammation caused by persistent measles virus infection, not a prion.\n• AIDS, Kuru, CJD, SSPE, and PML are classified as slow virus diseases, but CJD, Kuru, and mad cow disease are specifically caused by prions."
+  },
+  {
+    "id": 3,
+    "question": "Which strain of the Ebola virus has the highest case fatality rate?",
+    "options": [
+      "Zaire strain",
+      "Sudan strain",
+      "Reston strain",
+      "Tai Forest strain"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The Zaire ebolavirus strain has the highest case fatality rate of up to 90%.\n• There are five identified Ebola virus strains, four of which cause disease in humans: Zaire, Sudan, Tai Forest, and Bundibugyo ebolaviruses.\n• Reston strain causes disease in nonhuman primates but not in humans."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following is a leading cause of diarrheal death in children?",
+    "options": [
+      "Calcivirus",
+      "Adenovirus",
+      "Rotavirus",
+      "Norwalk virus"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Rotavirus is the leading cause of severe diarrheal death among children globally, particularly in developing countries.\n• Infections most frequently occur in children aged 6 to 24 months.\n• Common viral causes of childhood diarrhea include Rotavirus, Norwalk virus, Adenovirus types 40 and 41, Astrovirus, Coronavirus, and Sapovirus."
+  },
+  {
+    "id": 5,
+    "question": "An 18-year-old went on an exchange program to Singapore. An adventurous eater, she tried clams and oysters on a cruise ship. 2 days later, she developed fever, nausea, vomiting, and diarrhea. What is the causative agent?",
+    "options": [
+      "Adenovirus",
+      "Rotavirus",
+      "Norwalk virus",
+      "Enterovirus"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical presentation and history of consuming contaminated shellfish (clams, oysters) on a cruise ship point to Norwalk virus (norovirus) infection.\n• Symptoms of viral gastroenteritis typically develop 12 to 48 hours after exposure.\n• Norovirus is the most common cause of non-bacterial acute gastroenteritis in older children and adults."
+  },
+  {
+    "id": 6,
+    "question": "A 70-year-old lady with recent onset, progressive dementia comes with myoclonus. The brain imaging is shown below. What biochemical component is responsible for this disease?",
+    "options": [
+      "DNA",
+      "RNA",
+      "Protein",
+      "Polysaccharide"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical presentation of rapidly progressive dementia with myoclonus points to Creutzfeldt-Jakob disease (CJD), caused by prions.\n• Prions are infectious protein particles lacking nucleic acid and are resistant to standard sterilization.\n• Prion diseases are diagnosed using tests such as measurement of PrPSc, brain MRI, brain biopsy, 14-3-3 protein assay, and PRNP gene sequencing.",
+    "image": "/images/microbiology/ch27_fig2.png"
+  },
+  {
+    "id": 7,
+    "question": "A 32-year-old lady is admitted to the ICU with COVID-19. Which of the following statements is false regarding the organism causing it?",
+    "options": [
+      "These viruses have club-shaped peplomers on their surface",
+      "It spreads by direct contact",
+      "SARS virus is highly mutable",
+      "It acts by binding to ACE1 and TMPRSS4 receptors"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Coronaviruses bind to ACE2 and TMPRSS2 receptors (not ACE1) to enter human cells.\n• They are enveloped RNA viruses with characteristic crown-like surface spikes and club-shaped peplomers.\n• Transmission occurs primarily via respiratory droplets, aerosols, and direct contact."
+  },
+  {
+    "id": 8,
+    "question": "A person who comes in contact with a case of coronavirus (COVID- 19) needs to be followed up for _________.",
+    "options": [
+      "7 days",
+      "21 days",
+      "14 days",
+      "42 days"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Contacts of a confirmed or probable COVID-19 case must be monitored for the development of symptoms for the maximum incubation period of 14 days."
+  },
+  {
+    "id": 9,
+    "question": "In a patient undergoing testing for SARS-CoV, a FELUDA test is done. Which of the following statements is false about this technology?",
+    "options": [
+      "It is the acronym for FNCAS9 Editor Linked Uniform Detection Assay",
+      "Based on CRISPR gene editing technology",
+      "It is slower than RT PCR in detecting SARS-CoV2",
+      "It uses CAS-9 protein to bind to the viral signature"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• FELUDA (FNCAS9 Editor Linked Uniform Detection Assay) is actually faster than standard RT-PCR for detecting SARS-CoV-2.\n• It utilizes CRISPR-Cas9 technology to identify specific viral genetic material and incorporates paper-strip readouts.\n• It provides high sensitivity (~96%) and specificity (~98%) within 45 minutes."
+  },
+  {
+    "id": 10,
+    "question": "A confirmed case of which of the following viral haemorrhagic fevers was found in India?",
+    "options": [
+      "Ebola",
+      "Yellow fever",
+      "Crimean congo hemorrhagic fever",
+      "Marburg"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Crimean-Congo hemorrhagic fever (CCHF) is a severe viral hemorrhagic fever caused by Nairovirus and transmitted by tick vectors and nosocomial human-to-human spread.\n• Cases have been confirmed and reported in India."
+  },
+  {
+    "id": 11,
+    "question": "A woman presents with a positive urine pregnancy test, 1 month after taking the MMR vaccine. At the time of receiving the vaccine, she had been advised to avoid conception. What advice do you give her now?",
+    "options": [
+      "Wait and watch",
+      "Termination of pregnancy mandatory",
+      "Low risk; termination of pregnancy may be considered",
+      "High risk of anomalies; serious consideration for termination"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Accidental immunization with live rubella vaccine during early pregnancy does not warrant termination.\n• Studies of over 200 women inadvertently vaccinated during pregnancy showed no increased incidence of congenital rubella syndrome.\n• The appropriate management is to advise a wait-and-watch approach."
+  },
+  {
+    "id": 12,
+    "question": "While working at a WHO outreach post in Africa, you conduct an educational program about the Zika virus. What family does this virus belong to?",
+    "options": [
+      "Togaviridae",
+      "Flaviviridae",
+      "Bunyaviridae",
+      "Reoviridae"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Zika virus belongs to the family Flaviviridae, genus Flavivirus.\n• It is a mosquito-borne RNA virus primarily transmitted by Aedes mosquitoes."
+  },
+  {
+    "id": 13,
+    "question": "Zika virus is transmitted by:",
+    "options": [
+      "Aedes aegypti",
+      "Culex",
+      "Anopheles",
+      "Phlebotomus papatasii"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Zika virus is primarily transmitted by the bite of infected Aedes aegypti and Aedes albopictus mosquitoes, as well as via sexual contact and transplacentally."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following features do not support a diagnosis of Zika fever?",
+    "options": [
+      "Petechial rash",
+      "Guillain barre syndrome",
+      "Fever with arthralgia",
+      "Conjunctivitis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A petechial rash is characteristic of dengue fever rather than Zika fever.\n• Zika infection typically features a maculopapular rash, conjunctivitis, arthralgia, myalgia, and fever.\n• Guillain-Barré syndrome and fetal microcephaly are known complications of Zika virus infection."
+  },
+  {
+    "id": 15,
+    "question": "The transplacental transmission of the organism given in the image which causes microcephaly is-",
+    "options": [
+      "Nipah",
+      "Zika virus",
+      "CMV",
+      "Rubella"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Congenital Zika syndrome features microcephaly caused by transplacental transmission of the Zika virus from an infected mother.\n• Zika is a mosquito-borne flavivirus transmitted primarily by Aedes aegypti.",
+    "image": "/images/microbiology/ch27_fig3.png"
+  },
+  {
+    "id": 16,
+    "question": "Tropical spastic paraparesis is caused by:",
+    "options": [
+      "Polyomavirus SV40",
+      "Epstein-Barr virus",
+      "Human immunodeficiency virus",
+      "Human T-lymphotropic virus"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Tropical spastic paraparesis / HTLV-1-associated myelopathy (HAM/TSP) is caused by Human T-lymphotropic virus 1 (HTLV-1).\n• HTLV-1 also causes adult T-cell leukemia/lymphoma (ATL), uveitis, and infective dermatitis."
+  },
+  {
+    "id": 17,
+    "question": "What family does the Nipah virus belong to?",
+    "options": [
+      "Paramyxoviridae",
+      "Togaviridae",
+      "Flaviviridae",
+      "Bunyaviridae"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Nipah virus belongs to the family Paramyxoviridae.\n• Togaviridae includes chikungunya virus; Flaviviridae includes yellow fever, dengue, Japanese encephalitis, hepatitis C, and Zika viruses."
+  }
+]

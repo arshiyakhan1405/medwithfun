@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "question": "Sleep apnea is defined as a temporary pause in breathing during sleep lasting at least :",
+    "options": [
+      "30 seconds",
+      "20 seconds",
+      "15 seconds",
+      "10 seconds"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Sleep apnea is clinically defined as an involuntary cessation of airflow during sleep that persists for at least 10 seconds.\n• It is broadly classified into obstructive sleep apnea (characterized by ongoing respiratory effort against an occluded airway) and central sleep apnea (characterized by lack of respiratory effort).\n• Overnight polysomnography (PSG) serves as the gold standard diagnostic investigation for obstructive sleep apnea/hypopnea syndrome (OSAHS)."
+  },
+  {
+    "id": 2,
+    "question": "A patient is referred to the sleep clinic for polysomnography. Which of the following is not a component of it?",
+    "options": [
+      "EEG",
+      "Skeletal muscle activation",
+      "Peripheral pulse oximetry",
+      "Arterial blood gases"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Polysomnography (PSG) is a comprehensive multi-parametric recording system that routinely assesses EEG, EOG (eye movements), EMG (skeletal muscle tone), ECG, respiratory airflow, chest and abdominal effort bands, and pulse oximetry.\n• Arterial blood gas (ABG) analysis is not a standard continuous monitoring component of PSG, though it may be checked separately during daytime wakefulness to exclude daytime hypercapnia and chronic alveolar hypoventilation."
+  },
+  {
+    "id": 3,
+    "question": "A middle-aged obese patient presented with complaints of daytime tiredness and decreased exercise tolerance. Echocardiology revealed reduced ejection fraction. The sleep study showed periods of apnea without respiratory efforts. Which of the following is not true regarding his condition?",
+    "options": [
+      "Transient cessation of neural drive to all respiratory muscles",
+      "Associated with Cheyne Stokes breathing",
+      "Is due to decreased sensitivity to pCO2",
+      "Can be induced by CPAP at high pressure"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical presentation of heart failure with sleep-disordered breathing showing complete absence of respiratory effort defines central sleep apnea (CSA).\n• CSA is driven by heightened (increased) ventilatory sensitivity to arterial pCO2, causing hyperventilation that drives pCO2 below the apneic threshold.\n• High CPAP titration pressures can also trigger central apneas, leading to treatment-emergent or complex sleep apnea."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following drugs is not a risk factor for the development of central sleep apnea?",
+    "options": [
+      "Opioids",
+      "Strychnine",
+      "Barbiturates",
+      "Gelsemium"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Strychnine acts as a spinal cord and central nervous system stimulant (a glycine receptor antagonist), and therefore does not cause respiratory center depression or central sleep apnea.\n• Opioids, high-dose barbiturates, and toxins like Gelsemium are CNS and respiratory depressants that can provoke or worsen central sleep apnea."
+  },
+  {
+    "id": 5,
+    "question": "A patient comes to the sleep clinic and the following pattern is seen on polysomnography. What type of breathing pattern is it?",
+    "options": [
+      "Hyperventilation respiration",
+      "Cheyne-Stokes respiration",
+      "Kussmaul's respiration",
+      "Biot's respiration"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Cheyne-Stokes respiration is characterized by a cyclic crescendo-decrescendo pattern of tidal volume interspersed with central hypopneas or apneas.\n• It typically arises in patients with low cardiac output and congestive heart failure due to delayed circulation time and increased chemoreceptor sensitivity to PaCO2."
+  },
+  {
+    "id": 6,
+    "question": "A 40-year-old man presents with daytime sleepiness and impaired concentration and memory. On examination, his BMI is 41 kg/m2, blood pressure is 160/100 mm of Hg. His awake arterial blood gas analysis is given below. What is the most likely diagnosis?",
+    "options": [
+      "Obstructive sleep apnea",
+      "Narcolepsy",
+      "Obesity hypoventilation syndrome",
+      "Central sleep apnea"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Obesity hypoventilation syndrome (OHS, or Pickwickian syndrome) is diagnosed by the combination of obesity (BMI ≥ 30 kg/m²) and chronic daytime alveolar hypoventilation (awake PaCO2 > 45 mmHg) in the absence of alternative causes for hypoventilation.\n• Compensatory metabolic alkalosis with elevated serum bicarbonate (≥ 27 mEq/L) and hypoxemia are hallmark lab findings.\n• In uncomplicated obstructive sleep apnea or central sleep apnea, awake arterial blood gas values are generally normal."
+  },
+  {
+    "id": 7,
+    "question": "A 55-year-old man is brought to the OPD by his wife for gasping episodes during sleep and excessive daytime sleepiness. She reported that he even dozed off while driving yesterday and nearly caused an accident. He is being treated for hypertension, gastro-oesophageal reflux, and type 2 diabetes. What else would be the ideal therapy for his symptoms?",
+    "options": [
+      "Supplemental oxygenation therapy",
+      "Uvulopalatopharyngoplasty",
+      "Continuous positive airway pressure therapy",
+      "Implantable neuro-stimulation of the hypoglossal nerve"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The history of witnessed apneas, choking/gasping during sleep, severe daytime hypersomnolence, and metabolic comorbidities strongly points to moderate-to-severe obstructive sleep apnea (OSAHS).\n• Continuous positive airway pressure (CPAP) therapy remains the first-line and gold-standard intervention to maintain pharyngeal patency during sleep.\n• Surgical approaches (e.g., UPPP) or hypoglossal nerve stimulation are second-line alternatives reserved for selected patients failing or intolerant to positive airway pressure."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following is not a component of Syndrome Z?",
+    "options": [
+      "Obstructive sleep apnea",
+      "Blood pressure more than 130/85 mmHg",
+      "Fasting triglyceride more than 150mg/dl",
+      "LDL more than 100mg/dl"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Syndrome Z is defined as the coexistence of obstructive sleep apnea (OSA) with metabolic syndrome.\n• The criteria for metabolic syndrome (NCEP ATP III) include abdominal obesity, elevated triglycerides (≥ 150 mg/dL), reduced HDL cholesterol (< 40 mg/dL in men, < 50 mg/dL in women), hypertension (≥ 130/85 mmHg), and elevated fasting glucose (≥ 100 mg/dL).\n• Elevated LDL cholesterol (> 100 mg/dL) is an independent dyslipidemic marker but is not an ATP III diagnostic criterion for metabolic syndrome or Syndrome Z."
+  }
+]

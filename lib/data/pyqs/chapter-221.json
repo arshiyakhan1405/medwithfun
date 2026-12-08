@@ -1,0 +1,283 @@
+[
+  {
+    "id": 1,
+    "question": "A patient with diabetes mellitus for the past 5 years presents with vomiting and abdominal pain. She is non-compliant with medication and appears dehydrated. Investigations revealed a blood sugar value of 500 mg/dL and the presence of ketone bodies. What is the next best step in management?",
+    "options": [
+      "Intravenous fluids with long acting insulin",
+      "Intravenous fluids",
+      "Intravenous insulin",
+      "Intravenous fluids with regular insulin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The patient presents with classic signs of Diabetic Ketoacidosis (DKA): hyperglycemia (500 mg/dL), ketonemia, dehydration, and vomiting.\n• Initial management of DKA requires aggressive volume resuscitation with intravenous fluids combined with short-acting regular insulin.\n• Long-acting insulin is only introduced once the patient resumes eating and oral intake."
+  },
+  {
+    "id": 2,
+    "question": "The cerebrospinal fluid (CSF) specimen of a patient is shown below along with the microscopy. The report shows mononuclear cytosis, elevated proteins, and low sugars. Which of the following is the likely etiology?",
+    "options": [
+      "Tuberculous meningitis",
+      "Aseptic meningitis",
+      "Bacterial meningitis",
+      "Chemical meningitis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical presentation of a CSF sample with a cobweb-like clot, lymphocytic/mononuclear predominance, elevated protein, and low glucose is characteristic of Tuberculous meningitis.\n• Tubercular meningitis typically presents subacutely, often involving cranial nerve palsies due to basal meningeal exudates.\n• Acid-fast bacilli (AFB) can be isolated from the CSF, though culture remains the gold standard.",
+    "image": "/images/pyqs/ch221_fig1.png"
+  },
+  {
+    "id": 3,
+    "question": "A patient diagnosed to be retro-positive was started on highly active antiretroviral therapy (HAART). Which of the following can be used to monitor treatment efficacy?",
+    "options": [
+      "CD4+ T cell count",
+      "Viral load",
+      "p24 antigen",
+      "Viral serotype"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Plasma HIV RNA level (viral load) is the preferred parameter for monitoring treatment efficacy because it directly reflects viral replication and correlates closely with disease progression.\n• Viral load monitoring is more cost-effective and shows a rapid decline within weeks of initiating successful HAART compared to CD4+ T cell counts.\n• While CD4+ counts measure immune status, viral load assesses virological response and detects treatment failure early."
+  },
+  {
+    "id": 4,
+    "question": "A female patient presents to you with a unilateral headache. It is associated with nausea, photophobia, and phonophobia. What is the drug of choice for acute management?",
+    "options": [
+      "Flunarizine",
+      "Sumatriptan",
+      "Propranolol",
+      "Topiramate"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical vignette describes a classic acute migraine attack characterized by unilateral headache, nausea, photophobia, and phonophobia.\n• Triptans (such as sumatriptan), which are 5-HT1B/1D receptor agonists, are the drugs of choice for acute migraine termination due to their cranial vasoconstrictive and anti-nociceptive properties.\n• Flunarizine, propranolol, and topiramate are used for migraine prophylaxis rather than acute attack management."
+  },
+  {
+    "id": 5,
+    "question": "A hypertensive patient who is non-compliant with medication presents to you with sudden onset breathlessness. A chest X-ray was done, which is shown below. How will you manage this patient?",
+    "options": [
+      "Intravenous salbutamol",
+      "Intravenous nitroglycerine",
+      "Nebulization with salbutamol",
+      "Oxygen and antibiotics"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical presentation of sudden breathlessness in a non-compliant hypertensive patient with characteristic X-ray findings points toward acute cardiogenic pulmonary edema.\n• Management includes reducing preload using intravenous nitrates like nitroglycerin or isosorbide dinitrate, alongside loop diuretics and oxygen therapy.\n• Vasodilator therapy rapidly reduces left ventricular filling pressures and improves pulmonary symptoms.",
+    "image": "/images/pyqs/ch221_fig2.png"
+  },
+  {
+    "id": 6,
+    "question": "A patient on anti-depressants presented to you with hypotension. An ECG was done, which showed wide QRS complexes and right axis deviation. How will you manage this patient?",
+    "options": [
+      "Antiarrhythmics",
+      "Intravenous sodium bicarbonate",
+      "Propranolol",
+      "Phenytoin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Wide QRS complexes, right axis deviation, hypotension, and a history of antidepressant use indicate tricyclic antidepressant (TCA) toxicity.\n• TCAs inhibit cardiac sodium channels in a quinidine-like manner, leading to slowed conduction and widened QRS complexes.\n• Intravenous sodium bicarbonate is the primary antidote used to reverse sodium channel blockade and correct systemic acidosis.",
+    "image": "/images/pyqs/ch221_fig3.png"
+  },
+  {
+    "id": 7,
+    "question": "A patient presents to you with fever, night sweats, ptosis, and bilateral facial nerve palsy. Investigations showed leukocytosis and bilateral hilar lymphadenopathy. Which of the following is the most likely diagnosis?",
+    "options": [
+      "Sarcoidosis",
+      "Tuberculosis",
+      "Lymphoma",
+      "Hypersensitive pneumonitis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The triad of bilateral hilar lymphadenopathy, fever, facial nerve palsy, and uveitis or cranial neuropathies points to sarcoidosis (often associated with Heerfordt's syndrome).\n• Sarcoidosis is a multisystem granulomatous disorder commonly presenting with pulmonary infiltrates, lymphadenopathy, and varying constitutional symptoms.\n• Histopathology characteristically reveals non-caseating granulomas with epithelioid cells and multinucleated giant cells."
+  },
+  {
+    "id": 8,
+    "question": "A 35-year-old female patient presents to you with fever, breathlessness, and cough with expectoration. A CT scan was done which is shown below. What is the most likely diagnosis?",
+    "options": [
+      "Consolidation with air bronchogram",
+      "Mediastinal mass",
+      "Pleural effusion",
+      "Diaphragmatic hernia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical picture combined with the provided CT scan suggests acute pneumonia presenting as lobar consolidation.\n• CT findings typically demonstrate homogeneous opacification of a lung segment or lobe with patent airways visible within the consolidated tissue, known as air bronchograms.\n• Lobar pneumonia is most frequently caused by Streptococcus pneumoniae.",
+    "image": "/images/pyqs/ch221_fig4.png"
+  },
+  {
+    "id": 9,
+    "question": "A 25-year-old patient is undergoing tooth extraction for dental caries. Which of the following does not require prophylaxis against infective endocarditis?",
+    "options": [
+      "Prior history of endocarditis",
+      "Atrial septal defect",
+      "Unrepaired cyanotic heart disease",
+      "Prosthetic heart valves"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• According to AHA guidelines, antibiotic prophylaxis for infective endocarditis prior to dental procedures is recommended only for high-risk cardiac conditions.\n• High-risk conditions include prosthetic heart valves, a prior history of infective endocarditis, and unrepaired cyanotic congenital heart disease.\n• Simple atrial septal defects (ASDs) are not considered high-risk lesions and do not warrant routine endocarditis prophylaxis."
+  },
+  {
+    "id": 10,
+    "question": "A patient presents to the emergency department with a history of ingestion of ten tablets of paracetamol. He has developed oliguria and liver function tests show deranged values. Which of the following can be used in the management of this condition?",
+    "options": [
+      "N-acetylcysteine",
+      "Dopamine",
+      "Ursodeoxycholic acid",
+      "Furosemide"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Ingestion of toxic doses of paracetamol leads to the accumulation of NAPQI, which depletes hepatic glutathione stores and causes centrilobular necrosis and renal injury.\n• N-acetylcysteine (NAC) acts as a glutathione precursor and is the specific antidote of choice for paracetamol toxicity, most effective when administered early.\n• NAC helps detoxify NAPQI and prevents severe hepatotoxicity and acute liver failure if given within appropriate time windows."
+  },
+  {
+    "id": 11,
+    "question": "A female patient with a negative urine pregnancy test presents to you with galactorrhea. An MRI was done which revealed a large pituitary tumor. If the patient is not willing for surgery, which of the following is the best drug for treatment?",
+    "options": [
+      "Bromocriptine",
+      "Promethazine",
+      "Octreotide",
+      "Clozapine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The patient's presentation of hyperprolactinemia, galactorrhea, and a pituitary macroadenoma with a negative pregnancy test confirms a prolactinoma.\n• Dopamine agonists such as bromocriptine or cabergoline are the primary medical treatment of choice to shrink prolactin-secreting pituitary adenomas and lower prolactin levels.\n• Surgery is reserved for patients resistant or intolerant to dopamine agonists, or those with severe progressive visual loss."
+  },
+  {
+    "id": 12,
+    "question": "A patient presents to you with an irregularly irregular pulse of 120/minute and a pulse deficit of 20. Which of the following would be the jugular venous pressure (JVP) finding?",
+    "options": [
+      "Absent p wave",
+      "Absent a wave",
+      "Cannon a wave",
+      "Raised JVP with normal waveform"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• An irregularly irregular pulse with a pulse deficit of 20 points strongly toward atrial fibrillation (AF).\n• In atrial fibrillation, coordinated atrial contraction is absent, which means the 'a' wave in the JVP waveform disappears.\n• Similarly, electrocardiograms of patients with AF characteristically lack distinct P waves."
+  },
+  {
+    "id": 13,
+    "question": "A patient with a history of chronic liver disease presents with abdominal distension, jaundice, and pruritus. Ascitic fluid analysis revealed neutrophil count > 650 per cubic mm. What is the most likely diagnosis?",
+    "options": [
+      "Spontaneous bacterial peritonitis",
+      "Malignant ascites",
+      "Tubercular ascites",
+      "Intestinal obstruction"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Spontaneous bacterial peritonitis (SBP) is an acute bacterial infection of ascitic fluid commonly seen in cirrhotic patients.\n• Diagnosis is established by paracentesis showing an ascitic fluid absolute polymorphonuclear neutrophil (PMN) count > 250 cells/cubic mm.\n• Treatment typically involves broad-spectrum antibiotics such as third-generation cephalosporins (e.g., cefotaxime)."
+  },
+  {
+    "id": 14,
+    "question": "Laboratory investigations of a patient being evaluated for jaundice show elevated bilirubin and alkaline phosphatase levels. Levels of the remaining liver enzymes are normal. What is the likely diagnosis?",
+    "options": [
+      "Obstructive jaundice",
+      "Hemolytic jaundice",
+      "Hepatic jaundice",
+      "Prehepatic jaundice"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Elevated conjugated bilirubin and alkaline phosphatase (ALP) out of proportion to transaminases are the hallmark laboratory features of cholestasis or obstructive jaundice.\n• Obstruction of the biliary tract prevents the excretion of conjugated bilirubin and bile salts, causing reflux into the bloodstream.\n• Common causes include choledocholithiasis, biliary strictures, and pancreatic head carcinoma."
+  },
+  {
+    "id": 15,
+    "question": "A woman presents to you with fever, arthralgia, ulcers, fatigue for the past six months, and new-onset hematuria. Urine examination reveals RBC casts and proteinuria. What is the likely diagnosis?",
+    "options": [
+      "Acute interstitial nephritis",
+      "Poststreptococcal glomerulonephritis",
+      "Lupus nephritis",
+      "IgA nephropathy"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The combination of multi-system complaints (fever, arthralgia, oral ulcers, fatigue spanning >6 months) and renal involvement (hematuria, RBC casts, proteinuria) strongly suggests Systemic Lupus Erythematosus (SLE) with renal involvement, i.e., lupus nephritis.\n• Lupus nephritis results from immune complex deposition containing DNA and anti-DNA antibodies within the glomerular basement membrane.\n• Confirmation typically requires serological markers like positive ANA and anti-dsDNA alongside clinical evaluation."
+  },
+  {
+    "id": 16,
+    "question": "An 11-year-old child with a history of streptococcal pharyngitis presents you with fever and arthralgia. There is no past history of rheumatic heart disease or features of carditis or valvular disease. How often is 6,00,000 IU of benzathine penicillin recommended for prophylaxis of rheumatic heart disease?",
+    "options": [
+      "Immediately",
+      "Thrice weekly lifelong",
+      "Once in three weeks for 5 years or till the age of 18, whichever is longer",
+      "Once in three weeks for 10 years or till the age of 25, whichever is longer"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• For secondary prophylaxis of acute rheumatic fever (ARF) without carditis, patients weighing <27 kg should receive 600,000 IU of benzathine penicillin G every 3 weeks.\n• The duration of prophylaxis in patients without carditis is typically for 5 years after the last attack or until age 18, whichever is longer.\n• If carditis is present without residual heart disease, prophylaxis is extended to 10 years or until age 21/25."
+  },
+  {
+    "id": 17,
+    "question": "A man on diuretics presents with weakness. An ECG was done which showed flat T waves and prominent U waves. What is the most likely diagnosis?",
+    "options": [
+      "Hypokalemia",
+      "Hyperkalemia",
+      "Hypomagnesemia",
+      "Hypernatremia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Hypokalemia is defined as a serum potassium concentration below 3.5 mEq/L, frequently caused by the use of potassium-wasting diuretics.\n• Typical ECG changes of hypokalemia include flattened or inverted T waves, ST-segment depression, and prominent U waves.\n• Clinical manifestations include muscle weakness, fatigue, cardiac arrhythmias, and paralytic ileus."
+  },
+  {
+    "id": 18,
+    "question": "A male patient presents to the emergency department. The arterial blood gas report is as follows: pH, 7.2; pCO2, 81mm Hg; and HCO3, 40 meq/L. Which of the following is the most likely diagnosis?",
+    "options": [
+      "Respiratory alkalosis",
+      "Metabolic acidosis",
+      "Respiratory acidosis",
+      "Metabolic alkalosis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A low pH (7.2) combined with a significantly elevated pCO2 (81 mm Hg) indicates a primary respiratory acidosis.\n• The elevated bicarbonate level (40 mEq/L) represents a compensatory metabolic response (renal retention of HCO3) seen in chronic hypercapnia.\n• Respiratory acidosis occurs due to alveolar hypoventilation resulting from conditions like severe COPD, neuromuscular weakness, or drug overdose."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following is not seen in MEN 2B syndrome?",
+    "options": [
+      "Megacolon",
+      "Parathyroid adenoma",
+      "Mucosal neuroma",
+      "Marfanoid habitus"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Multiple Endocrine Neoplasia type 2B (MEN 2B) is characterized by medullary thyroid carcinoma, pheochromocytoma, mucosal neuromas, and a marfanoid habitus.\n• Unlike MEN 2A, parathyroid adenomas and primary hyperparathyroidism are characteristically absent in MEN 2B.\n• MEN 2B is caused by specific gain-of-function mutations in the RET proto-oncogene and presents with an aggressive clinical course."
+  },
+  {
+    "id": 20,
+    "question": "A patient with coronary artery disease presents to you with chest pain and palpitations. The ECG is shown below. Which of the following can be used in the management?",
+    "options": [
+      "Oral metoprolol",
+      "Oral amiodarone",
+      "Intravenous amiodarone",
+      "Intravenous metoprolol"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical scenario and ECG findings of wide QRS tachycardia without P waves point to ventricular tachycardia (VT).\n• In a hemodynamically stable patient with an underlying history of coronary artery disease, intravenous amiodarone is the antiarrhythmic drug of choice.\n• Unstable VT requires immediate synchronized electrical cardioversion.",
+    "image": "/images/pyqs/ch221_fig5.png"
+  },
+  {
+    "id": 21,
+    "question": "Multidrug-resistant (MDR) tuberculosis shows resistance to which of the following drugs?",
+    "options": [
+      "Isoniazid, rifampicin, and fluoroquinolone",
+      "Fluoroquinolones",
+      "Isoniazid and rifampicin",
+      "Isoniazid, rifampicin, and kanamycin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Multidrug-resistant tuberculosis (MDR-TB) is defined as tuberculosis resistant to at least both of the two most powerful first-line anti-TB drugs: isoniazid and rifampicin.\n• Resistance to these primary agents complicates treatment regimens, requiring longer durations and specialized second-line drugs (e.g., fluoroquinolones, bedaquiline).\n• Rapid molecular tests like GeneXpert are used to detect mutations (such as rpoB gene mutations) responsible for drug resistance."
+  },
+  {
+    "id": 22,
+    "question": "A patient presents to you with fever, jaundice, and malaise. What is the most likely diagnosis based on the serology reports given below?",
+    "options": [
+      "Acute hepatitis B",
+      "Acute hepatitis C",
+      "Chronic hepatitis B",
+      "Chronic hepatitis C"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The presence of HBsAg and IgM anti-HBc antibodies, in the absence of anti-HBs and anti-HCV, is the hallmark serological profile of acute Hepatitis B infection.\n• Acute hepatitis B presents with prodromal constitutional symptoms followed by jaundice, marked transaminase elevations, and hepatomegaly.\n• Most immunocompetent adults clear the virus spontaneously, while persistence beyond 6 months indicates chronic infection."
+  },
+  {
+    "id": 23,
+    "question": "A child presents to the emergency department with a history of ingestion of 10-20 ferrous sulfate tablets. Arterial blood gas revealed acidosis. Which of the following can be used in the management of this condition?",
+    "options": [
+      "Deferoxamine",
+      "Activated charcoal",
+      "Dimercaprol",
+      "Penicillamine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Acute iron poisoning from ferrous sulfate ingestion can cause severe gastrointestinal corrosion, systemic toxicity, metabolic acidosis, and cardiovascular collapse.\n• Deferoxamine is the specific iron-chelating agent used parenterally to bind free iron and facilitate its excretion in urine during severe toxicity.\n• Activated charcoal is ineffective in binding iron, making chelation therapy with deferoxamine crucial for moderate-to-severe intoxications."
+  }
+]

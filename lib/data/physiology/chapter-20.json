@@ -1,0 +1,221 @@
+[
+  {
+    "id": 1,
+    "question": "A healthy 25-year-old software engineer participates in a 10-km charity run. Which of the following muscle does this person use during expiration?",
+    "options": [
+      "Diaphragm",
+      "Internal intercostals and abdominal recti",
+      "Diaphragm and External intercostals",
+      "Diaphragm and Internal intercostals"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Strenuous exercise requires the recruitment of accessory muscles of respiration.\n• Primary inspiratory muscles include the diaphragm and external intercostals.\n• Accessory expiratory muscles include the internal intercostals and abdominal recti (e.g., rectus abdominis, internal and external obliques, transversus abdominis)."
+  },
+  {
+    "id": 2,
+    "question": "The intrapleural pressure is______",
+    "options": [
+      "Always positive",
+      "Sometimes positive and sometimes negative",
+      "Negative except in forced expiration",
+      "Negative at apex but positive at base"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Intrapleural pressure is usually negative (approximately -2.5 mmHg or -3.4 cm H2O).\n• During normal inspiration, it becomes even more negative (approximately -6 mmHg).\n• During forced expiration, contraction of expiratory muscles increases intrapleural pressure to a positive value.\n• Intrapleural pressure is the pressure of fluid in the thin space between the visceral and parietal pleura."
+  },
+  {
+    "id": 3,
+    "question": "The intrapleural pressure is negative both during inspiration and expiration because______",
+    "options": [
+      "Intrapulmonary pressure is negative",
+      "Thoracic cage and lung recoil in opposite direction",
+      "Transpulmonary pressure determines negativity",
+      "Surfactant prevents lung collapse"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Two primary factors lead to a subatmospheric or negative intrapleural pressure:\n• The lungs, with their elastic properties, tend to collapse while the chest wall tends to spring outward, creating a vacuum in the intrapleural space.\n• The continuous suction of excess fluid into the lymphatic channels maintains this negative pressure.\n• In pneumothorax, air enters the pleural space, causing intrapleural pressure to rise to zero, leading to lung collapse."
+  },
+  {
+    "id": 4,
+    "question": "The intrapleural pressure (cm of H2O) at the beginning of inspiration is around",
+    "options": [
+      "-3.4",
+      "-2.5",
+      "0",
+      "+2.5"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The normal intrapleural pressure at the beginning of inspiration is about -3.4 cm H2O (-2.5 mmHg).\n• During normal inspiration, expansion of the chest cage pulls outward on the lungs with greater force, creating a more negative pressure.\n• At the peak of normal inspiration, it reaches about -8.15 cm H2O (-5.4 mm Hg).\n• Note: 1 mm Hg = 1.36 cm H2O."
+  },
+  {
+    "id": 5,
+    "question": "With reference to atmospheric pressure, what is the alveolar pressure at the end of normal inspiration (in cms of H2O)?",
+    "options": [
+      "+1.0",
+      "0",
+      "-1.0",
+      "-6.0"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• At the end of inspiration, alveolar pressure is zero with reference to atmospheric pressure because no air is moving in or out of the lungs.\n• During inspiration, the diaphragm contracts, increasing thoracic volume and decreasing intrapulmonary pressure (Boyle's law: P x V = constant).\n• Halfway through inspiration, alveolar pressure falls below atmospheric pressure (-1 cm H2O), driving airflow into the lungs until equilibration.\n• During expiration, alveolar pressure rises to about +1 cm H2O."
+  },
+  {
+    "id": 6,
+    "question": "The transpulmonary pressure is the pressure difference between ______",
+    "options": [
+      "Intrapleural and atmospheric pressure",
+      "Intra alveolar and intrapleural pressure",
+      "Intrapulmonary and atmospheric pressure",
+      "None of the above"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Transpulmonary pressure is intra-alveolar pressure minus intrapleural pressure (Mnemonic TAP: Transpulmonary pressure = Alveolar pressure - Pleural pressure).\n• It represents the pressure difference between the alveoli and the outer surfaces of the lungs, measuring the elastic forces that tend to collapse the lungs at each instant of respiration (recoil pressure)."
+  },
+  {
+    "id": 7,
+    "question": "A man inspires 1000ml from a spirometer. The intrapleural pressure was -4cm H2O before inspiration and -12cm H2O at the end of inspiration. What is the compliance of lungs?(ml/cm H2O)?",
+    "options": [
+      "50",
+      "100",
+      "125",
+      "150"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Compliance is the change in volume per unit change in pressure (C = delta V / delta P).\n• In this case, delta V = 1000 mL and delta P = -12 - (-4) = -8 cm H2O.\n• The minus sign indicates pressure has fallen by 8 cm H2O at the end of inspiration.\n• Compliance = 1000 / 8 = 125 mL/cm H2O."
+  },
+  {
+    "id": 8,
+    "question": "A 22-year-old woman has pulmonary compliance of 0.2 L/cm H2O and an alveolar pressure of 4 cmH2O and an intrapleural pressure of -5 cmH2O at the beginning of inspiration. What is the transpulmonary pressure (in cmH2O) when this woman inhales 600mL of air ?",
+    "options": [
+      "5",
+      "1",
+      "12",
+      "10"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Transpulmonary pressure (Ptp) = Alveolar pressure (Palv) - Intrapleural pressure (Pip).\n• Initial Ptp = 4 cmH2O - (-5 cmH2O) = 9 cmH2O.\n• Given pulmonary compliance is 0.2 L/cmH2O (or 200 mL/cmH2O), expanding the lungs by 600 mL requires an increase in Ptp of 600 mL / 200 mL/cmH2O = 3 cmH2O.\n• Final transpulmonary pressure = Initial Ptp + change in Ptp = 9 cmH2O + 3 cmH2O = 12 cmH2O."
+  },
+  {
+    "id": 9,
+    "question": "Compared to a gas-ventilated lung, a liquid-ventilated lung ______",
+    "options": [
+      "Has reduced airway resistance",
+      "Has increased residual volume",
+      "Is more compliant",
+      "Has more hysteresis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A liquid-ventilated (saline-filled) lung is more compliant compared to a gas-ventilated lung because compliance is a measure of distensibility.\n• In a gas-filled lung, surface tension and elastic recoil forces act to collapse the alveoli and reduce compliance.\n• When filled with saline, there is no air-fluid interface, eliminating surface tension and increasing compliance.\n• The pressure-volume curve obtained with saline measures only tissue elasticity, and hysteresis is absent in saline-generated curves."
+  },
+  {
+    "id": 10,
+    "question": "The factor responsible for hysteresis is ______",
+    "options": [
+      "Elastic recoil",
+      "Surfactant",
+      "Negative intrapleural pressure",
+      "All of the above"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Hysteresis refers to the difference between inflation and deflation curves in a pressure-volume loop.\n• The alveolar surfactant layer reduces surface tension during deflation, contributing to hysteresis.\n• Surfactant and alveolar surface forces are the primary determinants."
+  },
+  {
+    "id": 11,
+    "question": "The diagram below shows the pressure-volume curves for 3 different lungs. Which of the following is the best representation of compliance between the three lungs?",
+    "options": [
+      "A<B<C",
+      "B>A>C",
+      "B>C>A",
+      "C>A>B"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Compliance is represented by the slope of the pressure-volume curve (change in volume per change in pressure).\n• Curve B is the steepest (highest compliance), followed by curve A (normal), and curve C is the flattest (stiffest, lowest compliance).\n• Therefore, compliance order is B > A > C.",
+    "image": "/images/physiology/ch20_fig1.png"
+  },
+  {
+    "id": 12,
+    "question": "In the pressure-volume graph shown below, compliance of lung is represented by ______.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "None of the above"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• In combined chest wall and lung pressure-volume diagrams, curve A represents the compliance of the chest wall alone.\n• Curve B represents the compliance of the lungs alone.\n• Curve C represents the combined compliance of the lung and chest wall.",
+    "image": "/images/physiology/ch20_fig2.png"
+  },
+  {
+    "id": 13,
+    "question": "What is specific compliance of lung?",
+    "options": [
+      "Compliance/FRC",
+      "FRC/Compliance",
+      "Compliance/TLC",
+      "Compliance/TV"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Specific compliance is defined as lung compliance divided by the functional residual capacity (FRC).\n• It accounts for the size-dependency of compliance, allowing comparison between lungs of different sizes."
+  },
+  {
+    "id": 14,
+    "question": "Work done in quiet breathing is (kg-m/min)______",
+    "options": [
+      "0.1",
+      "0.5",
+      "10",
+      "2"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The normal total work of quiet breathing ranges from 0.3 to 0.8 kg-m/min.\n• Option 0.5 kg-m/min falls right within this standard range.\n• Energy cost of breathing normally accounts for less than 3% of total resting energy expenditure."
+  },
+  {
+    "id": 15,
+    "question": "Work of breathing is mostly due to______",
+    "options": [
+      "Surface tension elasticity",
+      "Tissue elasticity",
+      "Viscous resistance",
+      "Airway resistance"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Elastic or compliance work accounts for about 65% of the total work of breathing.\n• Surface tension elasticity (two-thirds of elastic work) and tissue elasticity (one-third) make up this majority.\n• Non-elastic resistance accounts for the remaining 35%."
+  },
+  {
+    "id": 16,
+    "question": "If the lung is allowed to undergo elastic recoil without the chest wall, the resultant volume of the lung would be?",
+    "options": [
+      "Minimum volume",
+      "Zero",
+      "Functional residual capacity",
+      "Residual volume"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Without the opposing outward pull of the chest wall, the lung's inward elastic recoil would collapse it completely to its minimal absolute volume.\n• At FRC, the outward pull of the chest wall exactly balances the inward recoil of the lungs."
+  },
+  {
+    "id": 17,
+    "question": "Difference in trajectory between inspiratory loop and the expiratory loop in the curve is due to:",
+    "options": [
+      "Difference in alveolar pressure during inspiration and expiration",
+      "Difference in conc. of surfactant during inspiration and expiration",
+      "Difference in airway resistance during inspiration and expiration",
+      "Inspiration is active and expiration is passive"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The difference between inflation and deflation pathways is known as hysteresis.\n• It occurs due to the changing concentration and surface-area distribution of surfactant at the air-water interface during lung volume changes."
+  },
+  {
+    "id": 18,
+    "question": "The following diagram shows the depth of respiration of a 45-year old man who suffered a head injury in an automobile accident. Identify the pattern of breathing.",
+    "options": [
+      "Apnea",
+      "Biot breathing",
+      "Cheyne-Stokes breathing",
+      "Hyperpnea"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Cheyne-Stokes breathing is characterized by cyclical periods of gradually increasing and then decreasing depth/rate of respiration, separated by regular periods of apnea.\n• It is commonly seen in patients with severe brain damage, heart failure, or uremia.",
+    "image": "/images/physiology/ch20_fig3.png"
+  }
+]

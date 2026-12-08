@@ -1,0 +1,233 @@
+[
+  {
+    "id": 1,
+    "question": "An old woman presents with a persistent productive cough and clubbing. On auscultation, wheeze and crackles are present. There is no history of fever. Which of the following is the investigation of choice to confirm the diagnosis?",
+    "options": [
+      "HRCT",
+      "CECT",
+      "Helical CT",
+      "Spiral CT"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• HRCT is the investigation of choice and is most specific for diagnosing bronchiectasis.\n• Bronchiectasis is a suppurative lung disease characterized by abnormal and irreversible dilatation of bronchi due to destruction of the bronchial wall and surrounding supporting tissues.\n• Ried's classification divides bronchiectasis into cylindrical/tubular, saccular/varicose, and cystic types."
+  },
+  {
+    "id": 2,
+    "question": "A 30-year-old woman is admitted to the hospital with a fever and cough. She has a history of repeated chest infections for several years and coughs up yellow-green purulent sputum with some streaky hemoptysis. What could be the underlying condition based on the CT given below?",
+    "options": [
+      "Cystic fibrosis",
+      "Tuberculosis",
+      "Amyloidosis",
+      "Lung abscess"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical scenario and CT showing signet ring sign is suggestive of bronchiectasis which can be due to cystic fibrosis.\n• A history of repeated chest infections is a strong indicator of cystic fibrosis and a major risk factor for bronchiectasis.",
+    "image": "/images/medicine/ch45_fig1.png"
+  },
+  {
+    "id": 3,
+    "question": "Which of the following is an unlikely complication in patients with bronchiectasis?",
+    "options": [
+      "Cor pulmonale",
+      "Amyloidosis",
+      "Lung cancer",
+      "Empyema"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Lung cancer is not a known complication of bronchiectasis.\n• Complications of bronchiectasis include massive hemoptysis, empyema, lung abscess, respiratory failure, pulmonary hypertension, cor pulmonale, and secondary amyloidosis (AA type)."
+  },
+  {
+    "id": 4,
+    "question": "A 58-year-old white man presents with a 6-month history of productive cough, weight loss, fever, and night sweats. HRCT shows a cluster of grapes appearance. A biopsy shows features of a non-tuberculous mycobacterial infection. Cystic fibrosis is ruled out. Which of the following drugs is not to be used in the treatment regimen?",
+    "options": [
+      "Macrolide",
+      "Ethambutol",
+      "Bronchodilators",
+      "Mucolytic dornase"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Mucolytic dornase is recommended routinely in cystic fibrosis-related bronchiectasis, but not in non-CF bronchiectasis.\n• Macrolides (azithromycin or clarithromycin) combined with rifampicin and ethambutol are used in the treatment of non-CF bronchiectasis."
+  },
+  {
+    "id": 5,
+    "question": "A college student presents with complaints of fever, chronic productive cough, steatorrhea. There is a past history of recurrent lung infections and multiple hospitalizations with similar complaints. Which of the following is false about this condition?",
+    "options": [
+      "An autosomal-recessive disorder",
+      "Abnormality in CFTR gene leads to defective calcium transport",
+      "Most common mutation is F508 deletion",
+      "Males have infertility in adult life"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Cystic fibrosis is caused by abnormalities in the CFTR gene leading to defective chloride transport, not calcium transport.\n• It is an autosomal recessive disorder affecting exocrine glands.\n• F508 deletion is the most common mutation.\n• Males have infertility due to congenital absence of bilateral vas deferens."
+  },
+  {
+    "id": 6,
+    "question": "A 17-year-old boy presents to the clinic with an acute respiratory tract infection. He has a history of asthma associated with recurrent respiratory tract infections and sinusitis. Genetic testing in childhood had revealed CFTR mutations. Which of the following is likely to be decreased in this patient?",
+    "options": [
+      "Sweat chloride",
+      "Serum bicarbonate level",
+      "Sperm count",
+      "Immunoreactive trypsinogen"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• In patients with cystic fibrosis, sperm count is most likely to be decreased due to congenital absence of bilateral vas deferens and obstructive azoospermia.\n• Sweat chloride levels are elevated, serum bicarbonate is increased, and immunoreactive trypsinogen levels are increased."
+  },
+  {
+    "id": 7,
+    "question": "A young boy is being evaluated for cystic fibrosis. Sweat chloride shows values of 38 and 44 mEq/L (normal<40). What is the next best test to confirm the diagnosis of cystic fibrosis?",
+    "options": [
+      "72-hour fecal fat",
+      "Immunoreactive trypsinogen levels",
+      "DNA analysis",
+      "Trans epithelial nasal potential difference"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• DNA analysis is used to confirm the diagnosis of cystic fibrosis in patients with equivocal or borderline normal sweat chloride values."
+  },
+  {
+    "id": 8,
+    "question": "A 15-year-old boy has been having recurrent hospitalizations for infections, since 2 years of age. After a detailed evaluation, a diagnosis of Kartagener's syndrome was made. Which of the following features is not a component of the triad seen in this condition?",
+    "options": [
+      "Situs inversus totalis",
+      "Chronic sinusitis",
+      "Male infertility",
+      "Bronchiectasis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Male infertility is typical in Kartagener syndrome due to asthenospermia, but it is not formally part of the classic triad.\n• The classic triad consists of situs inversus, chronic sinusitis, and bronchiectasis."
+  },
+  {
+    "id": 9,
+    "question": "Infertility in Kartagener's syndrome is due to which of the following?",
+    "options": [
+      "Oligospermia",
+      "Asthenospermia",
+      "Undescended testes",
+      "Epididymis obstruction"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Infertility in Kartagener's syndrome is due to asthenospermia (immotile spermatozoa caused by impaired sperm flagella function due to dynein arm defects)."
+  },
+  {
+    "id": 10,
+    "question": "Which is the most common cause of lung abscess?",
+    "options": [
+      "Tuberculosis",
+      "Pneumonia",
+      "Aspirated oropharyngeal secretion",
+      "Sepsis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The most common cause of primary lung abscess is aspiration of oropharyngeal secretions.\n• Lung abscesses are divided into primary (usually from aspiration) and secondary (arising in the setting of underlying conditions or systemic disease)."
+  },
+  {
+    "id": 11,
+    "question": "A bed-ridden patient with a Ryles tube tried to pull out the tube. This led to aspiration following which he developed fever with chills and cough. X-ray findings were suggestive of lung abscess. Which of the following pathogens is unlikely to have caused it?",
+    "options": [
+      "Bacteroides",
+      "Streptococcus milleri",
+      "Microaerophilic streptococci",
+      "Staphylococcus aureus"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Staphylococcus aureus is involved in secondary lung abscesses or embolic lesions, whereas primary abscesses due to aspiration are caused by anaerobes like Bacteroides, Streptococcus milleri, and microaerophilic streptococci."
+  },
+  {
+    "id": 12,
+    "question": "A 64-year-old man was admitted to the emergency department after being found unconscious due to alcohol intoxication. On physical examination, his dental hygiene was poor. Chest auscultation revealed fixed amphoric breath sounds over the right hemithorax. Which of the following lung lobes is most likely to be affected?",
+    "options": [
+      "Posterior upper lobe",
+      "Anterior upper lobe",
+      "Apical upper lobe",
+      "Posterior lower lobe"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The posterior upper lobe and superior lower lobe are most commonly affected in primary lung abscesses due to aspiration because of dependent positioning when supine."
+  },
+  {
+    "id": 13,
+    "question": "A middle-aged man presents with persistent fever and productive cough for 6 weeks with night sweats and anemia. The following is his CXR. What is the likely diagnosis?",
+    "options": [
+      "Carcinoma Lung",
+      "Tuberculosis",
+      "Emphysematous bullae",
+      "Lung abscess"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical presentation along with CXR demonstrating air-fluid level is classic for a lung abscess.",
+    "image": "/images/medicine/ch45_fig2.png"
+  },
+  {
+    "id": 14,
+    "question": "A 60-year-old male patient presented with 2 weeks of productive cough, fever, and shortness of breath. A chest radiogram was done as shown below. Which of the following is the most appropriate therapy for him?",
+    "options": [
+      "Cephalexin",
+      "Ciprofloxacin",
+      "Clindamycin",
+      "Vancomycin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Clindamycin is the drug of choice for treating lung abscesses caused by oral anaerobes.\n• When contraindicated, a combination of penicillin and metronidazole is used.",
+    "image": "/images/medicine/ch45_fig3.png"
+  },
+  {
+    "id": 15,
+    "question": "A patient with fever, productive cough, night sweats, and clubbing is diagnosed with lung abscess. Which of the following is an unlikely complication of this condition?",
+    "options": [
+      "Bronchiectasis",
+      "Brain abscess",
+      "Lung carcinoma",
+      "Hemoptysis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Lung carcinoma is not a complication of lung abscess; lung cancer can sometimes cavitate and mimic an abscess, but abscesses are not premalignant."
+  },
+  {
+    "id": 16,
+    "question": "What is the most common presentation of inhalational anthrax?",
+    "options": [
+      "Atypical pneumonia",
+      "Hemorrhagic mediastinitis",
+      "Lung abscess",
+      "Broncho pulmonary pneumonia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Hemorrhagic mediastinitis is the most common presentation of inhalational anthrax, seen in about 38% of patients."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following is not a common feature of allergic bronchopulmonary aspergillosis?",
+    "options": [
+      "Distal bronchiectasis",
+      "Cough",
+      "Wheezing",
+      "Raised serum IgE levels"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Central bronchiectasis is a characteristic feature of allergic bronchopulmonary aspergillosis (ABPA), not distal bronchiectasis."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following tests is not used to diagnose a patient with suspected allergic bronchopulmonary aspergillosis?",
+    "options": [
+      "Peripheral eosinophilia",
+      "Serum IgE > 1000 IU/ml",
+      "Positive skin prick test",
+      "Culture of Aspergillus fumigatus from sputum"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Sputum culture for Aspergillus fumigatus has low sensitivity and is not a diagnostic criterion for ABPA.\n• Diagnosis is serological, based on high serum IgE, positive skin prick test, specific antibodies, and peripheral eosinophilia."
+  },
+  {
+    "id": 19,
+    "question": "A patient with acute myeloid leukemia undergoes induction therapy and develops a cough and fever. Chest imaging reveals a halo sign, and autopsy shows pulmonary histopathology with invasion of blood vessels by fungal hyphae. Which of the following statements is false regarding this condition?",
+    "options": [
+      "Fungal hyphae are broad and aseptate",
+      "Yeast forms are not seen in infected tissue",
+      "Most of the patients are asymptomatic",
+      "Exposure to hay barns is a risk factor"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical scenario describes invasive aspergillosis.\n• Aspergillus species exhibit narrow, septate hyphae that branch at 45-degree angles, making the statement about broad and aseptate hyphae incorrect.\n• Yeast forms are typically absent in infected tissues.\n• Risk factors include exposure to high concentrations of conidia found in construction sites, hay barns, and composts.\n• Clinical manifestations can range from being asymptomatic to presenting with fever, cough, chest discomfort, and hemoptysis."
+  }
+]

@@ -1,0 +1,461 @@
+[
+  {
+    "id": 1,
+    "question": "An 18-year-old girl with the diagnosis of acute promyelocytic leukemia was treated medically. She developed fever and tachypnea and a chest X-ray showed pulmonary infiltrates. What drug should she be given next?",
+    "options": [
+      "Cytarabine",
+      "Dexamethasone",
+      "Doxorubicin",
+      "Methotrexate"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario describes APL differentiation syndrome, an adverse effect of all-trans-retinoic acid (ATRA).\n• Management involves glucocorticoids like dexamethasone along with supportive measures and temporary discontinuation of ATRA in severe cases."
+  },
+  {
+    "id": 2,
+    "question": "A 50-year-old man was brought to the emergency in an unconscious state. He had a fever for the past two days and is a known case of severe COPD. His ECG is given below. What is the most likely diagnosis?",
+    "options": [
+      "Ventricular tachycardia",
+      "Multifocal atrial tachycardia",
+      "Atrial fibrillation",
+      "Atrial tachycardia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The combination of chronic pulmonary disease and an ECG showing varying P wave morphologies is characteristic of multifocal atrial tachycardia (MAT).\n• MAT is defined by at least 3 distinct P-wave morphologies and narrow QRS complexes with irregular RR intervals, commonly seen in patients with acute illness or severe pulmonary disease.",
+    "image": "/images/pyqs/ch212_fig1.png"
+  },
+  {
+    "id": 3,
+    "question": "Infertility in Kartagener's syndrome is due to which of the following?",
+    "options": [
+      "Oligospermia",
+      "Asthenospermia",
+      "Undescended testes",
+      "Epididymis obstruction"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Kartagener's syndrome is a type of primary ciliary dyskinesia presenting with situs inversus, chronic sinusitis, and bronchiectasis.\n• Infertility is caused by asthenospermia due to immotile spermatozoa resulting from impaired sperm flagella (dynein arm defect), not azoospermia."
+  },
+  {
+    "id": 4,
+    "question": "Calculate the GCS Score in an intubated patient, with findings of eye movements to pain and abnormal flexion?",
+    "options": [
+      "E2VTM4",
+      "E2VTM3",
+      "E2V1M3",
+      "E2VNTM3"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Eye opening to pain is scored as E2.\n• For an intubated patient, the verbal component is designated as 'not testable' (VNT).\n• Abnormal flexion is scored as M3, making the complete score E2VNTM3."
+  },
+  {
+    "id": 5,
+    "question": "Two brothers were arguing over a property dispute when the elder of the two complained of chest pain and collapsed and was later declared brought dead by the hospital. His family says he was previously healthy and there was no similar disease in the family members. What is the likely diagnosis?",
+    "options": [
+      "Infective cardiomyopathy",
+      "Takotsubo cardiomyopathy",
+      "Dilated cardiomyopathy",
+      "Hypertrophic cardiomyopathy"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The acute presentation of heart failure and chest pain in a previously healthy individual under extreme emotional stress strongly suggests Takotsubo cardiomyopathy (broken heart syndrome).\n• It is characterized by transient apical ballooning and basal hypercontraction due to a catecholamine surge."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following is used in the treatment of late cardiovascular syphilis?",
+    "options": [
+      "Benzathine penicillin 2.4 million units weekly for three weeks",
+      "Benzathine penicillin 2.4 million units as single dose",
+      "Benzathine penicillin 12-24 million units for 21 days",
+      "Tetracycline 2g daily"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Late cardiovascular syphilis is treated with Benzathine penicillin G 2.4 million units intramuscularly weekly for 3 consecutive weeks.\n• Note that 'mU' stands for million units, not milli-units."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following drugs is commonly used for treating community-acquired pneumonia in OPD?",
+    "options": [
+      "Vancomycin",
+      "Ceftriaxone",
+      "Azithromycin",
+      "Streptomycin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Outpatient management of community-acquired pneumonia (CAP) in previously healthy patients without recent antibiotic use includes macrolides like azithromycin or clarithromycin, or doxycycline."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following is not a component of Syndrome Z?",
+    "options": [
+      "Obstructive sleep apnea",
+      "Blood pressure more than 130/85 mmHg",
+      "Fasting triglyceride more than 150mg/dl",
+      "LDL more than 100mg/dl"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Syndrome Z is the combination of obstructive sleep apnea and metabolic syndrome.\n• Metabolic syndrome diagnostic criteria include central obesity, hypertriglyceridemia, low HDL, hypertension, and high fasting glucose; LDL level is not part of the criteria."
+  },
+  {
+    "id": 9,
+    "question": "A patient with a history of a backache for 10 days, has now presented with sudden onset difficulty in micturition and defaecation. There was no history of a cough or fever previously. What is the diagnosis?",
+    "options": [
+      "Pott's Spine",
+      "Guillain Barre Syndrome",
+      "Cauda Equina Syndrome",
+      "Multiple Sclerosis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The combination of low back pain, lower limb weakness, areflexia, saddle anesthesia, and urinary/bowel dysfunction points to cauda equina syndrome.\n• It involves injury to multiple lumbosacral nerve roots below the spinal cord termination, commonly caused by a ruptured lumbar intervertebral disc."
+  },
+  {
+    "id": 10,
+    "question": "A 40-year-old male chronic smoker presents to the AIIMS OPD with fever, fatigue, yellow-colored urine, and clay-colored stools. For the past few days, he has developed an aversion to cigarette smoking. On examination icterus was present. What investigations would you advise to rule out acute viral hepatitis? Liver function test results are given below:",
+    "options": [
+      "HBsAg, IgM antiHBC, AntiHCV, AntiHEV",
+      "AntiHAV, HBsAg, IgM antiHBc, AntiHCV",
+      "HBsAg, IgM antiHBc, AntiHDV, AntiHCV, Anti HEV",
+      "AntiHAV, IgM antiHBc, AntiHCV, AntiHEV"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Clinical presentation indicates acute viral hepatitis, for which standard initial panels test for Hepatitis A, B, and C.\n• Recommended screening tests include Anti-HAV, HBsAg, IgM anti-HBc, and Anti-HCV."
+  },
+  {
+    "id": 11,
+    "question": "A 22-year-old man presented with diarrhea and intolerance to dairy products. On investigation, he was found to have a lactose deficiency. Which of the following agents is least likely to cause symptoms of lactose intolerance?",
+    "options": [
+      "Condensed Milk",
+      "Skimmed Milk",
+      "Yogurt",
+      "Ice Cream"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Yogurt contains lactobacillus bacteria which produce lactase and help break down lactose, making it generally well-tolerated by individuals with lactose intolerance."
+  },
+  {
+    "id": 12,
+    "question": "What is the most likely causative organism of ventilator-associated pneumonia among the following?",
+    "options": [
+      "Clostridium",
+      "Klebsiella",
+      "Acinetobacter",
+      "Hemophilus"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Among the choices provided, Acinetobacter species is one of the most frequently isolated bacterial pathogens in ventilator-associated pneumonia (VAP) occurring >48 hours after intubation."
+  },
+  {
+    "id": 13,
+    "question": "The arterial blood gas findings of a patient are pH = 7.12, pCO2 = 50, HCO3 = 28. What is the diagnosis?",
+    "options": [
+      "Respiratory acidosis with metabolic compensation",
+      "Metabolic acidosis with respiratory compensation",
+      "Respiratory alkalosis with metabolic compensation",
+      "Metabolic alkalosis with respiratory compensation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• pH of 7.12 indicates acidemia.\n• Elevated pCO2 (50 mmHg) points to a primary respiratory acidosis.\n• Elevated HCO3 (28 mEq/L) reflects renal metabolic compensation."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following drugs is not used in rheumatoid arthritis?",
+    "options": [
+      "Febuxostat",
+      "Leflunomide",
+      "Etanercept",
+      "Methotrexate"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Febuxostat is a xanthine oxidase inhibitor used for lowering uric acid in gout, not for managing rheumatoid arthritis."
+  },
+  {
+    "id": 15,
+    "question": "A middle-aged woman with a history of constipation, dry skin and menorrhagia presents to the ER with altered sensorium, non-pitting edema, hypothermia, bradycardia, and hypotension. What is the most likely diagnosis?",
+    "options": [
+      "Septic shock",
+      "Cardiogenic shock",
+      "Myxedema coma",
+      "Hypoglycemia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The classic history of longstanding hypothyroidism combined with altered sensorium, hypothermia, bradycardia, and non-pitting edema indicates myxedema coma."
+  },
+  {
+    "id": 16,
+    "question": "An elderly diabetic and hypertensive patient was carried to the emergency room in a comatose state. On examination, the blood pressure was 170/100 mmHg and pulse rate was >100/min. Plantar reflex was bilateral extensor. What is the next step to do?",
+    "options": [
+      "Check blood sugar level",
+      "Give antihypertensive",
+      "IV mannitol",
+      "CT brain"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Metabolic and toxic encephalopathies are among the most common and reversible causes of coma.\n• Checking blood sugar levels immediately helps rule out life-threatening hypoglycemia or hyperglycemic crises first."
+  },
+  {
+    "id": 17,
+    "question": "A 60-year-old patient came with a history of hyponatremia. He was treated by a large volume of hypertonic fluids over 24 hours following which the patient developed quadriparesis. What is the most likely cause for this patient's condition?",
+    "options": [
+      "Brain infarct",
+      "Brainstem injury",
+      "Central pontine myelinolysis",
+      "Rare cause of hypernatremia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Rapid correction of chronic hyponatremia causes osmotic demyelination syndrome, also known as central pontine myelinolysis.\n• Clinically it manifests days later with quadriparesis, pseudobulbar palsy, or locked-in syndrome."
+  },
+  {
+    "id": 18,
+    "question": "An elderly woman presents with a chronic history of pain in the small joints of hands with stiffness of joints in the early hours of the day. The image of the patient's hands is given below. What is the most likely diagnosis?",
+    "options": [
+      "Rheumatoid Arthritis",
+      "Osteoarthritis",
+      "Complex Regional Pain Syndrome",
+      "Villonodular synovitis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Morning joint stiffness and symmetrical small joint involvement point towards rheumatoid arthritis.\n• The image demonstrates typical boutonnière deformity characteristic of advanced rheumatoid arthritis.",
+    "image": "/images/pyqs/ch212_fig2.png"
+  },
+  {
+    "id": 19,
+    "question": "A triad of skin lesions, asymmetric mononeuritis multiplex and eosinophilia is seen in which of the following conditions?",
+    "options": [
+      "Cryoglobulinemic vasculitis",
+      "Polyarteritis nodosa",
+      "Churg Strauss syndrome",
+      "Giant cell arteritis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Churg-Strauss syndrome (eosinophilic granulomatosis with polyangiitis) classically presents with asthma, prominent peripheral eosinophilia, mononeuritis multiplex, and purpuric skin lesions."
+  },
+  {
+    "id": 20,
+    "question": "'a' wave in JVP corresponds to?",
+    "options": [
+      "Right atrial contraction",
+      "Closure of tricuspid valve",
+      "Onset of ventricular systole",
+      "Maximal atrial filling"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• In the jugular venous pressure (JVP) waveform, the 'a' wave corresponds to right atrial contraction occurring just after the P wave on ECG."
+  },
+  {
+    "id": 21,
+    "question": "Which among the following is wrong about DIC?",
+    "options": [
+      "Increased schistocytes",
+      "Increased PT",
+      "Increased fibrinogen",
+      "Increased FDPs"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• In disseminated intravascular coagulation (DIC), consumption of coagulation factors leads to decreased, not increased, fibrinogen levels along with elevated FDPs and prolonged PT/aPTT."
+  },
+  {
+    "id": 22,
+    "question": "A 16-year-old girl, who is taking antiepileptics, has had a seizure-free period of 6 months. She has no family history of epilepsy. Her EEG is now normal and has a normal neurological exam and intelligence. What would your advice be?",
+    "options": [
+      "Stop the treatment and follow up",
+      "Gradually taper the drug and stop treatment",
+      "Continue treatment for another 18 months",
+      "Continue lifelong treatment with antiepileptics"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Antiepileptic drug withdrawal is generally considered after an adult or adolescent remains seizure-free for at least 2 years.\n• Since this patient has only been seizure-free for 6 months, treatment should be continued to complete the minimum 2-year duration."
+  },
+  {
+    "id": 23,
+    "question": "AKIN and RIFLE criteria are used to classify",
+    "options": [
+      "Acute kidney injury",
+      "Chronic renal failure",
+      "Acute glomerulonephritis",
+      "Nephrotic syndrome"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• RIFLE, AKIN, and KDIGO are standardized staging and classification systems used to define and evaluate acute kidney injury (AKI)."
+  },
+  {
+    "id": 24,
+    "question": "The most common bleeding manifestation seen in severe hemophilia is:",
+    "options": [
+      "Recurrent hematomas",
+      "Recurrent hemarthrosis",
+      "Hematuria",
+      "Intracranial hemorrhage"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Severe hemophilia (factor level <1%) typically presents with spontaneous bleeding into joints, making recurrent hemarthrosis the most common clinical manifestation."
+  },
+  {
+    "id": 25,
+    "question": "A patient presents with left-sided facial paralysis and left-sided limb weakness for the past 1 hour. Her blood pressure is 160/100 mm Hg and her CT appears normal. What would be the next step of management?",
+    "options": [
+      "Nothing, since CT was normal",
+      "Start on aspirin + clopidogrel",
+      "Intravenous thrombolysis",
+      "Advice BP control"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Acute focal neurological deficits with a normal non-contrast CT scan within the therapeutic window (3 to 4.5 hours) indicate an acute ischemic stroke eligible for intravenous thrombolysis (alteplase)."
+  },
+  {
+    "id": 26,
+    "question": "Relative bradycardia occurs in:",
+    "options": [
+      "Typhoid fever",
+      "Q fever",
+      "Leptospirosis",
+      "All of the above"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Relative bradycardia (Faget's sign) refers to a lower heart rate than expected for the degree of fever elevation.\n• It is characteristically seen in infections such as typhoid fever, Q fever, and leptospirosis."
+  },
+  {
+    "id": 27,
+    "question": "Which of the following is the most specific marker for alcoholism?",
+    "options": [
+      "ALT",
+      "GGT",
+      "ALP",
+      "LDH"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Gamma-glutamyl transferase (GGT) and carbohydrate-deficient transferrin (CDT) are specific laboratory biomarkers used to screen and monitor heavy alcohol consumption."
+  },
+  {
+    "id": 28,
+    "question": "Which of the following is a differentiating feature between cardiac tamponade and tension pneumothorax?",
+    "options": [
+      "Breath sounds",
+      "Muffled heart sounds",
+      "Increased heart rate",
+      "Raised JVP"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• While both conditions can present with hypotension, tachycardia, and elevated JVP, tension pneumothorax characteristically presents with absent or diminished breath sounds on the affected side."
+  },
+  {
+    "id": 29,
+    "question": "A patient presented with chronic diarrhea and steatorrhea. D-xylose test was normal and the Schilling test was abnormal. A duodenal biopsy was normal. What is the most likely diagnosis?",
+    "options": [
+      "Celiac disease",
+      "Ulcerative colitis",
+      "Intestinal lymphangiectasia",
+      "Pancreatic insufficiency"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A normal D-xylose test and normal duodenal biopsy rule out primary small intestinal mucosal diseases like celiac disease.\n• Steatorrhea combined with an abnormal Schilling test points toward exocrine pancreatic insufficiency."
+  },
+  {
+    "id": 30,
+    "question": "Which of the following leads would show maximum R wave with the cardiac axis as +90 degrees?",
+    "options": [
+      "Lead aVF",
+      "Lead aVL",
+      "Lead I",
+      "Lead II"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The electrical axis of lead aVF is oriented at +90 degrees in the standard frontal plane reference system.\n• If the mean QRS cardiac axis is also at +90 degrees, it aligns perfectly with lead aVF, producing the maximum R-wave amplitude."
+  },
+  {
+    "id": 31,
+    "question": "A patient walks with a stomping gait. When asked to close his eyes and walk, he is unable to do so. Which of the following tracts is probably affected?",
+    "options": [
+      "Spinocerebellar tract",
+      "Posterior column tract",
+      "Vestibulospinal tract",
+      "Rubrospinal tract"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A stomping gait and positive Romberg sign (inability to maintain balance with eyes closed) indicate sensory ataxia resulting from posterior column dysfunction (loss of conscious proprioception)."
+  },
+  {
+    "id": 32,
+    "question": "A patient with thalassemia has a history of multiple blood transfusions, iron overload, and cardiac arrhythmia. She has now come for blood transfusion and during the process, complains of backache and looks very anxious. What would you do next?",
+    "options": [
+      "Stop the blood transfusion",
+      "Continue the transfusion but do an ECG",
+      "Stop the transfusion. Wait for patient to become normal and then start it again",
+      "Do clerical check and get ECG"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Backache, anxiety, and fever during a blood transfusion are cardinal signs of an acute hemolytic transfusion reaction.\n• The immediate priority is to stop the transfusion right away and initiate appropriate investigation and management."
+  },
+  {
+    "id": 33,
+    "question": "A patient with chronic kidney disease came with complaints of vomiting and diarrhea. His blood gas reports show pH = 7.40, HCO3- = 23 mEq/L, Na+ = 145 mEq/L, Cl- = 100 mEq/L. What is your probable diagnosis?",
+    "options": [
+      "No acid base abnormality",
+      "Respiratory acidosis",
+      "Metabolic alkalosis",
+      "High anion gap metabolic acidosis with metabolic alkalosis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Calculating the anion gap reveals a high value (22 mEq/L), indicating high anion gap metabolic acidosis (HAGMA).\n• Despite the normal pH and bicarbonate levels, the delta gap analysis confirms coexisting metabolic alkalosis."
+  },
+  {
+    "id": 34,
+    "question": "Which of the following is not done before drawing blood for arterial blood gas analysis?",
+    "options": [
+      "Allen's test",
+      "Rinse syringe with heparin",
+      "Flexion of wrist",
+      "Placing needle at 45 degree angle"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• For radial arterial blood gas sampling, the wrist is maintained in extension (not flexion) to stabilize the artery and prevent displacement during puncture."
+  },
+  {
+    "id": 35,
+    "question": "Anti-nuclear antibodies are required for the diagnosis of which of the following?",
+    "options": [
+      "Scleroderma",
+      "Systemic lupus erythematosus",
+      "Rheumatoid arthritis",
+      "Sjogren's syndrome"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Antinuclear antibodies (ANA) serve as an obligatory entry criterion in the classification criteria for Systemic Lupus Erythematosus (SLE), being positive in over 95% of patients."
+  },
+  {
+    "id": 36,
+    "question": "An intern is asked to measure the blood pressure of a patient with cardiac tamponade. He/she should ask the patient to:",
+    "options": [
+      "Hold breath",
+      "Take rapid shallow breaths",
+      "Take long deep breaths",
+      "Breathe normally"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Pulsus paradoxus in cardiac tamponade is best evaluated while the patient is breathing normally.\n• Altered breathing patterns like breath-holding or deep breathing obscure the characteristic excessive drop in systolic blood pressure during inspiration."
+  },
+  {
+    "id": 37,
+    "question": "In the sagittal section of the brain given below if the coloured area is affected, which of the following is not seen?",
+    "options": [
+      "Urinary incontinence",
+      "Gait abnormality",
+      "Perianal anesthesia",
+      "Fecal incontinence"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The highlighted area corresponds to the paracentral lobule, which controls motor and sensory innervation of the contralateral lower limb as well as cortical control of micturition and defecation.\n• Lesions here result in lower limb weakness, urinary incontinence, and fecal incontinence, but perianal anesthesia is typically seen in cauda equina or spinal nerve root lesions rather than pure paracentral lobule strokes.",
+    "image": "/images/pyqs/ch212_fig3.png"
+  },
+  {
+    "id": 38,
+    "question": "A hypertensive patient is on metoprolol. If verapamil is added, there is a risk of:",
+    "options": [
+      "Atrial fibrillation",
+      "Bradycardia with AV block",
+      "Tachycardia",
+      "Torsades de pointes"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Both beta-blockers (like metoprolol) and non-dihydropyridine calcium channel blockers (like verapamil) depress SA and AV nodal conduction.\n• Combining them significantly increases the risk of severe bradycardia and heart block."
+  }
+]

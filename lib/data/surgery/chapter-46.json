@@ -1,0 +1,308 @@
+[
+  {
+    "id": 1,
+    "question": "Which among the following are indications to shift a patient to the burn center?",
+    "options": [
+      "2,5",
+      "3,4",
+      "1,2,5",
+      "1,3,4,5"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• >10% BSA burns are an indication for burn center referral.\n• Burns involving face, hands, feet, genitalia, perineum, or major joints.\n• Third-degree burns in any age group.\n• Electrical burns including lightning, chemical burns, and inhalation injuries."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following are false regarding first-degree burns?",
+    "options": [
+      "Pain is the chief symptom",
+      "Has minimal blister formation",
+      "Protective functions of the skin are intact",
+      "No residual scar after injury heals"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• First-degree burns involve only the epidermis, are painful, do not blister, have intact skin protective functions, and heal without scars.\n• Second-degree burns present with blisters.\n• Third-degree burns are leathery, painless, and non-blanching."
+  },
+  {
+    "id": 3,
+    "question": "A man accidentally took a bath with overheated water. A few hours later, he developed the given lesion on his shoulders and chest. Following spontaneous rupture 3 days later, the base of the lesion was erythematous and blanches on touch. What is the time taken by these wounds to heal?",
+    "options": [
+      "1 week",
+      "2 weeks",
+      "3 weeks",
+      "4 weeks"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Superficial dermal burns are erythematous and painful, blanch to touch, often form blisters, and heal in 10-14 days (approx. 2 weeks).\n• Deep dermal burns heal in 4-8 weeks."
+  },
+  {
+    "id": 4,
+    "question": "Which layer is involved in blister formation in a superficial partial thickness burn?",
+    "options": [
+      "Epidermis",
+      "Subcutaneous tissue",
+      "Papillary dermis",
+      "Reticular dermis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The papillary dermis is involved in blister formation in superficial partial-thickness burns.\n• First-degree burns involve only the epidermis.\n• Superficial second-degree burns involve the papillary dermis and present with blisters.\n• Deep second-degree burns involve the reticular dermis."
+  },
+  {
+    "id": 5,
+    "question": "A patient has presented to you with a burn wound as seen in the image below. With regards to Jackson's zones of tissue injury, which of the following statements is false?",
+    "options": [
+      "Area 2 is the most severely burned portion",
+      "The outer area of a burn is called the zone of hyperemia",
+      "Vasodilation is seen in the area 3",
+      "Area 1 heals with minimal or no scarring"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Vasoconstriction (not vasodilation) is seen in the zone of stasis (marked zone 3).\n• Zone of coagulation is the most severely burned portion in the center.\n• Zone of hyperemia is the outermost area characterized by vasodilation and heals with minimal or no scarring.",
+    "image": "/images/surgery/ch46_fig1.png"
+  },
+  {
+    "id": 6,
+    "question": "While examining the burns on this patient, you find a lack of sensation and capillary refill at the burnt site. What is the degree of burn?",
+    "options": [
+      "Fourth degree burns",
+      "Superficial Second degree burns",
+      "Deep Second degree burns",
+      "Third degree burns"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Full-thickness burns (third-degree burns) feature lack of sensation, absence of capillary refill, and a leathery texture.\n• Deep dermal and full-thickness burns require excision with skin grafting.",
+    "image": "/images/surgery/ch46_fig2.png"
+  },
+  {
+    "id": 7,
+    "question": "A chemical engineer burnt his fingers as shown in the image while working with hydrofluoric acid. What is the most appropriate way to manage this patient?",
+    "options": [
+      "Topical application of calcium gluconate gel along with ECG monitoring",
+      "Irrigation with Dakin's solution followed by surgical excision of the burn site",
+      "Immediate intraarterial injection of calcium gluconate",
+      "Copious irrigation with normal saline and application of mafenide acetate"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Hydrofluoric acid is a strong inorganic acid causing liquefaction necrosis and systemic chelation leading to hypocalcemia.\n• Management includes copious water irrigation, topical application of calcium gluconate gel, and ECG monitoring.",
+    "image": "/images/surgery/ch46_fig3.png"
+  },
+  {
+    "id": 8,
+    "question": "20% of a patient's total body surface area was burnt from an overhead electric supply line. What is leading cause of death in such burns?",
+    "options": [
+      "Acute kidney injury",
+      "Cardiac arrest",
+      "Internal haemorrhage",
+      "Internal burns"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The leading cause of death in electrical injuries is cardiac arrest due to alternating current interfering with normal cardiac pacing.\n• Myocardial damage is usually not directly caused by electricity itself."
+  },
+  {
+    "id": 9,
+    "question": "ABG of a patient with extensive burns shows pH: 7.29, pCO2: 38mmHg, HCO3: 16.5, and elevated lactate of 5mmol/L. As part of initial fluid resuscitation, which fluid would be the best to initiate in this patient?",
+    "options": [
+      "Normal saline",
+      "Ringer lactate",
+      "Hypertonic saline",
+      "Human albumin solution"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Ringer's lactate or Hartmann's solution is the best fluid used for burns.\n• Normal saline can cause hyperchloremic metabolic acidosis, worsening existing acidosis.\n• Colloids like human albumin should ideally be given after the first 12 hours."
+  },
+  {
+    "id": 10,
+    "question": "An adult whose both lower limbs are charred along with genitalia has ___ burns.",
+    "options": [
+      "10%",
+      "19%",
+      "36%",
+      "37%"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Using Wallace's Rule of Nines: Each lower limb is 18% (9% thigh + 9% leg).\n• Genitals account for 1%.\n• Total = 18% + 18% + 1% = 37%."
+  },
+  {
+    "id": 11,
+    "question": "A 3-year-old is brought with superficial and deep second degree burns on his chest. What is the most accurate method to assess the total body surface area involved ?",
+    "options": [
+      "Parkland's formula",
+      "Lund and Browder chart",
+      "Using the child's palm as reference",
+      "Wallace's rule"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Lund and Browder chart provides a more accurate accounting of true burn size in children by taking age into consideration.\n• It adjusts BSA percentages for the head and legs as the child ages."
+  },
+  {
+    "id": 12,
+    "question": "A patient comes to your clinic with a superficial partial-thickness burn. Which of the following statements regarding the management is false?",
+    "options": [
+      "Superficial burns generally do not require the use of topical antibiotics",
+      "Blisters on second degree burns should not be burst",
+      "All topical antibiotics retard wound healing",
+      "Facial burns of the same degree will require a hydrocolloid dressing"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Facial burns do not require hydrocolloid dressings; exposure therapy is typically used.\n• All topical antibiotics retard wound healing to some extent and are used only when infection risk is high.\n• Blisters on second-degree burns should not be burst to prevent infection."
+  },
+  {
+    "id": 13,
+    "question": "While starting fluid resuscitation on a patient with burns, it is important to keep in mind that all of the following parameters will be decreased, except:",
+    "options": [
+      "1 and 4",
+      "4 and 5",
+      "3 and 5",
+      "2 and 4"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Severe burns lead to massive release of inflammatory mediators causing increased capillary permeability and vasodilation, leading to edema.\n• Decreased parameters include cardiac output, venous return, and cellular/humoral immunity.\n• Capillary permeability and afterload are increased."
+  },
+  {
+    "id": 14,
+    "question": "A patient has rushed to your clinic after she spilled hot tea on her hand. What should be the ideal temperature of the water used to cool her injuries?",
+    "options": [
+      "0-4 degrees",
+      "15 degrees",
+      "20 degrees",
+      "25 degrees"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• In temperate climates, cooling should be at about 15 °C to avoid hypothermia and ice water tissue damage.\n• Water at 15 °C provides analgesia and delays microvascular damage."
+  },
+  {
+    "id": 15,
+    "question": "While fixing faulty wiring, an electrician sustains the given burn. Which of the following is false?",
+    "options": [
+      "Electric burns are usually third degree burns",
+      "Urine output should be monitored for volume and deposits",
+      "ECG should be monitored even in low voltage burns",
+      "Fluid requirement is less as compared to other burns"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Fluid requirement is significantly higher (4mL/Kg/%TBSA) in electrical burns due to myoglobinuria and risk of acute kidney injury.\n• Electric burns are usually severe/third-degree.\n• ECG monitoring is mandatory for arrhythmias.",
+    "image": "/images/surgery/ch46_fig4.png"
+  },
+  {
+    "id": 16,
+    "question": "A man with severe burn injuries is admitted to the ward. Proton-pump inhibitors are started. Which ulcer is being prevented?",
+    "options": [
+      "Curling's ulcer",
+      "Cushing's ulcer",
+      "Marjolin's ulcer",
+      "Buruli's ulcer"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Proton pump inhibitors are used to prevent Curling's ulcer, an acute gastric erosion caused by plasma volume reduction and ischemia from severe burns.\n• Cushing's ulcer is associated with intracranial pressure.\n• Marjolin's ulcer is squamous cell carcinoma in a burn scar."
+  },
+  {
+    "id": 17,
+    "question": "A 34-year-old electrician sustains electrical burns while at work. On arrival he is hemodynamically stable, and he is placed on ECG monitoring and initial fluid resuscitation is initiated. His urine is collected for routine labs and appears as below. Which of the following lab abnormalities may be seen in this patient?",
+    "options": [
+      "Elevated unconjugated bilirubin",
+      "Elevated RBC count in urine",
+      "Elevated creatinine kinase",
+      "Low platelet count"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Tea-colored urine in electrical injuries indicates rhabdomyolysis resulting from muscle tetany and contraction.\n• Biochemical features of rhabdomyolysis include elevated CPK, BUN, and creatinine, along with hyperkalemia.",
+    "image": "/images/surgery/ch46_fig5.png"
+  },
+  {
+    "id": 18,
+    "question": "A woman, weighing 58 kg, has second-degree burns covering 20% of the total body surface area. Which of the following formulae would you use to calculate the amount of fluid to be given?",
+    "options": [
+      "Percentage of burns × weight (kg) × 2 = volume in mL",
+      "Percentage of burns × weight (kg)/2 = volume in mL",
+      "Percentage of burns × weight (kg) × 4 = volume in mL",
+      "Weight + 1500 ml/m2×BSA burnt = volume in mL"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• According to the ATLS 10th edition, the resuscitation formula for thermal burns is: % TBSA × weight (kg) × 2 = volume in mL.\n• Half is given in the first 8 hours and the rest over the subsequent 16 hours."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following formulas will you use to calculate the amount of albumin to be administered to a patient with burns?",
+    "options": [
+      "Parkland formula",
+      "Muir and barclay formula",
+      "Evan's formula",
+      "Wallace formula"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The Muir and Barclay formula is a colloid-based formula used for burn fluid resuscitation.\n• It calculates the amount of 4.5% albumin required.\n• Colloids are typically deferred for the first 8 hours when capillary permeability is highest to prevent leakage out of cells."
+  },
+  {
+    "id": 20,
+    "question": "A patient was brought to the hospital after being rescued from a burning house where he was trapped for 4 hours. The patient has a few minor burns but is coughing extensively. His voice is hoarse and he is able to drink water with some difficulty. What is the safest strategy of management?",
+    "options": [
+      "Start him on CPAP",
+      "O2 therapy with well-fitting face mask",
+      "Elective cricothyroidotomy",
+      "Elective endotracheal intubation"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Signs like hoarse voice, history of being trapped in smoke, extensive coughing, and difficulty swallowing indicate possible inhalation injury and impending airway edema.\n• Elective endotracheal intubation is the safest management strategy to secure the airway before severe edema causes complete obstruction."
+  },
+  {
+    "id": 21,
+    "question": "A 12-year-old boy presented to the OPD with a scald injury of his arm. The lesion was pink, oozing, and painful to moving air and touch. Which of the following is the most appropriate management?",
+    "options": [
+      "Silver sulphadiazine cream dressing",
+      "Excision and grafting",
+      "Paraffin gauze dressing",
+      "Collagen dressing"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A scald injury that is pink, oozing, and painful is a superficial partial-thickness (second-degree) burn.\n• Biological dressings like collagen dressings are the preferred management for partial-thickness burns as they act as a good skin substitute and promote healing."
+  },
+  {
+    "id": 22,
+    "question": "Which of the following antibiotics will be most appropriate for managing the burn wound in this patient?",
+    "options": [
+      "Mafenide acetate",
+      "Neomycin",
+      "Silver nitrate",
+      "Silver sulfadiazine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The image shows a burn eschar, which requires an agent that can penetrate through eschar to the viable tissue.\n• Mafenide acetate is a topical antimicrobial that effectively penetrates burn eschar, unlike silver sulfadiazine.",
+    "image": "/images/surgery/ch46_fig6.png"
+  },
+  {
+    "id": 23,
+    "question": "A 58-year-old homeless man was brought to a PHC in Himachal Pradesh during late winter. He was found unresponsive. His rectal temperature was 23 degrees C, pulse was not measurable, heart rate was 30 per minute and respiratory rate was 6. Rewarming with an electric blanket was started. Which organ is most susceptible to dysfunction in this patient?",
+    "options": [
+      "Brain",
+      "Heart",
+      "Liver",
+      "Kidney"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario describes severe accidental hypothermia.\n• The heart is the organ most sensitive to cold and is prone to arrhythmias, ventricular fibrillation, or asystole when temperature drops below 21-24 °C."
+  },
+  {
+    "id": 24,
+    "question": "Sweating is usually absent in ______",
+    "options": [
+      "Heat cramp",
+      "Heat exhaustion",
+      "Classic heat stroke",
+      "Heat syncope"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Classic (epidemic) heat stroke is characterized by hyperpyrexia, hot dry skin, and absent sweating due to thermoregulatory failure.\n• Exertion-induced heat stroke, by contrast, may present with profuse sweating."
+  },
+  {
+    "id": 25,
+    "question": "A marathon runner was training on a hot afternoon when he experienced leg cramps and dizziness. He fainted and was taken indoors by his coach. His temperature was 104.8 F, pulse was 126 per minute and BP 90/60 mm of Hg. Despite an hour of rest and cold sponging, he did not improve. Which of the following is false regarding his condition?",
+    "options": [
+      "Is a result of imbalance between heat production and heat dissipation",
+      "The patient should be cooled rapidly",
+      "Only occurs during exertion",
+      "Body temperature is measured rectally"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Heat stroke can be exertion-induced or classic (sedentary, affecting the elderly or infirm without heavy exertion).\n• Therefore, stating that it 'only occurs during exertion' is false."
+  }
+]

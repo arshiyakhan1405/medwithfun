@@ -1,0 +1,124 @@
+[
+  {
+    "id": 1,
+    "question": "A patient receiving anti-tubercular therapy has been recently diagnosed with gout. Which of the following statements is incorrect about this condition?",
+    "options": [
+      "The crystals are positively birefringent",
+      "Ethambutol can precipitate gout",
+      "More common in males",
+      "Most commonly involves the first MTP joint"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Gout is characterized by negatively birefringent monosodium urate crystals, not positively birefringent crystals.\n• It is more common in males and frequently affects the first MTP joint (podagra).\n• Anti-tubercular drugs like pyrazinamide and ethambutol can cause hyperuricemia and precipitate gout attacks by inhibiting renal uric acid excretion."
+  },
+  {
+    "id": 2,
+    "question": "An elderly man presented to the OPD with painful swelling of his left big toe. Synovial fluid examination showed negatively birefringent needle-shaped crystals. What are these crystals made of?",
+    "options": [
+      "Calcium apatite",
+      "Monosodium urate",
+      "Calcium pyrophosphate",
+      "Ammonium urate"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Negatively birefringent needle-shaped crystals are classic for monosodium urate, diagnostic of gout.\n• Calcium pyrophosphate crystals are positively birefringent and rhomboid-shaped (seen in pseudogout).\n• Calcium apatite is non-birefringent and accumulates in tissue damage or hypercalcemic states."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following synovial fluid crystals cannot be identified using polarized light microscopy?",
+    "options": [
+      "Monosodium urate",
+      "Calcium pyrophosphate",
+      "Calcium apatite",
+      "Calcium oxalate"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Calcium apatite crystals are too small to be resolved by standard light microscopy and are non-birefringent, thus cannot be identified using polarized light microscopy.\n• Polarized light microscopy can identify monosodium urate, calcium pyrophosphate, and calcium oxalate crystals."
+  },
+  {
+    "id": 4,
+    "question": "A patient has a history of multiple episodes of painful swelling of ankles and big toes which is relieved with NSAIDs. You would avoid all of the following drugs in her except:",
+    "options": [
+      "Furosemide",
+      "High dose salicylates",
+      "Cyclosporine",
+      "Pyrazinamide"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• High-dose salicylates (>3g/day) inhibit both secretion and reabsorption of urate, with net effect being uricosuric, thus they do not precipitate gout.\n• Low-dose salicylates (<2 to 3g/day), furosemide, cyclosporine, and pyrazinamide cause hyperuricemia and are avoided in patients with gout."
+  },
+  {
+    "id": 5,
+    "question": "A patient with chronic gout now presented to the emergency room after sustaining trauma to his left foot. Identify the abnormality in his X-ray given below.",
+    "options": [
+      "Podagra",
+      "Martel's sign",
+      "Chopart's fracture",
+      "March fracture"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Martel's sign refers to punched-out lytic lesions with overhanging margins of new bone along the edge of erosion, seen in chronic tophaceous gout.\n• Podagra refers to inflammation of the base of the great toe, which is a clinical sign, not a radiological one.",
+    "image": "/images/medicine/ch35_fig1.png"
+  },
+  {
+    "id": 6,
+    "question": "A 52-year-old man presented to the OPD with complaints of severe joint pain in his big toe with history of multiple similar episodes in the past. An ultrasound of the first metatarsophalangeal joint was performed. What is the characteristic finding depicted in the image given below?",
+    "options": [
+      "Double wall sign",
+      "Double density sign",
+      "Double contour sign",
+      "Double barrel sign"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The double contour sign on ultrasound is characterized by an echogenic line on the outer surface of joint cartilage due to monosodium urate crystal deposition.\n• It is a classic finding seen in chronic gout.",
+    "image": "/images/medicine/ch35_fig2.png"
+  },
+  {
+    "id": 7,
+    "question": "A middle-aged man presented to the ER with severe pain and swelling as shown in the image below. He told that he had consumed 2 bottles of beer a few hours before. Which of the following drugs is not used in the management of this patient?",
+    "options": [
+      "Indomethacin",
+      "Prednisone",
+      "Allopurinol",
+      "Colchicine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical scenario depicts an acute attack of gout.\n• Urate-lowering drugs like allopurinol, probenecid, and lesinurad are not initiated during an acute flare because lowering uric acid acutely can worsen the attack.\n• Acute attacks are managed with NSAIDs, colchicine, or corticosteroids."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following drugs is the best agent for the long-term treatment of chronic gout in a 50-year-old patient?",
+    "options": [
+      "Probenecid",
+      "Colchicine",
+      "Allopurinol",
+      "NSAIDs"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Allopurinol (xanthine oxidase inhibitor) is the first-line agent and best choice for the long-term urate-lowering treatment of chronic or recurrent gout.\n• Colchicine and NSAIDs are primarily used for acute flares or prophylaxis during initiation of urate-lowering therapy."
+  },
+  {
+    "id": 9,
+    "question": "A 58-year-old man with history of gout is now diagnosed with hypertension. Which of the following is the drug of choice for this patient?",
+    "options": [
+      "Hydrochlorothiazide",
+      "Metolazone",
+      "Losartan",
+      "Furosemide"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Losartan is an ARB that has a unique uricosuric effect, making it the preferred antihypertensive drug in patients with gout.\n• Thiazides and loop diuretics decrease renal excretion of uric acid and worsen hyperuricemia."
+  },
+  {
+    "id": 10,
+    "question": "Which joint is most commonly affected in calcium pyrophosphate disease?",
+    "options": [
+      "Wrist",
+      "Knee",
+      "Metacarpophalangeal joint",
+      "Metatarsophalangeal joint"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The knee joint is the most commonly affected joint in calcium pyrophosphate deposition disease (CPPD / pseudogout).\n• Other common sites include the wrist, shoulder, and elbow.\n• Synovial fluid analysis shows positively birefringent rhomboid-shaped crystals."
+  }
+]

@@ -1,0 +1,136 @@
+[
+  {
+    "id": 1,
+    "question": "What is the mechanism of action of dapsone, considering that it is used in the treatment of leprosy, fungal infections and, also for immunomodulatory actions?",
+    "options": [
+      "Cell wall synthesis inhibitor",
+      "Folic acid synthesis inhibitor",
+      "Protein synthesis inhibitor",
+      "Cell membrane inhibitor"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Dapsone works by inhibiting folic acid synthesis.\n• It is a structural analog of para-aminobenzoic acid (PABA) and acts as a competitive inhibitor of dihydropteroate synthase.\n• It exhibits mild bactericidal activity against Mycobacterium leprae and also possesses anti-inflammatory properties."
+  },
+  {
+    "id": 2,
+    "question": "Dapsone would not be helpful in which of the following patients?",
+    "options": [
+      "HIV positive patient with CD4<100 and IgG positive for Toxoplasma",
+      "An elderly man with pemphigoid",
+      "HIV positive patient with Pneumocystis jiroveci pneumonia",
+      "A child with schistosomiasis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Dapsone is not effective against schistosomiasis; praziquantel is the drug of choice for schistosomiasis.\n• Dapsone combined with pyrimethamine and leucovorin can be used for Toxoplasma prophylaxis in immunocompromised patients.\n• Dapsone combined with trimethoprim is used for prophylaxis and treatment of Pneumocystis jiroveci pneumonia.\n• It is also useful in inflammatory skin conditions such as dermatitis herpetiformis and pemphigoid."
+  },
+  {
+    "id": 3,
+    "question": "What is the treatment of choice for the patient's condition depicted below?",
+    "options": [
+      "Rifampicin + dapsone + cycloserine, for 12 months",
+      "Rifampicin + dapsone + clofazimine, for 6 months",
+      "Rifampicin + ofloxacin + minocycline, for 6 months",
+      "Rifampicin + dapsone + clofazimine, for 12 months"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical presentation and facial nodular lesions indicate multibacillary leprosy.\n• Standard multidrug therapy (MDT-WHO recommended) for multibacillary leprosy consists of rifampicin, dapsone, and clofazimine administered for 12 months.",
+    "image": "/images/pharmacology/ch43_fig1.png"
+  },
+  {
+    "id": 4,
+    "question": "All of the following are administered under supervision in India except?",
+    "options": [
+      "Clofazimine",
+      "Pyrazinamide",
+      "Rifampicin",
+      "Dapsone"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Dapsone is administered daily in both multibacillary and paucibacillary leprosy without supervision.\n• Clofazimine is given as a monthly supervised dose along with daily unsupervised doses.\n• Rifampicin is administered as a monthly supervised dose.\n• Pyrazinamide is an anti-tuberculosis drug administered under direct supervision."
+  },
+  {
+    "id": 5,
+    "question": "A patient presented with multiple hypopigmented skin lesions and loss of sensation over the lesions. What is the most bactericidal drug for the condition?",
+    "options": [
+      "Clofazimine",
+      "Dapsone",
+      "Rifampicin",
+      "Ethionamide"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical findings of hypopigmented skin lesions with loss of sensation indicate leprosy.\n• Rifampicin is the most potent bactericidal anti-leprotic drug.\n• Clofazimine and dapsone act primarily as bacteriostatic agents."
+  },
+  {
+    "id": 6,
+    "question": "What is the most bactericidal anti leprotic drug amongst the given drugs?",
+    "options": [
+      "Amoxicillin",
+      "Ciprofloxacin",
+      "Ofloxacin",
+      "Erythromycin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Among the given choices, ofloxacin is a fluoroquinolone with high activity against M. leprae and serves as an alternative bactericidal agent.\n• Rifampicin remains the overall most potent bactericidal anti-leprotic drug, but ofloxacin is the strongest among the listed alternatives."
+  },
+  {
+    "id": 7,
+    "question": "Thalidomide is useful in the treatment of which of the following conditions?",
+    "options": [
+      "Downgrading reactions",
+      "Reversal reactions",
+      "Erythema nodosum leprosum",
+      "All of the above"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Thalidomide is specifically indicated in the treatment of Erythema Nodosum Leprosum (ENL) or Type 2 lepra reactions.\n• It is not effective for Type 1 lepra reactions or downgrading reactions, which respond better to corticosteroids."
+  },
+  {
+    "id": 8,
+    "question": "A patient with borderline leprosy develops severe type 1 lepra reaction during the course of his multidrug therapy. What would be the most appropriate treatment for him?",
+    "options": [
+      "Glucocorticoids",
+      "Clofazimine",
+      "Thalidomide",
+      "Plasmapheresis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Glucocorticoids are the treatment of choice for severe Type 1 lepra reactions (reversal reactions).\n• Clofazimine has some efficacy but is less potent than glucocorticoids.\n• Thalidomide is reserved for Type 2 reactions."
+  },
+  {
+    "id": 9,
+    "question": "A patient with leprosy, who is on multidrug therapy, presents with painful raised lesions on his forehead as shown in the image. Which of the following must be avoided in his condition?",
+    "options": [
+      "Clofazimine",
+      "Corticosteroids",
+      "Thalidomide",
+      "Rifampicin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The presentation of tender erythematous subcutaneous nodules indicates Type 2 lepra reaction (erythema nodosum leprosum).\n• Rifampicin is highly bactericidal and can cause a massive release of bacterial antigens, potentially worsening Type 2 reactions; hence, caution is advised and standard guidelines manage the reaction while keeping or modifying therapy carefully.",
+    "image": "/images/pharmacology/ch43_fig2.png"
+  },
+  {
+    "id": 10,
+    "question": "A patient presents with complaints of reddish-black discolouration of skin and body secretions. Which anti-mycobacterial agent can cause this condition?",
+    "options": [
+      "Clofazimine",
+      "Cycloserine",
+      "Capreomycin",
+      "Ciprofloxacin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Clofazimine accumulates in body tissues and frequently causes reddish-black discolouration of the skin, sweat, tears, and other body secretions.\n• This side effect is reversible upon discontinuation, though it may take a long time to resolve completely."
+  },
+  {
+    "id": 11,
+    "question": "Rifampicin is not active against which of the following Mycobacterial species?",
+    "options": [
+      "Mycobacterium avium complex",
+      "Mycobacterium leprae",
+      "Mycobacterium abscessus",
+      "Mycobacterium kansasii"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Mycobacterium abscessus is intrinsically resistant to rifampicin.\n• Rifampicin is active and effective against Mycobacterium avium complex, Mycobacterium leprae, and Mycobacterium kansasii."
+  }
+]

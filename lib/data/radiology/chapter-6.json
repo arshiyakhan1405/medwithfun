@@ -1,0 +1,253 @@
+[
+  {
+    "id": 1,
+    "question": "On a chest x-ray, which of the following structures does not make up the right cardiac border?",
+    "options": [
+      "SVC",
+      "IVC",
+      "Right atrium",
+      "Right ventricle"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The right ventricle is located anteriorly and does not form the right cardiac border on a chest x-ray.\n• The right cardiac border is formed by the superior vena cava (SVC), right atrium, and occasionally the inferior vena cava (IVC).\n• The left border is formed by the aortic knob, pulmonary artery, left atrial appendage, and left ventricle."
+  },
+  {
+    "id": 2,
+    "question": "Identify the structure marked in the CT scan shown below:",
+    "options": [
+      "Descending aorta",
+      "Ascending aorta",
+      "Superior vena cava",
+      "Right pulmonary artery"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The structure marked in the given CT thorax image is the superior vena cava.\n• CT thorax accurately delineates mediastinal great vessels including the SVC, ascending and descending aorta, and pulmonary arteries.",
+    "image": "/images/radiology/ch6_fig1.png"
+  },
+  {
+    "id": 3,
+    "question": "A 60-year-old man presents with a 5-day history of cough and fever. Chest X-ray shows obliteration of the right cardiac border. Which anatomical site is likely involved in the pathology?",
+    "options": [
+      "Right lower lobe",
+      "Right atrium",
+      "Right middle lobe",
+      "Right ventricle"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Obliteration of the right cardiac border on chest X-ray indicates pathology in the right middle lobe due to the silhouette sign.\n• The silhouette sign occurs when there is a loss of contrast between two structures of similar radiographic density (such as the heart border and lung parenchyma) when alveoli are filled with fluid, blood, or cells as in consolidation or atelectasis."
+  },
+  {
+    "id": 4,
+    "question": "A 35-year-old man presents with a 1-week history of low-grade fever and progressive chest pain. Chest X-ray revealed the following. Considering the symptoms and imaging, what is the most likely diagnosis?",
+    "options": [
+      "Pericardial effusion",
+      "Pneumonia",
+      "Coarctation of aorta",
+      "Aortic dissection"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The chest X-ray findings show a globular enlargement of the cardiac shadow known as the 'money bag' or 'water bottle' appearance.\n• This appearance, along with the clinical symptoms of progressive chest pain and low-grade fever, is characteristic of a large pericardial effusion.\n• Echocardiography is the investigation of choice, and the lateral chest X-ray may show the Oreo cookie sign.",
+    "image": "/images/radiology/ch6_fig2.png"
+  },
+  {
+    "id": 5,
+    "question": "What is the earliest sign of left atrial enlargement on a chest x-ray?",
+    "options": [
+      "Straightening of right cardiac border",
+      "Enlargement of left atrial appendage",
+      "Presence of double atrial shadow",
+      "Elevation of left main bronchus and widening of carina"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Enlargement of the left atrial appendage (the third mogul sign) is the earliest sign of left atrial enlargement (LAE) on a chest X-ray, seen as a fullness below the pulmonary artery.\n• Other signs include posterior displacement of the esophagus on a barium swallow, elevation of the left main bronchus, and a double density/double atrial shadow.\n• Causes of LAE include mitral valve disease, left ventricular failure, and left atrial myxoma."
+  },
+  {
+    "id": 6,
+    "question": "A 5-year-old male child presents with cyanosis that worsens during activity and progressive breathlessness. Chest X-ray is done and shown below. What is the most likely diagnosis?",
+    "options": [
+      "Tetralogy of Fallot",
+      "Coarctation of aorta",
+      "Transposition of great arteries",
+      "Ebstein's anomaly"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The chest X-ray shows a classic 'boot-shaped heart' (coeur-en-sabot), which is indicative of Tetralogy of Fallot (ToF).\n• This shape is caused by an upturned cardiac apex due to right ventricular hypertrophy and a concave pulmonary arterial segment.\n• ToF consists of four classic features: ventricular septal defect, overriding aorta, right ventricular outflow tract obstruction, and right ventricular hypertrophy.",
+    "image": "/images/radiology/ch6_fig3.png"
+  },
+  {
+    "id": 7,
+    "question": "A baby is brought to the clinic as he turns blue every time he cries. Chest x-ray reveals the following. Which of the following best describes the underlying condition?",
+    "options": [
+      "Atrialization of the ventricle",
+      "Right outflow tract obstruction with overriding of aorta",
+      "Abnormal pulmonary vein drainage into systemic venous circulation",
+      "Single great artery for systemic and pulmonary circulation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical scenario and box-shaped cardiac silhouette caused by severe right-sided cardiomegaly are typical of Ebstein's anomaly.\n• Ebstein's anomaly is characterized by downward displacement of an abnormal tricuspid valve into the right ventricle, resulting in 'atrialization' of the ventricle.\n• X-ray findings depend on the degree of valve displacement, leading to a massive right atrium and pulmonary oligemia.",
+    "image": "/images/radiology/ch6_fig4.png"
+  },
+  {
+    "id": 8,
+    "question": "An infant is brought with poor feeding and lethargy. Chest X-ray reveals an egg-on-string appearance. Which of the following conditions is this finding most suggestive of?",
+    "options": [
+      "Transposition of great arteries",
+      "Total anomalous pulmonary venous return",
+      "Endocardial cusion defect",
+      "Partial anomalous pulmonary venous return"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The 'egg-on-string' or 'egg-on-the-side' appearance on chest X-ray is classic for dextro-transposition of the great arteries (d-TGA).\n• This appearance is caused by a narrow superior mediastinum (due to thymic atrophy and anteroposterior alignment of great vessels) combined with cardiomegaly.\n• In d-TGA, the aorta arises from the right ventricle and the pulmonary trunk from the left ventricle.",
+    "image": "/images/radiology/ch6_fig5.png"
+  },
+  {
+    "id": 9,
+    "question": "A 61-year-old woman presented with chest pain and fatigue. The chest radiograph is shown below. What is the likely diagnosis?",
+    "options": [
+      "Pericardial effusion",
+      "Constrictive pericarditis",
+      "Pulmonary artery hypertension",
+      "Hypertrophic obstructive cardiomyopathy"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The chest radiograph shows a calcified pericardium, often described as an 'egg-in-cup' or 'ball-on-tee' appearance, which is typically seen in constrictive pericarditis.\n• In constrictive pericarditis, fibrous and calcific thickening of the pericardium prevents normal diastolic filling of the heart.\n• This leads to right heart failure and is best assessed on MRI.",
+    "image": "/images/radiology/ch6_fig6.png"
+  },
+  {
+    "id": 10,
+    "question": "Hilar dance was seen on fluoroscopy of an infant with suspected congenital heart disease. What is the likely diagnosis?",
+    "options": [
+      "Atrial septal defect",
+      "Ventricular septal defect",
+      "Patent ductus arteriosus",
+      "Tetralogy of Fallot"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• 'Hilar dance' on fluoroscopy refers to prominent, vigorous pulsations of the pulmonary arteries and is classically seen in patients with an atrial septal defect (ASD).\n• ASD is characterized by a left-to-right shunt at the atrial level, leading to volume overload of the right heart and pulmonary circulation.\n• Types include secundum (most common), primum, sinus venosus, and coronary sinus types."
+  },
+  {
+    "id": 11,
+    "question": "Sitting-duck appearance of the heart on chest X-ray is seen in patients with which of the following?",
+    "options": [
+      "Persistent truncus arteriosus",
+      "Transposition of great vessels",
+      "Tetralogy of Fallot",
+      "Pulmonary artery hypertension"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A 'sitting-duck' appearance of the heart on chest X-ray is characteristic of persistent truncus arteriosus.\n• Truncus arteriosus is a cyanotic congenital heart defect where a single great vessel arises from the heart, supplying both systemic and pulmonary circulations.\n• Unlike ToF which presents with pulmonary oligemia, truncus arteriosus presents with pulmonary plethora."
+  },
+  {
+    "id": 12,
+    "question": "What is the diagnosis based on the following x-ray?",
+    "options": [
+      "Endocardial cushion defect",
+      "Total anomalous pulmonary venous circulation",
+      "Supravalvular aortic stenosis",
+      "Primary pulmonary artery hypertension"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The chest X-ray shows the 'snowman sign', 'figure-of-8', or 'cottage loaf' appearance, which is classic for supra-cardiac total anomalous pulmonary venous connection (TAPVC).\n• TAPVC is a cyanotic congenital heart disease where all four pulmonary veins drain into the systemic venous circulation instead of the left atrium.\n• The snowman appearance is created by a dilated vertical vein, left brachiocephalic vein, and superior vena cava on top of a normal-sized heart.",
+    "image": "/images/radiology/ch6_fig7.png"
+  },
+  {
+    "id": 13,
+    "question": "A 30-year-old woman presents with persistent hypertension, chest pain and cramping in her legs, particularly during exertion. A chest radiograph was taken, which reveals the condition, as shown in the image below. What is the likely underlying cause of her hypertension?",
+    "options": [
+      "Coarctation of aorta",
+      "Essential hypertension",
+      "Aortic aneurysm",
+      "Aortaarteritis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical scenario along with the 'figure of 3' sign on chest radiography points towards coarctation of the aorta as the cause of secondary hypertension.\n• The figure of 3 sign is formed by pre- and post-stenotic dilatation of the aorta along with an indentation at the site of coarctation.\n• Additional features include rib notching due to dilated collateral vessels.",
+    "image": "/images/radiology/ch6_fig8.png"
+  },
+  {
+    "id": 14,
+    "question": "A radiologist observes the following finding on a patient's X-ray. Which condition is it seen in?",
+    "options": [
+      "Coarctation of aorta",
+      "Rickets",
+      "Marfan's syndrome",
+      "Multiple myeloma"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The X-ray demonstrates inferior rib notching (Roesler sign), which is classically seen in coarctation of the aorta.\n• It is caused by the erosion of the inferior margins of ribs 4 through 8 by dilated intercostal collateral vessels bypassing the coarctation.\n• It is a late feature and is rare in children under 5 years of age.",
+    "image": "/images/radiology/ch6_fig9.png"
+  },
+  {
+    "id": 15,
+    "question": "The patient's chest radiograph reveals the finding shown below. Which of the following can be excluded from the differential diagnosis?",
+    "options": [
+      "Rheumatoid arthritis",
+      "Systemic lupus erythematosus",
+      "Neurofibromatosis",
+      "Coarctation of aorta"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The given image shows superior rib notching, whereas coarctation of the aorta is classically associated with inferior rib notching.\n• Conditions that can cause superior rib notching include rheumatoid arthritis, systemic lupus erythematosus, Marfan's syndrome, and neurofibromatosis.\n• Thus, coarctation of the aorta is excluded.",
+    "image": "/images/radiology/ch6_fig10.png"
+  },
+  {
+    "id": 16,
+    "question": "Pruning of pulmonary arteries is seen in which of the following conditions?",
+    "options": [
+      "Pulmonary hypertension",
+      "Pulmonary embolism",
+      "Pulmonary edema",
+      "Pulmonary infarction"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Peripheral pruning of pulmonary vessels is a classic radiographic sign of pulmonary artery hypertension.\n• It occurs because the blood vessels appear to taper or cut off before reaching the outer third of the lung fields, resulting in a prominent central pulmonary vasculature and oligemic peripheral fields."
+  },
+  {
+    "id": 17,
+    "question": "Plethoric lung fields are seen in:",
+    "options": [
+      "Total Anomalous Pulmonary Venous Connection",
+      "Tricuspid atresia",
+      "Ebstein anomaly",
+      "Tetrology of Fallot"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Plethoric lung fields (increased pulmonary blood flow) are seen in Total Anomalous Pulmonary Venous Connection (TAPVC) and other acyanotic shunts like VSD and ASD.\n• In contrast, conditions like Tetralogy of Fallot and Tricuspid atresia present with pulmonary oligemia (decreased pulmonary blood flow)."
+  },
+  {
+    "id": 18,
+    "question": "A 50-year-old patient has come with sudden onset of chest pain and his CT scan shows the following picture. What is the diagnosis?",
+    "options": [
+      "Pulmonary embolism",
+      "Aortic dissection",
+      "Aortic aneurysm",
+      "Myocardial infarction"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The CT scan shows a double lumen and dilatation of the aorta, which is characteristic of an aortic dissection.\n• In this condition, an intimal tear allows blood to enter the media, creating a false lumen alongside the true lumen.\n• The 'beak sign' on axial CT views is a reliable sign to identify the false lumen.",
+    "image": "/images/radiology/ch6_fig11.png"
+  },
+  {
+    "id": 19,
+    "question": "The appearance of USG at saphenofemoral junction, showing common femoral vein, common femoral artery and the great saphenous vein is called as:",
+    "options": [
+      "Mickey mouse sign",
+      "String sign",
+      "Tillaux sign",
+      "Stemmer sign"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The normal ultrasound anatomy at the saphenofemoral junction shows the Mickey mouse sign.\n• The three vascular structures resembling the sign are the femoral vein (representing the head), the femoral artery, and the great saphenous vein."
+  },
+  {
+    "id": 20,
+    "question": "A 57-year-old woman with chest pain was diagnosed with acute myocardial infarction. What test can detect areas of reversible myocardial ischemia in this patient?",
+    "options": [
+      "Coronary angiography",
+      "MUGA Scan",
+      "Thallium scan",
+      "Resting echocardiography"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A thallium scan is used to detect reversible myocardial ischemia by assessing myocardial perfusion at rest and during stress/exercise.\n• In reversible ischemia, a cold spot is seen during stress due to reduced perfusion, while normal perfusion returns at rest.\n• MUGA scan evaluates ventricular function, while technetium pyrophosphate scanning detects infarcts as hot spots."
+  }
+]

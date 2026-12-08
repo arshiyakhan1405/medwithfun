@@ -1,0 +1,207 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following statements is false regarding demyelinating disorders?",
+    "options": [
+      "They are immune-mediated",
+      "Commonly presents in adulthood",
+      "Multiple sclerosis is the most common type",
+      "It is caused by biochemical abnormality of myelin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Demyelinating disorders do not include biochemical abnormalities of myelin.\n• Disorders occurring due to biochemical abnormalities of myelin are called dysmyelinating disorders.\n• Multiple sclerosis is the most common immune-mediated, inflammatory demyelinating disorder and commonly presents in adulthood."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following statements is true regarding multiple sclerosis?",
+    "options": [
+      "It is an acute inflammatory condition of neurons",
+      "It is an autoimmune disease affecting the central nervous system",
+      "It may also involve the peripheral nervous system",
+      "The condition is always benign and resolves spontaneously"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Multiple sclerosis is an autoimmune disease of the central nervous system.\n• It is characterized by chronic inflammation, demyelination, gliosis, and neuronal loss.\n• The peripheral nervous system is spared in MS.\n• The course can be relapsing-remitting or progressive, ranging from a benign condition to rapidly evolving and incapacitating disease."
+  },
+  {
+    "id": 3,
+    "question": "A patient with weakness of the limbs and reduced vision, after evaluation, was diagnosed to be a case of multiple sclerosis. Which of the following is not a risk factor for the development of this condition?",
+    "options": [
+      "Cigarette smoking",
+      "Vitamin D deficiency",
+      "Exposure to Human Herpesvirus 4",
+      "HLA-B27"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• HLA-DRB1 is a risk factor for the development of multiple sclerosis, not HLA-B27.\n• Risk factors supporting the course of development of multiple sclerosis include cigarette smoking, vitamin D deficiency, family history, and exposure to Epstein-Barr virus (Human Herpesvirus 4) after early childhood."
+  },
+  {
+    "id": 4,
+    "question": "The slowing of conduction in multiple sclerosis is due to which of the following?",
+    "options": [
+      "Gliosis",
+      "Loss of myelin sheath",
+      "Defect at node of Ranvier",
+      "Leaky Na+ channel"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• In multiple sclerosis, the slowing of conduction is due to the loss of the myelin sheath.\n• Normal nerve conduction in myelinated axons occurs in a saltatory manner (from one node of Ranvier to another); when demyelination occurs, nerve impulses are unable to travel as fast, producing conduction block or delay.\n• Demyelination is the pathological hallmark, though partial or total axonal destruction can also occur."
+  },
+  {
+    "id": 5,
+    "question": "Autoantibodies in multiple sclerosis are directed against which of the following?",
+    "options": [
+      "Myelin basic protein",
+      "Both Myelin basic protein & Myelin oligodendrocyte glycoprotein",
+      "Myelin oligodendrocyte glycoprotein",
+      "None of the above"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The autoantibodies in multiple sclerosis are directed against both myelin basic protein (MBP) and myelin oligodendrocyte glycoprotein (MOG)."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following processes lead to the formation of shadow plaques in patients with multiple sclerosis?",
+    "options": [
+      "Demyelination of axons in the central nervous system",
+      "Demyelination of axons in the peripheral nervous system",
+      "Remyelination of axons in the central nervous system",
+      "Remyelination of axons in the peripheral nervous system"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Remyelination of axons in the central nervous system leads to the formation of shadow plaques.\n• Shadow plaques develop due to the partial remyelination of naked axons by surviving oligodendrocytes or those differentiating from precursor cells."
+  },
+  {
+    "id": 7,
+    "question": "A 40-year-old woman with a history of multiple sclerosis comes to the hospital. She describes an electric shock-like sensation radiating down the back into the legs. What is the name of this sign?",
+    "options": [
+      "Uhthoff's phenomenon",
+      "Lhermitte's sign",
+      "Stransky's sign",
+      "Cornell's sign"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• An electric shock-like sensation radiating down the back into the legs is Lhermitte's sign, associated with multiple sclerosis and induced by flexion or movement of the neck.\n• Uhthoff's phenomenon refers to unilateral visual blurring occurring during hot weather or physical exercise due to heat.\n• Stransky's and Cornell's signs are clinical signs seen in pyramidal tract lesions."
+  },
+  {
+    "id": 8,
+    "question": "An MRI image of a patient with multiple sclerosis is shown below. What is this sign called?",
+    "options": [
+      "Black hole lesions",
+      "Molar tooth sign",
+      "Tram-track sign",
+      "Dawson's fingers"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The MRI image shows Dawson's fingers, which are demyelinating plaques through the corpus callosum arranged at right angles along medullary veins (callososeptal location).\n• They are characteristic of multiple sclerosis and present as T2 hyperintensities.\n• Black hole lesions indicate chronic stage T1 hypointensities; molar tooth sign is seen in Joubert syndrome; tram-track sign is seen in Sturge-Weber syndrome.",
+    "image": "/images/medicine/ch80_fig1.png"
+  },
+  {
+    "id": 9,
+    "question": "A woman presents with recurrent episodes of blurry vision, tingling and numbness in the legs, and falls. She says that during hot weather, she finds it difficult to walk and often falls. Recently she had flu, due to which the symptoms aggravated. MRI brain was done which showed Dawson's fingers. What is the criteria used for the clinical diagnosis of her condition?",
+    "options": [
+      "Kurtzke expanded disability status scale",
+      "Revised McDonald criteria",
+      "Functional status score",
+      "Hess and Hunt's scale"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The given scenario and Dawson's fingers are suggestive of multiple sclerosis.\n• Revised McDonald's criteria is used for the diagnosis of multiple sclerosis, taking into consideration clinical attacks, objective lesions, and MRI findings.\n• EDSS and functional status score measure neurological impairment following confirmed diagnosis."
+  },
+  {
+    "id": 10,
+    "question": "In patients with multiple sclerosis, which of the following is used to determine neurological impairment?",
+    "options": [
+      "Hess and Hunt's scale",
+      "Revised McDonald criteria",
+      "Kurtzke expanded disability status scale",
+      "Modified Well's score"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The Expanded disability status scale (EDSS) gives a measure of neurological impairment in multiple sclerosis.\n• EDSS < 3.5 means normal walking with no disability; > 5.5 means progressive disease, gait impairment, and occupational disability; = 10.0 means death due to multiple sclerosis."
+  },
+  {
+    "id": 11,
+    "question": "A 45-year-old woman with multiple sclerosis presents with an exacerbation of her symptoms. Which of the following drugs should be prescribed to her for initial management?",
+    "options": [
+      "Glatiramer",
+      "Methylprednisolone",
+      "IFN-beta-1a",
+      "Prednisolone"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Glucocorticoids are used for first attacks or acute exacerbations.\n• Intravenous methylprednisolone is administered at 500-1000 mg/day for 3-5 days, followed by oral prednisolone tapered over 2 weeks.\n• They reduce severity and shorten duration of attacks."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following patients have Marburg's variant of multiple sclerosis?",
+    "options": [
+      "A patient with chronic form of multiple sclerosis with no remissions",
+      "A patient with acute form of multiple sclerosis with remissions",
+      "A patient with acute form of multiple sclerosis with no remissions",
+      "A patient with chronic form of multiple sclerosis with remissions"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Marburg's variant is an acute form of multiple sclerosis, typically with no remissions.\n• It is a fulminant demyelinating process that in some cases progresses rapidly, leading to death within 1-2 years."
+  },
+  {
+    "id": 13,
+    "question": "A patient has recurrent optic neuritis of both eyes with extensive transverse myelitis. Visual acuity in the right eye is 6/60 and visual acuity in the left eye 6/18. The patient showed a partial response to steroids. What is the likely diagnosis?",
+    "options": [
+      "Acute disseminated encephalomyelitis",
+      "Devic's disease",
+      "Riddoch syndrome",
+      "Acute fulminant multiple sclerosis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The given scenario is suggestive of neuromyelitis optica, also known as Devic's disease.\n• It is an aggressive inflammatory demyelinating disorder characterized by recurrent attacks of optic neuritis (can be bilateral or unilateral) and severe myelitis involving three or more contiguous vertebral segments."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following drugs will you prescribe for a patient with an acute attack of neuromyelitis optica?",
+    "options": [
+      "Rituximab",
+      "Mycophenolate mofetil",
+      "Glucocorticoids",
+      "Azathioprine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Acute attacks of neuromyelitis optica are managed by high-dose glucocorticoids or plasma exchange.\n• Drugs used for prophylaxis against relapses include mycophenolate mofetil, rituximab, and glucocorticoids + azathioprine."
+  },
+  {
+    "id": 15,
+    "question": "A child presents to the casualty with high-grade fever and altered sensorium. He is suspected to have acute disseminated encephalomyelitis. This condition is associated with which of the following?",
+    "options": [
+      "2 and 4 only",
+      "1 and 3 only",
+      "1, 2, 3 and 4 only",
+      "2, 4 and 5 only"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Acute disseminated encephalomyelitis (ADEM) is associated with measles infection, measles vaccination, rubella infection, and rubella vaccination.\n• It is a demyelinating disease of the CNS presenting as a monophasic disorder associated with multifocal neurological symptoms and encephalopathy."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following statements is incorrect regarding acute disseminated encephalomyelitis?",
+    "options": [
+      "Cerebellar involvement is seen in post-varicella ADEM",
+      "Autoantibodies to myelin basic protein can be found",
+      "Seizures do not occur commonly",
+      "Initial treatment is with high-dose glucocorticoids."
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Seizures are common in ADEM.\n• ADEM results from a cross-reactive immune response to an infectious agent or vaccine, triggering an inflammatory demyelinating response.\n• Autoantibodies to MBP and other myelin antigens are detected in some patients.\n• Initial treatment is with high-dose glucocorticoids."
+  },
+  {
+    "id": 17,
+    "question": "Tigroid white matter on MR imaging is seen in which of the following conditions?",
+    "options": [
+      "Pantothenate kinase deficiency",
+      "Pelizaeus-Merzbacher disease",
+      "Neuroferritinopathy",
+      "Aceruloplasminemia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Tigroid white matter on MR imaging is seen in Pelizaeus-Merzbacher disease.\n• It is a rare, X-linked recessive disorder characterized by central nervous system dysmyelination due to mutations in the proteolipid protein gene (PLP1).\n• Unlike other leukodystrophies where myelin forms and is subsequently destroyed, PMD shows a failure of myelin formation."
+  }
+]

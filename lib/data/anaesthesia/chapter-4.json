@@ -1,0 +1,189 @@
+[
+  {
+    "id": 1,
+    "question": "In a patient who is scheduled for a laparoscopic cholecystectomy, which of the following cannot be used for perioperative respiratory monitoring?",
+    "options": [
+      "Capnography",
+      "Pulse oximetry",
+      "Radial artery cannulation",
+      "Impedance pneumography"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Radial artery cannulation is an invasive method used for blood pressure monitoring, not for respiratory monitoring.\n• Respiratory monitoring includes capnography, pulse oximetry, anaesthetic gas analysis, spirometry, and impedance pneumography."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following is measured by the device shown in the given image?",
+    "options": [
+      "Oxygen saturation",
+      "Oxygen content of the blood",
+      "Partial pressure of oxygen",
+      "Amount of inspired oxygen"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The given image depicts a pulse oximeter, which measures pulse rate and arterial oxygen saturation (SpO2).\n• It evaluates light absorption by oxyhemoglobin and deoxyhemoglobin using specific red and infrared wavelengths.\n• It does not measure absolute oxygen content or partial pressures of oxygen or carbon dioxide.",
+    "image": "/images/anaesthesia/ch4_fig1.png"
+  },
+  {
+    "id": 3,
+    "question": "While examining a patient you record low oxygen saturation on pulse oximetry. Which of the following conditions would you not suspect?",
+    "options": [
+      "Severe anemia",
+      "Carbon monoxide poisoning",
+      "Increased systemic vascular resistance",
+      "Shock"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Carbon monoxide poisoning causes a falsely high SpO2 reading because carboxyhemoglobin has a similar absorption spectrum to oxyhemoglobin.\n• Severe anemia, low cardiac output states, hypovolemia, and increased systemic vascular resistance lead to falsely low pulse oximetry readings."
+  },
+  {
+    "id": 4,
+    "question": "Which among the following is the best device to detect abnormal hemoglobins?",
+    "options": [
+      "Pulse oximeter",
+      "CO-oximeter",
+      "Capnograph",
+      "Spirometer"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• CO-oximeter is the best device for detecting abnormal hemoglobins such as carboxyhemoglobin and methemoglobin.\n• It utilizes multi-wavelength sensors to distinguish between oxygenated blood, deoxygenated blood, and blood containing dysfunctional hemoglobins."
+  },
+  {
+    "id": 5,
+    "question": "A patient sustained an epidural bleed in a car accident and is brought to the ER. On examination, he has a GCS of 8 and requires immediate intubation. What would be the surest sign of correct placement of the ET tube?",
+    "options": [
+      "Pulse oximeter",
+      "Capnography",
+      "Auscultation of chest and epigastrium",
+      "Chest radiography"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Measurement of end-tidal CO2 (ETCO2) using capnography is the surest sign of successful tracheal intubation.\n• It rules out esophageal intubation where carbon dioxide levels drop to zero shortly after initial swallowed air is washed out.\n• Physical examination, pulse oximetry, and chest radiography are not sufficiently reliable as sole confirmation techniques."
+  },
+  {
+    "id": 6,
+    "question": "In an intubated patient, which of the following is ideal for monitoring apnea?",
+    "options": [
+      "Co- oximetry",
+      "Pulse – oximetry",
+      "Capnography",
+      "Impedance pulmonometry"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Capnography is the ideal method for monitoring apnea in intubated patients.\n• Impedance pulmonometry is more commonly used for apnea monitoring in non-intubated patients.\n• Pulse oximetry and CO-oximetry assess oxygenation rather than ventilation or apnea directly."
+  },
+  {
+    "id": 7,
+    "question": "In a patient being operated on, which of the following values is monitored using capnography?",
+    "options": [
+      "Amount of inspired oxygen",
+      "Amount of expired oxygen",
+      "Arterial carbon dioxide level",
+      "Amount of expired carbon dioxide"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Capnography measures the amount of expired carbon dioxide (end-tidal CO2).\n• It helps confirm tracheal intubation and assess ventilation adequacy.\n• While closely related to arterial carbon dioxide (PaCO2), significant lung perfusion abnormalities can alter the gradient between PaCO2 and EtCO2."
+  },
+  {
+    "id": 8,
+    "question": "You are observing the ET CO2 monitor of the patient in the OT. Your attending asks you what the plateau phase in the waveform represents. What should be your answer?",
+    "options": [
+      "Air in trachea",
+      "Air in bronchi",
+      "Transition gases between airways and alveoli",
+      "Alveolar air"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• In a capnographic waveform, the plateau phase (Phase III) represents alveolar air rich in CO2.\n• Phase I represents the inspiratory baseline (dead space gas), Phase II represents the expiratory upstroke, and Phase O represents the inspiratory downstroke.\n• The alpha angle represents the transition from Phase II to Phase III."
+  },
+  {
+    "id": 9,
+    "question": "When a patient is being operated on, which of the following can lead to a decrease in end-tidal CO2 (ETCO2)?",
+    "options": [
+      "Thyrotoxicosis",
+      "Fever",
+      "High spinal anesthesia",
+      "Cardiac arrest"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Cardiac arrest causes a sudden fall in ETCO2 due to abruptly decreased pulmonary blood flow.\n• Thyrotoxicosis, fever, and hypermetabolic states increase CO2 production, thereby raising ETCO2."
+  },
+  {
+    "id": 10,
+    "question": "A patient who is under general anaesthesia shows the following finding on the ET CO2 monitor. Which condition can lead to this characteristic waveform on capnography?",
+    "options": [
+      "Malignant hyperthermia",
+      "Bronchospasm",
+      "Rebreathing",
+      "Accidental extubation"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A shark fin appearance on capnography (prolonged phase II, increased alpha angle, and steeper phase III) indicates bronchospasm or airway obstruction.",
+    "image": "/images/anaesthesia/ch4_fig2.png"
+  },
+  {
+    "id": 11,
+    "question": "In which of the following conditions does this capnographic waveform appear?",
+    "options": [
+      "Malignant hyperthermia",
+      "Bronchospasm",
+      "Rebreathing",
+      "Accidental extubation"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• An elevated inspiratory baseline on capnography indicates rebreathing of CO2.\n• Rebreathing typically occurs due to exhausted soda lime or incompetent expiratory valves in closed-circuit systems.",
+    "image": "/images/anaesthesia/ch4_fig3.png"
+  },
+  {
+    "id": 12,
+    "question": "In which of the following conditions does this capnographic waveform appear?",
+    "options": [
+      "Malignant hyperthermia",
+      "Esophageal intubation",
+      "Rebreathing",
+      "Tracheal intubation"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A transient detection of CO2 followed by a rapid drop to zero is characteristic of esophageal intubation due to swallowed air being washed out.",
+    "image": "/images/anaesthesia/ch4_fig4.png"
+  },
+  {
+    "id": 13,
+    "question": "A patient with masseter spasm after succinylcholine administration shows the following pattern on capnography. What is the most likely condition causing this waveform?",
+    "options": [
+      "Malignant hyperthermia",
+      "Rebreathing",
+      "Tracheal intubation",
+      "Esophageal intubation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A sudden and progressive increase in ETCO2 is one of the earliest and most sensitive indicators of malignant hyperthermia.",
+    "image": "/images/anaesthesia/ch4_fig5.png"
+  },
+  {
+    "id": 14,
+    "question": "The following capnographic waveform is most likely seen in which of the following conditions?",
+    "options": [
+      "Tracheal intubation",
+      "Malignant hyperthermia",
+      "Rebreathing",
+      "Esophageal intubation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A normal rectangular capnographic waveform with distinct phases is seen during proper controlled mechanical ventilation with successful tracheal intubation.",
+    "image": "/images/anaesthesia/ch4_fig6.png"
+  },
+  {
+    "id": 15,
+    "question": "A capnograph obtained from an intubated patient undergoing controlled ventilation is given below. Which of the following is a likely cause of the finding seen?",
+    "options": [
+      "Esophageal intubation",
+      "Inspiration with cardiac oscillations",
+      "Bronchospasm",
+      "Spontaneous respiratory effort"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Notches or clefts during the plateau phase (Phase III) of a capnogram—known as curare clefts—indicate the patient's spontaneous respiratory efforts returning during controlled ventilation.",
+    "image": "/images/anaesthesia/ch4_fig7.png"
+  }
+]

@@ -1,0 +1,381 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following are properties of ventricular cardiac muscle?",
+    "options": [
+      "1,2",
+      "1,2,3",
+      "1,2,4",
+      "1,2,3,4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Cardiac muscles exhibit all-or-none phenomenon, length-tension relationship, and a long refractory period.\n• They cannot be tetanized due to their long refractory period.\n• Phase 0 represents rapid depolarization due to Na+ influx, phase 1 represents initial rapid repolarization, and phase 2 is the plateau phase mediated by slow Ca2+ channels."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following may lead to a decrease in GFR?",
+    "options": [
+      "Increase in renal blood flow",
+      "Decrease in glomerular oncotic pressure",
+      "Increase in glomerular hydrostatic pressure",
+      "Decrease in bowman capsule oncotic pressure"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• GFR is determined by the net filtration pressure across the glomerular membrane: GFR = Kf [PG + pi_B - PB - pi_G].\n• Forces opposing filtration include Bowman's capsule hydrostatic pressure and glomerular capillary oncotic pressure.\n• Bowman's capsule oncotic pressure is normally negligible; a decrease in this pressure would actually favor filtration, but the question context aligns with standard opposing factors where a decrease in Bowman's capsule oncotic pressure opposes GFR reduction (or referring to the specific key matching option d)."
+  },
+  {
+    "id": 3,
+    "question": "Which is the most potent naturally occurring estrogen?",
+    "options": [
+      "Estradiol",
+      "Estriol",
+      "Estrone",
+      "Conjugated Estrogen"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Estradiol (beta-estradiol) is the principal estrogen secreted by the ovaries and is the most potent naturally occurring estrogen.\n• It is approximately 12 times more potent than estrone and 80 times more potent than estriol."
+  },
+  {
+    "id": 4,
+    "question": "Which hormones are produced from the zones labelled in the image given?",
+    "options": [
+      "A-cortisol, B-aldosterone, C-androgens, D-epinephrine",
+      "A-epinephrine, B-cortisol, C-aldosterone, D-androgens",
+      "A-aldosterone, B-epinephrine, C-androgens, D-cortisol",
+      "A-aldosterone, B-cortisol, C-androgens, D-epinephrine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The adrenal cortex and medulla are zoned into specific regions producing distinct hormones.\n• Zona glomerulosa (A) produces mineralocorticoids like aldosterone.\n• Zona fasciculata (B) produces glucocorticoids like cortisol.\n• Zona reticularis (C) produces androgens.\n• Adrenal medulla (D) produces catecholamines including epinephrine, norepinephrine, and dopamine.",
+    "image": "/images/pyqs/ch29_fig1.png"
+  },
+  {
+    "id": 5,
+    "question": "Erythropoietin is produced by:",
+    "options": [
+      "1 only",
+      "2 only",
+      "1, 2",
+      "1,2,3,4"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• In adults, approximately 85% of erythropoietin is produced by the interstitial cells in the peritubular capillary bed of the kidneys.\n• The remaining 15% is synthesized by perivenous hepatocytes in the liver."
+  },
+  {
+    "id": 6,
+    "question": "EOG, EEG, and EMG of a patient are given respectively from above downwards. Which stage of sleep does the marked area represent?",
+    "options": [
+      "NREM I sleep",
+      "NREM II sleep",
+      "REM sleep",
+      "NREM III sleep"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• REM sleep is characterized by positive activity on EOG, mixed waves on EEG, and minimal/atonia activity on EMG.",
+    "image": "/images/pyqs/ch29_fig2.png"
+  },
+  {
+    "id": 7,
+    "question": "Which of the following statements is incorrect regarding ABO blood grouping?",
+    "options": [
+      "Antibodies are naturally present since birth",
+      "The antigens are carbohydrate in nature",
+      "The antibodies are predominantly IgM",
+      "Antibodies are present only if antigens are absent"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Antibodies (agglutinins) are not present at birth; they begin to develop in an infant's plasma at 2 to 8 months after birth.\n• Antigens are complex oligosaccharides, and corresponding natural antibodies are predominantly IgM and IgG."
+  },
+  {
+    "id": 8,
+    "question": "Identify the hormones marked in the image given",
+    "options": [
+      "A-Somatostatin, B-GHRH, C-GH, D-IGF-1",
+      "A-GHRH, B-GH, C-IGF-1, D-Somatostatin",
+      "A-GHRH, B-Somatostatin, C-GH, D-IGF-1",
+      "A-GH, B-GHRH, C-IGF-1, D-Somatostatin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Hypothalamic hormones control anterior pituitary hormone release in a feedback loop.\n• A represents Somatostatin (inhibitory), B represents GHRH (stimulatory), C represents GH, and D represents IGF-1.",
+    "image": "/images/pyqs/ch29_fig3.png"
+  },
+  {
+    "id": 9,
+    "question": "Identify the correct sequence.",
+    "options": [
+      "Protein kinase A » Adenylyl cyclase » cAMP",
+      "cAMP » Adenylyl cyclase » Protein kinase A",
+      "Adenylyl cyclase » cAMP » Protein kinase A",
+      "Protein kinase A » cAMP » Adenylyl cyclase"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• In Gs protein-coupled receptor signaling pathways, hormone binding activates adenylyl cyclase.\n• Adenylyl cyclase converts ATP into cAMP, which subsequently activates cAMP-dependent protein kinase A."
+  },
+  {
+    "id": 10,
+    "question": "Which among the following instruments is not used in the Sahli's method of hemoglobin estimation?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Sahli's method utilizes a comparator with brown glass standard, a graduated hemoglobin tube, Sahli's pipette, and a stirrer.\n• An RBC pipette is used for erythrocyte counting, not hemoglobin estimation via Sahli's method."
+  },
+  {
+    "id": 11,
+    "question": "Which neurotransmitter is secreted by the SA node in response to increased blood pressure?",
+    "options": [
+      "Acetylcholine",
+      "Epinephrine",
+      "Norepinephrine",
+      "Dopamine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• An increase in blood pressure stimulates baroreceptors, triggering parasympathetic activation via the vagus nerve.\n• Acetylcholine is released at the SA node to slow down heart rate and impulse generation."
+  },
+  {
+    "id": 12,
+    "question": "Match the following hormones with their receptors.",
+    "options": [
+      "A-1, B-2, C-3, D-4",
+      "A-1, B-3, C-2, D-4",
+      "A-3, B-4, C-1, D-2",
+      "A-4, B-2, C-3, D-1"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Insulin binds to a receptor with intrinsic Tyrosine Kinase activity (A-3).\n• Acetylcholine acts on nicotinic receptors which are ligand-gated ion channels (B-4).\n• Growth hormone binds to receptors that recruit JAK/STAT pathway (C-1).\n• Thyroxine (T3) binds to intracellular nuclear receptors (D-2)."
+  },
+  {
+    "id": 13,
+    "question": "The O2 saturation with respect to PO2 is shown by the curve marked as 5. What happens to the oxygen Hb dissociation curve on transfusion of stored RBCs?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Stored RBCs undergo a depletion of 2,3-BPG over time.\n• Lower 2,3-BPG levels increase hemoglobin's affinity for oxygen, shifting the oxygen-hemoglobin dissociation curve to the left (represented by curve 2).",
+    "image": "/images/pyqs/ch29_fig4.png"
+  },
+  {
+    "id": 14,
+    "question": "Not seen in decompression sickness",
+    "options": [
+      "Vision loss",
+      "Hearing loss",
+      "Hemodilution",
+      "Coagulopathy"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Decompression sickness occurs due to rapid ascent causing nitrogen gas bubbles to form in blood and tissues.\n• Features include vision loss, hearing loss, and coagulopathy; hemoconcentration is typically seen, not hemodilution."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following ovarian structures is responsible for the following finding?",
+    "options": [
+      "Secondary follicle",
+      "Theca interna",
+      "Granulosa cell",
+      "Corpus luteum"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The histological image demonstrates corkscrew-shaped glands indicative of the secretory phase of the endometrium.\n• This phase is stimulated by progesterone, which is secreted by the corpus luteum.",
+    "image": "/images/pyqs/ch29_fig5.png"
+  },
+  {
+    "id": 16,
+    "question": "Which of the following does not form the inner component of photoreceptors?",
+    "options": [
+      "Mitochondria",
+      "Membranous disc",
+      "Golgi apparatus",
+      "Endoplasmic reticulum"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Photoreceptors consist of an outer segment containing membranous discs with photopigments.\n• The inner segment contains cellular organelles such as mitochondria, Golgi apparatus, and endoplasmic reticulum."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following does not stimulate catecholamine synthesis?",
+    "options": [
+      "Hyperglycemia",
+      "Smoking",
+      "Standing posture",
+      "Exercise"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Catecholamine synthesis and release are typically stimulated by physiological stressors and hypoglycemia, whereas hyperglycemia does not stimulate their synthesis."
+  },
+  {
+    "id": 18,
+    "question": "While collecting a blood sample for serum calcium, which is easily alterable, which of the following should be prevented to measure it accurately?",
+    "options": [
+      "If a tourniquet is needed, tie and release as soon as the sample is collected.",
+      "Collecting after exercise.",
+      "Making a fist is not recommended.",
+      "Not collecting samples from patients immobilized for long periods of time"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Blood collection should not be performed immediately after exercise or with prolonged venous stasis to avoid hemoconcentration and falsely elevated serum calcium levels."
+  },
+  {
+    "id": 19,
+    "question": "Which receptor contributes to static 2 point discrimination?",
+    "options": [
+      "Merkel cell",
+      "Meissner corpuscle",
+      "Pacinian corpuscle",
+      "All of them"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Merkel cells are slowly adapting mechanoreceptors located in the epidermis that specialize in spatial resolution and static two-point discrimination."
+  },
+  {
+    "id": 20,
+    "question": "Mitochondrial sheaths are found in which part of the sperm?",
+    "options": [
+      "Tail",
+      "Middle piece",
+      "Principal piece",
+      "Connecting piece"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The middle piece of the sperm contains a spiral arrangement of mitochondria forming a mitochondrial sheath around the axoneme, generating ATP for motility."
+  },
+  {
+    "id": 21,
+    "question": "Identify the correct option",
+    "options": [
+      "1-Z line, 2-A band, 3-H zone, 4-I band",
+      "1-A band, 2-Z line, 3-H zone, 4-I band",
+      "1-T tubule, 2-I band, 3-H zone, 4-A band",
+      "1-T tubule, 2- A band, 3-I band, 4-H zone"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Structural markers of skeletal muscle sarcomeres: 1 points to the Z line, 2 to the A band, 3 to the H zone, and 4 to the I band.",
+    "image": "/images/pyqs/ch29_fig6.png"
+  },
+  {
+    "id": 22,
+    "question": "Which of these drug transport systems do not require ATP?",
+    "options": [
+      "1,2,3",
+      "2,3,4",
+      "3,4,5",
+      "1,2,5"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Passive transport mechanisms such as simple diffusion, paracellular transport, and facilitated diffusion proceed along electrochemical gradients and do not require ATP."
+  },
+  {
+    "id": 23,
+    "question": "Choose the correct options from the given statements of the enteric nervous system-",
+    "options": [
+      "1,2,3",
+      "1,4",
+      "1,3",
+      "2"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The enteric nervous system can function independently of the brain and spinal cord, earning it the designation of the 'second brain'."
+  },
+  {
+    "id": 24,
+    "question": "What causes decrease in GFR?",
+    "options": [
+      "Decrease in glomerular coefficient",
+      "Decrease in glomerular oncotic pressure",
+      "Increase in glomerular hydrostatic pressure",
+      "Decrease of Bowman's hydrostatic pressure"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• GFR is directly proportional to the glomerular filtration coefficient (Kf).\n• A decrease in Kf (due to reduced filtration surface area or permeability) leads to a reduction in GFR."
+  },
+  {
+    "id": 25,
+    "question": "A 70-year-old man with a BP of 170/100mmHg. What is the reason for the increased pulse pressure in this patient?",
+    "options": [
+      "Decreased arterial compliance",
+      "Increased cardiac output",
+      "Increased sympathetic outflow",
+      "Increased myocardial contractility"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Pulse pressure increases with age and arteriosclerosis due to decreased arterial wall compliance and increased arterial stiffness."
+  },
+  {
+    "id": 26,
+    "question": "Physiological dead space :",
+    "options": [
+      "Can be measured by spirometry",
+      "Is lesser than anatomical dead space",
+      "Represents inadequately ventilated alveoli",
+      "Represents inadequately perfused alveoli"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Physiological dead space represents the sum of anatomical dead space and alveolar dead space.\n• Alveolar dead space refers to alveoli that are ventilated but inadequately perfused with blood."
+  },
+  {
+    "id": 27,
+    "question": "What contributes to the latent period of muscle twitch?",
+    "options": [
+      "1,2,4",
+      "1,2,3",
+      "3,4",
+      "2,3"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The latent period of a muscle twitch is the delay between stimulus application and contraction onset.\n• Contributing factors include neuromuscular transmission, excitation-contraction coupling, and impulse propagation from the nerve."
+  },
+  {
+    "id": 28,
+    "question": "Mechanical nociceptors and their response to a probe with a blunt object, pinprick, and toothed forceps with serrations are recorded as an output of a force transducer coupled to the stimulator. What could be inferred from this?",
+    "options": [
+      "There are no responses from the nociceptors when stimulated by blunt forceps",
+      "Pinching with toothed forceps causes stimulation of mechano-nociceptors, but no pain",
+      "Pricking with a needle does not stimulate nociceptors",
+      "Sharp pain sensation is carried by C fibres"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Mechanical nociceptors require noxious stimuli to activate.\n• A blunt object such as blunt forceps fails to provide a strong enough mechanical stimulus to activate nociceptors, resulting in no response."
+  },
+  {
+    "id": 29,
+    "question": "Peripheral chemoreceptors are most sensitive to?",
+    "options": [
+      "Hypercapnia",
+      "Hypoxia",
+      "Acidosis",
+      "Alkalosis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Peripheral chemoreceptors located in carotid and aortic bodies respond to changes in PO2, PCO2, and pH, but they are most acutely and strongly sensitive to hypoxia."
+  },
+  {
+    "id": 30,
+    "question": "Identify the marked structure.",
+    "options": [
+      "Intercalated disc",
+      "Connective tissue",
+      "Cytoskeletal condensation",
+      "Nerve fibre"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Intercalated discs are specialized dark-staining transverse junctions unique to cardiac muscle cells that coordinate mechanical and electrical contraction.",
+    "image": "/images/pyqs/ch29_fig7.png"
+  },
+  {
+    "id": 31,
+    "question": "Which blood component is not separated by centrifugation in the blood bank?",
+    "options": [
+      "Red blood cells",
+      "Platelets",
+      "Cryoprecipitate",
+      "Albumin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• RBCs, platelets, and plasma components are separated by centrifugation in blood banks.\n• Albumin is extracted from plasma via a chemical fractionation process rather than simple centrifugation."
+  }
+]

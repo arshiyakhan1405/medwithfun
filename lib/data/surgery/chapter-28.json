@@ -1,0 +1,378 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is a false statement regarding the anatomy of the liver?",
+    "options": [
+      "Cantlie's line divides the liver functionally into two hemi-livers",
+      "The liver has 2 major and 2 minor fissures",
+      "Three main hepatic veins divide the liver into four portal sectors",
+      "Each Couinaud's segment has its own vascular supply, biliary drainage and lymphatic drainage"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The liver has 3 major and 3 minor fissures.\n• Major portal fissures include the middle main portal fissure (Cantlie's line), right portal fissure, and left portal fissure.\n• Minor fissures include the umbilical fissure, venous fissure, and fissure of Gans or Rouvière's sulcus."
+  },
+  {
+    "id": 2,
+    "question": "A young patient presents with distension of the abdomen and yellowish discoloration of the eyes for the past 6 months. After a detailed workup, he is diagnosed with early-stage hepatocellular carcinoma in the left lobe of the liver. The surgeon decides to perform a left hemi-hepatectomy. Which of the following segments has to be removed in the patient?",
+    "options": [
+      "I, II, III and IV",
+      "II and III only",
+      "II, III, and IV",
+      "I, III, IV and V"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Left hemi-hepatectomy requires the removal of segments II, III, and IV.\n• Couinaud classification divides the liver into eight segments, each with independent vascular and biliary systems.\n• Segment I corresponds to the caudate lobe, and segment IV corresponds to the quadrate lobe."
+  },
+  {
+    "id": 3,
+    "question": "What is the most common anomaly of the hepatic artery?",
+    "options": [
+      "Independent origin of the right and left hepatic arteries from the celiac axis",
+      "Replaced right hepatic artery arising from the superior mesenteric artery",
+      "Replaced left hepatic artery",
+      "Accessory right hepatic artery"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The most common hepatic artery anomaly is a replaced right hepatic artery arising from the superior mesenteric artery.\n• Normally, the common hepatic artery gives off the right and left branches, with the middle branch coming from the proximal left.\n• A replaced right hepatic artery directly supplies the right lobe and has significant surgical relevance in donor liver transplants."
+  },
+  {
+    "id": 4,
+    "question": "The free hepatic venous pressure (FHVP) and wedged hepatic venous pressure (WHVP) of a patient, with suspected portal hypertension, are measured. How will the hepatic venous pressure gradient (HVPG) be determined from these values?",
+    "options": [
+      "HVPG = WHVP - FHVP",
+      "HVPG = FHVP - WHVP",
+      "HVPG = FHVP + WHVP",
+      "HVPG = FHVP ÷ WHVP"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Hepatic Venous Pressure Gradient (HVPG) is calculated by subtracting free hepatic venous pressure from wedged hepatic venous pressure: HVPG = WHVP - FHVP.\n• It is a precise measure of portal venous pressure to quantify the degree of portal hypertension due to sinusoidal resistance.\n• FHVP is measured with the balloon deflated, and WHVP is measured with the balloon inflated."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following values indicate a normal portal venous pressure?",
+    "options": [
+      "1-3 mm of Hg",
+      "3 - 5 mmHg",
+      "5 - 10 mmHg",
+      "10-12 mmHg"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Normal portal venous pressure is 5 to 10 mmHg.\n• Normal portal blood flow is 1 to 1.5 L/minute.\n• Normal HVPG is between 1 and 5 mmHg, while portal hypertension is present if HVPG >= 6 mmHg."
+  },
+  {
+    "id": 6,
+    "question": "All of the following are post-hepatic causes for portal hypertension, except____",
+    "options": [
+      "2 and 4",
+      "1,2 and 5",
+      "1 and 3",
+      "2, 4 and 5"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Splenomegaly is a pre-hepatic cause of portal hypertension.\n• Sarcoidosis and primary biliary cholangitis are presinusoidal intrahepatic causes.\n• Portal hypertension arises from increased pressure in the portal vein due to elevated resistance from fibrosis, active vasoconstriction, or hyperdynamic circulation."
+  },
+  {
+    "id": 7,
+    "question": "A patient who is a known case of chronic pancreatitis is diagnosed with splenic vein thrombosis. Which of the following is not true about this condition?",
+    "options": [
+      "Endoscopy revealed gastric varices",
+      "USG abdomen showed normal liver and an enlarged spleen.",
+      "Portal vein pressure is normal",
+      "TIPSS is done as part of treatment"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Splenic vein thrombosis is a pre-hepatic cause of left-sided portal hypertension and is typically managed by splenectomy.\n• It often results from pancreatic inflammation or neoplasms extending outside the pancreas, increasing splenic vein pressure and collateral formation.\n• Liver function tests and portal vein pressures remain normal, and endoscopy reveals gastric rather than esophageal varices."
+  },
+  {
+    "id": 8,
+    "question": "An elderly patient with chronic black tarry stools underwent an upper GI endoscopy. Gastric mucosa appeared as shown below. What is the likely diagnosis?",
+    "options": [
+      "Watermelon stomach",
+      "Portal hypertensive gastropathy",
+      "Menetrier's disease",
+      "Dieulafoy lesion"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The image demonstrates a snake-skin appearance of the gastric mucosa, typical of portal hypertensive gastropathy.\n• Portal hypertensive gastropathy features diffuse dilation of mucosal and submucosal venous plexuses of the stomach with associated gastritis.\n• Watermelon stomach (GAVE) is characterized endoscopically by distinct red watermelon stripes.",
+    "image": "/images/surgery/ch28_fig1.png"
+  },
+  {
+    "id": 9,
+    "question": "Which of the following statements is false regarding Budd-Chiari syndrome?",
+    "options": [
+      "Caudate lobe hypertrophy is seen in approximately 50% of the patients",
+      "Doppler ultrasonography is the initial investigation of choice",
+      "It becomes clinically significant when one or more major hepatic veins are obstructed",
+      "Oral contraceptive use is a risk factor"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Budd-Chiari syndrome is characterized by obstruction of hepatic venous outflow and becomes clinically significant when two or more major hepatic veins are obstructed.\n• Caudate lobe hypertrophy occurs in about 50% of cases because it drains directly into the IVC.\n• Color Doppler ultrasound is the initial investigation of choice to demonstrate the absence of hepatic vein flow."
+  },
+  {
+    "id": 10,
+    "question": "A 43-year-old woman presented to the hospital with complaints of abdominal pain and distension for the past 3 months. Her past medical records show that she has a JAK2 mutation and investigations revealed serum protein to be 3 g/dL and ascitic fluid protein to be 1.5 g/dL. Which of the following is false regarding this condition?",
+    "options": [
+      "Anticoagulation is the mainstay of treatment",
+      "Colour flow doppler is the initial investigation of choice",
+      "Surgical intervention is done in all cases",
+      "Ascites is a bad prognostic factor"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• SAAG calculation equals serum albumin minus ascitic fluid albumin, giving 1.5 g/dL, which indicates portal hypertension in Budd-Chiari syndrome.\n• Anticoagulation is the mainstay of initial treatment to prevent thrombosis propagation.\n• Surgical and radiological interventions like TIPS or angioplasty are reserved for patients failing medical therapy, rather than being performed in all cases."
+  },
+  {
+    "id": 11,
+    "question": "A patient comes with active variceal bleeding. Which of the following is not done?",
+    "options": [
+      "Platelet transfusion",
+      "Arrange pRBC",
+      "IV Octreotide",
+      "Urgent Endoscopy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Platelet transfusion is not routinely performed for active variceal bleeding unless severe coagulopathy is confirmed, typically reserved for platelets < 50,000/microL or microvascular bleeding.\n• Medical management includes blood transfusion, somatostatin analogs like octreotide, and short-term antibiotics.\n• Endoscopic band ligation and urgent endoscopy are critical mainstays of treatment."
+  },
+  {
+    "id": 12,
+    "question": "A 56-year-old patient with intractable ascites underwent a procedure as shown below. Identify the procedure.",
+    "options": [
+      "Warren Shunt",
+      "Portocaval shunt",
+      "Transjugular Intrahepatic Portosystemic shunt",
+      "Linton Shunt"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The procedure shown is a Transjugular Intrahepatic Portosystemic Shunt (TIPS) utilizing a viatorr device.\n• TIPS is primarily indicated for variceal bleeds refractory to medical/endoscopic treatment and for intractable ascites.\n• It creates a communication between the hepatic vein and portal vein through the liver parenchyma under fluoroscopic guidance.",
+    "image": "/images/surgery/ch28_fig2.png"
+  },
+  {
+    "id": 13,
+    "question": "A patient with liver cirrhosis is scheduled to undergo a laparotomy for a perforated appendix. According to the Child-Turcotte-Pugh score, which of the following parameters will you not use for this patient?",
+    "options": [
+      "Ascites",
+      "INR",
+      "Encephalopathy",
+      "Creatinine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Creatinine is not a component of the Child-Turcotte-Pugh scoring system.\n• The CTP score utilizes total bilirubin, serum albumin, prothrombin time/INR, ascites, and hepatic encephalopathy.\n• It is used to assess surgical mortality risk in cirrhotic patients undergoing intra-abdominal operations."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following is not a component of MELD score?",
+    "options": [
+      "Creatinine",
+      "Serum Bilirubin",
+      "INR",
+      "Urea"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Urea is not a component of the Model for End-Stage Liver Disease (MELD) score.\n• The MELD score includes serum creatinine, serum bilirubin, and INR.\n• It assesses the severity of chronic liver disease for prioritization in liver transplantation."
+  },
+  {
+    "id": 15,
+    "question": "A 40-year-old male patient who was diagnosed with gangrenous appendix underwent an appendectomy. On the second postoperative day, he developed fever, chills, jaundice, and right upper quadrant pain. Blood cultures revealed bacteremia and ultrasound abdomen revealed multiple hepatic abscesses. What is the most likely diagnosis?",
+    "options": [
+      "Peliosis hepatis",
+      "Pylephlebitis",
+      "Hepatic necrotic nodule",
+      "Melioidosis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario points to pylephlebitis, septic thrombophlebitis of the portal venous system.\n• It is a rare complication of intra-abdominal infections like appendicitis or diverticulitis, spreading via the mesenteric vein.\n• Clinical features include high fever, rigors, jaundice, and multiple intrahepatic abscesses."
+  },
+  {
+    "id": 16,
+    "question": "A 60-year-old male patient presented to the hospital with right upper quadrant pain and jaundice for the past 5 days. CT abdomen revealed the following finding and cultures of aspirate showed extensive bacterial growth. Which of the following is false regarding this condition?",
+    "options": [
+      "Anchovy sauce pus is seen on aspiration of abscess",
+      "Fever with chills is the most common presenting complaint",
+      "Escherichia coli and Klebsiella species are the most common organisms implicated",
+      "Ascending infection from the biliary tract is the most common route of spread"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Anchovy sauce pus is characteristic of amebic liver abscesses, not pyogenic liver abscesses.\n• Pyogenic liver abscesses commonly present with fever and chills, with E. coli and Klebsiella being the most common organisms.\n• Ascending cholangitis from the biliary tree is the most frequent route of bacterial spread to the liver."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following statements regarding investigations in a pyogenic liver abscess is true?",
+    "options": [
+      "X-Ray findings are diagnostic.",
+      "USG shows hypoechoic lesion with poorly defined borders",
+      "Elevated ALP is the most common abnormal LFT.",
+      "PT and INR are normal"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Elevated serum alkaline phosphatase (ALP) is the most common liver function test abnormality in pyogenic liver abscess.\n• Ultrasound typically shows hypoechoic lesions with well-defined borders and internal echoes.\n• Blood cultures are positive in about 50% of cases, and prothrombin time/INR can be elevated due to hepatic dysfunction."
+  },
+  {
+    "id": 18,
+    "question": "A healthy 55-year-old man presented with a 1-week history of fevers, chills, right upper quadrant tenderness, and hepatomegaly. CT was suggestive of a pyogenic liver abscess. Which of the following statements regarding management is true?",
+    "options": [
+      "Empiric IV antibiotic therapy is first line",
+      "Percutaneous drainage is not routinely done",
+      "Open drainage is done with T-tube placement",
+      "Resection of the affected lobe is the treatment of choice"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Empiric IV antibiotic therapy combined with image-guided percutaneous drainage is the standard first-line treatment for pyogenic liver abscess.\n• Percutaneous catheter drainage effectively decompresses cavities with viscous contents.\n• Surgical drainage or resection is reserved for cases failing percutaneous management."
+  },
+  {
+    "id": 19,
+    "question": "A 35-year-old daily wage laborer presented with fever and abdominal pain for the past 1 week. Laboratory investigations showed anti-amoebic antibodies and CT abdomen showed the following. Which of the following is false regarding this condition?",
+    "options": [
+      "Associated with alcohol consumption",
+      "Anchovy sauce pus is seen on aspiration",
+      "More common in females",
+      "Not usually associated with diarrhoea"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Amoebic liver abscess is significantly more common in males compared to females (10:1 ratio).\n• Risk factors include being male aged 20-40 years, heavy alcohol consumption, travel to endemic areas, and poor socioeconomic conditions.\n• The classic aspirate yields characteristic anchovy sauce pus.\n• Despite being secondary to a colonic infection, the presence of diarrhoea is unusual."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following statements regarding amoebic liver abscess is false?",
+    "options": [
+      "Culture of the aspirate is positive.",
+      "The diagnosis is based on the detection of antiamebic antibodies.",
+      "Management mainly consists of conservative treatment with metronidazole.",
+      "Technetium 99m scan is negative."
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The culture of an amoebic abscess is typically sterile or negative.\n• The diagnosis is supported by circulating anti-amoebic antibodies detected by ELISA/immunoassay and identification of the protozoa.\n• Medical treatment with metronidazole (750 mg orally, three times daily for 10 days) is curative for most cases.\n• Nuclear medicine scans like Technetium 99m scans help differentiate it by showing typical cold spots."
+  },
+  {
+    "id": 21,
+    "question": "Which of the following are not indications for percutaneous aspiration in a patient with a suspected amoebic liver abscess?",
+    "options": [
+      "Uncertain diagnosis",
+      "Left lobe abscess",
+      "Failure to respond to medical therapy",
+      "Abscess measuring 3 cm"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Percutaneous aspiration is indicated in amoebic liver abscesses measuring greater than 5 cm, not 3 cm.\n• Other indications include left lobe abscesses at risk of rupture into the pericardium, uncertainty in diagnosis, lack of response to medical therapy in 5 days, and suspicion of superinfection."
+  },
+  {
+    "id": 22,
+    "question": "In the given image, which of the following structures are matched correctly?",
+    "options": [
+      "4,5",
+      "3,4,5",
+      "1 and 5",
+      "2 and 4"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The question refers to the layers and components of a hydatid cyst where the Endocyst and Hydatid sand are correctly matched as specific labels.\n• The cyst wall is composed of an outer ectocyst and an inner germinal membrane (endocyst) that contains brood capsules and scolices, which constitute hydatid sand.",
+    "image": "/images/surgery/ch28_fig3.png"
+  },
+  {
+    "id": 23,
+    "question": "A patient was incidentally found to have a fluid filled cyst in his liver when he underwent a USG abdomen to check for renal calculi. It was later diagnosed as echinococcosis. Which of the following is false regarding this condition?",
+    "options": [
+      "Dogs are definitive hosts",
+      "Rupture can lead to severe anaphylactic reaction",
+      "It is usually asymptomatic",
+      "Echinococcus multilocularis is the most common causative agent"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Echinococcus granulosus is the most common causative agent of hydatid cysts, whereas Echinococcus multilocularis accounts for a very small percentage of cases.\n• Dogs are the definitive hosts and sheep are the usual intermediate hosts, while humans are accidental intermediate hosts.\n• Cysts are largely asymptomatic until complications arise."
+  },
+  {
+    "id": 24,
+    "question": "A young villager presents to the clinic with abdominal pain for the past 1 month. He mentions that he keeps sheep inside the house. On examination, you feel a firm mass in the right hypochondrium and a hepatic hydatid cyst is suspected. Which of the following investigations have the highest sensitivity in confirming the diagnosis?",
+    "options": [
+      "USG",
+      "Casoni's test",
+      "CT scan",
+      "ELISA"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Computed tomography (CT) scan is the best imaging modality with an accuracy of 98% in detecting hydatid cysts and superior sensitivity for daughter cysts and extra-hepatic involvement.\n• Ultrasound is the initial imaging test of choice.\n• Serological tests like indirect hemagglutination and ELISA have an overall sensitivity of about 80%."
+  },
+  {
+    "id": 25,
+    "question": "A patient is suspected to have a hydatid cyst of the liver. If imaging studies are performed, all of the following signs will denote detached or collapsed cyst except",
+    "options": [
+      "Serpent sign",
+      "Ball of wool sign",
+      "Water lily sign",
+      "Double line sign"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The double line sign is seen in an unruptured unilocular cyst with a double-layered wall representing the pericyst and endocyst, rather than a collapsed or detached cyst.\n• Serpent sign, ball of wool sign, and water lily sign all indicate floating membranes or detached cyst contents."
+  },
+  {
+    "id": 26,
+    "question": "A young sheep farmer presents to the OPD with pain in the right upper part of the abdomen. On examination, there is tenderness and enlargement of the liver. Abdominal ultrasound shows the following finding. As per the WHO classification of cystic echinococcosis, which class does this belong to?",
+    "options": [
+      "CE3B",
+      "CE2",
+      "CE3A",
+      "CE4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• An ultrasound showing a honeycomb appearance with multivesicular fluid collections with daughter cysts separated by septae corresponds to type CE2 in the WHO classification of cystic echinococcosis (active cyst).",
+    "image": "/images/surgery/ch28_fig4.png"
+  },
+  {
+    "id": 27,
+    "question": "A 45-year-old man presents with right upper quadrant pain for the last 6 weeks. On examination, a firm mass is palpable in the right hypochondrium region. CECT abdomen shows a 6 cm cystic structure in the right lobe of the liver along with water lily sign. Which of the following is the ideal management for him?",
+    "options": [
+      "Laparoscopic cystectomy+ scolicidal agent instillation",
+      "Large bore percutaneous drainage",
+      "Albendazole therapy + PAIR",
+      "Careful observation with imaging every 6 months"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The presence of a water lily sign with a transitional cyst indicates a CE3A hydatid cyst.\n• The ideal management for CE3A hydatid cysts larger than 5 cm is Albendazole therapy combined with PAIR (puncture, aspiration, injection, and reaspiration)."
+  },
+  {
+    "id": 28,
+    "question": "Which of the following is a contraindication for performing PAIR technique in hydatid cyst disease?",
+    "options": [
+      "Transitional cyst with detached membranes",
+      "Pregnant woman with CE1 hydatid cyst",
+      "Hydatid cyst with honeycomb appearance",
+      "Cyst > 5 cm in different liver segments"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A hydatid cyst with a honeycomb appearance (CE2) is a contraindication for PAIR due to the presence of multiple internal septa, which makes successful aspiration of all locules unfeasible."
+  },
+  {
+    "id": 29,
+    "question": "A dog trainer presented to the hospital with a history of pain in the upper part of the abdomen. The surgeon decides to perform a percutaneous aspiration, injection, and reaspiration (PAIR) of the cyst after a 6 cm single hydatid cyst was detected. All of the following can be used as scolicidal agents in this procedure except?",
+    "options": [
+      "Alcohol",
+      "Formalin",
+      "Sodium hypochlorite",
+      "Povidone iodine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Formalin is not used as a scolicidal agent during hydatid cyst procedures because it can leak into the biliary tree and cause severe sclerosing cholangitis.\n• Safe scolicidal agents include hypertonic saline, cetrimide, alcohol, sodium hypochlorite, and povidone-iodine."
+  },
+  {
+    "id": 30,
+    "question": "Capitonnage is used in the treatment of which of the following conditions?",
+    "options": [
+      "Pyogenic liver abscess",
+      "Hepatic tuberculosis",
+      "Hydatid cyst",
+      "Polycystic disease of liver"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Capitonnage is a surgical technique used in the treatment of hydatid cyst disease, involving the spiral suturing of the residual cavity walls from the base upwards to obliterate dead space."
+  },
+  {
+    "id": 31,
+    "question": "Which of the following do not cause peliosis hepatis?",
+    "options": [
+      "Analgesics",
+      "Bartonella infection",
+      "Anabolic steroids",
+      "Tamoxifen"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Analgesics do not cause peliosis hepatis.\n• Peliosis hepatis is a rare vascular condition characterized by blood-filled cystic spaces in the liver caused by Bartonella henselae infection, anabolic steroids, immunosuppressants like azathioprine or methotrexate, and tamoxifen."
+  }
+]

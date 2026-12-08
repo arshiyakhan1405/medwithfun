@@ -1,0 +1,378 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is not a part of the high pressure section of an anesthetic workstation?",
+    "options": [
+      "Flowmeter",
+      "Oxygen cylinder",
+      "Yoke assembly",
+      "Cylinder pressure gauge"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The anesthesia machine is divided into high-pressure, intermediate-pressure, and low-pressure systems.\n• High-pressure system includes components that are exposed to full cylinder pressure, such as the hanger yoke, yoke block, cylinder pressure gauge, and first-stage pressure regulator.\n• The flowmeter belongs to the low-pressure system."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following is the most commonly used carbon dioxide absorbent in a closed circuit?",
+    "options": [
+      "Amsorb",
+      "Sodasorb",
+      "Soda lime",
+      "Baralyme"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Soda lime is the most widely and commonly used carbon dioxide absorbent in circle breathing systems.\n• It efficiently removes carbon dioxide through a series of neutralization reactions involving hydroxide salts."
+  },
+  {
+    "id": 3,
+    "question": "How much carbon dioxide can be absorbed by 100 gm of soda lime?",
+    "options": [
+      "3 L",
+      "13 L",
+      "23 L",
+      "33 L"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• 100 grams of soda lime is capable of absorbing approximately 23 liters of carbon dioxide under standard conditions.\n• This absorptive capacity makes it highly effective for clinical anesthetic circuits."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following statements is true regarding sodalime?",
+    "options": [
+      "2 and 3",
+      "3 and 5",
+      "2 and 4",
+      "1 and 3"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The major constituent of soda lime is calcium hydroxide (approx. 80%).\n• The water content of soda lime is approximately 15%.\n• KOH is present as an activator component at around 2%.\n• The end reaction products include calcium carbonate, water, and heat."
+  },
+  {
+    "id": 5,
+    "question": "An anaesthetist notices that the soda lime is exhausted and requests for it to be changed. If the indicator used is ethyl violet, what would be the color change observed?",
+    "options": [
+      "Pink to white",
+      "Purple to white",
+      "White to Pink",
+      "White to Purple"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Ethyl violet is commonly used as a pH indicator dye in soda lime.\n• When fresh, the soda lime is typically white.\n• As it becomes exhausted and its pH drops due to carbon dioxide absorption, the indicator changes color from white to purple."
+  },
+  {
+    "id": 6,
+    "question": "What is the action of silica when added to soda lime?",
+    "options": [
+      "Humidifying agent",
+      "Hardening agent",
+      "Catalyst",
+      "Indicator"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Silica is added to soda lime primarily to act as a hardening agent, which reduces dust formation and prevents granule breakdown.\n• Sodium hydroxide (NaOH) and potassium hydroxide (KOH) act as activators or catalysts.\n• Polyvinylpyrrolidone is used as a hardening agent in Amsorb."
+  },
+  {
+    "id": 7,
+    "question": "What is the ideal size of the carbon dioxide absorbent granules?",
+    "options": [
+      "1 mesh",
+      "2 mesh",
+      "3 mesh",
+      "4 mesh"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The ideal granule size for carbon dioxide absorbents is between 4 and 8 mesh (approximately 1.5 to 5 mm).\n• Smaller granules increase absorptive surface area but raise airflow resistance (caking).\n• Larger granules decrease resistance but reduce absorptive efficiency (channeling)."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following statements is true concerning Compound A?",
+    "options": [
+      "Degradation product of desflurane",
+      "Neurotoxicity is the major concern",
+      "Less common with Amsorb absorbent",
+      "Seen predominantly with high flow techniques"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Compound A is a degradation product of Sevoflurane (not desflurane) produced when interacting with strong bases in soda lime.\n• The use of Amsorb (which lacks strong alkali) makes its formation much less common.\n• Compound A is nephrotoxic, and its formation is favored by low-flow anesthesia techniques and high absorbent temperatures."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following statements regarding baralyme is false?",
+    "options": [
+      "More efficient than soda lime",
+      "Performs better in dry climate",
+      "Less caustic than soda lime",
+      "Greater tendency to produce carbon monoxide"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Baralyme is less efficient than soda lime, having an absorptive capacity of 9-18 L of CO2 per 100 g compared to 23 L for soda lime.\n• Baralyme is composed of calcium hydroxide and barium hydroxide octahydrate.\n• It is less caustic than soda lime and performs more reliably in dry environments, but has a greater tendency to produce carbon monoxide when desiccated."
+  },
+  {
+    "id": 10,
+    "question": "An ICU patient who is dependant on oxygen support requires an MRI. What material is used to build the medical gas cylinder which can be used in this scenario?",
+    "options": [
+      "Stainless steel",
+      "Molybdenum steel",
+      "Aluminium",
+      "Hard plastic"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• MRI-compatible medical gas cylinders are constructed of aluminium to prevent ferromagnetic interference and safety hazards in the scanner room.\n• Most standard medical gas cylinders are constructed of molybdenum steel."
+  },
+  {
+    "id": 11,
+    "question": "In order to identify an oxygen cylinder correctly, what colour would you expect the shoulder of the cylinder to be?",
+    "options": [
+      "White",
+      "Black",
+      "Blue",
+      "Yellow"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• According to Indian standards, the shoulder of an oxygen cylinder is painted white, while the body is black.\n• Maximum pressure in a full oxygen cylinder is around 2000 psig."
+  },
+  {
+    "id": 12,
+    "question": "What gas is the following cylinder used to carry?",
+    "options": [
+      "Entonox",
+      "Air",
+      "Oxygen",
+      "Nitrous oxide"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Blue-colored medical gas cylinders are used to store nitrous oxide.\n• Nitrous oxide exists as a liquid under pressure at room temperature, with a vapor pressure of approximately 745 psig."
+  },
+  {
+    "id": 13,
+    "question": "During a routine evaluation of the operating room before an operation, you hear an alarm from the anesthesia workstation. Assuming it to be due to a leak from the oxygen cylinder, you immediately check the pressure gauge. What would be the maximum pressure that is normally expected in this medical gas cylinder?",
+    "options": [
+      "750 psig",
+      "1500 psig",
+      "2000 psig",
+      "2500 psig"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The maximum pressure in a full medical oxygen cylinder is 2000 psig (pounds per square inch gauge).\n• Nitrous oxide cylinders typically read around 750 psig."
+  },
+  {
+    "id": 14,
+    "question": "Nitrous oxide cylinder at 100%, 50%, and 25% volume respectively would show the pressure (in PSI) of",
+    "options": [
+      "750, 750, 750",
+      "2200, 2200, 2200",
+      "750, 375, 162.5",
+      "2200, 1100, 550"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Nitrous oxide exists as a liquid-vapor equilibrium inside the cylinder at room temperature, maintaining a constant vapor pressure of approximately 750 psig as long as any liquid remains.\n• Therefore, pressure gauge readings remain at 750 psig at 100%, 50%, and even lower volume until the liquid is completely exhausted, after which the pressure falls rapidly."
+  },
+  {
+    "id": 15,
+    "question": "Identify the gas cylinder based on the pin index shown.",
+    "options": [
+      "Oxygen",
+      "Air",
+      "Nitrous oxide",
+      "Entonox"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The pin index safety system (PISS) configuration of pins 3 and 5 corresponds specifically to Nitrous oxide cylinders.\n• PISS prevents incorrect cylinder attachment to the anesthesia workstation yoke.",
+    "image": "/images/anaesthesia/ch8_fig1.png"
+  },
+  {
+    "id": 16,
+    "question": "An overworked OT technician brings an oxygen gas cylinder instead of an air cylinder to the theater. However, he realizes his mistake when he is unable to attach it to the hanger-yoke assembly because of the Pin index safety system. What would be the Pin index of the cylinder he is holding?",
+    "options": [
+      "2, 5",
+      "1, 5",
+      "3, 5",
+      "7"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The Pin Index Safety System (PISS) code for medical oxygen cylinders is 2 and 5.\n• Medical air cylinders have a PISS code of 1 and 5."
+  },
+  {
+    "id": 17,
+    "question": "What is the normal hospital pipeline supply of air?",
+    "options": [
+      "60 psig",
+      "100 psig",
+      "600 psig",
+      "2000 psig"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The normal hospital pipeline supply pressure for all medical gases (including oxygen, air, and nitrous oxide) in India is standardized at 60 psig."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following is prevented by the Diameter Index safety system?",
+    "options": [
+      "Contamination of the anesthetic environment",
+      "Delivery of hypoxic gases",
+      "Incorrect cylinder attachment",
+      "Incorrect pipeline attachment"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The Diameter Index Safety System (DISS) is designed to prevent incorrect pipeline hose attachments to the anesthesia machine.\n• Incorrect cylinder attachment is prevented by the Pin Index Safety System (PISS)."
+  },
+  {
+    "id": 19,
+    "question": "The blue pipeline in the operation theatre is used for delivering which of the following gases?",
+    "options": [
+      "Oxygen",
+      "Nitrous oxide",
+      "Air",
+      "Vacuum"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The blue pipeline in the operation theatre delivers nitrous oxide.\n• Oxygen pipeline color is white, and air pipeline color is black."
+  },
+  {
+    "id": 20,
+    "question": "In a flowmeter sequence, which of the following cylinders is placed downstream?",
+    "options": [
+      "Nitrous oxide",
+      "Oxygen",
+      "Air",
+      "Any cylinder"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The oxygen flowmeter is located downstream of other flowmeters.\n• This prevents the delivery of a hypoxic mixture in the event of an upstream leak in the airflow tube."
+  },
+  {
+    "id": 21,
+    "question": "What is another name for the flow tubes used in rotameters?",
+    "options": [
+      "Bornholm tubes",
+      "Pascal tubes",
+      "Thorpe tubes",
+      "Morton tubes"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The flow tubes used in rotameters are called Thorpe tubes.\n• They consist of a tapered glass tube where the bottom has a smaller diameter than the top."
+  },
+  {
+    "id": 22,
+    "question": "Read the flow rate of the oxygen depicted in the flow meter.",
+    "options": [
+      "2 L",
+      "3 L",
+      "2.25 L",
+      "2.75 L"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The flow rate of oxygen depicted in the given image/reference is 3 L.\n• Flows are read from the top end of the bobbin or float.",
+    "image": "/images/anaesthesia/ch8_fig2.png"
+  },
+  {
+    "id": 23,
+    "question": "The Heidbrink meter in Boyle's machine",
+    "options": [
+      "Reduces pressure of gases",
+      "Is a fixed orifice meter",
+      "Indicates flow of gases",
+      "Indicates humidity of gases"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The Heidbrink meter in Boyle's machine indicates the flow of gases.\n• It is an old type of flow meter used in the past."
+  },
+  {
+    "id": 24,
+    "question": "Which of the following combinations is incorrect regarding the vaporizers of the anaesthesia workstation?",
+    "options": [
+      "Enflurane - Green",
+      "Halothane - Red",
+      "Isoflurane - Purple",
+      "Sevoflurane - Yellow"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Enflurane vaporizers are colored orange, not green.\n• Halothane is red, Isoflurane is purple, and Sevoflurane is yellow."
+  },
+  {
+    "id": 25,
+    "question": "You notice this specialized vaporizer being used in the OT. Which of the following gases would you expect it to contain?",
+    "options": [
+      "Desflurane",
+      "Sevoflurane",
+      "Halothane",
+      "Isoflurane"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The image shows a specialized Tec 6 vaporizer used for Desflurane.\n• Desflurane requires a specialized heated vaporizer due to its high vapor pressure and low boiling point near room temperature.",
+    "image": "/images/anaesthesia/ch8_fig3.png"
+  },
+  {
+    "id": 26,
+    "question": "What is the maximum pressure allowed in an anesthesia reservoir bag?",
+    "options": [
+      "20 cm H2O",
+      "40 cm H2O",
+      "60 cm H2O",
+      "100 cm H2O"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The maximum pressure allowed in an anesthesia reservoir bag is 60 cm H2O.\n• The minimum allowed pressure is 30 cm H2O."
+  },
+  {
+    "id": 27,
+    "question": "In a patient with a tracheostomy, you notice the following device is used in addition to the breathing circuit. Which of the following statements is false concerning this device?",
+    "options": [
+      "Conserves heat",
+      "Active humidifier",
+      "Artificial nose",
+      "Filters bacteria"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Heat and moisture exchanger (HME) is a passive humidifier, not an active humidifier.\n• HMEs act as artificial noses, trapping heat and water vapor passively to conserve moisture for the patient.",
+    "image": "/images/anaesthesia/ch8_fig4.png"
+  },
+  {
+    "id": 28,
+    "question": "Which anesthetic breathing system has the maximum ability to scavenge exhaled gases?",
+    "options": [
+      "Insufflation",
+      "Open drop",
+      "Mapleson",
+      "Circle"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The Circle system has the maximum ability to scavenge exhaled gases compared to Mapleson and open systems.\n• Scavenging removes waste anesthetic gases to minimize operating room pollution."
+  },
+  {
+    "id": 29,
+    "question": "The end product of the reaction of soda lime with CO2 is",
+    "options": [
+      "Na2CO3+H2O",
+      "H2CO3+NaOH",
+      "Ca(OH)2+Na2CO3",
+      "CaCO3+NaOH"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The final reaction products of soda lime with CO2 include calcium carbonate (CaCO3) and sodium hydroxide (NaOH).\n• Intermediate steps form H2CO3 and sodium carbonate."
+  },
+  {
+    "id": 30,
+    "question": "Water content of soda lime is ________.",
+    "options": [
+      "0%",
+      "5%",
+      "10%",
+      "15%"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The standard water content of soda lime is 15%.\n• Water is essential as a reaction medium for the absorption process."
+  },
+  {
+    "id": 31,
+    "question": "Laminar flow mainly depends on:",
+    "options": [
+      "Viscosity",
+      "Density",
+      "Solubility",
+      "Molecular weight"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Laminar flow depends mainly on the viscosity of the gas, according to Poiseuille's law.\n• Turbulent flow is more dependent on gas density."
+  }
+]

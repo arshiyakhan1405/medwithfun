@@ -1,0 +1,448 @@
+[
+  {
+    "id": 1,
+    "question": "A male presented with discharge as shown in the image. What is the diagnosis?",
+    "options": [
+      "Fistula in ano",
+      "Fissure in ano",
+      "External Haemorrhoids",
+      "Pilonidal sinus"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A fistula-in-ano is an abnormal hollow tract or cavity lined with granulation tissue connecting the anal canal to the perianal skin.\n• Most commonly caused by a perianal abscess, tuberculosis, or Crohn's disease.\n• Symptoms include perianal pain and intermittent purulent discharge.\n• MRI is the gold standard imaging modality.",
+    "image": "/images/pyqs/ch240_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "A man presented to the emergency department after RTA with complaints of chest pain and breathing difficulty. An X-ray was done and is given below. What type of breathing pattern is observed in this patient?",
+    "options": [
+      "Cheyne stokes",
+      "Paradoxical",
+      "Biot",
+      "Kussmaul"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The X-ray shows contiguous rib fractures on the right side indicative of a flail chest, leading to paradoxical respiration.\n• Flail chest results from blunt trauma with 3 or more rib fractures in 2 or more places, causing a chest wall segment to move independently.\n• During inspiration, the loose segment moves inwards, and on expiration, it moves outwards.\n• CT scan is the gold standard investigation, and management includes oxygen administration, analgesia, and positive pressure ventilation if respiratory failure develops.",
+    "image": "/images/pyqs/ch240_fig2.png"
+  },
+  {
+    "id": 3,
+    "question": "A mother brought her 3-month-old male child to the hospital, who is currently unable to pass urine. A similar issue was reported 15 days ago. The catheter could be passed without difficulty. The image of the micturating cystourethrogram is given below. What is the most appropriate management for this condition?",
+    "options": [
+      "Partial resection of verumontanum",
+      "Endoscopic dilation of bladder neck",
+      "Indwelling catheter",
+      "Destruction of valves"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The MCU image shows a dilated prostatic urethra and transverse filling defects corresponding to posterior urethral valves (PUV).\n• PUV is the most common cause of severe obstructive uropathy in male children.\n• Initial treatment involves decompressing the bladder via a small feeding tube, followed by definitive endoscopic valve ablation.\n• Ultrasound typically demonstrates the classic 'key-hole' sign."
+  },
+  {
+    "id": 4,
+    "question": "What is the condition seen here?",
+    "options": [
+      "Gastric Ulcers",
+      "Oesophageal varices",
+      "Candidiasis",
+      "Barret's esophagus"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The endoscopic image illustrates tortuous dilated veins within the mucosa and submucosa of the distal esophagus, indicative of esophageal varices.\n• Esophageal varices are primarily caused by portal hypertension secondary to liver cirrhosis.\n• Variceal hemorrhage is a medical emergency managed via pharmacologic splanchnic vasoconstriction or endoscopic interventions like variceal ligation or sclerotherapy."
+  },
+  {
+    "id": 5,
+    "question": "The baby was born with this deformity. What is the earliest age to correct this defect?",
+    "options": [
+      "3 months",
+      "1 year",
+      "6 months",
+      "18 months"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The infant presents with a cleft lip and palate defect, where cleft lip is repaired between 3-6 months and cleft palate between 6-12 months of age.\n• When both are present and palatal repair dictates the timeline, 6 months is the optimal intermediate milestone.\n• Cleft lip results from failure of fusion of maxillary prominence with medial nasal prominence, while cleft palate involves the primary and/or secondary palate."
+  },
+  {
+    "id": 6,
+    "question": "A patient with a history of tuberculosis presents with dysuria and sterile pyuria. The cystoscopy image of the patient is provided below. Based on the patient's history and the cystoscopic findings, which of the following conditions is most likely associated?",
+    "options": [
+      "Linear ulcer of the bladder",
+      "Golf hole ureter",
+      "Ureterocele",
+      "Urethral stricture"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Cystoscopic findings demonstrate a 'golf hole ureter', which is strongly associated with genitourinary tuberculosis.\n• Genitourinary TB is a secondary infection spreading via the bloodstream from a primary focus, affecting the kidneys, ureters, and bladder.\n• Longitudinal fibrosis causes the ureter to shorten, pulling the ureteric orifice open into a gaping, golf-hole-like appearance.\n• Other findings of renal TB include papillary ulcer, pyonephrosis, and thimble bladder."
+  },
+  {
+    "id": 7,
+    "question": "What instrument is required for the following procedure?",
+    "options": [
+      "Ureteroscope",
+      "Cystourethroscope",
+      "Nephroscope",
+      "Ultrasound guided scope"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Placing a Double J (DJ) stent requires a cystourethroscope to visualize and access the bladder and urethra.\n• Cystourethroscopy allows direct guidance of the stent from the bladder into the ureteric orifice.\n• While ureteroscopy is used for pathologies directly inside the ureter, cystourethroscopy provides the necessary access for lower urinary tract instrumentation and DJ stenting."
+  },
+  {
+    "id": 8,
+    "question": "A patient with a history of umbilical swelling, initially asymptomatic for many years, now complains of pain over the swelling. The swelling was reducible initially but is now non-reducible. What is the appropriate management?",
+    "options": [
+      "Umbolectomy with herniorrhaphy",
+      "Umbolectomy",
+      "Conservative management with antibiotics",
+      "Incision and drainage"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A painful, non-reducible umbilical hernia in an adult requires emergency or urgent surgical intervention due to the risk of strangulation and bowel obstruction.\n• Umbilical herniorrhaphy combined with umbolectomy is the standard treatment approach for managing both the hernia defect and the umbilicus.\n• Predisposing factors include conditions causing increased intra-abdominal pressure and thinning of the midline raphe, such as ascites, obesity, or pregnancy."
+  },
+  {
+    "id": 9,
+    "question": "A baby was brought in with complaints of intermittent feculent discharge from the umbilicus. What is the likely diagnosis?",
+    "options": [
+      "Umbilical polyp",
+      "Ileal diverticulum",
+      "Urachus",
+      "Urachal cyst"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Intermittent feculent discharge from the umbilicus indicates a patent vitellointestinal (omphalomesenteric) duct, which connects to an ileal diverticulum (Meckel's diverticulum).\n• Persistence of the proximal intestinal end forms Meckel's diverticulum, whereas full patency results in an enterocutaneous fistula.\n• USG abdomen is the best next diagnostic step to characterize cystic, fibrous, or fistulous connections."
+  },
+  {
+    "id": 10,
+    "question": "A patient presents with renal colic and recurrent urinary tract infections. A CT scan reveals no significant findings. The patient undergoes a percutaneous nephrolithotomy and his urine analysis is as shown. Based on the clinical presentation and the urine analysis findings, what are these crystals made up of?",
+    "options": [
+      "Struvite",
+      "Oxalate",
+      "Uric acid",
+      "Cystine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The urine analysis image shows classic hexagonal crystals, which are diagnostic of cystine stones.\n• Cystinuria is an inborn error of amino acid transport characterized by impaired renal tubular reabsorption of dibasic amino acids (COLA: cystine, ornithine, lysine, arginine).\n• Oral hydration is the primary medical treatment to prevent precipitation and renal colic."
+  },
+  {
+    "id": 11,
+    "question": "What is the treatment plan for this condition?",
+    "options": [
+      "Full thickness skin grafting",
+      "Split thickness skin grafting",
+      "Vaccum-assisted closure",
+      "Flap"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario and image of partial thickness burns indicate that split-thickness skin grafting (Thiersch graft) is the appropriate treatment.\n• Split-thickness grafts include the epidermis and a portion of the dermis, offering superior donor site healing and the ability to cover large surface areas.\n• Meshing of the graft can be performed to allow expansion and drainage of exudates, improving graft uptake.\n• Full-thickness grafts are reserved for smaller aesthetic zones due to limited donor site availability."
+  },
+  {
+    "id": 12,
+    "question": "A patient with oral cancer underwent radical surgery and PMMC flap reconstruction as shown. What is the most important indicator for considering adjuvant radiotherapy in this patient?",
+    "options": [
+      "Close margin < 5 mm",
+      "Extra nodal extension",
+      "Multiple lymph nodes",
+      "Perineural invasion"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Extranodal extension (ENE) is the single most important major pathologic criterion for recommending adjuvant radiotherapy in oral cavity cancer.\n• Other high-risk features include positive margins, close margins, multiple involved nodes, lymphatic invasion, and perineural invasion.\n• The PMMC (pectoralis major myocutaneous) flap is the most commonly used flap for head and neck soft tissue reconstruction based on the thoracoacromial artery."
+  },
+  {
+    "id": 13,
+    "question": "Identify the stage of bed sore in the sacral region.",
+    "options": [
+      "Stage 1",
+      "Stage 2",
+      "Stage 3",
+      "Stage 4"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A pressure sore exhibiting extensive tissue destruction with exposure of muscle, tendon, or bone is classified as Stage 4.\n• Pressure sores result from prolonged soft tissue compression over bony prominences (sacrum, ischium, greater trochanter).\n• Management involves proper pressure redistribution, wound care, negative pressure wound therapy (VAC), and potential surgical flap coverage."
+  },
+  {
+    "id": 14,
+    "question": "Based on the constituents, identify the fluid given to post-operative patients.",
+    "options": [
+      "Haemaccel",
+      "Ringer lactate",
+      "Isolyte P",
+      "Isolyte M"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The fluid depicted is Ringer's lactate (Hartmann's solution), an isotonic crystalloid solution containing sodium, chloride, potassium, calcium, and lactate.\n• It is devoid of glucose and is commonly used for correcting extracellular fluid volume deficits and metabolic acidosis in postoperative patients.\n• It should be avoided in severe liver disease or concurrently with blood transfusions due to potential calcium-citrate complexing."
+  },
+  {
+    "id": 15,
+    "question": "A female patient presented with a breast mass, as shown in the image below, with concomitant liver metastasis. What is the recommended management plan for this patient?",
+    "options": [
+      "Simple mastectomy",
+      "Neo adjuvant chemotherapy followed by surgery",
+      "Modified radical mastectomy",
+      "Radical mastectomy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical and radiological findings of a large breast mass with skin ulceration and liver metastasis indicate a malignant phyllodes tumor.\n• Phyllodes tumors metastasize primarily via hematogenous routes, making axillary lymph node dissection unnecessary.\n• Simple mastectomy is the recommended surgical management for large or malignant phyllodes tumors to achieve local control with adequate margins."
+  },
+  {
+    "id": 16,
+    "question": "An elderly male who presented with the following lesion as shown, is diagnosed with stage T3 carcinoma with no clinically palpable inguinal lymph nodes. What is the management strategy for this patient?",
+    "options": [
+      "Penectomy alone",
+      "Penectomy + Orchidectomy",
+      "Penectomy + Inguinal lymph node dissection",
+      "Penectomy + Superficial inguinal lymph node dissection"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A T3 penile carcinoma invading the urethra requires partial or total penectomy depending on the residual stump length.\n• Since inguinal nodes are not clinically palpable, staging and regional evaluation are managed via superficial inguinal lymph node dissection or sentinel lymph node biopsy (SLNB).\n• Early T1-T2 low-grade lesions can be managed with conservative local excision or Mohs micrographic surgery."
+  },
+  {
+    "id": 17,
+    "question": "The most commonly occurring complication of TPN in a sepsis patient in ICU:",
+    "options": [
+      "Hyperlipidemia",
+      "Hypertriglyceridemia",
+      "Reactive Hypoglycemia",
+      "Hyperglycemia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Hyperglycemia is the most frequent metabolic complication of total parenteral nutrition (TPN), particularly in septic or stressed ICU patients.\n• Sepsis causes insulin resistance and impaired glucose utilization, predisposing patients to glucose intolerance and elevated blood glucose levels.\n• Monitoring blood glucose and metabolic panels regularly is critical during parenteral nutrition support."
+  },
+  {
+    "id": 18,
+    "question": "A CT scan of a patient with a hydatid cyst is shown below. What is the type of hydatid cyst as per the Gharbi classification?",
+    "options": [
+      "Type 4",
+      "Type 3",
+      "Type 2",
+      "Type 1"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The CT scan demonstrating detached membranes (Water Lily sign) represents a Type 2 hydatid cyst according to the Gharbi classification (equivalent to CE3 in WHO classification).\n• Hydatid disease is a zoonotic parasitic infection caused by Echinococcus granulosus, with the liver being the most common organ involved.\n• Imaging features range from simple unilocular cysts to daughter cysts and collapsed membranes within a pericyst."
+  },
+  {
+    "id": 19,
+    "question": "Identify the image:",
+    "options": [
+      "Ileal diverticulum",
+      "Bladder exstrophy",
+      "Omphalocele",
+      "Gastroschisis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The image shows bladder exstrophy (ectopia vesicae), a congenital anterior abdominal wall defect resulting in an exposed, protruding urinary bladder mucosa.\n• It is characterized by the separation of the pubic symphysis, epispadias, and associated urogenital anomalies.\n• Management requires staged surgical reconstruction of the urinary bladder and genital structures."
+  },
+  {
+    "id": 20,
+    "question": "Identify the following:",
+    "options": [
+      "Fluoroscopy",
+      "X-ray of alkali ingestion",
+      "Barium swallow",
+      "X-ray of acid ingestion"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The provided imaging demonstrates a barium swallow study utilized to visualize esophageal contours and lumen abnormalities.\n• Indentations along the esophageal lumen caused by anterior osteophytes can be clearly identified with this diagnostic contrast method.\n• Fluoroscopy is the broader real-time imaging technology used to perform such contrast-enhanced examinations."
+  },
+  {
+    "id": 21,
+    "question": "Identify pseudomembranous colitis from the given image.",
+    "options": [
+      "3",
+      "4",
+      "1",
+      "2"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Image 3 displays the characteristic yellow plaques and raised mucosal nodules typical of pseudomembranous colitis caused by Clostridioides difficile.\n• Pathogenesis is mediated by enterotoxin A and cytotoxin B following antibiotic-induced disruption of normal colonic flora.\n• Diagnosis is confirmed using toxin assays or NAAT/PCR testing of stool samples, and treatment involves oral vancomycin or fidaxomicin."
+  },
+  {
+    "id": 22,
+    "question": "What is the structure marked with the yellow arrow in the intraoperative image of spermatic cord of a patient with a congenital inguinal hernia?",
+    "options": [
+      "Obturator vein",
+      "Femoral vein",
+      "Inferior epigastric vein",
+      "Testicular vein"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The structure indicated within the spermatic cord is the testicular vein (part of the pampiniform plexus).\n• Congenital inguinal hernia arises due to a patent processus vaginalis that fails to obliterate after testicular descent.\n• The contents of the spermatic cord include the vas deferens, testicular artery, cremasteric artery, pampiniform plexus of veins, and genital branch of the genitofemoral nerve."
+  },
+  {
+    "id": 23,
+    "question": "A chronic tobacco chewer presented with an ulcerative-nodular lesion of 4x5 cm over the lip, as shown below. Which investigation would most likely confirm his diagnosis?",
+    "options": [
+      "Superficial incisional biopsy along with normal tissue",
+      "Deep incisional biopsy of Ulcer along with normal tissue",
+      "Excisional biopsy along with normal tissue",
+      "Brush biopsy"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical presentation of an ulcero-proliferative mass on the lip of a tobacco user strongly suggests squamous cell carcinoma.\n• Deep incisional biopsy including both the ulcer edge and surrounding normal tissue is the gold standard for histological confirmation.\n• Central regions of large ulcers are typically necrotic; hence, superficial or broad shallow biopsies are less diagnostic."
+  },
+  {
+    "id": 24,
+    "question": "A patient presented with recurrent swelling in his lower lip for the past 6 months as shown in the image. What is the diagnosis and treatment option for the patient?",
+    "options": [
+      "Plunging ranula ; Incision and drainage",
+      "Mucous retention cyst ; Excision",
+      "Ranula ; Incision and Drainage",
+      "Mucocele ; Aspiration"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical history of a painless, translucent, recurrent swelling on the lower lip points to a mucous retention cyst.\n• These cysts originate from minor salivary gland duct obstruction and are definitively managed by surgical excision.\n• Aspiration provides only temporary relief and has a high rate of recurrence."
+  },
+  {
+    "id": 25,
+    "question": "A male child experienced acute scrotal pain while playing. He was taken to the emergency department and a USG doppler was performed, followed by immediate surgical exploration. The following finding was seen. What is the probable diagnosis?",
+    "options": [
+      "Testicular hematoma",
+      "Strangulated inguinal hernia",
+      "Torsion of testicular appendage with Gangrene",
+      "Testicular torsion with Gangrene"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Acute severe scrotal pain in an adolescent accompanied by dark, necrotic intraoperative findings indicates testicular torsion with gangrene.\n• Testicular torsion involves twisting of the spermatic cord components, compromising blood supply and necessitating immediate surgical untwisting and fixation.\n• If the testis is non-viable (infarcted), an orchiectomy must be performed along with contralateral orchidopexy."
+  },
+  {
+    "id": 26,
+    "question": "Identify the procedure done in the given image.",
+    "options": [
+      "Bilateral Orchidectomy with bilateral inguinal node dissection",
+      "Hernia repair",
+      "Sentinel Lymph node biopsy",
+      "Total penectomy with inguinal node dissection"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The postoperative image illustrates total penectomy combined with regional inguinal lymph node dissection performed for advanced penile carcinoma.\n• Penile cancer treatment strategies depend on tumor stage, depth of invasion, and lymph node status.\n• Total penectomy is indicated when the residual proximal penile stump is less than 2 cm after tumor resection."
+  },
+  {
+    "id": 27,
+    "question": "The patient presented with headaches, repeated episodes of elevated blood pressure, and tachycardia. Urine shows elevated levels of vanillylmandelic acid. Her CT scan revealed a retroperitoneal tumor in the right lumbar region. Which among the following statements is true regarding the condition?",
+    "options": [
+      "It can be associated with MEN 2A syndrome",
+      "It is commonly seen as as a bilateral condition",
+      "It is most commonly malignant",
+      "It is more commonly seen in children"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Elevated urinary vanillylmandelic acid, hypertension, and a retroperitoneal mass indicate pheochromocytoma, which can be associated with MEN 2A syndrome.\n• Pheochromocytomas present with the classic triad of headache, palpitations, and diaphoresis.\n• Familial cases are linked to mutations in RET, VHL, NF1, and SDH genes.\n• Most sporadic tumors are benign, unilateral, and occur predominantly in adults."
+  },
+  {
+    "id": 28,
+    "question": "What is the ideal pressure exerted by the method of dressing for a non-healing leg ulcer shown below?",
+    "options": [
+      "40-50 mmHg",
+      "60-70 mmHg",
+      "110-130 mmHg",
+      "90-100 mmHg"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Vacuum-assisted closure (VAC) utilizes negative pressure wound therapy, typically operating at a target pressure around -125 mmHg (range 110-130 mmHg).\n• This negative pressure reduces interstitial edema, decreases bacterial colonization, and stimulates granulation tissue formation.\n• It is commonly applied in chronic non-healing ulcers, burns, and pressure sores."
+  },
+  {
+    "id": 29,
+    "question": "A patient is diagnosed with Stanford type B aortic dissection. What is the most appropriate initial management of this patient?",
+    "options": [
+      "Administer beta blocker and intensive blood pressure monitoring",
+      "Bypass graft",
+      "Percutaneous endovascular stent",
+      "Balloon dilation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Initial management for all acute aortic dissections involves strict blood pressure and heart rate control using intravenous beta-blockers (e.g., esmolol).\n• Stanford Type B dissections (descending aorta distal to left subclavian artery) are primarily managed medically unless complications arise.\n• Uncomplicated Type B cases respond well to antihypertensive therapy, whereas complicated cases may require percutaneous endovascular stenting (TEVAR)."
+  },
+  {
+    "id": 30,
+    "question": "A patient presented with dysuria and increased frequency of micturition. He has a history of recurrent urinary tract infections with Proteus species. The radiographic image is given below. Identify the calculi shown.",
+    "options": [
+      "Cystine",
+      "Calcium Phosphate",
+      "Xanthine",
+      "Calcium oxalate"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Recurrent UTIs with urease-producing organisms like Proteus predispose patients to struvite (triple phosphate/calcium phosphate) stones.\n• Urease hydrolyzes urea into ammonia, causing urine alkalinization and subsequent precipitation of magnesium ammonium phosphate.\n• These stones often grow into large staghorn calculi and are best evaluated using non-contrast CT (NCCT) and managed with percutaneous nephrolithotomy (PCNL)."
+  },
+  {
+    "id": 31,
+    "question": "Identify the given drain.",
+    "options": [
+      "Underwater seal drain",
+      "Closed suction drain",
+      "Penrose drain",
+      "Nelaton drain"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The Romo Vac illustrated is a closed negative-suction drain widely utilized following surgeries like modified radical mastectomy to prevent seroma formation.\n• Closed suction drains actively aspirate fluid from surgical spaces, minimizing dead space and reducing infection risk.\n• Open drains rely on gravity, while semi-open drains utilize capillary action."
+  },
+  {
+    "id": 32,
+    "question": "Identify the ulcer shown in the image.",
+    "options": [
+      "Arterial ulcer",
+      "Venous ulcer",
+      "Callous ulcer",
+      "Neuropathic ulcer"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The ulcer image demonstrates classic features of a venous leg ulcer, typically located in the gaiter area above the medial malleolus.\n• Venous ulcers are characterized by sloping edges, a granulating floor with slough, and association with chronic venous insufficiency stigmata (lipodermatosclerosis, hemosiderosis).\n• Initial management includes leg elevation, compression stockings, and multi-layer bandaging systems."
+  },
+  {
+    "id": 33,
+    "question": "A patient underwent surgery for a leg ulcer due to burns. What is the mechanism by which a graft receives its nutritional supply on postoperative day 3?",
+    "options": [
+      "Inosculation",
+      "Imbibition",
+      "Diffusion",
+      "Neovascularisation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Skin graft survival progresses through three distinct phases: plasmatic imbibition (first 24-48 hours), inosculation (day 3-5), and neovascularization.\n• During inosculation, graft and host capillary vessels align and establish direct blood flow anastomoses, marking the period of highest risk for graft failure.\n• Imbibition provides passive nutrient absorption via plasma fluid during the initial 48 hours."
+  },
+  {
+    "id": 34,
+    "question": "A woman noticed a neck swelling 2 months back. Clinical examination reveals a solitary nodule on the right side as shown. What is the most appropriate initial investigation for this patient?",
+    "options": [
+      "Radioisotope I-131 assay",
+      "PET Scan",
+      "Radioisotope I-123 assay",
+      "Serum TSH, T3 and T4"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The patient presents with a solitary thyroid nodule, for which the mandatory first step in evaluation is assessing thyroid function tests (serum TSH, T3, T4).\n• Subsequent investigations typically include high-resolution ultrasonography to assess nodule characteristics and fine-needle aspiration cytology (FNAC) for definitive tissue diagnosis.\n• Radioisotope thyroid scans help differentiate hot versus cold nodules."
+  },
+  {
+    "id": 35,
+    "question": "A 76 year old elderly man presents with confusion. He is on antihypertensive medication, and on aspirin after a recent MI. He recalls a trivial fall from chair 3 weeks ago. Other neurological examination was normal. What is the likely diagnosis?",
+    "options": [
+      "Epidural hemorrhage",
+      "Subarachnoid hemorrhage",
+      "Subdural hemorrhage",
+      "Normal"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical vignette of mild trauma in an elderly patient on antiplatelet therapy presenting weeks later with confusion points to chronic subdural hematoma (SDH).\n• Non-contrast CT demonstrates a crescent-shaped extra-axial collection that crosses suture lines.\n• SDH typically results from the tearing of fragile cortical bridging veins in the subdural space."
+  },
+  {
+    "id": 36,
+    "question": "A 45-year-old male presents with acute retention of urine which is drained via the suprapubic route. A retrograde urethrogram was done and is as shown below. What is the most appropriate management?",
+    "options": [
+      "Serial dilatation",
+      "Urethral repair with graft from buccal mucosa",
+      "Metallic catheter placement",
+      "Endoscopic urethrotomy"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The RUG image displays a long-segment urethral stricture best managed definitively with urethroplasty using a buccal mucosal graft.\n• Short, incomplete strictures are often managed with endoscopic internal urethrotomy or gentle dilation.\n• Long-segment or recurrent strictures resulting from trauma or failed endoscopic treatments require open reconstructive urethroplasty."
+  },
+  {
+    "id": 37,
+    "question": "A patient diagnosed with GERD has no improvement after long-term medical therapy. He underwent surgical treatment for GERD. Identify the procedure.",
+    "options": [
+      "Toupet's fundoplication",
+      "Dor's fundoplication",
+      "Watson's fundoplication",
+      "Nissen's fundoplication"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The illustrated surgical procedure shows a complete 360-degree gastric fundoplication around the distal esophagus, known as Nissen's fundoplication.\n• It is performed as a surgical treatment for refractory GERD to reinforce the lower esophageal sphincter mechanism.\n• Postoperative complications can include gas-bloat syndrome due to impaired belching."
+  }
+]

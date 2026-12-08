@@ -1,0 +1,53 @@
+[
+  {
+    "id": 1,
+    "question": "A 2-month-old infant is brought to the OPD with a parietal swelling present since birth. The X-ray image is given below. What could be the probable diagnosis?",
+    "options": [
+      "Subgaleal hematoma",
+      "Cephalhematoma",
+      "Caput succedaneum",
+      "Enecephalocele"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Cephalhematoma is a subperiosteal collection of blood between the pericranium and the flat bone of the skull, usually unilateral and over a parietal bone.\n• It develops 12-24 hours after birth and is strictly limited by the suture lines because the pericranium is fixed to bone margins.",
+    "image": "/images/pyqs/ch207_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "A patient presented with abdominal pain and sterile pyuria, and the x-ray showed the following features. What is the likely diagnosis?",
+    "options": [
+      "Putty kidney",
+      "Nephrocalcinosis",
+      "Staghorn calculus",
+      "Psoas calcification"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical presentation of abdominal pain and sterile pyuria combined with diffuse ground-glass or amorphous calcification of the renal parenchyma indicates genitourinary tuberculosis (renal TB).\n• The end-stage calcification involving the entire kidney is classically known as a putty kidney.",
+    "image": "/images/pyqs/ch207_fig2.png"
+  },
+  {
+    "id": 3,
+    "question": "A woman with endometrial carcinoma is undergoing radiotherapy. Which of the following is true?",
+    "options": [
+      "Intensity is inversely proportional to the square of the distance from the source",
+      "Small blood vessels are most radioresistant",
+      "Rapidly proliferating cells are most radioresistant",
+      "Small intestinal mucosa is most radio-resistant"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• In brachytherapy and external radiation physics, radiation intensity follows the inverse square law, meaning intensity is inversely proportional to the square of the distance from the source.\n• Rapidly dividing cells and microvasculature are generally more radiosensitive."
+  },
+  {
+    "id": 4,
+    "question": "A patient presents with a history of fever and cough for the past 3-5 days. His examination findings reveal crepitations. Chest X-ray is given below. What is the probable diagnosis?",
+    "options": [
+      "Apical segment of Right lower lobe consolidation",
+      "Right middle lobe consolidation",
+      "Posterior segment of right lower lobe consolidation",
+      "Loculated pleural effusion"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical picture of fever, cough, and crepitations suggests pneumonia.\n• The chest X-ray demonstrates obscuration of the right cardiac border (positive silhouette sign), which is characteristic of right middle lobe consolidation due to loss of contrast between the lung parenchyma and the adjacent heart border.",
+    "image": "/images/pyqs/ch207_fig3.png"
+  }
+]

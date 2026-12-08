@@ -1,0 +1,170 @@
+[
+  {
+    "id": 1,
+    "question": "What are the effects of posterior lesions in a Brodmann's area 22 in a stroke patient?",
+    "options": [
+      "Auditory function",
+      "Receptive Speech Function",
+      "Expressive Speech Function",
+      "Visual functions"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Brodmann's area 22 corresponds to Wernicke's area, located in the superior temporal gyrus.\n• Lesions here lead to receptive (sensory) aphasia, characterized by fluent speech with impaired comprehension, paraphasias, and neologisms.\n• Auditory function is mediated by area 41, expressive speech by areas 44 and 45 (Broca's area), and visual functions by areas 17, 18, and 19."
+  },
+  {
+    "id": 2,
+    "question": "A 30-year-old female went on vacation and fell asleep while sitting on a beach. After some time she woke with sunburn. Later when she went back home, she experienced pain while taking a warm bath (40°C). Which of the following receptors is responsible for the pain?",
+    "options": [
+      "Innocuos thermal receptor - allodynia",
+      "Innocues thermal receptor - hyperalgesia",
+      "Thermal receptor - allodynia",
+      "Thermal receptor - hyperalgesia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Sunburn sensitizes the skin, causing normally non-painful thermal stimuli (like a warm bath) to trigger pain signals, a phenomenon known as allodynia.\n• This is mediated by innocuous thermal receptors (such as TRPV3 and TRPM8) responding to ordinarily non-noxious stimuli.\n• Thermal hyperalgesia, in contrast, refers to an increased response to inherently noxious/painful stimulation mediated by NMDA receptors."
+  },
+  {
+    "id": 3,
+    "question": "To prevent polyspermy, which reaction occurs in the zona pellucida of the oocyte after fertilization?",
+    "options": [
+      "Acrosomal reaction",
+      "Increased membrane potential of the oocyte",
+      "Cortical reaction",
+      "Decreased membrane potential of the oocyte"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The cortical reaction prevents polyspermy by releasing lysosomal enzymes from cortical granules in response to a calcium wave.\n• These enzymes hydrolyze ZP3 receptors and alter the zona pellucida (zona reaction), preventing further sperm binding.\n• Acrosomal reaction helps the sperm penetrate the zona pellucida, whereas changes in membrane potential provide the fast block to polyspermy."
+  },
+  {
+    "id": 4,
+    "question": "A 60-year-old patient came with a puncture wound on the left chest wall. Radiological investigations confirmed pneumothorax. Which of the following is correct regarding this condition?",
+    "options": [
+      "Lung volume increases, thoracic volume increases",
+      "Lung volume decreases, thoracic volume increases",
+      "Lung volume increases, thoracic volume decreases",
+      "lung volume decreases, thoracic volume decreases"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• In a pneumothorax, air enters the pleural space, raising intrapleural pressure to atmospheric levels.\n• The natural elastic recoil of the chest wall causes it to spring outward, increasing thoracic volume.\n• Simultaneously, the loss of negative intrapleural pressure causes the lung to collapse, thereby decreasing lung volume."
+  },
+  {
+    "id": 5,
+    "question": "Sour taste is mediated by which of the following receptors?",
+    "options": [
+      "T1R1 GPCR",
+      "TRPV1 channel",
+      "T1R3 GPCR",
+      "Metabolic receptor"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Sour taste is mediated by the TRPV3 channel (also known as TRPML3 or specific acid-sensing ion channels like oTOP1/TRPV1 variants detecting food acidity via proton influx).\n• Ionotropic receptors mediate salt and sour tastes through epithelial channels, whereas sweet, bitter, and umami tastes are mediated by GPCRs (T1R and T2R families)."
+  },
+  {
+    "id": 6,
+    "question": "A patient who underwent right limb amputation 2 years back, now presents with severe pain in the limb (Phantom limb pain). On radiological investigations, What is the finding seen?",
+    "options": [
+      "Projection of adjacent fibres to overlap the right somatosensory cortex",
+      "Expansion of left somatosensory cortex",
+      "Projection of adjacent fibres to overlap the left somatosensory cortex",
+      "Expansion of right somatosensory cortex"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Phantom limb pain is driven by cortical plasticity where the cortical representation of adjacent body regions invades the area formerly representing the amputated limb.\n• Because the right limb projects to the left somatosensory cortex, fibers from adjacent areas expand to overlap the left somatosensory cortex."
+  },
+  {
+    "id": 7,
+    "question": "In a type 2 diabetes mellitus patient, serum insulin levels are found to be raised. He is advised to exercise to improve insulin resistance. Which of the following GLUT will help to improve insulin resistance after exercise?",
+    "options": [
+      "GLUT 1",
+      "GLUT 2",
+      "GLUT 5",
+      "GLUT 4"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• GLUT-4 is the insulin-dependent glucose transporter found in skeletal muscle and adipose tissue.\n• Exercise increases the recruitment and expression of GLUT-4 receptors on the cell membrane independently of insulin, thereby improving cellular glucose uptake and reducing insulin resistance.\n• GLUT-1, GLUT-2, and GLUT-5 are non-insulin-sensitive transporters."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following is incorrect about iron absorption?",
+    "options": [
+      "Ferrireductase convert Fe2+ to Fe 3+",
+      "RBC protophyrin is increased in deficiency",
+      "Iron excretion is only through skin, gut and urothelial cells",
+      "Body cannot compensate if more than 10 RBC/HPF per day is lost in urine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Ferrireductase actually converts dietary Fe3+ (ferric iron) into Fe2+ (ferrous iron), which is the form readily absorbed by enterocytes.\n• Most iron absorption occurs in the duodenum.\n• The body lacks an active regulated excretory pathway for iron, relying almost entirely on control of absorption."
+  },
+  {
+    "id": 9,
+    "question": "A 50-year-old patient presents with a chronic tingling sensation in the forearm. A neurological examination is done and appears to be normal. Which of the following receptors are correctly matched?",
+    "options": [
+      "Merkel cells-slow vibration",
+      "Meissner's corpuscles-stretch",
+      "Pacinian corpuscles-fast vibration",
+      "Ruffini corpuscles-sustained pressure"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Pacinian corpuscles are rapidly adapting mechanoreceptors that detect high-frequency (30–500 Hz) fast vibration and deep pressure.\n• Merkel cells detect sustained pressure and touch, Meissner's corpuscles detect tap and flutter, and Ruffini corpuscles respond to skin stretch."
+  },
+  {
+    "id": 10,
+    "question": "The patient presented with alcoholic gait, and abnormal eye movements (nystagmus) after RTA. Which lobe of the cerebellum is likely affected?",
+    "options": [
+      "Flocculonodular Lobe",
+      "Dentate nucleus",
+      "Anterior lobe",
+      "Interposed nucleus"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The flocculonodular lobe (vestibulocerebellum) consists of the nodウス and flocculus and is responsible for equilibrium, balance, and coordinating eye movements like tracking.\n• Lesions here result in truncal ataxia, wide-based alcoholic gait, and nystagmus."
+  },
+  {
+    "id": 11,
+    "question": "Renal compensation in metabolic acidosis takes time because:",
+    "options": [
+      "Initially the pH of tubular fluid increases",
+      "Low pH normally decreases bicarbonate excretion",
+      "It takes hours to days for kidney to synthesize enzymes that produce NH4+",
+      "Other ions in the tubule interfere with buffer action"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Renal compensation is the slowest line of defense against acid-base disturbances, taking hours to days.\n• This delay occurs because the kidneys must synthesize new transport proteins and metabolic enzymes required for enhanced renal ammoniagenesis and net acid excretion."
+  },
+  {
+    "id": 12,
+    "question": "The functioning of the thyroid involves the transport of iodine from the blood to the thyroid follicle. Iodine is transported from the follicle to the colloid. Which pump or channel is for transport of iodine from the follicle to the colloid?",
+    "options": [
+      "Sodium iodine symporter",
+      "Calmodulin",
+      "Claudin",
+      "Pendrin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Pendrin is a chloride-iodide exchanger located on the apical membrane of thyroid follicular cells that transports iodide from the cell into the follicular lumen (colloid).\n• The sodium-iodide symporter (NIS) handles basolateral uptake from the bloodstream into the cell."
+  },
+  {
+    "id": 13,
+    "question": "The resting membrane potential(RMP) of the nerve is -70mV. Increased permeability of which ion is responsible for the RMP?",
+    "options": [
+      "Calcium",
+      "Sodium",
+      "Potassium",
+      "Chloride"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The resting membrane potential of a nerve is primarily determined by the high resting permeability and conductance of potassium ions (K+) due to open leak channels.\n• Because K+ diffuses down its concentration gradient out of the cell, it drives the membrane potential close to the potassium equilibrium potential."
+  },
+  {
+    "id": 14,
+    "question": "Arrange the sequence of steps involved at neuromuscular junction endplate potential.",
+    "options": [
+      "Acetylcholine release - Calcium entry- Na+ entry",
+      "Calcium entry- Acetylcholine release- Na+ entry",
+      "Na+ entry - Calcium entry - Acetylcholine release",
+      "Na+ entry - Acetylcholine release - Calcium entry"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The sequence begins with the arrival of an action potential at the axon terminal, causing voltage-gated calcium channels to open and Calcium entry.\n• Increased intracellular calcium triggers exocytosis and Acetylcholine release into the synaptic cleft.\n• Acetylcholine binds to nicotinic receptors on the motor end plate, causing Na+ entry and generating an end-plate potential."
+  }
+]

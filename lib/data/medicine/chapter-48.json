@@ -1,0 +1,159 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is false regarding lung cancer?",
+    "options": [
+      "It is the most common cancer in Indian men",
+      "Tobacco smoking is the most common cause",
+      "Adenocarcinoma is the most common histologic type",
+      "It is the most common cause of cancer death"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Lip and oral cavity cancer is the most common cancer seen in Indian men.\n• Lung cancer is the most common cancer globally in men and the leading cause of cancer death.\n• Tobacco smoking is the primary cause of lung cancer, increasing risk roughly 10-fold compared to non-smokers."
+  },
+  {
+    "id": 2,
+    "question": "What is the most common type of lung cancer in light smokers?",
+    "options": [
+      "Squamous cell carcinoma",
+      "Adenocarcinoma",
+      "Small cell carcinoma",
+      "Large cell carcinoma"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Adenocarcinoma is the most common type of lung cancer in lifetime non-smokers, light smokers (<10 pack-years history), women, and younger adults (<60 years).\n• In heavy smokers, small-cell carcinoma and squamous cell carcinoma are more prevalent."
+  },
+  {
+    "id": 3,
+    "question": "A 60-year-old man with a 35 pack-year history of smoking presented for a routine check-up. His brother was diagnosed with lung cancer at a similar age. Which of the following would be preferred to screen him for lung cancer?",
+    "options": [
+      "Chest X-Ray",
+      "Low dose CT",
+      "High resolution CT",
+      "CECT"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Low-dose CT (LDCT) or thin-slice spiral chest CT is preferred for lung cancer screening in high-risk individuals.\n• High-risk criteria include age >=60 years and a smoking history of >=30 pack-years.\n• LDCT detects more nodules and early-stage cancers compared to standard chest X-ray, reducing radiation exposure while effectively screening."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following is false about hypertrophic osteoarthropathy?",
+    "options": [
+      "Platelets have a role in the development of HOA",
+      "Primary HOA disappears in adulthood",
+      "HOA is commonly associated with lung malignancies",
+      "Skin changes are more common in secondary HOA"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Skin changes (such as thickening, seborrhea, and excessive sweating) are common in primary HOA, but unusual or less prominent in secondary HOA.\n• Hypertrophic osteoarthropathy involves clubbing, periosteal new bone formation, and synovial effusion.\n• Platelet-derived growth factor plays a role in the development of HOA."
+  },
+  {
+    "id": 5,
+    "question": "A middle-aged non-smoker presented with a dry persistent cough and hemoptysis. A CT scan showed a mass in the periphery of his right lung. A biopsy was taken, cells showed an acinar pattern with mucin formation. The cells were positive for thyroid transcription factor 1 and napsin A. What other feature is most likely to be seen in this patient?",
+    "options": [
+      "Hypertrophic osteoarthropathy",
+      "Lambert-Eaton myasthenic syndrome",
+      "Hypercalcemia",
+      "SIADH"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical presentation, peripheral location, acinar pattern, and positive TTF-1 and napsin A are classic for lung adenocarcinoma.\n• Adenocarcinoma is frequently associated with hypertrophic osteoarthropathy.\n• Conditions like Lambert-Eaton syndrome, SIADH, and Cushing syndrome are typically associated with small-cell lung cancer."
+  },
+  {
+    "id": 6,
+    "question": "A female patient comes with complaints of unintentional weight loss and right shoulder pain for the past 6 months. She reports that the pain radiates to her arm and is not relieved by NSAIDs. Chest X-ray is given below. Which nerve roots are likely to be compressed?",
+    "options": [
+      "C5, C6",
+      "C8, T1, T2",
+      "C6, C7",
+      "C3, C4, C5"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical presentation of Pancoast syndrome / superior sulcus tumor typically affects the C8, T1, and T2 nerve roots.\n• It causes shoulder pain radiating to the ulnar distribution of the arm along with Horner's syndrome due to sympathetic trunk involvement.",
+    "image": "/images/medicine/ch48_fig1.png"
+  },
+  {
+    "id": 7,
+    "question": "A COPD patient presented to the emergency with an acute exacerbation. On evaluation, a chest X-ray revealed a solitary pulmonary nodule. Which of the following patterns of calcification would suggest a likely malignancy in this patient?",
+    "options": [
+      "A dense central nidus",
+      "Popcorn calcification",
+      "Multiple punctate foci",
+      "Asymmetric calcification"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Asymmetric (eccentric) calcification is a pattern strongly suggestive of a malignant pulmonary lesion.\n• Benign lesions typically demonstrate dense central nidus, popcorn calcification (hamartomas), or diffuse/lamellated calcification."
+  },
+  {
+    "id": 8,
+    "question": "What is the treatment of choice in patients with adenocarcinoma of the lung with EGFR mutation?",
+    "options": [
+      "Bevacizumab",
+      "Paclitaxel",
+      "Imatinib",
+      "Gefitinib"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Adenocarcinomas with EGFR mutations are highly sensitive to tyrosine kinase inhibitors such as gefitinib and erlotinib.\n• Bevacizumab is a monoclonal antibody against VEGF, Paclitaxel is a taxane chemotherapy, and Imatinib is used for CML and GIST."
+  },
+  {
+    "id": 9,
+    "question": "A 55-year-old man presents with persistent cough and hemoptysis. The intern notices that he has moon-like facies and purple striae on his abdomen. On evaluation, a chest X-ray revealed a mass in his right lung. Which of the following type of lung carcinoma could be the cause of this patient's features?",
+    "options": [
+      "Adenocarcinoma",
+      "Bronchoalveolar carcinoma",
+      "Small cell carcinoma",
+      "Squamous cell carcinoma"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical features describe Cushing syndrome secondary to ectopic ACTH production, which is classically associated with small cell lung cancer (SCLC) and bronchial carcinoids."
+  },
+  {
+    "id": 10,
+    "question": "An elderly man was rushed to the ED with confusion and multiple episodes of vomiting. His wife reported that he had increased frequency of urination and constipation for the past 3 days. He is a known case of lung cancer. ECG showed a shortened QT interval. What could be the primary cause of his symptoms?",
+    "options": [
+      "Ectopic secretion of ACTH",
+      "Syndrome of inappropriate antidiuretic hormone secretion",
+      "Ectopic secretion of PTH related peptide",
+      "Tumor lysis syndrome"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Hypercalcemia symptoms (confusion, vomiting, polyuria, constipation, shortened QT interval) in lung cancer are commonly due to ectopic secretion of parathyroid hormone-related peptide (PTHrP), classically seen in squamous cell lung cancer."
+  },
+  {
+    "id": 11,
+    "question": "A 62-year-old woman presents with vomiting, diarrhea, and decreased urine output since morning. On the previous day, she received chemotherapy for her stage 4 lung cancer. On examination, she is drowsy, HR-110/min and RR-30/min. All of the following biochemical findings can be seen in this patient except:",
+    "options": [
+      "Hyperuricemia",
+      "Hypercalcemia",
+      "Hyperkalemia",
+      "Hyperphosphatemia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Tumor lysis syndrome (TLS) is characterized by hyperuricemia, hyperkalemia, hyperphosphatemia, and hypocalcemia (not hypercalcemia).\n• TLS occurs due to rapid lysis of neoplastic cells within 1-5 days of starting chemotherapy."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following is not used in the management of patients with tumor lysis syndrome?",
+    "options": [
+      "Sodium bicarbonate",
+      "Rasburicase",
+      "Aggressive hydration",
+      "Febuxostat"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Sodium bicarbonate is no longer recommended in tumor lysis syndrome because alkalinization of urine decreases the solubility of calcium phosphate, increasing intratubular crystallization risk.\n• Standard management includes aggressive hydration, allopurinol, rasburicase, and febuxostat."
+  },
+  {
+    "id": 13,
+    "question": "Which of the following patients with non-small lung carcinoma is a suitable candidate to undergo a potentially curative surgical resection:",
+    "options": [
+      "60-year-old smoker with a tumor within 2cm of carina",
+      "45-year-old woman with malignant pleural effusion",
+      "55-year-old non-smoker with tumor involving the main pulmonary artery",
+      "57-year old light smoker with ipsilateral mediastinal node metastases"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Patients with ipsilateral mediastinal node metastases (N2 disease) can be suitable candidates for curative multimodality therapy including resection in non-small cell lung cancer.\n• Contraindications to curative resection include tumor within 2cm of carina, malignant pleural effusion, and involvement of the main pulmonary artery."
+  }
+]

@@ -1,0 +1,77 @@
+[
+  {
+    "id": 1,
+    "question": "What is the diagnosis?",
+    "options": [
+      "Intraocular foreign body",
+      "Pseudoexfoliation syndrome",
+      "Ocular trauma",
+      "Vossius ring"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The image shows pseudoexfoliation syndrome, characterized by the deposition of fibrillary exfoliative material on the anterior lens capsule, pupillary margin, and iris.\n• It is an age-related degenerative disorder associated with an increased risk of open-angle glaucoma.\n• Other options describe different ocular findings or types of trauma, such as Vossius ring (pigment imprint of the iris on the lens following blunt trauma).",
+    "image": "/images/pyqs/ch131_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "A patient presents with a history of penetrating injury to the eye. A diagnosis of sympathetic ophthalmitis was confirmed. Which of the following will be seen?",
+    "options": [
+      "Acute anterior uveitis",
+      "Pars planitis",
+      "Panuveitis",
+      "Chronic anterior uveitis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Sympathetic ophthalmitis is a granulomatous bilateral panuveitis that typically occurs following penetrating ocular trauma.\n• The condition manifests as inflammation of the entire uveal tract in both the injured and the sympathizing eye.\n• Characteristic findings on fundoscopy include Dalen-Fuchs nodules, exudative retinal detachment, and optic disc swelling."
+  },
+  {
+    "id": 3,
+    "question": "A diabetic patient presents to you with visual acuity of 6/9 in one eye. Further investigations revealed pre-retinal hemorrhages with neovascularization at the optic disc. What is the next step in management?",
+    "options": [
+      "Focal laser photocoagulation",
+      "Pan-retinal photocoagulation",
+      "Grid laser photocoagulation",
+      "Scleral buckling"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical presentation of pre-retinal hemorrhages with neovascularization at the disc (NVD) indicates proliferative diabetic retinopathy (PDR) with high-risk characteristics.\n• The treatment of choice for high-risk PDR is pan-retinal photocoagulation (PRP) to reduce retinal ischemia and inhibit VEGF release.\n• Anti-VEGF agents are frequently recommended prior to performing PRP in these patients."
+  },
+  {
+    "id": 4,
+    "question": "A 35-year-old woman is diagnosed with rheumatoid arthritis. What associated complication is shown in the image?",
+    "options": [
+      "Scleromalacia perforans",
+      "Ciliary staphyloma",
+      "Coloboma",
+      "Malignant melanoma"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Scleromalacia perforans is a specific, painless form of necrotizing scleritis without inflammation associated with long-standing rheumatoid arthritis.\n• It is characterized by progressive scleral thinning that allows the dark underlying uveal tissue to shine through.\n• It typically presents as a yellow-ish patch of melting sclera due to localized obliteration of blood supply.",
+    "image": "/images/pyqs/ch131_fig2.png"
+  },
+  {
+    "id": 5,
+    "question": "What is the indication of this procedure?",
+    "options": [
+      "Keratoconus",
+      "Vogt's limbal girdle",
+      "Keratoglobus",
+      "Corneal dystrophy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The image illustrates the placement of Intacs (intrastromal corneal ring segments), which are used in the management of keratoconus.\n• Keratoconus is a non-inflammatory ectatic disorder of the cornea marked by progressive central or paracentral thinning and apical protrusion.\n• Intacs help flatten the conical cornea in moderate cases, while other treatments include cross-linking, rigid gas-permeable lenses, and keratoplasty.",
+    "image": "/images/pyqs/ch131_fig3.png"
+  },
+  {
+    "id": 6,
+    "question": "A 3-year-old boy presents with mental retardation and an inability to walk. The fundoscopy image is given below. What is the most likely diagnosis?",
+    "options": [
+      "Tay-Sachs disease",
+      "Hunter disease",
+      "Hurler syndrome",
+      "Gaucher disease"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical picture combined with a fundoscopy image showing a macular cherry-red spot is characteristic of Tay-Sachs disease.\n• It is a lysosomal storage disorder caused by beta-hexosaminidase deficiency, presenting in infancy with motor regression, exaggerated startle reaction, and macrocephaly.\n• Affected children typically experience progressive neurological deterioration and do not survive past early childhood."
+  }
+]

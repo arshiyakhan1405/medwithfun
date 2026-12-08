@@ -1,0 +1,172 @@
+[
+  {
+    "id": 1,
+    "question": "A man brings his wife to the psychiatric OPD, reporting concerns about her recent behaviour. She complains of irritability, distractibility, and reduced need for sleep. Her husband observes that she has an elated mood, talks excessively, and struggles to manage her daily activities. What is the most likely diagnosis?",
+    "options": [
+      "Schizophrenia",
+      "Depression",
+      "Hypomania",
+      "Mania"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical presentation of decreased sleep, elated mood, talkativeness, irritability, and distractibility lasting for at least one week with significant functional impairment is characteristic of mania.\n• Diagnostic criteria require a distinct period of abnormally elevated or irritable mood and increased energy lasting at least 1 week, accompanied by multiple manic symptoms."
+  },
+  {
+    "id": 2,
+    "question": "A 20-year-old male presents to the OPD with decreased sleep, elation and talkativeness for the past 5 days. He also complains of irritability and distractibility. What is the diagnosis?",
+    "options": [
+      "Mania",
+      "Anxiety disorder",
+      "Hypomania",
+      "Schizophrenia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Symptoms of mania occurring for at least 4 consecutive days without causing marked impairment or requiring hospitalization point towards hypomania.\n• Hypomanic episodes share symptom profiles with mania but have a shorter duration (at least 4 days) and lack severe functional impairment or psychotic features."
+  },
+  {
+    "id": 3,
+    "question": "A patient with a previously diagnosed psychiatric disorder presented for a follow-up in the OPD. He had mood swings fluctuating between short periods of mild depression and hypomania over 3 years. What is this disorder known as?",
+    "options": [
+      "Cyclothymia",
+      "Bipolar I",
+      "Bipolar II",
+      "Dysthymia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Cyclothymia is characterized by at least 2 years of fluctuating, mild hypomanic and depressive symptoms that do not meet full diagnostic criteria for major depressive or hypomanic episodes.\n• It represents a chronically unstable mood state with numerous periods of depressive and hypomanic symptoms."
+  },
+  {
+    "id": 4,
+    "question": "As a first-year psychiatry resident, you see a patient diagnosed with bipolar type II disorder. Which of the following constitutes this disorder?",
+    "options": [
+      "Repeated episodes of mania",
+      "Mania + hypomania",
+      "Hypomania + major depression",
+      "Mania + major depression"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Bipolar II disorder is defined by the presence of at least one hypomanic episode and at least one major depressive episode.\n• A history of a full manic episode rules out Bipolar II and classifies the condition as Bipolar I."
+  },
+  {
+    "id": 5,
+    "question": "As an intern posted in psychiatry, you observe a patient with mania. Which of the following is true about neurotransmitters in this disorder?",
+    "options": [
+      "Decrease in serotonin",
+      "Decrease in norepinephrine",
+      "Increase in neuropeptide Y",
+      "Increase in norepinephrine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• In mania, there is an elevation in the levels of monoamine neurotransmitters, specifically norepinephrine and dopamine.\n• Conversely, depression is typically associated with reduced availability of these neurotransmitters."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following statement is not true regarding the epidemiology of bipolar disorders?",
+    "options": [
+      "The lifetime prevalence of bipolar disorder is around 1%",
+      "The average age of onset of bipolar I disorder is 30 years",
+      "Prevalence is equal among both the sexes",
+      "Prevalence is higher in higher socio-economic strata"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The average age of onset of bipolar I disorder is typically around 20 years, not 30 years.\n• Lifetime prevalence is approximately 1% to 1.2%, equally distributed between males and females, and is notably higher in higher socio-economic strata."
+  },
+  {
+    "id": 7,
+    "question": "A 40-year-old patient comes to the OPD with a history significant for a mood disorder. Her moods can be charted as done in the image given below. What is the diagnosis?",
+    "options": [
+      "Cyclothymia",
+      "Dysthymia",
+      "Rapid cycling disorder",
+      "Hypomania"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Rapid cycling disorder is defined by the presence of at least 4 mood episodes (manic, hypomanic, or depressive) within a single 12-month period.\n• Risk factors include female sex, hypothyroidism, substance abuse, and antidepressant usage without mood stabilizers.",
+    "image": "/images/psychiatry/ch12_fig1.png"
+  },
+  {
+    "id": 8,
+    "question": "As a first-year psychiatry resident, you are consulting on a young man with depression. Which of the following would you not expect to see in this patient?",
+    "options": [
+      "Delusions",
+      "Flight of ideas",
+      "Early morning awakening",
+      "Hallucination"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Flight of ideas is a cardinal feature of mania and racing thoughts, characteristically absent in unipolar depression.\n• Depression can feature early morning awakening (terminal insomnia) and, in severe cases, mood-congruent psychotic features such as delusions or hallucinations."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following is not a risk factor for rapid cycling in bipolar disorder?",
+    "options": [
+      "Female sex",
+      "Hypothyroidism",
+      "Use of antidepressants",
+      "BPAD 1"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Bipolar affective disorder II (BPAD II) is a recognized risk factor for rapid cycling, whereas BPAD I is not considered a specific predisposing risk factor.\n• Other recognized risk factors include female gender, hypothyroidism, substance abuse, and unmonitored antidepressant use."
+  },
+  {
+    "id": 10,
+    "question": "A 21-year-old was brought to your OPD by his worried parents. He frequently states that he is more learned than all his professors and is on the verge of a breakthrough. He barely slept and spent long hours talking to his friends about the importance of his ideas. His parents confirmed that he had some periods of withdrawal and depression during his adolescence. What is the drug of choice for the maintenance therapy of this disorder?",
+    "options": [
+      "Lithium",
+      "Valproic acid",
+      "Carbamazepine",
+      "Anti-psychotics"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical presentation describes a classic picture of bipolar disorder, for which lithium is the standard drug of choice for maintenance therapy.\n• Lithium is highly effective in preventing future relapses of both manic and depressive episodes."
+  },
+  {
+    "id": 11,
+    "question": "What is the upper limit of serum lithium above which a patient is said to have lithium toxicity?",
+    "options": [
+      "0.8 mEq/L",
+      "2.5 mEq/L",
+      "0.5 mEq/L",
+      "1.5 mEq/L"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Serum lithium concentrations of 1.5 mEq/L or greater are classified within the toxic range.\n• Therapeutic ranges are typically 0.8-1.2 mEq/L for acute treatment and 0.5-0.8 mEq/L for maintenance prophylaxis."
+  },
+  {
+    "id": 12,
+    "question": "A 35-year-old man with bipolar disorder comes to the clinic for a routine follow-up. His condition was difficult to control and required treatment with multiple medications over the past two years. The patient says his mood has been stable with his current regimen, but for the past three months, he has had tremors primarily affecting his hands. Which of the following drugs is the most likely cause?",
+    "options": [
+      "Carbamazepine",
+      "Gabapentin",
+      "Lamotrigine",
+      "Lithium carbonate"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Lithium carbonate commonly causes fine hand tremors as an adverse effect, which correlate with peak serum levels.\n• Management includes dividing doses or lowering intake, and ruling out toxicity if levels exceed 1.5 mEq/L."
+  },
+  {
+    "id": 13,
+    "question": "A patient comes to the OPD with a history significant of a mood disorder. His moods can be charted as shown in the image. What will be the best drug for him?",
+    "options": [
+      "Lamotrigine",
+      "Sodium valproate",
+      "Carbamazepine",
+      "Lithium"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The charted history indicates rapid-cycling bipolar disorder (4 or more mood episodes in a year).\n• Sodium valproate is considered the preferred drug of choice for the management of rapid-cycling bipolar disorder.",
+    "image": "/images/psychiatry/ch12_fig2.png"
+  },
+  {
+    "id": 14,
+    "question": "A baby born to a woman taking prophylactic medication for manic disorder is cyanotic, lethargic, and hypotonic. Which other finding is the baby most likely to have?",
+    "options": [
+      "Renal agenesis",
+      "Anencephaly",
+      "Tricuspid valve displacement",
+      "Ventricular septal defect"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical picture describes Ebstein's anomaly, a congenital heart defect associated with maternal lithium use during the first trimester.\n• Ebstein's anomaly involves downward displacement of the tricuspid valve into the right ventricle."
+  }
+]

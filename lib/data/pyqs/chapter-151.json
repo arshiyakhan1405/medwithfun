@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "question": "A 40 year old female presents with burns over her abdomen, both limbs, and back after 8 hours. Which of the following is the appropriate formula for calculating fluid infusion?",
+    "options": [
+      "2 ml/kg X %TBSA for the next 16 hours",
+      "5 ml/kg X %TBSA for the next 16 hours",
+      "4 ml/kg X %TBSA for first 8 hours then 2 ml/kg X %TBSA for next 16 hours",
+      "4 ml/kg X %TBSA for the next 16 hours"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• According to ATLS guidelines, the resuscitation formula for thermal burns is 2 ml/kg x %TBSA.\n• For a patient presenting 8 hours after injury, the total calculated volume using the resuscitation formula should be administered over the remaining 16 hours.\n• Target adult urine output should be maintained between 0.5 ml/kg/hr or 30-50 cc/hr."
+  },
+  {
+    "id": 2,
+    "question": "A 35-year-old woman is brought following an RTA and head trauma. Her eyes open to pain, she moans, localizes to pain on the left hand, withdraws away from pain on the right hand, and both legs are in extended posture. Calculate her GCS.",
+    "options": [
+      "11",
+      "9",
+      "7",
+      "3"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Eye opening to pain corresponds to E2.\n• Moans corresponds to verbal response V2.\n• Localizing to pain on the best-performing limb corresponds to motor response M5.\n• Total GCS score is 2 + 2 + 5 = 9."
+  },
+  {
+    "id": 3,
+    "question": "A patient who has been on a mechanical ventilator for the past few days suddenly pulls out the endotracheal tube. What is the next step in management?",
+    "options": [
+      "Re intubate",
+      "Oxygenate and reintubate",
+      "Start CPR",
+      "Watch for spontaneous breaths and reintubate if needed"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Approximately half of self-extubated patients may not require immediate re-intubation.\n• Assess parameters such as pre-extubation FiO2, PaO2/FiO2 ratio, ventilator mode, and patient gender.\n• Carefully monitor the patient for spontaneous breathing and maintain readiness to reintubate if necessary."
+  },
+  {
+    "id": 4,
+    "question": "What is the time required for preoxygenation before tracheal intubation?",
+    "options": [
+      "1 min",
+      "3 min",
+      "5-7 min",
+      "5 min"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Preoxygenation with tidal volume breathing for 3 minutes is typically required before tracheal intubation.\n• This process, also known as denitrogenation, replaces lung nitrogen with oxygen.\n• It delays the onset of critical hypoxia during subsequent apnea by 5-8 minutes, improving safety."
+  },
+  {
+    "id": 5,
+    "question": "Which nerve fiber is least susceptible to local anesthetics?",
+    "options": [
+      "A-delta",
+      "A- gamma",
+      "A- beta",
+      "C"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The order of susceptibility of nerve fibers to local anesthetics is B > A-delta > A-gamma > A-beta > A-alpha > C.\n• B fibers are the most susceptible and least resistant.\n• C fibers are unmyelinated and practically found to be the least susceptible/most resistant to local anesthetics."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following can be used as an intravenous induction agent?",
+    "options": [
+      "Lorazepam",
+      "Bupivacaine",
+      "Dexmedetomidine",
+      "Neostigmine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Lorazepam is a benzodiazepine that can be used for anesthesia induction at a dose of 0.1 mg/kg, though midazolam is generally preferred.\n• Benzodiazepines are more commonly used for sedation rather than induction due to the availability of superior induction agents.\n• Dexmedetomidine is a selective alpha-2 agonist used primarily as an adjuvant."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following is the correct Basic Life Support (BLS) sequence?",
+    "options": [
+      "Assess the patient's response, Activate ERS, check carotid pulse, Start CPR",
+      "Check carotid pulse, Start CPR, Call for help and activate ERS, Defibrillate",
+      "Defibrillate, Assess response, Check carotid pulse, Maintain airway",
+      "Start CPR, Activate ERS, Defibrillate, Check pulse"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The correct BLS sequence starts with assessing environmental safety, then checking responsiveness.\n• If the patient is unresponsive, shout for help and activate emergency response services.\n• Check for breathing and carotid pulse simultaneously for no more than 10 seconds before starting CPR."
+  }
+]

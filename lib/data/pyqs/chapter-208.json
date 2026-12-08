@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "question": "A patient presented with dysuria and pain in the back. His lumbar spine X-ray shows the below finding. What is the likely diagnosis?",
+    "options": [
+      "Wilson's disease",
+      "Addison's disease",
+      "Cystic fibrosis",
+      "Hyperparathyroidism"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical scenario and X-ray showing diffuse calcification of both kidneys are indicative of nephrocalcinosis.\n• Nephrocalcinosis is the deposition of calcium in the kidney parenchyma or tubules seen in conditions causing hypercalcemia, such as hyperparathyroidism.\n• Clinical features of hyperparathyroidism include subperiosteal bone resorption, salt and pepper skull, recurrent renal stones, and nephrocalcinosis.",
+    "image": "/images/pyqs/ch208_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "Identify the finding in the given ultrasound image.",
+    "options": [
+      "Mercedes-Benz sign",
+      "Gall bladder polyp",
+      "Gall bladder cancer",
+      "Phrygian cap"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The ultrasound examination of the gallbladder shows a Phrygian cap, which is a normal anatomical variant.\n• It occurs when the fundus of the gallbladder folds on itself or is separated by an apparent septum due to wall folding.\n• It is an incidental finding seen on CT, MRI, or ultrasound and causes no symptoms.",
+    "image": "/images/pyqs/ch208_fig2.png"
+  },
+  {
+    "id": 3,
+    "question": "Banana sign on USG is associated with which of the following conditions?",
+    "options": [
+      "Spina bifida",
+      "Omphalocele",
+      "Downs syndrome",
+      "Klinefelter syndrome"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The banana sign on USG is an abnormal anterior curvature of the cerebellum along with effacement of the cisterna magna.\n• It is characteristically seen in spina bifida and is associated with Arnold-Chiari malformation.\n• Spina bifida is a congenital neural tube defect commonly diagnosed prenatally using signs like the banana sign and lemon sign."
+  },
+  {
+    "id": 4,
+    "question": "Identify the fracture site in the X-ray shown below.",
+    "options": [
+      "5th, 6th rib",
+      "5th, 6th & 7the rib",
+      "7th and 8th rib",
+      "6th and 7th rib"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The given X-ray demonstrates a fracture of the 6th and 7th ribs.\n• Ribs appear as light grey strips in a chest X-ray; anterior parts are more oblique, while posterior parts are more horizontal and articulate with vertebrae.",
+    "image": "/images/pyqs/ch208_fig3.png"
+  },
+  {
+    "id": 5,
+    "question": "Which of the following is not an advantage of USG over Mammography?",
+    "options": [
+      "Can be used for screening mammographically undetectable clinically non palpable breast mass",
+      "Useful in young females with dense breast",
+      "Differentiates between solid and Cystic lesions in the Breast",
+      "Guided biopsy can be done"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Mammography remains the primary screening tool for breast cancer and can detect mammographically undetectable or clinically non-palpable breast masses.\n• Ultrasound cannot be used as the primary screening tool for mammographically occult non-palpable masses.\n• USG advantages include utility in young females with dense breasts, differentiation of solid vs cystic lesions, and guidance during biopsies."
+  },
+  {
+    "id": 6,
+    "question": "An MRCP image is shown below. Among the following, what is the most likely diagnosis?",
+    "options": [
+      "Choledocholithiasis",
+      "Cholecystitis",
+      "Pancreatic duct stricture",
+      "Malignancy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The MRCP image shows multiple round filling defects within the common bile duct, which are indicative of choledocholithiasis.\n• Choledocholithiasis refers to common bile duct stones that are mostly clinically silent but can present with biliary colic and obstructive jaundice.\n• Management typically involves ERCP with sphincterotomy followed by laparoscopic cholecystectomy.",
+    "image": "/images/pyqs/ch208_fig4.png"
+  },
+  {
+    "id": 7,
+    "question": "The image given below shows the MRI of the knee. Identify the marked structure.",
+    "options": [
+      "ACL",
+      "PCL",
+      "MCL",
+      "Patellar tendon"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The marked structure in the MRI of the knee joint is the posterior cruciate ligament (PCL).\n• The PCL is the primary restraint to posterior translation of the tibia on the femur throughout the entire knee range of motion.\n• It limits hyperflexion of the knee joint and prevents posterior displacement of the femur on the tibia."
+  },
+  {
+    "id": 8,
+    "question": "A child was brought to the emergency with drooling and choking following ingestion of a foreign body. Based on the given X-ray, what object was most likely swallowed by the child?",
+    "options": [
+      "Cap of a cool drink bottle",
+      "Coin",
+      "Button battery",
+      "Metal ball"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The presence of a halo sign or double ring sign on an X-ray is indicative of an ingested button battery.\n• Peripheral irregularities along the border of the object indicate potential corrosion and alkaline leakage.\n• Button batteries in the esophagus require urgent endoscopic removal because they can cause severe mucosal and full-thickness injury within hours."
+  }
+]

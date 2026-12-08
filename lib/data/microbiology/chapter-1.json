@@ -1,0 +1,372 @@
+[
+  {
+    "id": 1,
+    "question": "Identify the condenser in the following image.",
+    "options": [
+      "Above the stage",
+      "Below the stage",
+      "Near the eyepiece",
+      "Above the objective lenses"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• In a modern compound microscope, the condenser is located below the stage.\n• The purpose of the condenser lens is to focus the light from the illuminator onto the specimen.\n• Microscopes with a stage condenser lens render a sharper image than those without.",
+    "image": "/images/microbiology/ch1_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "A 28-year-old sex worker presented with a painless ulcer on her vulva. On examination, inguinal lymphadenopathy is present. Which of the following methods has been used to demonstrate the causative agent as per the given image?",
+    "options": [
+      "Dark-field microscopy",
+      "Phase contrast microscopy",
+      "Fluorescent microscopy",
+      "Electron microscopy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A painless genital ulcer with inguinal lymphadenopathy along with spiral organisms on microscopy suggests syphilis, caused by Treponema pallidum and best demonstrated by dark-field microscopy.\n• Dark-field microscopy has a dark background and uses reflected light to enhance contrast for unstained bodies, making it the most specific and sensitive technique for active chancre.\n• Phase contrast microscopy improves contrast within cells on a light background; fluorescent microscopy uses fluorescent dyes like auramine-rhodamine; electron microscopy helps appreciate viral structures.",
+    "image": "/images/microbiology/ch1_fig2.png"
+  },
+  {
+    "id": 3,
+    "question": "Which among the following statements is false?",
+    "options": [
+      "Muramic acid is present in prokaryotes",
+      "Mitotic division is present in eukaryotes",
+      "80S ribosome is present in prokaryotes",
+      "Multiple linear chromosomes present in eukaryotes"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• 70S ribosome is present in prokaryotes, while 80S ribosome is present in eukaryotes.\n• 80S ribosomes have 60S and 40S subunits, whereas 70S ribosomes have 50S and 30S subunits."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following methods will not help you visualize the bacterial cell wall?",
+    "options": [
+      "Fluorescence microscopy",
+      "Electron microscopy",
+      "Differential staining",
+      "Simple staining"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The cell wall of bacteria cannot be seen with simple stains or direct light microscopy alone.\n• Bacterial cell walls can be demonstrated by methods such as plasmolysis, microdissection, reaction with specific antibodies, mechanical rupture, differential staining procedures (e.g., Chance's method), electron microscopy, and fluorescence microscopy."
+  },
+  {
+    "id": 5,
+    "question": "In which of the following phases of the bacterial growth curve does sporulation occur?",
+    "options": [
+      "D",
+      "A",
+      "C",
+      "B"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Sporulation occurs in the stationary phase (marked as C) of the bacterial growth curve.\n• Lag phase (A) involves bacterial adaptation without division; Log or exponential phase (B) involves rapid binary fission and exponential increase in numbers.\n• Stationary phase (C) occurs due to nutrient depletion and toxic product accumulation, where growth rate becomes zero and sporulation takes place.\n• Death phase (D) shows a negative growth rate resulting from nutritional exhaustion and toxin accumulation.",
+    "image": "/images/microbiology/ch1_fig3.png"
+  },
+  {
+    "id": 6,
+    "question": "Which organism has the following cell wall structure?",
+    "options": [
+      "Gram-positive organism",
+      "Gram-negative organism",
+      "Fungi",
+      "Mycobacteria"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The presence of teichoic acid and lipoteichoic acid with a thick peptidoglycan layer is a diagnostic feature of Gram-positive bacteria.\n• Fungal cell walls consist of chitin, mannan, and glucan, while mycobacterial cell walls contain mycolic acid responsible for acid fastness.",
+    "image": "/images/microbiology/ch1_fig4.png"
+  },
+  {
+    "id": 7,
+    "question": "Which of the following helps in bacterial adhesion?",
+    "options": [
+      "Cytoplasmic membrane",
+      "Mesosomes",
+      "Fimbriae",
+      "Lipopolysaccharides"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Fimbriae, also called pili, help in bacterial adhesion to host cells using adhesins.\n• They are hair-like surface appendages predominantly found in Gram-negative bacteria and function in adhesion, bacterial conjugation, and twitching motility."
+  },
+  {
+    "id": 8,
+    "question": "Pasteurization is done at ______.",
+    "options": [
+      "73 degree Celsius for 20 minutes",
+      "63 degree Celsius for 30 minutes",
+      "72 degree Celsius for 30 seconds",
+      "63 degree Celsius for 30 seconds"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Pasteurization of milk can be done by the holder method at 63°C for 30 minutes.\n• Alternatively, the flash process is performed at 72°C for 15-20 seconds.\n• Pasteurization kills non-sporing pathogens such as mycobacteria, brucellae, and salmonellae."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following methods of sterilization involves exposure to 100 °C for 20 minutes on 3 successive days?",
+    "options": [
+      "Autoclaving",
+      "Tyndallization",
+      "Pasteurization",
+      "Inspissation"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Tyndallization (intermittent sterilization) involves exposure to steam at 100°C for 20 minutes on three successive days.\n• It is used for media containing gelatin, egg, serum, or sugar that cannot withstand autoclaving.\n• Autoclaving uses 121°C at 15 psi for 15 minutes; inspissation heats articles at 80-85°C for 30 minutes on 3 successive days."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following works by disrupting the cell membrane?",
+    "options": [
+      "Lysol",
+      "Povidone-iodine",
+      "Thiomersal",
+      "Ethylene oxide"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Lysol is a phenol compound that causes cell membrane damage and inactivates membrane-bound oxidases and dehydrogenases, leading to cell lysis and leakage of contents.\n• Other physical and chemical disinfectant actions include DNA damage, ionizing radiation, ultraviolet light, hydrogen peroxide, and protein modification."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following methods is used in the test shown below?",
+    "options": [
+      "Streak culture",
+      "Lawn culture",
+      "Stroke culture",
+      "Stab culture"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The given image demonstrates antibiotic sensitivity testing using the lawn culture (or carpet culture) method, providing uniform surface growth.\n• Streak culture is used for isolating pure bacterial colonies; stab culture demonstrates gelatin liquefaction and oxygen requirements; stroke culture provides pure growth for slide agglutination.",
+    "image": "/images/microbiology/ch1_fig5.png"
+  },
+  {
+    "id": 12,
+    "question": "In which of the following organisms will the following phenomenon not be observed in?",
+    "options": [
+      "Bacillus anthracis",
+      "Klebsiella pneumoniae",
+      "Neisseria gonorrhoeae",
+      "Hemophilus influenzae"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The Quellung reaction (capsular swelling) is observed in encapsulated bacteria.\n• Neisseria gonorrhoeae is non-capsulated, so it will not show a positive Quellung reaction.\n• Important capsulated organisms include Streptococcus pneumoniae, Klebsiella pneumoniae, Haemophilus influenzae, Neisseria meningitidis, and Cryptococcus neoformans.",
+    "image": "/images/microbiology/ch1_fig6.png"
+  },
+  {
+    "id": 13,
+    "question": "A 32-year-old laborer working at a construction site presented with fever and hemoptysis. The sputum sample collected for examination showed the following. The smear will be stained by which of the following sequences?",
+    "options": [
+      "Gentian violet - iodine - alcohol - saffranin",
+      "Methylene blue - malachite green- acetic acid-water",
+      "Methanol-methylene blue-acid-water",
+      "Carbol fuschin - acid-alcohol - methylene blue"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical presentation of fever and hemoptysis with acid-fast bacilli points toward tuberculosis caused by Mycobacterium tuberculosis.\n• Ziehl-Neelsen (ZN) staining sequence uses Carbol fuchsin (primary stain), acid-alcohol (decolorizer), and Methylene blue (counterstain).\n• Acid-fast bacteria appear bright red against a blue background."
+  },
+  {
+    "id": 14,
+    "question": "Given are a few case scenarios. The etiological agents of which of the following are microaerophilic?",
+    "options": [
+      "2 and 5",
+      "3 and 4",
+      "1 and 4",
+      "1 and 2"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Case 1: Peptic ulcer disease caused by Helicobacter pylori, which is microaerophilic.\n• Case 2: Campylobacter jejuni causing diarrhea, which is microaerophilic.\n• Case 3 describes Vibrio cholerae (facultative anaerobe); Case 4 describes Bordetella pertussis (obligate aerobe); Case 5 describes Mycobacterium tuberculosis (obligate aerobe).\n• Microaerophilic organisms grow best in low oxygen tension (2-10% oxygen)."
+  },
+  {
+    "id": 15,
+    "question": "The given image shows a culture medium with lactose fermenting and non-lactose fermenting bacteria. Which of the following is not a component of the culture medium?",
+    "options": [
+      "Taurocholate",
+      "Peptone",
+      "Neutral red",
+      "Cysteine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The image depicts MacConkey agar, which contains peptone, lactose, agar, neutral red, and sodium taurocholate (PLANT mnemonic).\n• Cysteine is not a component of MacConkey agar.\n• MacConkey agar acts as a differential medium (lactose fermenters produce pink colonies) and a selective medium (bile salts and neutral red inhibit Gram-positive organisms).",
+    "image": "/images/microbiology/ch1_fig7.png"
+  },
+  {
+    "id": 16,
+    "question": "Which of the following is an enrichment medium?",
+    "options": [
+      "B",
+      "C",
+      "A",
+      "D"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Image A represents alkaline peptone water, which is an enrichment medium used to isolate Vibrio cholerae.\n• Enrichment media suppress commensal flora and allow growth of specific pathogens from mixed samples like stool (e.g., tetrathionate broth, selenite-F broth).\n• Other media include blood agar (Image B), Loeffler's serum slope (Image C), and chocolate agar (Image D).",
+    "image": "/images/microbiology/ch1_fig8.png"
+  },
+  {
+    "id": 17,
+    "question": "A microbiologist observes the following growth on a blood agar plate. Which of the following will not be the etiological agent?",
+    "options": [
+      "Clostridium tetani",
+      "Corynebacterium diphtheriae",
+      "Proteus mirabilis",
+      "Bacillus cereus"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The given image shows a swarming type of growth on the agar plate, characteristic of motile organisms like Proteus mirabilis, Proteus vulgaris, Clostridium tetani, Bacillus cereus, and Vibrio parahaemolyticus.\n• Corynebacterium diphtheriae does not exhibit swarming growth.\n• Swarming can be inhibited by increasing agar concentration (6%), alcohol, sodium azide, or boric acid.",
+    "image": "/images/microbiology/ch1_fig9.png"
+  },
+  {
+    "id": 18,
+    "question": "Bacterial transduction occurs by",
+    "options": [
+      "Plasmids",
+      "Sex pili",
+      "Bacteriophage",
+      "Uptake of genetic material by other bacteria."
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Bacterial transduction is the process of transferring genetic material from one bacterium to another via a bacteriophage (virus).\n• Other methods of genetic exchange include transformation (uptake of naked DNA from the environment) and conjugation (direct transfer via sex pilus or bridge)."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following principles is primarily used in polymerase chain reaction?",
+    "options": [
+      "Transcription of DNA",
+      "It can amplify small amounts of DNA",
+      "It can amplify small amounts of RNA",
+      "Reverse transcription of RNA"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Polymerase chain reaction (PCR) is an automated technique used to amplify a single or few copies of a DNA segment into thousands to millions of copies.\n• The key steps in PCR are DNA extraction, amplification involving denaturation, primer annealing, and extension, followed by gel electrophoresis of the amplified product.\n• PCR is widely used in rapid diagnostic tests for infections, forensic investigations, and research."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following describes the reverse transcriptase enzyme used in RT-PCR correctly?",
+    "options": [
+      "DNA-dependent RNA polymerase",
+      "RNA-dependent DNA polymerase",
+      "DNA-dependent DNA polymerase",
+      "RNA-dependent RNA polymerase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Reverse transcriptase used in RT-PCR is an RNA-dependent DNA polymerase that synthesizes DNA from an RNA template.\n• RT-PCR is used for the demonstration of RNA viruses such as poliovirus and SARS-CoV-2.\n• Real-time RT-PCR quantifies the pathogen RNA load in specimens and is also known as quantitative PCR (qPCR)."
+  },
+  {
+    "id": 21,
+    "question": "What are jumping genes known as?",
+    "options": [
+      "Episomes",
+      "Plasmids",
+      "Transposons",
+      "Cosmids"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Jumping genes are also known as transposons, which are genetic elements capable of moving between chromosomal and extra-chromosomal DNA.\n• Transposons carry genes for specialized functions like antibiotic resistance but lack genes for independent replication.\n• Barbara McClintock discovered transposons, for which she received the Nobel Prize in Physiology or Medicine in 1983."
+  },
+  {
+    "id": 22,
+    "question": "In which of the following situations will you use a sanitizer?",
+    "options": [
+      "A, B & C only",
+      "A & B only",
+      "A, B C & D",
+      "C & D only"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Hand hygiene and sanitization should be performed before and after examining a patient, and after touching the patient's surroundings.\n• Sanitization reduces pathogenic microorganisms to safe levels on inanimate or animate surfaces to minimize cross-infection risk.\n• Hands should be thoroughly washed with soap and water if visibly soiled."
+  },
+  {
+    "id": 23,
+    "question": "An orthopedician is performing the following procedure to visualize the anterior cruciate ligament in a patient. Which of the following will be used to sterilise the instrument used?",
+    "options": [
+      "Ethylene oxide",
+      "Gamma rays",
+      "Hydrogen peroxide",
+      "Ultraviolet rays"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The image shows arthroscopy being performed; arthroscopes and ureteroscopes are sterilized using plasma sterilization involving hydrogen peroxide.\n• Plasma sterilization uses radiofrequency energy to create an electromagnetic field that generates free radicals from hydrogen peroxide vapors, denaturing all microorganisms.\n• Ethylene oxide is used for heat-sensitive equipment like heart-lung machines, gamma rays are used for cold sterilization in commercial setups, and UV rays are used for biosafety cabinets.",
+    "image": "/images/microbiology/ch1_fig10.png"
+  },
+  {
+    "id": 24,
+    "question": "What type of immunity is being conferred to a neonate receiving the BCG vaccine?",
+    "options": [
+      "Natural active immunity",
+      "Natural passive immunity",
+      "Artificial active immunity",
+      "Artificial passive immunity"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Receiving a vaccine introduces antigens to stimulate the host's immune system, resulting in artificial active immunity.\n• Active immunity provides long-lasting protection through the development of immunological memory.\n• In contrast, passive immunity involves the transfer of pre-formed antibodies and provides immediate, temporary protection."
+  },
+  {
+    "id": 25,
+    "question": "A 33-year-old with a large dirty wound on his knee and abrasions on his palms presents to the casualty. He does not remember the last time he received a TT injection and was thus given tetanus immunoglobulin. Which of the following is false about this type of immunity?",
+    "options": [
+      "Acquired immediately",
+      "Memory is absent",
+      "Long lasting",
+      "No negative phase"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Administration of tetanus immunoglobulin provides artificial passive immunity, which confers immediate protection but is short-lasting.\n• Passive immunity lacks immunological memory and wanes over time as the transferred antibodies degrade.\n• Active immunity is long-lasting and establishes memory cells, whereas passive immunity does not."
+  },
+  {
+    "id": 26,
+    "question": "A patient with chronic mucocutaneous candidiasis was administered transfer factor as treatment. What type of immunity does this result in?",
+    "options": [
+      "Active immunity",
+      "Passive immunity",
+      "Combined immunity",
+      "Adoptive immunity"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Adoptive immunity involves the transfer of immune cells or cellular components, such as transfer factors, to confer cell-mediated immunity to a recipient.\n• It is used in conditions like chronic mucocutaneous candidiasis where cell-mediated immunity is deficient.\n• This differs from humoral passive immunity which transfers only antibodies."
+  },
+  {
+    "id": 27,
+    "question": "Which of the following is not a pattern recognition receptor?",
+    "options": [
+      "NOD-like receptors",
+      "Toll-like receptors",
+      "RIG-I-like receptors",
+      "C-type lectin receptors"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Pattern recognition receptors (PRRs) include Toll-like receptors (TLRs), NOD-like receptors (NLRs), RIG-I-like receptors (RLRs), and C-type lectin receptors (CLRs).\n• They play a crucial role in innate immunity by recognizing pathogen-associated molecular patterns (PAMPs).\n• All listed options except any erroneous distractors function as major classes of PRRs."
+  },
+  {
+    "id": 28,
+    "question": "A 42-year-old man presents with fever, cough, and shortness of breath. His blood investigations show leukocytosis and an elevated erythrocyte sedimentation rate. A sputum sample is collected and cultured on blood agar. The colonies show beta-hemolysis. Which of the following is the most likely causative agent?",
+    "options": [
+      "Streptococcus pneumoniae",
+      "Streptococcus pyogenes",
+      "Staphylococcus aureus",
+      "Pseudomonas aeruginosa"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Streptococcus pyogenes is a Gram-positive coccus that typically exhibits beta-hemolysis (complete hemolysis) on blood agar plates.\n• It is a common cause of respiratory and skin infections, distinguishable by its sensitivity to bacitracin and PYR positivity.\n• Streptococcus pneumoniae typically shows alpha-hemolysis (partial hemolysis with a green halo)."
+  },
+  {
+    "id": 29,
+    "question": "Which of the following hypersensitivity reactions is mediated by T cells?",
+    "options": [
+      "Type I hypersensitivity",
+      "Type II hypersensitivity",
+      "Type III hypersensitivity",
+      "Type IV hypersensitivity"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Type IV hypersensitivity is cell-mediated and driven by sensitized T lymphocytes and macrophages rather than antibodies.\n• Examples include contact dermatitis, tuberculin skin test reactions, and chronic transplant rejection.\n• Types I, II, and III are antibody-mediated hypersensitivity reactions."
+  },
+  {
+    "id": 30,
+    "question": "Which of the following immunoglobulins is primarily involved in mucosal immunity?",
+    "options": [
+      "IgG",
+      "IgM",
+      "IgA",
+      "IgE"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Secretory IgA is the predominant immunoglobulin found in mucosal secretions such as saliva, tears, colostrum, and respiratory/intestinal tracts.\n• It acts as a primary defense mechanism by preventing the attachment of pathogens to mucosal surfaces.\n• IgG is the most abundant serum antibody, while IgE is involved in allergic reactions and antiparasitic responses."
+  }
+]

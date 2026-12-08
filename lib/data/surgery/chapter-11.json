@@ -1,0 +1,356 @@
+[
+  {
+    "id": 1,
+    "question": "What procedure is depicted in the image?",
+    "options": [
+      "Brachytherapy",
+      "Lateral pectoral block",
+      "USG-guided biopsy",
+      "Sentinel lymph node biopsy"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The image shows a sentinel lymph node biopsy using a gamma camera.\n• Methylene blue dye or radiolabeled technetium-labeled albumin is injected into the breast tissue to identify the first draining lymph node.\n• If the biopsy is positive, axillary dissection is simultaneously performed.",
+    "image": "/images/surgery/ch11_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "Which of the following is true regarding sentinel lymph node biopsy in a patient with a T2 N1 M0 breast tumour?",
+    "options": [
+      "If biopsy is positive, then axillary dissection is not done",
+      "If biopsy is negative, then axillary dissection is done",
+      "If biopsy is positive then tumour free margin should be > 2 cm",
+      "It is not indicated"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Sentinel lymph node biopsy is only done in node-negative tumors.\n• It is not indicated in N1 stage tumors."
+  },
+  {
+    "id": 3,
+    "question": "A 40-year-old woman presents with a lump in her right breast. On examination, a 3 cm palpable mass is felt in the right upper quadrant of the right breast. A mammogram is suggestive of a malignant lesion. Biopsy confirmed invasive ductal carcinoma with no nodal involvement. How will you manage this patient?",
+    "options": [
+      "Modified radical mastectomy",
+      "Adjuvant chemotherapy with mastectomy",
+      "Breast conservation therapy with adjuvant radiotherapy",
+      "Modified radical mastectomy with adjuvant radiotherapy"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• This patient has stage T2 breast carcinoma and is managed with breast conservation therapy followed by adjuvant radiotherapy.\n• Indications of breast conservation surgery include DCIS/Tis tumors, T1-2 tumors, no contraindication for adjuvant radiotherapy, and excision with clear margins."
+  },
+  {
+    "id": 4,
+    "question": "Breast conservative surgery can be performed in which of the following patients with breast carcinoma?",
+    "options": [
+      "2, 3, 4 and 5",
+      "1, 3 and 4",
+      "2 and 3",
+      "Only 1"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Breast conservative surgery can be performed in a post-partum woman.\n• Breast cancer diagnosed during the second or third trimester can be managed with BCS, deferring breast irradiation until after delivery."
+  },
+  {
+    "id": 5,
+    "question": "A patient with early breast carcinoma of stage T3 No Mo does not want to undergo mastectomy. What is the next best treatment of choice in her case?",
+    "options": [
+      "Breast conservation surgery followed by radiation therapy",
+      "Chemotherapy alone since mastectomy is the only option",
+      "Neoadjuvant chemotherapy followed by breast conservation surgery",
+      "Mastectomy only since it is a large operable tumour"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Stage T3 N0 M0 tumors are lesions > 5 cm and are considered large operable breast cancer.\n• Neoadjuvant chemotherapy is used to shrink the tumor, followed by breast conservation surgery."
+  },
+  {
+    "id": 6,
+    "question": "You are assisting in a modified radical mastectomy. Which of the following steps will not be done by the operating surgeon during this procedure?",
+    "options": [
+      "Removal of pectoralis major muscle",
+      "Level 2 axillary lymph nodes dissection",
+      "Removal of nipple-areola complex",
+      "Removal of pectoral fascia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Pectoralis major is not removed in modified radical mastectomy.\n• Structures removed include whole breast tissue, skin over breast, nipple-areola complex, pectoral fascia, and levels I, II, and III axillary lymph nodes."
+  },
+  {
+    "id": 7,
+    "question": "In patients with which of the following features of tumor involvement should you not perform radical mastectomy?",
+    "options": [
+      "Pectoralis major involvement",
+      "Distant metastasis",
+      "Axillary lymph node involvement",
+      "Inter pectoral lymph node involvement"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Distant metastasis is a contraindication for radical mastectomy.\n• Radical mastectomy is rarely performed today due to substantial morbidity without survival advantage compared to less radical surgery."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following structures will not be removed while performing radical mastectomy in patients with breast carcinoma?",
+    "options": [
+      "Pectoralis major",
+      "Pectoralis minor",
+      "Axillary lymph nodes",
+      "Supraclavicular lymph nodes"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Supraclavicular lymph nodes are not removed in radical mastectomy.\n• Halsted radical mastectomy removes all breast tissue and skin, nipple-areolar complex, pectoralis major and minor muscles, and levels I, II, and III axillary lymph nodes."
+  },
+  {
+    "id": 9,
+    "question": "A 50-year-old patient underwent a modified radical mastectomy for breast cancer. A drain was inserted at the site of the surgery. When can the drain be removed?",
+    "options": [
+      "24 hr output < 100 cc",
+      "Output < 100 cc for 2 consecutive days",
+      "24 hr output < 30-40 cc",
+      "Output < 30-40 cc for 2 consecutive days"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The drain after mastectomy is removed when the output is < 30-40 cc for 2 consecutive days.\n• Closed suction drains are used to prevent the formation of seroma."
+  },
+  {
+    "id": 10,
+    "question": "The following image shows the boundaries of axillary lymph node dissection. The inferior boundary marked as 'A' denotes _____.",
+    "options": [
+      "Axillary vein",
+      "Thoracodorsal pedicle",
+      "Angular vein",
+      "Costoclavicular ligament"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The inferior boundary of axillary lymph node dissection is marked by the angular vein.\n• Superior boundary is the axillary vein, lateral is the thoracodorsal pedicle, and medial is the costoclavicular ligament.",
+    "image": "/images/surgery/ch11_fig2.png"
+  },
+  {
+    "id": 11,
+    "question": "Which of the following is the most common complication of mastectomy?",
+    "options": [
+      "Seroma",
+      "Lymphedema",
+      "Intercostobrachial nerve damage",
+      "Wound infection"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Seroma is a collection of fluid in a surgically created cavity resulting from the transection of vessels and lymphatics.\n• It is the most common post-operative complication of mastectomy."
+  },
+  {
+    "id": 12,
+    "question": "After modified radical mastectomy, a patient complained of loss of sensation over the medial aspect of the right upper arm. The nerve most likely damaged is ______.",
+    "options": [
+      "Intercostobrachial nerve",
+      "Axillary nerve",
+      "Medial cutaneous nerve of arm",
+      "Long thoracic nerve"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Resection of the intercostobrachial nerve (ICBN) causes loss of sensation over the medial aspect of the upper arm.\n• The intercostobrachial nerve is the lateral cutaneous branch of the second intercostal nerve."
+  },
+  {
+    "id": 13,
+    "question": "A patient underwent surgery for breast carcinoma. She now presents with painless swelling involving the arm as shown in the image below. What is the most likely diagnosis?",
+    "options": [
+      "Lymphedema",
+      "Lymphangiosarcoma",
+      "Venous thrombosis",
+      "Cellulitis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The generalized swelling of the left arm post-surgery is suggestive of post-mastectomy lymphedema.\n• It occurs due to defective lymphatic drainage following axillary lymph node dissection and radiotherapy.",
+    "image": "/images/surgery/ch11_fig3.png"
+  },
+  {
+    "id": 14,
+    "question": "A patient presented with acute worsening of edema of the left hand, which was present for the past 5 years. Her surgical history was relevant for a radical mastectomy with radiation therapy for left-sided breast carcinoma. On examination, the limb appears as shown below. What is the likely diagnosis in this patient?",
+    "options": [
+      "Teitze syndrome",
+      "Stewart-Treves syndrome",
+      "Rhabdomyosarcoma",
+      "Milroy's Disease"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario and image are suggestive of Stewart-Treves syndrome (angiosarcoma arising in chronic post-mastectomy lymphedema).\n• It typically presents years after radical surgery with acute worsening of edema and cutaneous nodules.",
+    "image": "/images/surgery/ch11_fig4.png"
+  },
+  {
+    "id": 15,
+    "question": "Identify the flap shown in the image used for breast reconstruction.",
+    "options": [
+      "Deep inferior epigastric perforator flap",
+      "Transverse rectus abdominis myocutaneous flap",
+      "Lattisimus dorsi flap",
+      "External oblique flap"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The image shows a deep inferior epigastric perforator (DIEP) flap.\n• DIEP is a free flap and a variant of TRAM flap where only skin and fat are moved to the chest, sparing the rectus abdominis muscle.",
+    "image": "/images/surgery/ch11_fig5.png"
+  },
+  {
+    "id": 16,
+    "question": "Which of the following is the gold standard flap used in breast reconstruction with autogenous tissue?",
+    "options": [
+      "Deep inferior epigastric perforators flap",
+      "Latissimus dorsi musculocutaneous flap",
+      "Transverse rectus abdominis myocutaneous flap",
+      "Thoracoepigastric flap"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The gold standard in breast reconstruction with autogenous tissue is the deep inferior epigastric perforator (DIEP) flap.\n• In DIEP, only subcutaneous fat and skin are taken, minimizing abdominal wall weakness and hernia risk."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following will you not add as part of the chemotherapeutic regime for a patient with breast cancer?",
+    "options": [
+      "Only 5",
+      "1, 3 and 4",
+      "2 and 5",
+      "3, 4 and 5"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Fludarabine and vincristine are not used in chemotherapy for breast carcinoma.\n• The standard regimen is ACT regimen (adriamycin, cyclophosphamide, and paclitaxel)."
+  },
+  {
+    "id": 18,
+    "question": "All are aromatase inhibitors used in the treatment of breast cancer except ______.",
+    "options": [
+      "Letrozole",
+      "Anastrozole",
+      "Exemestane",
+      "Fulvestrant"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Fulvestrant is a selective estrogen-receptor down regulator (SERD), not an aromatase inhibitor.\n• Anastrozole, exemestane, and letrozole are aromatase inhibitors."
+  },
+  {
+    "id": 19,
+    "question": "A woman presented to the OPD with a painless lump in the left breast. Biopsy confirmed the presence of ductal carcinoma. Immunohistochemistry showed ER +ve, PR +ve, and HER2/neu -ve. Which of the following is the latest drug approved for treating this condition?",
+    "options": [
+      "Herceptin",
+      "Palbociclib",
+      "Buparlisib",
+      "Ipatasertib"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Palbociclib is a CDK 4/6 inhibitor.\n• It is approved for hormone receptor-positive, HER2/neu-negative advanced or metastatic breast cancer.\n• It is used along with an aromatase inhibitor or fulvestrant based on clinical trials like PALOMA-3."
+  },
+  {
+    "id": 20,
+    "question": "What is the drug used for estrogen dependant breast cancer?",
+    "options": [
+      "Estrogen",
+      "Clomiphene citrate",
+      "Tamoxifen",
+      "Adriamycin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Tamoxifen is a selective estrogen receptor modulator (SERM).\n• It is primarily used for hormone receptor-positive (ER+) breast cancers in pre-menopausal women.\n• It acts as an antagonist in breast tissue and an agonist in bone, uterus, and liver."
+  },
+  {
+    "id": 21,
+    "question": "A middle-aged woman underwent a trucut biopsy for the suspicion of malignancy on a mammogram. Microscopy showed the presence of invasive breast carcinoma. IHC staining of the tumor is given below. Which of the following drugs will you add along with chemotherapeutic agents for treating this patient?",
+    "options": [
+      "Tamoxifen",
+      "Tamoxifen + Trastuzumab",
+      "Fulvestrant",
+      "Palbociclib"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Triple positive breast cancer (ER+, PR+, HER2+) requires a combination of endocrine therapy, chemotherapy, and anti-HER2 therapy (trastuzumab).\n• Positive immunohistochemistry is indicated by brown staining.\n• ER and PR are nuclear receptors while HER2/neu is a membrane receptor.",
+    "image": "/images/surgery/ch11_fig6.png"
+  },
+  {
+    "id": 22,
+    "question": "A 60 yr old woman underwent a simple mastectomy followed by radiation therapy for ER/PR positive breast cancer. Which of the following is the most appropriate drug to be given to her to prevent the recurrence of breast cancer?",
+    "options": [
+      "No drug is effective to prevent recurrence",
+      "Tamoxifen",
+      "Trastuzumab",
+      "Anastrozole"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Anastrozole is an aromatase inhibitor and is the drug of choice for post-menopausal women with ER/PR positive breast cancer.\n• It is typically given for 5 to 10 years to prevent recurrence.\n• Tamoxifen is preferred in pre-menopausal women but carries a risk of endometrial cancer."
+  },
+  {
+    "id": 23,
+    "question": "Which of the following is not true about accelerated partial breast irradiation?",
+    "options": [
+      "Irradiation is delivered only at the lumpectomy site",
+      "Only suitable for women older than or equal to 65 years of age",
+      "It is used for low-risk DCIS patients",
+      "It is suitable if surgical margins are negative by > 2 mm"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Accelerated partial breast irradiation (APBI) delivers radiation only to the lumpectomy site after breast-conserving surgery.\n• According to recent ASTRO guidelines, patients considered suitable are generally 50 years of age or older.\n• It is indicated for early-stage breast cancer and low-risk DCIS with clear margins."
+  },
+  {
+    "id": 24,
+    "question": "A postmenopausal woman presented with a 4 cm lump in her left breast. Clinical and radiological examination revealed ipsilateral fixed axillary lymph node involvement without distant metastasis. Histopathology confirms invasive breast carcinoma. Immunohistochemistry is positive for ER, PR but negative for HER-2/Neu. What is the best method of management for this patient?",
+    "options": [
+      "2 and 4",
+      "2, 3 and 5",
+      "1, 2,3 and 4",
+      "1, 2, 3 and 5"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The patient has a T2N2M0 (Stage IIIA) locally advanced breast cancer.\n• Standard management involves neoadjuvant chemotherapy, mastectomy, radiation therapy, and hormonal therapy due to ER/PR positivity.\n• Trastuzumab is not indicated since the tumor is HER2/neu negative."
+  },
+  {
+    "id": 25,
+    "question": "A 41-year-old woman underwent treatment for breast cancer of 1.2 X 1 cm with positive axillary nodes. She completed radiotherapy and chemotherapy and is now receiving tamoxifen. How would you follow up this patient?",
+    "options": [
+      "Annual mammogram",
+      "Regular checking of LFT once in 6 months",
+      "Follow-up with tumour markers once in 6 months",
+      "Yearly bone scans"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Follow-up after breast cancer treatment consists of clinical examination every 3-6 months for the first 3 years, then annually.\n• Annual mammography is the standard imaging modality required.\n• Routine use of tumor markers or bone scans is generally not recommended for follow-up."
+  },
+  {
+    "id": 26,
+    "question": "Post-operative radiotherapy is given in a patient with breast carcinoma mainly to _____.",
+    "options": [
+      "Prevent metastasis",
+      "Induce ablation of the remnant cancer tissue",
+      "Prevent recurrence",
+      "Induce ablation of the affected nodes"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The primary goal of radiotherapy in breast cancer treatment is to prevent local recurrence.\n• It is typically indicated after breast-conserving surgery and in patients with positive lymph nodes."
+  },
+  {
+    "id": 27,
+    "question": "Which of the following is the most likely site for hematogenous spread in a patient with breast carcinoma?",
+    "options": [
+      "Lumbar vertebrae",
+      "Skull",
+      "Thoracic vertebrae",
+      "Femur"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The lumbar vertebrae are the most common site for hematogenous spread in breast carcinoma, followed by the femur and thoracic vertebrae.\n• Bone metastases from breast cancer are typically osteolytic rather than osteoblastic."
+  },
+  {
+    "id": 28,
+    "question": "A pregnant woman at 11-weeks of gestational age presents with a painless lump in the upper quadrant of her left breast. Ultrasound and trucut biopsy revealed the presence of invasive ductal carcinoma. What is the next best step in the management of this patient?",
+    "options": [
+      "Perform immediate breast conservation therapy",
+      "Perform mastectomy and start chemotherapy immediately after delivery",
+      "Mastectomy followed by hormonal therapy in the second and third trimester",
+      "Mastectomy followed by chemotherapy in the second and third trimester"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Pregnancy-associated breast cancer is managed similarly to non-pregnant patients, respecting gestational safety.\n• Radiotherapy and hormonal therapy are strictly contraindicated during pregnancy due to teratogenicity.\n• Mastectomy can be performed in any trimester, and chemotherapy can be safely administered in the second and third trimesters."
+  },
+  {
+    "id": 29,
+    "question": "A 45-year-old woman presented with back pain that was worse during the night. After evaluation, she was diagnosed with a recurrence of ER/PR+ breast cancer with bony metastasis. Which of the following would be the first-line treatment for this patient?",
+    "options": [
+      "Radiotherapy",
+      "Chemotherapy + Surgery",
+      "Chemotherapy + Hormonal Therapy",
+      "Hormonal therapy"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Metastatic breast cancer with bone metastasis is primarily treated with systemic hormonal therapy as first-line treatment due to minimal side effects.\n• Tamoxifen is preferred in premenopausal women, while aromatase inhibitors are used in postmenopausal women.\n• Chemotherapy is added in cases of visceral crisis, rapid progression, or hormone therapy failure."
+  }
+]

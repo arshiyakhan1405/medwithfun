@@ -1,0 +1,171 @@
+[
+  {
+    "id": 1,
+    "question": "Which is the best parameter to analyze hypoxic hypoxia?",
+    "options": [
+      "Partial pressure of CO2 in arterial blood (Paco2)",
+      "Partial pressure of O2 in arterial blood (Pao2)",
+      "A-V difference",
+      "Po2 venous"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Hypoxic hypoxia is characterized by a low partial pressure of O2 in arterial blood (PaO2).\n• Ventilation-perfusion imbalance is the most common cause of hypoxic hypoxia or hypoxemia.\n• Unoxygenated blood mixing with blood from normal or overventilated alveoli creates a right-to-left shunt, reducing PaO2."
+  },
+  {
+    "id": 2,
+    "question": "Which type of hypoxia does not stimulate peripheral chemoreceptors?",
+    "options": [
+      "Anemic",
+      "Histotoxic",
+      "Stagnant",
+      "Hypoxic"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• In anemic hypoxia, the oxygen content is low, but dissolved oxygen (PaO2) is within normal limits, so it does not stimulate peripheral chemoreceptors.\n• Peripheral chemoreceptors respond primarily to changes in dissolved PaO2, pH, and PaCO2.\n• Histotoxic and stagnant hypoxia can stimulate peripheral chemoreceptors due to metabolic acidosis or local tissue oxygen drops affecting chemoreceptor blood flow."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following is most likely in a patient with cyanosis?",
+    "options": [
+      "Anemic hypoxia",
+      "Histotoxic hypoxia",
+      "Carbon monoxide poisoning",
+      "Stagnant hypoxia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Cyanosis is the dusky bluish discoloration of tissues occurring when the reduced hemoglobin concentration exceeds 5 g/dL.\n• In stagnant hypoxia, blood flow is very low, causing more oxygen to be extracted and an increase in reduced hemoglobin.\n• Anemic hypoxia has low total hemoglobin so enough reduced hemoglobin cannot form; histotoxic hypoxia has defects in tissue O2 utilization; CO poisoning forms bright red carboxyhemoglobin."
+  },
+  {
+    "id": 4,
+    "question": "Administration of O2 has maximum benefit in:",
+    "options": [
+      "Anemic hypoxia",
+      "Histotoxic hypoxia",
+      "Hypoxic hypoxia",
+      "Stagnant hypoxia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Administration of oxygen has maximum benefit in hypoxic hypoxia because it directly increases low atmospheric and arterial PO2.\n• In anemic hypoxia, hemoglobin is already fully saturated and red blood cells are deficient, so extra dissolved O2 has minimal effect.\n• In histotoxic hypoxia, cells cannot utilize oxygen due to enzyme inhibition (e.g., cyanide poisoning), rendering supplemental O2 of limited benefit.\n• In stagnant hypoxia, the issue is inadequate circulation, which requires treating the underlying shock or heart failure."
+  },
+  {
+    "id": 5,
+    "question": "In which of the following situations is oxygen therapy most beneficial provided the lung function is normal?",
+    "options": [
+      "Anemia",
+      "COPD",
+      "Cyanide poisoning",
+      "High altitude"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• At high altitudes, there is low barometric pressure and less PO2, so supplemental oxygen helps increase the amount of dissolved O2.\n• In anemia, hemoglobin is fully saturated and supplemental oxygen has minimal effect.\n• In COPD, high oxygen can remove the hypoxic drive and cause respiratory arrest.\n• In cyanide poisoning, tissue oxygen utilization is impaired, so extra oxygen is not beneficial."
+  },
+  {
+    "id": 6,
+    "question": "In which of the following conditions is oxygen therapy not useful?",
+    "options": [
+      "Asthma",
+      "Acute myocardial infarction",
+      "Pulmonary edema",
+      "Central respiratory depression"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Oxygen therapy is not beneficial and can be harmful in central respiratory depression.\n• High dose oxygen reduces the output of peripheral chemoreceptors, which indirectly reduces the hypoxic drive to breathe in patients with central respiratory depression.\n• This can lead to a dangerous reduction in respiratory frequency and minute ventilation."
+  },
+  {
+    "id": 7,
+    "question": "Which of the points on the following figures represent arterial blood in a severely anemic person?",
+    "options": [
+      "Figure 1-D, Figure 2- D",
+      "Figure 1-E, Figure 2- E",
+      "Figure 1-D, Figure 2- E",
+      "Figure 1-E, Figure 2- D"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• In anemia, there is a decrease in O2 content of the blood (Fig 1-E) because of a decreased number of RBCs and hence hemoglobin content.\n• The oxygen saturation (Fig 2-D) of the available hemoglobin in the arterial blood is normal.\n• The PaO2 is also not affected by the hemoglobin concentration.",
+    "image": "/images/physiology/ch24_fig1.png"
+  },
+  {
+    "id": 8,
+    "question": "A 24-year-old woman is anemic with hemoglobin concentration of 6 g/dL. Which of the following set of changes have occurred in this case, compared to normal?",
+    "options": [
+      "↓Arterial Po2, ↓Mixed venous Po2, ↑2,3-DPG",
+      "↓Arterial Po2, ↓Mixed venous Po2, Normal 2,3-DPG",
+      "↓Arterial Po2, Normal Mixed venous Po2, ↑2,3-DPG",
+      "Normal Arterial Po2, ↓Mixed venous Po2, ↑2,3-DPG"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• In anemia, the oxygen-carrying capacity of blood is reduced, but arterial PO2 and oxygen saturation remain normal.\n• Increased tissue oxygen extraction causes a decrease in mixed venous PO2.\n• Elevated 2,3-DPG levels in anemia promote a rightward shift of the oxygen-hemoglobin dissociation curve, enhancing oxygen unloading at the tissues."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following oxygen-hemoglobin dissociation curves corresponds to blood from an adult (dark blue line) and blood from a fetus (light blue line)?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Curve C corresponds to adult blood (dark blue line) and fetal blood (light blue line).\n• Fetal hemoglobin (Hb F) has a greater affinity for O2 than adult hemoglobin (Hb A) due to poor binding of 2,3-DPG by gamma chains replacing beta chains.\n• This shifts the fetal oxygen-hemoglobin dissociation curve to the left relative to the adult curve, enhancing placental uptake of oxygen."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following oxygen-hemoglobin dissociation curves corresponds to blood during resting conditions (dark blue line) and blood during exercise ( light blue line)?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The right shift of the oxygen-hemoglobin curve allows more oxygen to be released to exercising muscle at a given PO2.\n• Factors causing a rightward shift include increased temperature, higher carbon dioxide levels, elevated 2,3-DPG, and increased hydrogen ion concentration in muscle capillary blood.\n• These factors reduce hemoglobin's oxygen affinity to facilitate easier oxygen release to active tissues."
+  },
+  {
+    "id": 11,
+    "question": "Decompression sickness is seen in_____",
+    "options": [
+      "All of the below",
+      "Pilot",
+      "Mountaineer",
+      "Divers"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Decompression sickness (DCS), also known as the bends or caisson disease, occurs due to a rapid reduction in surrounding barometric pressure.\n• It is seen in divers ascending rapidly from deep-sea high pressure to low pressure.\n• It is also seen in pilots in unpressurized aircraft or mountaineers ascending rapidly to high altitude."
+  },
+  {
+    "id": 12,
+    "question": "Nitrogen narcosis is due to_____",
+    "options": [
+      "Nitrogen inhibits dismutase enzyme",
+      "Increased production of nitrous oxide",
+      "Increased solubility of nitrogen in nerve cell",
+      "Decrease in free radicals"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Under high pressure (deep sea), atmospheric pressure and gas solubility increase according to Henry's law.\n• Nitrogen is significantly more soluble in fat compared to water.\n• Nitrogen dissolves in the fatty substances of neuronal membranes, altering ionic conductance and reducing neuronal excitability, producing a narcotic effect."
+  },
+  {
+    "id": 13,
+    "question": "During acclimatization at higher altitude, all of the following changes take place except_____.",
+    "options": [
+      "↑ Minute ventilation",
+      "↑ Sensitivity of central chemoreceptors",
+      "↑ Sensitivity of peripheral chemoreceptors",
+      "Shift of Oxygen Haemoglobin Dissociation Curve to left"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Acclimatization at high altitude involves increased minute ventilation and heightened sensitivity of peripheral chemoreceptors due to low PO2.\n• Initially, hyperventilation blows off CO2, causing respiratory alkalosis and decreased bicarbonate concentration in CSF.\n• Over time, the oxygen-hemoglobin dissociation curve shifts to the right (due to increased 2,3-DPG) to facilitate oxygen unloading at tissues, not to the left."
+  },
+  {
+    "id": 14,
+    "question": "A person develops headache and breathlessness on a trekking expedition following rapid ascent to over 3000 metres above the sea level. Which of the following is not used in the treatment of this condition?",
+    "options": [
+      "IV digoxin",
+      "Descent to lower altitude",
+      "Administration of oxygen",
+      "Tablet acetazolamide"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Symptoms following rapid ascent above 3000 meters indicate acute mountain/altitude sickness.\n• Low partial pressure of oxygen leads to hypoxia and systemic arteriolar dilatation, raising capillary pressure and causing transudation of fluid into brain tissue (headache, breathlessness, insomnia).\n• Treatment includes administration of oxygen, descent to lower altitude, acetazolamide (which stimulates respiration and reduces CSF formation), and portable hyperbaric chambers; IV digoxin is not indicated."
+  }
+]

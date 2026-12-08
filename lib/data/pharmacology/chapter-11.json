@@ -1,0 +1,278 @@
+[
+  {
+    "id": 1,
+    "question": "What is the half-life of digoxin?",
+    "options": [
+      "24 hrs",
+      "40 hrs",
+      "72 hrs",
+      "60 hrs"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The plasma half-life of digoxin is approximately 40 hours (ranging from 36 to 40 hours).\n• Therapeutic levels range between 0.5-0.8 ng/mL, while levels above 1.2 ng/mL are associated with increased mortality."
+  },
+  {
+    "id": 2,
+    "question": "Digitalis inhibits Na+/ K+ ATPase pump in cardiac muscle cell membrane. How does this lead to its positive inotropic effect?",
+    "options": [
+      "By decreasing activity of Na+/Ca++ exchanger causing decreased influx of sodium and decreased efflux of Ca++",
+      "By decreasing efflux of Na+ leading to less negative resting membrane potential and opening of voltage gated Ca++ channels on the T tubules",
+      "By increasing intracellular Na+ causing increased efflux of Na+ and increased influx of Ca++ through Na+/Ca++ exchanger",
+      "By increasing intracellular Na+ decreasing the activity of Ca++ pump in the sarcoplasmic reticulum"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Digitalis inhibits the Na+/K+ ATPase pump, causing intracellular accumulation of Na+ ions.\n• This leads to a relative decrease in the expulsion of Ca2+ ions via the Na+-Ca2+ exchanger (NCX), resulting in increased intracellular calcium accumulation and enhanced contractility."
+  },
+  {
+    "id": 3,
+    "question": "The action of digoxin will not be affected in which of the following patients?",
+    "options": [
+      "43-year-old man with chronic liver disease",
+      "30-year-old woman with electrolyte disturbances",
+      "82-year-old man with renal failure",
+      "60-year-old woman with myocardial infarction"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Digoxin is primarily excreted unchanged by the kidneys; thus, chronic liver disease does not significantly affect its action.\n• Electrolyte disturbances (hypokalemia, hypomagnesemia, hypercalcemia) and renal failure alter digoxin pharmacokinetics or toxicity."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following does not increase the risk of digoxin toxicity?",
+    "options": [
+      "Renal impairment",
+      "Hyperkalemia",
+      "Hypercalcemia",
+      "Hypomagnesemia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Hyperkalemia decreases digoxin toxicity because potassium competes with digoxin for the Na+/K+ ATPase binding site, reducing its binding and effect.\n• Hypokalemia, hypercalcemia, hypomagnesemia, and renal failure all increase the risk of toxicity."
+  },
+  {
+    "id": 5,
+    "question": "A patient is to be started on digoxin therapy for heart failure. Despite already being on another drug, dose adjustment of digoxin is not necessary for this patient. Identify this drug.",
+    "options": [
+      "Amiodarone",
+      "Quinidine",
+      "Captopril",
+      "Levosimendan"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Levosimendan does not inhibit P-glycoprotein or alter digoxin levels, so it does not require a dose adjustment of digoxin.\n• Drugs like amiodarone, quinidine, verapamil, and captopril can increase plasma levels of digoxin and risk toxicity."
+  },
+  {
+    "id": 6,
+    "question": "What is the most appropriate treatment for a patient with severe digoxin toxicity?",
+    "options": [
+      "Potassium supplements",
+      "Propafenone",
+      "Quinidine",
+      "Fab fragments of digoxin antibodies"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The definitive and most appropriate treatment for severe digoxin toxicity is purified Fab fragments of digitalis antibodies (Digibind), which bind and neutralize digoxin.\n• Potassium infusion is only indicated if hyperkalemia is absent and toxicity is acute, while quinidine and propafenone are contraindicated."
+  },
+  {
+    "id": 7,
+    "question": "An ECG is done for a patient suspected to have digoxin toxicity. Which of the following would you not expect to see on the ECG?",
+    "options": [
+      "Ventricular bigeminy",
+      "Paroxysmal atrial tachycardia with fast ventricular rate",
+      "Regularisation of atrial fibrillation",
+      "Bidirectional ventricular tachycardia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Digoxin causes atrial tachycardia with variable A-V block, but typically does not cause a *fast* ventricular rate.\n• Common ECG findings in digoxin toxicity include ventricular bigeminy, regularisation of atrial fibrillation, and bidirectional ventricular tachycardia."
+  },
+  {
+    "id": 8,
+    "question": "A patient with heart disease presents to the emergency with severe vomiting and blurry vision and mentions that he sees a greenish-yellow tinge over all objects. He then develops ventricular arrhythmia. What would be the most appropriate drug for immediate management?",
+    "options": [
+      "Procainamide",
+      "Lignocaine",
+      "Atropine",
+      "Propranolol"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Xanthopsia (yellow-green vision), vomiting, and visual disturbances point to digoxin toxicity with ventricular arrhythmias.\n• Lignocaine (or phenytoin) is the drug of choice because it has minimal depressing effects on AV nodal conduction compared to class IA antiarrhythmics."
+  },
+  {
+    "id": 9,
+    "question": "A patient is diagnosed with congestive heart failure. Which of the following is not prescribed to prevent progression and revert cardiac remodelling?",
+    "options": [
+      "Beta blocker",
+      "ACE inhibitor",
+      "Digoxin",
+      "Aldosterone antagonist"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Digoxin increases cardiac contractility and helps with symptom relief in CHF, but plays no role in preventing cardiac remodelling.\n• ACE inhibitors, beta-blockers, and aldosterone antagonists are proven agents that prevent ventricular remodelling and disease progression."
+  },
+  {
+    "id": 10,
+    "question": "You are starting a treatment regimen containing an angiotensin-converting enzyme inhibitor for a patient with congestive heart failure. Which of the following is true regarding its role in the regimen?",
+    "options": [
+      "It is the drug of choice unless contraindicated",
+      "Used as an alternative to diuretics",
+      "It is a substitute for digitalis",
+      "Used as adjuncts only in resistant cases"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• ACE inhibitors (and ARBs) are the first-choice drugs in congestive heart failure unless contraindicated due to their proven mortality and disease-modifying benefits.\n• They work by blocking the RAAS, inducing vasodilation, and preventing ventricular hypertrophy."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following drugs can overcome an increase in heart rate and renin release seen in patients with CHF?",
+    "options": [
+      "Minoxidil",
+      "Metoprolol",
+      "Metolazone",
+      "Milrinone"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Metoprolol is a selective beta-1 blocker that reduces sympathetic stimulation on the SA node, thereby reducing heart rate.\n• Beta-1 receptors in the juxtaglomerular apparatus are also inhibited by metoprolol, leading to reduced renin release.\n• Minoxidil is a K+ channel opener causing reflex tachycardia and renin increase.\n• Metolazone is a thiazide-like diuretic and milrinone is a PDE3 inhibitor."
+  },
+  {
+    "id": 12,
+    "question": "You see the cardiologist prescribe a non-selective beta-blocker for a patient with congestive heart failure. He mentions that the drug has several beneficial effects. Identify the drug.",
+    "options": [
+      "Propranolol",
+      "Pindolol",
+      "Metoprolol",
+      "Carvedilol"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Carvedilol is a non-selective beta-blocker approved for use in mild to severe CHF.\n• Additional pharmacological actions include alpha-1 receptor blockade, L-type calcium channel blockade, antioxidant, and antiproliferative effects.\n• Propranolol and pindolol are non-selective beta-blockers but are not approved for CHF.\n• Metoprolol is approved for CHF but is cardioselective."
+  },
+  {
+    "id": 13,
+    "question": "Beta blocker therapy is to be started on a patient with congestive heart failure. Which of the following statements is false about the therapy?",
+    "options": [
+      "The drugs should be started at optimum doses",
+      "The dose should be gradually increased over weeks",
+      "Special precautions should be taken in cases of NYHA class III and IV",
+      "Carvedilol and metoprolol are the preferred drugs"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Beta-blockers must be started at very low doses (less than 1/8th of target dose) and titrated upwards slowly over weeks.\n• They have greatest utility in mild to moderate CHF (NYHA class I, II).\n• They are contraindicated in decompensated heart disease.\n• Carvedilol, bisoprolol, and metoprolol are commonly used."
+  },
+  {
+    "id": 14,
+    "question": "You are going through the treatment chart of a patient with chronic congestive heart failure. Which of the following drugs will you not expect to see?",
+    "options": [
+      "Ivabradine",
+      "Digoxin",
+      "Spironolactone",
+      "Adrenaline"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Adrenaline is used for acute decompensated heart failure and cardiac arrest, not chronic congestive heart failure.\n• Chronic heart failure management includes diuretics, ACE inhibitors, ARBs, ARNI (sacubitril-valsartan), hydralazine, nitrates, digoxin, mineralocorticoid receptor antagonists, and ivabradine."
+  },
+  {
+    "id": 15,
+    "question": "A 70-year-old man is brought with complaints of severe chest pain. The ECG shows anterolateral wall MI and echocardiography shows an ejection fraction of 38%. Which of the following is the drug of choice for his condition?",
+    "options": [
+      "Dopamine",
+      "Dobutamine",
+      "Epinephrine",
+      "Norepinephrine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario suggests acute congestive heart failure with systolic dysfunction following an MI.\n• Dobutamine is the beta-adrenergic agonist of choice for managing this condition due to balanced positive inotropic action and myocardial beta-1 predominance.\n• It causes less tachycardia than epinephrine and decreases pulmonary artery wedge pressure and afterload."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following is false about nesiritide?",
+    "options": [
+      "It is a BNP analogue",
+      "It can be used in decompensated CHF",
+      "It can be administered orally",
+      "It causes loss of Na+ in the urine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Nesiritide is available for intravenous administration only because it is a peptide and gets digested by peptidases in the GI tract.\n• It is a recombinant brain natriuretic peptide (BNP) causing natriuresis and vasodilation.\n• It has a half-life of 18 minutes and is approved for relief of dyspnea in acute decompensated CHF."
+  },
+  {
+    "id": 17,
+    "question": "Which enzyme degrades BNP?",
+    "options": [
+      "Neutral endopeptidase",
+      "Elastase",
+      "Pseudocholinesterase",
+      "Carboxypeptidase"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Brain natriuretic peptide (BNP) is degraded by neutral endopeptidase.\n• Natriuretic peptides include Atrial natriuretic peptide (ANP), Brain natriuretic peptide (BNP), and C-type natriuretic peptide (CNP)."
+  },
+  {
+    "id": 18,
+    "question": "Isosorbide dinitrate is indicated for congestive heart failure in combination with which of the following vasodilators?",
+    "options": [
+      "Minoxidil",
+      "Hydralazine",
+      "Nimodipine",
+      "Nitrendipine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Isosorbide dinitrate (ISDN) is indicated in combination with hydralazine for CHF.\n• Hydralazine is a direct vasodilator with unknown mechanism of action that also reduces nitrate tolerance.\n• The combination shows specific mortality benefits in African-American populations."
+  },
+  {
+    "id": 19,
+    "question": "A patient with congestive heart failure develops hyponatremia. Which oral vasopressin receptor antagonist will you prescribe for him?",
+    "options": [
+      "Tolvaptan",
+      "Conivaptan",
+      "Both a and b",
+      "Sacubitril"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Tolvaptan is an oral vasopressin receptor antagonist that preferentially binds to V2 receptors over V1a receptors.\n• It is used in decompensated CHF patients to restore normal sodium levels.\n• Conivaptan is administered intravenously and binds to both V1a and V2 receptors, used more commonly for hyponatremia but oral conivaptan is not yet available."
+  },
+  {
+    "id": 20,
+    "question": "What is the mechanism of action of milrinone?",
+    "options": [
+      "Stimulation of PDE3",
+      "Inhibition of PDE3",
+      "Inhibition of PDE5",
+      "Stimulation of PDE5"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Milrinone acts by inhibition of phosphodiesterase-3 (PDE3).\n• PDE-3 inhibitors decrease cellular cAMP degradation, resulting in increased levels of cAMP.\n• This leads to positive inotropic and chronotropic action, and dilates veins and arteries, reducing preload and afterload."
+  },
+  {
+    "id": 21,
+    "question": "A trial is being conducted to determine the efficacy of a myofilament calcium sensitizer in patients with heart failure. Which among the following is the drug likely being studied?",
+    "options": [
+      "Levosimendan",
+      "Omapatrilat",
+      "Sacubitril",
+      "Enoximone"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Levosimendan is a myofilament calcium sensitizer that increases the sensitivity of troponin C to calcium, enhancing myocardial contraction without increasing intracellular calcium.\n• Omapatrilat is a dual ACE and neprilysin inhibitor.\n• Sacubitril is a neprilysin inhibitor used with valsartan for CHF.\n• Enoximone is a PDE-3 inhibitor."
+  },
+  {
+    "id": 22,
+    "question": "Sacubitril is a new drug approved for chronic heart failure. The mechanism of action of sacubitril is:",
+    "options": [
+      "Angiotensin II inhibitor",
+      "ACE inhibitor",
+      "Renin inhibitor",
+      "Neutral endopeptidase inhibitor"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Sacubitril is a prodrug that is converted to sacubitrilat, which inhibits neutral endopeptidase (neprilysin).\n• Inhibition of neprilysin prevents the degradation of natriuretic peptides, thereby lowering blood pressure and reducing blood volume.\n• It is approved in a 1:1 combination with valsartan for the treatment of chronic heart failure."
+  },
+  {
+    "id": 23,
+    "question": "Which of the following is not used in heart failure?",
+    "options": [
+      "Trimetazidine",
+      "Sacubitril",
+      "Metoprolol",
+      "Nesiritide"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Trimetazidine is an antianginal agent that acts as a pFOX inhibitor, partially inhibiting fatty acid oxidation in the myocardium to decrease oxygen requirements; it is not used in heart failure.\n• Sacubitril, metoprolol, and nesiritide are established therapeutic agents utilized in the management of heart failure."
+  }
+]

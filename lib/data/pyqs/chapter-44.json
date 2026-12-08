@@ -1,0 +1,231 @@
+[
+  {
+    "id": 1,
+    "question": "The following Lineweaver-Burk plots depict enzymatic action in the presence of enzyme inhibitors. The enzyme action without inhibitor is represented by a blue line. What type of inhibitors are depicted in images 1 and 2?",
+    "options": [
+      "1- Uncompetitive inhibition 2- Competitive inhibition",
+      "1- Noncompetitive inhibition 2- Competitive inhibition",
+      "1- Competitive inhibition 2- Uncompetitive inhibition",
+      "1- Competitive inhibition 2- Noncompetitive inhibition"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Image 1 depicts noncompetitive inhibition where Vmax decreases and Km remains unchanged.\n• Image 2 depicts competitive inhibition where Km increases and Vmax remains unchanged.",
+    "image": "/images/pyqs/ch44_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "FISH technique helps to identify all except?",
+    "options": [
+      "Gene amplification",
+      "Deletion",
+      "Point mutation",
+      "Translocation"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Fluorescent in situ hybridization (FISH) is used to detect large deletions, duplications, complex translocations, and gene amplifications.\n• Point mutations are not detected by FISH and require sequencing studies or restriction fragment length polymorphism."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following micronutrients are associated with decreased sexual maturation and hypogonadism?",
+    "options": [
+      "Zinc",
+      "Copper",
+      "Selenium",
+      "Iron"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Zinc is essential for gene transcription, nucleic acid metabolism, and cell growth.\n• Zinc deficiency in adolescents is classically associated with delayed sexual maturation, hypogonadism, poor growth, alopecia, and impaired immunity."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following is not a heme breakdown product?",
+    "options": [
+      "Carbon Monoxide",
+      "Ferric / Fe 3+",
+      "ALA",
+      "Biliverdin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Aminolevulinic acid (ALA) is an intermediate in the biosynthesis of heme, not a breakdown product.\n• Heme degradation produces carbon monoxide, ferric iron (Fe3+), and biliverdin."
+  },
+  {
+    "id": 5,
+    "question": "Which type of mutation results in the reversal to wild type of phenotype when the mutant gene is suppressed?",
+    "options": [
+      "Deletion of mutated gene",
+      "Frameshift of mutated gene",
+      "Addition of another normal gene",
+      "Mutations in tRNA"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Suppressor mutations are secondary mutations that alter the phenotype caused by an existing mutation.\n• Mutations in tRNA can act as suppressor mutations by recognizing altered codons (like stop codons) and inserting the correct amino acid to restore the wild-type phenotype."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following is not a post-transcriptional modification?",
+    "options": [
+      "5 prime capping",
+      "Methylation",
+      "Glycosylation",
+      "Endonuclease cleavage"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Glycosylation is a post-translational modification, not a post-transcriptional modification.\n• Post-transcriptional modifications include 5' capping, 3' polyadenylation, and splicing (endonuclease cleavage)."
+  },
+  {
+    "id": 7,
+    "question": "Match the following conditions :",
+    "options": [
+      "1 - b, 2 -a, 3 -d, 4 -c",
+      "1 - c, 2 -d, 3 -b, 4 -a",
+      "1 -b, 2 -d, 3 -a, 4 -c",
+      "1 -c, 2 -b, 3 -a, 4 -d"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Von Gierke disease (Type I) involves glucose-6-phosphatase deficiency leading to glycogen accumulation in the liver and kidneys with lactic acidemia and hypoglycemia (1 - c).\n• Pompe disease (Type II) is caused by lysosomal alpha-1,4-glucosidase deficiency leading to glycogen accumulation in lysosomes (2 - d).\n• McArdle disease (Type V) involves muscle glycogen phosphorylase deficiency leading to exercise intolerance and muscle cramps (3 - b).\n• Cori disease (Type III) involves glycogen debranching enzyme deficiency leading to accumulation of branched limit-dextrins (4 - a)."
+  },
+  {
+    "id": 8,
+    "question": "All are true statements regarding folate deficiency except",
+    "options": [
+      "Increased levels of homocysteine and normal methylmalonic acid",
+      "Folate supplementation on diagnosis of pregnancy prevents neural tube defect",
+      "It is important to treat co-existing vitamin B12 deficiency before initiating folate therapy",
+      "Folate deficiency is commonly seen in children with hemolytic anemia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Folate deficiency is seen in children and individuals with megaloblastic anemia, not hemolytic anemia.\n• Folate deficiency causes elevated homocysteine with normal methylmalonic acid (unlike B12 deficiency where both are elevated)."
+  },
+  {
+    "id": 9,
+    "question": "Congenital lactic acidosis is seen due to a defect in which of the following enzymes?",
+    "options": [
+      "Pyruvate dehydrogenase",
+      "Branched chain ketoacid dehydrogenase",
+      "Transketolase",
+      "Isocitrate dehydrogenase"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Congenital lactic acidosis is most commonly caused by a deficiency in the E1 component of the pyruvate dehydrogenase complex.\n• This impairs the conversion of pyruvate to acetyl CoA, shunting pyruvate toward lactate."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following is not associated with G6PD deficiency?",
+    "options": [
+      "Equal incidence in males and females",
+      "Defective NADPH synthesis",
+      "Predisposes the patient to oxidative stress",
+      "Patient presents with hemolysis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• G6PD deficiency is an X-linked recessive disorder; therefore, males are affected more frequently than females, and incidence is not equal.\n• G6PD deficiency impairs NADPH production, lowering reduced glutathione levels, predisposing RBCs to oxidative stress and acute hemolytic anemia."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following is not a neurotransmitter derived from amino acids ?",
+    "options": [
+      "Gamma amino butyric acid",
+      "Dopamine",
+      "5 hydroxytryptamine",
+      "Creatine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Creatine is an intermediate and energy storage molecule formed from arginine, glycine, and methionine, but it is not a neurotransmitter.\n• GABA, dopamine, and 5-hydroxytryptamine are well-known amino acid-derived neurotransmitters."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following methods is used to test the blood taken from a neonate for metabolic disease screening?",
+    "options": [
+      "Complete blood count",
+      "Tandem Mass Spectrometry",
+      "Next Generation Sequencing",
+      "ELISA"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Tandem mass spectrometry (MS/MS) is the standard high-throughput screening tool used on neonatal blood spots to detect amino acidopathies, fatty acid oxidation disorders, and other inborn errors of metabolism."
+  },
+  {
+    "id": 13,
+    "question": "Familial hypercholesterolemia is a result of a defect in which of the following?",
+    "options": [
+      "LDL receptor",
+      "Apo E",
+      "Apo CII",
+      "Apo B48"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Familial hypercholesterolemia is an autosomal dominant condition caused by mutations in the LDL receptor gene, preventing proper endocytosis of circulating LDL particles."
+  },
+  {
+    "id": 14,
+    "question": "In a patient with Diabetes Mellitus, the liver produces more TG and VLDL. What is the cause of the same?",
+    "options": [
+      "Decreased action of LPL with increased action of HSL",
+      "Decreased action of LPL with Decreased action of HSL",
+      "Increased action of LPL with increased action of HSL",
+      "Increased action of LPL with decreased action of HSL"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• In diabetes mellitus, insulin deficiency or resistance leads to increased hormone-sensitive lipase (HSL) activity (promoting lipolysis and FFA release) and decreased lipoprotein lipase (LPL) activity (impairing peripheral clearance of VLDL/chylomicrons).\n• This results in hepatic overproduction of triglycerides and VLDL."
+  },
+  {
+    "id": 15,
+    "question": "Nutritional deficiency of Copper, required by lysyl oxidase which is an importent key step for formation for covalent cross linking in collagen synthesis, gives rise to which of the following condition?",
+    "options": [
+      "Menke's disease",
+      "Scurvy",
+      "Ehlers Danlos syndrome",
+      "Scoliosis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Menkes disease is an X-linked recessive copper deficiency disorder caused by mutations in ATP7A, leading to impaired copper absorption and low activity of copper-dependent enzymes like lysyl oxidase.\n• Defective lysyl oxidase impairs covalent cross-linking in collagen and elastin synthesis."
+  },
+  {
+    "id": 16,
+    "question": "Match the following with appropriate precursors",
+    "options": [
+      "i-b, ii-d, iii-a, iv-c",
+      "i- c, ii-d, iii-a, iv-b",
+      "i- a, ii-d, iii-b, iv-c",
+      "i- b, ii-a, iii-d, iv-c"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Melatonin is derived from tryptophan (i-b).\n• Histamine is derived from histidine (ii-d).\n• Norepinephrine is derived from tyrosine (iii-a).\n• Glutathione is derived from cysteine, glutamate, and glycine (iv-c)."
+  },
+  {
+    "id": 17,
+    "question": "In the current scenario treatment for urea cycle disorder is available. Administration of amino acid phenylbutyrate can decrease ammonia formation. Which amino acid provides phenylbutyrate?",
+    "options": [
+      "Arginine",
+      "Glutamate",
+      "Aspartate",
+      "Glycine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Phenylbutyrate acts as a prodrug converted to phenylacetate, which then conjugates with glutamine (derived from glutamate via amidation) to form phenylacetylglutamine, facilitating waste nitrogen excretion."
+  },
+  {
+    "id": 18,
+    "question": "Which among the following are appropriate techniques for chromosomal aneuploidy?",
+    "options": [
+      "i,ii,iii,iv",
+      "i,ii",
+      "ii,iii",
+      "iii,iv"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Aneuploidy can be detected using multiple techniques including in situ hybridization (FISH), conventional cytogenetics (karyotyping), Sanger sequencing (with massive parallel processing), and polymerase chain reaction (such as QF-PCR)."
+  },
+  {
+    "id": 19,
+    "question": "Enzyme used in recombinant DNA technology are?",
+    "options": [
+      "1,2,3,4",
+      "1,2,3",
+      "2,3,4",
+      "1,3,4"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Enzymes used in recombinant DNA technology include phosphatases, terminal transferases, and CRISPR-Cas9 nucleases.\n• Isomerases are metabolic enzymes and are not directly classified as standard tools for recombinant DNA technology."
+  }
+]

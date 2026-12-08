@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "question": "A 30-year-old man weighing 70 kg had a sodium level of 120 mEq/L. Calculate the sodium deficit.",
+    "options": [
+      "280 mEq",
+      "480 mEq",
+      "840 mEq",
+      "1400 mEq"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Sodium deficit is calculated using the formula: 0.6 x body weight x (target plasma sodium concentration - starting plasma sodium concentration).\n• Substituting the given values: 0.6 x 70 x (140 - 120) = 840 mEq."
+  },
+  {
+    "id": 2,
+    "question": "Beta 2 receptor action leading to hyperglycemia/ hypoglycemia is mediated by which of the following enzymes?",
+    "options": [
+      "Adenylyl cyclase",
+      "Guanylyl cyclase",
+      "Phospholipase C",
+      "Phospholipase A2"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Catecholamines act through beta 2 receptors using the adenylyl cyclase - cAMP second messenger system to stimulate target tissues.\n• Guanylyl cyclase is the enzyme that catalyzes the formation of cGMP."
+  },
+  {
+    "id": 3,
+    "question": "A body fluid sample is being studied and has Na: 10 mEq/L, K: 140 mEq/L, Cl: 4 mEq/L. Identify the compartment from which the sample has been obtained.",
+    "options": [
+      "Interstitial",
+      "Intracellular fluid",
+      "Extracellular fluid",
+      "Plasma"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The intracellular fluid (ICF) compartment contains large quantities of potassium (K+) ions (around 140 mEq/L) along with lesser amounts of sodium (Na+) and chloride (Cl-) ions."
+  },
+  {
+    "id": 4,
+    "question": "A middle-aged female patient presented with slowly progressive motor weakness, nuchal rigidity, and difficulty in swallowing and carrying out day-to-day activities. A provisional diagnosis of multiple sclerosis is suspected. Which of the following cells are affected in multiple sclerosis?",
+    "options": [
+      "Microglia",
+      "Oligodendrocytes",
+      "Astrocytes",
+      "Ependymal cells"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• In multiple sclerosis, there is patchy destruction and demyelination of myelin in the central nervous system, leading to loss or delayed conduction.\n• Oligodendrocytes (in the CNS) and Schwann cells (in the PNS) are responsible for forming myelin, making oligodendrocytes the affected cells in multiple sclerosis."
+  },
+  {
+    "id": 5,
+    "question": "A child with loose stools for one day presented to your OPD. On examination, signs of dehydration were present and the child was given ORS. It facilitates glucose absorption through which of the following receptors?",
+    "options": [
+      "SGLT1",
+      "SGLT2",
+      "GLUT4",
+      "Na- Ca transporter"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Oral Rehydration Solution (ORS) facilitates glucose absorption through SGLT1 (Sodium-dependent glucose co-transporter 1) via coupled absorption of sodium and glucose in the small intestine.\n• SGLT2 primarily functions in the renal tubules, while GLUT transporters mediate passive facilitated diffusion of glucose."
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is not a component of innate immunity?",
+    "options": [
+      "Neutrophils",
+      "Natural killer cells",
+      "C-reactive protein",
+      "B cells"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• B cells are not part of innate immunity but are components of adaptive immunity.\n• Innate immunity is the body's built-in defense system present since birth that does not require prior sensitization to an antigen.\n• Major components of innate immunity include epithelial barriers, phagocytic cells (neutrophils and macrophages), natural killer cells, complement proteins, and innate lymphoid cells."
+  },
+  {
+    "id": 2,
+    "question": "What is the mechanism by which toll-like receptors stimulate immune response against bacterial products?",
+    "options": [
+      "Perforin and granzyme-mediated apoptosis",
+      "FADD ligand apoptosis",
+      "NFκB mediated transcription of nuclear factor",
+      "RIPK3 mediated necroptosis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Toll-like receptors (TLRs) stimulate the immune response primarily via NFκB-mediated transcription of nuclear factors.\n• TLRs are pattern recognition receptors that activate sets of transcription factors including NFκB, which stimulates cytokine synthesis and adhesion molecule expression.\n• They also activate interferon regulatory factors to produce antiviral type I interferons."
+  },
+  {
+    "id": 3,
+    "question": "Antibody-dependent cellular cytotoxicity (ADCC) is seen with:",
+    "options": [
+      "Natural killer (NK) cells only",
+      "Macrophages only",
+      "NK cells, neutrophils and eosinophils",
+      "Neutrophils and eosinophils only"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Antibody-dependent cellular cytotoxicity (ADCC) is mediated by natural killer (NK) cells, neutrophils, and eosinophils.\n• In ADCC, target cells coated with IgG antibodies are recognized and lysed by effector cells via their Fc receptors (such as FcγRIII for IgG on NK cells).\n• This lytic process occurs without requiring prior phagocytosis."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following occurs due to gain-of-function mutations in NOD-Like receptors?",
+    "options": [
+      "Granulomatous diseases",
+      "Autoinflammatory syndromes",
+      "Autoimmune conditions",
+      "Malignancy"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Gain-of-function mutations in NOD-like receptors (NLRs) lead to periodic fever syndromes known as autoinflammatory syndromes.\n• These disorders feature recurrent inflammatory episodes caused by abnormal increases in innate immune responses, mediated by the inflammasome activating caspase-1 and IL-1.\n• Autoinflammatory syndromes respond very well to treatment with IL-1 antagonists."
+  },
+  {
+    "id": 5,
+    "question": "What is the normal CD4+: CD8+ T lymphocyte ratio?",
+    "options": [
+      "2:1",
+      "1:2",
+      "4:1",
+      "1:4"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The normal CD4+:CD8+ T lymphocyte ratio is approximately 2:1.\n• About 60% of mature T cells are CD4+ and about 30% are CD8+.\n• T-lymphocytes constitute 60-70% of peripheral blood lymphocytes and can be divided into distinct subsets based on surface markers and functions."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following is not expressed in the B-cell receptor complex?",
+    "options": [
+      "CD86",
+      "CD79a",
+      "CD21",
+      "CD40"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• CD86 is a protein expressed on antigen-presenting cells (APCs), not on the B-cell receptor complex.\n• CD86 acts as a costimulatory molecule providing necessary signals for T-cell activation and survival.\n• The B-cell receptor complex explicitly includes CD79a/CD79b for signal transduction, CD21 (complement receptor), and CD40."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following are the most important antigen-presenting cells?",
+    "options": [
+      "Dendritic cells",
+      "Neutrophils",
+      "B cells",
+      "T cells"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Dendritic cells are the most important and potent antigen-presenting cells, playing a primary role in initiating T-cell responses against protein antigens.\n• They express high levels of MHC molecules and costimulatory signals necessary for naive T cell activation.\n• Other APCs include macrophages and B cells, but dendritic cells are the most specialized for primary activation."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following statements is false about macrophages?",
+    "options": [
+      "It acts as an antigen presenting cell",
+      "It plays a role in humoral immunity",
+      "It plays a role in cell-mediated immunity",
+      "It is a component of innate immunity only"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Macrophages are components of both innate and acquired immunity, making the statement that they are part of innate immunity *only* false.\n• They act as professional antigen-presenting cells in T-cell activation.\n• They participate in humoral immunity by phagocytosing opsonized microbes and play key roles as effector cells in cell-mediated immunity."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following is false about natural killer cells?",
+    "options": [
+      "CD16 and CD56 are the surface molecules",
+      "They are involved in antibody-dependant cytotoxic killing",
+      "IL-12 stimulates the proliferation of NK cells",
+      "They activate macrophages by secreting IFN-γ"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• IL-2 and IL-15 stimulate the proliferation of NK cells, whereas IL-12 activates the killing of target cells and secretion of IFN-γ (making the IL-12 proliferation statement false).\n• NK cells are large granular lymphocytes featuring surface markers CD16 and CD56.\n• They participate in antibody-dependent cellular cytotoxicity (ADCC) via CD16 binding to IgG Fc tails."
+  },
+  {
+    "id": 10,
+    "question": "Which of these is common to both cytotoxic T-cells and NK cells?",
+    "options": [
+      "They are MHC 1 restricted cells",
+      "Require antibodies to be present for action",
+      "Effective against virus-infected cells",
+      "Their action is antigen specific"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Both cytotoxic T-cells and NK cells are effective against virus-infected cells and tumor cells.\n• Cytotoxic T cells are MHC-I restricted and antigen-specific, whereas NK cells are MHC-unrestricted and antigen non-specific.\n• Neither cell type requires exogenous antibodies for their baseline cytotoxic function, though NK cells can utilize them via ADCC."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following markers on antigen-presenting cells function as costimulatory molecules for T cells?",
+    "options": [
+      "CD28 and CD86",
+      "Only CD80",
+      "CD28 and CD80",
+      "CD80 and CD86"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• CD80 (B7-1) and CD86 (B7-2) are important costimulatory molecules located on antigen-presenting cells (APCs).\n• They bind to CD28 on T cells to provide the crucial second signal necessary for optimal T-cell activation and expansion.\n• In the absence of this costimulatory signal, T-cell recognition of an antigen leads to anergy (unresponsiveness) rather than activation."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following cytokines induces T-helper type 2 cells?",
+    "options": [
+      "TGF-beta",
+      "IL-4",
+      "IL-6",
+      "IL-2"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• IL-4 is the key cytokine that drives the differentiation of naive CD4+ T cells into T helper type 2 (Th2) cells.\n• Th2 cells secrete cytokines such as IL-4, IL-5, and IL-13, which play a major role in humoral immunity and allergic responses."
+  },
+  {
+    "id": 13,
+    "question": "B-cells are induced to produce IgE by which of the following:",
+    "options": [
+      "IL-2",
+      "IL-4",
+      "IL-1",
+      "IL-6"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• IL-4 promotes isotype switching in B cells, specifically inducing the production and secretion of IgE antibodies.\n• This cytokine is primarily produced by Th2 cells and is crucial in allergic and anti-parasitic immune reactions."
+  },
+  {
+    "id": 14,
+    "question": "Production of which of the following antibodies is induced by polysaccharides and lipids?",
+    "options": [
+      "IgG",
+      "IgM",
+      "IgA",
+      "IgD"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Polysaccharides, lipids, and other non-protein antigens typically stimulate T-independent immune responses.\n• These T-independent antigens predominantly induce the secretion of IgM antibodies by B cells.\n• In contrast, protein antigens require T-cell help to induce isotype switching to IgG, IgA, and IgE."
+  },
+  {
+    "id": 15,
+    "question": "When papain acts on a molecule of immunoglobulin, which of the following are the end products?",
+    "options": [
+      "2 FC and 1 FAB fragments",
+      "1 Variable chain and 1 constant chain",
+      "1 Fc and 2 Fab fragments",
+      "2 Fc and 2Fab fragments"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Papain is a proteolytic enzyme that cleaves immunoglobulin molecules above the disulfide bonds holding the heavy chains together.\n• This enzymatic cleavage generates three distinct fragments: two identical Fab (fragment antigen-binding) fragments and one Fc (fragment crystallizable) fragment."
+  },
+  {
+    "id": 16,
+    "question": "In which of the following cells is recirculation seen?",
+    "options": [
+      "Plasma cells",
+      "T lymphocytes",
+      "Both plasma cells and T lymphocytes",
+      "Both B lymphocytes and plasma cells"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Lymphocyte recirculation is the continuous migration of naive lymphocytes between the blood and peripheral lymphoid organs.\n• T lymphocytes actively recirculate to constantly survey for antigens.\n• In contrast, plasma cells remain stationary in the lymphoid organs and bone marrow, secreting antibodies into the circulation."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following about gamma-delta T-cells is incorrect:",
+    "options": [
+      "Kills extracellular bacteria by granulysin and perforin",
+      "Need antigen processing and presentation for it recognition",
+      "Direct killing of infected macrophages",
+      "Provide protection against mycobacteria"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Gamma-delta (γδ) T-cells possess unique properties compared to conventional alpha-beta T-cells.\n• A key difference is that γδ T-cells can recognize antigens directly in an MHC-unrestricted manner, meaning they do not require classical antigen processing and presentation."
+  },
+  {
+    "id": 18,
+    "question": "Basophils are activated by:",
+    "options": [
+      "IL-5",
+      "INF-gamma",
+      "TNF-alpha",
+      "IL-2"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Basophils are activated by specific cytokines, notably IL-5 and IL-3.\n• IL-5 primarily acts on eosinophils and basophils to promote activation and inflammatory mediator release."
+  },
+  {
+    "id": 19,
+    "question": "Among the following, which cells have MHC class II?",
+    "options": [
+      "NK cells",
+      "All nucleated cells",
+      "B cells, dendritic cells, mononuclear phagocytes",
+      "Platelets"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• MHC class II molecules are constitutively expressed on professional antigen-presenting cells (APCs).\n• These professional APCs include B cells, dendritic cells, and mononuclear phagocytes (macrophages).\n• In contrast, MHC class I is expressed on all nucleated cells."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following is not encoded by MHC class III genes?",
+    "options": [
+      "Complement component C2",
+      "Tumor necrosis factor",
+      "Heat-shock proteins",
+      "beta 2 microglobulin associated molecules"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Beta-2 microglobulin is associated with MHC class I molecules, not MHC class III genes.\n• MHC class III region encodes various secreted immune components including complement proteins (C2, C4, factor B), cytokines (TNF-alpha, lymphotoxin), and heat-shock proteins."
+  }
+]

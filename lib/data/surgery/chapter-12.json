@@ -1,0 +1,292 @@
+[
+  {
+    "id": 1,
+    "question": "What is the most common site for a thyroglossal cyst?",
+    "options": [
+      "Suprahyoid",
+      "Infrahyoid",
+      "At the level of the hyoid",
+      "Floor of the mouth"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The infrahyoid region is the most common site for a thyroglossal cyst.\n• They arise from remnants of the thyroglossal duct along its migratory path.\n• Classically presents as a midline neck swelling that moves with swallowing and tongue protrusion."
+  },
+  {
+    "id": 2,
+    "question": "A 25-year-old patient presented with neck swelling which moves with deglutition as shown below. What is your diagnosis?",
+    "options": [
+      "Branchial cyst",
+      "Cystic hygroma",
+      "Thyroglossal cyst",
+      "Cervical lymphadenopathy"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A thyroglossal cyst is a congenital midline neck swelling that typically moves upwards with deglutition and tongue protrusion.\n• It is closely related to the hyoid bone, which accounts for its movement.\n• Surgical management is via the Sistrunk procedure."
+  },
+  {
+    "id": 3,
+    "question": "A child with a midline swelling on the neck is being prepared for a Sistrunk procedure. Along with en bloc cystectomy, which of the following structures will be resected?",
+    "options": [
+      "Thyroglossal tract and part of thyroid",
+      "Central hyoid bone and thyroglossal tract",
+      "Thyroglossal tract only",
+      "Thyroglossal associated cervical lymph nodes"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The Sistrunk operation is the gold standard procedure for thyroglossal duct cysts.\n• It involves wide local excision of the cyst along with the central body of the hyoid bone and the entire thyroglossal tract up to the base of the tongue.\n• This minimizes recurrence rates."
+  },
+  {
+    "id": 4,
+    "question": "A patient with a nodule of the neck presents to the surgery OPD. A junior resident performs the following method to palpate it. Identify the procedure shown in the video below.",
+    "options": [
+      "Lahey's method",
+      "Crile's method",
+      "Kocher's method",
+      "Pemberton's method"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Lahey's method is used to palpate the lobes of the thyroid gland.\n• In this method, the examiner pushes the opposite lobe medially with one hand while palpating the target lobe with the other hand.\n• It helps detect small nodules and assess gland consistency."
+  },
+  {
+    "id": 5,
+    "question": "A patient with a solitary, 2x3 cm, nodular thyroid swelling came to your clinic with a recent report that showed elevated T4 and normal TSH levels. What is the next best step in management?",
+    "options": [
+      "Fine needle aspiration cytology (FNAC)",
+      "Ultrasound",
+      "Thyroid autoantibodies",
+      "Radioactive iodine uptake test (RAIU)"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Ultrasonography is the next best step in evaluating a euthyroid or subclinically altered nodular thyroid swelling.\n• It is a non-invasive, cost-effective way to differentiate benign from malignant features.\n• USG helps identify microcalcifications, hypervascularity, and irregular margins."
+  },
+  {
+    "id": 6,
+    "question": "FNAC report of a patient with discrete thyroid swelling shows a Thy2 lesion. What do you infer from this report?",
+    "options": [
+      "Follicular lesion",
+      "Non-neoplastic lesion",
+      "Lesion suspicious of malignancy",
+      "Cystic lesion"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• According to the Royal College of Pathologists UK classification, Thy2 indicates a non-neoplastic lesion.\n• It rules out malignancy and requires conservative management or clinical follow-up depending on symptoms."
+  },
+  {
+    "id": 7,
+    "question": "A 22-year-old student with a nodular thyroid swelling undergoes a radionuclide scan. What is the risk of malignancy of the pathology given below?",
+    "options": [
+      "5%",
+      "50%",
+      "10%",
+      "20%"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A 'cold' nodule on a radionuclide scan shows decreased iodine uptake.\n• Cold nodules carry a significantly higher risk of malignancy, approximately 15-20%.\n• In contrast, 'hot' nodules have a very low risk of malignancy (<5%)."
+  },
+  {
+    "id": 8,
+    "question": "A young male patient presents with a discrete thyroid swelling. USG reveals an isolated cystic swelling of the gland. Which of the following statements correctly expresses the risk of malignancy in this patient?",
+    "options": [
+      "6%",
+      "12%",
+      "24%",
+      "48%"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Isolated cystic thyroid swellings carry a malignancy risk of 24% in males.\n• General risk rules include higher malignancy risk in isolated dominant nodules, solid lesions, and in male patients."
+  },
+  {
+    "id": 9,
+    "question": "A patient scheduled for a thyroid radionuclide scan had consumed an I123 containing pill at around 6 AM. What is the half-life of this drug?",
+    "options": [
+      "12-14 hours",
+      "20-24 hours",
+      "4-6 hours",
+      "8-10 days"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Iodine-123 (I123) has a short half-life of 12-14 hours.\n• It emits gamma rays and provides low radiation exposure, making it ideal for thyroid uptake and anatomical scans.\n• Iodine-131 has a much longer half-life (8-10 days) and emits beta/gamma radiation."
+  },
+  {
+    "id": 10,
+    "question": "A patient presents with a painless swelling of the neck. The histology of the tissue is as given in the image below. What is the diagnosis?",
+    "options": [
+      "Medullary carcinoma",
+      "Non Hodgkin's lymphoma",
+      "Grave's disease",
+      "Hashimoto's thyroiditis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Histology shows abundant lymphocyte and plasma cell infiltration with germinal centers and Hurthle cells, characteristic of Hashimoto's thyroiditis.\n• It is the most common cause of hypothyroidism in iodine-sufficient regions.\n• Associated with anti-TPO and anti-thyroglobulin antibodies.",
+    "image": "/images/surgery/ch12_fig1.png"
+  },
+  {
+    "id": 11,
+    "question": "A middle-aged female patient presented with malaise, fever, and painful neck swelling. She had recently recovered from an episode of upper respiratory tract infection. Lab reports show slightly elevated T4 and ESR was 100 mm/hr. What is the most appropriate management option for this patient?",
+    "options": [
+      "Antibiotics",
+      "Antiviral",
+      "NSAIDs",
+      "Antithyroid drugs"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical picture is classic for De Quervain's (subacute granulomatous) thyroiditis.\n• It is typically self-limiting and managed symptomatically with NSAIDs (or steroids in severe cases).\n• Antibiotics are ineffective as the inflammation is sterile and often follows a viral illness."
+  },
+  {
+    "id": 12,
+    "question": "A 45-year-old lady, with a painless neck swelling, presented with palpitations and weight loss. Thyroid function tests revealed elevated T3 and T4, low TSH, and negative TSH-R Ab. Iodine scan showed multiple thyroid nodules with increased iodine uptake. Initial anti-thyroid treatment was given. What is the next step of management?",
+    "options": [
+      "Long-term antithyroid medication",
+      "Sub-total thyroidectomy",
+      "Radioactive iodine",
+      "Near- total thyroidectomy"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The patient has toxic multinodular goiter (MNG).\n• Once a euthyroid state is achieved medically, near-total thyroidectomy is the treatment of choice to eliminate recurrence risk and address compression symptoms."
+  },
+  {
+    "id": 13,
+    "question": "What will be the most likely associated condition with increased TSH and low T4 levels?",
+    "options": [
+      "Hypoparathyroidism",
+      "Pituitary Adenoma",
+      "Grave's disease",
+      "Hashimoto's thyroiditis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• High TSH and low T4 levels indicate primary hypothyroidism.\n• Hashimoto's thyroiditis is the leading cause of primary hypothyroidism globally due to autoimmune destruction of the thyroid gland."
+  },
+  {
+    "id": 14,
+    "question": "A 50-year-old hypothyroid female patient presents with a painless, hard anterior neck mass, which progresses over weeks to years associated with dysphagia. Physical examination reveals a hard, \"woody\" thyroid gland with fixation to the surrounding tissues. Which of the following investigations will confirm the provisional diagnosis?",
+    "options": [
+      "CECT",
+      "RAI uptake scan",
+      "FNAC",
+      "Open biopsy"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical scenario points to Riedel's thyroiditis, an invasive fibrous thyroiditis.\n• FNAC is inadequate due to the dense fibrous and firm nature of the gland.\n• Open biopsy is required for a definitive diagnosis."
+  },
+  {
+    "id": 15,
+    "question": "The commonest surgical approach to a retrosternal goiter is via:",
+    "options": [
+      "Neck",
+      "Chest",
+      "Median sternotomy",
+      "None of the above"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Over 95% of retrosternal goiters can be successfully removed via a standard cervical (neck) incision.\n• Median sternotomy is reserved for rare primary mediastinal goiters or massive recurrent cases."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following statements is true about retrosternal goitre?",
+    "options": [
+      "Operated in all patients regardless of symptoms",
+      "Sternal incision is always required to operate",
+      "It receives blood supply from the thoracodorsal artery",
+      "Most of the retrosternal goitres can be removed by a neck incision"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The vast majority of retrosternal goiters are secondary extensions from the cervical thyroid gland and receive blood supply from thyroid vessels.\n• More than 95% are safely excised via a standard transcervical approach."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following patients with thyroid swellings is least likely to require surgery?",
+    "options": [
+      "A 22 year old woman with FNAC report of Bethesda category IV",
+      "A 66 year old man with a positive Pemberton's sign",
+      "A 58 year old man with an FNAC report of Thy2",
+      "A 16 year old girl with recurrence of thyroid cyst"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A Thy2 FNAC report signifies a benign, non-neoplastic lesion.\n• Benign lesions without compressive symptoms or cosmetic issues do not routinely require surgical intervention."
+  },
+  {
+    "id": 18,
+    "question": "Pick from the following the usual cause of thyroid storm in thyroidectomy:",
+    "options": [
+      "Rough handling of thyroid during surgery",
+      "Due to parathyroid gland",
+      "Inadequate patient preparation",
+      "Infections"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Thyroid storm during or after thyroidectomy is typically precipitated by inadequate preoperative preparation of thyrotoxic patients.\n• Preoperative preparation aims to ensure the patient is biochemically euthyroid to prevent this life-threatening complication."
+  },
+  {
+    "id": 19,
+    "question": "A patient with toxic adenoma is being prepared for surgery. Which of the following statements is wrong regarding this?",
+    "options": [
+      "Iodine may be given pre-operatively with carbimazole",
+      "Beta blockers administered pre-operatively must be continued post operatively",
+      "Nadolol is given in a once daily regimen pre-operatively",
+      "The last dose of carbimazole must be given 24 hours before surgery"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The last dose of carbimazole should be given the evening before surgery.\n• Toxic adenoma is a benign functioning thyroid tumour treated with antithyroid drugs or radioactive iodine followed by hemithyroidectomy.\n• Carbimazole is given at 30-40 mg per day and beta-blockers must be continued for up to 7 days post-operatively."
+  },
+  {
+    "id": 20,
+    "question": "A 60-year-old man was posted for Hartley-Dunhill procedure. What is done in this procedure?",
+    "options": [
+      "Total resection of lobes on one side, with partial resection on the other side",
+      "Partial resection of each lobe removing the bulk of the gland",
+      "Total resection of one lobe with partial resection of three lobes",
+      "Resection of two lobes with the removal of the isthmus"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Hartley-Dunhill procedure involves total lobectomy on the affected side with subtotal resection on the less affected side.\n• It is commonly indicated for asymmetrical multinodular goiters especially in older patients."
+  },
+  {
+    "id": 21,
+    "question": "You are performing thyroidectomy in a patient with thyroid neoplasia. Where will you make the Kocher's incision?",
+    "options": [
+      "1 cm below A",
+      "1 cm above A",
+      "1 cm below B",
+      "1 cm above B"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The structures marked as 'A' and 'B' in the image are thyroid cartilage and cricoid cartilage respectively.\n• A Kocher transverse collar incision is typically placed parallel to a natural skin crease 1 cm below the cricoid cartilage (marked as 'B').\n• Rose position is preferred for thyroid surgery to provide extension of the neck and a blood-less field.",
+    "image": "/images/surgery/ch12_fig2.png"
+  },
+  {
+    "id": 22,
+    "question": "At which of the following points is the recurrent laryngeal nerve at the highest risk for injury during thyroid surgery?",
+    "options": [
+      "At the level of Berry's ligament as it enters the larynx",
+      "In the tracheoesophageal groove as it forms one side of the Beahrs triangle",
+      "Under the tubercle of Zuckerkandl on the posterolateral portion of the gland",
+      "As the nerve loops around the aorta"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The recurrent laryngeal nerve is at highest risk of injury at its entry point into the larynx, specifically at the level of Berry's ligament.\n• Beahrs' triangle is formed by the common carotid artery, inferior thyroid arteries, and recurrent laryngeal nerve."
+  },
+  {
+    "id": 23,
+    "question": "In the post-op recovery room, a patient who had undergone a thyroidectomy suddenly experienced dyspnea with stridor. He was immediately sent back to the OT. What is the most likely cause for the patient's condition?",
+    "options": [
+      "Diaphragmatic paralysis due to hypocalcemia",
+      "Thyrotoxicosis causing uncontrolled atrial fibrillation",
+      "Venous embolism",
+      "Development of hematoma"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Post-thyroidectomy hematoma development may lead to venous edema of the larynx, causing acute airway obstruction and respiratory distress.\n• It requires prompt evacuation at the bedside or through surgical re-exploration.\n• Laryngeal edema is the most common cause of overall respiratory obstruction."
+  },
+  {
+    "id": 24,
+    "question": "A patient who had undergone a retro-oesophageal goitre resection was found to have partial ptosis and loss of hemifacial sweating. What is the most likely diagnosis?",
+    "options": [
+      "Transient hypocalcemia",
+      "Horner's syndrome",
+      "Recurrent laryngeal nerves injury",
+      "Post operative hematoma"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical features of partial ptosis and loss of hemifacial sweating are diagnostic of Horner's syndrome.\n• The cervical sympathetic trunk is at risk of injury during invasive thyroid cancers and retro-esophageal goitres."
+  }
+]

@@ -1,0 +1,99 @@
+[
+  {
+    "id": 1,
+    "question": "A patient presents with left-sided head tilt which on straightening leads to right hypotropia. This increases on dextroversion and right head tilt. Paralysis of which of the following muscles is involved?",
+    "options": [
+      "Right superior oblique",
+      "Right superior rectus",
+      "Right inferior oblique",
+      "Left inferior oblique"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The given clinical scenario is suggestive of right superior rectus palsy based on the Park's-Bielschowsky three-step test.\n• Step 1: Right eye is hypotropic in primary gaze.\n• Step 2: Hypotropia worsens in right gaze (dextroversion).\n• Step 3: Hypotropia worsens during right head tilt."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following procedure is shown in the image given below?",
+    "options": [
+      "Nasolacrimal duct syringing",
+      "Anterior ethmoidal nerve block",
+      "Infraorbital nerve block",
+      "Trephination of frontal sinus"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The procedure shown in the image is an anterior ethmoidal nerve block.\n• The anterior ethmoidal nerve supplies the roof of the nasal cavity and is a branch of the nasociliary nerve, which in turn is a branch of the ophthalmic nerve (V1).\n• It is sometimes used in endonasal surgery.",
+    "image": "/images/pyqs/ch124_fig1.png"
+  },
+  {
+    "id": 3,
+    "question": "What is the correct order of using eye drops and eye ointment?",
+    "options": [
+      "Eye drops first, ointment 15 min later",
+      "Ointment first, eye drops 15 min later",
+      "Eyedrops first, then ointment immediately",
+      "Ointment first, then eyedrops immediately"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Eye drops first followed by ointment 15 minutes later is the correct way of usage.\n• Eyedrops are watery thin and get absorbed faster, hence they are put first.\n• Ointments are thicker and need to stay on the eyes longer, so they are applied after 10-15 minutes or usually at bedtime to avoid marked blurring of vision."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following statements is false about corneal epithelium?",
+    "options": [
+      "Regeneration is limited to the limbus",
+      "Bowman's membrane regenerates",
+      "Lined by stratified squamous epithelium",
+      "Apical cells have microvilli"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Bowman's membrane is acellular and cannot regenerate; it heals by scarring when damaged.\n• Corneal stem cells are located at the corneoscleral limbus, limiting epithelial regeneration to the limbus.\n• The corneal epithelium is lined by non-keratinized stratified squamous epithelium with microvilli on the apical layer."
+  },
+  {
+    "id": 5,
+    "question": "A patient underwent LASIK for myopia and now is undergoing cataract surgery. What is the formula used for lens power calculation in this patient?",
+    "options": [
+      "SRK 1",
+      "SRK 2",
+      "Hoffer Q",
+      "Haigis L"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The Haigis-L regression formula is specifically used for calculating lens power in patients undergoing cataract surgery with a previous history of refractive surgery.\n• It utilizes Axial Length (L), Corneal curvature (K), and Anterior Chamber Depth (ACD).\n• Standard IOL calculations are unsuitable after corneal refractive surgery as they result in residual refractive errors."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following pupillary abnormalities is most likely to be observed in a patient with primary open-angle glaucoma?",
+    "options": [
+      "Marcus Gunn pupil",
+      "Adie's tonic pupil",
+      "Argyll-Robertson pupil",
+      "Hutchinson's pupil"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Primary open-angle glaucoma commonly causes bilateral and asymmetric optic nerve damage.\n• Marcus Gunn pupil, also known as a relative afferent pupillary defect (RAPD), is the earliest sign of optic nerve disease such as POAG.\n• RAPD is caused by a defect in the afferent pathway (optic nerve) and is diagnosed using the swinging flashlight test."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following helps to differentiate a fixed dilated pupil? A. Phenylephrine B. 1% Pilocarpine C. 0.1% Pilocarpine D. Cocaine 0.5% E. Epinephrine",
+    "options": [
+      "A, B, C, D and E",
+      "B and C only",
+      "A , D and E only",
+      "A, C and D"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Normal strength pilocarpine (1-2%) constricts the dilated pupil of third nerve palsy, whereas pharmacological mydriasis (anticholinergic causes like atropine) shows no response.\n• 0.1% pilocarpine is used to diagnose Adie's pupil because the denervated sphincter is supersensitive to weak parasympathomimetics, causing constriction where normal pupils do not respond.\n• Thus, options B (1% pilocarpine) and C (0.1% pilocarpine) help differentiate fixed dilated pupils."
+  },
+  {
+    "id": 8,
+    "question": "True regarding POAG:",
+    "options": [
+      "A,B, D and E",
+      "A, B and C",
+      "B and E only",
+      "B, C and D"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• In primary open-angle glaucoma (POAG), family members are likely to develop steroid responsiveness (Statement B).\n• Visual field defects can exist with a normal C:D ratio (Statement E).\n• Gonioscopy allows visualization of the angle structures rather than specific trabecular meshwork abnormalities, making Statement A incorrect."
+  }
+]

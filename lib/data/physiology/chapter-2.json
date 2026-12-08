@@ -1,0 +1,254 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is an example of a polypeptide hormone?",
+    "options": [
+      "Parathormone",
+      "Adrenaline",
+      "Cortisol",
+      "Thyroxine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Parathormone (PTH) is a classic example of a polypeptide hormone.\n• Cortisol is classified as a steroid hormone.\n• Adrenaline and thyroxine are derived from the amino acid tyrosine."
+  },
+  {
+    "id": 2,
+    "question": "Which hormone crosses the plasma membrane for its action?",
+    "options": [
+      "Epinephrine",
+      "Thyroxine",
+      "Glucagon",
+      "Insulin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Thyroid hormones (like thyroxine) enter cells and bind to intracellular/nuclear receptors, acting directly on DNA via zinc fingers.\n• Epinephrine, glucagon, and insulin act on cell surface receptors."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following hormone is not stored before release?",
+    "options": [
+      "Insulin",
+      "Cortisol",
+      "Thyroxine",
+      "Renin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Steroid hormones such as cortisol are synthesized as needed and are not stored in vesicles due to their lipid solubility.\n• Polypeptide and protein hormones like insulin, thyroxine, and renin are typically stored in secretory vesicles as inactive preprohormones before release."
+  },
+  {
+    "id": 4,
+    "question": "Downregulation of receptors occurs due to all except______",
+    "options": [
+      "Inactivation of receptor",
+      "Internalisation",
+      "Desensitisation",
+      "Decreased level of stimulating hormone"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Downregulation refers to a decrease in active cell surface receptors caused by prolonged exposure to high levels of stimulating hormones.\n• Mechanisms of downregulation include desensitization, internalization, and receptor inactivation.\n• A decreased level of stimulating hormone typically causes upregulation of receptors."
+  },
+  {
+    "id": 5,
+    "question": "Receptors on cell membrane that activate ion channel after binding with agonists are______",
+    "options": [
+      "Nicotinic cholinergic",
+      "Muscarinic cholinergic",
+      "Opioid µ receptors",
+      "GABAB receptors"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Nicotinic cholinergic receptors are ligand-gated ion channels (ionotropic receptors) that open to allow ion flux upon agonist binding.\n• Muscarinic, opioid, and GABAB receptors are G-protein coupled receptors (metabotropic receptors)."
+  },
+  {
+    "id": 6,
+    "question": "Adrenaline, noradrenaline and dopamine act through______",
+    "options": [
+      "1 pass receptor",
+      "2 pass receptor",
+      "4 pass receptor",
+      "7 pass receptor"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Catecholamines (adrenaline, noradrenaline, dopamine) exert their physiological effects through G-protein coupled receptors (GPCRs).\n• GPCRs are characterized by spanning the cell membrane 7 times (seven helix or serpentine receptors)."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following statements is true about the G-protein-coupled receptor (GPCR)?",
+    "options": [
+      "G proteins bind to hormones on the surface of the nucleus.",
+      "All the three subunits α, β, and ■ should bind to each other for G proteins to act.",
+      "G proteins act as inhibitory or excitatory because of differences in α subunit.",
+      "G protein is bound to GTP in resting state."
+    ],
+    "correctAnswer": 2,
+    "explanation": "• G proteins consist of three subunits (α, β, and γ). In the resting state, the α subunit is bound to GDP, not GTP.\n• The specific α subunit determines whether the G protein acts via stimulatory or inhibitory pathways (e.g., Gs vs Gi).\n• Upon ligand binding, the α subunit exchanges GDP for GTP and dissociates to modulate second messengers."
+  },
+  {
+    "id": 8,
+    "question": "Action of α subunit of G protein is______",
+    "options": [
+      "Breakdown of GTP to GDP",
+      "Conversion of GDP to GTP",
+      "Internalization of receptors",
+      "Binding of agonist"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The α subunit possesses intrinsic GTPase activity that breaks down bound GTP to GDP, leading to reassociation with the βγ complex and termination of signaling.\n• Guanine nucleotide exchange factors (GEFs) facilitate GDP to GTP conversion."
+  },
+  {
+    "id": 9,
+    "question": "PDGF acts through which of the following signaling pathways?",
+    "options": [
+      "cAMP",
+      "IP3-DAG",
+      "cGMP",
+      "Tyrosine kinase"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• PDGF (platelet-derived growth factor) acts via the activation of intrinsic tyrosine kinase receptors.\n• Most growth factors promoting cell proliferation signal through receptor tyrosine kinases."
+  },
+  {
+    "id": 10,
+    "question": "Which hormone acts on JAK-STAT kinase receptor?",
+    "options": [
+      "TSH",
+      "Thyroxine",
+      "GH",
+      "FSH"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Growth hormone (GH), prolactin, and erythropoietin act via Janus kinase-STAT (JAK-STAT) receptors.\n• Thyroxine acts on nuclear receptors, while TSH and FSH act on GPCRs."
+  },
+  {
+    "id": 11,
+    "question": "All of the following act through cell surface receptors except_____",
+    "options": [
+      "Cortisol",
+      "Insulin",
+      "FSH",
+      "TSH"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Cortisol is a lipophilic steroid hormone that easily crosses the plasma membrane to bind to intracellular (cytoplasmic) receptors.\n• Peptide and glycoprotein hormones such as insulin, FSH, and TSH are water-soluble and mediate their actions via cell surface receptors."
+  },
+  {
+    "id": 12,
+    "question": "Steroid hormone receptors have an attachment site for all except_____",
+    "options": [
+      "Steroid hormone",
+      "Transcription repressors",
+      "Hormone-responsive element",
+      "Transcription activators"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Steroid hormone receptors possess domains that bind to the steroid hormone, specific DNA sequences termed hormone-responsive elements (HREs), and transcriptional co-activators.\n• Transcription repressors typically bind directly to specific DNA promoter or regulatory regions rather than having dedicated attachment sites on the steroid receptor itself."
+  },
+  {
+    "id": 13,
+    "question": "True statement about second messengers is _____",
+    "options": [
+      "Are substances that interact with first messengers outside cells.",
+      "Mediate the intracellular responses to many different hormones and neurotransmitters",
+      "Are hormones secreted by cells in response to stimulation by another hormone",
+      "Are substances that bind to first messengers in the cell membrane."
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Second messengers are intracellular signaling molecules released in response to cell-surface receptor activation by primary messengers (hormones, neurotransmitters).\n• They relay signals inside the cell, altering enzyme function, triggering exocytosis, and modifying gene expression."
+  },
+  {
+    "id": 14,
+    "question": "Which one of the following acts as a second messenger?",
+    "options": [
+      "Mg2+",
+      "Cl-",
+      "Ca2+",
+      "PO43-"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Calcium ions (Ca2+) function as critical intracellular second messengers in signal transduction pathways.\n• Elevation of cytosolic Ca2+ stimulates calcium-dependent enzymes and binding proteins such as calmodulin, troponin, and protein kinase C."
+  },
+  {
+    "id": 15,
+    "question": "A primigravida with 38 completed weeks of gestation has gone into labor. Oxytocin was started to augment labor. The second messenger system through which oxytocin acts is _____",
+    "options": [
+      "cAMP",
+      "Phospholipase c",
+      "cGMP",
+      "Tyrosine kinase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Oxytocin binds to Gq-protein coupled receptors, activating phospholipase C (PLC).\n• PLC hydrolyzes phosphatidylinositol 4,5-bisphosphate into IP3 and DAG, promoting intracellular calcium mobilization and protein kinase C activation to induce myometrial contraction."
+  },
+  {
+    "id": 16,
+    "question": "cAMP is the exclusive second messenger for all the following except _________",
+    "options": [
+      "Corticotropin",
+      "Dopamine",
+      "Glucagon",
+      "Vasopressin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Vasopressin (ADH) acts via multiple receptor subtypes: V2 receptors signal through cAMP, whereas V1A and V1B receptors utilize the IP3/DAG and calcium pathways.\n• Corticotropin, dopamine, and glucagon utilize cAMP as their exclusive or predominant second messenger system."
+  },
+  {
+    "id": 17,
+    "question": "cGMP is the second messenger of",
+    "options": [
+      "Somatostatin",
+      "Angiotensin II",
+      "ADH",
+      "NO (nitric oxide)"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Nitric oxide (NO) diffuses into vascular smooth muscle cells and activates soluble guanylyl cyclase to generate cGMP.\n• Elevated cGMP activates protein kinase G (PKG), leading to smooth muscle relaxation and vasodilation."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following is not a second messenger?",
+    "options": [
+      "Guanylyl cyclase",
+      "cAMP",
+      "IP3",
+      "DAG"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Guanylyl cyclase is an effector enzyme responsible for synthesizing cGMP from GTP.\n• cAMP, IP3, and DAG are all downstream second messengers."
+  },
+  {
+    "id": 19,
+    "question": "Activation of protein kinase C causes_____",
+    "options": [
+      "Increased adenylyl cyclase",
+      "Phosphorylation of proteins",
+      "Increased cAMP",
+      "Increased ion channel conduction"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Protein kinase C (PKC) is a serine/threonine kinase that phosphorylates specific target proteins to alter their functional states.\n• Cellular signaling relies on protein kinases to carry out phosphorylation and phosphatases to reverse it."
+  },
+  {
+    "id": 20,
+    "question": "A 7-year-old girl presents with skin lesions as shown in the image. The parents also complain of early breast development, growth acceleration, and vaginal bleeding. On genetic studies, it was found that there is a gain of function mutation of G Protein. What is the most probable diagnosis?",
+    "options": [
+      "Color blindness",
+      "Hirschsprung disease",
+      "McCune-Albright syndrome",
+      "Familial hypothyroidism"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• McCune-Albright syndrome is caused by postzygotic mosaic gain-of-function mutations in the GNAS gene, encoding the Gs-alpha subunit.\n• It typically presents with peripheral precocious puberty, café-au-lait skin macules with irregular borders, and polyostotic fibrous dysplasia."
+  },
+  {
+    "id": 21,
+    "question": "Nuclear signalling pathways are all except",
+    "options": [
+      "Caveolins",
+      "NF-kB",
+      "Importins",
+      "Rat proteins"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Rat proteins are species-specific recombinant experimental products rather than intracellular nuclear signaling pathway components.\n• Importins facilitate nuclear transport, NF-κB translocates to the nucleus to regulate gene transcription, and caveolins participate in scaffolding and trafficking of signaling complexes."
+  }
+]

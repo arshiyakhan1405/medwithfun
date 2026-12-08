@@ -1,0 +1,100 @@
+[
+  {
+    "id": 1,
+    "question": "A female presents with loss of vision in the right halves of both eyes. Where is the lesion located in the optic pathway?",
+    "options": [
+      "Left optic tract",
+      "Optic radiation",
+      "Optic chiasma",
+      "Right optic tract"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Loss of vision in the right halves of both eyes indicates a right homonymous hemianopia.\n• This involves loss of the nasal visual field in the left eye and temporal visual field in the right eye.\n• Anatomically, this corresponds to a lesion in the left optic tract, which carries fibers from the ipsilateral temporal and contralateral nasal retinal halves."
+  },
+  {
+    "id": 2,
+    "question": "A 65-year-old diabetic woman presents with painless loss of vision. The ocular findings are shown in the image below. What is the likely diagnosis and management for this patient?",
+    "options": [
+      "Zonular cataract and lensectomy",
+      "Rosette cataract and sugar control",
+      "Sunflower cataract and lesion extraction",
+      "Immune senile cataract and phacoemulsification with IOL"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical scenario and image demonstrate findings consistent with an immature senile cataract.\n• Immature senile cataracts are characterized by partial opacification, cuneiform or cupuliform patterns, and visible iris shadow.\n• The treatment of choice is extracapsular cataract extraction via phacoemulsification with posterior intraocular lens (IOL) implantation.",
+    "image": "/images/pyqs/ch132_fig1.png"
+  },
+  {
+    "id": 3,
+    "question": "Which of the following refractive errors is associated with the image given below?",
+    "options": [
+      "Presbyopia",
+      "Astigmatism",
+      "Hypermetropia",
+      "Myopia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The provided image shows a Sturm's conoid, which represents the configuration of light rays formed by a regularly astigmatic (toric) surface.\n• Astigmatism is a refractive error where light rays entering the eye at different planes converge at different points, forming focal lines.\n• It is not associated with presbyopia, hypermetropia, or myopia.",
+    "image": "/images/pyqs/ch132_fig2.png"
+  },
+  {
+    "id": 4,
+    "question": "A 5-year-old boy presents with a small nodule on the sclera as shown in the image below. What is the likely diagnosis?",
+    "options": [
+      "Pterygium",
+      "Pinguecula",
+      "Dermolipoma",
+      "Dermoid"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• An orbital dermoid is a choristoma formed due to subcutaneous displacement of the ectoderm, commonly presenting in infancy as a painless nodule in the superotemporal orbit.\n• It is lined by keratinized stratified squamous epithelium and contains dermal appendages.\n• Treatment is by excision in toto."
+  },
+  {
+    "id": 5,
+    "question": "The eye examination of a 20-year-old male shows a golden ring on the iris. What is the next investigation to diagnose the condition?",
+    "options": [
+      "Alpha-1-antitrypsin",
+      "Alpha-fetoprotein",
+      "Serum iron",
+      "Serum ceruloplasmin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A golden-brown ring on the iris/cornea (Kayser-Fleischer ring) is characteristic of Wilson's disease.\n• Wilson's disease is an inherited disorder of abnormal copper deposition caused by a deficiency of ceruloplasmin.\n• Low serum ceruloplasmin level is diagnostic for Wilson's disease."
+  },
+  {
+    "id": 6,
+    "question": "What is the dye and filter used to diagnose corneal ulcers?",
+    "options": [
+      "Lissamine dye - green filter",
+      "Lissamine dye - cobalt blue filter",
+      "Fluorescein dye - visualized under green filter",
+      "Fluorescein dye - visualized under cobalt blue filter"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Corneal ulcers and epithelial defects are detected using fluorescein sodium dye.\n• The denuded epithelial area stains brilliant green and is best visualized under a cobalt-blue filter."
+  },
+  {
+    "id": 7,
+    "question": "An infant is brought with complaints of excessive watering of the eyes and photophobia. The image is given below. What is the likely diagnosis?",
+    "options": [
+      "Congenital glaucoma",
+      "Congenital cataract",
+      "Mucopolysaccharidosis",
+      "Ophthalmia neonatorum"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Excessive watering, photophobia, and blepharospasm in an infant, along with corneal enlargement and haze, are classic signs of primary congenital glaucoma (PCG).\n• PCG is caused by impaired aqueous outflow due to a maldeveloped anterior chamber angle.\n• Management is primarily surgical, including goniotomy or trabeculotomy."
+  },
+  {
+    "id": 8,
+    "question": "A 60-year-old patient complains of decreased distant vision but now he does not use spectacles for near vision. The image of his ocular examination is given below. What is this type of refractive error called?",
+    "options": [
+      "Index myopia",
+      "Axial myopia",
+      "Curvatural myopia",
+      "Positional myopia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical scenario and presentation describe index myopia seen in nuclear senile cataracts.\n• Index myopia occurs due to an increase in the refractive index of the crystalline lens caused by nuclear sclerosis.\n• This progressive myopia causes decreased distant vision but can temporarily improve near vision without spectacles, a phenomenon known as 'second sight'."
+  }
+]

@@ -1,0 +1,319 @@
+[
+  {
+    "id": 1,
+    "question": "Select the correct option regarding Mobile Medical Units (MMUs).",
+    "options": [
+      "Only 1",
+      "1 and 2",
+      "1, 2, and 3",
+      "1, 2, 3, and 4"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• MMUs can be operated by the Government or through external agencies.\n• Drugs and medical supplies are always provided solely by the Government.\n• They provide primary healthcare services to remote, underserved, and inaccessible areas."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following statements is true?",
+    "options": [
+      "In a population with low prevalence of the disease, positive result with a highly sensitive test means true positive",
+      "Sensitivity depends on prevalence of the disease",
+      "Positive predictive value depends on prevalence of disease",
+      "Specificity depends on prevalence of the disease"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The positive predictive value (PPV) of a screening test is heavily dependent on the disease prevalence in the tested population.\n• In low-prevalence populations, a positive result from a sensitive test frequently yields a high proportion of false positives.\n• Sensitivity and specificity are intrinsic properties of a test and do not depend on prevalence."
+  },
+  {
+    "id": 3,
+    "question": "You are starting services for hypertension in your PHC. 50 patients who required antihypertensive treatment were transferred from another center. 40 of them were on amlodipine (5mg PO) and 10 were on lisinopril (10 mg PO) as they had contraindications to the use of amlodipine. The drugs are supplied at the PHC on a monthly basis and you have to place an order for their medications. What is the number of tablets that you will order and the reorder factor?",
+    "options": [
+      "1000, rf= 3",
+      "1200, rf=2",
+      "1400, rf= 3",
+      "1600, rf= 2"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Average monthly consumption (CA) = (40 amlodipine + 10 lisinopril) × 30 days = 1500 tablets.\n• Reorder factor (Rf) = Lead Time (LT) + Procurement Period (PP) = 1 + 1 = 2.\n• Since patients are newly transferred with no prior safety stock at the facility, an extra number of tablets must be ordered to prevent stockouts, resulting in 1600 tablets with an Rf of 2."
+  },
+  {
+    "id": 4,
+    "question": "Match the following STI kit colors and their use:",
+    "options": [
+      "A-4, B-3, C-2, D-1",
+      "A-4, B-1, C-3, D-2",
+      "A-1, B-4, C-3, D-2",
+      "A-3, B-2, C-4, D-1"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Kit 1 (Grey): Urethral discharge, cervicitis, ano-rectal discharge, painful scrotal swelling (Matches D-1 or Kit 1 specifics).\n• NACO syndromic management color-coding utilizes specific kits for distinct clinical syndromes.\n• Kit 4 corresponds to non-herpetic genital ulcers if allergic to penicillin."
+  },
+  {
+    "id": 5,
+    "question": "Compared to a pregnant female, a lactating female would require a higher level of nutrient supplementation for which of the following?",
+    "options": [
+      "Vitamin A",
+      "Calcium",
+      "Iron",
+      "Folic acid"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• According to NIN guidelines, calcium intake requirement is higher in a lactating woman (1200 mg/day) compared to a pregnant woman (1000 mg/day).\n• Iron and folic acid requirements are higher during pregnancy compared to lactation."
+  },
+  {
+    "id": 6,
+    "question": "What does the point labeled C denote?",
+    "options": [
+      "Onset of symptoms",
+      "Onset of pathological changes",
+      "Usual time of diagnosis",
+      "Exposure to etiologic agent"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The natural history of disease diagram outlines sequential milestones: Point A is exposure, Point B is the onset of pathological changes.\n• Point C marks the onset of clinical symptoms and transition into the clinical stage of disease.\n• Point D usually corresponds to the usual time of diagnosis.",
+    "image": "/images/pyqs/ch98_fig1.png"
+  },
+  {
+    "id": 7,
+    "question": "Certain new vaccines are being studied in the market and their efficacies are compared and presented in the image as shown below. Which of the newer vaccines can be used with the same efficacy as compared to the previous vaccine?",
+    "options": [
+      "D only",
+      "D and E",
+      "C, D and E",
+      "A, B, C and D"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• In an equivalence trial, a vaccine is considered to have the same efficacy if its confidence interval lies entirely within the predefined zone of equivalence (-δ to +δ).\n• Vaccines C, D, and E have their confidence intervals completely within the equivalence zone.\n• Vaccines outside this margin are considered superior or inferior.",
+    "image": "/images/pyqs/ch98_fig2.png"
+  },
+  {
+    "id": 8,
+    "question": "As per the verbal autopsy report 2010-2013, arrange the most common cause of death among 1-4-year-old children in descending order:",
+    "options": [
+      "2 > 1 > 3 > 4",
+      "4 > 1 > 2 > 3",
+      "1 > 2 > 4 > 3",
+      "2 > 1 > 4 > 3"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• As per the verbal autopsy report (2010-2013), the leading causes of death among children aged 1-4 years in descending order are: Pneumonia > Diarrhea > Injuries > Malaria.\n• This sequence corresponds to option d (2 > 1 > 4 > 3 based on numbered listing in explanations)."
+  },
+  {
+    "id": 9,
+    "question": "The most common mode of absorption of inorganic lead in industries leading to lead poisoning is:",
+    "options": [
+      "Absorption through skin",
+      "Inhaled lead dust",
+      "Ingestion of contaminated food and water",
+      "Contaminated hands"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• In industrial settings, inorganic lead poisoning (plumbism) most commonly occurs through the inhalation of lead fumes and dust.\n• Lesser common modes include ingestion and respiratory tract trapping of particles.\n• Skin absorption only occurs significantly with organic lead."
+  },
+  {
+    "id": 10,
+    "question": "Pentavalent vaccine includes which of the following?",
+    "options": [
+      "Diphtheria, Pertussis, Tetanus, HBV, Injectable Polio",
+      "Diphtheria, Pertussis, Typhoid, HBV, Hib",
+      "Diphtheria, Pertussis, Tetanus, Haemophilus influenza B, Pneumococcal vaccine",
+      "Diphtheria, Tetanus, HBV, Haemophilus influenza B, Pertussis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Pentavalent vaccine combines five antigens: Diphtheria, Pertussis, Tetanus, Hepatitis B (HBV), and Haemophilus influenzae type b (Hib).\n• It is administered intramuscularly at 6, 10, and 14 weeks of age."
+  },
+  {
+    "id": 11,
+    "question": "A nurse keeps the bins as shown in the image in the hospital ward. Which of the following items would go into the black bin?",
+    "options": [
+      "Soiled linen bedsheet",
+      "Glove paper cover",
+      "Gloves",
+      "Contaminated gloves"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• General non-infectious solid wastes such as paper packaging, food waste, and glove paper covers are discarded in the black bin.\n• Soiled linen goes into the yellow bin, and recyclable plastics/gloves go into the red bin.",
+    "image": "/images/pyqs/ch98_fig3.png"
+  },
+  {
+    "id": 12,
+    "question": "A homogenous sample of 4 groups was taken as shown below. The height and weight of each group had a correlation coefficient of 0.6. What will be the total coefficient of correlation of the whole group?",
+    "options": [
+      "Equal to 0.6",
+      "Less than 0.6",
+      "More than 0.6",
+      "Skewed coefficient of 0.6"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• In a homogeneous sample or population where multiple independent samples are drawn from the same population, the pooled or total correlation coefficient equals the average of the individual group correlation coefficients.\n• Average of four groups with r = 0.6 each remains 0.6.",
+    "image": "/images/pyqs/ch98_fig4.png"
+  },
+  {
+    "id": 13,
+    "question": "The graphical representation for flow cytometry analysis is done by which of the following?",
+    "options": [
+      "Bar diagram, dot plot",
+      "Line diagram, dot plot",
+      "Histogram, dot plot",
+      "Pie chart, dot plot"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Flow cytometry results are typically represented graphically by one-dimensional histograms (for single parameters) or two-dimensional dot plots."
+  },
+  {
+    "id": 14,
+    "question": "Administration of which of the following vaccines is associated with the risk of intussussception?",
+    "options": [
+      "Rotavirus vaccine",
+      "Oral Polio vaccine",
+      "Adenovirus vaccine",
+      "Measles vaccine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Rotavirus vaccination carries a known potential risk of intussusception, especially when the first dose is administered to infants older than 12 weeks of age."
+  },
+  {
+    "id": 15,
+    "question": "Interpret the following graph.",
+    "options": [
+      "Normal, negatively skewed, positively skewed, skewed with outliers",
+      "Normal, positively skewed, negatively skewed, normal with outliers",
+      "Normal, negatively skewed, positively skewed, normal with outliers",
+      "Skewed with outliers, positively skewed, negatively skewed, normal"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Box plots illustrate data through quartiles, medians, and whiskers.\n• Boxplot 1 represents a normal distribution, Boxplot 2 shows positive skewness (median closer to bottom), Boxplot 3 shows negative skewness, and Boxplot 4 represents normal with outliers.",
+    "image": "/images/pyqs/ch98_fig5.png"
+  },
+  {
+    "id": 16,
+    "question": "The standardized age mortality ratio is an indicator for which of the following?",
+    "options": [
+      "Death rate of a population adjusted to a standard age distribution",
+      "Death rate of a population adjusted to a standard sex distribution",
+      "Removal of bias due to different age group population in different countries",
+      "To eliminate age structure of different countries"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The standardized mortality ratio (SMR) or standardized age-adjusted mortality represents the death rate of a population adjusted to a standard age distribution using indirect standardization."
+  },
+  {
+    "id": 17,
+    "question": "According to WHO, which of the following are components of the Human Development Index (HDI)?",
+    "options": [
+      "Life expectancy at birth, literacy and standard of living",
+      "Life expectancy at 1 year, literacy and standard of living",
+      "Infant mortality rate, literacy and standard of living",
+      "Life expectancy at 1 year, literacy and infant mortality rate"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The Human Development Index (HDI) comprises three key dimensions: life expectancy at birth, knowledge (measured by literacy/schooling years), and standard of living (GNI per capita)."
+  },
+  {
+    "id": 18,
+    "question": "The external validity of a screening test is related to?",
+    "options": [
+      "Stability",
+      "Objectivity",
+      "Generalizability",
+      "Repeatability"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• External validity refers to the extent to which the findings from a study or test can be generalized to the broader target population from which the sample was drawn."
+  },
+  {
+    "id": 19,
+    "question": "All the following tests are related to pasteurization of milk except",
+    "options": [
+      "Phosphatase test",
+      "Iodine test",
+      "Standard plate count",
+      "Methylene blue reduction test"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The iodine test is used to detect milk adulteration with starch or cereal flour, not for assessing pasteurization efficacy.\n• Phosphatase test, standard plate count, and methylene blue reduction test are standard milk pasteurization/quality tests."
+  },
+  {
+    "id": 20,
+    "question": "Over the past few years, there is an increase in the incidence of non-communicable diseases. What is this type of trend called?",
+    "options": [
+      "Seasonal",
+      "Cyclical",
+      "Periodic",
+      "Secular"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A secular trend describes changes in disease occurrence (such as the rise in non-communicable diseases) over a prolonged period, typically spanning multiple years or decades."
+  },
+  {
+    "id": 21,
+    "question": "Which of the following is not a part of case-control studies?",
+    "options": [
+      "Follow up",
+      "Matching",
+      "Strength of association",
+      "Selection of study subjects"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Case-control studies are retrospective, proceeding from effect to cause without requiring participant follow-up.\n• Follow-up is a core component of prospective cohort studies."
+  },
+  {
+    "id": 22,
+    "question": "Which of the following is the best study design to demonstrate the relationship between cause and effect?",
+    "options": [
+      "Case control study",
+      "Cohort study",
+      "Cross-sectional study",
+      "Clinical trial"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A cohort study is an analytical study progressing prospectively from cause to effect, making it the most reliable observational design to establish causal associations and relative risk."
+  },
+  {
+    "id": 23,
+    "question": "Hepatitis B subunit vaccine contains which of the following antigen?",
+    "options": [
+      "HbeAg",
+      "HbsAg",
+      "HbcAg",
+      "HBV DNA"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Recombinant Hepatitis B subunit vaccines are composed of Hepatitis B surface antigen (HBsAg) produced via recombinant DNA technology."
+  },
+  {
+    "id": 24,
+    "question": "Arrange the following causes of neonatal mortality from maximum to the least (according to the verbal autopsy report 2010-2013 data).",
+    "options": [
+      "1>2>4>3",
+      "1>4>2>3",
+      "4>1>2>3",
+      "1>2>3>4"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• As per verbal autopsy reports, neonatal mortality causes ranked from maximum to least follow: prematurity/low birth weight > birth injuries/asphyxia > sepsis > congenital anomalies."
+  },
+  {
+    "id": 25,
+    "question": "Which of the following is not involved in meta-analysis?",
+    "options": [
+      "Selection",
+      "Analysis",
+      "Randomization",
+      "Abstraction"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Meta-analysis involves identification, selection, data abstraction, and statistical analysis of multiple quantitative studies.\n• Randomization is a trial design technique, not a step in conducting a meta-analysis."
+  },
+  {
+    "id": 26,
+    "question": "A new drug has been introduced into the market which was found to decrease mortality but it does not cure the disease. Which of the following is a true statement regarding prevalence and incidence?",
+    "options": [
+      "Decrease in incidence",
+      "Decrease in prevalence",
+      "Increase in incidence",
+      "Increase in prevalence"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• When a treatment reduces mortality without curing a disease, disease duration increases, leading to a paradoxical increase in disease prevalence while incidence remains unchanged."
+  }
+]

@@ -1,0 +1,245 @@
+[
+  {
+    "id": 1,
+    "question": "Dicoumarol inhibits the action of vitamin K by?",
+    "options": [
+      "Suicide inhibition",
+      "Competitive inhibition",
+      "Non competitive inhibition",
+      "Uncompetitive inhibition"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Dicoumarol and warfarin structurally resemble vitamin K.\n• They competitively inhibit the gamma-carboxylation system and epoxide reductase.\n• This prevents the activation of vitamin K-dependent clotting factors, acting as anticoagulants."
+  },
+  {
+    "id": 2,
+    "question": "A TPN bag consists of 100g glucose, 30g amino acids, and 40g lipids. What is the amount of calories delivered?",
+    "options": [
+      "840 KCal",
+      "880 KCal",
+      "640 KCal",
+      "680 KCal"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Caloric values: Carbohydrate = 4 KCal/g, Proteins = 4 KCal/g, Lipids = 9 KCal/g.\n• Glucose (100g) = 400 KCal.\n• Amino acids (30g) = 120 KCal.\n• Lipids (40g) = 360 KCal.\n• Total = 400 + 120 + 360 = 880 KCal."
+  },
+  {
+    "id": 3,
+    "question": "What is true about the Hayflick limit?",
+    "options": [
+      "Human cells can divide a finite number of times only",
+      "Free radical oxidation level is unrestricted",
+      "Telomerase activity is unrestricted",
+      "RNA polymerase can function for a finite number of times only"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The Hayflick limit defines the number of times a normal human cell population can divide before division stops and senescence begins.\n• Except for stem cells and cancer cells, most human somatic cells have a finite division capacity."
+  },
+  {
+    "id": 4,
+    "question": "Ammonia in the brain is detoxified to form _________",
+    "options": [
+      "Urea",
+      "Glutamine",
+      "Ammonium ions",
+      "Alanine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Glutamine synthetase combines ammonia with glutamate to form glutamine in an ATP-dependent reaction.\n• Glutamine serves as the primary transport form of ammonia from the brain and intestine to the liver."
+  },
+  {
+    "id": 5,
+    "question": "The sequence of vitamin D synthesis is?",
+    "options": [
+      "Liver- Skin- Kidney",
+      "Skin- Liver- Kidney",
+      "Skin- Kidney- Liver",
+      "Liver- Kidney- Skin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Step 1 (Skin): 7-dehydrocholesterol is converted to cholecalciferol via UV light exposure.\n• Step 2 (Liver): Cholecalciferol is hydroxylated to 25-hydroxycholecalciferol.\n• Step 3 (Kidney): Converted to active 1,25-dihydroxycholecalciferol by 1-alpha-hydroxylase."
+  },
+  {
+    "id": 6,
+    "question": "Glucose is stored in the form of glycogen because __________",
+    "options": [
+      "It is compact",
+      "It has multiple reducing ends",
+      "It can be stored at multiple organs",
+      "It can provide glucose for about 1 week when needed"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Glycogen is a highly branched polymer of alpha-D-glucose, making it very compact and osmotically inactive compared to free glucose.\n• It features multiple non-reducing ends for rapid mobilization."
+  },
+  {
+    "id": 7,
+    "question": "DNA methylation is not related to?",
+    "options": [
+      "Mismatch repair",
+      "Chromatin Remodelling",
+      "DNA replication",
+      "Gene silencing"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• DNA methylation is stable during DNA replication and cell division, hence it is not directly related to DNA replication itself.\n• It is closely involved in chromatin remodeling, gene silencing, and directing mismatch repair in certain bacteria."
+  },
+  {
+    "id": 8,
+    "question": "The enzyme that is not used in cholesterol synthesis?",
+    "options": [
+      "Thiolase",
+      "HMG CoA reductase",
+      "HMG CoA synthase",
+      "HMG CoA lyase"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• HMG CoA lyase is a mitochondrial enzyme involved in ketogenesis and the breakdown of certain amino acids/fats, not cholesterol synthesis.\n• HMG CoA synthase and reductase are cytosolic/ER enzymes integral to cholesterol synthesis."
+  },
+  {
+    "id": 9,
+    "question": "The enzyme that is common for both glycolysis and gluconeogenesis is?",
+    "options": [
+      "Pyruvate kinase",
+      "Phosphofructokinase",
+      "Phosphoenolpyruvate carboxykinase",
+      "Phosphoglycerate kinase"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Phosphoglycerate kinase catalyzes the reversible conversion between 1,3-bisphosphoglycerate and 3-phosphoglycerate.\n• It operates in both the glycolytic and gluconeogenic pathways."
+  },
+  {
+    "id": 10,
+    "question": "The given chemical structure is of:",
+    "options": [
+      "Keratan sulfate",
+      "Chondroitin sulfate",
+      "Heparin",
+      "Dermatan sulfate"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The depicted chemical structure corresponds to chondroitin sulfate, composed of repeating units of N-acetylgalactosamine and glucuronic acid.\n• It is the most abundant glycosaminoglycan (GAG) in cartilage and bone.",
+    "image": "/images/pyqs/ch34_fig1.png"
+  },
+  {
+    "id": 11,
+    "question": "The correct order of steps in Polymerase Chain Reaction (PCR) is:",
+    "options": [
+      "Hybridisation, Annealing, Elongation, Denaturation",
+      "Elongation, Denaturation, Hybridisation, Annealing",
+      "Denaturation, Annealing, Extension",
+      "Annealing, Extension, Denaturation"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The classic PCR thermal cycling steps are: 1) Denaturation of double-stranded DNA via high heat, 2) Annealing of primers at lower temperatures, and 3) Extension/Elongation by DNA polymerase."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following is not a true statement regarding telomerase?",
+    "options": [
+      "Has reverse transcriptase activity",
+      "Present only in eukaryotes",
+      "Maintain the chromosome length",
+      "Involved in DNA repair"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Telomerase is a ribonucleoprotein containing reverse transcriptase activity that maintains chromosome ends in eukaryotes.\n• It is not involved in general DNA repair pathways."
+  },
+  {
+    "id": 13,
+    "question": "The illustration below shows alternative splicing of a gene which has intron segments 1, 2, 3, 4, and 5. It yields two products A and B, by the action of different promoters. You are provided with the promoters w, x, y, and z, each of which binds to a different segment as shown below and acts in the marked direction. Which of the following promoters will you use to get product A?",
+    "options": [
+      "W,X,Y",
+      "W,Z",
+      "W,X",
+      "W, Y"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Product A requires the transcription of segments 1, 3, 4, and 5 while bypassing segment 2.\n• Promoter W initiates transcription at segment 1, and promoter Y allows precise inclusion of segment 3 onwards.",
+    "image": "/images/pyqs/ch34_fig2.png"
+  },
+  {
+    "id": 14,
+    "question": "Gibbs free energy curve of an enzyme-catalyzed reaction is given by",
+    "options": [
+      "B",
+      "A",
+      "C",
+      "D"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Graph A properly demonstrates the standard Gibbs free energy profile of an enzyme-catalyzed reaction featuring a reduced activation energy barrier without intermediate states lower than the product.",
+    "image": "/images/pyqs/ch34_fig3.png"
+  },
+  {
+    "id": 15,
+    "question": "The maximum thermic effect is seen with a meal which has",
+    "options": [
+      "Protein",
+      "Fat",
+      "Carbohydrates",
+      "Mixed meal having all 3 in equal amount"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Specific dynamic action (thermic effect of food) is highest for proteins (approximately 30%).\n• Lipids have a thermic effect of around 14%, and carbohydrates have about 5%."
+  },
+  {
+    "id": 16,
+    "question": "DNA methylation is not involved in?",
+    "options": [
+      "1 and 2",
+      "2 and 3",
+      "1 and 4",
+      "2 and 4"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• DNA methylation is an epigenetic modification primarily used for gene silencing and chromatin remodeling.\n• It is not involved in RNA splicing (2) or base pair excision repair mechanisms (4)."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following enzymes has the highest catalytic efficiency?",
+    "options": [
+      "Km of an enzyme = 10 micromole and Kcat = 20 per sec",
+      "Km of an enzyme = 2000 nanomole and Kcat = 50 per sec",
+      "Km of an enzyme = 2 micromole and Kcat = 200 per sec",
+      "Km of an enzyme = 4 micromole and Kcat = 200 per sec"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Catalytic efficiency is measured by the specificity constant (Kcat / Km).\n• Converting units: Km = 2 micromoles (2 x 10^-6 M) and Kcat = 200 s^-1 yields the highest ratio of 10^8 M^-1 s^-1."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following are vitamin-B12 dependent enzymes?",
+    "options": [
+      "1, 2, 3 and 4",
+      "1 and 4 only",
+      "1 and 3 only",
+      "1, 2, and 3"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The primary mammalian vitamin B12-dependent enzymes are methionine synthase and methylmalonyl-CoA mutase."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following enzymes are involved in gluconeogenesis? A. Pyruvate carboxylase B. Phosphoenol pyruvate kinase C. Hexokinase D. Pyruvate kinase E. Glucose 6 phosphatase",
+    "options": [
+      "A,B,and E only",
+      "B and C only",
+      "A and E only",
+      "A, B and C only"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Gluconeogenesis bypasses irreversible steps of glycolysis using specific enzymes: Pyruvate carboxylase and Glucose-6-phosphatase (options A and E).\n• Hexokinase and Pyruvate kinase are instead key glycolytic enzymes."
+  },
+  {
+    "id": 20,
+    "question": "Ketosis is common in type 1 DM due to:",
+    "options": [
+      "2,3 and 4",
+      "1,2,3 and 4",
+      "4 only",
+      "1 and 2 only"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Type 1 Diabetes Mellitus causes insulin deficiency, increasing peripheral fat mobilization and free fatty acid delivery to the liver.\n• This leads to elevated beta-oxidation, decreased oxaloacetate levels, and upregulated ketone body synthesis."
+  }
+]

@@ -1,0 +1,267 @@
+[
+  {
+    "id": 1,
+    "question": "Which electrophysiological activity is responsible for the T wave in ECG?",
+    "options": [
+      "Ventricular repolarisation",
+      "Ventricular depolarisation",
+      "Atrial depolarisation",
+      "Atrial repolarisation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The T wave in an ECG is produced by ventricular repolarisation.\n• It represents the electrical recovery of the ventricles after contraction."
+  },
+  {
+    "id": 2,
+    "question": "The PR intervals obtained from the ECG recording of 4 patients are given below. Which of the following patients has a normal PR interval?",
+    "options": [
+      "Patient 1",
+      "Patient 2",
+      "Patient 3",
+      "Patient 4"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Normal PR interval ranges from 0.12 to 0.20 seconds (3 to 5 small squares).\n• A PR interval < 0.12 seconds is considered short, and > 0.20 seconds is prolonged.\n• It measures the time from the start of atrial depolarization to the start of ventricular depolarization."
+  },
+  {
+    "id": 3,
+    "question": "What is the normal QRS interval?",
+    "options": [
+      "< 0.20 seconds",
+      "< 0.25 seconds",
+      "< 0.11 seconds",
+      "< 0.15 seconds"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The normal QRS interval is 0.10 to 0.11 seconds (less than 3 small squares).\n• It represents the duration of ventricular depolarization.\n• A wide QRS complex (> 0.11 seconds) occurs in bundle branch blocks, ventricular arrhythmias, WPW syndrome, and hyperkalemia."
+  },
+  {
+    "id": 4,
+    "question": "Which lead does the given ECG tracing represent in a normal ECG?",
+    "options": [
+      "aVL",
+      "aVR",
+      "V1",
+      "V6"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• When all waves (P, QRS, T) are negative in a standard ECG, it typically represents lead aVR.\n• In normal sinus rhythm, depolarization waves move away from lead aVR.\n• Lead aVR provides information from the right upper side of the heart.",
+    "image": "/images/medicine/ch58_fig1.png"
+  },
+  {
+    "id": 5,
+    "question": "In a normal ECG obtained from a patient, a biphasic P wave may be seen in which of the following lead(s)?",
+    "options": [
+      "Leads II and V2",
+      "Leads II and V1",
+      "Lead V1",
+      "Lead V5"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• In a normal ECG, a biphasic P wave is typically seen only in lead V1.\n• Lead V1 sits horizontally over the chest, recording potentials in the horizontal plane.\n• The P wave in V1 consists of a positive component reflecting right atrial depolarization and a negative component reflecting left atrial depolarization."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following leads would show maximum R wave with the cardiac axis as +90 degrees?",
+    "options": [
+      "Lead aVF",
+      "Lead aVL",
+      "Lead I",
+      "Lead II"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• With the cardiac axis at +90 degrees, lead aVF will show the maximum R wave amplitude.\n• The cardiac axis represents the mean QRS axis, which normally points downward and to the left between -30 and +100 degrees.\n• Lead aVF is located at +90 degrees, meaning an axis directed straight down aligns perfectly with it to produce the highest positive amplitude."
+  },
+  {
+    "id": 7,
+    "question": "Pseudo P pulmonale is seen in which electrolyte abnormality?",
+    "options": [
+      "Hypokalemia",
+      "Hyponatremia",
+      "Hypocalcemia",
+      "Hypercalcemia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Pseudo P pulmonale refers to tall, peaked P waves seen in hypokalemia.\n• It typically describes P waves taller than 2.5 mm in an ECG lead.\n• Hypocalcemia prolongs the QT interval, while hypercalcemia shortens it."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following ECG findings are seen in a patient with hypokalemia?",
+    "options": [
+      "Prolonged PR interval with ST elevation",
+      "Decreased PR interval with ST depression",
+      "Decreased QT interval with tall T waves",
+      "Prolonged QT interval with flat T waves"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Hypokalemia causes delayed ventricular repolarization, leading to a prolonged QT interval and flat or inverted T waves.\n• Additional features include ST-segment depression, T-wave flattening, and the appearance of prominent U waves."
+  },
+  {
+    "id": 9,
+    "question": "A 45-year-old male patient with a long-standing history of rheumatic heart disease comes to the clinic with complaints of dyspnea. Interpret the ECG finding.",
+    "options": [
+      "Rabbit ear pattern",
+      "P mitrale",
+      "P pulmonale",
+      "Sawtooth pattern"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Broad, notched P waves (P mitrale) are characteristic of left atrial enlargement, commonly caused by mitral stenosis in rheumatic heart disease.\n• Lead II typically shows broad (> 0.12 s) notched P waves.\n• Lead V1 shows a prominent negative terminal component representing delayed LA depolarization."
+  },
+  {
+    "id": 10,
+    "question": "A 67-year-old man with a history of COPD presented with worsening dyspnea for 2 weeks. On examination, pedal edema was present. An ECG was done and lead II showed the following pattern. Which of the following is responsible for this ECG finding?",
+    "options": [
+      "Right atrial overload",
+      "Left atrial overload",
+      "Right ventricular hypertrophy",
+      "Left ventricular hypertrophy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Tall, peaked P waves (P pulmonale) indicate right atrial enlargement, often secondary to pulmonary hypertension and cor pulmonale from COPD.\n• Signs of right heart failure include bilateral pedal edema and elevated jugular venous pressure.\n• The classic ECG criterion is P wave amplitude > 2.5 mm in leads II, III, or aVF."
+  },
+  {
+    "id": 11,
+    "question": "What is the likely diagnosis of this patient based on the given ECG?",
+    "options": [
+      "Right ventricular hypertrophy",
+      "Left ventricular hypertrophy",
+      "Torsades de pointes",
+      "Atrial flutter"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Deep S-waves in V6 and large R-waves in V1 are suggestive of right ventricular hypertrophy (RVH).\n• Criteria for RVH include a dominant R wave in V1 (R/S ratio > 1) and a dominant S wave in V5/V6 (R/S ratio < 1).\n• Right axis deviation of +110 degrees or more is also typically present."
+  },
+  {
+    "id": 12,
+    "question": "A 45-year-old man comes to the emergency room with complaints of sudden onset chest pain that radiates to the left arm and jaw. He is profusely sweating. An ECG was taken immediately. Interpret his ECG.",
+    "options": [
+      "Right ventricular hypertrophy",
+      "Right bundle-branch block",
+      "Left bundle-branch block",
+      "Ventricular tachycardia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The patient is presenting with an acute myocardial infarction complicated by a new left bundle-branch block (LBBB).\n• Classical ECG features of LBBB include a wide QRS complex (≥ 120 ms), predominantly negative QS or rS complexes in lead V1, and upright notched R waves in lateral leads V5-V6.\n• LBBB can obscure underlying ischemic ECG changes."
+  },
+  {
+    "id": 13,
+    "question": "A 50-year-old patient comes to the emergency room with a history of severe retrosternal pain radiating to the jaw. The patient initially felt some uneasiness while eating lunch after which he experienced pain. His ECG is as shown. Interpret his ECG.",
+    "options": [
+      "Atrial flutter",
+      "WPW syndrome",
+      "Myocardial infarction",
+      "Ventricular tachycardia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The ECG shows ST-segment elevation in the anterior chest leads, which is characteristic of an acute anterior wall myocardial infarction.\n• Classical features of MI on ECG include hyperacute T waves, ST-segment elevation (zone of injury), T wave inversions, and eventual pathological Q waves."
+  },
+  {
+    "id": 14,
+    "question": "A 72-year-old man comes to the emergency room complaining his heart is pounding and that he is going to die. The emergency physician orders an ECG. What is the diagnosis?",
+    "options": [
+      "Inferior wall MI",
+      "Extensive anterior wall MI",
+      "Anterolateral wall MI",
+      "Anteroseptal wall MI"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• ST-segment elevation in leads V1 to V4 is suggestive of an acute anteroseptal myocardial infarction.\n• Reciprocal ST depression may be visible in inferior leads such as III and aVF.\n• This pattern points specifically to occlusion affecting the left anterior descending artery territory."
+  },
+  {
+    "id": 15,
+    "question": "A 52-year-old diabetic man presents with retrosternal chest pain and profuse sweating and lightheadedness. Based on the ECG findings, what is the diagnosis?",
+    "options": [
+      "Extensive anterior wall MI",
+      "Anterolateral wall MI",
+      "Anteroseptal wall MI",
+      "Atrial flutter"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• ST-segment elevations in high lateral leads (I, aVL) and precordial leads (V1-V6) indicate an extensive anterior wall myocardial infarction.\n• This extensive pattern reflects involvement of a large portion of the left ventricular anterior and lateral walls, typically due to proximal LAD occlusion."
+  },
+  {
+    "id": 16,
+    "question": "What is the diagnosis based on the given ECG?",
+    "options": [
+      "Anterior wall MI",
+      "Lateral wall MI",
+      "Inferior wall MI",
+      "Anteroseptal wall MI"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• ST-segment elevation in high lateral leads (I and aVL) along with V5 and V6 indicates a lateral wall myocardial infarction.\n• Reciprocal changes are typically seen in the inferior leads (II, III, aVF).\n• This pattern localizes the acute infarction to the superior portion of the lateral wall of the left ventricle."
+  },
+  {
+    "id": 17,
+    "question": "A 60-year-old patient presents with chest pain on the left side radiating to the arm and jaw on the same side. Cardiac troponins are found to be raised. What is the diagnosis based on this ECG?",
+    "options": [
+      "Anterior wall MI",
+      "Lateral wall MI",
+      "Inferior wall MI",
+      "Posterior wall MI"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The ECG shows reciprocal ST depressions in leads V1 to V3, which are characteristic of a posterior wall myocardial infarction.\n• Additional features include tall and broad R waves (R/S ratio > 1) and upright T waves in leads V2 and V3.\n• Posterior MI is often associated with inferior or lateral wall involvement."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following ECG findings are unlikely to be present in a patient with hyperkalemia?",
+    "options": [
+      "Prolonged PR interval",
+      "Prolonged QT interval",
+      "Prolonged QRS interval",
+      "Loss of P waves"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A prolonged QT interval is a feature of hypokalemia, not hyperkalemia.\n• Hyperkalemia characteristically causes tall peaked T waves, prolonged PR interval, widened QRS complexes, and eventual loss of P waves."
+  },
+  {
+    "id": 19,
+    "question": "A patient was brought to the ER with complaints of multiple episodes of vomiting, increased frequency of urination, and constipation for the past 5 days. He also complained of lethargy and muscle pain. He is a known case of SCC of the lung. What is likely to be seen in the ECG of this patient?",
+    "options": [
+      "ST segment depression",
+      "Decreased QT interval",
+      "Increased PR interval",
+      "Tall T waves"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario suggests hypercalcemia secondary to ectopic PTH-related peptide production, commonly associated with squamous-cell carcinoma (SCC) of the lung.\n• Hypercalcemia typically causes a decreased QT interval on ECG.\n• In contrast, hypocalcemia results in an increased QT interval."
+  },
+  {
+    "id": 20,
+    "question": "ECG of a patient revealed a QT interval of 0.55s. Which of the following will not be a differential diagnosis?",
+    "options": [
+      "Hypothermia",
+      "Digitalis toxicity",
+      "Hypocalcemia",
+      "Romano-Ward syndrome"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A QT interval of 0.55s indicates QT prolongation.\n• Digitalis toxicity does not prolong the QT interval; instead, it shortens the QT interval and classically causes a characteristic scooping or sagging of the ST-T wave complex (digitalis effect).\n• Conditions that prolong the QT interval include hypocalcemia, hypokalemia, congenital long QT syndromes (such as Romano-Ward syndrome), hypothermia, intracranial bleeds (such as SAH), and Class IA or III antiarrhythmic drugs."
+  },
+  {
+    "id": 21,
+    "question": "Osborn waves in ECG are seen in:",
+    "options": [
+      "Hypothyroidism",
+      "Hypothermia",
+      "Hypocalcemia",
+      "Hypokalemia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Osborn waves (J waves) are classically seen in severe hypothermia, characterized by an abrupt positive deflection or notch at the J point between the QRS complex and the ST segment.\n• Although they can also be seen in severe hypothyroidism, hypothermia is the primary and most direct cause of Osborn waves due to delayed repolarization.\n• Other less common causes include hypercalcemia, brain injury, subarachnoid hemorrhage, vasospastic angina, and cardiopulmonary arrest from oversedation."
+  },
+  {
+    "id": 22,
+    "question": "In a patient with a left-sided massive pneumothorax, all of the following ECG changes are seen except:",
+    "options": [
+      "Reduced R wave amplitude",
+      "Precordial T wave inversion",
+      "Decreased QRS amplitude",
+      "Left axis deviation"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A left-sided massive pneumothorax typically leads to right axis deviation rather than left axis deviation.\n• Common ECG findings in left-sided pneumothorax include reduced R wave amplitude, inversion of T waves in precordial leads, amplitude changes in the QRS complex, and right axis deviation."
+  }
+]

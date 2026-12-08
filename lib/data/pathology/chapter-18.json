@@ -1,0 +1,195 @@
+[
+  {
+    "id": 1,
+    "question": "Which is the most common type of anemia worldwide?",
+    "options": [
+      "Aplastic anemia",
+      "Megaloblastic anemia",
+      "Iron deficiency anemia",
+      "Anemia of chronic diseases"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Iron deficiency anemia is the most common type of anemia worldwide and also the most common type of nutritional anemia in India."
+  },
+  {
+    "id": 2,
+    "question": "What is the most common hematologic manifestation seen in patients with HIV infection?",
+    "options": [
+      "Thrombocytopenia",
+      "Neutropenia",
+      "Lymphocytosis",
+      "Anemia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Anemia is the most common hematologic abnormality associated with HIV infection, affecting 60-80% of patients during the late stage.\n• The etiology is often multifactorial, including infection, inflammation, malignancy, malnutrition, and polypharmacy.\n• Prior to potent antiretroviral therapy (ART), thrombocytopenia was also very common, but its incidence has significantly decreased with ART."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following anemia is not due to diminished erythropoiesis?",
+    "options": [
+      "Iron deficiency anemia",
+      "Hereditary spherocytosis",
+      "Megaloblastic anemia",
+      "Aplastic anemia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Hereditary spherocytosis is a type of hemolytic anemia characterized by increased red cell destruction, not diminished erythropoiesis.\n• Anemias due to diminished erythropoiesis include iron deficiency anemia, megaloblastic anemia, anemia of chronic diseases, aplastic anemia, myelophthisic anemia, and Fanconi's anemia."
+  },
+  {
+    "id": 4,
+    "question": "In a patient with MCV of 109 fl, which of the following is least likely?",
+    "options": [
+      "Hypothyroidism",
+      "Thiamine deficiency",
+      "Orotic aciduria",
+      "Anemia of chronic disease"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• An MCV >100 fl indicates macrocytic anemia, which is not seen in anemia of chronic disease.\n• Anemia of chronic disease initially presents as normocytic and normochromic, and may become microcytic and hypochromic over time.\n• Vitamin B12 deficiency, thiamine deficiency, and orotic aciduria all cause macrocytic anemia."
+  },
+  {
+    "id": 5,
+    "question": "A 30-year-old woman with iron deficiency anaemia is prescribed oral iron supplements. Foods containing which of the following can she take to increase its absorption?",
+    "options": [
+      "Phosphate",
+      "Oxalate",
+      "Carbonate",
+      "Ascorbate"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The absorption of iron is enhanced and increased by ascorbic acid (Vitamin C).\n• Iron absorption is decreased by substances such as phosphates, oxalates, and carbonates."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following contains most of the functional iron in the body?",
+    "options": [
+      "Hemoglobin",
+      "Myoglobin",
+      "Transferrin",
+      "Ferritin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The majority of functional iron (about 80%) in the human body is found in hemoglobin.\n• The storage pool, represented by ferritin and hemosiderin, contains about 15% to 20% of total body iron.\n• Myoglobin and iron-containing enzymes (such as catalase and cytochromes) contain the remaining portion."
+  },
+  {
+    "id": 7,
+    "question": "Which transporter is required for the transport of iron into the enterocyte?",
+    "options": [
+      "Ferroportin",
+      "Divalent metal transporter 1",
+      "Divalent metal transporter 2",
+      "Haptocorrin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• DMT1 (divalent metal transporter 1) is required for the transport of iron across the apical membrane into the enterocyte.\n• Dietary iron is mostly in the Fe3+ (ferric) state and must be reduced to Fe2+ (ferrous) state by ferrireductases before transport.\n• Basolateral transport of iron into circulation is mediated by ferroportin, assisted by hephaestin."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following is involved in iron metabolism?",
+    "options": [
+      "Haptocorrin",
+      "Cubulin",
+      "Selenoprotein",
+      "Ceruloplasmin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Ceruloplasmin is involved in iron metabolism by acting as a ferroxidase to oxidize Fe2+ to Fe3+.\n• Ferritin is the main storage form of iron.\n• Haptocorrin and cubilin are involved in vitamin B12 absorption.\n• Selenoprotein is involved in selenium metabolism."
+  },
+  {
+    "id": 9,
+    "question": "Hepcidin inhibits iron transfer from the enterocyte to the plasma by binding to _____",
+    "options": [
+      "Transferrin",
+      "Ferroportin",
+      "Ferritin",
+      "Divalent metal transporter 1"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Hepcidin is produced by the liver and acts as a key negative regulator of iron homeostasis.\n• It binds to ferroportin, the iron efflux channel on enterocytes and macrophages, inducing its internalization and degradation.\n• This traps iron within cells, preventing its release into the plasma."
+  },
+  {
+    "id": 10,
+    "question": "What is the main site of iron absorption?",
+    "options": [
+      "Duodenum",
+      "Stomach",
+      "Jejunum",
+      "Ileum"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Dietary iron absorption predominantly occurs in the proximal duodenum, where the acidic environment facilitates its reduction and uptake."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following is true regarding the internal iron homeostasis in iron-deficiency anaemia?",
+    "options": [
+      "Ferritin mRNA concentration iron-responsive element increases and ferritin synthesis decreases",
+      "Transferrin receptor 1 iron-responsive elements increases transferrin receptor mRNA concentration and synthesis",
+      "Transferrin receptor 1 iron responsive elements decreases transferrin receptor mRNA concentration and synthesis",
+      "Ferritin mRNA concentration iron responsive element decreases and ferritin synthesis increases"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• In iron-deficiency anemia, intracellular iron levels are low.\n• Iron-regulatory proteins (IRPs) bind to iron-responsive elements (IREs) on transferrin receptor 1 mRNA, stabilizing it and increasing its concentration and synthesis to enhance iron uptake.\n• Conversely, IRP binding to ferritin mRNA suppresses its translation to prevent further iron storage."
+  },
+  {
+    "id": 12,
+    "question": "Peripheral smear of a patient with koilonychia is given below. Which of the following lab findings is consistent with her likely diagnosis?",
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Koilonychia and microcytic hypochromic peripheral smear findings are classic for iron-deficiency anemia.\n• Typical lab findings include increased total iron-binding capacity (TIBC), decreased transferrin saturation, and decreased serum ferritin.",
+    "image": "/images/pathology/ch18_fig1.png"
+  },
+  {
+    "id": 13,
+    "question": "You would expect iron-deficiency anaemia in all of the following patients except:",
+    "options": [
+      "A 5-year-old boy with hookworm infestation",
+      "A 60-year-old man with carcinoma cecum",
+      "A 54-year-old woman after Billroth II operation",
+      "A 25-year-old woman with maize-rich diet"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A maize-rich diet is classically associated with pellagra (niacin deficiency), not iron-deficiency anemia.\n• Hookworm infestation, carcinoma of the cecum (causing chronic GI blood loss), and Billroth II surgery (impaired iron absorption due to bypass of duodenum) are well-known causes of iron deficiency."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following laboratory findings is seen in a patient with sideroblastic anaemia?",
+    "options": [
+      "Increased total iron binding capacity",
+      "Increased transferrin saturation",
+      "Decreased serum ferritin",
+      "Low serum iron"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Sideroblastic anemia is characterized by ineffective erythropoiesis and iron overload within developing erythroblasts (ringed sideroblasts).\n• Laboratory findings typically show increased transferrin saturation, elevated serum iron, and high serum ferritin, with a normal or decreased total iron-binding capacity."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following is not included in the triad of the Plummer-Vinson syndrome?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The classic triad of Plummer-Vinson syndrome consists of esophageal webs, microcytic hypochromic anemia, and atrophic glossitis.\n• Koilonychia is a feature of iron-deficiency anemia but is not a mandatory component of the diagnostic triad."
+  },
+  {
+    "id": 16,
+    "question": "A 34-year-old woman with severe anaemia was started on parenteral iron. Which of the following would occur first in this patient as a response to therapy?",
+    "options": [
+      "Increase in serum iron level",
+      "Increase in serum ferritin level",
+      "Increase in MCV",
+      "Increase in reticulocyte count"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• One of the earliest responses to iron therapy is a rapid increase in serum iron levels, often within hours of administration.\n• Subsequent responses include replenishment of intracellular enzymes, bone marrow erythroid hyperplasia, reticulocytosis (peaking at 5-7 days), rise in hemoglobin, and eventually normalization of iron stores."
+  }
+]

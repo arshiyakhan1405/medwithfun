@@ -1,0 +1,327 @@
+[
+  {
+    "id": 1,
+    "question": "Enzymes that cut DNA at specific DNA sequences within the molecule are ______",
+    "options": [
+      "Helicase enzyme",
+      "Polymerase enzyme",
+      "Restriction enzyme",
+      "Gyrase enzyme"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Restriction enzymes are endonucleases that cleave DNA at specific recognition sequences.\n• They protect host bacterial DNA by digesting foreign DNA such as infective phages."
+  },
+  {
+    "id": 2,
+    "question": "Restriction enzymes are found with ______",
+    "options": [
+      "Site-specific DNA methylases",
+      "RNA-inducible interferon system",
+      "Thermostable DNA polymerases",
+      "Terminal transferase"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Restriction endonucleases and site-specific DNA methylases always exist in pairs in bacteria.\n• Methylases modify the host DNA to prevent its own cleavage by the companion restriction enzyme."
+  },
+  {
+    "id": 3,
+    "question": "Restriction endonuclease will act on which of the following:",
+    "options": [
+      "AAGAAG",
+      "GAGAGG",
+      "AAGCTT",
+      "TACGAG"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Restriction endonucleases recognize and cleave palindromic sequences.\n• AAGCTT is a classic palindromic sequence that reads the same backward and forward on opposite strands (5'-AAGCTT-3' paired with 3'-TTCGAA-5')."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following tools of recombinant DNA technology is incorrectly paired with its use?",
+    "options": [
+      "DNA polymerase - copies DNA sequences in the polymerase chain reaction",
+      "DNA ligase - enzyme that cuts DNA, creating sticky ends",
+      "Reverse transcriptase - production of cDNA from mRNA",
+      "Electrophoresis - RFLP analysis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• DNA ligase joins adjacent nucleotides with covalent phosphodiester bonds, rather than cutting DNA.\n• Restriction endonucleases are responsible for cutting DNA and creating sticky ends."
+  },
+  {
+    "id": 5,
+    "question": "Gene cloning uses ______.",
+    "options": [
+      "Plasmids",
+      "Noncoding nucleotide sequences",
+      "Bacteriophage",
+      "A & C"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Gene cloning utilizes vectors such as bacterial plasmids and bacteriophages to amplify target DNA molecules.\n• Hybrid DNA molecules can be constructed using cloning vectors from both plasmids and phages."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following cloning vectors has linear DNA?",
+    "options": [
+      "Phages",
+      "Plasmid",
+      "Cosmid",
+      "All of above"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Bacteriophages (phages) possess linear DNA into which foreign DNA can be inserted.\n• Bacterial plasmids and standard cosmids typically consist of circular duplex DNA."
+  },
+  {
+    "id": 7,
+    "question": "Genomic library is a term used to describe ______",
+    "options": [
+      "A computerized listing of known DNA sequences",
+      "Bacterial plasmids containing DNA fragments representing the majority of the genetic information from a plant or animal",
+      "A library of complementary DNA copies of the population of mRNAs in a tissue",
+      "A compilation of the amino acid sequences of protein coding genes"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A genomic library is a collection of host clones containing DNA fragments that represent the entire genome of an organism.\n• It is prepared from total cellular DNA using restriction enzymes and cloning vectors."
+  },
+  {
+    "id": 8,
+    "question": "Northern blotting is used for detection of which of the following?",
+    "options": [
+      "DNA",
+      "RNA",
+      "Proteins",
+      "None"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Northern blotting is specifically used for the detection and analysis of RNA molecules.\n• Southern blotting is used for DNA, and Western blotting is used for proteins."
+  },
+  {
+    "id": 9,
+    "question": "What is the correct sequence of events in Southern blotting?",
+    "options": [
+      "1, 2, 3",
+      "2, 1, 3",
+      "3, 1, 2",
+      "2, 3, 1"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• In Southern blotting, DNA fragments are first separated by gel electrophoresis (step 3).\n• The separated DNA is transferred to a membrane and hybridized with a labeled probe (step 1).\n• Finally, the position of the bound probe is detected via autoradiography or fluorescence (step 2)."
+  },
+  {
+    "id": 10,
+    "question": "Approximately how many polymerase chain reaction (PCR) products are produced from a single template DNA molecule in a PCR reaction that continues for 30 cycles?",
+    "options": [
+      "64",
+      "128,000",
+      "Approximately 1 million",
+      "Approximately 1 billion"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• PCR amplification follows an exponential formula of 2^n, where n is the number of cycles.\n• 20 cycles yield approximately 1 million copies (2^20), and 30 cycles yield approximately 1 billion copies (2^30)."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following is NOT required for a PCR reaction?",
+    "options": [
+      "A thermostable DNA polymerase",
+      "Dideoxy-dNTPs (ddNTPs)",
+      "Primers",
+      "Template DNA"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Dideoxy-dNTPs (ddNTPs) terminate DNA chain elongation and are used in DNA sequencing (Sanger method), not in standard PCR.\n• PCR requires a DNA template, deoxynucleoside triphosphates (dNTPs), primers, and a thermostable DNA polymerase."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following is a function of PCR?",
+    "options": [
+      "To detect infectious agents, especially latent viruses",
+      "Make prenatal genetic diagnoses",
+      "Detect allelic polymorphisms",
+      "All"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• PCR has diverse clinical applications including the detection of infectious agents and latent viruses.\n• It is also widely used for prenatal genetic diagnoses, forensic profiling, and detecting allelic polymorphisms."
+  },
+  {
+    "id": 13,
+    "question": "RT-PCR is a method that is used for ______",
+    "options": [
+      "Forensic analysis of DNA",
+      "Amplification of genomic DNA sequences",
+      "Amplification of mRNA sequences only",
+      "Analysis of mRNA expression and its amplification"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Reverse transcription polymerase chain reaction (RT-PCR) first converts mRNA into complementary DNA (cDNA) using reverse transcriptase.\n• The synthesized cDNA is subsequently amplified to analyze and quantify gene expression."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following statements about forensic analysis of DNA is correct?",
+    "options": [
+      "A DNA profile using short tandem repeats is not unique to an individual",
+      "Forensic analysis makes use of SNPs in coding sequences to distinguish between individuals",
+      "PCR is used for DNA profiling (DNA fingerprinting)",
+      "DNA fingerprinting cannot be used for paternity testing"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• PCR allows tiny amounts of biological samples (like hair or semen) to be amplified for DNA profiling (DNA fingerprinting).\n• Short tandem repeats (STRs) vary between individuals and serve as unique molecular fingerprints used in forensics and paternity testing."
+  },
+  {
+    "id": 15,
+    "question": "In which technique of gene localization is a radioactive probe used?",
+    "options": [
+      "Somatic cell hybridization",
+      "In situ hybridization",
+      "Fluorescence in situ hybridization (FISH)",
+      "All of the above"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• In situ hybridization uses radioactive probes applied to chromosome spreads on glass slides to localize specific genes via autoradiography.\n• FISH utilizes fluorescent probes instead of radioactive ones for greater safety and stability."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following diseases is an example of point mutation?",
+    "options": [
+      "Hemoglobin Lepore",
+      "beta-Thalassemia type III",
+      "Diabetes",
+      "Sickle cell disease"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Sickle cell disease is caused by a single nucleotide substitution (a point mutation) where T replaces A in the beta-globin gene codon.\n• This substitution results in a valine-for-glutamate change in the beta-globin chain."
+  },
+  {
+    "id": 17,
+    "question": "Restriction fragment length polymorphism (RFLP) is used to ______",
+    "options": [
+      "Construct high resolution linkage map",
+      "Identify single gene disease",
+      "Construct QTL maps",
+      "All of the above"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• RFLP analysis detects inherited variations in DNA cleavage sites across populations.\n• It is used to construct high-resolution linkage maps, quantitative trait locus (QTL) maps, and identify single-gene disorders."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following is correct regarding CRISPR-Cas9?",
+    "options": [
+      "It is a system used by bacterial cells to recognise and destroy viral DNA as a form of adaptive immunity",
+      "It is a tool which is designed to detect TB",
+      "It is tool designed to test air pollution",
+      "It is a tool used in DNA sequencing"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• CRISPR-Cas9 is a naturally occurring adaptive immune system in bacteria used to recognize and destroy foreign viral DNA.\n• It has been adapted as a revolutionary tool for targeted gene editing and molecular research."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following site does the restriction enzyme act when RFLP is used in-order to identify the five different species of staphylococci in a surgical ICU?",
+    "options": [
+      "ATGGAC-TACGTG",
+      "GATATC- CTATAG",
+      "TAGATA-ATCTCT",
+      "AATATA-TATAAT"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Restriction endonucleases act at specific palindromic sequences that create DNA fragments of different lengths.\n• Option B is the only palindromic sequence listed, making it the correct target site for the restriction enzyme."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following is the best screening investigation for metabolic disorders?",
+    "options": [
+      "Western blot",
+      "Tandem mass spectrometry",
+      "PCR",
+      "Gel electrophoresis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Tandem mass spectrometry (MS) is the technique of choice for screening neonates for inherited metabolic disorders.\n• It evaluates amino acids, fatty acids, and other metabolites by linking two mass spectrometers in series (MS-MS)."
+  },
+  {
+    "id": 21,
+    "question": "The best method to measure HbA1C is ________",
+    "options": [
+      "Isoelectric focusing",
+      "Affinity chromatography",
+      "Ion exchange chromatography",
+      "Electrophoresis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Ion-exchange chromatography is the optimal method for separating and measuring hemoglobin fractions like HbA1c based on charge-charge interactions."
+  },
+  {
+    "id": 22,
+    "question": "Identify the phenomenon shown below.",
+    "options": [
+      "Translation",
+      "Transformation",
+      "Complementation",
+      "Conjugation"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The question relates to the blue-white assay which uses the phenomenon of alpha-complementation of the beta-galactosidase gene to screen for recombinant vectors.",
+    "image": "/images/biochemistry/ch28_fig1.png"
+  },
+  {
+    "id": 23,
+    "question": "In a patient with chronic myeloid leukemia, the translocation in Philadelphia chromosome is best studied by",
+    "options": [
+      "G banding",
+      "SKY",
+      "Southern blotting",
+      "DNA sequencing"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Philadelphia chromosome translocation (reciprocal translocation between chromosomes 9 and 22) in chronic myeloid leukemia is classically studied using G banding or spectral karyotyping (SKY)."
+  },
+  {
+    "id": 24,
+    "question": "Which of the following techniques is used for the detection of variations in DNA sequences and gene expression?",
+    "options": [
+      "Microarray technique",
+      "Northern blot",
+      "Southern blot",
+      "South western blot"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• DNA and RNA microarrays are powerful high-throughput tools used to detect DNA sequence variations and analyze gene expression profiles."
+  },
+  {
+    "id": 25,
+    "question": "Array CGH can detect all except?",
+    "options": [
+      "Mutation in cancers",
+      "Subtelomeric deletion",
+      "Balanced translocation",
+      "Aneuploidy"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Array-based comparative genomic hybridization (CGH) is used to detect copy number variations, gene amplifications, and deletions.\n• It cannot detect balanced translocations since there is no net gain or loss of genomic material."
+  },
+  {
+    "id": 26,
+    "question": "The correct order of steps in Polymerase Chain Reaction (PCR) is:",
+    "options": [
+      "Hybridisation, Annealing, Elongation, Denaturation",
+      "Elongation, Denaturation, Hybridisation, Annealing",
+      "Denaturation, Annealing, Extension",
+      "Annealing, Extension, Denaturation"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The standard thermal cycling steps of PCR are denaturation (high temperature to separate strands), annealing (primers bind to target sequences), and extension/elongation (DNA polymerase synthesizes the new strand)."
+  },
+  {
+    "id": 27,
+    "question": "Wobble hypothesis explains which of the following concepts of the genetic code?",
+    "options": [
+      "Universal",
+      "Unambiguous",
+      "Degeneracy",
+      "Non-punctuated"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The wobble hypothesis explains the degeneracy of the genetic code, showing how a single tRNA anticodon can recognize multiple codons for the same amino acid by flexible base pairing at the third position."
+  }
+]

@@ -1,0 +1,173 @@
+[
+  {
+    "id": 1,
+    "question": "CT scan of a patient with laryngeal carcinoma is shown below. What is the staging?",
+    "options": [
+      "T1N0M0",
+      "T4N1M0",
+      "T2N1M0",
+      "T3N0M0"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The CT image depicts a mass invading the thyroid cartilage, indicating a T4 tumor stage.\n• Among the choices, T4N1M0 is the only option with T4 staging.",
+    "image": "/images/pyqs/ch145_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "Arrange the following in the sequence of auditory pathway:",
+    "options": [
+      "1-2-3-4-5",
+      "5-4-3-2-1",
+      "2-1-3-4-5",
+      "3-4-5-1-2"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The auditory pathway starts at the spiral ganglion (2).\n• Follows through the cochlear nucleus (1), superior olivary nucleus (3), inferior colliculus (4), and ends at the medial geniculate body (5)."
+  },
+  {
+    "id": 3,
+    "question": "What is the grade of tympanic membrane retraction shown in the image?",
+    "options": [
+      "Grade 1",
+      "Grade 2",
+      "Grade 3",
+      "Grade 4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The given image demonstrates retraction in both pars tensa and pars flaccida.\n• It represents a Grade 2 retraction where pars flaccida contacts the neck of the malleus and pars tensa contacts the incus.",
+    "image": "/images/pyqs/ch145_fig2.png"
+  },
+  {
+    "id": 4,
+    "question": "A patient presents with vertigo associated with horizontal nystagmus. The slow component is towards the left. What is the most likely diagnosis?",
+    "options": [
+      "Posterior canal BPPV",
+      "Superior canal BPPV",
+      "Right hypoactive labyrinth",
+      "Left hypoactive labyrinth"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• In horizontal nystagmus, the fast phase (direction of nystagmus) beats away from the hypoactive lesion and towards the active side.\n• A slow component towards the left means the fast component beats to the right, signifying a left hypoactive labyrinth."
+  },
+  {
+    "id": 5,
+    "question": "What is the site of drainage of the marked structure?",
+    "options": [
+      "Superior meatus",
+      "Middle meatus",
+      "Inferior meatus",
+      "Sphenoethmoidal recess"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The marked structure is the sphenoid sinus.\n• The sphenoid sinus drains into the sphenoethmoidal recess.",
+    "image": "/images/pyqs/ch145_fig3.png"
+  },
+  {
+    "id": 6,
+    "question": "A 6-year-old boy presented with recurrent URTI, poor growth, high-arched palate, and impaired hearing. Tympanogram is given as follows. What would be the most appropriate management?",
+    "options": [
+      "Grommet insertion",
+      "Adenoidectomy with grommet insertion",
+      "Myringotomy with grommet insertion",
+      "Myringotomy"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical features and type B tympanogram indicate serous otitis media secondary to adenoid hypertrophy.\n• The appropriate management is adenoidectomy combined with grommet insertion."
+  },
+  {
+    "id": 7,
+    "question": "A gentleman presents to the OPD with a saddle nose deformity. He gives a past history of cough, on/off fever, and hemoptysis. On examination, septal perforation is present with pale granuloma. His chest x-ray showed multiple cavitary lesions, and the biopsy showed granuloma, multinucleate giant cells, and caseous necrosis. What would be the probable cause?",
+    "options": [
+      "Wegener's granulomatosis",
+      "Tuberculosis",
+      "Syphilis",
+      "Sarcoidosis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The presence of caseous necrosis on biopsy along with fever, cough, hemoptysis, and cavitary chest X-ray findings strongly points towards tuberculosis.\n• While conditions like Wegener's and syphilis also cause saddle nose, caseous necrosis is specific for tuberculosis."
+  },
+  {
+    "id": 8,
+    "question": "Foreign body entry into the laryngeal inlet is prevented by the cough reflex, which is sluggish in conditions such as alcohol ingestion. Which nerve is likely involved in this reflex arc?",
+    "options": [
+      "Internal laryngeal nerve",
+      "Glossopharyngeal nerve",
+      "External laryngeal nerve",
+      "Recurrent laryngeal nerve"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The internal laryngeal nerve provides sensory innervation to the laryngeal mucosa above the vocal cords.\n• It acts as the afferent limb of the cough reflex.\n• Chemical or mechanical irritation, such as from alcohol, can depress this reflex and lead to aspiration."
+  },
+  {
+    "id": 9,
+    "question": "A woman presents with impaired hearing and tympanogram findings suggestive of sensorineural hearing loss in the left ear. Which tuning fork test combination is expected?",
+    "options": [
+      "Left Rinne's test negative, Weber's test lateralized to right ear",
+      "Left Rinne's test negative, Weber's test lateralized to left ear",
+      "Left Rinne's test positive, Weber's test lateralized to right ear",
+      "Left Rinne's test positive, Weber's test lateralized to left ear"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• In sensorineural hearing loss, air conduction remains better than bone conduction bilaterally, making Rinne's test positive on both sides.\n• Weber's test lateralizes to the better (unaffected) ear, which is the right ear."
+  },
+  {
+    "id": 10,
+    "question": "A 35-year-old female presents with nasal obstruction and post-nasal drip, having a history of FESS 5 years ago. Diagnostic nasal endoscopy shows patent ostia and mucosal edema of the maxillary sinus lining. What is the next best management step?",
+    "options": [
+      "Repeat surgery",
+      "Macrolides for 4 months",
+      "Steroid irrigation and antihistamines",
+      "Biological therapy"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The presentation of mucosal edema with patent ostia is suggestive of acute rhinosinusitis.\n• The first-line management involves conservative medical treatment with nasal steroid irrigation, decongestants, and antihistamines, regardless of prior surgical history."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following tests cannot be used to assess nasal mucociliary clearance?",
+    "options": [
+      "Saccharine test",
+      "Electron microscopy",
+      "Charcoal powder method",
+      "Scintigraphy"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Electron microscopy is used to assess the ultrastructure and normalcy of cilia rather than the functional clearance rate of the nasal cavity.\n• Tests like the saccharine test, charcoal powder method, and scintigraphy directly measure mucociliary transit time and clearance."
+  },
+  {
+    "id": 12,
+    "question": "Match the items correctly according to Wullstein's classification of tympanoplasty.",
+    "options": [
+      "a-1, b-2, c-3, d-4",
+      "a-2, b-3, c-4, d-1",
+      "a-2, b-4, c-3, d-1",
+      "a-1, b-3, c-4, d-2"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Wullstein's classification categorizes tympanoplasty procedures based on the status of the tympanic membrane and ossicular chain.\n• The correct matching corresponds to option c."
+  },
+  {
+    "id": 13,
+    "question": "Which test is not used for testing olfaction?",
+    "options": [
+      "Smell diskettes",
+      "Arnold stick test",
+      "UPSIT",
+      "CC-SIT"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The Arnold stick test is not an olfactory assessment tool.\n• Validated tests for olfaction include smell diskettes, UPSIT (University of Pennsylvania Smell Identification Test), and CC-SIT."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following tests can be used for screening if otoacoustic emissions are absent?",
+    "options": [
+      "2 and 4",
+      "1, 3, and 4",
+      "2, 3, and 4",
+      "2 and 3"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• When otoacoustic emissions (OAE) are absent, middle and external ear pathologies must be evaluated.\n• Tympanometry (Test 2) and speech audiometry (Test 4) are objective and subjective methods respectively used in these diagnostic evaluations."
+  }
+]

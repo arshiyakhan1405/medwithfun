@@ -1,0 +1,266 @@
+[
+  {
+    "id": 1,
+    "question": "The SA Node acts as the pacemaker of the heart because, it _____.",
+    "options": [
+      "Generates impulse spontaneously",
+      "Has rich sympathetic innervation",
+      "Generates impulses at highest rate",
+      "Has poor cholinergic innervation"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The SA node acts as the primary pacemaker because it generates impulses at the highest rate (60-100/min) compared to the AV node (40-60/min) and Purkinje fibres (15-40/min).\n• This overdrive suppression prevents subordinate pacemakers from self-exciting."
+  },
+  {
+    "id": 2,
+    "question": "In which of the following the conduction velocity is least?",
+    "options": [
+      "AV node",
+      "Ventricles",
+      "Bundle of His",
+      "Purkinje fibers"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Conduction velocity is lowest in the AV node (around 0.05 m/s).\n• This delay allows atrial contraction to finish and ventricular filling to complete before ventricular systole begins."
+  },
+  {
+    "id": 3,
+    "question": "The velocity of conduction of impulse is maximum in_____.",
+    "options": [
+      "Atrial fibers",
+      "SA node",
+      "AV node",
+      "Purkinje fibers"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Purkinje fibers have the highest conduction velocity in the heart (approximately 4 m/s).\n• This high velocity is due to an abundance of gap junctions, ensuring rapid and synchronized ventricular contraction."
+  },
+  {
+    "id": 4,
+    "question": "The AV nodal delay is ___(seconds).",
+    "options": [
+      "0.2",
+      "0.1",
+      "0.5",
+      "0.01"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The AV nodal delay is approximately 0.1 seconds.\n• This delay ensures proper timing sequence where atria empty their blood into the ventricles before the ventricles contract."
+  },
+  {
+    "id": 5,
+    "question": "If the SA node discharges at 0.00 sec, when will the action potential normally arrive at the epicardial surface at the base of the left ventricle?",
+    "options": [
+      "0.16 sec",
+      "0.18 sec",
+      "0.22 sec",
+      "0.12 sec"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Impulse originates from SA node at 0.00s and reaches the AV node at 0.03s.\n• AV nodal delay adds 0.13s (total 0.16s to reach Purkinje fibers).\n• Conduction through Purkinje system and ventricular myocardium takes another 0.06s, resulting in a total time of 0.22s to arrive at the epicardial base of the left ventricle."
+  },
+  {
+    "id": 6,
+    "question": "The order of depolarization after stimulation of Purkinje fibers is:",
+    "options": [
+      "Septum-> Endocardium-> Epicardium",
+      "Endocardium-> Epicardium-> Septum",
+      "Epicardium-> Endocardium-> Septum",
+      "Septum-> Epicardium-> Endocardium"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Ventricular depolarization starts at the left side of the interventricular septum.\n• It then spreads to the endocardium and proceeds outward to the epicardial surface."
+  },
+  {
+    "id": 7,
+    "question": "Phases of the ventricular muscle action potential are shown below. At which phase of the below image, the action potential is most dependant on sodium permeability?",
+    "options": [
+      "Phase 3",
+      "Phase 2",
+      "Phase 0",
+      "Phase 1"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Phase 0 is the rapid depolarization upstroke of the cardiac action potential.\n• It is primarily dependent on a massive influx of sodium ions through voltage-gated Na+ channels."
+  },
+  {
+    "id": 8,
+    "question": "Plateau phase of ventricular muscle is due to opening of :",
+    "options": [
+      "Na channel",
+      "Ca channel",
+      "K channel",
+      "Cl channel"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Phase 2 (plateau phase) of the ventricular action potential is maintained primarily by the slow inward current of calcium through L-type calcium channels."
+  },
+  {
+    "id": 9,
+    "question": "Repolarization of cardiac muscle proceeds from:",
+    "options": [
+      "Left to right",
+      "Endocardium to epicardium",
+      "Epicardium to endocardium",
+      "Base to the apex"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• While depolarization proceeds from endocardium to epicardium, repolarization proceeds in the reverse direction, from epicardium to endocardium."
+  },
+  {
+    "id": 10,
+    "question": "Phase 0 of pacemaker potential is initiated by:",
+    "options": [
+      "Opening of voltage-gated Na+ channel",
+      "Opening of voltage gated Ca2+ channel",
+      "Inactivation of voltage gated Ca2+ channel",
+      "Inactivation of voltage gated Na+ channel"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Phase 0 (upstroke) of the SA nodal pacemaker action potential is caused by the opening of voltage-gated L-type calcium channels, leading to Ca2+ influx."
+  },
+  {
+    "id": 11,
+    "question": "You are researching the benefits of vagus nerve stimulation as a potential treatment for epilepsy. Which of the following parameters can be increased due to vagal stimulation?",
+    "options": [
+      "Heart rate",
+      "R-R interval in ECG",
+      "Cardiac output",
+      "Force of contraction"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Vagal stimulation decreases the heart rate via parasympathetic action on the SA node.\n• A decreased heart rate leads to a longer duration between heartbeats, thereby increasing the R-R interval on an ECG."
+  },
+  {
+    "id": 12,
+    "question": "In recording Lead I, the right arm is negative electrode and the positive electrode is",
+    "options": [
+      "Left arm",
+      "Left leg",
+      "Right leg",
+      "Left arm + left leg"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• In standard bipolar limb leads, Lead I records the potential difference between the left arm (positive) and right arm (negative).\n• RA is negative and LA is positive for Lead I."
+  },
+  {
+    "id": 13,
+    "question": "Einthoven law states that",
+    "options": [
+      "II=I+III",
+      "I=II+III",
+      "III=I+II",
+      "Any of the above"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Einthoven's law states that the electrical potential of Lead II equals the sum of Lead I and Lead III (Lead II = Lead I + Lead III).\n• This is derived from Einthoven's triangle in electrocardiography."
+  },
+  {
+    "id": 14,
+    "question": "In Einthoven's triangle, what is the value of lead III when lead I = 1mV and lead II = 2mV?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• According to Einthoven's law, Lead II = Lead I + Lead III.\n• Therefore, Lead III = Lead II - Lead I = 2 mV - 1 mV = 1 mV."
+  },
+  {
+    "id": 15,
+    "question": "In a standard ECG, an augmented limb lead measures the electrical potential difference between:",
+    "options": [
+      "2 limbs",
+      "1 limb and 2 other limbs",
+      "One limb and neutral",
+      "2 limbs and 2 other limbs"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Augmented limb leads (aVR, aVL, aVF) measure the potential difference between one limb and the combined potential of the other two limbs."
+  },
+  {
+    "id": 16,
+    "question": "Which part of the ECG corresponds to ventricular repolarization?",
+    "options": [
+      "The P wave",
+      "The QRS duration",
+      "The T wave",
+      "The U wave"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The P wave corresponds to atrial depolarization.\n• The QRS complex corresponds to ventricular depolarization.\n• The T wave corresponds to ventricular repolarization."
+  },
+  {
+    "id": 17,
+    "question": "The PR interval indicates _______.",
+    "options": [
+      "Atrial depolarisation",
+      "Ventricular repolarization",
+      "AV node conduction time",
+      "Both A and C"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The PR interval represents both atrial depolarization (P wave) and AV node conduction time (PR segment).\n• Normal duration ranges between 0.12 to 0.20 seconds."
+  },
+  {
+    "id": 18,
+    "question": "The P wave is absent in _______.",
+    "options": [
+      "Atrial fibrillation",
+      "Atrial flutter",
+      "CCF",
+      "WPW"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• In atrial fibrillation, numerous small depolarization waves spread in all directions, electrically neutralizing one another, resulting in the absence of distinct P waves on the ECG."
+  },
+  {
+    "id": 19,
+    "question": "The normal mean QRS axis lies between ______",
+    "options": [
+      "+30° and +100°.",
+      "-30° and -100°.",
+      "-30° and +110°",
+      "-30° and -110°"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The normal mean QRS axis typically ranges between -30° and +110° (or commonly cited as -30° to +90° depending on the reference text)."
+  },
+  {
+    "id": 20,
+    "question": "The sympathetic innervation to AV node is by___.",
+    "options": [
+      "Right Thoracic ganglion",
+      "Left thoracic ganglion",
+      "Right stellate ganglion",
+      "Left stellate ganglion"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The SA node receives sympathetic innervation from the right stellate ganglion.\n• The AV node receives sympathetic innervation from the left stellate ganglion."
+  },
+  {
+    "id": 21,
+    "question": "You are following up with a patient on a sympathomimetic drug. Which of the following effects is unlikely to be due to sympathetic stimulation?",
+    "options": [
+      "Increased conduction velocity",
+      "Increased refractory period",
+      "Increased heart rate",
+      "Increased contractility of heart"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Sympathetic stimulation causes faster conduction and decreases the refractory period (positive dromotropic, chronotropic, bathmotropic, and inotropic effects). Therefore, an increased refractory period is incorrect."
+  },
+  {
+    "id": 22,
+    "question": "The AH interval on His Bundle Electrocardiogram (HBE) corresponds to the conduction of _____ on ECG.",
+    "options": [
+      "Through His -Purkinje system",
+      "From AV node to bundle of His",
+      "Purkinje to ventricular fibers",
+      "Through ventricular fibers"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• In a His bundle electrogram (HBE), the PA interval represents conduction from the SA node to the AV node, the AH interval represents AV nodal conduction time, and the HV interval represents conduction through the His-Purkinje system."
+  }
+]

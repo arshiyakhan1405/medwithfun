@@ -1,0 +1,172 @@
+[
+  {
+    "id": 1,
+    "question": "Human cardiac muscle contains ________.",
+    "options": [
+      "Alpha heavy chain of Myosin",
+      "Beta heavy chain of Myosin",
+      "Both a and b",
+      "None"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Human heart contains both alpha and beta isoforms of the myosin heavy chain.\n• The alpha isoform predominates in the adult atria, while the beta isoform predominates in the adult ventricles.\n• The spatial distribution of these isoforms contributes to well-coordinated cardiac contraction."
+  },
+  {
+    "id": 2,
+    "question": "Intercalated discs are seen in ________.",
+    "options": [
+      "Skeletal muscle",
+      "Smooth muscle",
+      "Cardiac muscle",
+      "All of the above"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Intercalated discs are specialized junctions found exclusively in cardiac muscle.\n• They occur at Z lines and provide strong mechanical union between adjacent muscle cells.\n• They contain desmosomes to prevent pulling apart during contraction and gap junctions (nexus) that permit low-resistance electrical coupling, allowing the heart to function as a syncytium."
+  },
+  {
+    "id": 3,
+    "question": "Activation of the sympathetic system increases the myocardial contractility of a patient. Which of the following is responsible for this positive inotropic effect?",
+    "options": [
+      "Phosphorylation of Phospholamban",
+      "Dephosphorylation of Phospholamban",
+      "Decreased levels of cAMP",
+      "Increased permeability of cell membrane"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Sympathetic stimulation activates beta-1 receptors, leading to increased cAMP and protein kinase activation.\n• This results in the phosphorylation of phospholamban, which stimulates SERCA (sarcoplasmic reticulum Ca2+ ATPase).\n• Enhanced calcium uptake by the sarcoplasmic reticulum accelerates relaxation and increases stored calcium for subsequent beats, producing a positive inotropic effect."
+  },
+  {
+    "id": 4,
+    "question": "Which among the following is the function of phospholamban?",
+    "options": [
+      "Regulation of Na+-K+ pump",
+      "Transport calcium out of mitochondria",
+      "Regulates calcium entry into sarcoplasmic reticulum",
+      "Binds actin with myosin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Phospholamban is a regulatory protein that modulates the SR Ca2+ ATPase (SERCA) pump in the sarcoplasmic reticulum.\n• In its dephosphorylated state, phospholamban inhibits SERCA, whereas phosphorylation relieves this inhibition to increase calcium uptake and storage.\n• This regulation is crucial for modulating myocardial relaxation and contractility."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following is not a feature of cardiac muscle?",
+    "options": [
+      "All or none phenomenon",
+      "Length-tension relationship",
+      "Tetanization",
+      "Plateau potential"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Cardiac muscle cannot undergo tetanization due to its long absolute refractory period.\n• The long refractory period lasts almost as long as the entire muscle twitch (spanning the plateau phase of the action potential), preventing subsequent stimuli from triggering another contraction before relaxation is largely complete.\n• Features like the all-or-none law, length-tension relationship, and plateau potential are characteristic of cardiac muscle."
+  },
+  {
+    "id": 6,
+    "question": "The following graph displays which physiological law of the heart?",
+    "options": [
+      "Starling Law",
+      "Laplace Law",
+      "Bainbridge Law",
+      "Bell-Magendie law"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The graph represents the length-tension relationship of cardiac muscle, also known as Starling's Law of the heart.\n• Starling's law states that the force of ventricular contraction is directly proportional to the initial length of the myocardial fibers (diastolic filling volume).\n• As diastolic volume increases, developed tension increases up to an optimal maximum.",
+    "image": "/images/physiology/ch8_fig1.png"
+  },
+  {
+    "id": 7,
+    "question": "Muscles in hollow viscera behave as ________",
+    "options": [
+      "Single unit smooth muscle",
+      "Multiunit smooth muscle",
+      "Both, depending on action",
+      "None"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Hollow viscera (such as the gut, uterus, and ureters) are primarily composed of single-unit (unitary) smooth muscle.\n• Unitary smooth muscle cells are electrically connected by numerous gap junctions, allowing them to contract synchronously as a syncytium.\n• They display pacemaker activity and spontaneous contractions independent of extrinsic nerve supply."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following is true regarding excitation-contraction coupling in smooth muscle?",
+    "options": [
+      "Presence of troponin is essential",
+      "Sustained contraction occurs with high calcium concentration",
+      "Phosphorylation of actin is required for contraction",
+      "Cellular calcium concentration is essential to cause contraction"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Increased cytosolic Ca2+ is essential for the initiation of smooth muscle contraction.\n• Smooth muscle lacks troponin; instead, regulation occurs via calmodulin and myosin light chain kinase (MLCK).\n• Contraction is driven by the phosphorylation of myosin, not actin.\n• Latch-bridge mechanism allows maintenance of contraction with low energy expenditure even when calcium levels fall."
+  },
+  {
+    "id": 9,
+    "question": "Calmodulin is mostly both structurally and functionally related to ______",
+    "options": [
+      "Actin",
+      "Myosin light chain kinase",
+      "Troponin C",
+      "Tropomyosin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Calmodulin is structurally and functionally related to troponin C.\n• In place of troponin, smooth muscle cells contain a large amount of the regulatory protein calmodulin.\n• While calmodulin binds calcium and initiates contraction via MLCK activation rather than troponin, its calcium-binding domain shares high homology with troponin C."
+  },
+  {
+    "id": 10,
+    "question": "A sustained contraction with little expenditure of energy is made possible by a latching mechanism in ________.",
+    "options": [
+      "Skeletal muscle",
+      "Smooth muscle",
+      "Cardiac muscle",
+      "All of the above"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Smooth muscles can maintain prolonged full tonic contraction with very little energy expenditure (as little as 1/300 the energy required for comparable sustained skeletal muscle contraction).\n• This is due to the latch-bridge mechanism, where myosin cross-bridges remain attached to actin for some time even after dephosphorylation of myosin.\n• This mechanism is uniquely prominent in vascular and visceral smooth muscles."
+  },
+  {
+    "id": 11,
+    "question": "The most distinguishing feature between skeletal muscle and smooth muscle is ______",
+    "options": [
+      "Troponin",
+      "Tropomyosin",
+      "Myosin",
+      "Actin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Actin, myosin, and tropomyosin are present in both skeletal muscle and smooth muscle.\n• Troponin is completely absent in smooth muscle and is replaced functionally by calmodulin.\n• This difference fundamentally alters the calcium-dependent regulation of cross-bridge cycling between the two muscle types."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following acts to increase the release of calcium ions from the endoplasmic reticulum of a smooth muscle?",
+    "options": [
+      "Calsequestrin",
+      "Diacylglycerol",
+      "Inositol Triphosphate (IP3)",
+      "1, 25 di hydroxy cholecalciferol"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• In response to a stimulus, the efflux of calcium from intracellular stores (sarcoplasmic/endoplasmic reticulum) occurs primarily through Inositol triphosphate receptor (IP3R)-Ca2+ channels.\n• Other sources of Ca2+ influx include voltage-gated or ligand-gated calcium channels in the plasma membrane.\n• Calsequestrin primarily buffers calcium inside the sarcoplasmic reticulum rather than releasing it."
+  },
+  {
+    "id": 13,
+    "question": "Which of the following statements regarding smooth muscle is false?",
+    "options": [
+      "Unitary smooth muscle has an unstable membrane potential",
+      "Dense Bodies are present instead of Z lines",
+      "It can exert a variable tension at any given length",
+      "Sympathetic stimulation produces excitatory membrane potentials"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Sympathetic stimulation (norepinephrine) of smooth muscle typically produces inhibitory potentials and relaxation (though exceptions exist depending on receptor subtypes).\n• Parasympathetic stimulation (acetylcholine) causes depolarization and contraction in visceral smooth muscle.\n• Unitary smooth muscle exhibits unstable membrane potentials and spontaneous pacemaker activity.\n• Dense bodies serve as the anchoring points for actin filaments, replacing Z lines."
+  },
+  {
+    "id": 14,
+    "question": "Given below is the demonstration of tetanization in the gastrocnemius muscle of a frog. Identify the tetanising frequency.",
+    "options": [
+      "25-20 Hz",
+      "30-35 Hz",
+      "15-20 Hz",
+      "10-15 Hz"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The tetanising frequency demonstrated by the muscle in the graph is approximately 33 Hz.\n• Contraction period includes 3 scales which equal 30 mm at a paper speed of 1000 mm/sec.\n• Contraction time = 30 mm / (1000 mm/sec) = 30 msec = 0.03 seconds.\n• Tetanizing frequency = 1 / contraction period = 1000 / 30 = 33 Hz.",
+    "image": "/images/physiology/ch8_fig2.png"
+  }
+]

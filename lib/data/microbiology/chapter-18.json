@@ -1,0 +1,209 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is not a risk factor for Neisseria meningitidis infection?",
+    "options": [
+      "Hypergammaglobulinemia",
+      "Mycoplasma infection",
+      "Hyposplenism",
+      "History of recent pilgrimage"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Hypogammaglobulinemia is a recognized risk factor for Neisseria meningitidis infection, whereas hypergammaglobulinemia is not.\n• Other risk factors include overcrowding, cigarette smoking, Mycoplasma infection, hyposplenism, history of recent pilgrimage, and terminal complement (C5-C9) deficiency."
+  },
+  {
+    "id": 2,
+    "question": "A 22-year-old student presented with high-grade fever, and purpuric rash as shown in the image below. CSF sample showed gram-negative diplococci. Which of the following is the most likely aetiology?",
+    "options": [
+      "Neisseria meningitidis",
+      "Pseudomonas aeruginosa",
+      "Streptococcus pneumoniae",
+      "E.coli"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical presentation of a student with a high-grade fever, purpuric rash, and CSF showing gram-negative diplococci is characteristic of meningococcal meningitis caused by Neisseria meningitidis.\n• Fulminant meningococcemia can lead to Waterhouse-Friderichsen syndrome, characterized by bilateral adrenal hemorrhage and shock.",
+    "image": "/images/microbiology/ch18_fig1.png"
+  },
+  {
+    "id": 3,
+    "question": "What is the most common manifestation of Neisseria meningitidis infection?",
+    "options": [
+      "Meningitis",
+      "Septicaemia",
+      "Fever",
+      "Asymptomatic"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The most common manifestation of N. meningitidis is asymptomatic colonization of the nasopharynx in healthy individuals.\n• Ceftriaxone is highly effective for eradicating the carrier state across all age groups and in pregnancy."
+  },
+  {
+    "id": 4,
+    "question": "A 5-year-old girl with thalassemia major was prophylactically immunized with a polysaccharide meningococcal vaccine before being taken up for elective splenectomy. Which group of Neisseria meningitidis would she be susceptible to even after immunization?",
+    "options": [
+      "Group A",
+      "Group B",
+      "Group C",
+      "Group Y"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Polysaccharide vaccines for N. meningitidis do not protect against group B because its capsule is made of sialic acid, which resembles self-antigens in human neural tissue and is poorly immunogenic.\n• Newer vaccines like 4CMenB target group B outer membrane proteins to overcome this issue."
+  },
+  {
+    "id": 5,
+    "question": "A young man is brought to the ER with complaints of headache and fever. On examination, a maculopapular rash is seen over his trunk & extremities, and the following sign is elicited. Which of the following antibiotics should he be started on empirically?",
+    "options": [
+      "Ceftriaxone",
+      "Rifampicin",
+      "Ciprofloxacin",
+      "Cefazolin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical scenario and positive Kernig's sign indicate meningococcal meningitis, which is a medical emergency.\n• Third-generation cephalosporins such as ceftriaxone or cefotaxime are the empirical treatment of choice, as they also cover penicillin-resistant pneumococcus."
+  },
+  {
+    "id": 6,
+    "question": "You have to administer chemoprophylaxis to the contacts of a patient diagnosed with meningococcal meningitis. Which of the following combinations is correct?",
+    "options": [
+      "Ciprofloxacin, ceftriaxone, and rifampicin",
+      "Rifampicin, ciprofloxacin, and cefazolin",
+      "Ceftriaxone, cefazolin, and azithromycin",
+      "Ciprofloxacin, penicillin, and ceftriaxone"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Ciprofloxacin, ceftriaxone, and rifampicin are established chemoprophylactic options for close contacts of meningococcal meningitis patients.\n• Ciprofloxacin is contraindicated in pregnancy and individuals below 18 years of age."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following differentiates meningococcus from gonococcus?",
+    "options": [
+      "It is oxidase positive",
+      "It ferments glucose",
+      "It ferments maltose",
+      "It reduces nitrates"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Both N. meningitidis and N. gonorrhoeae ferment glucose, but only N. meningitidis ferments maltose.\n• Both species are oxidase and catalase positive and do not reduce nitrate."
+  },
+  {
+    "id": 8,
+    "question": "A 30-year-old man has treatment-resistant gonorrhea. You plan to send a sample of his urethral discharge to the lab for culture and sensitivity testing. What transport media would you use for this purpose?",
+    "options": [
+      "Cary-Blair medium",
+      "Thayer-Martin medium",
+      "Stuart's medium",
+      "Pike's medium"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Stuart's medium is a semisolid, non-nutrient transport medium used to ensure the survival of delicate organisms like Neisseria gonorrhoeae and Neisseria meningitidis during transport.\n• Thayer-Martin is a growth/culture medium, not a transport medium."
+  },
+  {
+    "id": 9,
+    "question": "A 25-year old man presents with a history of urethral discharge for the last three days. A gram stain smear of the discharge is shown below. All of the following are true regarding the likely etiology except?",
+    "options": [
+      "Catalase and oxidase positive",
+      "Pili is a virulence factor",
+      "Obligate intracellular organism",
+      "Shows twitching motility"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Neisseria gonorrhoeae is not an obligate intracellular organism; it is a facultative intracellular organism that can survive extracellularly.\n• It is oxidase and catalase positive, possesses virulence pili, and exhibits twitching motility.",
+    "image": "/images/microbiology/ch18_fig2.png"
+  },
+  {
+    "id": 10,
+    "question": "Which of the following is the most common manifestation of gonorrhoea in males?",
+    "options": [
+      "Asymptomatic",
+      "Acute urethritis",
+      "Discharging sinus",
+      "Genital ulcer"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Acute urethritis is the most common clinical manifestation of gonorrhea in males, typically presenting with urethral discharge and dysuria.\n• Complications can include prostatitis and stricture formation."
+  },
+  {
+    "id": 11,
+    "question": "A patient with a history of sexual intercourse with a commercial sex worker 3 days back has developed genital discharge resembling 'flow of seed' as shown below. What medium should be used for the culture of the discharge?",
+    "options": [
+      "Mannitol salt agar",
+      "Thayer-Martin media",
+      "Potassium tellurite agar",
+      "TCBS agar"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Thayer-Martin media is a selective medium enriched with antibiotics (vancomycin, colistin, nystatin, and trimethoprim) used for isolating Neisseria gonorrhoeae from clinical specimens.",
+    "image": "/images/microbiology/ch18_fig3.png"
+  },
+  {
+    "id": 12,
+    "question": "Which of the following is not a content of modified Thayer-Martin medium?",
+    "options": [
+      "Vancomycin",
+      "Trimethoprim",
+      "Nystatin",
+      "Polymyxin B"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Modified Thayer-Martin medium contains colistin (polymyxin E), not polymyxin B.\n• Other key ingredients include vancomycin to inhibit gram-positive bacteria, nystatin to inhibit yeast, and trimethoprim to inhibit proteus."
+  },
+  {
+    "id": 13,
+    "question": "An unresponsive middle-aged man with fever and petechial rashes was rushed into the ER. You successfully resuscitate him. Abdominal ultrasound shows bilateral adrenal hemorrhage. Which of the following statements is false regarding his condition?",
+    "options": [
+      "Patients who recover may suffer from sloughing of the skin",
+      "The implicated organism can be isolated from the petechial rashes",
+      "The causative organism is Neisseria gonorrhoeae",
+      "Hypoplastic spleen is a risk factor for this condition"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The case describes Waterhouse-Friderichsen syndrome caused by Neisseria meningitidis (meningococcemia), not Neisseria gonorrhoeae.\n• Risk factors include asplenia/hyposplenism, and complications include skin sloughing, gangrene, and adrenal insufficiency."
+  },
+  {
+    "id": 14,
+    "question": "A 30-year-old woman with a history of recurrent pelvic inflammatory disease presents to the OPD with fever and right upper abdominal pain. A diagnostic laparoscopy was done and the findings are given below. Which of the following organisms could be the causative agent?",
+    "options": [
+      "Treponema pallidum",
+      "Haemophilus ducreyi",
+      "Neisseria meningitidis",
+      "Chlamydia trachomatis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical scenario and diagnostic findings describe Fitz-Hugh-Curtis syndrome, a perihepatitis complication of pelvic inflammatory disease caused by Chlamydia trachomatis or Neisseria gonorrhoeae."
+  },
+  {
+    "id": 15,
+    "question": "Which is the true statement regarding gonococcal urethritis?",
+    "options": [
+      "Symptoms are more severe in females than in males",
+      "Infection does not involve rectum and prostate",
+      "Dysuria is the most common presentation",
+      "Single dose of cefixime is the first line of treatment"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Dysuria and urethral discharge are the most common presentations of gonococcal urethritis.\n• Infection is often more severe or asymptomatic in females compared to males, and can involve the rectum and prostate."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following is not true about Neisseria gonorrhoeae?",
+    "options": [
+      "It is exclusively a human pathogen",
+      "Some strains may cause disseminated disease",
+      "Vaccination has no role in prevention",
+      "Drug resistance is only due to acquisition of plasmids"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Drug resistance in N. gonorrhoeae occurs through both chromosomal mutations (e.g., fluoroquinolone resistance via DNA gyrase mutations) and plasmid acquisition.\n• It is an exclusively human pathogen that can cause disseminated infections and lacks an effective vaccine due to high antigenic variation."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following is true about Moraxella catarrhalis?",
+    "options": [
+      "It is DNase positive",
+      "An uncommon cause of COPD exacerbation",
+      "It ferments glucose",
+      "Causes angular conjunctivitis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Moraxella catarrhalis is a DNase-positive, gram-negative diplococcus and an important common cause of COPD exacerbations.\n• It is asaccharolytic (does not ferment any carbohydrates) and gives a positive tributyrin hydrolysis test."
+  }
+]

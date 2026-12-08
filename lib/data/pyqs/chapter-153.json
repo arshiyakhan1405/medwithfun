@@ -1,0 +1,87 @@
+[
+  {
+    "id": 1,
+    "question": "Which is not an obvious advantage of high pressure oxygen through nasal cannula:",
+    "options": [
+      "Decreases need of intubation",
+      "Reduces nasopharyngeal dead space",
+      "Heating and humidification",
+      "PEEP"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• High flow nasal cannula (HFNC) delivers oxygen at high flows and provides positive end-expiratory pressure (PEEP).\n• Advantages include warming and humidification of secretions, reducing dead space by clearing expired air, and decreasing the work of breathing.\n• It does not inherently decrease the need for intubation as a primary mechanical advantage compared to its physiological effects."
+  },
+  {
+    "id": 2,
+    "question": "Duration of action of Proparacaine:",
+    "options": [
+      "2 min",
+      "5 min",
+      "40 min",
+      "20 min"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Proparacaine hydrochloride ophthalmic solution is a topical anesthetic agent.\n• The duration of action of proparacaine is approximately 10-20 minutes.\n• It is used for short corneal and conjunctival procedures such as tonometry, gonioscopy, and removal of corneal foreign bodies."
+  },
+  {
+    "id": 3,
+    "question": "Glycopyrrolate is used as a pre-anesthetic agent for:",
+    "options": [
+      "Reducing the secretions",
+      "Sedative effect",
+      "Skeletal muscle relaxant",
+      "Anxiolytic"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Glycopyrrolate is an anticholinergic drug commonly used as a pre-anesthetic medication to reduce salivary and tracheobronchial secretions.\n• Unlike atropine, it does not cross the blood-brain barrier and has fewer vagolytic side effects.\n• It is typically administered along with anticholinesterases to reverse neuromuscular blockade."
+  },
+  {
+    "id": 4,
+    "question": "Identify the device shown in the image below.",
+    "options": [
+      "Automated External Desynchonizer",
+      "Automated External Defibrillator",
+      "Automated Electronic Defibrillator",
+      "Automated External decompressor"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The image depicts an Automated External Defibrillator (AED).\n• An AED is a portable electronic device that automatically diagnoses life-threatening cardiac arrhythmias like ventricular fibrillation and pulseless ventricular tachycardia.\n• It is designed for use by laypersons or healthcare professionals to deliver a life-saving electrical shock when indicated.",
+    "image": "/images/pyqs/ch153_fig1.png"
+  },
+  {
+    "id": 5,
+    "question": "You are an intern posted in the ICU. While taking a blood sample for ABG, which of the following steps would you not do?",
+    "options": [
+      "Normal ph can't rule out acid base disorder",
+      "Add 0.5 ml Heparin to the syringe before taking blood",
+      "If modified Allens test is negative, alternate site is chosen",
+      "Radial artery is the preferred site"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Excessive heparin (such as adding 0.5 ml into the syringe) can significantly alter the pH and blood gas measurements because of its acidity.\n• Only a tiny amount of heparin (sufficient to coat the dead space of the syringe) is needed to prevent coagulation without distorting the ABG results.\n• Radial artery is the preferred site, and a negative Modified Allen's test mandates choosing an alternative site."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following is not a risk factor for postoperative pulmonary complications?",
+    "options": [
+      "BMI > 30",
+      "Well controlled asthma",
+      "Upper abdominal surgery",
+      "Age > 70 years"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Well-controlled asthma is generally not a significant risk factor for postoperative pulmonary complications.\n• Known risk factors include advanced age (>70 years), uncontrolled COPD, obesity (BMI > 30), and upper abdominal or cardiothoracic surgical procedures."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following is associated with respiratory alkalosis?",
+    "options": [
+      "Assisted control mode ventilation",
+      "Controlled mandatory",
+      "Pressure controlled",
+      "SIMV"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Assist-control mode ventilation (ACMV) allows every patient-triggered effort to deliver a full ventilator-supported tidal volume.\n• This can potentially lead to hyperventilation, especially if the patient's respiratory drive is high, resulting in respiratory alkalosis.\n• Other modes like SIMV allow spontaneous unassisted breaths between mandatory cycles."
+  }
+]

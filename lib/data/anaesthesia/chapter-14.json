@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "question": "Which among the following is the most potent inhaled anesthetic?",
+    "options": [
+      "Halothane",
+      "Isoflurane",
+      "Desflurane",
+      "Sevoflurane"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Potency of an inhaled anesthetic is inversely proportional to its Minimum Alveolar Concentration (MAC).\n• Halothane has a MAC of 0.75%, making it the most potent among the clinically used options listed.\n• Nitrous oxide is the least potent with a MAC of 104%."
+  },
+  {
+    "id": 2,
+    "question": "At what concentration does the administration of an inhaled general anesthetic prevent movement in response to noxious stimuli in 50% of the population?",
+    "options": [
+      "Maximum anesthetic concentration",
+      "Minimum anesthetic concentration",
+      "Maximum alveolar concentration",
+      "Minimum alveolar concentration"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Minimum Alveolar Concentration (MAC) is defined as the alveolar concentration of an inhaled anesthetic that prevents movement in response to a standard surgical incision (noxious stimulus) in 50% of patients.\n• MAC serves as a standard measure of potency for inhaled anesthetics."
+  },
+  {
+    "id": 3,
+    "question": "What does the blood-gas partition coefficient of an inhaled anesthetic indicate?",
+    "options": [
+      "Duration of action",
+      "Potency",
+      "Solubility in blood",
+      "Solubility in lipid"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The blood-gas partition coefficient measures the solubility of an inhaled anesthetic in the blood.\n• A lower blood-gas partition coefficient indicates lower solubility in blood, leading to faster induction and recovery times."
+  },
+  {
+    "id": 4,
+    "question": "Which anesthetic agent has the least solubility in blood?",
+    "options": [
+      "Nitrous oxide",
+      "Desflurane",
+      "Xenon",
+      "Methoxyflurane"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Xenon has the lowest blood-gas partition coefficient (0.115), making it the least soluble in blood and resulting in the fastest induction and emergence.\n• Methoxyflurane has the highest blood-gas partition coefficient (12), resulting in the slowest induction and recovery."
+  },
+  {
+    "id": 5,
+    "question": "What is the rationale for choosing an inhaled anesthetic with the lowest MAC value?",
+    "options": [
+      "Fastest induction and recovery",
+      "Highest potency",
+      "Slowest inducton and recovery",
+      "Lowest potency"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Minimum Alveolar Concentration (MAC) is inversely proportional to potency.\n• A drug with a lower MAC value requires fewer molecules to achieve anesthesia, therefore having higher potency."
+  },
+  {
+    "id": 6,
+    "question": "According to Meyer Overton rule, which of the following is related to the potency of an anesthetic?",
+    "options": [
+      "Solubility in blood",
+      "Solubility in lipid",
+      "Blood- gas partition coefficient",
+      "Minimum Alveolar Concentration"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The Meyer-Overton rule states that the potency of an anesthetic agent is directly proportional to its lipid solubility.\n• Anesthesia occurs when a sufficient number of anesthetic molecules dissolve into the lipid cell membrane."
+  },
+  {
+    "id": 7,
+    "question": "At what concentration does the administration of an inhaled general anesthetic prevent movement in response to noxious stimuli in 50% of the population?",
+    "options": [
+      "3 % decrease per decade",
+      "3% increase per decade",
+      "6% decrease per decade",
+      "6% increase per decade"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Minimum Alveolar Concentration (MAC) decreases by approximately 6% per decade of life after young adulthood.\n• This reduction is attributed to age-related changes in neurotransmitter sensitivity and reduced neuronal function."
+  },
+  {
+    "id": 8,
+    "question": "In which of the following patients would a lower amount of inhalational anesthetic be administered?",
+    "options": [
+      "1 only",
+      "2, 3 only",
+      "3 only",
+      "3, 4 only"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Minimum Alveolar Concentration (MAC) is decreased in pregnancy and hypercalcemia, meaning these patients require a lower dose of inhalational anesthetics.\n• Chronic alcoholism, infants, and cocaine abuse are associated with increased MAC requirements."
+  },
+  {
+    "id": 9,
+    "question": "Your senior asks you to administer oxygen to a patient in order to avoid diffusion hypoxia. When is this phenomenon observed during anesthesia?",
+    "options": [
+      "Induction with halothane",
+      "Induction with nitrous oxide",
+      "Recovery from halothane",
+      "Recovery from nitrous oxide"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Diffusion hypoxia occurs during the recovery phase from nitrous oxide anesthesia.\n• Because nitrous oxide has low blood solubility, it rapidly diffuses from the blood into the alveoli, diluting alveolar oxygen and carbon dioxide if room air is breathed exclusively."
+  },
+  {
+    "id": 10,
+    "question": "While setting up the anesthesia cart in the morning, you note the technician shifting a blue-colored cylinder to the operation theatre. Which of the following is a false statement about the gas present in the cylinder?",
+    "options": [
+      "It is least potent",
+      "It shows second gas effect",
+      "It decreases cerebral metabolic rate",
+      "It is an NMDA receptor antagonist"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A blue cylinder contains nitrous oxide, which is an NMDA receptor antagonist and shows the second gas effect with a MAC of 104% (making it the least potent).\n• Nitrous oxide actually increases cerebral metabolic rate, cerebral blood flow, and intracranial pressure, making it unsuitable for neuroanesthesia."
+  },
+  {
+    "id": 11,
+    "question": "A polytrauma patient with the given x-ray finding is being taken up for damage control surgery. Which of the following inhalational agents should be avoided in her?",
+    "options": [
+      "Halothane",
+      "Sevoflurane",
+      "Desflurane",
+      "Nitrous oxide"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical scenario and findings suggest a pneumothorax.\n• Nitrous oxide is significantly more soluble in blood than nitrogen, causing it to diffuse into and expand closed air-containing spaces like a pneumothorax, leading to dangerous pressure increases."
+  },
+  {
+    "id": 12,
+    "question": "In which of the following patients can you safely administer nitrous oxide?",
+    "options": [
+      "A 40-year-old man with sigmoid volvulus",
+      "A 32-year-old man undergoing tympanic membrane grafting",
+      "A 56-year-old woman posted for vitreoretinal surgery",
+      "A 16-year-old girl undergoing tooth extraction"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Nitrous oxide must be avoided in conditions where expanding air pockets cause complications, such as bowel obstruction, middle ear surgery, and intraocular air bubbles.\n• Tooth extraction lacks these specific closed-space expansion risks, making nitrous oxide safe to use with oxygen."
+  },
+  {
+    "id": 13,
+    "question": "Which anesthetic agent does not undergo metabolism in our body?",
+    "options": [
+      "Halothane",
+      "Sevoflurane",
+      "Methoxyflurane",
+      "Nitrous oxide"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Nitrous oxide is eliminated unchanged via the lungs and does not undergo significant biotransformation or metabolism in the human body.\n• In contrast, halogenated agents undergo varying degrees of hepatic metabolism."
+  },
+  {
+    "id": 14,
+    "question": "During the pre-anesthetic evaluation of a young woman planned for surgery, the following findings are described in the peripheral smear. Which inhalational anesthetic agent should be avoided to prevent neurological symptoms of this disease from developing?",
+    "options": [
+      "Nitrous oxide",
+      "Halothane",
+      "Isoflurane",
+      "Desflurane"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The peripheral smear findings (macro-ovocytes, hypersegmented neutrophils) indicate megaloblastic anemia, likely due to vitamin B12 deficiency.\n• Nitrous oxide oxidizes the cobalt atom in vitamin B12, inhibiting methionine synthetase and worsening bone marrow suppression or precipitating subacute combined degeneration of the cord."
+  },
+  {
+    "id": 15,
+    "question": "A 42-year-old obese woman is posted for a revision laparotomy surgery. She gives a history of jaundice following the previous surgery. Which drug should be avoided in her?",
+    "options": [
+      "Nitrous oxide",
+      "Xenon",
+      "Halothane",
+      "Sevoflurane"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Halothane can trigger immune-mediated severe hepatic necrosis (halothane hepatitis), particularly in middle-aged obese women with previous halothane exposure.\n• A history of unexplained postoperative jaundice strongly contraindicates re-exposure to halothane."
+  },
+  {
+    "id": 16,
+    "question": "A patient with a prior history of halothane hepatitis is now scheduled for a surgery. Which would be the inhalational agent of choice in this patient?",
+    "options": [
+      "Halothane",
+      "Isoflurane",
+      "Desflurane",
+      "Sevoflurane"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Sevoflurane is an excellent inhalational agent of choice for patients with a history of halothane hepatitis because it does not undergo the same trifluoroacetylation pathways that trigger immune-mediated hepatic injury.\n• Halothane metabolites form covalent bonds with hepatic proteins, resulting in severe hepatotoxicity."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following statements is false regarding halothane?",
+    "options": [
+      "Maximum decrease in cardiac output",
+      "Contraindicated in pheochromocytoma",
+      "Can trigger malignant hyperthermia",
+      "Contraindicated in asthmatics"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Halothane is not contraindicated in asthmatics; in fact, it is a potent bronchodilator and has historically been used for asthma induction.\n• Halothane causes significant myocardial depression, sensitizes the heart to catecholamines, and can trigger malignant hyperthermia."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following agents does not liberate fluoride?",
+    "options": [
+      "Methoxyflurane",
+      "Halothane",
+      "Sevoflurane",
+      "Isoflurane"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Halothane metabolism does not release inorganic fluoride ions under normal circumstances.\n• Methoxyflurane, sevoflurane, and isoflurane all undergo defluorination pathways that liberate fluoride ions, with methoxyflurane producing the highest nephrotoxic levels."
+  },
+  {
+    "id": 19,
+    "question": "A 32-year-old man presents with recurrent episodes of headache, palpitation, and sweating. His BP is 160/100 mm Hg and heart rate is 130/min. 24-hour urinary metanephrines are elevated and CT abdomen shows a right suprarenal mass. He is scheduled for surgery. Which inhalational anesthetic is contraindicated in him?",
+    "options": [
+      "Nitrous oxide",
+      "Halothane",
+      "Desflurane",
+      "Sevoflurane"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical presentation and laboratory findings are indicative of pheochromocytoma, a catecholamine-secreting tumor.\n• Halothane sensitizes the heart to the arrhythmogenic effects of epinephrine and can provoke severe arrhythmias in these patients.\n• Other drugs to avoid include succinylcholine, ketamine, pancuronium, atracurium, and tubocurarine."
+  },
+  {
+    "id": 20,
+    "question": "A patient was taken up for surgery and was administered an inhalational agent for anesthesia. Suddenly his heart rate dropped from 94/min to 58/min. Which anesthetic agent was most likely administered?",
+    "options": [
+      "Halothane",
+      "Desflurane",
+      "Enflurane",
+      "Isoflurane"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Halothane induces marked bradycardia and causes the maximum reduction in cardiac output.\n• It acts by blunting the baroreceptor reflex in the carotid sinus and aortic arch and directly depressing myocardial contractility.\n• Unlike halothane, other agents like isoflurane tend to preserve or reflexively increase heart rate."
+  },
+  {
+    "id": 21,
+    "question": "Which inhalational anesthetic agent causes the maximum decline in hepatic blood flow?",
+    "options": [
+      "Isoflurane",
+      "Desflurane",
+      "Sevoflurane",
+      "Halothane"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• All volatile anesthetics decrease hepatic blood flow, but halothane causes the most significant reduction.\n• This is primarily mediated via hepatic artery vasoconstriction, increased hepatic arterial resistance, and a major drop in cardiac output.\n• Isoflurane and sevoflurane best preserve hepatic arterial buffer response (HABF) and hepatic oxygen delivery compared to halothane."
+  },
+  {
+    "id": 22,
+    "question": "A primigravida developed postpartum hemorrhage 45 minutes after delivery. She has a history of a myomectomy done 2 years prior. The obstetrician suspects placenta accentuariata and requests the anesthesiologist to administer an inhaled drug for uterine relaxation. Which of the following agents can be used in this scenario?",
+    "options": [
+      "Ether",
+      "Chloroform",
+      "Nitrous oxide",
+      "Halothane"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Halothane and other halogenated volatile anesthetics have potent relaxant effects on the uterine muscle.\n• It is useful clinically when uterine relaxation is temporarily required for intrauterine fetal manipulation or retained placenta removal.\n• However, its routine use during labor can prolong delivery and significantly increase postpartum bleeding risk."
+  },
+  {
+    "id": 23,
+    "question": "The second gas effect is seen with which anesthetic?",
+    "options": [
+      "Cyclopropane",
+      "Nitrous oxide",
+      "Ether",
+      "Methoxyflurane"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The second gas effect occurs during the induction phase when using high concentrations of nitrous oxide.\n• Because nitrous oxide is absorbed rapidly into the pulmonary circulation, it concentrates remaining alveolar gases, accelerating the uptake of a second concurrent volatile agent."
+  },
+  {
+    "id": 24,
+    "question": "What is the incidence of halothane hepatitis?",
+    "options": [
+      "1 in 200",
+      "1 in 350",
+      "1 in 20, 000",
+      "1 in 35, 000"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The estimated incidence of halothane hepatitis is approximately 1 in 35,000 exposures.\n• It is an immune-mediated hepatic injury triggered by antibodies against trifluoroacetyl chloride, a reactive metabolite of halothane.\n• It carries a high mortality rate of 50-75% and risk factors include multiple short-interval exposures and middle-aged obese females."
+  },
+  {
+    "id": 25,
+    "question": "On administration of which of the following inhaled anesthetics can megaloblastic anemia occur as an adverse effect?",
+    "options": [
+      "Halothane",
+      "Nitrous oxide",
+      "Sevoflurane",
+      "Desflurane"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Nitrous oxide oxidizes the cobalt atom of vitamin B12, inhibiting methionine synthetase and thymidylate synthetase.\n• This interference halts DNA synthesis, leading to bone marrow depression and megaloblastic changes after prolonged exposure (2 to 6 hours or more).\n• Other associated adverse effects include subacute combined degeneration of the cord (SACD), peripheral neuropathy, and teratogenicity."
+  }
+]

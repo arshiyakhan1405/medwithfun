@@ -1,0 +1,243 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is true regarding PET scans?",
+    "options": [
+      "It uses gamma emitting radioisotope",
+      "It is used for 2D image reproduction",
+      "Lead collimators are used",
+      "It can be used for hybrid imaging"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• PET is a nuclear medicine imaging technique that provides both metabolic (PET) and cross-sectional anatomic (CT) information for hybrid imaging.\n• It measures positron-emitting radioisotopes to visualize functional processes in the body.\n• Unlike CT and MRI, it relies on the principle that tumor cells have a high metabolic rate compared to normal tissues."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following is the principle of PET scan?",
+    "options": [
+      "Single photon peak at 511 keV",
+      "Dual photon peak at 511 keV",
+      "Single photon peak at 211 keV",
+      "Dual photon peak at 211 keV"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• PET scans are based on the principle of production of a dual photon peak at 511 keV.\n• During a PET scan, positron-emitting radionuclide tracers decay in the body, releasing positrons that annihilate with electrons.\n• This annihilation results in two high-energy photons traveling in opposite directions, each with an energy of 511 keV."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following compounds are used in PET scan?",
+    "options": [
+      "Fluorodeoxyglucose",
+      "Technetium pertechnate",
+      "Thallous chloride",
+      "Gallium citrate"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Fluorodeoxyglucose (FDG) is a glucose analogue used in PET imaging, injected intravenously.\n• It is taken up by metabolically active cells and undergoes phosphorylation to FDG-6-phosphate.\n• Since it cannot undergo further metabolism, it accumulates within tumor cells and is detected by the PET scanner."
+  },
+  {
+    "id": 4,
+    "question": "While performing a PET-CT scan, uptake in which of the following areas is likely to be a false positive?",
+    "options": [
+      "Urinary bladder",
+      "Testes",
+      "Pancreas",
+      "Lymph nodes"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The urinary bladder shows normal physiological uptake on 18F-FDG PET-CT as FDG is excreted via the renal system.\n• Other areas of normal physiological uptake include brain tissue, skeletal muscle, myocardium, GI tract, brown fat, thymus, and bone marrow.\n• Recognizing these normal variants prevents false positives in oncologic imaging."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following is not a device used to image gamma radiation in scintigraphy?",
+    "options": [
+      "Gamma camera",
+      "Scintillation camera",
+      "Anger camera",
+      "Photon camera"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A photon camera is not a device used in scintigraphy.\n• A gamma camera, also called a scintillation or Anger camera, is used to image gamma radiation-emitting radioisotopes in nuclear medicine."
+  },
+  {
+    "id": 6,
+    "question": "Among the following, which isotope is used in nuclear scanning?",
+    "options": [
+      "Tc-99m",
+      "I-125",
+      "Cs-137",
+      "Ir-192"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Technetium-99m (Tc-99m) is the most frequently used radioisotope in nuclear imaging.\n• It emits gamma rays from the targeted tissue or organ, which are detected by a gamma camera.\n• Iodine-125, caesium-137, and iridium-192 are typically used in radiotherapy."
+  },
+  {
+    "id": 7,
+    "question": "An 84-year-old man has been diagnosed with Alzheimer's disease. Which of the following can be used to assess his cerebral perfusion?",
+    "options": [
+      "Tc-HMPAO SPECT",
+      "In-111 DTPA",
+      "Tc-99m MIBI",
+      "Tl-201 scintigraphy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Tc-HMPAO SPECT is used to assess cerebral perfusion and typically shows reduced perfusion in the temporoparietal region in Alzheimer's disease.\n• In-111 DTPA assesses CSF flow, Tc-99m MIBI is used for parathyroid scintigraphy, and Tl-201 is used for myocardial perfusion scanning."
+  },
+  {
+    "id": 8,
+    "question": "An oncologist orders a bone scan to assess for bony metastases in a 49-year-old woman with breast cancer. The radioactive isotope of which of the following is used?",
+    "options": [
+      "Phosphorous",
+      "Iridium",
+      "Technetium",
+      "Gallium"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Technetium-99m tagged with methyl diphosphonate (MDP) is used for bone scans.\n• MDP adsorbs into hydroxyapatite crystals and accumulates in areas of active bone formation.\n• Phosphorous-32 and Iridium-192 are used in radiotherapy."
+  },
+  {
+    "id": 9,
+    "question": "A 48-year-old woman who underwent a renal transplant 4 months ago comes for follow-up. Which of the following would you perform to assess her renal function?",
+    "options": [
+      "Tc 99m DMSA",
+      "Tc 99m DTPA",
+      "Tc 99m MAG3",
+      "Captopril DTPA"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Tc-99m MAG3 scan is used to evaluate renal transplant function and can detect transplant obstruction or acute rejection showing diminished flow.\n• MAG3 is eliminated through both glomerular filtration and tubular secretion, making it ideal for impaired renal function.\n• DMSA is used for renal cortex evaluation and DTPA for GFR measurement."
+  },
+  {
+    "id": 10,
+    "question": "Technetium 99m labeled RBC scan is useful in which of the following patients?",
+    "options": [
+      "2, 3, 4",
+      "2, 3, 5",
+      "1, 4, 5",
+      "1, 3, 4"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Tc-99m labeled RBC scans are useful for assessing cardiac function in CHF, occult gastrointestinal bleeding, vascular lesions like hepatic hemangiomas, and ectopic splenic tissue.\n• They are not typically used for inflammatory bowel disease or standard tumor localization."
+  },
+  {
+    "id": 11,
+    "question": "A DMSA scan can be performed in all of the following cases except:",
+    "options": [
+      "To look for renal scarring in a child with vesicoureteric reflux",
+      "To evaluate a patient with a duplex renal collecting system",
+      "To assess renal perfusion in a man with renal artery stenosis",
+      "To confirm the presence of an ectopic kidney in a patient"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Tc-99m DMSA is a static renal scan used to evaluate renal structure, morphology, scarring, pyelonephritis, and anatomical abnormalities like duplex systems or ectopic kidneys.\n• It cannot be used to measure renal plasma flow or assess renal artery stenosis, which requires dynamic scans like DTPA or MAG3."
+  },
+  {
+    "id": 12,
+    "question": "A 61-year-old stroke patient is scheduled to undergo cerebral perfusion scanning. Which of the following would not be useful?",
+    "options": [
+      "82RbCl",
+      "15O-H2O",
+      "13N-NH3",
+      "18F-FDG"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• 18F-FDG is a glucose analog metabolic tracer used in PET imaging, primarily for oncology and neurology, but it has no role in measuring cerebral blood flow/perfusion directly.\n• Radiotracers used for cerebral perfusion measurement include 82RbCl, 15O-H2O, and 13N-NH3."
+  },
+  {
+    "id": 13,
+    "question": "A 2-year-old child is brought with recurrent episodes of blood in his stool. Meckel's diverticulum is suspected. Which of the following can be used to confirm the diagnosis?",
+    "options": [
+      "Tc pyrophoshate",
+      "Tc 99m DTPA",
+      "Tc 99m MAG3",
+      "Tc 99m pertechnetate"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Tc-99m pertechnetate scan (Meckel scan) is used to confirm the diagnosis of Meckel's diverticulum, particularly in pediatric patients.\n• It has high sensitivity and specificity due to the tracer concentrating in ectopic gastric mucosa within the diverticulum.\n• Other uses include thyroid and testicular imaging."
+  },
+  {
+    "id": 14,
+    "question": "A 60-year-old woman is being evaluated for severe leg and back pain. CBC shows Hb of 7 g/dl and serum creatinine is 2.3 mg/dl. A plain X-ray of her femur reveals the following. A bone scan in this patient would likely show which of the following findings?",
+    "options": [
+      "Hot spots",
+      "Cold spots",
+      "Diffusely increased uptake",
+      "Diffusely decreased uptake"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical picture and lytic bone lesions point toward multiple myeloma.\n• Multiple myeloma typically presents with cold spots on bone scans due to a lack of compensatory osteoblastic activity (unlike osteoblastic metastases which show hot spots)."
+  },
+  {
+    "id": 15,
+    "question": "A 56-year-old man is rushed to the ED with severe chest pain and is diagnosed with acute myocardial infarction. Which of the following can be used to assess the area of infarction in this patient?",
+    "options": [
+      "Thallium-20",
+      "Gallium",
+      "Tc-99m pyrophosphate",
+      "Cobalt-91"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Technetium-99m pyrophosphate is used in hot spot imaging for acute myocardial infarction.\n• It specifically accumulates in the damaged myocardium and areas of necrosis, making the infarct appear as a hot spot."
+  },
+  {
+    "id": 16,
+    "question": "A 40-year-old woman is referred from a PHC for the evaluation of nodular thyroid enlargement. As part of the evaluation, she is planned for a radio uptake scan. Which of the following isotopes is not used in this test?",
+    "options": [
+      "Iodine-123",
+      "Iodine-124",
+      "Tc 99m",
+      "Iodine-127"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Iodine-127 is a stable isotope and is not radioactive, hence not useful for functional thyroid imaging scans.\n• Iodine-123, Iodine-124, and Tc-99m pertechnetate are commonly used in various functional thyroid scans and PET evaluations."
+  },
+  {
+    "id": 17,
+    "question": "A 43-year-old woman presented with recurrent headaches, palpitations, and sweating. Her blood pressure was found to be 170/110 mm Hg. Further testing revealed elevated urinary metanephrines. An MRI was negative. What is the next best step in management?",
+    "options": [
+      "C11 methionine PET",
+      "18F-NaF PET",
+      "Gallium 68 DOTATOC PET",
+      "99mTc pertechnetate scan"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The presentation is suggestive of pheochromocytoma/paraganglioma with a negative MRI.\n• Gallium-68 somatostatin receptor PET (such as Ga-68 DOTATOC) is extremely useful for identifying extra-adrenal pheochromocytomas and neuroendocrine tumors when conventional imaging is negative."
+  },
+  {
+    "id": 18,
+    "question": "Technetium-99m labelled heat-denatured RBCs are used to diagnose pathology in which of the following?",
+    "options": [
+      "Biliary system",
+      "Kidney",
+      "Pulmonary circulation",
+      "Spleen"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Technetium-99m labeled heat-denatured RBC scans are used specifically for splenic assessment, such as identifying accessory spleens or splenic tissue ( splenosis).\n• Denatured RBCs are selectively sequestered and destroyed by the spleen."
+  },
+  {
+    "id": 19,
+    "question": "What is PACS in medical imaging?",
+    "options": [
+      "Planned archiving and communication system",
+      "Planned archiving computerized system",
+      "Picture archiving and communication system",
+      "Picture archiving or computerized system"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Picture archiving and communication system (PACS) is an imaging technology modality that helps in image transmission from the site of image acquisition to multiple different sites at different locations.\n• It is economical (film-less department) and convenient to access multiple modalities (radiographs, CT, MRI, ultrasound) simultaneously at multiple locations within the hospital or across the globe.\n• Digital Imaging and Communications in Medicine (DICOM) is a standard for handling, storing, printing, and transmitting medical imaging."
+  },
+  {
+    "id": 20,
+    "question": "Radioactive iodine uptake scan of a patient showed the following result. This is suggestive of the following conditions?",
+    "options": [
+      "Graves' disease",
+      "Endemic iodine deficiency",
+      "Subacute thyroiditis",
+      "HCG induced thyrotoxicosis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The given image shows low radioactive iodine uptake (RAIU) suggestive of subacute thyroiditis.\n• High RAIU is caused due to Graves' disease, endemic iodine deficiency, and HCG-induced thyrotoxicosis.\n• In non-pregnant, hyperthyroid patients with physical examination suggesting nodular thyroid disease, radioactive iodine should be the initial test to determine the etiology. Pregnancy and breastfeeding are absolute contraindications to radionuclide imaging.",
+    "image": "/images/radiology/ch15_fig1.png"
+  }
+]

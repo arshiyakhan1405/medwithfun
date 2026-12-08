@@ -1,0 +1,278 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is not a vital statistic?",
+    "options": [
+      "Natural growth rate",
+      "Fertility rate",
+      "Sex ratio",
+      "Life expectancy at birth"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Sex ratio is a population statistic, not a vital statistic.\n• Demographic indicators are divided into population statistics (population size, sex ratio, density, dependency ratio) and vital statistics (birth rate, death rate, natural growth rate, life expectancy at birth, mortality rate, fertility rate)."
+  },
+  {
+    "id": 2,
+    "question": "While conducting a demographic study, you need to calculate the total dependency ratio of the study population. Which of the following will you include in the numerator while calculating this?",
+    "options": [
+      "Population under 10 years and above 60 years",
+      "Population under 15 years and above 60 years",
+      "Population under 10 years and above 65 years",
+      "Population under 15 years and above 65 years"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The dependent population includes children below 15 years of age and adults above 65 years of age.\n• The total dependency ratio (societal dependency ratio) is the ratio of combined dependent population to those in the working age group of 15 to 65 years."
+  },
+  {
+    "id": 3,
+    "question": "While studying a community, the researcher found 30% of the population to be below 15 years of age, and 10% was over 65 years of age. What is the total dependency ratio of this population?",
+    "options": [
+      "20.4%",
+      "40%",
+      "66.6%",
+      "50%"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Total population below 15 years = 30%\n• Total population above 65 years = 10%\n• Total population between 15-65 years = 100 - (30 + 10) = 60%\n• Dependency ratio = 100 * (30% + 10%) / 60% = 66.6%"
+  },
+  {
+    "id": 4,
+    "question": "What is potential support ratio?",
+    "options": [
+      "Number of persons aged 15 to 64 per child below 15 years or less",
+      "Number of persons aged 15 to 64 per older person aged 65 or more",
+      "Number of persons aged 15 to 64 per each older person aged >65 and younger person aged <15",
+      "Number of persons aged 15 to 64 per each older person aged >60 and younger person aged <15"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The potential support ratio is the number of persons aged 15 to 64 per one older person aged 65 or more.\n• It is the inverse of the old-age dependency ratio."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following is the major contributor to demographic burden?",
+    "options": [
+      "Increased potential support ratio",
+      "Increased young age dependency ratio",
+      "Decreased fertility rates",
+      "Increased old age dependency ratio"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Demographic burden refers to an increase in the total dependency ratio, mostly caused by an increased old-age dependency ratio.\n• A decline in the dependency ratio, especially the young-age dependency ratio, is a key factor in underlying rapid economic development (demographic bonus)."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following determines the carrying capacity of a population?",
+    "options": [
+      "Population growth rate",
+      "Birth rate",
+      "Fertility rate",
+      "Limiting resource"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Carrying capacity is the number of individuals of a population that can be supported for a given period of time given the resources of that area.\n• Therefore, it is determined by the limiting resources of an area."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following is false about crude birth rate?",
+    "options": [
+      "Simplest measure of fertility",
+      "Unsatisfactory usage",
+      "Age independent",
+      "Numerator includes still births"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Crude birth rate numerator only includes live births and does not include stillbirths.\n• Crude birth rate = Number of live births during the year x 1000 / Estimated mid-year population."
+  },
+  {
+    "id": 8,
+    "question": "As part of the national maternity benefit scheme, you have been tasked with conducting a study in a community of 5000 people. What is the expected number of pregnant women in this community if the crude birth rate is 30 per 1000 people?",
+    "options": [
+      "175",
+      "150",
+      "165",
+      "145"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Crude birth rate of 30 per 1000 means 30 live births per 1000 people.\n• Total population is 5000, so total live births = 5000 x 30/1000 = 150.\n• Adding a 10% correction factor for pregnancy wastage (abortions and stillbirths) = 10 x 150/100 = 15.\n• Total pregnant females = live births + pregnancy wastage = 150 + 15 = 165."
+  },
+  {
+    "id": 9,
+    "question": "According to NFHS-5, what is the sex ratio in India?",
+    "options": [
+      "1037 females per 1000 males",
+      "985 females per 1000 males",
+      "940 females per 1000 males",
+      "1020 females per 1000 males"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• According to NFHS-5 (2019-21), the sex ratio in India is 1020 females per 1000 males, increasing from the 2011 Census value of 940.\n• The sex ratio at birth is 929 females per 1000 males."
+  },
+  {
+    "id": 10,
+    "question": "For a population of 10,000, what does a sex ratio of more than 1000 mean?",
+    "options": [
+      "Males are less than 500",
+      "Females are less than 500",
+      "Males are less than 5000",
+      "Females are less than 5000"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A sex ratio of more than 1000 indicates that there are more females than males in a population.\n• For a total population of 10,000, a sex ratio >1000 means males are less than 5000 (less than half the population)."
+  },
+  {
+    "id": 11,
+    "question": "What is the definition of the net reproduction rate?",
+    "options": [
+      "No. of children that would be born to married women assuming fixed age specific fertility and mortality rate",
+      "No. of girls that would be born to married women assuming fixed age specific fertility and mortality rate",
+      "No. of female children a new born girl will bear during her lifetime assuming fixed age specific fertility and mortality rate",
+      "No. of children a new born girl will bear during her lifetime assuming fixed age specific fertility and mortality rate"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Net reproduction rate (NRR) is defined as the number of daughters a newborn girl will bear during her lifetime assuming fixed age-specific fertility and mortality rates.\n• India aims for an NRR of 1 as it is equivalent to the two-child norm."
+  },
+  {
+    "id": 12,
+    "question": "An epidemiologist would consider the growth of his study population to be inadequate if he found the NRR to be:",
+    "options": [
+      "<1",
+      "=1",
+      ">1",
+      ">2"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• If NRR is less than 1, population growth is considered inadequate.\n• NRR measures the number of daughters a newborn girl will bear during her lifetime under fixed fertility and mortality."
+  },
+  {
+    "id": 13,
+    "question": "What should the net reproductive rate of a population be to attain a 2 child norm?",
+    "options": [
+      "< 1",
+      "1",
+      "< 2",
+      "2"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The net reproductive rate (NRR) should be 1 to attain the 2-child norm."
+  },
+  {
+    "id": 14,
+    "question": "In order to reach the demographic goal of NRR=1, the couple protection rate should exceed?",
+    "options": [
+      "50%",
+      "40%",
+      "70%",
+      "60%"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• To reach NRR=1, the couple protection rate (CPR) should exceed 60%, coinciding with every couple having 2 children."
+  },
+  {
+    "id": 15,
+    "question": "What is the denominator used in the formula for calculating the general fertility rate?",
+    "options": [
+      "Total number of women in the population",
+      "Mid-year population",
+      "Mid-year population of women in the reproductive age group",
+      "Total number of married women in the age group 15 - 45"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The denominator used for the general fertility rate is the mid-year population of women in the reproductive age group (15-49 years)."
+  },
+  {
+    "id": 16,
+    "question": "To assess the effects of the national population policy, data is being collected at the PHC level. You have been asked to submit data regarding the approximate magnitude of completed family size in the population under your PHC. Which of the following indicators will you calculate?",
+    "options": [
+      "General fertility rate",
+      "Total fertility rate",
+      "Gross reproduction rate",
+      "Net reproduction rate"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Total fertility rate is an indicator of the approximate magnitude of completed family size."
+  },
+  {
+    "id": 17,
+    "question": "What is the infant mortality rate in India as per the SRS Statistical Report (2020)?",
+    "options": [
+      "35.2 per 1000 live births",
+      "28 per 1000 live births",
+      "30 per 1000 live births",
+      "32.5 per 1000 live births"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The infant mortality rate (IMR) in India according to the SRS statistical report (2020) is 28 per 1000 live births.\n• As per NFHS-5 (2019-2021), IMR is 35.2 per 1000 live births."
+  },
+  {
+    "id": 18,
+    "question": "Maternal mortality ratio (MMR) for a country is best given as ___________",
+    "options": [
+      "Maternal deaths per 100 live births",
+      "Maternal deaths per 10,000 live births",
+      "Maternal deaths per 100,000 live births",
+      "Maternal deaths per 1,000 live births"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Maternal mortality ratio is the number of maternal deaths in a given period per 100,000 live births during the same period."
+  },
+  {
+    "id": 19,
+    "question": "What is the maternal mortality ratio in India according to the Special Bulletin on Maternal Mortality (2018-2020) based on SRS data?",
+    "options": [
+      "122",
+      "97",
+      "113",
+      "110"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The Maternal Mortality Ratio (MMR) in India according to the Special Bulletin (2018-2020) based on SRS data is 97.\n• MMR is defined as the number of maternal deaths per 100,000 live births.\n• The most common causes of maternal mortality in India are postpartum hemorrhage and infections."
+  },
+  {
+    "id": 20,
+    "question": "While collecting data for the census, which of the following people would you consider to be literate?",
+    "options": [
+      "A person who is able to read, write and understand in any language",
+      "A person who is not able to read or write but can sign legal documents",
+      "A person who is able to speak fluently in his native language but is not able to read or write",
+      "A person who is able to read, but may not be able to write"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A person is considered literate if he or she can read, write, and understand in any language.\n• Simply being able to sign documents or speak a language fluently does not constitute literacy."
+  },
+  {
+    "id": 21,
+    "question": "What is the denominator of the formula used to calculate effective literacy rate?",
+    "options": [
+      "Total mid-year population",
+      "Population aged 7 years or more",
+      "Population less than 15 years of age",
+      "Population aged 18 years or more"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The denominator used to calculate the effective literacy rate is the population aged 7 years or more.\n• Effective literacy rate = (Number of literate persons aged 7 and above * 100) / Population aged 7 and above in a given year.\n• This rate is used in Indian censuses for estimating literacy."
+  },
+  {
+    "id": 22,
+    "question": "You are studying the literacy rate of a community with a total population of 10000. Out of these, there are 2000 children from 0-6 years of age, and 4000 literate individuals above 7 years of age. What is the effective literacy rate of this population?",
+    "options": [
+      "20%",
+      "40%",
+      "50%",
+      "30%"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Population aged 7 years and above = 10000 - 2000 = 8000.\n• Out of these 8000 people, 4000 are literate.\n• Effective literacy rate = (4000 * 100) / 8000 = 50%."
+  },
+  {
+    "id": 23,
+    "question": "Which of the following is false regarding the criteria for an urban Indian city?",
+    "options": [
+      "Having 5000 or more inhabitants",
+      "Having a density of 390 persons per square km",
+      "At least half of the adult male population employed in occupations other than agriculture",
+      "Having pronounced urban characteristics"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• In an urban area, at least three-fourths (75%) of the adult male population must be employed in occupations other than agriculture, not half.\n• Urban criteria include: having 5000 or more inhabitants, density of not less than 1000 persons per square mile (390 per square km), and pronounced urban characteristics."
+  }
+]

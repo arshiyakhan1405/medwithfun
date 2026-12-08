@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "question": "What could be the diagnosis of a woman with this appearance on x-ray?",
+    "options": [
+      "Multiple brown tumors",
+      "Fibrous dysplasia",
+      "Multiple enchondromas",
+      "Multiple exostoses"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Multiple enchondromas, also known as Ollier disease, is a skeletal disorder characterized by multiple benign cartilaginous tumors (enchondromas) in the metaphysis of long bones.\n• X-rays typically reveal intralesional calcifications with a characteristic popcorn appearance.\n• When associated with soft tissue hemangiomas, it is known as Maffucci syndrome, which carries an increased risk of malignant transformation (such as chondrosarcoma).",
+    "image": "/images/pyqs/ch251_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "Which of the following is true about the type of fixation shown in the image?",
+    "options": [
+      "Fracture tibia, Illizarow fixator",
+      "Fracture tibia, spanning fixator",
+      "Fracture femur, spanning fixator",
+      "Periarticular fracture of knee, spanning fixator"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The image demonstrates a periarticular fracture of the knee stabilized by a spanning external fixator.\n• Spanning external fixators bridge across a joint to provide temporary stabilization in complex periarticular fractures with severe soft tissue compromise or wound contamination.\n• Definitive internal fixation is usually performed once soft tissue conditions improve.",
+    "image": "/images/pyqs/ch251_fig2.png"
+  },
+  {
+    "id": 3,
+    "question": "A male patient presented with a bone fracture following a road traffic accident. After 2 days he developed dyspnea, petechiae involving the whole body, and a fall in oxygen saturation. What is the likely diagnosis?",
+    "options": [
+      "Fat embolism",
+      "Air embolism",
+      "Venous thromboembolism",
+      "Pulmonary hypertension"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Fat embolism syndrome typically occurs 24 to 72 hours after long bone fractures due to the release of marrow fat globules into the circulation.\n• The classic triad of clinical manifestations includes respiratory distress (hypoxemia), neurological abnormalities (confusion or restlessness), and a petechial rash.\n• Management is largely supportive, focusing on adequate oxygenation and stabilization."
+  },
+  {
+    "id": 4,
+    "question": "An intrauterine scan at the 13th week of pregnancy showed a fetus with multiple long bone fractures. What is commonly associated with this finding?",
+    "options": [
+      "Achondroplasia",
+      "Osteogenesis imperfecta",
+      "Cretinism",
+      "Marfan syndrome"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Osteogenesis imperfecta is a heritable connective tissue disorder primarily caused by abnormal type I collagen production.\n• It is characterized by extreme skeletal fragility leading to multiple recurrent fractures, blue sclera, dentinogenesis imperfecta, and hearing loss.\n• Radiographic hallmarks include wormian bones, slender long bones with multiple fractures, and progressive skeletal deformities."
+  },
+  {
+    "id": 5,
+    "question": "What is the most common complication of this condition, if left untreated?",
+    "options": [
+      "Malunion and stiffness",
+      "Non union and cubitus varus",
+      "Cubitus valgus",
+      "Myositis ossificans"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The question refers to an untreated lateral condyle of the humerus fracture, which commonly leads to a cubitus valgus deformity due to non-union.\n• Long-standing valgus malalignment can stretch the ulnar nerve, potentially causing delayed ulnar nerve palsy.\n• The normal carrying angle of the elbow ranges between 5 to 15 degrees in valgus."
+  },
+  {
+    "id": 6,
+    "question": "A child with a history of recurrent respiratory infections presented with complaints of pain around the knee and a high fever. X-ray shows lytic and sclerotic bone. His peripheral blood smear is shown in the image below. Aspirate from the joint will most likely show:",
+    "options": [
+      "Staphylococcus aureus",
+      "Escherichia coli",
+      "Salmonella",
+      "Streptococcus"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The peripheral blood smear shows findings indicative of sickle cell anemia (such as sickled erythrocytes).\n• Patients with sickle cell disease are predisposed to bone infarcts and are uniquely susceptible to developing acute osteomyelitis caused specifically by Salmonella species alongside Staphylococcus aureus.\n• Joint aspiration in this clinical setting helps isolate the causative pathogen for targeted antibiotic therapy.",
+    "image": "/images/pyqs/ch251_fig3.png"
+  },
+  {
+    "id": 7,
+    "question": "A boy falls on the left shoulder joint and presents to the emergency department with shoulder pain. His left elbow is flexed and is supported by the right hand. Which bone might be most likely fractured?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clavicle is one of the most frequently fractured bones in the body, typically resulting from a fall onto an outstretched hand or a direct blow.\n• The middle third (midshaft) of the clavicle is the most common site of fracture due to its anatomical transition and lack of muscular/ligamentous stabilization.\n• Patients present characteristically supporting the injured arm with the opposite hand and holding the elbow flexed to minimize motion.",
+    "image": "/images/pyqs/ch251_fig4.png"
+  }
+]

@@ -1,0 +1,328 @@
+[
+  {
+    "id": 1,
+    "question": "What is the first investigation you would advise to a patient with a large thyroid swelling?",
+    "options": [
+      "Ultrasound of the neck",
+      "FNAC",
+      "Biochemical function of the thyroid",
+      "Radioiodine uptake"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Assessing the biochemical function of the thyroid (Thyroid Function Test or TFT) is the first investigation done in any thyroid condition.\n• TSH is most helpful in determining the management plan, especially in patients with thyroid nodules who clinically appear to be euthyroid."
+  },
+  {
+    "id": 2,
+    "question": "A patient presents with a 2.5 cm neck swelling which is firm, non-tender, and moves on swallowing. TSH, T3, and T4 levels are normal. An ultrasound reports the swelling to be cystic and regular with low suspicion for malignancy. What is the next step in the management of this patient?",
+    "options": [
+      "Perform an fine needle aspiration biopsy",
+      "Perform a Radioiodine uptake test",
+      "Prepare for resection of nodule",
+      "Reassure the patient and monitor periodically"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Fine needle aspiration (FNA) biopsy needs to be performed for further evaluation of the nodule.\n• In cases where the FNAC is inconclusive, tru-cut or open biopsy can be done, though rarely required."
+  },
+  {
+    "id": 3,
+    "question": "FNAC is useful in all types of thyroid cancers except _____",
+    "options": [
+      "Medullary",
+      "Papillary",
+      "Follicular",
+      "Anaplastic"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• FNAC is not useful in the diagnosis of follicular carcinoma of the thyroid as it cannot differentiate between benign and malignant follicular lesions.\n• Trucut biopsy is used to differentiate between them as follicular malignancy is defined by capsular and vascular invasion."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following carcinomas of the thyroid arise from the marked cells?",
+    "options": [
+      "1,4,5",
+      "2,3",
+      "2,3,4",
+      "1,2,3,4"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The cell marked in the image is a follicular cell of the thyroid gland.\n• Papillary, follicular, and anaplastic thyroid carcinoma are all cancers of the follicular epithelium of the thyroid.\n• Hurthle cell carcinoma is a variant of follicular thyroid carcinoma.",
+    "image": "/images/surgery/ch13_fig1.png"
+  },
+  {
+    "id": 5,
+    "question": "What is the most common thyroid malignancy in iodine-deficient regions?",
+    "options": [
+      "Papillary",
+      "Anaplastic",
+      "Follicular",
+      "Medullary"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Follicular thyroid carcinoma is the most common thyroid malignancy in iodine-deficient areas.\n• Papillary thyroid carcinoma is the most common thyroid malignancy in iodine-sufficient areas, children, and radiation-exposed areas."
+  },
+  {
+    "id": 6,
+    "question": "A 58-year-old man with a Thy3 lesion on FNAC was posted for hemithyroidectomy. Histopathology of the frozen section is given below. What is the next step of management?",
+    "options": [
+      "No further procedure is required",
+      "Perform a total thyroidectomy",
+      "Perform RAI ablation",
+      "Perform central neck dissection"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Capsular invasion as seen in the image confirms the presence of follicular carcinoma.\n• Hence, total thyroidectomy is the recommended management when capsular or vascular invasion is identified.",
+    "image": "/images/surgery/ch13_fig2.png"
+  },
+  {
+    "id": 7,
+    "question": "All of the following statements are true about follicular thyroid carcinoma except:",
+    "options": [
+      "Thyroglobulin levels can be used to monitor patients for recurrence",
+      "Hematogenous spread is more common than lymphatic spread",
+      "Osteoblastic bone metastasis is seen",
+      "Mortality rate is twice that of papillary thyroid carcinoma"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Osteolytic bone metastasis is seen in follicular thyroid carcinoma and not osteoblastic lesions.\n• Thyroglobulin trends may be used to monitor patients with differentiated thyroid cancer for a recurrence."
+  },
+  {
+    "id": 8,
+    "question": "A patient with a unilateral thyroid mass was diagnosed to have follicular thyroid carcinoma with involvement of level VI cervical lymph nodes. What is the appropriate management?",
+    "options": [
+      "Hemithyroidectomy with radioactive iodine ablation",
+      "Hemithyroidectomy with lateral neck dissection",
+      "Total thyroidectomy with modified radical neck dissection",
+      "Total thyroidectomy with central neck dissection"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Patients with follicular thyroid carcinoma with level VI lymph node involvement are managed by total thyroidectomy with central neck dissection."
+  },
+  {
+    "id": 9,
+    "question": "A patient presented with a thyroid nodule. The USG showed an irregular hypoechoic mass with microcalcifications. Lymph nodes were not involved. FNAC showed a follicular neoplasm with predominantly Hurthle cells. Intra-op frozen section confirms capsular invasion. What is the most appropriate management?",
+    "options": [
+      "Total thyroidectomy central neck dissection",
+      "Total thyroidectomy",
+      "Hemithyroidectomy",
+      "Hemithyroidectomy with radioiodine ablation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The given clinical scenario is suggestive of Hurthle cell follicular carcinoma. The most appropriate management is total thyroidectomy with prophylactic central neck dissection."
+  },
+  {
+    "id": 10,
+    "question": "A 32-year-old woman came to the surgeon with a thyroid swelling that had developed a year ago. On examination, the swelling was 3 cm in size, firm and immobile. Further, lymphadenopathy was present. A biopsy of the swelling is given below. Which of the following is incorrect regarding management and post-op care in this condition?",
+    "options": [
+      "Calcium supplementation is given post-operatively",
+      "Prophylactic neck dissection is done",
+      "Thyroxine is withheld after the surgery",
+      "Hemithyroidectomy is performed"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Total thyroidectomy with central neck dissection would be the appropriate management because there is lymphadenopathy, although the tumour size is less than 4 cm.\n• Hemithyroidectomy is incorrect for this patient."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following describes lateral aberrant thyroid?",
+    "options": [
+      "Defective development of the fourth pharyngeal pouch",
+      "Metastatic thyroid cancer in lymph nodes",
+      "Hyperplastic growth of thyroid tissue",
+      "Cystic swelling of the thyroglossal duct"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Lateral aberrant thyroid almost always represents metastatic thyroid cancer in lymph nodes situated lateral to the carotid sheath and jugular vein."
+  },
+  {
+    "id": 12,
+    "question": "Which type of thyroid cancer has the best prognosis?",
+    "options": [
+      "Medullary carcinoma",
+      "Follicular carcinoma",
+      "Papillary carcinoma",
+      "Hurthle cell carcinoma"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Patients with papillary thyroid carcinoma have an excellent prognosis with a >95% 10-year survival rate."
+  },
+  {
+    "id": 13,
+    "question": "A 45-year-old man came to the surgery OPD with a midline neck swelling. He does not have any other complaints. The patient had received chemoradiation for Hodgkin's lymphoma nearly 20 years ago. On palpation, the mass is about 3 cm in size, non-tender, hard, fixed, and seems to arise from the right lobe of the thyroid. TSH levels were raised. A radioiodine uptake study showed cold nodule. What is the most likely diagnosis?",
+    "options": [
+      "Anaplastic thyroid cancer",
+      "Thyroid lymphoma",
+      "Papillary thyroid cancer",
+      "Medullary thyroid cancer"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The history of radiation therapy to the head and neck for Hodgkin's lymphoma and a cold nodule on radioiodine uptake scan are suggestive of papillary thyroid cancer."
+  },
+  {
+    "id": 14,
+    "question": "A 45-year-old patient presents with diffuse enlargement of the thyroid gland. Laboratory studies reveal low T3, T4, high TSH and the presence of anti-TPO antibodies. FNAC from the gland shows enlarged cells with abundant eosinophilic cytoplasm. Which of the following malignancies is commonly associated with this condition?",
+    "options": [
+      "Follicular carcinoma",
+      "Anaplastic carcinoma",
+      "Thyroid lymphoma",
+      "Hurthle cell carcinoma"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical case scenario is suggestive of Hashimoto's thyroiditis. Thyroid lymphoma or malignant lymphoma is associated with long-standing Hashimoto's thyroiditis."
+  },
+  {
+    "id": 15,
+    "question": "A 72-year-old woman has a history of papillary thyroid carcinoma left untreated for 2 years. She complains that the rapid enlargement in her neck swelling over the last month has made it difficult for her to swallow and talk. What is the most likely diagnosis?",
+    "options": [
+      "Local invasion of the surrounding structures",
+      "Progression to Hurthle cell carcinoma",
+      "Conversion to follicular thyroid cancer",
+      "Anaplastic thyroid cancer"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• An elderly woman with rapidly enlarging neck mass and dysphagia in the setting of an untreated papillary carcinoma suggests a diagnosis of anaplastic thyroid cancer."
+  },
+  {
+    "id": 16,
+    "question": "A 34-year-old woman was brought in a dehydrated state and complains of loose stools. On examination, a tender neck swelling was found which was found to be present for 1 year. Histopathology of the swelling shows the following finding. What is the most likely diagnosis?",
+    "options": [
+      "Medullary thyroid carcinoma",
+      "Systemic amyloidosis",
+      "Thyroid lymphoma",
+      "Papillary thyroid carcinoma"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The given clinical scenario is suggestive of medullary thyroid carcinoma (MTC). Histopathology shows the presence of amyloid deposits derived from altered calcitonin molecules."
+  },
+  {
+    "id": 17,
+    "question": "Choose the substances secreted by medullary thyroid carcinoma:",
+    "options": [
+      "1,2",
+      "2,3,4",
+      "1,3,4,5",
+      "1,2,3,5"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Medullary thyroid tumors secrete calcitonin, serotonin, histaminadases, and CEA (carcinoembryonic antigen)."
+  },
+  {
+    "id": 18,
+    "question": "A patient with medullary thyroid carcinoma is posted for surgery. He is nearly 6.5 ft tall, with a slender build and elongated digits. What is the screening test that should be done pre-operatively?",
+    "options": [
+      "MRI-Brain",
+      "Serum calcium",
+      "Urinary catecholamines",
+      "IGF-1 assay"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• This patient with medullary thyroid carcinoma and features of marfanoid habitus is suggestive of MEN 2B syndrome. Such patients are to be screened for pheochromocytoma by measuring urinary catecholamines."
+  },
+  {
+    "id": 19,
+    "question": "A patient is diagnosed with medullary thyroid carcinoma. Which of the following could be used to screen the rest of her family?",
+    "options": [
+      "Pentagastrin",
+      "Histaminadases",
+      "Prostaglandin E2 and F2 alpha",
+      "Serotonin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Screening for familial MTC has historically used pentagastrin stimulation test.\n• Pentagastrin is a synthetic gastrin analogue that acts on CCK-B/gastrin receptors of C cells to increase basal rate of calcitonin secretion.\n• Medullary thyroid carcinomas secrete calcitonin, CEA, and other peptides like calcitonin gene-related peptide, histaminadases, prostaglandins E2 and F2alpha, and serotonin."
+  },
+  {
+    "id": 20,
+    "question": "A 32-year-old female was diagnosed with medullary thyroid carcinoma. On USG paratracheal lymph node involvement was found. What is the best method of management of this patient?",
+    "options": [
+      "Total thyroidectomy with central neck dissection",
+      "Total thyroidectomy with central neck dissection and RAI ablation",
+      "Total thyroidectomy with modified radical and central neck dissection",
+      "Total thyroidectomy with lateral and central neck dissection"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Medullary thyroid carcinoma with level VI or paratracheal lymph node involvement is managed with total thyroidectomy, central neck dissection, and modified radical neck dissection.\n• Prophylactic neck dissection is not routinely performed in papillary or follicular carcinoma."
+  },
+  {
+    "id": 21,
+    "question": "Prophylactic thyroidectomy is indicated in patients with which of the following features:",
+    "options": [
+      "Long standing thyroglossal cyst",
+      "Marfanoid habitus, multiple neuromas on the lip and familial pheochromocytoma,",
+      "Dense lymphatic infiltration of the thyroid detected on FNAC",
+      "Upregulation of BRAF"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Prophylactic thyroidectomy is indicated in MEN 2B syndrome as they develop medullary thyroid carcinoma.\n• Syndrome manifests with pheochromocytoma, marfanoid habitus, mucosal neuromas, and medullary thyroid cancer.\n• Familial MTC can be inherited as part of familial MTC, MEN 2A or MEN 2B syndromes."
+  },
+  {
+    "id": 22,
+    "question": "What is the most common site of distant metastasis in patients with medullary thyroid carcinoma?",
+    "options": [
+      "Liver",
+      "Bone",
+      "Lung",
+      "Adrenal"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Liver metastasis is the most common distant metastatic site in medullary thyroid carcinoma.\n• Papillary carcinoma most commonly metastasizes to lungs, follicular to bones, medullary to liver, and anaplastic to lungs."
+  },
+  {
+    "id": 23,
+    "question": "Which of the following statements is false about the 8th edition AJCC staging of thyroid neoplasms?",
+    "options": [
+      "In DTC, distant metastasis is IVB",
+      "In staging, age barrier is 55 years",
+      "T3a includes minor extrathyroidal extension",
+      "N1a includes level VI and VII"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Minor extrathyroidal extension detected only on histological examination is removed from the definition of T3 disease and has no impact on T category or overall stage.\n• Age cutoff for staging is increased from 45 to 55 years.\n• In differentiated thyroid cancer, distant metastases in older patients are classified as IVB rather than IVC disease."
+  },
+  {
+    "id": 24,
+    "question": "Which of the following will not be a treatment option for a pregnant patient with papillary thyroid carcinoma?",
+    "options": [
+      "Total Thyroidectomy",
+      "Total Thyroidectomy plus Lymph node dissection",
+      "Radioiodine ablation of thyroid",
+      "Right Hemithyroidectomy"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Radioiodine ablation of thyroid is contraindicated in pregnant women due to risk of radiation exposure to the fetus.\n• Therapeutic uses for radioactive iodine include primary thyrotoxicosis after 45 years, autonomous toxic nodule after 45 years, and follicular carcinoma with distant secondaries after total thyroidectomy."
+  },
+  {
+    "id": 25,
+    "question": "A patient with papillary thyroid carcinoma underwent total thyroidectomy with central neck dissection, a month ago. At present, a whole-body iodine scan is positive. What is the next step in management?",
+    "options": [
+      "Re-exploration of thyroid gland",
+      "Radio-iodine ablation",
+      "USG-neck",
+      "Bi-annual follow-up"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Radio-iodine ablation is undertaken when a whole-body iodine scan is positive after a total thyroidectomy for any differentiated thyroid cancer.\n• TSH levels need to be greatly increased (e.g., by withdrawing thyroxine for 4-6 weeks) to achieve effective uptake.\n• A positive scan indicates residual or metastatic disease; a negative scan means no metastasis and is followed up with serum thyroglobulin, TSH, and USG-neck."
+  },
+  {
+    "id": 26,
+    "question": "A whole-body iodine scan is not useful in patients with which thyroid malignancy?",
+    "options": [
+      "Papillary thyroid cancer",
+      "Anaplastic thyroid cancer",
+      "Medullary thyroid cancer",
+      "Follicular thyroid cancer"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A whole-body iodine scan is not useful for detecting residual thyroid tissue or metastasis in medullary thyroid carcinoma.\n• Medullary thyroid cancer arises from C cells/parafollicular cells derived from neural crest cells, which do not take up iodine.\n• Scans are useful for thyroid tumors derived from follicular cells."
+  },
+  {
+    "id": 27,
+    "question": "Which of the following scales consider the completeness of surgical resection to determine the prognosis of a patient with thyroid cancer?",
+    "options": [
+      "AMES",
+      "AGES",
+      "MACIS",
+      "TNM"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• MACIS scale includes the completeness of original surgical resection, distant metastases, age at presentation, extrathyroidal invasion, and size of the primary lesion.\n• Prognostic indicators scales include AGES, AMES, DAMES, GAMES, TNM staging, and MACIS score."
+  }
+]

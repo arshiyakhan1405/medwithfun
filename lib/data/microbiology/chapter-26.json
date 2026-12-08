@@ -1,0 +1,235 @@
+[
+  {
+    "id": 1,
+    "question": "Which family does yellow fever virus belong to?",
+    "options": [
+      "Arboviridae",
+      "Flaviviridae",
+      "Bunyaviridae",
+      "Picornaviridae"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Yellow fever virus belongs to the Flaviviridae family and the genus Flavivirus.\n• Other important species include dengue virus, Japanese encephalitis virus, Kyasanur forest disease virus, West Nile encephalitis, and Zika virus.\n• Arbovirus is a descriptive term for arthropod-borne viruses, not a taxonomic family."
+  },
+  {
+    "id": 2,
+    "question": "A 10-year-old boy from Uttar Pradesh was rushed to the emergency department with a headache, fever, and blurred vision followed shortly by unresponsiveness to verbal commands. He is suspected to have viral encephalitis. Which of the following transmits this endemic disease?",
+    "options": [
+      "Aedes aegypti mosquito",
+      "Culex mosquito",
+      "Anopheles mosquito",
+      "Mansonia mosquito"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario points to Japanese encephalitis, which is transmitted by Culex mosquitoes (specifically Culex tritaeniorhynchus and Culex vishnui).\n• It is a leading cause of viral encephalitis in children in endemic areas of India.\n• Humans and non-immune individuals act as dead-end hosts."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following is not true about Japanese encephalitis?",
+    "options": [
+      "Transmitted by Culex vishnui",
+      "Pig is the amplifier host",
+      "Man acts as the reservoir",
+      "Vaccinating pigs is helpful in disease control"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Humans are dead-end hosts for the Japanese encephalitis virus, not reservoirs.\n• Pigs act as amplifier hosts, and ardeid birds (herons and egrets) serve as reservoir hosts.\n• Transmission occurs primarily via Culex mosquitoes."
+  },
+  {
+    "id": 4,
+    "question": "A mother brings her 9-month-old child for vaccination against Japanese encephalitis. Which of the following statements is false regarding this vaccine?",
+    "options": [
+      "Two doses are recommended at age 9 months and 18 months",
+      "Inactivated vero cell culture is given 4 weeks apart",
+      "Live vaccine SA 14-14-2 is administered intramuscularly",
+      "The live attenuated vaccine can be given to adolescents"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The live attenuated SA 14-14-2 strain Japanese encephalitis vaccine is administered subcutaneously, not intramuscularly.\n• It is recommended in two doses at ages 9 months and 16-18 months."
+  },
+  {
+    "id": 5,
+    "question": "A patient presents with fever, arthralgia, and pain behind the eyes for 3 days. On examination, she has the following rash. Lab reports show thrombocytopenia and leucopenia. What is the most likely diagnosis?",
+    "options": [
+      "Dengue fever",
+      "Malaria",
+      "Typhoid",
+      "Yellow fever"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The combination of sudden-onset fever, retro-orbital pain, myalgia, arthralgia, and a characteristic rash is classic for dengue fever.\n• The typical rash appears as white islands on a red sea due to erythema with petechiae (breakbone fever).\n• Confirmed by NS1 antigen or IgM antibodies, treated supportively with hydration."
+  },
+  {
+    "id": 6,
+    "question": "A 35-year-old wildlife photographer presents with sudden onset of fever, headache, and myalgia. On examination, you notice gingival bleeds and conjunctival hemorrhages. He recently visited a forest in Karnataka that has a large population of monkeys. Which of these is the vector for the suspected disease?",
+    "options": [
+      "Fleas",
+      "Mite",
+      "Ticks",
+      "Mosquito"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical picture of fever, myalgia, headache, and hemorrhagic manifestations in a traveler to Karnataka suggests Kyasanur Forest Disease (KFD).\n• KFD is transmitted by ticks (Haemophysalis spinigera).\n• Monkeys serve as amplifier hosts, rodents as reservoirs, and humans as accidental hosts."
+  },
+  {
+    "id": 7,
+    "question": "A middle-aged man presents with delirium, fever, jaundice, and a hemorrhagic diathesis. The patient is agitated and has had no urine output in the last 6 hours. On investigation, there is azotemia and elevated liver enzymes. A viral disease with the vector shown below is suspected. Which of the following inclusion bodies may be seen?",
+    "options": [
+      "Henderson-Patterson bodies",
+      "Torres bodies",
+      "Levinthal Cole Lille bodies",
+      "Paschen bodies"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario and vector (Aedes aegypti) point toward yellow fever.\n• Torres bodies are amorphous eosinophilic nuclear inclusions associated with yellow fever.\n• Other inclusion bodies like Negri bodies are seen in rabies, while Guarnieri bodies are seen in smallpox.",
+    "image": "/images/microbiology/ch26_fig1.png"
+  },
+  {
+    "id": 8,
+    "question": "What is the duration of validity of 17D vaccination?",
+    "options": [
+      "1 year",
+      "5 years",
+      "Lifetime",
+      "10 years"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The yellow fever vaccine (17D) provides lifelong validity, beginning 10 days after vaccination per WHO International Health Regulations.\n• It is a live-attenuated vaccine derived from the Asibi strain administered subcutaneously."
+  },
+  {
+    "id": 9,
+    "question": "A pest control technician with a history of fever, vomiting, hematuria, and decreased urine output was diagnosed with hemorrhagic fever with renal syndrome. Which of the following statements is false about the causative virus?",
+    "options": [
+      "Hantaviruses are the natural pathogens of rodents",
+      "Transmission primarily occurs by Culex mosquitoes",
+      "Hantavirus pulmonary syndrome presents with pulmonary edema",
+      "Hantaviruses cause epidemic hemorrhagic fever"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Hantaviruses are rodent-borne viruses transmitted primarily via inhalation of dried rodent excreta (urine, feces, saliva), not by Culex mosquitoes.\n• They cause diseases such as hemorrhagic fever with renal syndrome (HFRS) and hantavirus pulmonary syndrome (HPS)."
+  },
+  {
+    "id": 10,
+    "question": "An epidemic of paralytic poliomyelitis occurs in a non-immune population. Which among the following strains of poliovirus is the most common cause of this?",
+    "options": [
+      "Type 1",
+      "Type 2",
+      "Type 3",
+      "Type 4"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Poliovirus type 1 is the most common cause of paralytic epidemics globally.\n• There are three serotypes of poliovirus: Type 1 (most common and epidemic-causing), Type 2 (eradicated in 2015), and Type 3 (eradicated in 2019)."
+  },
+  {
+    "id": 11,
+    "question": "A 5-year-old girl is brought to the pediatrics OPD with a history of lower-limb paralysis and the following deformity. Which of the following will be the most common form of presentation of this illness?",
+    "options": [
+      "Inapparent infection",
+      "Abortive form",
+      "Paralytic form",
+      "Nonparalytic form"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Inapparent (asymptomatic) infection is the most common presentation of polio, occurring in 90-95% of cases.\n• Paralytic poliomyelitis occurs in less than 1% of infections after a biphasic fever illness.",
+    "image": "/images/microbiology/ch26_fig2.png"
+  },
+  {
+    "id": 12,
+    "question": "A 20-year-old unimmunized patient presents to you with complaints of weakness of lower limbs, inability to pass urine, and fever, for 3 days. His stool samples were sent to the district lab to confirm the diagnosis. Which region of the spinal cord will primarily be affected in these cases?",
+    "options": [
+      "Anterior horn cells",
+      "Posterior horn cells",
+      "Lateral horn cells",
+      "Intermediate column"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Poliovirus selectively targets and destroys the anterior horn cells of the spinal cord, leading to acute flaccid paralysis.\n• Fecal samples are collected for laboratory confirmation following standard AFP surveillance protocols."
+  },
+  {
+    "id": 13,
+    "question": "Which of the following statements is false regarding vaccination against polio?",
+    "options": [
+      "Sabin type has the live attenuated virus",
+      "OPV should not be administered to immunocompromised persons",
+      "Salk vaccine is associated with mutations that lead to reversal of virulence",
+      "Both OPV and IPV induce humoral IgG"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The Salk vaccine (IPV) uses killed virus and has no risk of vaccine-associated paralytic poliomyelitis or virulence reversion.\n• Reversion to virulence is a known rare risk associated with the live-attenuated oral polio vaccine (OPV, Sabin type)."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following strains of poliovirus have been eradicated worldwide?",
+    "options": [
+      "Type 2",
+      "Types 2 and 3",
+      "Types 1 and 3",
+      "Type 3"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Wild poliovirus types 2 and 3 have been eradicated globally.\n• Wild type 2 was declared eradicated in September 2015, and wild type 3 was declared eradicated in October 2019."
+  },
+  {
+    "id": 15,
+    "question": "A 68-year-old woman presented with acute chest pain which was stabbing type in nature. The pain is spasmodic and associated with fever spikes. There's an outbreak of coxsackievirus B in her community. What is the most likely diagnosis?",
+    "options": [
+      "Intercostal neuralgia",
+      "Bornholm disease",
+      "Herpangina",
+      "Pericarditis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Bornholm disease (epidemic pleurodynia) is caused by coxsackievirus B and characterized by paroxysms of acute pleuritic chest pain with fever spikes.\n• The condition is named after the Danish island of Bornholm and typically treated with NSAIDs."
+  },
+  {
+    "id": 16,
+    "question": "A 5-year-old boy presents with headache, fever, and vomiting. On examination, you observe the following. He is diagnosed with herpangina. Which group of viruses causes the same?",
+    "options": [
+      "Enteroviruses",
+      "Rhinoviruses",
+      "Myxoviruses",
+      "Rhabdoviruses"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Herpangina is caused primarily by coxsackie A viruses, which belong to the enterovirus group.\n• It is characterized by small grayish-white papulovesicular lesions on the soft palate, tonsillar pillars, uvula, and posterior pharynx that ulcerate.",
+    "image": "/images/microbiology/ch26_fig3.png"
+  },
+  {
+    "id": 17,
+    "question": "Which of the following organisms causes the following disease?",
+    "options": [
+      "Coxsackievirus",
+      "Human herpes virus 7",
+      "Pox virus",
+      "Molluscum contagiosum"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Hand-foot-and-mouth disease (HFMD) is caused by coxsackievirus (most commonly Coxsackie A16, A9, and enterovirus 71).\n• It presents with vesicular rashes on palms, soles, and oral mucosa, mainly in young children.",
+    "image": "/images/microbiology/ch26_fig4.png"
+  },
+  {
+    "id": 18,
+    "question": "A 60-year-old presented with eye pain, watering of eyes, and increased sensitivity to light. On examination, you see the following. Which of the following viruses can cause this condition?",
+    "options": [
+      "Rhinovirus and Coxsackie A24",
+      "Rhinovirus and Enterovirus-70",
+      "Enterovirus 70 and Adenovirus 3",
+      "Enterovirus-70 and Coxsackie A24"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Acute hemorrhagic conjunctivitis (AHC) is caused mainly by Enterovirus 70 and Coxsackie A24 variant (CA24v).\n• It presents with sudden subconjunctival hemorrhages, eye pain, and lid swelling.",
+    "image": "/images/microbiology/ch26_fig5.png"
+  },
+  {
+    "id": 19,
+    "question": "A 42-year-old woman presented with fever, joint pains, and headache. Chik sign (image given below) is present on the patient's nose. Which of the following vectors transmits the etiological agent?",
+    "options": [
+      "Culex tritaeniorhynchus",
+      "Anopheles culicifacies",
+      "Aedes aegypti",
+      "Aedes albopictus"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Chikungunya presents with sudden onset of fever, crippling joint pain, lymphadenopathy, and conjunctivitis.\n• The fever is typically biphasic with a period of remission after 1-6 days.\n• Nose pigmentation is striking in cases of Chikungunya fever and is termed as Chik sign.\n• Although Chikungunya is transmitted by both Aedes aegypti and Aedes albopictus, Aedes aegypti is considered the primary vector of transmission."
+  }
+]

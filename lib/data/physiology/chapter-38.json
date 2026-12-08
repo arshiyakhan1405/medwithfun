@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "question": "Which scientists were awarded the Nobel Prize for the discovery of insulin?",
+    "options": [
+      "Banting and Best",
+      "Sanger",
+      "Banting and McLeod",
+      "Collip and McLeod"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• In 1921, Frederick Banting and John Macleod worked at the University of Toronto to discover insulin, for which they received the 1923 Nobel Prize in Physiology or Medicine.\n• Banting famously felt that his assistant, Charles Best, should have shared the prize rather than Macleod."
+  },
+  {
+    "id": 2,
+    "question": "For cells of islets of Langerhans, which of the following is correctly matched?",
+    "options": [
+      "–somatostatin",
+      "D- glucagon",
+      "F- pancreatic polypeptide",
+      "A – insulin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The endocrine pancreas consists of islets of Langerhans containing different cell types that secrete distinct hormones with local regulatory effects.\n• Alpha cells secrete glucagon, beta cells secrete insulin and amylin, delta cells secrete somatostatin, and F cells (PP cells) secrete pancreatic polypeptide.\n• Therefore, the correct pairing is F (PP cell) with pancreatic polypeptide."
+  },
+  {
+    "id": 3,
+    "question": "A 21-year-old female is found in a semiconscious state. On initial evaluation, her CBG is 23mg/dL. Her parents tell that the patient is an athlete and was trying to gain weight recently. An evaluation of which of the following will help in establishing a diagnosis?",
+    "options": [
+      "Pancreatic polypeptide",
+      "Glucagon",
+      "Somatostatin",
+      "C peptide"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical presentation strongly suggests surreptitious use of exogenous insulin by an athlete to build muscle, which causes hypoglycemia accompanied by a low C-peptide level.\n• Insulin is synthesized as proinsulin, which is cleaved into insulin and C-peptide in equimolar amounts.\n• Measuring C-peptide helps differentiate endogenous hyperinsulinism (such as an insulinoma, which has high C-peptide) from exogenous insulin overdose (which has low C-peptide)."
+  },
+  {
+    "id": 4,
+    "question": "The half-life of insulin is ______ minutes?",
+    "options": [
+      "1-2",
+      "4-6",
+      "10-12",
+      "12-16"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The plasma half-life of circulating insulin is approximately 4 to 6 minutes.\n• Insulin is primarily degraded by the enzyme insulinase in the liver, and to a lesser extent in the kidneys and muscles.\n• For comparison, the half-life of C-peptide is significantly longer, typically 20 to 30 minutes."
+  },
+  {
+    "id": 5,
+    "question": "A 40-year-old diabetic man is initiated on a new hypoglycemic drug whose mechanism of action is extremely similar to the glucose-mediated insulin release mechanism. Which of the following best represents its mode of action?",
+    "options": [
+      "Closes ATP sensitive K+ channels",
+      "Increases cAMP level in cell",
+      "Participates in carrier mediated transport",
+      "Causes receptor phosphorylation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Glucose-stimulated insulin secretion relies on the closure of ATP-sensitive K+ channels in pancreatic beta cells.\n• Sulfonylureas mimic this exact physiological mechanism by closing ATP-sensitive potassium channels, leading to cell depolarization, calcium influx, and insulin exocytosis.\n• Conversely, diazoxide keeps these channels open to decrease insulin release in conditions like insulinoma."
+  },
+  {
+    "id": 6,
+    "question": "Insulin mainly facilitates glucose uptake in which of the following?",
+    "options": [
+      "Brain",
+      "Skeletal muscle",
+      "RBC",
+      "Kidney"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Insulin promotes glucose entry primarily into skeletal muscle, cardiac muscle, and adipose tissue via insulin-dependent GLUT-4 transporters.\n• In contrast, tissues like the brain (GLUT-1 and GLUT-3), red blood cells (GLUT-1), and kidneys utilize insulin-independent glucose transporters.\n• Insulin also promotes hepatic glucose uptake by increasing glucokinase activity and glycogen synthesis."
+  },
+  {
+    "id": 7,
+    "question": "Insulin acts on glucose metabolism by______",
+    "options": [
+      "↑ facilitated diffusion of glucose",
+      "↓ permeability of glucose across cell membrane",
+      "↑ reabsorption of glucose from renal tubules",
+      "↑ glucose reabsorption from intestine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Insulin stimulates glucose entry into target cells by increasing facilitated diffusion through the recruitment and insertion of GLUT-4 transporters into the cell membrane.\n• This insulin-dependent transport is prominently observed in skeletal muscle, cardiac muscle, and adipose tissues."
+  },
+  {
+    "id": 8,
+    "question": "A 45-year-old diabetic man develops a gradually increasing demand for exogenous subcutaneous insulin therapy for glycemic control. His current insulin requirement is 130 IU/day. Downregulation of which of the following is associated with his condition?",
+    "options": [
+      "GLUT 1",
+      "GLUT 2",
+      "GLUT 3",
+      "GLUT 4"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Insulin resistance is characterized by the downregulation and impaired translocation of GLUT-4 transporters.\n• GLUT-4 is the major insulin-sensitive glucose transporter found in skeletal muscle, cardiac muscle, and adipose tissue.\n• Patients requiring high doses of exogenous insulin (such as greater than 1 unit/kg/day or severely resistant cases exceeding 200 units/day) exhibit significant insulin resistance mechanisms."
+  },
+  {
+    "id": 9,
+    "question": "A 40-year-old man presented with diabetic ketoacidosis. After the initial evaluation, he is started on intravenous insulin therapy via an infusion pump. He is at increased risk of developing which of the following electrolyte abnormalities?",
+    "options": [
+      "Hyperkalemia",
+      "Hypokalemia",
+      "Hypernatremia",
+      "Hyponatremia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Insulin therapy drives potassium into cells by increasing Na-K ATPase activity.\n• This shift leads to a rapid fall in serum potassium (hypokalemia).\n• Serum potassium levels must be monitored frequently during IV insulin infusion."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following increases insulin secretion?",
+    "options": [
+      "Arginine",
+      "Propranolol",
+      "Epinephrine",
+      "K+ depletion"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Arginine stimulates insulin secretion.\n• Beta-adrenergic blockers like propranolol inhibit insulin secretion.\n• Epinephrine has a dominant inhibitory effect on insulin release via alpha-adrenergic mechanisms.\n• Potassium depletion does not increase insulin secretion."
+  },
+  {
+    "id": 11,
+    "question": "Sympathetic stimulation has the following effect on insulin secretion______",
+    "options": [
+      "Inhibition",
+      "Stimulation",
+      "Inhibition followed by stimulation",
+      "No effect"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Sympathetic stimulation and catecholamines typically inhibit insulin secretion primarily through alpha-2 adrenergic receptors.\n• Beta-2 adrenergic stimulation plays a stimulatory role, but the overall sympathetic effect remains inhibitory."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following decreases the secretion of both insulin and glucagon?",
+    "options": [
+      "Epinephrine",
+      "Somatostatin",
+      "↑ blood glucose",
+      "None"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Somatostatin acts as a universal inhibitor, decreasing the secretion of both insulin and glucagon.\n• It is also known as growth hormone inhibitory hormone (GHIH)."
+  },
+  {
+    "id": 13,
+    "question": "Insulin secretion is normally stimulated by______",
+    "options": [
+      "GLP 1",
+      "GLP 2",
+      "VIP",
+      "Adrenergic receptor"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Glucagon-like peptide-1 (GLP-1) and glucose-dependent insulinotropic peptide (GIP) are incretins.\n• Incretins are potent stimulators of insulin secretion released after a meal to prepare for incoming glucose."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following compounds antagonizes the action of insulin?",
+    "options": [
+      "Neuropeptide Y",
+      "Growth Hormone",
+      "Substance P",
+      "Vasoactive Intestinal Peptide (VIP)"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Growth hormone acts as a hyperglycemic hormone and directly antagonizes the metabolic effects of insulin.\n• Other hyperglycemic hormones include glucagon, epinephrine, cortisol, and thyroid hormone."
+  },
+  {
+    "id": 15,
+    "question": "In fetus, the insulin secretion begins by ______(months)",
+    "options": [
+      "5",
+      "3",
+      "7",
+      "9"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• In a fetus, the pancreatic islets are formed in the third month of fetal life.\n• Insulin secretion begins around the 5th month of fetal life."
+  },
+  {
+    "id": 16,
+    "question": "How many parts are there in insulin receptor?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The insulin receptor is a heterotetramer consisting of 4 parts: two extracellular alpha subunits and two transmembrane beta subunits.\n• Binding of insulin to the alpha subunits triggers autophosphorylation of the beta subunits' tyrosine kinase domains."
+  },
+  {
+    "id": 17,
+    "question": "Regarding the action of insulin, which of the following is true?",
+    "options": [
+      "Decreased K+ uptake in adipose tissue",
+      "Increased protein catabolism in Muscle",
+      "Activation of hormone sensitive lipase",
+      "Decreased ketogenesis in liver"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Insulin promotes lipogenesis, protein synthesis, and cellular K+ uptake.\n• Insulin decreases ketogenesis in the liver; its deficiency in Type 1 Diabetes Mellitus leads to diabetic ketosis.\n• It inhibits hormone-sensitive lipase in adipose tissue."
+  },
+  {
+    "id": 18,
+    "question": "On giving a patient insulin, which of the following is expected to occur first?",
+    "options": [
+      "Increased transport of K+ into adipocytes",
+      "Stimulation of protein synthesis",
+      "Activation of glycolysis",
+      "Increase in mRNA for lipolysis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Insulin actions are classified by onset time.\n• Rapid actions (seconds): Increased permeability and transport of glucose, amino acids, and K+ into insulin-sensitive cells.\n• Intermediate actions (minutes): Changes in enzyme activity and protein synthesis.\n• Delayed actions (hours to days): Changes in DNA transcription rates."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following is incorrectly paired?",
+    "options": [
+      "Epinephrine: increased glycolysis",
+      "Insulin: increased protein synthesis",
+      "Glucagon: increased gluconeogenesis",
+      "Thyroxine: decrease blood glucose"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Thyroxine is a diabetogenic hormone that leads to an increase in blood glucose levels.\n• Epinephrine promotes glycogenolysis and glycolysis.\n• Insulin increases protein synthesis and glucose uptake.\n• Glucagon stimulates gluconeogenesis and glycogenolysis."
+  },
+  {
+    "id": 20,
+    "question": "A meal rich in insulin-stimulating amino acids but low in carbohydrates does not cause hypoglycemia because",
+    "options": [
+      "Cortisol in the circulation prevents glucose from entering muscle.",
+      "Glucagon secretion is also stimulated by the meal.",
+      "The amino acids in the meal are promptly converted to glucose.",
+      "Insulin does not bind to insulin receptors if the plasma concentration of amino acids is elevated."
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A meal rich in amino acids such as arginine and alanine stimulates both insulin and glucagon secretion.\n• The concurrent increase in glucagon secretion mobilizes glucose and prevents hypoglycemia."
+  },
+  {
+    "id": 21,
+    "question": "Which of the following would be least likely seen 14 days after a rat is injected with a drug that kills all of its pancreatic β cells?",
+    "options": [
+      "A rise in the plasma H+ concentration",
+      "A rise in the plasma amino acid concentration",
+      "A fall in the plasma amino acid concentration",
+      "A rise in plasma osmolality"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Destruction of beta cells causes insulin deficiency, leading to impaired protein catabolism and increased plasma amino acid concentrations.\n• A fall in plasma amino acid concentration is therefore incorrect and least likely to be seen.\n• Insulin deficiency also causes hyperglycemia, glycosuria, osmotic diuresis, elevated osmolality, and ketoacidosis (rise in plasma H+)."
+  },
+  {
+    "id": 22,
+    "question": "Which of the following is an action of insulin?",
+    "options": [
+      "Activation of liver phosphorylase",
+      "Decreased activity of glucokinase",
+      "Decreased activity of glycogen synthase",
+      "Inhibition of glucose 6-phosphatase"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Insulin promotes glucose uptake and storage in the liver as glycogen.\n• It inactivates liver phosphorylase, increases glucokinase activity, activates glycogen synthase, and inhibits glucose 6-phosphatase."
+  },
+  {
+    "id": 23,
+    "question": "A 30 yr old male presents with recurrent attacks of sweating and dizziness. Further workup reveals hypoglycemia, elevated insulin and C-peptide levels. He is diagnosed with insulinoma and given diazoxide. Which of the following is the mechanism of action of this drug?",
+    "options": [
+      "Opening of the ATP Sensitive K+ channels",
+      "Closing of the ATP Sensitive K+ channels",
+      "Increase in number of GLUT-4 receptors",
+      "Opening of the voltage sensitive Ca2+ channels"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Diazoxide keeps ATP-sensitive K+ channels open, preventing membrane depolarization and decreasing insulin release, making it useful in insulinoma.\n• Conversely, sulfonylureas close ATP-sensitive K+ channels to increase insulin release for diabetes mellitus management."
+  },
+  {
+    "id": 24,
+    "question": "Coma occurs at a glucose level below _____.",
+    "options": [
+      "30 mg/dl",
+      "45 mg/dl",
+      "15 mg/dl",
+      "5 mg/dl"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Severe neuroglycopenic symptoms and coma typically occur when plasma glucose levels fall below 30 mg/dL."
+  },
+  {
+    "id": 25,
+    "question": "Which of the following hormones use receptor tyrosine kinase signalling?",
+    "options": [
+      "Insulin",
+      "TSH",
+      "TRH",
+      "MSH"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Insulin utilizes receptor tyrosine kinase signaling to exert its cellular functions.\n• Other hormones using this system include growth hormone and growth factors like VEGF, PDGF, FGF, and NGF."
+  }
+]

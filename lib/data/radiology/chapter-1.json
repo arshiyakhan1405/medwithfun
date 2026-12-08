@@ -1,0 +1,231 @@
+[
+  {
+    "id": 1,
+    "question": "All among the following are ionizing radiations except:",
+    "options": [
+      "Alpha rays",
+      "Beta rays",
+      "X-rays",
+      "MRI"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• MRI uses magnetic fields and radiofrequency waves, which are non-ionizing.\n• Alpha, beta, and gamma rays as well as X-rays are ionizing radiations.\n• Non-ionizing radiations include radiofrequency waves, UV rays, and microwaves."
+  },
+  {
+    "id": 2,
+    "question": "What is the mechanism of heat loss in modern X-ray tubes?",
+    "options": [
+      "Radiation",
+      "Conduction",
+      "Convection",
+      "Evaporation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Modern X-ray tubes use radiation for heat loss, whereas classical X-ray tubes use conduction.\n• The modern X-ray tube target is made of tungsten + 10% rhenium and the anode rotates."
+  },
+  {
+    "id": 3,
+    "question": "What is the most commonly used active ingredient of an X-ray film?",
+    "options": [
+      "Silver chloride",
+      "Silver bromide",
+      "Silver nitrate",
+      "Silver fluoride"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• X-ray film is coated with a photosensitive emulsion on both sides, most commonly silver bromide.\n• Silver iodide is also used.\n• In routine films both sides are coated, whereas in mammography only one side is coated."
+  },
+  {
+    "id": 4,
+    "question": "How are X-rays produced?",
+    "options": [
+      "When electron beam strikes the nucleus of the atom in the anode",
+      "When electron beam decelerates close to the nucleus of the atom in the anode",
+      "When electron beam reacts with the electromagnetic field",
+      "When electron beam strikes the cathode"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• X-rays are produced when an electron beam decelerates close to the nucleus of the atom in the anode (Bremsstrahlung reaction / continuous spectrum radiation, accounting for 80%).\n• Inner shell interaction produces characteristic spectrum radiation (20%).\n• Energy conversion results in 99% heat and 1% X-ray photons."
+  },
+  {
+    "id": 5,
+    "question": "The photoelectric effect can be best described as an interaction between:",
+    "options": [
+      "High energy incident photon and the inner shell electron",
+      "Low energy incident photon and the outer shell electron",
+      "High energy incident photon and the outer shell electron",
+      "Low energy incident photon and the inner shell electron"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The photoelectric effect is an interaction between a low to intermediate energy X-ray beam and the inner shell electron.\n• It is the primary method by which contrast is developed in diagnostic radiography, allowing tissue differentiation on X-ray film.\n• Very low-energy X-rays cannot produce it, and high-energy X-rays undergo Compton effect instead."
+  },
+  {
+    "id": 6,
+    "question": "What is an X-ray artifact?",
+    "options": [
+      "A radiolucent area",
+      "An abnormal opacity that corresponds to an anatomic structure",
+      "Produced when patient moves during the shoot",
+      "A normal opacity which disappears in stored radiographs"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• X-ray artifacts are usually produced by patient movement during the shoot, improper handling of films, or errors while processing.\n• An artifact is any opacity on a radiograph that does not correspond to an actual anatomic structure."
+  },
+  {
+    "id": 7,
+    "question": "What are the walls of the CT scanner rooms coated with?",
+    "options": [
+      "Lead",
+      "Glass",
+      "Tungsten",
+      "Iron"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Lead is the most common agent used in modern construction for radiation shielding due to high density and atomic number.\n• Lead aprons used for safeguarding from scattered radiation have a thickness of 0.5 mm (0.25 - 0.5 mm)."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following investigations is best to detect calcification?",
+    "options": [
+      "X-ray",
+      "USG",
+      "CT",
+      "MRI"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• CT is the best investigation to detect calcification.\n• It is also used to diagnose acute bleeds.\n• Calcification and blood appear bright on CT."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following is a water soluble contrast?",
+    "options": [
+      "Iohexol",
+      "Barium",
+      "Bromium",
+      "Calcium"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Iohexol is a nonionic, water-soluble radiographic contrast medium.\n• It is used to visualize arteries, veins, ventricles of the brain, the urinary system, and joints."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following is an iso-osmolar contrast media?",
+    "options": [
+      "Omnipaque",
+      "Optiray",
+      "Ioxaglate",
+      "Iodixanol"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Iodixanol has an osmolarity of 300 mOsm which is iso-osmolar to plasma.\n• It is a non-ionic dimer with an iodine:particle ratio of 6:1."
+  },
+  {
+    "id": 11,
+    "question": "What is the technological basis of a spiral CT?",
+    "options": [
+      "Gantry",
+      "Slip ring",
+      "Multi detectors",
+      "Couch"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Spiral CT is based on the slip ring technology.\n• The slip ring allows simultaneous movement of the patient and continuous rotation of the X-ray tube without cable wind-up limitations."
+  },
+  {
+    "id": 12,
+    "question": "Cardiac CT is done in which phase?",
+    "options": [
+      "Early systole",
+      "Mid systole",
+      "Mid diastole",
+      "Early diastole"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A cardiac CT is done in mid-diastole assisted by synchronous ECG gating.\n• The least cardiac motion occurs during diastole when ventricles are passively filling."
+  },
+  {
+    "id": 13,
+    "question": "Identify the heart chamber marked in the given image.",
+    "options": [
+      "Right atrium",
+      "Right ventricle",
+      "Left ventricle",
+      "Left atrium"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Transverse CT images are viewed from the foot end of the supine patient.\n• The right side of the patient corresponds to the left-hand side of the observer.\n• The marked structure in the CT image is the left ventricle.",
+    "image": "/images/radiology/ch1_fig1.png"
+  },
+  {
+    "id": 14,
+    "question": "What does the Hounsfield unit depend on?",
+    "options": [
+      "Mass density",
+      "Effective atomic number",
+      "Attenuation co-efficient",
+      "Particle velocity"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Hounsfield unit (HU) depends on the linear attenuation co-efficient of the tissue.\n• Attenuation is the reduction of intensity of an X-ray beam as it traverses matter.\n• Cortical bone is +1000 HU, water is 0 HU, air is -1000 HU."
+  },
+  {
+    "id": 15,
+    "question": "Hounsfield unit is zero for which of the following?",
+    "options": [
+      "Air",
+      "Water",
+      "Fat",
+      "Dense bone"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Water is arbitrarily assigned a value of zero HU.\n• Bone and acute hemorrhage appear white, while air and fat appear black on CT."
+  },
+  {
+    "id": 16,
+    "question": "What is the investigation of choice in a patient with suspected calcaneal fracture?",
+    "options": [
+      "X-ray",
+      "CT",
+      "MRI",
+      "USG"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• For a calcaneal fracture, CT is the investigation of choice.\n• CT is best for assessing the bone cortex, whereas MRI is best for stress fractures or occult fractures."
+  },
+  {
+    "id": 17,
+    "question": "A patient presented with breathlessness and pleuritic chest pain. D-dimer levels were elevated and pulmonary embolism was suspected. What is the next best investigation?",
+    "options": [
+      "MRI",
+      "V/Q scan",
+      "Plain CT",
+      "CT angiography"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Pulmonary CT angiography is the investigation of choice for pulmonary embolism.\n• V/Q scan is done in pregnant women.\n• CT angiography demonstrates filling defects in pulmonary arteries."
+  },
+  {
+    "id": 18,
+    "question": "What is the initial investigation for evaluating a patient suspected to have an aortic dissection?",
+    "options": [
+      "CT",
+      "MRI",
+      "USG",
+      "PET scan"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• CT is the initial investigation for aortic dissection as it is more widely available and takes shorter time compared to MRI.\n• MRI is highly accurate but usually confined to cases of severe renal insufficiency or iodinated contrast contraindication."
+  },
+  {
+    "id": 19,
+    "question": "A 23-year-old man was brought to the casualty with a head injury following an RTA. What is the investigation of choice for this patient?",
+    "options": [
+      "Non-contrast CT",
+      "Diffusion weighted MRI",
+      "MR angiography",
+      "Contrast enhanced CT"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Non-contrast CT (NCCT) is the initial and preferred investigation of choice to identify acute intracranial bleed and acute head injury.\n• NCCT is also the best choice for assessing brain hemorrhage and calcification.\n• For other detailed neurological lesions and soft tissue evaluations, MRI is the investigation of choice."
+  }
+]

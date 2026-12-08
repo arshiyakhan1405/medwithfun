@@ -1,0 +1,278 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following inhaled anesthetics is the induction agent of choice in a patient planned for surgery under GA?",
+    "options": [
+      "Halothane",
+      "Sevoflurane",
+      "Desflurane",
+      "Nitrous oxide"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Sevoflurane is non-pungent and has a low blood-gas solubility (0.65), allowing for a smooth and rapid induction of anesthesia.\n• Halothane has high blood gas solubility, leading to slower induction.\n• Desflurane and isoflurane are airway irritants and can precipitate laryngospasm, making them unsuitable for induction.\n• Nitrous oxide has a high MAC value (104%), making it the least potent inhaled anesthetic."
+  },
+  {
+    "id": 2,
+    "question": "A 7-year-old boy is posted for laparoscopic appendectomy. Which of the following inhalational agents is preferred for induction?",
+    "options": [
+      "Halothane",
+      "Isoflurane",
+      "Sevoflurane",
+      "Desflurane"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Sevoflurane is the agent of choice for pediatric inhalational induction.\n• Both halothane and sevoflurane provide a smooth induction, but sevoflurane has a greater therapeutic index.\n• Isoflurane and desflurane are airway irritants that can precipitate laryngospasm and coughing, so they are reserved for maintenance."
+  },
+  {
+    "id": 3,
+    "question": "Which inhaled anesthetic has the maximum global warming potential?",
+    "options": [
+      "Nitrous oxide",
+      "Sevoflurane",
+      "Isoflurane",
+      "Desflurane"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Desflurane has the highest global warming potential (GWP) among volatile anesthetics.\n• Order of GWP: Nitrous oxide < Isoflurane < Sevoflurane < Desflurane (maximum).\n• Xenon has no greenhouse effect or ozone depletion.\n• Although desflurane has a much higher GWP factor than nitrous oxide, N2O contributes the most to climate impact globally due to vastly larger consumption volumes."
+  },
+  {
+    "id": 4,
+    "question": "A 39-year-old woman is posted for resection of an intracranial tumor. Which inhalational anesthetic is most suitable in this case?",
+    "options": [
+      "Halothane",
+      "Sevoflurane",
+      "Isoflurane",
+      "Desflurane"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Sevoflurane is the inhalational agent of choice for neurosurgery in patients with elevated intracranial pressure (intracranial tumor).\n• Sevoflurane best preserves cerebral blood flow autoregulation and produces limited vasodilatation compared to other agents.\n• Vasodilating potency order: halothane > enflurane > desflurane > isoflurane > sevoflurane."
+  },
+  {
+    "id": 5,
+    "question": "Which anesthetic agent is to be avoided in patients diagnosed with epilepsy?",
+    "options": [
+      "Halothane",
+      "Enflurane",
+      "Nitrous oxide",
+      "Sevoflurane"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Enflurane is contraindicated in patients with a history of seizures, cerebrovascular disease, or head injuries.\n• Enflurane is the most epileptogenic inhalational anesthetic, increasing seizure activity especially with hypocapnia.\n• Epileptogenic potential order: enflurane > isoflurane > desflurane > halothane > sevoflurane."
+  },
+  {
+    "id": 6,
+    "question": "An elderly male patient is scheduled to undergo an elective procedure. What is the choice of inhalational anesthetic you will consider for him?",
+    "options": [
+      "Halothane",
+      "Desflurane",
+      "Isoflurane",
+      "Sevoflurane"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Desflurane is an ideal inhalational agent in the elderly as it is rapidly eliminated and undergoes minimal metabolism.\n• It produces very low fluoride ion release (about 5 µm), making it safe for patients with potential renal compromise."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following is the inhalational agent of choice for general anesthesia in asthmatic patients?",
+    "options": [
+      "Desflurane",
+      "Sevoflurane",
+      "Halothane",
+      "Isoflurane"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Sevoflurane is preferred in asthmatics due to its potent bronchodilating effect.\n• Although halothane also bronchodilates, sevoflurane has a greater therapeutic index and lacks halothane's cardiac sensitization risks to adrenaline."
+  },
+  {
+    "id": 8,
+    "question": "A middle-aged man with liver cirrhosis is posted for surgery. Which would be the inhalational anesthetic agent of choice?",
+    "options": [
+      "Methoxyflurane",
+      "Nitrous oxide",
+      "Sevoflurane",
+      "Halothane"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Sevoflurane is the agent of choice in liver cirrhosis because it preserves total hepatic blood flow.\n• While it decreases portal vein blood flow, it increases hepatic artery blood flow to maintain overall liver oxygen delivery.\n• Isoflurane is an alternative, though it may reduce hepatic arterial blood flow."
+  },
+  {
+    "id": 9,
+    "question": "A 7-year-old kid recovering from anesthesia started developing seizures. Which of the following inhalational agents would have been used?",
+    "options": [
+      "Desflurane",
+      "Isoflurane",
+      "Sevoflurane",
+      "Halothane"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Sevoflurane emergence has been associated with tonic-clonic movements and seizures, especially in the pediatric population in high concentrations.\n• Enflurane remains the most epileptogenic overall, but sevoflurane is well-noted for emergence seizures in children."
+  },
+  {
+    "id": 10,
+    "question": "A first-year anesthesia resident was managing a patient undergoing coronary artery bypass grafting (CABG). They noticed that the coronary perfusion pressure was not adequate. During the procedure, the patient exhibited signs of myocardial ischemia, including hypotension, ST-segment changes, and decreased cardiac output. The resident was evaluating potential causes and considering the role of anaesthetic agents. Which of the following anaesthetic agents is most likely to exacerbate these symptoms?",
+    "options": [
+      "Nitrous oxide",
+      "Isoflurane",
+      "Desflurane",
+      "Halothane"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Isoflurane can exacerbate myocardial ischemia in patients with coronary artery disease, pointing toward coronary steal syndrome.\n• It dilates normal coronary arteries while leaving stenotic vessels fixed, redirecting blood away from ischemic areas."
+  },
+  {
+    "id": 11,
+    "question": "A patient with impaired renal function was administered desflurane for general anesthesia. Which of the following statements is true regarding this drug?",
+    "options": [
+      "Commonly used for induction in children",
+      "Rapid induction and recovery",
+      "Environmentally safe anesthetic",
+      "Less potent than nitrous oxide"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Desflurane provides rapid induction and recovery due to its low blood-gas solubility.\n• It is not used for pediatric induction due to airway irritability and high pungency.\n• It is not environmentally safe due to a high GWP.\n• Nitrous oxide is less potent than desflurane (higher MAC)."
+  },
+  {
+    "id": 12,
+    "question": "An intern notices the following canister attached to the anesthesia circuit. Which gas produces carbon monoxide when passed through it?",
+    "options": [
+      "Halothane",
+      "Methoxyflurane",
+      "Sevoflurane",
+      "Desflurane"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Desflurane produces carbon monoxide when passed through desiccated strong bases (such as dry soda-lime or baralyme).\n• Propensity for CO production among volatile agents: desflurane > enflurane > isoflurane."
+  },
+  {
+    "id": 13,
+    "question": "Which of the following inhalational agents produces a nephrotoxic substance called compound A?",
+    "options": [
+      "Halothane",
+      "Methoxyflurane",
+      "Sevoflurane",
+      "Desflurane"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Sevoflurane reacts with strong bases (sodium/potassium hydroxide) in soda-lime and baralyme to form a haloalkene known as compound A, which can cause proximal tubular necrosis."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following is an incorrect statement regarding xenon?",
+    "options": [
+      "Increases airflow resistance and work of breathing",
+      "Safe in cardiac patients",
+      "Teratogenic",
+      "Does not trigger malignant hyperthermia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Xenon is non-teratogenic.\n• It is a high-density gas (5.9 g/L) that increases airflow resistance and work of breathing, making it unsuitable for patients with respiratory compromise.\n• It has minimal cardiovascular effects, making it safe in cardiac patients, and does not trigger malignant hyperthermia."
+  },
+  {
+    "id": 15,
+    "question": "Which inhalational anesthetic has a negligible greenhouse effect?",
+    "options": [
+      "Nitrous oxide",
+      "Desflurane",
+      "Xenon",
+      "Halothane"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Xenon produces no greenhouse effect or ozone depletion because it is entirely inert and unreactive in the biosphere."
+  },
+  {
+    "id": 16,
+    "question": "A middle-aged man presented to the ER with stridor due to partial upper airway obstruction. You are asked to administer heliox for symptomatic relief. What is the composition of this breathing mixture?",
+    "options": [
+      "Helium 30% and oxygen 70%",
+      "Helium 70% and oxygen 30%",
+      "Helium 50% and oxygen 50%",
+      "Helium 40% and oxygen 60%"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Heliox is a mixture of 70% helium and 30% oxygen, used to reduce work of breathing in upper airway obstruction due to its low density."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following is an incorrect statement regarding oxygen as a therapeutic agent?",
+    "options": [
+      "Hyperbaric oxygen increases the availability of dissolved O2 in blood",
+      "Primarily used in hypoxia",
+      "Inhalation of higher oxygen concentration increases the partial pressure of nitrogen inside the body",
+      "Can be administered at pressures greater than atmospheric oxygen pressure"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Inhalation of higher oxygen concentrations actually decreases the partial pressure of nitrogen inside the body (creating a gradient that helps eliminate nitrogen from gas spaces in conditions like pneumothorax or air embolism)."
+  },
+  {
+    "id": 18,
+    "question": "During a coronary artery bypass graft surgery, the surgeon uses a therapeutic gas to flood the surgical field. Which of the following would he use?",
+    "options": [
+      "Oxygen",
+      "Nitric oxide",
+      "Nitrous oxide",
+      "Carbon dioxide"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Carbon dioxide (CO2) is commonly used to flood the surgical field during open-heart surgery to displace air and prevent or treat air embolism, as CO2 is highly soluble in blood compared to insoluble nitrogen."
+  },
+  {
+    "id": 19,
+    "question": "In which of the following patients is inhaled nitric oxide approved for management?",
+    "options": [
+      "52-year-old man with hypertensive emergency",
+      "44-year-old woman with gastric varices",
+      "3-day-old neonate with persistent pulmonary hypertension",
+      "80-year-old man with malignant hypertension"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Inhaled nitric oxide (NO) is approved by the USFDA specifically for use in persistent pulmonary hypertension of the newborn.\n• It acts as a selective pulmonary vasodilator to treat conditions resulting in increased pulmonary hypertension."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following inhalational anesthetics does not preserve cardiac output?",
+    "options": [
+      "Isoflurane",
+      "Desflurane",
+      "Halothane",
+      "Sevoflurane"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Halothane produces a greater decrease in myocardial contractility combined with decreased heart rate and depressed myocardial performance.\n• Unlike halothane, agents like isoflurane, desflurane, and sevoflurane better maintain cardiac output."
+  },
+  {
+    "id": 21,
+    "question": "Ozone depletion is least with which inhaled anesthetic?",
+    "options": [
+      "Xenon",
+      "Nitrous oxide",
+      "Isoflurane",
+      "Halothane"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Xenon is a noble gas used for its anesthetic properties and has no effect on the ozone layer.\n• Halothane and isoflurane contain bromine and chlorine atoms which contribute to stratospheric ozone depletion, and nitrous oxide also plays a significant role."
+  },
+  {
+    "id": 22,
+    "question": "Which of the following statements is true regarding xenon?",
+    "options": [
+      "Decreases airflow resistance and work of breathing",
+      "Contraindicated in cardiac patients",
+      "Contributes to green house effect",
+      "Rapid induction and recovery"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Xenon has a very low blood-gas solubility coefficient (0.115), resulting in rapid induction and emergence from anesthesia.\n• It is safe in cardiac patients, has no greenhouse effect or ozone depletion, and does not trigger malignant hyperthermia."
+  },
+  {
+    "id": 23,
+    "question": "Which of the following inhalational agents is suitable for neurosurgery?",
+    "options": [
+      "Halothane",
+      "Isoflurane",
+      "Nitrous oxide",
+      "Ether"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Isoflurane is well suited for neurosurgery among the given options.\n• All inhalational anesthetics are cerebral vasodilators, but sevoflurane and isoflurane are commonly used, with sevoflurane preferred due to lesser vasodilating properties."
+  }
+]

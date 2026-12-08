@@ -5,3 +5,9 @@ node_modules
 
 /app/generated/prisma
 .next/
+clean_pdfs/
+
+*.py
+
+raw_pdfs/
+*.pdf

@@ -1,0 +1,254 @@
+[
+  {
+    "id": 1,
+    "question": "Light entering the eye first passes through ______ retinal layer.",
+    "options": [
+      "Inner nuclear layer",
+      "Outer nuclear layer",
+      "Outer plexiform layer",
+      "Retinal ganglion layer"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Light passes first through the retinal ganglion layer, which is the innermost or most anterior layer of the retina.\n• It then travels through the other layers until it reaches the photoreceptors in the posterior region.\n• Phototransduction occurs in the opposite direction, from photoreceptors back to the ganglion cell layer."
+  },
+  {
+    "id": 2,
+    "question": "Initiation of visual impulse is associated with______",
+    "options": [
+      "Condensation of opsin with Vitamin A",
+      "Photoisomerisation and hydrolysis of visual purple",
+      "NADP",
+      "NAD"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Rhodopsin (visual purple) is composed of opsin and retinal (an aldehyde of vitamin A).\n• When light strikes the photoreceptors, retinal undergoes photoisomerization and hydrolysis.\n• This chemical transformation initiates the visual transduction process."
+  },
+  {
+    "id": 3,
+    "question": "Which form of vitamin A combines with opsin to make rhodopsin?",
+    "options": [
+      "All trans retinaldehyde",
+      "11-cis –retinaldehyde",
+      "All trans retinol",
+      "11-cis- retinol"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• 11-cis-retinaldehyde is the specific isomer of vitamin A that combines with opsin to form rhodopsin.\n• All-trans retinol is converted to 11-cis retinol via isomerase, and then further converted to 11-cis retinal to bind with scotopsin."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following statements is true regarding distribution of rods and cones in retina?",
+    "options": [
+      "Macula lutea is the blind spot",
+      "low density of photoreceptors are present in macula",
+      "Foveola contains only cones",
+      "Peripheral retina has greater cones to rods ratio"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The central fovea (foveola) contains only cones and is rod-free, providing the highest visual resolution.\n• The macula lutea has a high density of photoreceptors for central vision.\n• The optic disc lacks photoreceptors and is known as the blind spot.\n• Peripheral retina has a much higher ratio of rods to cones."
+  },
+  {
+    "id": 5,
+    "question": "The rod receptor potential differs from other surface receptors in that it shows ______.",
+    "options": [
+      "Depolarization",
+      "Decreased negativity",
+      "Increased conductance of sodium",
+      "Hyperpolarization"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Most sensory receptors respond to a stimulus by opening ion channels and causing depolarization.\n• In contrast, when light strikes a photoreceptor outer segment, it closes sodium channels and causes hyperpolarization."
+  },
+  {
+    "id": 6,
+    "question": "Which is the first-order neuron in the optic pathway?",
+    "options": [
+      "Rods and cones",
+      "Ganglion cells",
+      "Cells in lateral geniculate body",
+      "Bipolar cells"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Photoreceptors (rods and cones) act as the first-order neurons in the visual pathway.\n• They receive the initial light stimulus and synapse with bipolar cells."
+  },
+  {
+    "id": 7,
+    "question": "Purely depolarizing cells in optic pathway are ______",
+    "options": [
+      "Bipolar cells",
+      "Cones",
+      "Amacrine cells",
+      "Rods"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Rods, cones, horizontal cells, and some bipolar cells are hyperpolarizing.\n• Amacrine cells are unique in that they produce purely depolarizing potentials."
+  },
+  {
+    "id": 8,
+    "question": "Amacrine cells secrete______",
+    "options": [
+      "Acetylcholine",
+      "Serotonin",
+      "Histamine",
+      "Glutamate"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Amacrine cells release various neurotransmitters including GABA, glycine, dopamine, and acetylcholine.\n• Among these, acetylcholine is a prominent neurotransmitter secreted by amacrine cells in the inner plexiform layer."
+  },
+  {
+    "id": 9,
+    "question": "The only neurons in retina showing action potential are ______",
+    "options": [
+      "Bipolar cells",
+      "Ganglion cells",
+      "Amacrine cells",
+      "Rods and cones"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Most neural elements in the retina exhibit local graded potentials.\n• Ganglion cells are the exception and are the only neurons in the retina that fire true action potentials."
+  },
+  {
+    "id": 10,
+    "question": "The fibers from contralateral nasal retina project to the following layers of lateral geniculate nucleus______",
+    "options": [
+      "2,3,5",
+      "1,4,6",
+      "1,2,3",
+      "4,5,6"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• In the lateral geniculate nucleus (LGN), layers 1, 4, and 6 receive input from the contralateral nasal retina.\n• Layers 2, 3, and 5 receive input from the ipsilateral temporal retina."
+  },
+  {
+    "id": 11,
+    "question": "Parvocellular pathway carries signal for detection of____",
+    "options": [
+      "Color contrast",
+      "Luminous contrast",
+      "Temporal frequency",
+      "Saccadic eye movements"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The parvocellular pathway receives input from type X retinal ganglion cells and transmits color and fine detail.\n• It conveys accurate point-to-point spatial information and terminates in layer 4C of the primary visual cortex.\n• It carries signals for color vision, texture, shape, and fine details."
+  },
+  {
+    "id": 12,
+    "question": "The axons from lateral geniculate nucleus terminate in _____ layer of primary visual cortex.",
+    "options": [
+      "Layer 1",
+      "Layer 4",
+      "Layer 2 and 3",
+      "Layer 5 and 6"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The axons from the lateral geniculate nucleus (LGN) mostly end in layer 4 of the primary visual cortex.\n• Layer 4 receives most of the input from the LGN and is further divided into 4A, 4B, 4Calpha, and 4Cbeta.\n• Magnocellular pathways from layers 1 and 2 end in layer 4Calpha while parvocellular pathways from layers 3-6 end in layer 4Cbeta."
+  },
+  {
+    "id": 13,
+    "question": "An ophthalmologist explains to a patient that he is a protanope. These patients have difficulty in identifying which of the following color?",
+    "options": [
+      "Red",
+      "Green",
+      "Blue",
+      "Black"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Protanopes are dichromats with difficulty identifying red color.\n• Deficiency of red is protanopia, deficiency of green is deuteranopia, and deficiency of blue is tritanopia.\n• Color blindness is typically X-linked recessive."
+  },
+  {
+    "id": 14,
+    "question": "Auditory information is relayed through ______ thalamic nucleus.",
+    "options": [
+      "Dorsomedial nucleus",
+      "Lateral geniculate nucleus",
+      "Medial geniculate nucleus",
+      "Ventral Posterolateral nucleus"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The medial geniculate nucleus is the thalamic nucleus that conveys auditory information from the brainstem to the primary auditory cortex.\n• The lateral geniculate nucleus conveys visual information."
+  },
+  {
+    "id": 15,
+    "question": "In the auditory pathway, which is the first structure that can determine the direction of the perceived sound?",
+    "options": [
+      "Cochlear nucleus",
+      "Inferior colliculus",
+      "Lateral lemniscus",
+      "Superior olivary nucleus"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The superior olivary nuclei receive information from both ears and begin the process of detecting the direction from which a sound comes.\n• The lateral part of the superior olivary nucleus detects the difference in intensities of sound, whereas the medial part detects the time lag between signals."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following events prompts the auditory system to interpret a sound as loud?",
+    "options": [
+      "Decreased number of inner hair cells become stimulated",
+      "Decreased number of outer hair cells become stimulated",
+      "Hair cells excite nerve endings at a diminished rate",
+      "Amplitude of vibration of the basilar membrane increases"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• As sound becomes louder, the amplitude of vibration of the basilar membrane increases so that hair cells excite nerve endings at more rapid rates.\n• As amplitude increases, more hair cells on the fringes of the resonating portion become stimulated.\n• As the amplitude of vibration reaches high intensity, the outer hair cells become recruited at a significant rate."
+  },
+  {
+    "id": 17,
+    "question": "Umami taste is evoked by_____",
+    "options": [
+      "Glucose",
+      "Quinine",
+      "Glutamate",
+      "Sodium chloride"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Umami taste is triggered particularly by monosodium glutamate (MSG) used extensively in Asian cooking.\n• Humans have five established basic tastes: sweet, salt, sour, bitter, and umami.\n• Sweet, bitter, and umami are sensed via GPCRs (metabotropic receptors)."
+  },
+  {
+    "id": 18,
+    "question": "Mitral cells are seen in _________",
+    "options": [
+      "left atrium",
+      "Olfactory bulb",
+      "Primary visual cortex",
+      "Geniculate body"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Mitral cells are found in the olfactory bulb.\n• Axons of olfactory nerves synapse with mitral cells and tufted cells in the olfactory bulb to form anatomically discrete units called olfactory glomeruli.\n• These mitral and tufted cells are second-order neurons that terminate in the olfactory cortex."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following sensory systems has the smallest range of intensity discrimination?",
+    "options": [
+      "Auditory",
+      "Visual",
+      "Olfactory",
+      "Somatosensory"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The olfactory system has the smallest range of intensity discrimination.\n• Smell is concerned more with detecting the presence or absence of odors than with quantitative detection of their intensities.\n• Concentrations only 10 to 50 times above threshold values evoke maximum intensity of smell."
+  },
+  {
+    "id": 20,
+    "question": "Number of cones in the retina (millions) is_______",
+    "options": [
+      "3-6",
+      "5-12",
+      "10-15",
+      "20"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• There are approximately 6 million cones and 120 million rods in each human eye.\n• Photoreceptors are divided into outer segment, inner segment, nuclear region, and a synaptic zone."
+  },
+  {
+    "id": 21,
+    "question": "What is the site of lesion in Wernicke's hemianopic pupil?",
+    "options": [
+      "Optic nerve",
+      "Optic tract",
+      "Optic radiation",
+      "Optic chiasma"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The site of lesion in Wernicke's hemianopic pupil is the optic tract.\n• Wernicke hemianopic pupil is the light reflex where illumination of the blind half of the retina shows no pupillary reaction while stimulating the normal side shows a pupillary reaction."
+  }
+]

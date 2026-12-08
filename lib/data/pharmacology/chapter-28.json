@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "question": "Effect of acute ethanol consumption is inhibitory on which of the following ligand-gated ion channels?",
+    "options": [
+      "GABA-A receptor",
+      "Glycine receptor",
+      "NMDA receptor",
+      "Nicotinic ACh receptor"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Acute ethanol consumption inhibits NMDA receptor-operated channels.\n• It enhances GABA-A, glycine, nicotinic ACh, 5HT3, and certain potassium/calcium channels."
+  },
+  {
+    "id": 2,
+    "question": "The black-outs associated with high levels of ethanol can be attributed to its action on which of the following receptors?",
+    "options": [
+      "GABA-A receptor",
+      "GABA-B receptor",
+      "NMDA receptor",
+      "Glycine receptor"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Black-outs are memory loss periods occurring with high ethanol consumption due to the inhibition of glutamate on NMDA receptors.\n• NMDA receptors are crucial for cognitive functions such as learning and memory."
+  },
+  {
+    "id": 3,
+    "question": "Ethanol ingestion results in enhanced diuresis. What is the most probable mechanism causing this?",
+    "options": [
+      "Inhibition of ADH action in collecting tubules",
+      "Stimulation of ADH action in collecting tubules",
+      "Stimulation of ADH release from pituitary gland",
+      "Inhibition of ADH release from pituitary gland"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Ethanol inhibits the release of antidiuretic hormone (ADH) / vasopressin from the posterior pituitary gland.\n• This reduction in ADH leads to enhanced diuresis rather than altering tubular action."
+  },
+  {
+    "id": 4,
+    "question": "What effect does acute consumption of ethanol have on cytochrome enzymes?",
+    "options": [
+      "Induction",
+      "Inhibition",
+      "Stimulation",
+      "No effect"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Acute ethanol consumption inhibits several cytochrome enzymes involved in drug metabolism, specifically CYP2E1.\n• Conversely, chronic alcohol consumption causes induction of cytochrome enzymes like CYP2E1."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following is an aldehyde dehydrogenase inhibitor that you would prescribe for the pharmacological management of a patient addicted to alcohol?",
+    "options": [
+      "1 and 2",
+      "2 only",
+      "1, 2 and 5",
+      "1, 2, 3 and 4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Disulfiram is an irreversible inhibitor of both cytosolic and mitochondrial forms of aldehyde dehydrogenase used for maintenance therapy.\n• Fomepizole inhibits alcohol dehydrogenase, acamprosate is an NMDA antagonist, and naltrexone is an opioid antagonist."
+  },
+  {
+    "id": 6,
+    "question": "A 51-year-old diabetic patient presents to your OPD with severe restlessness, palpitations, flushing, and sweating. His medication history includes OHAs and an antibiotic that was started 3 days back. On enquiring, he admits that he consumed two shots of whiskey after taking his medications. Which of the following drugs is not likely to cause similar effects?",
+    "options": [
+      "Metronidazole",
+      "Chlorpropamide",
+      "Cefoperazone",
+      "Metformin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical presentation suggests a disulfiram-like reaction caused by alcohol ingestion combined with certain medications.\n• Drugs causing this reaction include metronidazole, 1st generation sulfonylureas (chlorpropamide), certain cephalosporins (cefoperazone), griseofulvin, and procarbazine.\n• Metformin is not associated with a disulfiram-like reaction."
+  },
+  {
+    "id": 7,
+    "question": "A 40-year-old man with alcohol dependence is referred to a rehabilitation center for deaddiction. Which of the following drugs would you not prescribe for maintenance of deaddiction?",
+    "options": [
+      "Morphine",
+      "Naltrexone",
+      "Acamprosate",
+      "Disulfiram"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Morphine is an opioid receptor agonist and is not indicated for alcohol deaddiction maintenance.\n• Approved maintenance drugs include naltrexone (opioid antagonist), acamprosate (NMDA antagonist), and disulfiram (aldehyde dehydrogenase inhibitor)."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following anti-epileptics is effective in maintaining abstinence in a patient undergoing treatment for alcohol deaddiction?",
+    "options": [
+      "Vigabatrin",
+      "Topiramate",
+      "Phenytoin",
+      "Zonisamide"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Topiramate has shown efficacy in maintaining abstinence and reducing craving in chronic alcoholism.\n• Although effective, it is currently used off-label for this indication."
+  },
+  {
+    "id": 9,
+    "question": "A young man presented to the ER with complaints of headache, vomiting, and blurring of vision after he consumed a bottle of illicit liquor. His ABG shows a high anion gap metabolic acidosis. Which of the following statements would be incorrect regarding his management?",
+    "options": [
+      "Fomepizole is used intravenously",
+      "Intravenous ethanol is an alternative to fomepizole",
+      "Hemodialysis is not effective",
+      "Folinic acid is also used in treatment"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical picture indicates accidental methanol toxicity, for which hemodialysis is highly effective and indicated in severe cases.\n• Fomepizole and intravenous ethanol act by inhibiting alcohol dehydrogenase to prevent toxic metabolite formation."
+  },
+  {
+    "id": 10,
+    "question": "How is the administration of ethanol going to help in the management of methanol poisoning?",
+    "options": [
+      "Ethanol accelerates metabolism of methanol",
+      "Ethanol slows down metabolism of methanol",
+      "Ethanol reacts with methanol to form an inactive metabolite",
+      "Ethanol reverses the actions of methanol"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Ethanol has a much higher affinity for alcohol dehydrogenase than methanol.\n• Administering ethanol slows down the metabolism of methanol, reducing the formation of toxic formic acid."
+  },
+  {
+    "id": 11,
+    "question": "A middle-aged man undergoing treatment for alcohol deaddiction was started on disulfiram. Which of the following statements is true regarding this drug?",
+    "options": [
+      "When used with alcohol it causes respiratory difficulties",
+      "It is an anticraving drug",
+      "It can be initiated even in minimally motivated persons",
+      "Its action persists up to 2-3 days after stopping the drug"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Disulfiram is an irreversible inhibitor of aldehyde dehydrogenase.\n• Combining disulfiram with alcohol leads to acetaldehyde accumulation, causing unpleasant reactions like flushing, headache, nausea, vomiting, and respiratory difficulties.\n• It works via aversive conditioning, not as an anticraving agent.\n• It requires high motivation and its action can persist for up to 1-2 weeks after discontinuation."
+  }
+]

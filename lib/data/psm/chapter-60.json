@@ -1,0 +1,254 @@
+[
+  {
+    "id": 1,
+    "question": "Which of these tests is used in case of a nominal data?",
+    "options": [
+      "Student's t test",
+      "Analysis of variance",
+      "Chi-square",
+      "Paired t test"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Chi-square test is used for nominal or qualitative data such as blood group, gender, and religion.\n• Student's t test, ANOVA, and paired t test are used for quantitative or parametric data."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following is true for non-parametric tests?",
+    "options": [
+      "ANOVA is an example of a non parametric test",
+      "It is used for skewed distributions",
+      "It involves the assumption that the data has a normal distribution",
+      "It cannot be used for small sample sizes"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Non-parametric tests do not assume a normal distribution and are used for skewed distributions.\n• Chi-square is an example of a non-parametric test used for nominal data.\n• ANOVA is a parametric test."
+  },
+  {
+    "id": 3,
+    "question": "Which of these terms is used for paired t tests?",
+    "options": [
+      "Independent samples t tests",
+      "Two samples t tests",
+      "Dependent samples t tests",
+      "One sample t tests"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Paired t tests are also known as dependent samples t tests, correlated pairs t test, or paired samples t test."
+  },
+  {
+    "id": 4,
+    "question": "The test of significance done for two or more proportions:",
+    "options": [
+      "Chi- square test",
+      "Student's t test",
+      "Z test",
+      "ANOVA test"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Chi-square test is a non-parametric test used to evaluate proportions and associations in categorical or nominal scale data."
+  },
+  {
+    "id": 5,
+    "question": "A researcher can use the chi-square test in all of the following situations, except:",
+    "options": [
+      "To test the hypothesis that drug A has the same potency as drug B",
+      "To calculate the degree of freedom of a 3 x 4 contingency table",
+      "To compare the mean corpuscular volume in normal subjects versus those suffering from hereditary spherocytosis",
+      "To compare the proportions of overweight boys and girls in a class"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Chi-square test is used for qualitative/categorical data, not for comparing means between groups, which requires quantitative tests like Student's t-test or ANOVA."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following is not true about the Chi-square test?",
+    "options": [
+      "Tests the significance of difference between two proportions",
+      "Tells about the presence or absence of an association between two variables",
+      "Directly measures the strength of association",
+      "It is usually used for skewed data"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A Chi-square test only indicates the presence or absence of an association between two variables, but it does not directly measure the strength of that association."
+  },
+  {
+    "id": 7,
+    "question": "A Chi-square test would be most appropriate for testing which of the following hypotheses?",
+    "options": [
+      "The mean AIPGE score of Chennai students is greater than Mumbai students",
+      "A smaller proportion of people who were immunized against chicken pox subsequently develop zoster than those who were not immunized",
+      "The mean BP of indian, american and english hypertensive men taking ACE inhibitors is the same as that of indian, american and english hypertensive women on ACEIs",
+      "The mean cost of treating a patient with CAD by angioplasty is greater than the mean cost of providing medical treatment"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Chi-square is used to compare proportions between groups, such as the proportion of immunized versus non-immunized people developing a disease."
+  },
+  {
+    "id": 8,
+    "question": "The test of choice to measure the difference in means between two groups in a study, with one group being a control is:",
+    "options": [
+      "Chi-square test",
+      "Z test",
+      "Unpaired T test",
+      "Paired T test"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• When comparing means between two independent groups (such as an intervention group and a control group) with quantitative data, an unpaired t-test is used."
+  },
+  {
+    "id": 9,
+    "question": "A cardiologist wants to study the effect of the atorvastatin drug. She measures the initial cholesterol levels of 50 patients. After a month's treatment, she measures the cholesterol level again. Which of the following tests will she use to test the statistical significance of the change in the cholesterol level?",
+    "options": [
+      "Paired t test",
+      "Unpaired t test",
+      "ANOVA",
+      "Chi-square test"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The variable (cholesterol level) is quantitative, and the measurements are taken from the same patients before and after treatment (dependent/paired), so a paired t-test is used."
+  },
+  {
+    "id": 10,
+    "question": "In a particular trial, the association of lung cancer with smoking is found to be 40% in one sample and 60% in another. What is the best test to compare the results?",
+    "options": [
+      "Chi-square test",
+      "Fischer test",
+      "Paired t test",
+      "Unpaired test"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The Chi-square test is the most appropriate test of significance for comparing proportions and analyzing associations between categorical variables.\n• It is a non-parametric test used for nominal scale or qualitative data.\n• It evaluates whether the observed distribution significantly differs from the expected distribution."
+  },
+  {
+    "id": 11,
+    "question": "A pediatrician carried out a study to assess the difference in growth velocities in boys and girls. The average height of a group of 20 boys aged 10 years was 140 ± 13 cm and for 20 girls of the same age was 135 ± 7 cm. To test the statistical significance of the difference in height, which test would she use?",
+    "options": [
+      "Chi square test",
+      "Paired t test",
+      "Student t test",
+      "Analysis of variance test"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The study compares quantitative data (height) between two independent groups (boys and girls).\n• Student's t-test or unpaired t-test is used when comparing means between two independent groups of parametric data.\n• Since the samples are independent and the variable is continuous/quantitative, t-test is ideal."
+  },
+  {
+    "id": 12,
+    "question": "A clinical trial was done between two groups to measure their blood pressure after treatment. Which of the following tests would be appropriate to use?",
+    "options": [
+      "Paired t test",
+      "Unpaired t test",
+      "ANOVA",
+      "Chi-square test"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The trial compares quantitative variables (blood pressure) between two independent groups.\n• Since the two groups are independent of each other and not measured before and after in the same subjects, an unpaired t-test (Student's t-test) should be used.\n• Paired t-tests are reserved for before-and-after measurements in the same group."
+  },
+  {
+    "id": 13,
+    "question": "Analysis of variance test is used in which scenario among the following?",
+    "options": [
+      "Comparing proportions in more than 2 groups",
+      "Comparing means in more than 2 groups",
+      "Comparing means in same groups before and after intervention",
+      "Comparing means in less than or equal to 2 groups"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Analysis of variance (ANOVA) is used to test for significant differences between the means of three or more independent quantitative groups.\n• It is an extension of the t-test for multiple groups.\n• It relies on parametric quantitative data comparisons."
+  },
+  {
+    "id": 14,
+    "question": "A study is performed to evaluate the nutritional status of young children in rural and urban areas. A total of 30 children in rural locations and 20 children in urban locations are identified as malnourished. Which of the following tests of significance is most appropriate?",
+    "options": [
+      "Chi-square test",
+      "Paired T test",
+      "Standard error of the mean",
+      "ANOVA"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The Chi-square test is used to compare qualitative or categorical data between independent groups.\n• Since malnourishment status is categorical (yes/no) across two independent groups (rural vs. urban), the Chi-square test is ideal."
+  },
+  {
+    "id": 15,
+    "question": "A study is conducted to compare the incidence of postpartum depression in mothers relative to the sex of their child. Using the Edinburgh Depression Scaled Score (EDSS), mothers with male babies are compared to mothers with female babies. Which of the following statistical tests should be used to determine the association?",
+    "options": [
+      "Students t test",
+      "Paired t test",
+      "ANOVA",
+      "Chi square test"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The Chi-square test evaluates the association between two qualitative or categorical variables.\n• The variables here are infant sex (male/female) and presence or absence of postpartum depression, making the Chi-square test the correct choice."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following is the most appropriate test to determine the statistical significance of height differences among school children divided into different school grades?",
+    "options": [
+      "Student's t test",
+      "Chi-square test",
+      "Paired t test",
+      "ANOVA"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• ANOVA (Analysis of Variance) is used when comparing quantitative data (like height) across more than two groups (such as different school grades).\n• T-tests are limited to comparing two groups."
+  },
+  {
+    "id": 17,
+    "question": "An investigator wants to study the association between maternal iron supplement intake during pregnancy and low birth weight. Data is collected from 100 pregnant women regarding their supplement usage and the birth weight status of their newborns. Which statistical test should be used?",
+    "options": [
+      "Paired t test",
+      "Student's t test",
+      "ANOVA",
+      "Chi-square test"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Both variables being evaluated are qualitative/categorical: whether the newborn is low birth weight (yes/no) and whether the mother took iron supplements (yes/no).\n• The Chi-square test is the appropriate test for analyzing associations between qualitative variables."
+  },
+  {
+    "id": 18,
+    "question": "In a study, two independent groups of newborns are examined for differences in birth weight based on whether their mothers received dietary supplements or not. Which of the following is the most appropriate test of significance?",
+    "options": [
+      "ANOVA",
+      "Un-paired t test",
+      "Chi-square test",
+      "paired t test"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• An unpaired t-test is used to compare the means of a quantitative variable (birth weight) between two independent groups.\n• Since the two groups of newborns are independent, the unpaired t-test is the correct choice."
+  },
+  {
+    "id": 19,
+    "question": "A study was planned to find out the effect of iron supplementation during pregnancy on the birth weight of newborn children. Two groups, one with iron supplementation and the other without, were compared. Birth weights of newborns were recorded as means + SD. Which statistical test is appropriate for the comparison of birth weights between the two groups?",
+    "options": [
+      "Paired t test",
+      "Unpaired t test",
+      "Chi-square test",
+      "ANOVA"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The study compares birth weight (quantitative data) between two independent groups (iron supplementation vs. without supplementation).\n• An unpaired t-test is the most appropriate test for comparing the means of two independent groups with quantitative variables."
+  },
+  {
+    "id": 20,
+    "question": "While applying the Chi-square test to a contingency table of 4 rows and 4 columns, what would the degree of freedom be in this case?",
+    "options": [
+      "1",
+      "4",
+      "8",
+      "9"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The formula for degrees of freedom (df) in a Chi-square contingency table is (r - 1)(c - 1), where r is the number of rows and c is the number of columns.\n• For a 4x4 table, df = (4 - 1)(4 - 1) = 3 * 3 = 9."
+  },
+  {
+    "id": 21,
+    "question": "In a Chi-square test for the following data, the degrees of freedom will be:",
+    "options": [
+      "12",
+      "6",
+      "9",
+      "20"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Based on the contingency table context, the table has 3 rows and 4 columns.\n• Using the formula df = (r - 1)(c - 1), df = (3 - 1)(4 - 1) = 2 * 3 = 6."
+  }
+]

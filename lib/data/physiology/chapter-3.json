@@ -1,0 +1,290 @@
+[
+  {
+    "id": 1,
+    "question": "Transport of lipid-soluble substances across the cell membrane occurs via which of the following?",
+    "options": [
+      "Porins",
+      "Ionophore",
+      "Lipopolysaccharides",
+      "Diffusion"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Lipid-soluble substances are transported across the cell membrane via simple diffusion.\n• The rate of diffusion depends directly on lipid solubility.\n• Simple diffusion is the only form of transport that is not carrier-mediated and occurs down an electrochemical gradient (downhill).\n• It does not require metabolic energy and is therefore a passive process."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following will diffuse more rapidly through phospholipid membranes?",
+    "options": [
+      "Oxygen",
+      "Sodium",
+      "Chloride",
+      "Water"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Oxygen is a lipid-soluble substance and diffuses rapidly through the hydrophobic core of phospholipid membranes.\n• Phospholipid bilayers are highly permeable to lipid-soluble substances (e.g., O2, CO2, N3, steroid hormones).\n• They are largely impermeable to water-soluble and charged substances (e.g., Na+, Cl-, glucose)."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following is explained by the fick's law of diffusion?",
+    "options": [
+      "Active diffusion along concentration gradient",
+      "Passive diffusion along concentration gradient",
+      "Active diffusion against concentration gradient",
+      "Passive diffusion against concentration gradient"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Fick's law of diffusion explains passive diffusion along a concentration gradient.\n• According to Fick's law, the magnitude of the diffusing tendency is directly proportional to the cross-sectional area and the concentration gradient, and inversely proportional to the thickness of the membrane."
+  },
+  {
+    "id": 4,
+    "question": "For a membrane permeable substance, the intracellular concentration (IC) is 10 units and extracellular concentration (EC) is 5 units. If the intracellular concentration, surface area of the membrane and thickness of the membrane are doubled, and the EC remains the same, What will be the net effect on the diffusion?",
+    "options": [
+      "Diffusion becomes 2x",
+      "Diffusion becomes 3x",
+      "Diffusion becomes 1/2x",
+      "Diffusion becomes 1/3x"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• According to Fick's law of diffusion, J = -D * A * (Delta c / Delta x).\n• Initial concentration gradient (Delta c) = 10 - 5 = 5 units.\n• New intracellular concentration = 20, new extracellular concentration = 5, so new Delta c = 20 - 5 = 15 units (tripled).\n• Surface area (A) is doubled (2A) and thickness (Delta x) is doubled (2Delta x), which cancel each other out.\n• Therefore, the net rate of diffusion increases by a factor of 3."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following does not follow transport saturation kinetics?",
+    "options": [
+      "Facilitated diffusion",
+      "Na+-Ca2+ exchanger",
+      "Simple diffusion",
+      "Coupled transport"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Simple diffusion is not carrier-mediated and therefore does not exhibit saturation kinetics.\n• Facilitated diffusion, primary active transport, and secondary active transport all involve carrier proteins and follow saturation kinetics up to a maximum transport rate (Tm)."
+  },
+  {
+    "id": 6,
+    "question": "Which statement about the facilitated diffusion is true?",
+    "options": [
+      "Form of active transport",
+      "Requires carrier protein",
+      "Doesn't follow saturation kinetics",
+      "Requires creatinine phosphate"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Facilitated diffusion requires specific carrier proteins to transport substances down their electrochemical or chemical gradient (downhill movement).\n• It is a passive transport mechanism that does not require metabolic energy input.\n• It follows saturation kinetics and exhibits stereospecificity."
+  },
+  {
+    "id": 7,
+    "question": "The movement of which of the following substance across the membrane is most affected by osmotic pressure?",
+    "options": [
+      "Sodium",
+      "Potassium",
+      "Water",
+      "Glucose"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The movement of water across the cell membrane is primarily driven and affected by osmotic pressure.\n• Osmotic pressure is the pressure required to prevent the osmotic flow of water into a solution across a semipermeable membrane."
+  },
+  {
+    "id": 8,
+    "question": "Osmolarity is defined as ________",
+    "options": [
+      "Number of osmole per litre",
+      "Number of osmole per kg",
+      "Weight of solute per litre",
+      "Weight of solvent per litre"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Osmolarity refers to the number of osmoles of solute per liter of solution.\n• In contrast, osmolality is defined as the number of osmoles per kilogram of solvent.\n• Osmolarity is dependent on temperature and solution volume, whereas osmolality is not."
+  },
+  {
+    "id": 9,
+    "question": "Passive transfer of only solvent occurs in ________",
+    "options": [
+      "Diffusion",
+      "Active transport",
+      "Osmosis",
+      "Pinocytosis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Osmosis specifically refers to the passive net movement of solvent (water) molecules through a semipermeable membrane into a region of higher solute concentration.\n• The membrane is impermeable to the solute molecules."
+  },
+  {
+    "id": 10,
+    "question": "A 47-year-old diabetic man takes a low-dose aspirin daily due to cardiovascular risk. The absorption of aspirin in the stomach is an example of which type of transport?",
+    "options": [
+      "Nonionic diffusion",
+      "Facilitated diffusion",
+      "Simple diffusion",
+      "Secondary active transport"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The absorption of weak acids and bases like aspirin in the stomach occurs via nonionic diffusion.\n• Uncharged (undissociated) forms of weak acids can readily cross the lipid cell membrane, whereas charged (dissociated) forms cannot.\n• Once across, they dissociate, trapping the drug inside."
+  },
+  {
+    "id": 11,
+    "question": "Energy is required in which of the following mode of transport.",
+    "options": [
+      "Osmosis",
+      "Diffusion",
+      "Facilitated diffusion",
+      "Active transport"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Active transport moves substances against their electrochemical or chemical gradient (uphill movement), which explicitly requires cellular metabolic energy (typically ATP).\n• Osmosis, simple diffusion, and facilitated diffusion are passive transport processes."
+  },
+  {
+    "id": 12,
+    "question": "Movement of calcium from the cytosol to the extracellular space takes place by",
+    "options": [
+      "Primary active transport",
+      "Facilitated diffusion",
+      "Simple diffusion",
+      "None of the above"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The extrusion of calcium ions from the cytosol to the extracellular space against a steep concentration gradient is primarily mediated by primary active transport (calcium pumps/ATPases).\n• Secondary active transport (such as the sodium-calcium exchanger) also contributes to calcium efflux."
+  },
+  {
+    "id": 13,
+    "question": "Na+-K+ ATP pump uses ________",
+    "options": [
+      "ATPase",
+      "GTPase",
+      "Acetyl CoA",
+      "NADPH"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The Na+-K+ ATPase or Na+-K+ pump catalyzes the hydrolysis of ATP into ADP and uses the released energy to extrude 3 Na+ ions out of the cell and take 2 K+ ions into the cell."
+  },
+  {
+    "id": 14,
+    "question": "Primary active transport is mediated by which one of the following enzymes?",
+    "options": [
+      "G-Protein",
+      "Na+-K+ ATPase",
+      "Carrier protein",
+      "Channel protein"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Active transport relies primarily on the hydrolysis of ATP for energy.\n• Many carrier molecules functioning in primary active transport are ATPases, such as the Na+-K+-ATPase pump."
+  },
+  {
+    "id": 15,
+    "question": "For Na+-K+ ATPase coupling ratio is _____",
+    "options": [
+      "1:1",
+      "1:2",
+      "2:3",
+      "3:2"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The Na+-K+ ATPase pump transports 3 sodium ions out of the cell for every 2 potassium ions it pumps in, yielding a coupling ratio of 3:2.\n• Because it moves a net positive charge out of the cell, it is electrogenic and maintains the resting membrane potential."
+  },
+  {
+    "id": 16,
+    "question": "A 40-year-old diabetic man has been prescribed empagliflozin. Which of the following processes will most likely be affected by this drug?",
+    "options": [
+      "Secondary active transport",
+      "Primary active transport",
+      "Facilitated diffusion",
+      "Simple diffusion"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Empagliflozin is an SGLT-2 inhibitor.\n• SGLT-2 is a sodium-glucose cotransporter that reabsorbs glucose from the renal tubules via secondary active transport, utilizing the sodium gradient established by the Na+-K+-ATPase pump."
+  },
+  {
+    "id": 17,
+    "question": "Glucose is absorbed in intestine by?",
+    "options": [
+      "Primary active transport",
+      "Facilitated diffusion",
+      "Simple diffusion",
+      "Secondary active transport"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Glucose absorption in the intestine occurs primarily via secondary active transport, specifically sodium-glucose cotransport (SGLT).\n• The driving force is the transmembrane sodium concentration gradient created by basolateral Na+-K+ pumps."
+  },
+  {
+    "id": 18,
+    "question": "A 40-year-old lady is diagnosed with Lambart- Eaton syndrome. Radioimmunoassay reveals the presence of serum antibodies against voltage-gated calcium channels. Which of the following process will be affected as a result of this pathology?",
+    "options": [
+      "Facilitated Diffusion",
+      "Endocytosis",
+      "Exocytosis",
+      "Simple Diffusion"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Lambert-Eaton syndrome involves antibodies against voltage-gated calcium channels at the nerve terminal.\n• An influx of Ca2+ is required for the exocytosis and release of neurotransmitters into the synaptic cleft; thus, this pathway is impaired."
+  },
+  {
+    "id": 19,
+    "question": "Which pathway is called regulated pathway?",
+    "options": [
+      "Constitutive exocytosis",
+      "Constitutive endocytosis",
+      "Receptor mediated endocytosis",
+      "Non Constitutive exocytosis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Exocytosis can be constitutive or non-constitutive.\n• The non-constitutive pathway of exocytosis is also known as the regulated pathway, where proteins from the Golgi apparatus enter secretory granules and are released in response to specific extracellular signals."
+  },
+  {
+    "id": 20,
+    "question": "A 30-year-old gentleman is diagnosed with elevated blood cholesterol levels. A defect in a process that involves the protein 'clathrin' is being suspected. Which of the following process will be most highly affected by this defect?",
+    "options": [
+      "Receptor mediated endocytosis",
+      "Exocytosis",
+      "Cell to cell adhesion",
+      "Plasma membrane"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Receptor-mediated endocytosis takes place in clathrin-coated pits on the cytoplasmic side of the membrane.\n• This process is vital for the internalization of ligands like LDL and cholesterol, and abnormalities here lead to elevated blood cholesterol levels."
+  },
+  {
+    "id": 21,
+    "question": "Which of the following is true about secretory vesicle transport?",
+    "options": [
+      "Along concentration gradient",
+      "No relation with concentration gradient",
+      "Against the concentration gradient",
+      "Passive method of membrane transport"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Vesicular transport has no relation to the concentration gradient and requires active cellular energy expenditure for vesicle formation and movement."
+  },
+  {
+    "id": 22,
+    "question": "Transcytosis occurs in which of the following cell types?",
+    "options": [
+      "Epithelial cells of intestine",
+      "Neuroglia",
+      "Neuron",
+      "Axolemma"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Transcytosis occurs across epithelial barriers, such as the epithelial cells of the intestine, by combining endocytosis on one side and exocytosis on the opposite side."
+  },
+  {
+    "id": 23,
+    "question": "Which of the following ion is used in exocytosis?",
+    "options": [
+      "K+",
+      "Na+",
+      "Ca2+",
+      "Mg"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Exocytosis is triggered by an influx of intracellular calcium (Ca2+), which interacts with calcium-sensing proteins to induce vesicle docking and fusion with the cell membrane."
+  },
+  {
+    "id": 24,
+    "question": "A 35-year-old diabetic man is started on an insulin secretagogue. Which of the following ions is required for emeiocytosis or reverse pinocytosis during the insulin secretion process?",
+    "options": [
+      "Na+",
+      "K+",
+      "Ca2+",
+      "Mg2+"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Emeiocytosis (exocytosis) during insulin secretion requires extracellular Ca2+ directly.\n• Increased intracellular Ca2+ triggers the fusion of insulin-containing secretory granules with the plasma membrane, resulting in the release of insulin."
+  }
+]

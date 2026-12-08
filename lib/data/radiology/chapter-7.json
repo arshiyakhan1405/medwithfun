@@ -1,0 +1,252 @@
+[
+  {
+    "id": 1,
+    "question": "A patient complains of neck stiffness and severe headache. The CT image shown below is suggestive of which of the following conditions?",
+    "options": [
+      "Meningitis",
+      "Subarachnoid hemorrhage",
+      "Intraparenchymal hemorrhage",
+      "Hemorrhagic stroke"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Clinical triad of severe headache, neck stiffness, and CT showing hyperattenuating material in basal cisterns points to subarachnoid hemorrhage (SAH).\n• SAH is most commonly caused by ruptured berry aneurysms (65%) occurring around the circle of Willis or Sylvian fissure (30%).\n• Non-contrast CT is the initial imaging modality of choice; lumbar puncture and xanthochromia are used if CT is negative.",
+    "image": "/images/radiology/ch7_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "What is the most common site of hypertensive bleed in the brain?",
+    "options": [
+      "Basal ganglia",
+      "Cerebellum",
+      "Pons",
+      "Thalamus"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Hypertension is the leading cause of intracerebral hemorrhage (ICH).\n• In decreasing order of frequency, common ICH sites are: basal ganglia (specifically the putamen), thalamus, pons, and cerebellum."
+  },
+  {
+    "id": 3,
+    "question": "A 4-year-old boy is brought to casualty after falling from a balcony. Based on the CT scan finding provided, what is the most likely diagnosis?",
+    "options": [
+      "Subdural hematoma",
+      "Subarchnoid hemorrhage",
+      "Epidural hematoma",
+      "Hemorrhagic contusion"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Axial CT showing a hyperdense lentiform (biconvex) opacity restricted by cranial sutures is characteristic of an epidural hematoma.\n• Epidural hematoma is typically caused by trauma leading to arterial bleeding (frequently middle meningeal artery).\n• A swirl sign within the hematoma indicates active bleeding.",
+    "image": "/images/radiology/ch7_fig2.png"
+  },
+  {
+    "id": 4,
+    "question": "A 28-year-old man is brought to the emergency room following an RTA. His GCS progressively declines over hours. Based on the MRI finding shown, what is the most likely diagnosis?",
+    "options": [
+      "Diffuse axonal injury",
+      "Extensive subarachnoid hemorrhage",
+      "Hypoxic cerebral injury",
+      "Multiple haemorrhagic contusion"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A declining GCS following a road traffic accident combined with MRI showing hypointense microhemorrhagic foci indicates diffuse axonal injury (DAI).\n• DAI is caused by rotational acceleration/deceleration forces resulting in axonal shearing, typically at the grey-white matter junction, corpus callosum, and brainstem.\n• Gradient-recalled echo (GRE) and susceptibility-weighted imaging (SWI) are the most sensitive MRI sequences for detecting these micro-bleeds.",
+    "image": "/images/radiology/ch7_fig3.png"
+  },
+  {
+    "id": 5,
+    "question": "A 9-year-old child presents with recurrent transient ischemic attacks and occasional headaches. Cerebral X-ray angiography is done as shown below. What is the likely diagnosis?",
+    "options": [
+      "ACA aneurysm",
+      "Cavernous sinus thrombosis",
+      "Moyamoya disease",
+      "Vein of Galen malformation"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Cerebral angiography demonstrating the classic 'puff of smoke' appearance is characteristic of Moyamoya disease.\n• Moyamoya disease is a rare, progressive, non-inflammatory occlusive arteriopathy of the large intracranial arteries causing lenticulostriate collateral vessels.\n• It exhibits a bimodal age distribution (childhood ischemia vs. adult hemorrhage).",
+    "image": "/images/radiology/ch7_fig4.png"
+  },
+  {
+    "id": 6,
+    "question": "The CT scan of a patient who presented with deteriorating consciousness is shown below. What is the diagnosis?",
+    "options": [
+      "Subdural hygroma",
+      "Tension pneumocephalus",
+      "Non tension pneumocephalus",
+      "Epidural lipoma"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• CT demonstrating the 'Mount Fuji sign' is specific for tension pneumocephalus.\n• It is characterized by bilateral compression and separation of the frontal lobes due to trapped subdural air acting under positive pressure.\n• This is a rare neurosurgical emergency requiring rapid decompression to prevent permanent brain damage.",
+    "image": "/images/radiology/ch7_fig5.png"
+  },
+  {
+    "id": 7,
+    "question": "What is the best imaging study for earliest diagnosis of cerebral infarct?",
+    "options": [
+      "FLAIR MRI",
+      "Non-contrast CT",
+      "CECT",
+      "Diffusion weighted MRI"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Diffusion-weighted MRI (DWI) is the most sensitive imaging modality for the earliest detection of acute cerebral infarction, identifying cytotoxic edema within 30 minutes of symptom onset.\n• Non-contrast CT (NCCT) remains the initial investigation of choice due to speed and availability primarily to rule out hemorrhage prior to thrombolysis."
+  },
+  {
+    "id": 8,
+    "question": "The empty delta sign is a radiological feature of which of the following conditions?",
+    "options": [
+      "Cerebral venous thrombosis",
+      "Intracerebral haemorrhage",
+      "Subdural hemorrhage",
+      "Cavernous sinus thrombosis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The empty delta sign is a characteristic radiological finding of superior sagittal sinus thrombosis seen on contrast-enhanced CT (CECT) or MRI.\n• It appears as a triangular filling defect outlined by contrast enhancement within the thrombus."
+  },
+  {
+    "id": 9,
+    "question": "Which condition is associated with the pancake brain sign on CT?",
+    "options": [
+      "Holoprosencephaly",
+      "Lissencephaly",
+      "Schizencephaly",
+      "Porencephaly"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The 'pancake brain sign' refers to the appearance of the cerebral parenchyma in cases of alobar holoprosencephaly.\n• Holoprosencephaly results from failure of forebrain cleavage, commonly linked with Trisomy 13 (Patau syndrome), featuring a single ventricular cavity and fused frontal lobes."
+  },
+  {
+    "id": 10,
+    "question": "Identify this congenital anomaly found on the MRI image of a neonate.",
+    "options": [
+      "Holoprosencephaly",
+      "Lissencephaly",
+      "Schizencephaly"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Axial T1-weighted MRI demonstrating the 'figure-of-eight' sign is characteristic of lissencephaly (smooth brain).\n• Lissencephaly results from defective neuronal migration during the 8th to 14th gestational weeks, causing agyria/pachygyria, thickened cortex, and shallow Sylvian fissures.",
+    "image": "/images/radiology/ch7_fig6.png"
+  },
+  {
+    "id": 11,
+    "question": "A mother brings her 2-month-old infant with complaints of irritability and seizures. On examination, the infant has a bulging fontanelle and macrocephaly. CT was done, which shows the following. What is the most likely diagnosis?",
+    "options": [
+      "Dandy-Walker malformation",
+      "Arnold Chiari malformation",
+      "Vein of Galen malformation",
+      "Joubert syndrome"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Clinical presentation and CT showing a large posterior fossa cyst communicating directly with the fourth ventricle and hypoplastic cerebellar vermis indicate Dandy-Walker malformation.\n• It involves complete or partial agenesis of the cerebellar vermis, cystic dilation of the fourth ventricle, and enlarged posterior fossa.",
+    "image": "/images/radiology/ch7_fig7.png"
+  },
+  {
+    "id": 12,
+    "question": "The MRI of a patient who presented with seizures is shown below. What is the likely diagnosis?",
+    "options": [
+      "Sturge-Weber syndrome",
+      "Tubercular Meningitis",
+      "Meningioma",
+      "Von Hippel-Lindau disease"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Seizures, facial port-wine stain (capillary malformation), and leptomeningeal enhancement with cortical atrophy on neuroimaging are diagnostic of Sturge-Weber syndrome.\n• It is caused by leptomeningeal angiomatosis, leading to vascular steal phenomena, ischemia, and tram-track cerebral calcifications.",
+    "image": "/images/radiology/ch7_fig8.png"
+  },
+  {
+    "id": 13,
+    "question": "An 18-year-old male presented with seizures. On examination, hypopigmented macules and facial angiofibromas were present. CT image is given below. What is the probable diagnosis?",
+    "options": [
+      "Von Hippel-Lindau disease",
+      "Neurofibromatosis 1",
+      "Tuberous sclerosis",
+      "Sturge-Weber syndrome"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Seizures, hypopigmented macules (ash-leaf spots), and facial angiofibromas (adenoma sebaceum) with calcified subependymal hamartomatous nodules on CT strongly suggest tuberous sclerosis.\n• It is a neurocutaneous syndrome associated with renal angiomyolipomas and cardiac rhabdomyomas.",
+    "image": "/images/radiology/ch7_fig9.png"
+  },
+  {
+    "id": 14,
+    "question": "The MRI of a patient who presented with headache and imbalance is shown below. What is the likely diagnosis?",
+    "options": [
+      "Neurofibromatosis",
+      "Von Hippel-Lindau disease",
+      "Tuberous Sclerosis",
+      "Sturge Weber Syndrome"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Axial T1WI MRI demonstrating a well-defined hypointense posterior fossa lesion (hemangioblastoma) is characteristic of Von Hippel-Lindau (VHL) disease.\n• VHL is associated with CNS hemangioblastomas, clear cell renal cell carcinomas, pheochromocytomas, and retinal angiomas.",
+    "image": "/images/radiology/ch7_fig10.png"
+  },
+  {
+    "id": 15,
+    "question": "A mother brought her 7-month-old infant with concerns of abnormal eye movements and developmental delay. MRI was done and is shown below. What is the most likely diagnosis?",
+    "options": [
+      "Joubert syndrome",
+      "Multiple system atrophy",
+      "HalleVorden-Spatz disease",
+      "Sturge Weber syndrome"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Axial MRI showing the 'molar tooth sign' (deep interpeduncular fossa, thickened superior cerebellar peduncles, and vermian hypoplasia) is pathognomonic for Joubert syndrome.\n• Clinically characterized by hypotonia, ataxia, developmental delay, abnormal eye movements, and abnormal breathing patterns.",
+    "image": "/images/radiology/ch7_fig11.png"
+  },
+  {
+    "id": 16,
+    "question": "Eye of tiger sign on MRI is seen in which of the following conditions?",
+    "options": [
+      "Hallervorden-Spatz syndrome",
+      "Creutzfeldt-Jakob disease",
+      "Sturge-Weber syndrome",
+      "Neurofibromatosis 2"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The 'eye of the tiger' sign on T2-weighted MRI is classic for Hallervorden-Spatz syndrome (Pantothenate kinase-associated neurodegeneration - PKAN).\n• It appears as bilateral symmetrical hyperintense regions in the globus pallidus surrounded by prominent hypointense areas due to abnormal iron accumulation."
+  },
+  {
+    "id": 17,
+    "question": "What is the earliest skull x-ray sign in a child with raised intracranial tension (ICT)?",
+    "options": [
+      "Sutural diastasis",
+      "Silver/copper beaten skull",
+      "Posterior clinoid erosion",
+      "Erosion of the dorsum sella"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The earliest skull X-ray sign of raised intracranial pressure in infants and young children is sutural diastasis (widening of cranial sutures) due to unfused skull bones.\n• Silver-beaten or copper-beaten skull (convoluted markings) is another classic feature."
+  },
+  {
+    "id": 18,
+    "question": "Based on the given image, what is the most likely diagnosis?",
+    "options": [
+      "Carotico-cavernous fistula",
+      "Pseudoaneurysm of internal carotid artery",
+      "Tumour blush of angiofibroma",
+      "Extensive head and neck hemangioma"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Digital subtraction angiography (DSA) demonstrates a pseudoaneurysm arising from the internal carotid artery.\n• Carotico-cavernous fistula (CCF) is characterized by premature filling of veins on angiography."
+  },
+  {
+    "id": 19,
+    "question": "A child presents with a left-to-right shunt and high-output cardiac failure. The following is his MRA. What is the most likely diagnosis?",
+    "options": [
+      "Vein of Galen malformation",
+      "Dandy Walker syndrome",
+      "Pneumocephalus",
+      "Venous sinus thrombosis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical presentation of high-output cardiac failure with a left-to-right shunt in a child points toward Vein of Galen malformation.\n• Vein of Galen aneurysmal malformations (VGAMs) are rare congenital arteriovenous fistulas characterized by an enlarged median prosencephalic vein.\n• They typically present in early childhood with features of hydrocephalus, developmental delay, or high-output cardiac failure."
+  },
+  {
+    "id": 20,
+    "question": "A 30-year-old woman has been experiencing intermittent visual disturbances and episodes of difficulty walking over the past few months. Neurological examination reveals spasticity in the lower limbs and hyperreflexia. T2W MRI of the brain shows periventricular ovoid hyperintense lesions oriented perpendicular to lateral ventricles. Which of the radiological findings is most characteristic of this condition?",
+    "options": [
+      "Puff of smoke appearance",
+      "Tigroid pattern",
+      "Dawson's fingers",
+      "Hummingbird sign"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical presentation and T2W MRI findings showing periventricular ovoid hyperintense lesions oriented perpendicular to lateral ventricles (Dawson's fingers) are characteristic of multiple sclerosis (MS).\n• MS is an autoimmune demyelinating disease of the central nervous system characterized by inflammation, multiple demyelinating plaques, and relapsing-remitting symptoms.\n• MRI is highly sensitive and demonstrates lesions disseminated in space and time, with Dawson's fingers representing demyelinating plaques through the corpus callosum arranged at right angles along medullary veins."
+  }
+]

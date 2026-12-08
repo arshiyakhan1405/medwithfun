@@ -1,0 +1,170 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following equations is used to calculate the equilibrium potential for an ion?",
+    "options": [
+      "Gibbs-Donnan equation",
+      "Nernst equation",
+      "Goldmann equation",
+      "Bernoulli equation"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The Nernst equation is used to calculate the equilibrium potential for a single specific ion across a membrane.\n• It is derived from the chemical and electrical gradients acting on that ion.\n• When net diffusion equals zero, the membrane potential equals the Nernst equilibrium potential for that ion."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following is used to calculate the equilibrium potential for diffusion of multiple ions?",
+    "options": [
+      "Gibbs-Donnan equation",
+      "Nernst equation",
+      "Goldmann equation",
+      "Henderson equation"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The Goldman-Hodgkin-Katz equation calculates the diffusion potential across a membrane that is permeable to multiple different ions.\n• It takes into account the permeability and concentration gradients of the respective ions on both the inside and outside of the membrane."
+  },
+  {
+    "id": 3,
+    "question": "Gibbs-Donnan equilibrium explains the ______",
+    "options": [
+      "Effect of one non-diffusible ion on the distribution of other non-diffusible ions",
+      "Effect of one permeant ion on the distribution of other permeant ions",
+      "Effect of a permeant ion on the distribution of nondiffusible ions",
+      "Effect of a non-diffusible ion on the distribution of permeant ions"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The Gibbs-Donnan equilibrium describes how a non-diffusible ion affects the distribution of permeant (diffusible) ions across a membrane.\n• Non-diffusible intracellular proteins create an unequal distribution of permeant ions like K+ and Cl- at equilibrium."
+  },
+  {
+    "id": 4,
+    "question": "Extracellular concentration of a positive ion (with valency = 1) is 100mmol/L and its intracellular concentration is 10mmol/L, the potential across the membrane using Nernst equation is (mV)______",
+    "options": [
+      "-60",
+      "-10",
+      "+60",
+      "10"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Using the Nernst equation (EMF = (61 / z) * log(Co / Ci)), for a positive ion with a concentration ratio of 100/10 outside to inside, the calculated equilibrium potential is approximately +60mV.\n• A positive ion with greater concentration extracellularly requires a positive intracellular potential to prevent inward diffusion."
+  },
+  {
+    "id": 5,
+    "question": "Extracellular concentration of a negative ion (with valency = 1) is 10mmol/L and its intracellular concentration is 100mmol/L. The equilibrium potential for this ion using Nernst equation is (mV) _____",
+    "options": [
+      "10",
+      "- 10",
+      "60",
+      "- 60"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Using the Nernst equation, for a negative ion where intracellular concentration is higher (100 mmol/L) than extracellular (10 mmol/L), the magnitude of the potential is +60mV.\n• A negative ion with higher intracellular concentration tends to diffuse outward, leaving the inside relatively positive at equilibrium."
+  },
+  {
+    "id": 6,
+    "question": "What is the Nernst potential for K+ in milivolt (mV)?",
+    "options": [
+      "+90",
+      "-90",
+      "+70",
+      "-70"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The Nernst potential for potassium (K+) is approximately -90 mV.\n• For K+ ions, the concentration gradient is directed outward and the electrical gradient is directed inward, making the resting membrane potential close to the K+ equilibrium potential."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following ions have the highest positive equilibrium potential?",
+    "options": [
+      "Na+",
+      "Cl-",
+      "K+",
+      "Mg"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Sodium (Na+) has the highest positive equilibrium potential among the major physiological ions, typically around +60 mV."
+  },
+  {
+    "id": 8,
+    "question": "The resting membrane potential of a nerve fibre depends on ______",
+    "options": [
+      "Diffusion of Na+ ions",
+      "Na+-K+ ATPase pump",
+      "Diffusion of K+ ions",
+      "All of the above"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The resting membrane potential (RMP) depends on the diffusion of both K+ and Na+ ions as well as the Na+-K+ ATPase pump.\n• The most predominant factor is the diffusion of K+ ions because the membrane is about 100 times more permeable to K+ than to Na+ at rest."
+  },
+  {
+    "id": 9,
+    "question": "Resting membrane potential of the nerve fibre is equal to equilibrium potential of ______",
+    "options": [
+      "Na+",
+      "K+",
+      "Cl-",
+      "Mg2+"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The resting membrane potential of a nerve fiber is approximately equal to the equilibrium potential of Cl-, which is around -70mV."
+  },
+  {
+    "id": 10,
+    "question": "Driving force of a charged ion is______",
+    "options": [
+      "Measured membrane potential - calculated equilibrium potential",
+      "Measured membrane potential + calculated equilibrium potential",
+      "Calculated equilibrium potential - Measured membrane potential",
+      "None of the above"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Net driving force is calculated as the difference between the actual membrane potential (Em) and the equilibrium potential of that ion (Ex).\n• Formula: Net driving force = Em - Ex."
+  },
+  {
+    "id": 11,
+    "question": "If the membrane potential of this cell is -80mV the driving force is greatest for which ion?",
+    "options": [
+      "Ca2+",
+      "Cl-",
+      "K+",
+      "Na+"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Driving force is the difference between the membrane potential (-80mV) and the specific ion's equilibrium potential.\n• Ca2+ has an equilibrium potential around +120mV, yielding the largest driving force magnitude among the choices (-80 - 120 = -200mV)."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following techniques is used to study the current flow across single ion channel?",
+    "options": [
+      "Patch clamp technique",
+      "Voltage clamp technique",
+      "Iontophoresis",
+      "Galvanometry"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The patch-clamp technique uses a microelectrode/pipette to seal off a small patch of the cell membrane, allowing the recording of ionic currents flowing through a single protein channel."
+  },
+  {
+    "id": 13,
+    "question": "What is the effect on the cellular membrane when the extracellular concentration of K+ is decreased?",
+    "options": [
+      "Increased positivity of the membrane",
+      "Increased negativity of RMP",
+      "Decreased fluctuations in RMP",
+      "Decreased negativity of membrane"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Decreasing extracellular K+ concentration (hypokalemia) steepens the concentration gradient for K+.\n• This causes more K+ to diffuse out of the cell, leaving the interior more negative relative to the outside, thereby increasing the negativity (hyperpolarization) of the RMP."
+  },
+  {
+    "id": 14,
+    "question": "X, Y, Z are three permeable ions. X = -50 and Y = -30. At RMP, if there is no net electrogenic transfer, what is the value of Z?",
+    "options": [
+      "+20",
+      "-20",
+      "+80",
+      "-80"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• For no net electrogenic transfer at RMP, the sum of all permeable ion potentials must equal zero: X + Y + Z = 0.\n• Given X = -50 and Y = -30, their sum is -80, meaning Z must be +80 to balance the equation."
+  }
+]

@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1,
+    "question": "A microorganism is resistant to meropenem and aminoglycoside and sensitive to ticarcillin-clavulanate, and cotrimoxazole. What is the likely microorganism?",
+    "options": [
+      "Stenotrophomonas maltophilia",
+      "Burkholderia cepacia",
+      "Pseudomonas aeruginosa",
+      "Acinetobacter baumannii"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Stenotrophomonas maltophilia is typically resistant to carbapenems (like meropenem) and aminoglycosides, but it remains susceptible to cotrimoxazole and ticarcillin-clavulanate.\n• Burkholderia cepacia is intrinsically resistant to aminoglycosides and polymyxins but is typically susceptible to meropenem and cotrimoxazole."
+  },
+  {
+    "id": 2,
+    "question": "A patient with a history of bone marrow transplant presented with a lesion in the lung. On microscopic examination, the lesion is shown below. What is the likely causative agent?",
+    "options": [
+      "Histoplasmosis",
+      "Cryptococcosis",
+      "Mucormycosis",
+      "Aspergillosis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Invasive aspergillosis commonly occurs in immunocompromised patients, such as bone marrow transplant recipients.\n• Histology demonstrates characteristic septate hyphae with dichotomous branching at acute (45-degree) angles, best highlighted using PAS or Grocott's methenamine silver stains.",
+    "image": "/images/pyqs/ch73_fig1.png"
+  },
+  {
+    "id": 3,
+    "question": "Identify the organism in the given image.",
+    "options": [
+      "Aspergillus",
+      "Mucor",
+      "Talaromyces",
+      "Blastomyces"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Microscopy showing broad, aseptate, ribbon-like hyphae with irregular and right-angle branching is classic for Mucor species (Mucormycosis).\n• Aspergillus and Talaromyces show septate hyphae, whereas Blastomyces shows thick-walled yeast cells with broad-based budding.",
+    "image": "/images/pyqs/ch73_fig2.png"
+  },
+  {
+    "id": 4,
+    "question": "A pregnant woman comes for an antenatal check-up. She has a history of stillbirth at 28 weeks in her previous pregnancy. She also has a history of multiple sexual partners and vaguely remembers having a painless ulcer on her vulva prior to her last pregnancy. What would be the first step of investigation for this lady?",
+    "options": [
+      "HIV ELISA",
+      "VDRL",
+      "Dark ground microscopy",
+      "Culture"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The history of a painless genital ulcer (hard chancre) followed by stillbirth strongly suggests a past infection with syphilis (Treponema pallidum).\n• VDRL and RPR screening tests are the first-line serological investigations recommended for screening syphilis in pregnancy."
+  },
+  {
+    "id": 5,
+    "question": "Match the diseases with their maximum incubation period.",
+    "options": [
+      "1-a, 2-b, 3-c, 4-d",
+      "1-d, 2-c, 3-b, 4-a",
+      "1-d, 2-c, 3-a, 4-d",
+      "1-b, 2-a, 3-d, 4-c"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Hepatitis A incubation period ranges from 10 to 50 days (typically listed around 50 days in matching sets).\n• Chickenpox has an incubation period of 10 to 21 days (approximately 21 days).\n• SARS-CoV-2 incubation period ranges from 5 to 10 days (~10 days).\n• Syphilis has a typical incubation period of 10 to 90 days (~90 days)."
+  },
+  {
+    "id": 6,
+    "question": "A CSF sample of an elderly male presenting with meningitis is subjected to gram staining and revealed gram-positive bacilli. Which of the following is true regarding the motility of the causative agent?",
+    "options": [
+      "Motile at 22°C and 37°C",
+      "Motile at 37°C, non motile at 22°C",
+      "Motile at 25°C, non motile at 37°C",
+      "Nonmotile at 22°C and 37°C"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The patient presents with clinical signs of listeriosis (Listeria monocytogenes), a gram-positive bacillus causing meningitis in elderly or immunocompromised patients.\n• Listeria is motile at room temperature (20-25°C) via peritrichous flagella, but it exhibits tumbling motility and is non-motile at physiological temperature (37°C)."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following is a protozoan parasite, that can be seen inside Kupffer cells?",
+    "options": [
+      "Toxoplasma",
+      "Leishmania donovani",
+      "Babesia",
+      "Plasmodium vivax"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Leishmania donovani amastigotes (Leishman-Donovan bodies) are obligate intracellular parasites that reside within mononuclear phagocytic cells, including Kupffer cells in the liver, macrophages, and reticuloendothelial cells."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following organism is transmitted by the vector shown in the image below?",
+    "options": [
+      "Orientia tsutsugamushi",
+      "Kyasanur forest disease",
+      "Chandipura virus",
+      "Anaplasma"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The vector shown in the image represents a trombiculid mite (chigger), which is the vector for Orientia tsutsugamushi (the causative agent of scrub typhus).",
+    "image": "/images/pyqs/ch73_fig3.png"
+  },
+  {
+    "id": 9,
+    "question": "A pregnant woman regularly cleans her cat litter box to prevent Toxoplasma infection. What is the infective stage of this organism found in cat feces?",
+    "options": [
+      "Bradyzoites",
+      "Tissue cysts",
+      "Tachyzoites",
+      "Oocysts"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Oocysts are the infective stage of Toxoplasma gondii shed in cat feces.\n• They develop via sexual reproduction in the feline gut lumen and take 1 to 5 days to sporulate and become infective.\n• Tachyzoites and tissue cysts occur during asexual multiplication in intermediate hosts."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following statements is a FALSE statement regarding the CDC classification of bioterrorism agents?",
+    "options": [
+      "Category A - Easily transmitted and are associated with high mortality rates",
+      "Category D - Re-emerging diseases that are high priority agents",
+      "Category C - Emerging diseases that are easy to disseminate and are associated with high mortality rates",
+      "Category B - Moderately easy to disseminate and are associated with low mortality rates"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The CDC classifies bioterrorism agents strictly into three categories (Category A, B, and C).\n• There is no Category D classification.\n• Category A agents are easily transmitted with high mortality; Category B are moderately easy to disseminate with low mortality; Category C are emerging pathogens."
+  },
+  {
+    "id": 11,
+    "question": "The provided microscopic cell wall structure featuring a capsule and lipooligosaccharides (LOS) belongs to which of the following organisms?",
+    "options": [
+      "Staphylococcus aureus",
+      "Escherichia coli",
+      "Neisseria meningitidis",
+      "Pseudomonas aeruginosa"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Neisseria meningitidis is characterized by the presence of a polysaccharide capsule and lipooligosaccharides (LOS) lacking a long O-antigen side chain.\n• The genus Neisseria consists of Gram-negative, aerobic, non-motile, oxidase-positive diplococci.\n• Unlike N. gonorrhoeae, N. meningitidis possesses a distinct capsule.",
+    "image": "/images/pyqs/ch73_fig4.png"
+  },
+  {
+    "id": 12,
+    "question": "A patient with prolonged unexplained pyrexia is evaluated for brucellosis using a standard agglutination test. Serial serum dilutions show negative agglutination at 1:20 and 1:40, but positive agglutination at 1:80 and 1:160. Which phenomenon accounts for the negative results in the initial two dilutions?",
+    "options": [
+      "Incorrect antigen",
+      "Incorrect antibody",
+      "Antibody excess",
+      "Antigen excess"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The negative agglutination in the lower dilutions (high antibody concentration) is known as the prozone phenomenon.\n• It occurs due to antibody excess relative to antigen, resulting in weak or absent lattice formation.\n• Serial dilution optimizes reactant concentrations, resolving this false-negative effect."
+  },
+  {
+    "id": 13,
+    "question": "A patient presented with a lesion on the left buttock. He has a history of heart transplant 15 years back. Aspirate from the lesion shows gram-positive filamentous bacteria. What is the likely causative agent?",
+    "options": [
+      "Nocardia",
+      "Bacillus anthracis",
+      "Mycobacterium leprae",
+      "Mycobacterium tuberculosis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical presentation of a local abscess and aspirate showing filamentous gram-positive bacteria are suggestive of Nocardia.\n• Nocardia species appear as filamentous organisms with extensive hyphae-like branching, and they are aerobic, catalase-positive, urease-positive, and weakly acid-fast using a modified Kinyoun stain.\n• Systemic nocardiosis is frequently seen in immunocompromised patients, such as transplant recipients, and typically manifests as pulmonary disease, brain abscesses, or cutaneous lesions."
+  },
+  {
+    "id": 14,
+    "question": "An elderly male patient who underwent a kidney transplant 10 years back is on immunosuppressive therapy. He gives a history of cough and dyspnea for the past 1 week, and the sputum microscopy shows gram-positive budding yeasts cells and pseudohyphae. What is the likely diagnosis?",
+    "options": [
+      "Invasive mucormycosis",
+      "Invasive aspergillosis",
+      "Invasive candidiasis",
+      "Information is not enough for the diagnosis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The combination of cough, dyspnea in an immunocompromised patient and microscopy showing gram-positive budding yeast cells and pseudohyphae suggests invasive candidiasis.\n• Candida species exist as yeast and pseudohyphae/mycelial forms on wet films and smears, which indicate tissue invasion or colonization.\n• Systemic candidiasis occurs when Candida enters the bloodstream and can manifest in lungs, kidneys, heart, and CNS."
+  },
+  {
+    "id": 15,
+    "question": "The toxin produced by which of the following organisms acts by the mechanism shown in the image below?",
+    "options": [
+      "Vibrio cholerae",
+      "Corynebacterium diphtheriae",
+      "Bacillus anthracis",
+      "Shigella"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The image depicts the inactivation of elongation factor-2 (EF-2) by ADP-ribosylation, which is the classic mechanism of action for diphtheria toxin.\n• Corynebacterium diphtheriae produces diphtheria toxin (an AB toxin) where the A subunit catalyzes the ADP-ribosylation of EF-2, resulting in the inhibition of protein synthesis.\n• Other toxins with similar mechanisms include Pseudomonas exotoxin A.",
+    "image": "/images/pyqs/ch73_fig5.png"
+  },
+  {
+    "id": 16,
+    "question": "A 13-year-old girl presented with fever and retro-orbital pain for 2 days. The tourniquet test and NS1 antigen test were positive. Which of the following features is considered a criterion for the severe form of this disease?",
+    "options": [
+      "AST and ALT >1000",
+      "Leucopenia plus thrombocytopenia",
+      "Persistent vomiting",
+      "Hepatomegaly >1cm"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• According to WHO guidelines, severe dengue criteria include severe plasma leakage, severe bleeding, or severe organ involvement.\n• Severe liver involvement is defined by elevated liver enzymes with AST or ALT >1000 IU/L.\n• Persistent vomiting, leucopenia, thrombocytopenia, and hepatomegaly >2 cm are considered warning signs of dengue rather than direct criteria for severe dengue."
+  },
+  {
+    "id": 17,
+    "question": "A 25-year-old patient presented with a 3-day history of fever, headache, myalgia and retro-orbital pain with no signs of bleeding. On examination, maculopapular rash is seen. Which is the next appropriate step in management?",
+    "options": [
+      "NS1 antigen detection",
+      "Widal test",
+      "Rapid influenza antigen test",
+      "IgM ELISA"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical presentation of acute fever, retro-orbital pain, myalgia, and rash within the first 5 days is suggestive of dengue fever.\n• NS1 antigen detection test is the diagnostic mainstay for early detection (before day 5 of illness) during the acute febrile viremic phase.\n• IgM ELISA becomes positive after day 5 when the virus and its antigens are cleared from the bloodstream."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following diseases is not transmitted by the vector shown in the image below?",
+    "options": [
+      "Ehrlichia",
+      "Babesiosis",
+      "Orientia",
+      "Crimean-Congo haemorrhagic fever (CCHF)"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The vector shown is a hard tick.\n• Hard ticks transmit Ehrlichia, babesiosis, and CCHF, whereas scrub typhus (caused by Orientia tsutsugamushi) is transmitted by trombiculid mites (chiggers).",
+    "image": "/images/pyqs/ch73_fig6.png"
+  },
+  {
+    "id": 19,
+    "question": "Which of the following is a biosafety level-3 infection?",
+    "options": [
+      "Extensively drug-resistant (XDR)- TB",
+      "Ebola Virus",
+      "Salmonella typhi",
+      "Crimean-Congo haemorrhagic fever (CCHF) virus"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Extensively drug-resistant tuberculosis (XDR-TB) and Mycobacterium tuberculosis are classified as Biosafety Level 3 (BSL-3) agents.\n• Ebola and CCHF viruses are BSL-4 agents, and Salmonella typhi is BSL-2."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following statements are advantages of saline wet mount over iodine wet mount?",
+    "options": [
+      "1 and 2",
+      "1 and 3",
+      "2 and 3",
+      "1, 2 and 3"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Saline wet mount is unstained and preserves trophozoite motility (e.g., E. histolytica).\n• It also allows differentiation between bile-stained and non-bile-stained eggs.\n• Iodine wet mount is better for clearly staining glycogen vacuoles and nuclei in cysts."
+  },
+  {
+    "id": 21,
+    "question": "Which of the following helps the Human immunodeficiency virus (HIV) to penetrate into the host cell?",
+    "options": [
+      "gp 120",
+      "gp 41",
+      "CCR5",
+      "CXCR4"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Viral glycoprotein gp120 binds to the host CD4+ receptor and coreceptors (CCR5 or CXCR4), leading to a conformational change in gp41.\n• gp41 exposes its hydrophobic fusion peptide, which inserts into the host cell membrane to mediate viral penetration and fusion."
+  },
+  {
+    "id": 22,
+    "question": "An HIV-positive patient presented with headache, and neck stiffness. Fundoscopy revealed papilledema. India ink staining of the CSF showed an encapsulated organism. Which of the following statements is true regarding this condition?",
+    "options": [
+      "Start ART after 2-3 weeks",
+      "Opening pressure will be normal",
+      "Start amphotericin monotherapy",
+      "80% patients will have positive radiological findings"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Cryptococcal meningitis is diagnosed via India ink showing encapsulated yeast cells.\n• ART should be delayed for 2-3 weeks after starting antifungal therapy to prevent severe immune reconstitution inflammatory syndrome (IRIS).\n• Treatment typically combines amphotericin B and flucytosine."
+  },
+  {
+    "id": 23,
+    "question": "Which of the following techniques is used to detect autoantibodies?",
+    "options": [
+      "ELISA",
+      "Indirect immunofluorescence",
+      "Flow cytometry",
+      "Fluorescent in-situ hybridization"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Indirect immunofluorescence is the standard accepted method for identifying circulating autoantibodies in autoimmune disorders (such as antinuclear antibodies).\n• It utilizes a known tissue or cellular antigen followed by a fluorescently labeled anti-immunoglobulin."
+  },
+  {
+    "id": 24,
+    "question": "Which of the following toxins acts by the mechanism shown below?",
+    "options": [
+      "Clostridium difficile exotoxin",
+      "Diphtheria toxin",
+      "Botulinum toxin",
+      "Streptococcal pyrogenic exotoxin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The diagram illustrates a superantigen mechanism, which binds non-specifically between MHC-II molecules on APCs and the variable beta (Vβ) region of T-cell receptors.\n• Streptococcal pyrogenic exotoxin (SPE) functions as a classic bacterial superantigen.",
+    "image": "/images/pyqs/ch73_fig7.png"
+  },
+  {
+    "id": 25,
+    "question": "In which of the following organisms' genetic material is adenine not equal to thymine?",
+    "options": [
+      "HIV",
+      "E coli",
+      "Human mitochondrial cells",
+      "Herpes virus"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Chargaff's rule (A = T and G = C) applies to double-stranded DNA genomes (such as E. coli, human mitochondria, and herpes viruses).\n• HIV contains a single-stranded RNA genome, where adenine content does not equal uracil/thymine."
+  },
+  {
+    "id": 26,
+    "question": "An 18-month-old child presents with fever, irritability, neck stiffness and Kernig's sign positive. The mother gives a history of painful genital ulcers a year ago which had resolved spontaneously. What is the most likely causative agent?",
+    "options": [
+      "Herpes simplex virus-2",
+      "Cytomegalovirus (CMV)",
+      "Human papilloma virus (HPV)",
+      "Varicella zoster virus"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical picture indicates neonatal meningitis in a child whose mother had a history of painful genital ulcers, characteristic of Herpes Simplex Virus type 2 (HSV-2).\n• HSV-2 can be transmitted vertically during delivery and leads to severe CNS manifestations in infants."
+  },
+  {
+    "id": 27,
+    "question": "Which of the following organisms exhibits pathogenesis by cell-to-cell transfer, facilitated by actin filaments, eliminating the need for extracellular transport?",
+    "options": [
+      "Enterohemorrhagic E. coli",
+      "Salmonella typhi",
+      "Listeria monocytogenes",
+      "H. pylori"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Listeria monocytogenes polymerizes host actin via ActA to propel itself and spread directly from cell to cell via filopods, avoiding extracellular immune defenses like antibodies and complement."
+  },
+  {
+    "id": 28,
+    "question": "A 19-year-old boy from a rural area presents with a 12-day history of altered mental status, decreased vision, ataxia, multiple cranial nerve palsies and hemiplegia. The electron microscopy image of the organism is given below. What is the likely organism?",
+    "options": [
+      "Acanthamoeba",
+      "Naegleria fowleri",
+      "Sappinia",
+      "Balamuthia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical presentation of chronic granulomatous amebic encephalitis (GAE) and characteristic spike-like pseudopodia (acanthopodia) on electron microscopy identifies Acanthamoeba.",
+    "image": "/images/pyqs/ch73_fig8.png"
+  },
+  {
+    "id": 29,
+    "question": "An immunocompromised patient presents with a white corrugated plaque on the lateral border of the tongue that cannot be rubbed off. Which of the following is the causative agent?",
+    "options": [
+      "Candida",
+      "Human herpes virus-8",
+      "Herpes simplex virus (HSV)-1",
+      "Epstein Barr virus"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Oral hairy leukoplakia presents as non-removable white corrugated plaques on the lateral border of the tongue in immunocompromised individuals and is caused by Epstein-Barr Virus (EBV)."
+  },
+  {
+    "id": 30,
+    "question": "Which of the following organisms requires the use of reverse transcriptase in PCR?",
+    "options": [
+      "Parvovirus B19",
+      "Adenovirus",
+      "Cytomegalovirus (CMV)",
+      "Respiratory Syncytial virus (RSV)"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Respiratory Syncytial Virus (RSV) possesses a single-stranded RNA genome, requiring Reverse Transcription Polymerase Chain Reaction (RT-PCR) with reverse transcriptase for detection."
+  },
+  {
+    "id": 31,
+    "question": "A farmer presented with fever and a skin lesion as shown in the image below. Blood investigations revealed creatinine levels of 1.4 mg/dl and platelet levels of 86,000 cells/mm3. What is the likely diagnosis?",
+    "options": [
+      "Anthrax",
+      "Leptospirosis",
+      "Brucellosis",
+      "Scrub typhus"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The presence of fever, a characteristic black eschar at the tick/mite bite site, and renal/hematologic involvement point toward scrub typhus caused by Orientia tsutsugamushi.",
+    "image": "/images/pyqs/ch73_fig9.png"
+  },
+  {
+    "id": 32,
+    "question": "A COVID-19 patient who was treated with steroids, presented with blood-tinged nasal discharge, 3 weeks after recovery. The histopathological examination of the discharge showed the following findings. Which of the following organisms is likely to be involved?",
+    "options": [
+      "Aspergillus",
+      "Mucor",
+      "Candida",
+      "Coccidioides"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Post-COVID-19 patients on steroids presenting with bloody nasal discharge and histopathology showing broad, aseptically branched ribbon-like hyphae at right angles point to Mucor (Mucormycosis).",
+    "image": "/images/pyqs/ch73_fig10.png"
+  },
+  {
+    "id": 33,
+    "question": "You suspect dengue in a patient who presented with a 3-day history of fever, headache, and retro-orbital pain. Blood investigations revealed Hb=14 g/dl, WBC= 4000 cells/ mm3 and platelet count = 8900 cells/mm3. Which of the following tests will not be useful in confirming the diagnosis of this condition?",
+    "options": [
+      "NS1 antigen detection",
+      "Viral culture and isolation in aedes albopictus c6/36 cell line",
+      "RT-PCR",
+      "IgM ELISA"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• On day 3 of symptoms (early phase), viral components like NS1 antigen, viral culture, and RT-PCR are useful.\n• IgM antibodies typically do not appear in detectable titers until after day 5 of illness, making IgM ELISA ineffective for early confirmation."
+  },
+  {
+    "id": 34,
+    "question": "Which of the following viruses has the least teratogenic effect?",
+    "options": [
+      "Chickenpox",
+      "Rubella",
+      "Cytomegalovirus (CMV)",
+      "Herpes simplex virus (HSV)-2"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Transplacental spread of Herpes Simplex Virus type 2 (HSV-2) is rare compared to peripartum exposure, giving it the least teratogenic effect among the listed options relative to rubella, CMV, and varicella."
+  }
+]

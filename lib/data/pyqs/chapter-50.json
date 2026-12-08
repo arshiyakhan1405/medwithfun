@@ -1,0 +1,291 @@
+[
+  {
+    "id": 1,
+    "question": "A colonoscopy of an elderly patient revealed brownish pigmented lesions as shown below. He admitted to chronic laxative abuse. Which of the following laxatives is most likely to cause this condition?",
+    "options": [
+      "Bran",
+      "Psyllium",
+      "Senna",
+      "Methylcellulose"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The colonoscopy image shows a brownish moiré pattern characteristic of melanosis coli.\n• Chronic use of anthraquinone laxatives like senna, cascara sagrada, and bisacodyl causes this benign condition.",
+    "image": "/images/pyqs/ch50_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "A patient who is on treatment for angina, presents to you with erectile dysfunction. You decide against prescribing sildenafil because the patient is being treated with _____",
+    "options": [
+      "Calcium channel blockers",
+      "Beta blockers",
+      "Nitrates",
+      "ACE inhibitors"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Sildenafil causes dangerous potentiation of nitrate action resulting in severe, life-threatening hypotension.\n• Both drugs synergistically increase intracellular cGMP levels leading to uninhibited vasodilation."
+  },
+  {
+    "id": 3,
+    "question": "An example of a bacteriostatic drug is ______",
+    "options": [
+      "Aminoglycoside",
+      "Vancomycin",
+      "Metronidazole",
+      "Linezolid"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Linezolid is primarily a bacteriostatic antibiotic.\n• Examples of other bacteriostatic drugs include sulfonamides, erythromycin, tetracyclines, clindamycin, and chloramphenicol."
+  },
+  {
+    "id": 4,
+    "question": "The antiviral drug having dual antiviral activity against HIV and HBV is:",
+    "options": [
+      "Enfuviritide",
+      "Abacavir",
+      "Emtricitabine",
+      "Ritonavir"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Emtricitabine is a nucleoside reverse transcriptase inhibitor similar to lamivudine.\n• It possesses activity against HIV-1, HIV-2, and HBV."
+  },
+  {
+    "id": 5,
+    "question": "The replacement dose of hydrocortisone for chronic adrenal insufficiency is (in mg/day):",
+    "options": [
+      "10",
+      "12",
+      "20",
+      "5"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The standard daily physiological glucocorticoid replacement dose for chronic adrenal insufficiency is 15-25 mg of hydrocortisone (typically a midpoint of 20 mg/day).\n• It is divided into multiple doses to mimic the normal circadian rhythm."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following is the drug of choice for scrub typhus?",
+    "options": [
+      "Doxycycline",
+      "Azithromycin",
+      "Chloramphenicol",
+      "Ciprofloxacin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Doxycycline is the established drug of choice for treating scrub typhus.\n• Azithromycin or chloramphenicol serve as alternatives during pregnancy or in patients allergic to tetracyclines."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following drugs is associated with QT prolongation?",
+    "options": [
+      "Lignocaine",
+      "Quinidine",
+      "Magnesium sulfate",
+      "All of the above"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Quinidine is a Class IA antiarrhythmic drug associated with significant QT prolongation.\n• It can induce torsades de pointes, a dangerous form of polymorphic ventricular tachycardia."
+  },
+  {
+    "id": 8,
+    "question": "Sacubitril is a new drug approved for chronic heart failure. The mechanism of action of sacubitril is:",
+    "options": [
+      "Angiotensin II inhibitor",
+      "ACE inhibitor",
+      "Renin inhibitor",
+      "Neutral endopeptidase inhibitor"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Sacubitril is a prodrug converted to sacubitrilat, which inhibits the enzyme neprilysin (neutral endopeptidase).\n• This inhibition prevents the breakdown of beneficial natriuretic peptides, thereby promoting vasodilation and natriuresis."
+  },
+  {
+    "id": 9,
+    "question": "Coagulation profile monitoring is needed in therapy with which of the following drugs?",
+    "options": [
+      "Fondaparinux",
+      "Enoxaparin",
+      "Dabigatran",
+      "Lepirudin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Lepirudin is a direct thrombin inhibitor that requires routine coagulation profile monitoring to prevent bleeding complications.\n• Drugs like enoxaparin, fondaparinux, and dabigatran have predictable responses and do not typically require routine coagulation monitoring."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following antihypertensives are not used in pregnancy?",
+    "options": [
+      "Alpha methyldopa",
+      "Hydralazine",
+      "Propranolol",
+      "Labetalol"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Non-selective beta-blockers like propranolol are contraindicated or avoided during pregnancy due to risks like fetal growth restriction.\n• Safe alternatives include methyldopa, labetalol, and hydralazine."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following atypical antipsychotics has the highest risk of galactorrhea?",
+    "options": [
+      "Iloperidone",
+      "Risperidone",
+      "Clozapine",
+      "Aripiprazole"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Risperidone (and paliperidone) carries the highest risk of hyperprolactinemia and galactorrhea among atypical antipsychotics.\n• This side effect is primarily caused by potent D2 receptor blockade in the tuberoinfundibular pathway."
+  },
+  {
+    "id": 12,
+    "question": "When the pH = pKa of a drug, which of the following statements is true?",
+    "options": [
+      "Concentration of the drug is 50% ionic and 50 % non-ionic",
+      "Concentration of the drug is 90% ionic and 10% non-ionic",
+      "Concentration of the drug is 75% ionic and 25 % non-ionic",
+      "Concentration of the drug is 25% ionic and 75 % non-ionic"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• By definition, pKa is the pH at which a drug exists in equal proportions (50%) of ionized (ionic) and unionized (non-ionic) forms."
+  },
+  {
+    "id": 13,
+    "question": "Corticosteroid indicated for the stimulation of fetal lung maturation in preterm labor is?",
+    "options": [
+      "Hydrocortisone",
+      "Triamcinolone",
+      "Methylprednisolone",
+      "Betamethasone"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Betamethasone (or dexamethasone) is the corticosteroid of choice for accelerating fetal lung maturity in anticipated preterm delivery.\n• These agents cross the placenta effectively due to minimal maternal protein binding and metabolism."
+  },
+  {
+    "id": 14,
+    "question": "What is the site of action of amphotericin B in fungi?",
+    "options": [
+      "Nucleic acid",
+      "Ribosome",
+      "Cell membrane",
+      "Cytoplasm"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Amphotericin B binds to ergosterol present within the fungal cell membrane.\n• It forms aqueous pores or channels that disrupt membrane permeability, resulting in leakage of intracellular ions and cell death."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following acts by causing both decreased bone resorption and increased bone formation?",
+    "options": [
+      "Strontium ranelate",
+      "Ibandronate",
+      "Teriparatide",
+      "Calcitonin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Strontium ranelate has a dual mechanism of action: it decreases bone resorption while simultaneously increasing bone formation.\n• Bisphosphonates like ibandronate and calcitonin only decrease bone resorption."
+  },
+  {
+    "id": 16,
+    "question": "Which is the drug used for refractory intractable rheumatic chorea?",
+    "options": [
+      "Probenecid",
+      "Diazepam",
+      "Haloperidol",
+      "Sodium valproate"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Sodium valproate is an effective agent for severe rheumatic (Sydenham's) chorea, avoiding the extrapyramidal side effects associated with dopamine antagonists.\n• Other options include dopamine antagonists or corticosteroids for refractory cases."
+  },
+  {
+    "id": 17,
+    "question": "What is basiliximab?",
+    "options": [
+      "IL-1 receptor antagonist",
+      "Anti-CD3 antibody",
+      "IL-2 receptor antagonist",
+      "TNF inhibitor"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Basiliximab is a chimeric monoclonal antibody directed against the CD25 subunit of the IL-2 receptor on activated T cells.\n• It acts as an immunosuppressant to prevent acute rejection following organ transplantation."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following conditions can be treated with pirenzepine?",
+    "options": [
+      "Asthma",
+      "Peptic ulcer disease",
+      "Glaucoma",
+      "Hypertension"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Pirenzepine is a selective M1 muscarinic antagonist used in the treatment of peptic ulcer disease.\n• It decreases gastric acid secretion at therapeutic doses that have minimal cardiac or salivary side effects."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following antimicrobials is effective against an organism producing extended-spectrum beta-lactamases?",
+    "options": [
+      "Amoxicillin - clavulanic acid",
+      "Penicillin",
+      "Piperacillin - tazobactam",
+      "Ceftriaxone"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Piperacillin-tazobactam combines an antipseudomonal penicillin with a beta-lactamase inhibitor, making it effective against many extended-spectrum beta-lactamase (ESBL) producing gram-negative organisms."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following inhibits the synthesis of glucocorticoid?",
+    "options": [
+      "Mifepristone",
+      "Flutamide",
+      "Finasteride",
+      "Metyrapone"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Metyrapone inhibits the synthesis of cortisol by reversibly blocking the steroid 11β-hydroxylase enzyme.\n• It is used diagnostically to assess the hypothalamic-pituitary-adrenal axis."
+  },
+  {
+    "id": 21,
+    "question": "Isosorbide dinitrate is indicated for congestive heart failure in combination with which of the following vasodilators?",
+    "options": [
+      "Minoxidil",
+      "Hydralazine",
+      "Nimodipine",
+      "Nitrendipine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Isosorbide dinitrate combined with hydralazine is a well-established guideline-directed therapy for heart failure, particularly showing mortality benefits in self-identified African-American patients.\n• Hydralazine also helps reduce nitrate tolerance."
+  },
+  {
+    "id": 22,
+    "question": "What is the mechanism of action of colchicine?",
+    "options": [
+      "Inhibits synthesis of uric acid",
+      "Promotes excretion of uric acid",
+      "Inhibits xanthine oxidase enzyme",
+      "Binds to tubulin and inhibits granulocyte migration"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Colchicine binds intracellularly to tubulin, preventing its polymerization into microtubules.\n• This inhibits leukocyte migration, neutrophil activation, and phagocytosis, thereby reducing inflammation in acute gout."
+  },
+  {
+    "id": 23,
+    "question": "Which of the following statements is true about prasugrel?",
+    "options": [
+      "It acts as an P2 Y12 agonist",
+      "It is 10 times less potent than clopidogrel",
+      "It is a pro drug",
+      "Omeprazole interferes in its activation to an active metabolite"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Prasugrel is an irreversible P2Y12 ADP receptor antagonist and functions as a prodrug requiring hepatic conversion to its active metabolite.\n• It is more potent and has a more rapid onset of action than clopidogrel."
+  },
+  {
+    "id": 24,
+    "question": "Apixaban belongs to which of the following class of drugs?",
+    "options": [
+      "Antifibrinolytic",
+      "Factor Xa inhibitor",
+      "Oral direct thrombin inhibitor",
+      "Parenteral direct thrombin inhibitor"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Apixaban is a direct oral anticoagulant (DOAC) classified specifically as a direct factor Xa inhibitor.\n• It is indicated for the prevention and treatment of venous thromboembolism and stroke prevention in nonvalvular atrial fibrillation."
+  }
+]

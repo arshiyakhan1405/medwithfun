@@ -1,0 +1,207 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following fetal hormones does not play any role in fetal growth?",
+    "options": [
+      "Insulin",
+      "Glucocorticoid",
+      "Thyroxine",
+      "Growth hormone"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Growth hormone does not play any role in fetal growth, although it is present in high levels during the fetal period.\n• Growth hormone does have a significant role in the postnatal period.\n• Insulin and thyroxine are required for normal fetal growth and development, while glucocorticoids help in prepartum organ maturation."
+  },
+  {
+    "id": 2,
+    "question": "A child is brought to the pediatrician for vaccination. The child is able to speak in 2-3 word sentences and is able to make a tower of 6 cubes. What is the expected weight of the child, if his development is normal and birth weight was 3 Kgs?",
+    "options": [
+      "12 kgs",
+      "4 kgs",
+      "8 kgs",
+      "10 kgs"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A child making a tower of 6 cubes and speaking 2-3 word sentences is approximately 2 years old.\n• Birth weight quadruples by the age of 2 years.\n• With a birth weight of 3 kg, the expected weight is 3 x 4 = 12 kg."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following statements is false?",
+    "options": [
+      "Head circumference should be measured within 24 hours after birth",
+      "Head circumference equals chest circumference at 1 year of age",
+      "A boys height at 2 and half years is half of his adult height",
+      "A girls height at 2 years is half of her adult height"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Head circumference should NOT be measured within 24 hours after birth because the head is subjected to molding during delivery, making measurements unreliable.\n• Head circumference equals chest circumference between 9-12 months of age.\n• Half of adult height is achieved at 2.5 years in boys and at 2 years in girls."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following statements regarding the eruption of teeth is false?",
+    "options": [
+      "1 and 3",
+      "2 and 4",
+      "2, 4 and 5",
+      "5 only"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Primary teeth in the upper jaw generally erupt earlier than their counterparts in the lower jaw, except for lower central incisors and second molars.\n• The first primary tooth to erupt is usually the lower central incisor at 5-7 months.\n• All primary teeth typically erupt by 1.5-2.5 years of age."
+  },
+  {
+    "id": 5,
+    "question": "A 3-year-old boy presented to the clinic for a missed vaccination. His routine anthropometric measurements were noted. He was found to be 90 cm tall with a lower segment of 45 cm. Which among the following is the most likely diagnosis in this child?",
+    "options": [
+      "Congenital hypothyroidism",
+      "Achondroplasia",
+      "Rickets",
+      "Spondyloepiphyseal dysplasia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The upper segment to lower segment (U/L) ratio in this child is 45/45 = 1.0.\n• At 3 years of age, the normal U/L ratio is approximately 1.3.\n• A low U/L ratio for age points toward conditions like spondyloepiphyseal dysplasia."
+  },
+  {
+    "id": 6,
+    "question": "A team participating in an Under-14 national athletics sports tournament suspects foul play by, a rival team member. He claims to fit the criteria for the age requirements for the tournament, but the opposing team does not agree. Which of the following X-ray would be most useful to verify the claims of the player?",
+    "options": [
+      "X-ray of the hip",
+      "X-ray of the hands and wrist",
+      "X-ray of the shoulder",
+      "X-ray of the elbow and hip"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The X-ray of choice to determine the skeletal age of a 14-year-old boy is X-ray of the elbow and hip (or knee/wrist depending on range overlap).\n• Bone age indicates biological and structural maturity.\n• Standard methods for bone age estimation include the Greulich-Pyle and Tanner-Whitehouse methods."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following statements is true?",
+    "options": [
+      "Head reaches 90% of adult size at 1 year",
+      "Lymphoid growth follows a sigmoid-shaped pattern",
+      "Perinatal period is between 28 weeks of gestation to 7 days after birth",
+      "Growth of child is cephalocaudal and distal to proximal"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Growth of a child progresses in a cephalocaudal (head to toe) and proximal to distal direction.\n• Head size reaches about 72% of adult size at 1 year and 83% at 2 years.\n• Lymphoid tissue growth follows a neural-lymphoid pattern, peaking in mid-childhood, while somatic growth follows a sigmoid curve."
+  },
+  {
+    "id": 8,
+    "question": "A young boy is brought to the clinician by his parents with complaints of impulsive behavior and decreased levels of attention at school and everyday activities. The clinician is suspecting a case of ADHD. Which of the following is not included in the criteria for diagnosis of ADHD?",
+    "options": [
+      "Symptoms begin before 7 years of age",
+      "Symptoms should be present for at least 6 months",
+      "Should be reported by independent observers",
+      "Behaviour must be developmentally inappropriate in two or more settings"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• According to current DSM-5 criteria, ADHD symptoms must begin before 12 years of age (previously 7 years under DSM-4).\n• Symptoms must be present for at least 6 months and be inconsistent with developmental level.\n• Impairment must be present in two or more settings (e.g., home, school)."
+  },
+  {
+    "id": 9,
+    "question": "In the image given below, the weight and height of a child are plotted against his age in years. Identify the correct statement.",
+    "options": [
+      "WHO growth charts used now are developed by National Center for Health Statistics (NCHS).",
+      "Short stature is defined as a height below 5th percentile.",
+      "Puberty in this child will be normal.",
+      "Bone age of this child is less than chronological age."
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The child's bone age is less than chronological age, which is characteristic of constitutional delay of growth and puberty.\n• Short stature is typically defined as a height below the 3rd percentile or more than 2 SD below the median.\n• WHO growth standards are based on the Multicentre Growth Reference Study (MGRS).",
+    "image": "/images/pediatrics/ch6_fig1.png"
+  },
+  {
+    "id": 10,
+    "question": "Identify the correct statement from the following.",
+    "options": [
+      "Children with pica are at increased risk of megaloblastic anemia",
+      "Breath-holding spells are associated with hypertonia",
+      "Thumbsucking in a child is a way of discharging tension",
+      "Bedwetting after a period of 3 months of dryness at night is called secondary enuresis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Thumbsucking in children is a self-limiting habit disorder seen as a way of discharging tension, typically between 6 months and 2 years.\n• Children with pica are at risk of iron-deficiency anemia, not megaloblastic anemia.\n• Breath-holding spells are associated with hypotonia and cyanosis or pallor.\n• Secondary enuresis is defined after a period of at least 6 months of nighttime dryness."
+  },
+  {
+    "id": 11,
+    "question": "As part of the annual school health check-up camp, the visual acuity of a 6-year-old girl is being tested by the optometrist. What is the expected visual acuity in this age?",
+    "options": [
+      "20/30",
+      "20/40",
+      "20/20",
+      "20/50"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• According to standard pediatric textbooks, visual acuity of 20/20 is typically attained by the age of 5 or 6 years.\n• General milestones include 20/40 at age 3, 20/30 at age 4, and 20/20 at age 5-6."
+  },
+  {
+    "id": 12,
+    "question": "A 3-year-old boy was brought to the clinic by his mother who complains that for the past few months he has developed body-rocking movements and repeats words he hears on the television. He doesn't respond immediately on calling his name and also makes limited eye contact during interactions. Based on clinical examination you suspect autism in the child. Which of the following screening tools can be used to detect the boy's condition?",
+    "options": [
+      "Conner rating scale",
+      "MCHAT",
+      "CRAFFT",
+      "EPDS"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical presentation (echolalia, poor eye contact, delayed response to name, repetitive movements) is characteristic of Autism Spectrum Disorder (ASD).\n• Modified Checklist for Autism in Toddlers (MCHAT) is the standard screening tool for autism.\n• Conner rating scale is used for ADHD, CRAFFT for substance abuse, and EPDS for postnatal depression."
+  },
+  {
+    "id": 13,
+    "question": "A 17-year-old girl presented with primary amenorrhoea. On physical examination, her breast and areola are enlarged without separation of their contours. What is the sexual maturity rating in this girl?",
+    "options": [
+      "SMR stage 1",
+      "SMR stage 2",
+      "SMR stage 3",
+      "SMR stage 4"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• SMR stage 3 in females is characterized by enlargement of breast and areola with further enlargement and no separation of their contours.\n• SMR stage 1 is preadolescent, stage 2 involves breast bud and mound formation, and stage 4 includes a secondary mound of areola."
+  },
+  {
+    "id": 14,
+    "question": "A 14-year-old boy is concerned about the change in colour of his scrotum since the last few weeks. On examination, the boy has a dark scrotum with normal-sized testis, with coarse and curly pubic hair. What is the sexual maturity rating of this boy?",
+    "options": [
+      "Stage 2",
+      "Stage 4",
+      "Stage 3",
+      "Stage 5"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• SMR stage 4 in males involves enlargement of the penis with growth in breadth, darker scrotal skin, and coarse, curly pubic hair resembling adult type but less in quantity.\n• Testicular enlargement begins around 9.5 years (Stage 2) as the first sign of male puberty."
+  },
+  {
+    "id": 15,
+    "question": "Identify the correct statement.",
+    "options": [
+      "Macrocephaly is defined as an occipitofrontal circumference greater than 3 SD above the mean for age and sex",
+      "Monosomy 1p36 is associated with macrocephaly",
+      "Microcephaly is defined as an occipitofrontal circumference more than 2 SD below the mean for age and sex",
+      "Infants with benign familial megalencephaly have normal head circumference at birth"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Microcephaly is defined as an occipitofrontal circumference (OFC) more than 2 standard deviations (SD) below the mean for age and sex.\n• Macrocephaly is defined as an OFC greater than 2 SD above the mean.\n• Monosomy 1p36 is associated with microcephaly, and benign familial megalencephaly often shows increased head circumference at birth."
+  },
+  {
+    "id": 16,
+    "question": "A mother brings her baby of 14 months to the clinic after being concerned about the shape of the baby's head. You are suspecting a case of craniosynostosis. The premature fusion of which of the following suture is seen in this child?",
+    "options": [
+      "Metopic suture",
+      "Both coronal sutures",
+      "Lambdoid suture",
+      "Sagittal suture"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Posterior plagiocephaly involves positional flattening or premature fusion of the lambdoid suture on the affected side.\n• Anterior plagiocephaly involves premature fusion of the coronal suture.\n• Scaphocephaly involves sagittal suture fusion, and brachycephaly involves bilateral coronal sutures."
+  },
+  {
+    "id": 17,
+    "question": "A 7-year-old boy was found to have a height for age 2 standard deviations below the median. Furthermore, his bone age was found to be equal to chronological age. Which of the following is most likely?",
+    "options": [
+      "Familial short stature",
+      "Constitutional delay",
+      "Undernutrition",
+      "Growth hormone deficiency"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Familial short stature is likely when a child's height is short with a bone age equal to chronological age.\n• Constitutional delay, undernutrition, and endocrine disorders like growth hormone deficiency typically present with bone age that is less than chronological age."
+  }
+]

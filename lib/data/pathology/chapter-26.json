@@ -1,0 +1,206 @@
+[
+  {
+    "id": 1,
+    "question": "Which of these is not a pre-leukemic condition?",
+    "options": [
+      "Paroxysmal nocturnal hemoglobinuria",
+      "Aplastic anemia",
+      "Myelodysplastic syndrome",
+      "Paroxysmal cold hemoglobinuria"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Paroxysmal cold hemoglobinuria is an autoimmune hemolytic anemia caused by IgG autoantibodies (Donath-Landsteiner antibody) leading to intravascular hemolysis and hemoglobinuria, not a pre-leukemic condition.\n• PNH, aplastic anemia, and MDS are known pre-leukemic conditions associated with an increased risk of developing acute leukemia."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following is true about the pathogenesis of acute leukemia?",
+    "options": [
+      "Arrest in differentiation and increased apoptosis",
+      "Enhanced differentiation and decreased apoptosis",
+      "Enhanced differentiation and increased apoptosis",
+      "Arrest in differentiation and decreased apoptosis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The pathogenesis of acute leukemia is characterized by an arrest in cellular differentiation combined with decreased apoptosis.\n• Genomic aberrations produce oncoproteins that block normal maturation, activate pro-growth pathways, and protect leukemic cells from programmed cell death."
+  },
+  {
+    "id": 3,
+    "question": "As per WHO classification, what percentage of blast cells in bone marrow biopsy is required to diagnose a patient with acute leukemia?",
+    "options": [
+      "15",
+      "20",
+      "25",
+      "30"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• According to the WHO classification, at least 20% blast cells must be present in the bone marrow and/or peripheral blood for the diagnosis of acute leukemia.\n• The older FAB criteria used a cut-off of more than 30% blasts."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following conditions does not increase the risk of acute lymphoblastic leukemia?",
+    "options": [
+      "Bloom syndrome",
+      "Li-Fraumeni syndrome",
+      "Fanconi anemia",
+      "Polycythemia vera"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Polycythemia vera increases the risk of developing acute myeloid leukemia (AML), not acute lymphoblastic leukemia (ALL).\n• Inherited conditions associated with a higher risk of developing ALL include Bloom syndrome, Fanconi anemia, ataxia-telangiectasia, Down syndrome, and Li-Fraumeni syndrome."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following is the most common type of acute lymphoblastic leukemia?",
+    "options": [
+      "Pre B cell",
+      "B cell",
+      "T cell",
+      "Pre T cell"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Precursor B-cell (pre-B cell / pre-ALL) is the most common subtype of acute lymphoblastic leukemia, accounting for the vast majority of childhood ALL cases."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following is not a primary T-cell marker?",
+    "options": [
+      "CD1",
+      "CD5",
+      "CD8",
+      "CD10"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• CD10 is not a primary marker of T cells; rather, it is a marker of pre-B cells and germinal-center B cells (CALLA).\n• CD1, CD5, and CD8 are primary markers used to identify T-cell lineages."
+  },
+  {
+    "id": 7,
+    "question": "Block-like positivity for PAS on immunohistochemistry of a bone marrow sample is seen. Which of the following cells show this finding?",
+    "options": [
+      "Lymphoblast",
+      "Myeloblast",
+      "Monoblast",
+      "Erythroblast"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Lymphoblasts in acute lymphoblastic leukemia (ALL) typically show block-like or dot-like PAS (periodic acid-Schiff) positivity.\n• Erythroblasts in acute erythroid leukemia (AML-M6) demonstrate diffuse PAS positivity."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following cells does not stain positively with Sudan black?",
+    "options": [
+      "Lymphocytes",
+      "Myeloblasts",
+      "Eosinophils",
+      "Promyelocytes"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Lymphocytes do not stain positively with Sudan Black B (SBB), as SBB is a lipophilic dye that stains lipid components in granules of myeloid cells, monocytes, and occasionally eosinophils."
+  },
+  {
+    "id": 9,
+    "question": "What is the most commonly affected gene in patients with T-cell acute lymphoblastic leukemia?",
+    "options": [
+      "NOTCH1",
+      "PAX5",
+      "ETV6",
+      "RUNX1"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The most commonly affected gene in T-cell acute lymphoblastic leukemia (T-ALL) is NOTCH1.\n• B-cell acute lymphoblastic leukemia is typically associated with mutations in genes such as PAX5, E2A, and EBF, or balanced translocations involving ETV6 and RUNX1."
+  },
+  {
+    "id": 10,
+    "question": "A patient with acute lymphoblastic leukemia is found to have t(9;22). What will be the size of BCR-ABL fusion protein produced?",
+    "options": [
+      "210 kDa",
+      "190 kDa",
+      "230 kDa",
+      "170 kDa"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The size of the BCR-ABL fusion protein in t(9;22) associated with acute lymphoblastic leukemia (ALL) is 190 kDa.\n• Major BCR (M-BCR) produces a 210 kDa protein seen typically in chronic myeloid leukemia (CML).\n• Minor BCR (m-BCR) produces a 190 kDa protein seen in ALL.\n• Micro BCR produces a 230 kDa protein seen in neutrophilic leukemias."
+  },
+  {
+    "id": 11,
+    "question": "On immunophenotyping of a patient with early pre-B acute leukemia, which of the following marker will be negative?",
+    "options": [
+      "TdT",
+      "DR",
+      "CD19",
+      "Cytoplasmic immunoglobulin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Cytoplasmic immunoglobulins and CD10 are negative in early pre-B acute leukemia, whereas they become positive later in pre-B ALL.\n• Markers like TdT, DR, and CD19 are characteristically positive in early pre-B ALL."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following is not usually involved in the immunohistochemistry of acute lymphoblastic leukemia?",
+    "options": [
+      "Tdt",
+      "CD1a",
+      "CD3",
+      "Cytokeratin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Cytokeratin is not a marker of acute lymphoblastic leukemia (ALL); rather, it is an epithelial cell marker typically used for conditions like thymoma.\n• Tdt, CD1a, and CD3 are established markers used in the evaluation of ALL."
+  },
+  {
+    "id": 13,
+    "question": "A 10-year-old boy with fever, weight loss came to the hospital. On examination, he was pale and had significant lymphadenopathy. The bone marrow histology of the person is as given below. Your diagnosis is?",
+    "options": [
+      "Acute monocytic leukemia",
+      "Acute myelomonocytic leukemia",
+      "Acute lymphoblastic leukemia",
+      "Juvenile myelomonocytic leukemia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical presentation along with bone marrow histology showing lymphoblasts (condensed nuclear chromatin, small nucleoli, scanty agranular cytoplasm) is diagnostic of acute lymphoblastic leukemia (ALL).\n• ALL is the most common childhood malignancy presenting with bone marrow failure, organomegaly, and lymphadenopathy."
+  },
+  {
+    "id": 14,
+    "question": "An adolescent male patient presents with fatigue. His total leucocyte count is 138 x 10^9 / L with 80% blasts on the peripheral smear. Chest X-ray shows a large mediastinal mass. The bone marrow aspirate is as shown below. What would the immunophenotyping of this patient's blasts most likely demonstrate?",
+    "options": [
+      "Pre B-cell phenotype",
+      "Immature T-cell phenotype",
+      "Myeloid phenotype",
+      "Mature B-cell phenotype"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The presentation of an adolescent male with a large mediastinal mass and high blast count strongly points toward T-cell acute lymphoblastic leukemia (T-ALL).\n• Immunophenotyping of T-ALL characteristically demonstrates immature T-cell markers such as TdT, CD3, CD1a, and CD7."
+  },
+  {
+    "id": 15,
+    "question": "In a patient with acute leukemia, the immunophenotype pattern of the blasts is positive for CD10, CD13, CD19, and CD33. What is the most probable diagnosis?",
+    "options": [
+      "Acute lymphoblastic leukemia",
+      "Biphenotypic leukemia",
+      "Acute myeloid leukemia - M1",
+      "Acute myeloid leukemia - M3"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• CD10 and CD19 are markers for B-cell lineage, making B-ALL the most probable diagnosis.\n• Although CD13 and CD33 are myeloid antigens, their concurrent presence does not exclude B-ALL unless specific lineage assignment criteria for mixed phenotype acute leukemia (MPAL) are fully satisfied."
+  },
+  {
+    "id": 16,
+    "question": "A patient with weight loss and fever is diagnosed with acute lymphoblastic leukemia. Which of the following is a good prognostic indicator of this condition?",
+    "options": [
+      "MLL gene translocation",
+      "t (12;21)",
+      "t (9;22)",
+      "Hypodiploidy"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The presence of t(12;21) involving ETV6 and RUNX1 is associated with a good prognosis in acute lymphoblastic leukemia (ALL).\n• Conversely, MLL gene translocations, t(9;22), and hypodiploidy are indicators of a poor prognosis."
+  },
+  {
+    "id": 17,
+    "question": "Bone marrow biopsy of a patient shows > 20% immature blasts with scanty cytoplasm, no granules, and inconspicuous nucleoli. They also stain positive with PAS. Which of the following are good prognostic markers of this condition?",
+    "options": [
+      "2, 3, and 5",
+      "1, 3, and 4",
+      "2, 4, and 5",
+      "1, 2, and 5"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The findings on the bone marrow biopsy are indicative of acute lymphoblastic leukemia (ALL).\n• Favorable prognostic markers in childhood ALL include hyperdiploidy, trisomy 7, and age around 5 years."
+  }
+]

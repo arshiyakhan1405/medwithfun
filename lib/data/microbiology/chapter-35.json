@@ -1,0 +1,185 @@
+[
+  {
+    "id": 1,
+    "question": "While assessing the quality of drinking water in a village, you detect the presence of coliform bacilli by the multiple tube technique. Following this, you decide to perform the Eijkman test. What is this test also known as?",
+    "options": [
+      "Presumptive coliform count",
+      "Differential coliform test",
+      "Colony plate count",
+      "Methylene blue reduction test"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The Eijkman test is also known as the differential coliform test.\n• It is used to confirm the presence of Escherichia coli at 44°C (faecal thermotolerant bacilli), fermenting lactose with acid and gas production.\n• The presumptive coliform count detects probable coliforms, while colony counts estimate general bacterial purity of water."
+  },
+  {
+    "id": 2,
+    "question": "Faecal contamination of a water source is suspected by the mayor of a municipal corporation. He asks you to test the water for evidence of recent contamination. The presence of which of the following organisms would suggest this?",
+    "options": [
+      "Shigella",
+      "Enterococcus",
+      "Clostridium",
+      "Staphylococcus"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Recent fecal contamination of water is indicated by the presence of enterococcus (faecal streptococci).\n• Clostridium perfringens suggests contamination that occurred a long time ago, as it persists for long durations.\n• Escherichia coli is definitive proof of fecal contamination, but it is non-specific regarding the duration of contamination."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following tests is not used for bacteriological examination of milk?",
+    "options": [
+      "Methylene blue reduction test",
+      "Phosphatase test",
+      "Resazurin test",
+      "Pasteurisation"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Pasteurisation is a process of applying heat to milk to kill pathogenic bacteria, not a test for bacteriological examination.\n• The tests used for milk examination include the Methylene blue reduction test, Resazurin test, and Phosphatase test.\n• The Phosphatase test specifically checks whether milk has been adequately pasteurised."
+  },
+  {
+    "id": 4,
+    "question": "The following image depicts:",
+    "options": [
+      "Production of monoclonal antibodies",
+      "Cell lines for viral culture",
+      "Vaccine synthesis",
+      "Process of genetic engineering"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The image depicts the production of monoclonal antibodies via hybridoma technology.\n• Key steps involve immunizing mice, fusing antibody-producing spleen cells with myeloma cells, and culturing them in HAT medium.\n• Only the fused hybridoma cells survive and proliferate to yield monoclonal antibodies.",
+    "image": "/images/microbiology/ch35_fig1.png"
+  },
+  {
+    "id": 5,
+    "question": "Which of the following statements about hybridoma is false?",
+    "options": [
+      "Specific antibody-producing cells are integrated with myeloma cells.",
+      "Myeloma cells using salvage pathway grow well in HAT medium.",
+      "Aminopterin, a folate antagonist, inhibits de novo pathway.",
+      "HGPRTase and thymidylate synthetase are required for salvage pathway."
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Myeloma cells lack the HGPRTase enzyme and cannot use the salvage pathway for nucleotide synthesis.\n• Aminopterin in the HAT medium blocks the de novo pathway.\n• Therefore, unfused myeloma cells cannot survive in HAT medium."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following is both a diffusion and a dilution method of testing antibiotic sensitivity?",
+    "options": [
+      "Kirby-Bauer method",
+      "Stokes method",
+      "Epsilometer method",
+      "Tube dilution method"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The Epsilometer method (E-test) utilizes both diffusion and dilution principles for antibiotic sensitivity testing.\n• It is a quantitative technique used to determine antimicrobial susceptibility and minimum inhibitory concentration (MIC).\n• Kirby-Bauer and Stokes methods are pure diffusion methods."
+  },
+  {
+    "id": 7,
+    "question": "In which of the following is the disc diffusion method for antibiotic susceptibility testing applied?",
+    "options": [
+      "Agar dilution method",
+      "Kirby-Bauer method",
+      "Broth dilution method",
+      "PCR based assay"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The disc diffusion method for antibiotic susceptibility testing is applied in the Kirby-Bauer method and Stokes method.\n• Mueller-Hinton agar is inoculated as a lawn culture, and antibiotic discs are placed on the surface.\n• Zones of inhibition are measured and interpreted according to CLSI guidelines."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following methods of antibiotic susceptibility testing cannot be used to calculate the minimum inhibitory concentration of an antimicrobial drug?",
+    "options": [
+      "Kirby-Bauer method",
+      "Tube dilution method",
+      "Agar dilution method",
+      "Epsilometer method"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Minimum inhibitory concentration (MIC) cannot be calculated using Kirby-Bauer or Stokes methods because they are semi-quantitative.\n• Methods to determine MIC include tube dilution, agar dilution, and the E-test method.\n• MIC is defined as the lowest concentration of an antimicrobial agent that inhibits visible growth."
+  },
+  {
+    "id": 9,
+    "question": "A microbiologist is about to run a polymerase chain reaction assay on the serum of a patient suspected to have Q fever. He wishes to quantify the PCR by monitoring the amplification process while the PCR is ongoing. Which of the following types of PCR should he perform?",
+    "options": [
+      "Multiplex PCR",
+      "Nested PCR",
+      "Reverse transcriptase PCR",
+      "Real time PCR"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Real-time PCR quantifies the amplification process in real time using fluorescent dyes or specific DNA probes.\n• Multiplex PCR uses multiple primers for more than one pathogen simultaneously.\n• Reverse transcriptase PCR converts RNA to cDNA before amplification."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following investigations does not use antibody marking?",
+    "options": [
+      "ELISA",
+      "Radioimmunoassay",
+      "Immunofluorescence",
+      "Hemagglutination Test"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The hemagglutination test is not based on antibody marking (labeling with enzymes or radioisotopes).\n• It relies on the clumping of red blood cells when antibodies bind to surface antigens, commonly used in ABO blood typing.\n• ELISA, radioimmunoassay, and immunofluorescence involve labeled antigens or antibodies."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following is not used as an immediate test in the screening of urinary tract infections?",
+    "options": [
+      "Pour plate culture",
+      "Griess Nitrite test",
+      "Leukocyte esterase test",
+      "Wet mount examination"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Pour plate culture is a quantitative culture method, not an immediate screening test for urinary tract infections.\n• Immediate screening tests include wet mount examination, leukocyte esterase test, and Griess Nitrite test.\n• Pour plate culture is used for definitive diagnosis due to high sensitivity and specificity."
+  },
+  {
+    "id": 12,
+    "question": "The CLED medium is preferred over MacConkey agar for the culture of organisms in case of UTI because:",
+    "options": [
+      "It inhibits proteus swarming",
+      "It promotes the growth of candida, streptococcus and staphylococcus",
+      "It differentiates between lactose-fermenting and non-lactose fermenting bacteria",
+      "It promotes the growth of pseudomonas"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• CLED (Cysteine lactose electrolyte-deficient) medium is preferred because it supports the growth of gram-positive organisms and Candida while preventing proteus swarming.\n• It is less inhibitory compared to MacConkey agar.\n• It also differentiates between lactose-fermenting and non-lactose-fermenting colonies."
+  },
+  {
+    "id": 13,
+    "question": "A patient who had been receiving ceftazidime and amikacin via central venous line for a week suddenly spiked a fever. Blood culture is positive for a vancomycin-resistant, catalase-negative organism whose Gram-stained image is given below. Identify the organism.",
+    "options": [
+      "Staphylococcus aureus",
+      "Viridans streptococci",
+      "Enterococcus faecalis",
+      "Coagulase-negative staphylococcus"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Gram-positive cocci in chains that are catalase-negative point towards Enterococcus faecalis or streptococci.\n• Staphylococcus species are catalase-positive, ruling them out.\n• Vancomycin resistance and the clinical scenario confirm Enterococcus faecalis.",
+    "image": "/images/microbiology/ch35_fig2.png"
+  },
+  {
+    "id": 14,
+    "question": "Which of the following is a bioterrorism category A agent?",
+    "options": [
+      "Nipah virus",
+      "Anthrax",
+      "Coxiella",
+      "Brucella"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Bacillus anthracis, the causative agent of anthrax, is categorized under CDC category A bioterrorism agents.\n• Category A agents include high-priority pathogens that pose a risk to national security.\n• They can be easily disseminated or transmitted from person to person."
+  },
+  {
+    "id": 15,
+    "question": "The test kit shown in the image below works on the principle of:",
+    "options": [
+      "ELISA",
+      "Immunochromatography",
+      "Immunofluorescence",
+      "Chemiluminiscence"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The HbsAg card test kit shown in the image works on the principle of immunochromatography.\n• It utilizes a nitrocellulose membrane where antigens and antibodies react through capillary action and labeled conjugates.\n• It provides rapid results and often includes a built-in internal control.",
+    "image": "/images/microbiology/ch35_fig3.png"
+  }
+]

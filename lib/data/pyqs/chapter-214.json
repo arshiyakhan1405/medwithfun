@@ -1,0 +1,378 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is the drug of choice for hairy cell leukemia?",
+    "options": [
+      "Rituximab",
+      "Vemurafenib",
+      "Cladribine",
+      "Interferon-alpha"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Cladribine is a purine analogue and the drug of choice for hairy cell leukemia.\n• It induces durable remissions with potent antineoplastic activity.\n• Major dose-limiting toxicity is myelosuppression."
+  },
+  {
+    "id": 2,
+    "question": "An intubated patient in the ICU had a chest X-ray taken to evaluate for fever spikes over the last 24-48 hours. The radiograph is shown below. What is the next best step in the management of this patient?",
+    "options": [
+      "Suction the ET tube",
+      "Chest physiotherapy twice daily",
+      "Start antibiotics and send samples for culture",
+      "Ultrasound-guided aspiration"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical scenario and radiograph features point to a pleural effusion.\n• Ultrasound-guided aspiration (thoracentesis) is the next best diagnostic and therapeutic step.\n• Antibiotics should be initiated after sampling if infection is suspected.",
+    "image": "/images/pyqs/ch214_fig1.png"
+  },
+  {
+    "id": 3,
+    "question": "Following is a graphic representation of a patient admitted to the medicine ward with fever. What could be the possible diagnosis?",
+    "options": [
+      "Cerebral malaria",
+      "Brucellosis",
+      "Leptospirosis",
+      "Typhoid"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The graphical representation of a biphasic illness with acute and convalescent phases is characteristic of leptospirosis.\n• Leptospirosis is a zoonotic infection caused by Leptospira interrogans.\n• Typical manifestations include fever, myalgia, conjunctival suffusion, and potential progression to Weil's disease.",
+    "image": "/images/pyqs/ch214_fig2.png"
+  },
+  {
+    "id": 4,
+    "question": "The laboratory investigations of a 65 year old woman revealed a hemoglobin level of 5.4 g/dl, creatinine level of 6 mg/dl, calcium level of 12 mg/dl, potassium level of 4.4 mmol/L. Her urine output in the last 24 hours was 50 ml. Bone marrow aspiration revealed more than 60% of plasma cells. What would be the next appropriate line of management for this patient?",
+    "options": [
+      "Urgent consultation for dialysis",
+      "Lenalidomide + Bortezomib + Dexamethasone",
+      "Dexamethasone + fluids",
+      "Chemotherapy followed by autologous stem cell transplantation"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The findings of >60% plasma cells in bone marrow along with CRAB criteria (anemia, hypercalcemia, renal failure) confirm multiple myeloma.\n• Acute kidney injury and hypercalcemia require prompt volume expansion with IV fluids and corticosteroids (dexamethasone) as the initial management.\n• Definitive anti-myeloma therapy can follow stabilization."
+  },
+  {
+    "id": 5,
+    "question": "A diabetic nephropathy patient is an ideal candidate for renal graft transplant. Which of the following statements is true?",
+    "options": [
+      "The survival rate of graft is 95% in the first year",
+      "The transplantation is cost effective after the second transplant year",
+      "The life expectancy is doubled in a diabetic patient with renal transplant",
+      "The treatment of chronic rejection has improved over the last 10 years"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Renal transplantation becomes cost-effective after the second year post-transplantation compared to chronic dialysis.\n• First-year graft survival is typically around 80%, not 95%.\n• Long-term management of chronic rejection remains challenging."
+  },
+  {
+    "id": 6,
+    "question": "A diabetic patient enters the OPD and greets you with a namaste. As the doctor, you notice a deformity in his hand which is shown in the image below. Based on your observation, what is the likely cause of this deformity?",
+    "options": [
+      "Flexor tenosynovitis",
+      "Cheiroarthropathy",
+      "Dupuytrens contracture",
+      "Ankyloses"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The image displays the inability to press palmar aspects of hands together completely (prayer or namaste sign), indicative of diabetic cheiroarthropathy (stiff hand syndrome).\n• This condition results from non-enzymatic glycosylation of collagen seen in long-standing diabetes.\n• It is characterized by waxy, thickened skin and limited joint mobility.",
+    "image": "/images/pyqs/ch214_fig3.png"
+  },
+  {
+    "id": 7,
+    "question": "Dialysis will prevent all except?",
+    "options": [
+      "Seizures",
+      "Peripheral neuropathy",
+      "Metabolic acidosis",
+      "Uremic pericarditis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Standard dialysis does not effectively prevent or reverse peripheral neuropathy because it fails to clear middle molecules (50–200 kDa).\n• Seizures, metabolic acidosis, and uremic pericarditis are effectively prevented or managed by regular dialysis sessions.\n• High-flux dialysis or renal transplantation helps manage middle molecule accumulation."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following is not a treatment option in Guillain Barre syndrome?",
+    "options": [
+      "Steroids",
+      "Plasmapheresis",
+      "IVIG",
+      "Ventilator support"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Corticosteroids are not effective and not used in the treatment of Guillain-Barré syndrome (GBS).\n• Preferred treatment modalities include IVIG and plasmapheresis to remove autoantibodies.\n• Supportive care including mechanical ventilation is critical for respiratory muscle paralysis."
+  },
+  {
+    "id": 9,
+    "question": "Which part of the internal capsule is affected in hemiplegia due to ischaemic stroke?",
+    "options": [
+      "Retrolentiform",
+      "Sublentiform",
+      "Anterior limb",
+      "Posterior limb"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The posterior limb of the internal capsule contains the corticospinal tract fibers supplying the limbs.\n• Ischemia or infarction in this region leads to contralateral hemiplegia."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following is false about mycoplasma pneumonia?",
+    "options": [
+      "Responds well to amoxiclav",
+      "Antibody are useful in diagnosis",
+      "Chest X-ray shows bilateral infiltrates",
+      "Can be cultured in a cell-free medium"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Mycoplasma lacks a cell wall, making beta-lactam antibiotics like amoxiclav completely ineffective.\n• Treatment relies on macrolides, tetracyclines, or fluoroquinolones.\n• It can be cultured on PPLO agar (cell-free medium) and diagnosed via serology or PCR."
+  },
+  {
+    "id": 11,
+    "question": "A 50-year-old chronic smoker presented with mild recurrent hemoptysis without fever or weight loss. The chest X-ray appears normal and the sputum is negative for AFB. Which of the following is the next best diagnostic investigation?",
+    "options": [
+      "MRI",
+      "CT",
+      "Fiberoptic bronchoscopy",
+      "Bronchography"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• In a chronic smoker with recurrent hemoptysis and normal initial chest X-ray, malignancy must be ruled out using a chest CT scan.\n• CT is superior for detecting central masses, bronchiectasis, and parenchymal lesions.\n• Bronchoscopy is subsequently used for tissue biopsy when lesions are identified."
+  },
+  {
+    "id": 12,
+    "question": "Which of the factors would suggest a risk for patient with TIA developing stroke in the future according to ABCD2 scoring?",
+    "options": [
+      "Age < 60 years",
+      "SBP > 130 mm Hg and DBP > 80 mm Hg",
+      "Duration of TIA > 5 mins",
+      "Diabetes"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The ABCD2 score evaluates short-term stroke risk after TIA based on Age (≥60 years), Blood pressure (≥140/90 mmHg), Clinical features (unilateral weakness or speech impairment), Duration (≥60 mins = 2 pts, 10-59 mins = 1 pt), and Diabetes (present = 1 pt).\n• Diabetes is a recognized scoring component indicating higher risk."
+  },
+  {
+    "id": 13,
+    "question": "The serum electrolyte values of a patient weighing 60kg are given below. Calculate the sodium deficit in the patient. pH: 7.42, Na+: 120 mEq/L, serum K+: 4 mEq/L, serum Cl-: 90 mEq/L.",
+    "options": [
+      "20 mEq",
+      "200 mEq",
+      "400 mEq",
+      "720 mEq"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Formula for sodium deficit = (Target Na - Current Na) * Total Body Water (TBW).\n• TBW = 0.6 * Weight in kg = 0.6 * 60 = 36 liters.\n• Target Na is taken as the lower limit of normal (140 mEq/L).\n• Deficit = (140 - 120) * 36 = 20 * 36 = 720 mEq."
+  },
+  {
+    "id": 14,
+    "question": "In a patient with non-ST-elevation myocardial infarction (NSTEMI), all the following can be used for treatment except?",
+    "options": [
+      "Aspirin",
+      "Clopidogrel",
+      "Streptokinase",
+      "Prasugrel"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Fibrinolytics like streptokinase are contraindicated in NSTEMI/unstable angina as they lack clinical benefit and increase bleeding risk.\n• Antiplatelets like aspirin, clopidogrel, and prasugrel are standard components of NSTEMI therapy."
+  },
+  {
+    "id": 15,
+    "question": "A patient presents with vertigo, diplopia, hoarseness, dysphagia, and left Horner's syndrome associated with numbness of the left face and right side limbs. Which artery is affected in this patient?",
+    "options": [
+      "Posterior inferior cerebellar artery",
+      "Superior cerebellar artery",
+      "Anterior inferior cerebellar artery",
+      "Basillar artery"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The symptom constellation constitutes Wallenberg syndrome (lateral medullary syndrome).\n• It is caused by occlusion/thrombosis of the posterior inferior cerebellar artery (PICA).\n• Features include ipsilateral Horner's, ipsilateral facial numbness, contralateral limb sensory loss, and dysphagia/hoarseness."
+  },
+  {
+    "id": 16,
+    "question": "Resistant hypertension is defined as?",
+    "options": [
+      "BP >160/90 mmHg with one anti-hypertensive",
+      "BP >140/90 mmHg with one anti-hypertensive",
+      "BP >160/90 mmHg with three or more anti-hypertensives",
+      "BP >140/90 mmHg with three or more anti-hypertensives"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Resistant hypertension is defined as office blood pressure persistently above 140/90 mmHg despite concurrent use of three or more antihypertensive agents of different classes, ideally including a diuretic."
+  },
+  {
+    "id": 17,
+    "question": "Components of the MELD (2016) score are all except?",
+    "options": [
+      "Bilirubin",
+      "INR",
+      "Albumin",
+      "Creatinine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The original MELD score includes Serum Bilirubin, INR, and Serum Creatinine.\n• Serum Sodium was added in 2016 (MELD-Na).\n• Serum albumin was only recently introduced in MELD 3.0, making albumin a distractor for standard MELD components."
+  },
+  {
+    "id": 18,
+    "question": "A woman with Grave's disease was taking antithyroid medication throughout her pregnancy. The baby was born with aplasia cutis congenita. Which drug could have caused this condition?",
+    "options": [
+      "Carbimazole",
+      "Levothyroxine",
+      "Methylthiouracil",
+      "Hydrouracil"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Carbimazole and its active metabolite methimazole are teratogenic and associated with aplasia cutis congenita when used during the first trimester.\n• Propylthiouracil (PTU) is preferred in the first trimester due to lower teratogenic risk."
+  },
+  {
+    "id": 19,
+    "question": "In the given acid-base nomogram diagram, areas marked A and D indicate which of the following conditions?",
+    "options": [
+      "Chronic respiratory acidosis, acute metabolic alkalosis",
+      "Acute Metabolic alkalosis, acute respiratory acidosis",
+      "Acute respiratory acidosis, acute respiratory alkalosis",
+      "Acute respiratory acidosis, acute metabolic alkalosis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Acid-base nomograms (Davenport diagrams) map out primary and compensatory acid-base disturbances.\n• Extremes along specific buffer lines indicate acute respiratory disturbances (acidosis and alkalosis respectively for specific zones).",
+    "image": "/images/pyqs/ch214_fig4.png"
+  },
+  {
+    "id": 20,
+    "question": "A patient presented with the complaints of chest pain. Which among the following is the best investigation to diagnose MI within 2-4 hours?",
+    "options": [
+      "LDH",
+      "CKMB",
+      "Troponin-T",
+      "BNP"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Cardiac troponins (T and I) are the most sensitive and specific biomarkers for myocardial infarction, elevating within 2-4 hours.\n• They remain elevated for up to 1-2 weeks, superseding older markers like CK-MB and LDH."
+  },
+  {
+    "id": 21,
+    "question": "A patient comes with palpitation to ER. His Pulse-180/min and BP-70mm of Hg systolic. ECG shows narrow QRS complex tachycardia with regular heart rate. What is the next step in management?",
+    "options": [
+      "DC Cardioversion",
+      "Adenosine",
+      "Valsalva Maneuver",
+      "Verapamil"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The patient presents with unstable paroxysmal supraventricular tachycardia (PSVT) manifested by hypotension (SBP 70 mmHg).\n• Immediate synchronized DC cardioversion is the mandatory treatment for hemodynamically unstable tachyarrhythmias."
+  },
+  {
+    "id": 22,
+    "question": "High anion gap acidosis with low bicarbonate levels is seen in all the following conditions except:",
+    "options": [
+      "Renal tubular acidosis",
+      "Diabetic ketoacidosis",
+      "Lactic acidosis",
+      "Salicylate poisoning"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Renal tubular acidosis (RTA) causes a normal anion gap metabolic acidosis (hyperchloremic metabolic acidosis).\n• DKA, lactic acidosis, and salicylate poisoning all present with a high anion gap metabolic acidosis (HAGMA)."
+  },
+  {
+    "id": 23,
+    "question": "A patient comes to the hospital with chest pain for the last 3 hours. Vitals are stable. ECG revealed ST depression and T wave inversion in anterior chest leads. Which of the following would be the most appropriate line of management in this patient?",
+    "options": [
+      "PCI",
+      "Thrombolysis with alteplase",
+      "Prophylaxis for arrhythmia",
+      "Aspirin with heparin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical picture indicates NSTE-ACS (ST depression and T wave inversion).\n• Initial medical management consists of antiplatelet agents (aspirin) and anticoagulation (heparin).\n• Fibrinolytics are contraindicated in NSTEMI."
+  },
+  {
+    "id": 24,
+    "question": "Which among the following is the most life-threatening manifestation of CKD?",
+    "options": [
+      "Decreased GFR",
+      "Increased creatinine",
+      "Hyperkalemia",
+      "Proteinuria"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Hyperkalemia is the most life-threatening complication of chronic kidney disease due to its potential to trigger fatal cardiac arrhythmias and sudden cardiac arrest."
+  },
+  {
+    "id": 25,
+    "question": "A patient presented with massive abdominal swelling. Paracentesis fluid was sent for lab analysis and results show serum protein to be 3g/dL and ascitic fluid protein to be 1g/dL. What is the likely diagnosis?",
+    "options": [
+      "Congestive heart failure",
+      "Early Budd Chiari syndrome",
+      "Late Budd Chiari syndrome",
+      "Tuberculosis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Serum-ascites albumin gradient (SAAG) > 1.1 g/dL indicates portal hypertension (portal pressure gradient).\n• Ascitic fluid protein < 2.5 g/dL with high SAAG in chronic presentations or late Budd-Chiari syndrome reflects sinusoidal damage and scarring that restricts protein transudation."
+  },
+  {
+    "id": 26,
+    "question": "Iritis is seen in all except:",
+    "options": [
+      "SLE",
+      "Behcet's disease",
+      "Ulcerative colitis",
+      "Rheumatoid arthritis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Iritis (anterior uveitis) is commonly associated with seronegative spondyloarthropathies (ankylosing spondylitis, reactive arthritis, psoriatic arthritis), Behcet's disease, IBD, and SLE.\n• Rheumatoid arthritis typically presents with scleritis or keratitis sicca rather than anterior uveitis (iritis)."
+  },
+  {
+    "id": 27,
+    "question": "A 13-year-old boy collapsed while playing football. ECG showed V5, V6 inversion and prominent inverted T-waves. 2D echocardiography showed systolic anterior motion of the mitral valve leaflet. Which of the following features will be seen on clinical examination and which of the following are true regarding the management?",
+    "options": [
+      "1 & 3, a, c, d",
+      "2 & 4, b, c, e",
+      "1 & 3, a, d",
+      "2 & 4, b, e"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Findings are classic for Hypertrophic Obstructive Cardiomyopathy (HOCM).\n• Clinical signs include pulsus bisferiens and an ejection systolic murmur that increases with standing and Valsalva.\n• Management includes beta-blockers and implantable cardioverter-defibrillators (ICD) for high-risk patients."
+  },
+  {
+    "id": 28,
+    "question": "You are posted as an intern in casualty. An elderly 60-year-old man is brought to you with complaints of chest pain. He has tested positive for COVID. Which of the following features will prompt you to get this patient admitted to dedicated COVID Health Centre?",
+    "options": [
+      "A & B only",
+      "A, B, C, & E only",
+      "A, B & C only",
+      "A, B, C, D & E"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Admission criteria for dedicated COVID facilities typically include severe clinical manifestations, respiratory distress, and high-risk comorbidities (comprising parameters A, B, C, and E)."
+  },
+  {
+    "id": 29,
+    "question": "Correct sequence after p wave: A- 'a' wave B- 1st heart sound C- Rapid filling of ventricles D- 't' wave",
+    "options": [
+      "ABCD",
+      "ABDC",
+      "CABD",
+      "ACBD"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Following the P wave (atrial depolarization), the 'a' wave appears in the JVP due to atrial contraction (A).\n• Next, ventricular systole begins, and AV valve closure produces the 1st heart sound (B).\n• Ventricular repolarization is represented by the T wave on ECG (D).\n• Finally, early diastole features rapid ventricular filling when atrial pressure exceeds ventricular pressure (C)."
+  },
+  {
+    "id": 30,
+    "question": "A 23-year-old medical student diagnosed with dengue developed epistaxis that resolved spontaneously. He has been afebrile for the last 24 hours, and his platelet count is 14,000/μL. His BP is 110/70 mmHg and there is a 28% rise in hematocrit. What should be the management?",
+    "options": [
+      "1 and 2",
+      "1, 2, and 4",
+      "2, 3, and 4",
+      "2 and 5"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The presentation with epistaxis, thrombocytopenia, and hemoconcentration (>20% rise in Hct) indicates Dengue Hemorrhagic Fever.\n• Management requires close observation, adequate oral and intravenous rehydration, and monitoring vital signs (statements 2, 3, and 4)."
+  },
+  {
+    "id": 31,
+    "question": "Which of the following are true regarding KF ring?",
+    "options": [
+      "1, 2 and 5 only",
+      "1 and 5 only",
+      "1, 2, 3, 4 and 5",
+      "2, 3, 4 and 5 only"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Kayser-Fleischer (KF) rings represent copper deposition in Descemet's membrane of the cornea, characteristic of Wilson's disease.\n• They are detectable by slit-lamp examination, are more prevalent in patients with neurological manifestations than hepatic forms, and disappear with copper-chelating treatment."
+  }
+]

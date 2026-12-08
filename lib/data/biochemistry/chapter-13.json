@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following statements is false?",
+    "options": [
+      "In beta oxidation, 2 carbon units are released as acetyl CoA per cycle.",
+      "In alpha oxidation, one carbon is lost in the form of CO2 per cycle.",
+      "Alpha oxidation is an energetic process.",
+      "Beta oxidation is the major mechanism that occurs in the mitochondria matrix."
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Alpha oxidation is not an energy-yielding process.\n• Beta oxidation releases 2 carbon units as acetyl CoA per cycle in the mitochondrial matrix."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following statements is true?",
+    "options": [
+      "Propionyl CoA is produced by the oxidation of odd-chain fatty acids.",
+      "Methylmalonyl CoA mutase is a biotin-dependent enzyme.",
+      "Propionyl CoA is not glucogenic.",
+      "Odd-chain fatty acids do not undergo oxidation."
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Propionyl CoA is produced during the last cycle of oxidation of odd-chain fatty acids.\n• Propionyl CoA is carboxylated to methylmalonyl CoA by propionyl CoA carboxylase, a biotin-dependent enzyme requiring ATP.\n• Methylmalonyl CoA is converted to succinyl CoA by methylmalonyl CoA mutase, a vitamin B12-dependent enzyme.\n• Propionyl CoA is glucogenic as succinyl CoA enters the TCA cycle."
+  },
+  {
+    "id": 3,
+    "question": "ATP is hydrolyzed directly to AMP, with the release of PPi during a biochemical reaction catalyzed by which of the following enzymes?",
+    "options": [
+      "Creatine kinase",
+      "Adenylate kinase",
+      "Myokinase",
+      "Acyl-CoA synthetase"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• ATP can be hydrolyzed directly to AMP with the release of PPi by the enzyme acyl-CoA synthetase during the activation of long-chain fatty acids.\n• This ensures the activation reaction goes to the right, aided by inorganic pyrophosphatase."
+  },
+  {
+    "id": 4,
+    "question": "For fatty acid oxidation which of the following intermediate is formed during the transport of acyl-CoA using a mitochondrial shuttle?",
+    "options": [
+      "Acetyl-CoA",
+      "Acyl-coenzyme A",
+      "Acyl-carnitine",
+      "Aceto-acetyl-Coa"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Acyl-carnitine is formed as an intermediate during the transport of acyl-CoA across the mitochondrial membrane.\n• Acyl-CoA is converted to acyl-carnitine by carnitine palmitoyl transferase-I (CPT-I) on the outer mitochondrial membrane."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following enzymes is required for the only energy-requiring step of fatty acid oxidation?",
+    "options": [
+      "Thiolase",
+      "Acyl CoA dehydrogenase",
+      "Thiokinase",
+      "Beta-hydroxy acyl Co A dehydrogenase"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The only energy-requiring step in fatty acid oxidation is catalyzed by thiokinase (also known as acyl-CoA synthetase).\n• This step consumes ATP to convert a fatty acid into acyl-CoA."
+  },
+  {
+    "id": 6,
+    "question": "How many molecules of acetyl-CoA are produced in b- oxidation of palmitic acid?",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Palmitic acid is a 16-carbon saturated fatty acid (C16).\n• Beta-oxidation cleaves two carbons at a time, resulting in 8 molecules of acetyl-CoA after 7 cycles."
+  },
+  {
+    "id": 7,
+    "question": "Each cycle of b-oxidation produces ____________.",
+    "options": [
+      "1 FADH2, 1 NAD+, and 1 acetyl-CoA",
+      "1 FADH2, 1 NADH, and 1 acetyl-CoA",
+      "1 FADH2, 1 NADH, and 2 CO2 molecules",
+      "1 FAD, 1 NAD+, and 2 CO2 molecules"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Each cycle of beta-oxidation produces 1 FADH2, 1 NADH, and 1 acetyl-CoA.\n• FADH2 is formed by acyl CoA dehydrogenase, and NADH is formed by beta-hydroxy acyl CoA dehydrogenase."
+  },
+  {
+    "id": 8,
+    "question": "Which is the rate-limiting enzyme in beta-oxidation of fatty acids?",
+    "options": [
+      "Acyl CoA dehydrogenase",
+      "Thiolase",
+      "Thiokinase",
+      "Carnitine palmitoyl transferase-1"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Carnitine palmitoyl transferase-1 (CPT-1) is the rate-limiting enzyme in the beta-oxidation of fatty acids.\n• CPT-1 is inhibited by malonyl CoA, linking fatty acid synthesis to the inhibition of beta-oxidation during the fed state."
+  },
+  {
+    "id": 9,
+    "question": "What is the net ATP yield in the beta-oxidation of a straight-chain fatty acid having 2N carbon atoms?",
+    "options": [
+      "7N-6",
+      "14N-6",
+      "7N-3",
+      "14N-3"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• For a 2N carbon fatty acid, N-1 cycles of beta-oxidation occur, yielding (N-1) FADH2, (N-1) NADH, and N Acetyl CoA.\n• Total ATP calculated as 1.5(N-1) + 2.5(N-1) + 10N - 2 (activation cost), which simplifies to 14N-6."
+  },
+  {
+    "id": 10,
+    "question": "A 28-year-old woman at 33 weeks of gestation presented with nausea and right upper quadrant abdominal pain. Her LFTs pointed towards a diagnosis of acute fatty liver of pregnancy. Which of the following enzyme deficiencies is most likely involved in the pathogenesis of this condition?",
+    "options": [
+      "Fetal medium-chain acyl CoA dehydrogenase",
+      "Maternal long-chain 3-hydroxy acyl CoA dehydrogenase",
+      "Fetal long-chain 3-hydroxy acyl CoA dehydrogenase",
+      "Maternal medium-chain acyl CoA dehydrogenase"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Acute fatty liver of pregnancy is associated with fetal long-chain 3-hydroxy acyl CoA dehydrogenase (LCHAD) deficiency.\n• Fetuses homozygous for LCHAD deficiency cannot metabolize long-chain fatty acids adequately, causing toxic accumulation of metabolites in maternal blood and hepatocytes."
+  },
+  {
+    "id": 11,
+    "question": "An 8-month-old infant was brought to the pediatric emergency department with recurrent seizures and hypoglycemia. His family history revealed the sudden death of his sibling at the age of 3 months. Labs showed increased dicarboxylic acid in blood and urine. Which of the following is the pathophysiology behind this clinical manifestation?",
+    "options": [
+      "Impaired alpha oxidation of branched-chain fatty acids",
+      "Impaired beta-oxidation of medium-chain fatty acids",
+      "Impaired omega oxidation of medium-chain fatty acids",
+      "Impaired peroxisomal oxidation of very long-chain fatty acids"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The presentation is suggestive of medium-chain acyl-CoA dehydrogenase (MCAD) deficiency, causing impaired beta-oxidation of medium-chain fatty acids.\n• This leads to compensatory omega oxidation, producing dicarboxylic acids (dicarboxylic aciduria) and nonketotic hypoglycemia."
+  },
+  {
+    "id": 12,
+    "question": "An infant is being assessed for hypotonia, seizures, and neurodevelopmental delay. Clinical examination reveals facial deformities, hyporeflexia, and hepatomegaly. A congenital disorder affecting extramitochondrial lipid metabolism is suspected. Which of the following processes is impaired in this patient?",
+    "options": [
+      "Acetyl CoA formation",
+      "H2O2 mediated breakdown of fatty acids",
+      "Transport of fatty CoA using a shuttle mechanism",
+      "Peroxisomal alpha oxidation of fatty acids"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical vignette describes Zellweger (cerebrohepatorenal) syndrome, characterized by impaired peroxisomal beta-oxidation of very long-chain fatty acids (VLCFA).\n• Peroxisomal beta-oxidation uses H2O2 instead of FADH2 and is not coupled to ATP synthesis."
+  },
+  {
+    "id": 13,
+    "question": "A 3-year-old child is being evaluated for anosmia, deafness, and unstable gait. Further investigation reveals retinitis pigmentosa on fundoscopy and cardiac rhythm abnormalities on ECG. A rare congenital disease affecting lipid metabolism is being suspected. Deficiency of which of the following enzymes is expected to be found in this patient?",
+    "options": [
+      "Phytanoyl CoA a-hydroxylase",
+      "Acyl CoA synthetase",
+      "Phytanic acid synthetase",
+      "None"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical vignette is suggestive of Refsum's disease, caused by a deficiency of phytanoyl CoA alpha-hydroxylase (phytanic acid alpha-oxidase).\n• This leads to the accumulation of phytanic acid in plasma and tissues."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following is a primary ketone body?",
+    "options": [
+      "Acetone",
+      "Acetoacetate",
+      "Beta-hydroxybutyric acid",
+      "Acetyl CoA"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Acetoacetate is a primary ketone body synthesized directly by the ketogenesis pathway.\n• Acetone and beta-hydroxybutyrate are secondary ketone bodies produced from acetoacetate."
+  },
+  {
+    "id": 15,
+    "question": "A 13 year-old-boy with type 1 diabetes presents with abdominal pain, severe nausea, and vomiting. He has a history of increased urine output over the past 2 days. ABG analysis reveals high anion gap metabolic acidosis. The given clinical condition is due to the over-activity of which of the following pathways?",
+    "options": [
+      "HMP shunt",
+      "Gluconeogenesis",
+      "Lipolysis",
+      "Glycogenolysis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical scenario describes diabetic ketoacidosis, an insulin-deficient state leading to increased lipid breakdown (lipolysis) into fatty acids.\n• Excess free fatty acids undergo beta-oxidation to produce high amounts of acetyl-CoA, which is converted into ketone bodies."
+  },
+  {
+    "id": 16,
+    "question": "The rescue team has found a 33-year-old hiker who was stranded for 8 days. He was found in an extremely weak and dehydrated state. His breath has a fruity smell and urinalysis shows a positive ketostix test. The activity of which of the following enzymes is increased in him?",
+    "options": [
+      "HMG CoA synthase",
+      "HMG CoA reductase",
+      "Acetyl CoA carboxylase",
+      "Pyruvate dehydrogenase"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Prolonged starvation leads to increased beta-oxidation and increased ketone body synthesis.\n• HMG CoA synthase is the rate-limiting enzyme required for ketone body synthesis and its activity is increased."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following cannot utilize ketone bodies?",
+    "options": [
+      "Brain",
+      "Skeletal muscle",
+      "Liver",
+      "Kidney"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The liver cannot utilize ketone bodies because it lacks the enzyme thiophorase (succinyl CoA-acetoacetate CoA transferase).\n• Extrahepatic tissues like the brain, skeletal muscle, and kidney can utilize ketone bodies for energy."
+  },
+  {
+    "id": 18,
+    "question": "A diabetic man presented with vomiting, abdominal pain, and polyuria. He gives a history of missing 2 doses of insulin since morning. He is hypotensive and tachycardic and his breath has a fruity odour. Blood glucose was 350 mg/dL. Which test, done here will give a positive result?",
+    "options": [
+      "Hay's test",
+      "Fouchet's test",
+      "Ninhydrin test",
+      "Rothera's test"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical picture indicates diabetic ketoacidosis with ketonuria.\n• Rothera's test uses nitroprusside reagent to detect acetone or acetoacetate in urine, yielding a positive purple ring."
+  },
+  {
+    "id": 19,
+    "question": "A 12-year-old girl suffers from an inadequately treated type 1 diabetes mellitus. She is currently hyperglycemic. Which of the following is most likely to occur?",
+    "options": [
+      "Glycogenesis in muscle",
+      "Increased protein synthesis",
+      "Increased conversion of fatty acids to acetyl-CoA",
+      "Decreased cholesterol synthesis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Inadequately treated type 1 diabetes mellitus leads to insulin deficiency, which stimulates lipolysis in adipose tissue.\n• The resulting high levels of free fatty acids travel to the liver, where they undergo increased beta-oxidation, leading to increased conversion into acetyl-CoA."
+  },
+  {
+    "id": 20,
+    "question": "Ketosis is common in type 1 DM due to:",
+    "options": [
+      "2,3 and 4",
+      "1,2,3 and 4",
+      "4 only",
+      "1 and 2 only"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Type 1 diabetes mellitus is characterized by an absolute deficiency of insulin.\n• Insulin deficiency leads to increased lipolysis, elevated free fatty acids, and upregulated beta-oxidation in the liver.\n• These factors combined promote excessive ketogenesis, resulting in ketosis."
+  }
+]

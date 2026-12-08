@@ -1,0 +1,378 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following structures demarcates the upper and lower hair follicles?",
+    "options": [
+      "Sebaceous gland",
+      "Sweat gland",
+      "Arrector pili",
+      "Adamson's fringe"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The arrector pili muscle marks the boundary between the upper and lower hair follicle.\n• The region above the arrector pili forms the upper hair follicle, while the region below constitutes the lower hair follicle."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following is not true about hair cycle?",
+    "options": [
+      "Anagen is responsible for final hair length",
+      "50% of hair is in anagen at any point in time",
+      "Lower part of the follicle involutes during catagen",
+      "Kenogen is a state of latency"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Normally, 80-90% of hair follicles on the scalp are in the anagen phase at any given time, not 50%.\n• Anagen represents the phase of active hair growth and determines final hair length.\n• Catagen is a transitional involution phase and kenogen is a prolonged state of latency."
+  },
+  {
+    "id": 3,
+    "question": "Identify the incorrect statement regarding the types of hair.",
+    "options": [
+      "Melanin is absent in vellus hair",
+      "Vellus hair depth extends to the subcutis",
+      "The medulla is thicker in terminal hairs",
+      "Lanugo hair is unmedullated"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Vellus hair depth extends only to the dermis, not the subcutis.\n• Lanugo is fine, soft, unmedullated hair of the prenatal period.\n• Terminal hairs contain a thicker medulla compared to vellus hairs."
+  },
+  {
+    "id": 4,
+    "question": "A young man comes to you with hair loss as shown in the image given below. You prescribe finasteride to prevent his condition from worsening. Which isoform (s) of 5-alpha reductase does this drug inhibit?",
+    "options": [
+      "Type 3",
+      "Type 2",
+      "Types 1 and 2",
+      "Types 2 and 3"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Finasteride selectively inhibits type 2 5-alpha reductase within the hair follicle, which is responsible for male-pattern hair loss.\n• Type 2 5-alpha reductase converts testosterone to the more potent dihydrotestosterone (DHT).\n• Isoforms 1 and 3 are widely distributed in the skin and not primarily involved in hair growth.",
+    "image": "/images/dermatology/ch5_fig1.png"
+  },
+  {
+    "id": 5,
+    "question": "Which is the primary site of action of androgen in hair follicle?",
+    "options": [
+      "Hair follicle epithelium",
+      "Dermal papilla",
+      "Bulb",
+      "Infundibulum"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The dermal papilla is the primary target of androgen action in the hair follicle.\n• It contains androgen receptors and expresses type 2 5-alpha reductase.\n• Androgens regulate hair growth by increasing cell number in the dermal papilla or causing miniaturization in susceptible follicles."
+  },
+  {
+    "id": 6,
+    "question": "A 32 year old female patient with PCOS is worried that her hairline has shifted upwards exposing more of her forehead as shown below. Which of the following is incorrect about this type of hair loss and its treatment?",
+    "options": [
+      "DHT(dihydrotestosterone) is responsible for follicular regression",
+      "Arao-Perkins bodies are seen within the follicular stelae",
+      "Minoxidil has vasodilatory action",
+      "Finasteride is the first line treatment"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Finasteride is not a first-line treatment in women due to potential teratogenic effects on male fetuses.\n• First-line treatments for female pattern hair loss include minoxidil lotion and anti-androgens like spironolactone or flutamide.\n• DHT is responsible for follicular regression and miniaturization.",
+    "image": "/images/dermatology/ch5_fig2.png"
+  },
+  {
+    "id": 7,
+    "question": "You see a male patient with diffuse hair loss over the crown and frontal scalp with maintenance of the hairline. What is this pattern of hair loss?",
+    "options": [
+      "Female pattern hair loss",
+      "Male pattern hair loss",
+      "Alopecia areata",
+      "Mixed pattern hair loss"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Female pattern hair loss (FPHL) presents with diffuse thinning over the mid-frontal scalp with preservation of the frontal hairline.\n• Male pattern hair loss features vertex baldness and frontal hairline recession.\n• Ludwig and Hamilton-Norwood are respective classification systems."
+  },
+  {
+    "id": 8,
+    "question": "A patient comes to you with hair loss as shown below. How will you classify its severity?",
+    "options": [
+      "Tanner staging",
+      "Hamilton-Norwood staging",
+      "Batts-Ludwig staging",
+      "Ludwig staging"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Ludwig staging is used to grade the severity of female pattern hair loss characterized by frontoparietal thinning and preservation of the frontal hairline.\n• Hamilton-Norwood staging is used for male pattern hair loss.\n• Tanner staging assesses sexual maturity.",
+    "image": "/images/dermatology/ch5_fig3.png"
+  },
+  {
+    "id": 9,
+    "question": "A 50-year-old lady who underwent chemotherapy for breast carcinoma 3 weeks ago now presents with diffuse hair loss as shown below. On examination, she has a depressed affect. Name the condition causing her hair loss.",
+    "options": [
+      "Alopecia areata",
+      "Telogen effluvium",
+      "Anagen effluvium",
+      "Trichotillomania"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Chemotherapy disrupts the proliferating anagen phase, leading to anagen effluvium within 1-3 weeks of initiation.\n• Agents commonly implicated include anti-microtubules, topoisomerase inhibitors, and alkylating agents.\n• Alopecia areata presents as patchy, well-circumscribed hair loss rather than diffuse shedding.",
+    "image": "/images/dermatology/ch5_fig4.png"
+  },
+  {
+    "id": 10,
+    "question": "A 25-year-old woman in the first trimester of pregnancy presents to your clinic with hair loss. She gives a history of typhoid fever 3 months ago. What is the pattern of hair loss seen in this patient?",
+    "options": [
+      "Anagen effluvium",
+      "Androgenetic alopecia",
+      "Telogen effluvium",
+      "Telogen gravidarum"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Telogen effluvium is acute-onset hair loss occurring 2-3 months after triggering events such as high fever, surgery, or severe systemic stress.\n• It is characterized by the premature termination of the anagen phase leading to increased shedding of club hairs.\n• Common causes include thyroid disorders and severe iron deficiency anemia."
+  },
+  {
+    "id": 11,
+    "question": "While examining a patient with hair loss, you notice several thin, broken hairs that are thinner towards the scalp and easily pulled out. What is the diagnosis in this patient?",
+    "options": [
+      "Alopecia areata",
+      "Telogen effluvium",
+      "Netherton syndrome",
+      "Cicatricial alopecia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The classic finding described is 'exclamation mark hair', which is pathognomonic for alopecia areata.\n• Alopecia areata is a chronic T-cell mediated inflammatory disease causing non-scarring patches of hair loss.\n• Affected hairs taper near the base and are easily extracted."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following statements about alopecia areata is true?",
+    "options": [
+      "Spontaneous remission is seen in 20% of patients",
+      "Alopecia universalis denotes loss of all scalp hair",
+      "Ophiasis means loss of hair along the back of scalp",
+      "Alopecia totalis denotes loss of all body hair"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Ophiasis refers to hair loss along the back and sides of the scalp, creeping like a snake towards the ears.\n• Spontaneous remission occurs in up to 80% of patients with limited patchy hair loss lasting less than 1 year.\n• Alopecia totalis is total scalp hair loss, while universalis is total body hair loss."
+  },
+  {
+    "id": 13,
+    "question": "A 10-year old boy presents with the following type of hair loss. Which of the following is most likely expected nail finding?",
+    "options": [
+      "Fine stippled pitting of nail",
+      "Thinning of nail with pterygium",
+      "V-shaped nicks on the distal edge",
+      "Greenish discoloration with onychonychia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical scenario suggests alopecia areata, which commonly presents with geometric fine-stippled pitting of the nails.\n• Dorsal pterygium is seen in lichen planus.\n• V-shaped nicks are associated with Darier's disease, and green nails with Pseudomonas infection.",
+    "image": "/images/dermatology/ch5_fig5.png"
+  },
+  {
+    "id": 14,
+    "question": "You are treating a college student for acne. While examining him, you observe the following finding. What initial treatment will you recommend for this finding?",
+    "options": [
+      "Intralesional steroids",
+      "Contact immunotherapy",
+      "Oral steroids",
+      "Cyclosporine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Limited alopecia areata is managed first-line with intralesional corticosteroids such as triamcinolone acetonide.\n• Second-line treatment involves oral corticosteroids.\n• Contact immunotherapy is considered a third-line option.",
+    "image": "/images/dermatology/ch5_fig6.png"
+  },
+  {
+    "id": 15,
+    "question": "A woman brings her 46-year-old sister to the dermatology OPD. Over the last 4 weeks, following the death of her husband, her head has become full of thin white hair which was previously black. She has also lost about 7kgs. What is the cause of this finding?",
+    "options": [
+      "Hyperthyroidism",
+      "Alopecia areata",
+      "Telogen effluvium",
+      "Psychological stress"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The finding described is known as 'going white overnight', which is characteristic of alopecia areata.\n• Alopecia areata preferentially targets pigmented hair, sparing white hair, which gives a dramatic illusion of rapid graying during recovery or progression.\n• Telogen effluvium and psychological stress cause diffuse hair loss affecting all hair equally."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following conditions cause non-cicatricial alopecia?",
+    "options": [
+      "1, 3, 4",
+      "2, 4, 5",
+      "3, 5",
+      "3"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Non-cicatricial (non-scarring) alopecias include conditions like alopecia areata and secondary syphilis.\n• Cicatricial (scarring) alopecias include discoid lupus erythematosus (DLE), pseudopelade of Brocq, lichen planopilaris, folliculitis decalvans, kerion, and favus."
+  },
+  {
+    "id": 17,
+    "question": "A patient presented with hair loss and itching of the scalp along with mild discharge. Which of the following is useful for diagnosis?",
+    "options": [
+      "Tzanck smear",
+      "Gram stain",
+      "Slit skin smear",
+      "KOH mount"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical presentation of a well-demarcated patch of alopecia with scaling and broken hairs is characteristic of tinea capitis.\n• A potassium hydroxide (KOH) mount is used for confirmatory diagnosis by revealing hyphae under microscopy.\n• Tinea capitis is a dermatophyte infection primarily seen in children."
+  },
+  {
+    "id": 18,
+    "question": "A dermatologist is consulted regarding a 20-year old patient who underwent surgery for intestinal obstruction last week. Which of the following is the cause of hair loss in this patient?",
+    "options": [
+      "Alopecia areata",
+      "Pseudopelade of Brocq",
+      "Telogen effluvium",
+      "Trichotillomania"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Ingestion of pulled hair in trichotillomania (trichophagia) can rarely result in a trichobezoar causing intestinal obstruction.\n• Trichotillomania is an obsessive-compulsive disorder characterized by varying hair lengths, broken shafts, and no scarring.\n• Histopathology reveals peribulbar hemorrhages and no inflammation."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following conditions causes bamboo hair as seen in the image below?",
+    "options": [
+      "Trichorrhexis nodosa",
+      "Netherton syndrome",
+      "Kinky hair syndrome",
+      "Uncombable hair syndrome"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Bamboo hair (trichorrhexis invaginata) is characterized by invagination of the distal hair shaft into the proximal portion (golf-tee appearance).\n• It is a hallmark finding seen in Netherton syndrome.\n• Netherton syndrome also presents with atopy, ichthyosis linearis circumflexa, and recurrent skin infections.",
+    "image": "/images/dermatology/ch5_fig7.png"
+  },
+  {
+    "id": 20,
+    "question": "Identify the structure marked in the following image.",
+    "options": [
+      "Cuticle",
+      "Lunula",
+      "Hyponychium",
+      "Nail matrix"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The marked structure is the lunula, which is the whitish half-moon-shaped area visible at the base of the nail plate.\n• It represents the convex distal margin of the underlying nail matrix.\n• Other nail parts include the nail plate, proximal and lateral nail folds, eponychium, cuticle, nail bed, and hyponychium.",
+    "image": "/images/dermatology/ch5_fig8.png"
+  },
+  {
+    "id": 21,
+    "question": "In a patient with the given nail finding, you would suspect all of the following diagnoses except __",
+    "options": [
+      "Iron deficiency anaemia",
+      "Hemochromatosis",
+      "Raynaud's disease",
+      "Megaloblastic anaemia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The image shows koilonychia (spoon-shaped nails with concavity of the dorsal plate).\n• It is commonly seen in iron-deficiency anemia, hemochromatosis, and Raynaud's disease.\n• It is not typically seen in megaloblastic anemia.",
+    "image": "/images/dermatology/ch5_fig9.png"
+  },
+  {
+    "id": 22,
+    "question": "On examining a patient with a history of a long-standing rash, you notice that one of her nails has the following appearance. What condition does this patient suffer from?",
+    "options": [
+      "Lichen planus",
+      "Scleroderma",
+      "Psoriaisis",
+      "Systemic Lupus Erythematosus"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The image shows dorsal pterygium, a characteristic nail finding in lichen planus.\n• It is a wing-shaped deformity of the dorsal nail caused by a central fibrotic band extending from the proximal nail fold to the nail bed.\n• Other classic nail findings in lichen planus include longitudinal ridging and severe thinning.",
+    "image": "/images/dermatology/ch5_fig10.png"
+  },
+  {
+    "id": 23,
+    "question": "A medical student is visiting her grandmother, who is recovering from heart surgery. She decides to cheer her up by painting her nails. She notices that her nails look odd as seen below. What is this finding called?",
+    "options": [
+      "Beau's lines",
+      "Mees lines",
+      "Lindsay nail",
+      "Trachyonychia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The image demonstrates Beau's lines, which are generalized transverse grooves across the nail plate resulting from temporary cessation of nail growth due to systemic stress (such as surgery, myocardial infarction, or severe illness).\n• Mees lines are transverse white lines typically associated with heavy metal poisoning (e.g., arsenic).\n• Lindsay's nails show a proximal white and distal pink half characteristic of renal failure.",
+    "image": "/images/dermatology/ch5_fig11.png"
+  },
+  {
+    "id": 24,
+    "question": "A 45-year old woman presents to the OPD with complaints of tiredness. On general examination, she is found to have facial puffiness, pedal edema and her nails appear as follows. What is the most likely diagnosis?",
+    "options": [
+      "Congestive heart failure",
+      "Renal failure",
+      "Hypoalbuminemia",
+      "Iron-deficiency anemia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The image shows paired white bands parallel to the lunula, known as Muehrcke's lines.\n• These lines are a specific diagnostic sign of hypoalbuminemia and typically resolve with albumin infusion.\n• Hypoalbuminemia correlates clinically with generalized edema, facial puffiness, and fatigue.",
+    "image": "/images/dermatology/ch5_fig12.png"
+  },
+  {
+    "id": 25,
+    "question": "A 30-year-old man with a history of chronic rhinosinusitis is referred to the dermatology OPD for abnormal-looking nails as shown in the image. Which of the following is not a feature of this patient's condition?",
+    "options": [
+      "Pleural effusion",
+      "Malignant neoplasms",
+      "Bronchiectasis",
+      "Pitting edema"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The image demonstrates yellow nail syndrome, characterized by the classic triad of yellow dystrophic thick nails, primary lymphedema (which is non-pitting), and pleural effusion.\n• Associated clinical manifestations include chronic rhinosinusitis, bronchiectasis, and chronic bronchitis.\n• Pitting edema is not a feature since the lymphedema in this syndrome is typically non-pitting.",
+    "image": "/images/dermatology/ch5_fig13.png"
+  },
+  {
+    "id": 26,
+    "question": "A woman presents with severe pulsating pain in her right index finger, which increases on exposure to cold. The following examination findings are seen before and after the removal of the nail plate. What is the diagnosis?",
+    "options": [
+      "Subungual hematoma",
+      "Herpetic whitlow",
+      "Subungual exostosis",
+      "Glomus tumor"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The presentation of severe, pulsating, lancinating pain exacerbated by cold exposure strongly points to a glomus tumor.\n• Glomus tumors are benign neoplasms arising from the modified smooth muscle cells of the glomus body, frequently found in subungual locations.\n• Surgical excision is curative, as recurrence is rare.",
+    "image": "/images/dermatology/ch5_fig14.png"
+  },
+  {
+    "id": 27,
+    "question": "Which of the following statements is false about nail-patella syndrome?",
+    "options": [
+      "It is an autosomal recessive condition.",
+      "Nail dysplasia occurs with triangular lunula.",
+      "Patella is small, irregular, or absent.",
+      "Iliac horns are present."
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Nail-patella syndrome is an autosomal dominant condition (making option A false).\n• It is characterized by nail dysplasia featuring triangular lunulae, hypoplastic or absent patellae, and characteristic bilateral iliac horns on pelvic radiography."
+  },
+  {
+    "id": 28,
+    "question": "An unkempt and restless woman is brought to the ER after a road accident. She claims that 'aliens are trying to kill her'. She has a fractured wrist and the following findings are noted in her nails. What condition is this patient suffering from?",
+    "options": [
+      "Darier's disease",
+      "Hailey Hailey disease",
+      "Lichen Planus",
+      "Psoriasis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The nail findings described and shown are characteristic of Darier's disease.\n• Classic signs include longitudinal erythronychia, longitudinal leukonychia, and distal V-shaped nicks in the nail plate.\n• Darier's disease is an autosomal dominant genodermatosis caused by mutations in the ATP2A2 gene affecting the SERCA2 calcium pump, frequently associated with neuropsychiatric features.",
+    "image": "/images/dermatology/ch5_fig15.png"
+  },
+  {
+    "id": 29,
+    "question": "A nursing student goes to the OPD for review of acne. An oral antibiotic had been added to her regimen 3 weeks back. She asks the dermatologist about the strange appearance of her nails as shown below, though she has no pain. What is the cause?",
+    "options": [
+      "Klebsiella infection",
+      "Minocycline intake",
+      "Onychomycosis",
+      "Pseudomonas infection"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The image and clinical scenario show green nails (chloronychia), which is a painless condition caused by Pseudomonas aeruginosa colonization following onycholysis or chronic moisture exposure.\n• The green discoloration results from pyoverdin and pyocyanin pigments produced by the bacteria.\n• It is commonly managed with dilute vinegar soaks, bleach solutions, or topical gentamicin.",
+    "image": "/images/dermatology/ch5_fig16.png"
+  },
+  {
+    "id": 30,
+    "question": "What is the probable diagnosis of this condition affecting hair?",
+    "options": [
+      "Trichorhinose nodosa",
+      "Trichorexis invaginata",
+      "Trichothiodystrophy",
+      "Monilethrix"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The polarization microscopy image reveals tiger-tail banding (alternating light and dark bands) which is pathognomonic for trichothiodystrophy.\n• Trichothiodystrophy is an autosomal recessive disorder of DNA repair characterized by sulfur-deficient brittle hair, photosensitivity, and ichthyosis.\n• Unlike xeroderma pigmentosum, it does not carry an increased risk of skin cancer."
+  }
+]

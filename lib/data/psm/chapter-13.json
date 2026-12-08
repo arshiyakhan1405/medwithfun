@@ -1,0 +1,390 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following are true for a screening test?",
+    "options": [
+      "1 and 5",
+      "1, 3, 4",
+      "2, 4, 5",
+      "1, 4, 5"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Screening tests are performed on apparently healthy individuals to detect unrecognized disease or defects.\n• They are generally less expensive, less accurate, and serve as the basis for further diagnostic workup.\n• The initiative usually comes from the investigator, healthcare provider, or agency."
+  },
+  {
+    "id": 2,
+    "question": "Below is a diagram depicting the natural history of the disease. Which point marks the onset of symptoms?",
+    "options": [
+      "Point A",
+      "Point B",
+      "Point C",
+      "Point D"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Point A represents the entry of the infectious agent into the host.\n• Point B represents pathological and physiological changes in the subclinical phase.\n• Point C marks the onset of clinical signs and symptoms.\n• Point D is the usual time of diagnosis when signs and symptoms are well evident.",
+    "image": "/images/psm/ch13_fig1.png"
+  },
+  {
+    "id": 3,
+    "question": "In the following natural history of disease flowchart, point A to C is called as?",
+    "options": [
+      "Screening time",
+      "Lead time",
+      "Lag time",
+      "Generation time"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Lead time is the period between the first possible time of detection (Point A) and the usual time of diagnosis (Point C).\n• Screening time is the time difference between the first point of diagnosis and the critical point of diagnosis."
+  },
+  {
+    "id": 4,
+    "question": "In which of the following diseases, screening procedure increases the overall survival to the maximum?",
+    "options": [
+      "Lung cancer",
+      "Prostate cancer",
+      "Colon cancer",
+      "Ovarian cancer"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Screening of colon cancer increases overall survival to the maximum because it has a long lead time and can be detected early before pathological changes occur.\n• Early diagnosis and treatment before the critical point can lead to cure.\n• Other diseases with long lead times include cervical cancer and breast cancer."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following is an example of prospective screening?",
+    "options": [
+      "Cervical Pap smear in a 40 year old patient",
+      "Neonatal screening of a new-born baby for hypothyroidism",
+      "Screening of immigrants to a country",
+      "Urine for sugar screening in a 40 year old model"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Screening of immigrants to a country is an example of prospective screening (disease control, specific request from authorities).\n• Prospective screening is done for others' benefit, whereas prescriptive screening is done solely for the patient's own benefit."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following is an example of prescriptive screening?",
+    "options": [
+      "Screening of immigrants for yellow fever",
+      "Screening of blood donors",
+      "Screening of infants for phenylketonuria",
+      "HIV screening during antenatal visits"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Screening of infants for phenylketonuria is an example of prescriptive screening for case detection on request from a physician, primarily for the individual's own benefit."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following is an example of multiphasic screening?",
+    "options": [
+      "Chest X-ray for TB in large populations",
+      "Annual health checkups",
+      "Pap smear in women above 40 years",
+      "Random blood sugar during antenatal visits"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Multiphasic screening involves the application of two or more screening tests in combination to a large number of people at one time, such as annual health checkups."
+  },
+  {
+    "id": 8,
+    "question": "A large number of tests were done in series. Which of the following will be true?",
+    "options": [
+      "Sensitivity and specificity will increase",
+      "Sensitivity will decrease, specificity will increase",
+      "Sensitivity and specificity will decrease",
+      "Sensitivity will increase, specificity will decrease"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• When tests are performed in series, net sensitivity decreases and net specificity increases."
+  },
+  {
+    "id": 9,
+    "question": "Colon cancer screening is being done by a hemoccult stool test in a healthcare center. Patients who test positive, undergo a repeat stool hemoccult test. If the second test comes out positive, the individual is referred for more extensive evaluation. How is this method of screening affecting sensitivity and specificity?",
+    "options": [
+      "Net sensitivity and net specificity are both increasing",
+      "Net sensitivity is decreasing and net specificity is increasing",
+      "Net sensitivity is increasing and net specificity is decreasing",
+      "Net sensitivity is decreasing and net specificity remains the same"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Performing tests in series (repeat testing upon a positive result) decreases net sensitivity and increases net specificity."
+  },
+  {
+    "id": 10,
+    "question": "Blood pressure is measured in an individual 5 times a day under the same conditions by a new screening test. All 5 readings obtained are the almost same. What is the attribute of a new screening test being described?",
+    "options": [
+      "Validity",
+      "Reliability",
+      "Sensitivity",
+      "Predictive accuracy"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Reliability refers to the ability of a test to yield the same reading when repeated under the same conditions (also known as precision or reproducibility)."
+  },
+  {
+    "id": 11,
+    "question": "Ten successive readings of hemoglobin level of a single sample measured by a new method are given below. The hemoglobin level measured by the previous standard test was 10.2. What is true regarding the new method?",
+    "options": [
+      "High validity, low reliability",
+      "Low validity, low reliability",
+      "Low validity, high reliability",
+      "High validity, high reliability"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• If repeat readings vary significantly, the test has low reliability, but if their mean is close to the standard value (10.2), it has high validity."
+  },
+  {
+    "id": 12,
+    "question": "Out of 100 people having lung cancer, 60 tested positive by a new screening test. Out of 900 people who don't have lung cancer, 300 tested positive. What will be the numerator while calculating sensitivity and its value?",
+    "options": [
+      "True positive, 60",
+      "False positive, 300",
+      "True negative, 600",
+      "False negative, 40"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Sensitivity evaluates true positives out of total diseased individuals.\n• True positives are those who tested positive and actually have the disease (60)."
+  },
+  {
+    "id": 13,
+    "question": "A screening test was carried out among 114 people out of which 15 have a disease. The test showed 22 people tested positive for the disease among which 14 actually had the disease. What is the sensitivity of the test?",
+    "options": [
+      "37%",
+      "63%",
+      "93%",
+      "97%"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Sensitivity = True Positives / (True Positives + False Negatives) * 100 = 14 / 15 = 93%."
+  },
+  {
+    "id": 14,
+    "question": "A researcher finds out a sensitive test to be positive for a person. For diagnosis, which of the following will hold true?",
+    "options": [
+      "It confirms that the person does not have the disease",
+      "It suggests that if the disease is rare, the person surely has the disease",
+      "It confirms that the person has the disease if the disease is common",
+      "It is an expected finding in case the disease is prevalent"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A sensitive test, if positive, confirms that the person has the disease especially if the disease is common."
+  },
+  {
+    "id": 15,
+    "question": "1000 patients from a healthcare setup were screened for disease 'X' with a new test (biopsy). The test showed positive results in 90 patients out of the 100 who actually had the disease. What is the sensitivity of the new test?",
+    "options": [
+      "90/100",
+      "100/110",
+      "(90-10)/1000",
+      "90/1000"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Sensitivity = True Positives / Total Diseased = 90 / 100."
+  },
+  {
+    "id": 16,
+    "question": "Specificity of a screening test is the ability of a test to detect:",
+    "options": [
+      "True positives",
+      "False positives",
+      "True negatives",
+      "False negatives"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Specificity is the ability of a screening test to correctly identify those who do NOT have the disease (true negatives)."
+  },
+  {
+    "id": 17,
+    "question": "5000 persons underwent screening for a disease. Out of 500 diseased, 350 tested positive, and out of healthy people, 3000 tested negative. Which of the following is true?",
+    "options": [
+      "Sensitivity is 70% and Specificity is 80%",
+      "Specificity is 70% and Sensitivity is 80%",
+      "Specificity is 66.6% and Sensitivity is 70%",
+      "Sensitivity is 87.5% and Specificity is 66.6%"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Sensitivity = 350 / 500 = 70%.\n• Specificity = 3000 / 4500 = 66.6%."
+  },
+  {
+    "id": 18,
+    "question": "If a patient tests positive for a disease, which of the following represents the probability of her actually having the disease?",
+    "options": [
+      "Sensitivity",
+      "Specificity",
+      "Positive predictive value",
+      "Negative predictive value"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Positive predictive value is the probability that a person with a positive test actually has the disease."
+  },
+  {
+    "id": 19,
+    "question": "To calculate the positive predictive value of a new screening test for breast carcinoma, what will you use for the denominator?",
+    "options": [
+      "True positives + false negatives",
+      "True positives + true negatives",
+      "True positives + false positives",
+      "True negatives + false positives"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Positive Predictive Value (PPV) is calculated as True Positives divided by Total Positives (True Positives + False Positives).\n• The denominator represents all individuals who tested positive.\n• PPV is directly proportional to the prevalence of the disease."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following maximally affect the positive predictive value of a test?",
+    "options": [
+      "Sensitivity",
+      "Prevalence",
+      "Specificity",
+      "Negative predictive value"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Positive predictive value is maximally affected by the disease prevalence in the population.\n• As prevalence increases, PPV increases; as prevalence decreases, PPV decreases.\n• Sensitivity and specificity also influence predictive values, but prevalence has the greatest impact."
+  },
+  {
+    "id": 21,
+    "question": "Which of the following reflects the diagnostic power of a screening test?",
+    "options": [
+      "Predictive accuracy",
+      "Sensitivity",
+      "Reliability",
+      "Specificity"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Predictive accuracy of a screening test reflects its overall performance and diagnostic power.\n• It incorporates both predictive values and the ability to correctly classify diseased and non-diseased individuals.\n• It combines measures like sensitivity, specificity, PPV, and NPV."
+  },
+  {
+    "id": 22,
+    "question": "Screening of 100 immigrants for COVID-19 with a new test showed 48 positive and 52 people negative. Those who tested negative underwent RTPCR out of which 25 came positive. Which of the following is lowest for the new test compared to RTPCR?",
+    "options": [
+      "Specificity",
+      "Sensitivity",
+      "Positive predictive value",
+      "Negative predictive value"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The new test missed 25 positive cases who were detected by RTPCR, which represents false negatives.\n• A high number of false negatives indicates a high false-negative rate and low sensitivity.\n• Sensitivity is the ability to detect true positives out of all diseased individuals."
+  },
+  {
+    "id": 23,
+    "question": "While screening a disease with a new test, the test is positive in many patients who actually don't have the disease. Which of the following is true?",
+    "options": [
+      "Prevalence is high",
+      "Positive predictive value is high",
+      "Specificity is low",
+      "Sensitivity is low"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A test that frequently tests positive in people without the disease has a high false-positive rate.\n• False-positive rate is inversely proportional to specificity, meaning high false positives indicate low specificity.\n• Low specificity decreases the reliability of positive test results in healthy populations."
+  },
+  {
+    "id": 24,
+    "question": "ECG findings detecting the myocardial infarction obtained from the department of cardiology are given in the table below. Which of the following is true with regard to the below table?",
+    "options": [
+      "Sensitivity is less than specificity",
+      "Sensitivity is the same as specificity",
+      "PPV is more than NPV",
+      "PPV is the same as NPV"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Based on standard calculations using the provided ECG findings, both positive predictive value and negative predictive value evaluate to 75%.\n• Therefore, PPV is equal to NPV in this scenario.\n• Sensitivity and specificity are calculated separately based on true disease status rather than test positivity totals."
+  },
+  {
+    "id": 25,
+    "question": "A new test for hepatitis C is performed on 200 patients with the biopsy-proven disease and 200 patients who are free of the disease. The test shows positive results on 180 of the patients with the disease and negative results on 150 of the patients without the disease. Which of the following is true?",
+    "options": [
+      "Positive predictive value is 90%",
+      "Negative predictive value is 75%",
+      "Specificity is 75%",
+      "Sensitivity is 78%"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Specificity is calculated as True Negatives divided by total non-diseased individuals (150 / 200 = 75%).\n• Sensitivity is 180 / 200 = 90%.\n• PPV and NPV are calculated based on test totals rather than disease marginal totals."
+  },
+  {
+    "id": 26,
+    "question": "Due to an effective prevention program, the prevalence of a disease in a community has been reduced by 90%. However, the physicians continue to use the same screening test for that disease. Which of the following changes is expected to be seen?",
+    "options": [
+      "Increase in negative predictive value",
+      "Increase in positive predictive value",
+      "Increase in specificity",
+      "Increase in sensitivity"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• When the prevalence of a disease falls, the negative predictive value (NPV) increases while the positive predictive value (PPV) decreases.\n• NPV is inversely proportional to disease prevalence.\n• Sensitivity and specificity remain constant regardless of changes in disease prevalence."
+  },
+  {
+    "id": 27,
+    "question": "In a population of 10000, the prevalence of a disease is 20%. The sensitivity of a screening test is 95% and specificity is 80%. What is the positive predictive value of the test?",
+    "options": [
+      "54.3%",
+      "45.7%",
+      "15.3%",
+      "98.5%"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Total diseased = 2000, Disease-free = 8000.\n• True positives = 0.95 * 2000 = 1900; False positives = (1 - 0.80) * 8000 = 1600.\n• PPV = TP / (TP + FP) = 1900 / (1900 + 1600) = 1900 / 3500 = 54.3%."
+  },
+  {
+    "id": 28,
+    "question": "The prevalence of the disease 'X' in a population is 30%. The diagnostic test for this disease has a specificity of 0.80 and a sensitivity of 0.90. What is the negative predictive value of the test?",
+    "options": [
+      "45%",
+      "62%",
+      "70%",
+      "95%"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Assume a total population of 100: diseased = 30, non-diseased = 70.\n• True Negatives = Specificity * non-diseased = 0.80 * 70 = 56.\n• False Negatives = Total diseased - True Positives = 30 - (0.90 * 30) = 3; NPV = TN / (FN + TN) = 56 / 59 = 94.9% (approx 95%)."
+  },
+  {
+    "id": 29,
+    "question": "Which of the following is best for determining the threshold for diagnosis of a positive test?",
+    "options": [
+      "Pre test probability",
+      "Receiver operator characteristic curve",
+      "Pearson coefficient",
+      "Analysis of Variance"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Receiver Operating Characteristic (ROC) curve is ideal for evaluating diagnostic test performance across various cut-off thresholds.\n• It plots true positive rate (sensitivity) against false positive rate (1-specificity).\n• It helps select the optimal diagnostic cut-off point."
+  },
+  {
+    "id": 30,
+    "question": "Which curve from the given image reflects a better test?",
+    "options": [
+      "Test A",
+      "Test B",
+      "Test C",
+      "Test D"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Test A represents the best test because it yields the highest sensitivity and lowest false-positive rate.\n• On an ROC curve, a better test bows further toward the upper left corner.\n• Higher area under the curve indicates superior diagnostic accuracy.",
+    "image": "/images/psm/ch13_fig2.png"
+  },
+  {
+    "id": 31,
+    "question": "The fasting blood glucose levels of a population from two overlapping distributions are shown in the below graph. A test was done with the cutoff of 120mg/ dl for diagnosing diabetes. What does the shaded area represent?",
+    "options": [
+      "True positives",
+      "True negatives",
+      "False positives",
+      "False negatives"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The shaded area represents non-diabetic individuals who have been incorrectly classified as diabetics by the test.\n• These represent false positives.\n• Cut-off points determine the boundary between positive and negative test classifications.",
+    "image": "/images/psm/ch13_fig3.png"
+  },
+  {
+    "id": 32,
+    "question": "Observe the following curves, which of the following is a true statement about sensitivity and specificity when the curve changes from green to pink?",
+    "options": [
+      "Both sensitivity and specificity increase",
+      "Both sensitivity and specificity decrease",
+      "Sensitivity increases while specificity decreases",
+      "Sensitivity decreases while specificity increases"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Shifting from the green curve to the pink curve improves overall test performance.\n• Both sensitivity and specificity increase as the distribution curves separate further.\n• A better test reduces both false positives and false negatives simultaneously.",
+    "image": "/images/psm/ch13_fig4.png"
+  }
+]

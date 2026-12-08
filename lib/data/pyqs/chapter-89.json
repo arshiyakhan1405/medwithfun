@@ -1,0 +1,378 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is not a marker for gastrointestinal stromal tumors?",
+    "options": [
+      "KIT",
+      "SDH",
+      "PDGFRA",
+      "NRG-1"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• NRG-1 (Neuregulin-1) is not a marker for gastrointestinal stromal tumors (GISTs).\n• KIT (CD117), PDGFRA, and SDH (Succinate dehydrogenase) are well-established markers/diagnostic components for subsets of GISTs."
+  },
+  {
+    "id": 2,
+    "question": "Identify the given histopathological image of a carcinoma of the lung.",
+    "options": [
+      "Adenocarcinoma",
+      "Small cell carcinoma",
+      "Squamous cell carcinoma",
+      "Sarcoma"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The microscopic image shows mucinous cells with lepidic growth along pre-existing alveolar septa, characteristic of adenocarcinoma of the lung.\n• Squamous cell carcinoma shows keratinization and intercellular bridges.\n• Small cell carcinoma is characterized by small, round cells lacking glandular structures.",
+    "image": "/images/pyqs/ch89_fig1.png"
+  },
+  {
+    "id": 3,
+    "question": "Aneurysm due to excessive degradation of connective tissue is seen in which of these disorders?",
+    "options": [
+      "Marfan's syndrome",
+      "Ehler Danlos syndrome",
+      "Scurvy",
+      "Atherosclerosis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Marfan's syndrome arises from a mutation in the FBN1 gene (fibrillin), leading to weakened connective tissue and cystic medial necrosis, predisposing to aortic aneurysm and dissection."
+  },
+  {
+    "id": 4,
+    "question": "A known case of hemophilia-B comes with pain and swelling of the knee joint. Which of the following will be used in his management?",
+    "options": [
+      "i, ii",
+      "ii, iv",
+      "i, iii",
+      "ii, iii, iv"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Hemophilia B is caused by Factor IX deficiency.\n• Management options for Hemophilia B include Fresh Frozen Plasma (FFP) and cryo-poor plasma, which contain Factor IX."
+  },
+  {
+    "id": 5,
+    "question": "A patient presents with truncal obesity, abominal striae, poor wound healing. What is the likely cause of his symptoms?",
+    "options": [
+      "Hypercortisolism",
+      "Addison's disease",
+      "Hyperestrogenism",
+      "Increased growth hormone"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical presentation of truncal obesity, abdominal striae, and poor wound healing is characteristic of Cushing's syndrome, caused by hypercortisolism (excess glucocorticoids)."
+  },
+  {
+    "id": 6,
+    "question": "Match the following blood products with their corresponding shelf life.",
+    "options": [
+      "1-B, 2-A, 3-D, 4-C",
+      "1-D, 2-C, 3-B, 4-A",
+      "1-A, 2-C, 3-B, 4-D",
+      "1-C, 2-D, 3-B, 4-A"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Packed RBCs in additive solution: 42 days.\n• Granulocytes: 24 hours.\n• Single donor platelet solution: 5 days.\n• Cryoprecipitate: 1 year."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following statements about Hodgkin's Lymphoma is not true?",
+    "options": [
+      "Waldeyer's ring is the most common site to be involved",
+      "RS cells are immunopositive for CD30 and PAX5",
+      "RS Cells are of B cell origin",
+      "Nodular sclerosis is the most common subtype and presents as a mediastinal mass"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The statement that Waldeyer's ring is the most common site is false; cervical and supraclavicular lymph nodes are the most frequently involved sites in Hodgkin's lymphoma.\n• Reed-Sternberg cells are of germinal center B-cell origin and express CD30 and PAX5."
+  },
+  {
+    "id": 8,
+    "question": "A patient presents to the ER with anaphylaxis. Which of the following is a part of the clinical criteria to diagnose anaphylaxis?",
+    "options": [
+      "2,3,4,5",
+      "1,2,3,4",
+      "1,2,3,5",
+      "3,4,5"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Anaphylaxis is characterized by hypotension, respiratory compromise, skin/mucosal changes, and gastrointestinal symptoms, but hypertension is not a feature (it causes hypotension)."
+  },
+  {
+    "id": 9,
+    "question": "A patient presents with a neck swelling. An excision biopsy is performed and is shown below. What is the likely diagnosis?",
+    "options": [
+      "Tuberculosis",
+      "Sarcoidosis",
+      "Langerhans cell histiocytosis",
+      "Hodgkin's lymphoma"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The histology slide showing granulomatous inflammation with central caseous necrosis is characteristic of tuberculosis of the cervical lymph nodes.",
+    "image": "/images/pyqs/ch89_fig2.png"
+  },
+  {
+    "id": 10,
+    "question": "A patient was brought to the emergency following a heavy bleed and was transfused with multiple units of blood. Which of the following is not seen as a result of delayed hemolytic transfusion reaction?",
+    "options": [
+      "Cola coloured urine in the first 2 hours",
+      "Failure of rise in Hemoglobin level",
+      "Increased Indirect Bilirubin",
+      "Increased LDH"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Cola-colored urine in the first 2 hours is a classic feature of acute hemolytic transfusion reaction, not delayed hemolytic transfusion reaction (DHTR).\n• DHTR presents days to weeks later with failure of Hb to rise, increased indirect bilirubin, and elevated LDH."
+  },
+  {
+    "id": 11,
+    "question": "Given below is the image of a survival analysis curve in patients with organ transplants. Which of the following statements are true about the graph?",
+    "options": [
+      "Both CD4 and CD8 cells take part in allograft rejection",
+      "Both CD4 and CD8 participate in the protection against allograft rejection",
+      "CD4 cells are not involved in allograft rejection",
+      "CD8 cells have a predominant role in graft rejection"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The survival curve demonstrates that blocking either CD4 or CD8 T cells improves graft survival, and blocking both synergistically enhances graft survival, indicating both CD4 and CD8 cells take part in allograft rejection.",
+    "image": "/images/pyqs/ch89_fig3.png"
+  },
+  {
+    "id": 12,
+    "question": "A patient was brought to the emergency care following severe hemorrhage and was unable to get the matching blood type. Which blood group can be used for immediate transfusion?",
+    "options": [
+      "1,2,3,4",
+      "2,4",
+      "3,4",
+      "1,2"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• In emergency settings without matched blood, O-negative and O-positive blood types can be used for immediate transfusion, with O-negative being the universal donor and O-positive preferred for Rh-positive males or unknown types to conserve O-negative blood."
+  },
+  {
+    "id": 13,
+    "question": "Which of the following does not differentiate between necrosis and apoptosis?",
+    "options": [
+      "Intact cell contents",
+      "Altered cell shape",
+      "Intact plasma membrane",
+      "Lysosomal enzymatic digestion"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Both necrosis and apoptosis can involve altered cell shapes/sizes (shrinking vs swelling), making cell shape an unreliable differentiator on its own compared to membrane integrity, cell contents leakage, and enzymatic digestion."
+  },
+  {
+    "id": 14,
+    "question": "In comparison to Ulcerative colitis, Crohn's disease is associated with",
+    "options": [
+      "Continuous lesions rather than segmented lesions",
+      "Less likely to present with daily hematochezia",
+      "Increased risk of developing cancer",
+      "Lower risk of perianal fistulas"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Crohn's disease is characterized by skip lesions (segmented rather than continuous), transmural inflammation, non-caseating granulomas, perianal fistulas, and is less likely to present with daily hematochezia compared to ulcerative colitis."
+  },
+  {
+    "id": 15,
+    "question": "Match the following organisms with their association:",
+    "options": [
+      "1-a;2-b;3-c;4-d",
+      "1-c;2-d;3-a;4-b",
+      "1-c;2-a;3-d;4-b",
+      "1-d;2-c;3-a;4-b"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• H. pylori is associated with Gastric MALT.\n• C. psittaci is associated with Ocular MALT.\n• Borrelia burgdorferi is associated with Cutaneous MALT.\n• Campylobacter jejuni is associated with Alpha heavy chain disease."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following is a nuclear neuroendocrine immunohistochemical marker?",
+    "options": [
+      "Synaptophysin",
+      "NCAM 1",
+      "INSM1",
+      "Chromogranin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• INSM1 (Insulinoma-associated protein 1) is a nuclear transcription factor that serves as a reliable nuclear neuroendocrine marker.\n• Synaptophysin, NCAM1 (CD56), and Chromogranin are cytoplasmic/membrane neuroendocrine markers."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following is incorrect regarding myelodysplastic syndrome?",
+    "options": [
+      "More commonly seen in females",
+      "Treatment induced MDS is not dependent on age",
+      "Median age of onset 70 years",
+      "It can be radiation induced"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Myelodysplastic syndrome (MDS) is actually more commonly seen in males than in females, making option A incorrect."
+  },
+  {
+    "id": 18,
+    "question": "Which among the following is not a growth-promoting oncogene?",
+    "options": [
+      "FGF",
+      "PDGF",
+      "TGF beta",
+      "TGF alpha"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• TGF beta primarily acts as a tumor suppressor by inhibiting cell proliferation and promoting apoptosis, whereas FGF, PDGF, and TGF alpha are growth-promoting oncogenes."
+  },
+  {
+    "id": 19,
+    "question": "Which vacutainer is used in electrolyte estimation?",
+    "options": [
+      "Green",
+      "Lavender",
+      "Yellow",
+      "Gray"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The green vacutainer (containing lithium heparin) is used for plasma chemistry and electrolyte estimation."
+  },
+  {
+    "id": 20,
+    "question": "Match the following with appropriate disorder.",
+    "options": [
+      "i-b, ii-c, iii-a, iv-d",
+      "i-d, ii-c, iii-b, iv-a",
+      "i-b, ii-a, iii-c, iv-d",
+      "i-a, ii-b, iii-d, iv-c"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Autosomal recessive corresponds to Cystic fibrosis.\n• Mitochondrial corresponds to Leber's hereditary optic neuropathy.\n• X-linked recessive corresponds to Duchenne's muscular dystrophy.\n• Trinucleotide repeats corresponds to Spinomuscular atrophy."
+  },
+  {
+    "id": 21,
+    "question": "Match the following:",
+    "options": [
+      "a-i, b-ii, c-iii, d-iv",
+      "a-iii, b-ii, c-iv, d-i",
+      "a-ii, b-iii, c-iv, d-i",
+      "a-iv, b-iii, c-ii, d-i"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Medullary thyroid cancer is associated with Calcitonin.\n• Hepatoblastoma is associated with AFP.\n• Choriocarcinoma is associated with Beta-hCG.\n• Pheochromocytoma is associated with Catecholamines."
+  },
+  {
+    "id": 22,
+    "question": "Epithelial-mesenchymal transition induced by which pair of transcription factors?",
+    "options": [
+      "TF IIA & TF IIB",
+      "Cathepsin & MMP8",
+      "SNAIL & TWIST",
+      "STAT-5 & HIF- 1alpha"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Epithelial-mesenchymal transition (EMT) is classically induced by the transcription factors SNAIL and TWIST, which downregulate E-cadherin and promote a migratory mesenchymal phenotype."
+  },
+  {
+    "id": 23,
+    "question": "A young child presents with bleeding gums and bruising for two weeks. Bone marrow biopsy and flow cytometry were done. What is the diagnosis?",
+    "options": [
+      "AML",
+      "CLL",
+      "ALL: B Phenotype",
+      "ALL: T phenotype"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Bone marrow biopsy and flow cytometry showing intracellular TdT positive along with CD10, CD19, and CD22 positivity are diagnostic of Acute Lymphoblastic Leukemia (ALL): B Phenotype."
+  },
+  {
+    "id": 24,
+    "question": "A patient presents with a lesion on the hand. Histopathology of the lesion is given. Which of the following is incorrect?",
+    "options": [
+      "The lesion arises from cranial nerve",
+      "Verocay bodies are seen in light microscopy",
+      "Associated with neurofibromatosis",
+      "The lesion is malignant and metastases frequently"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Schwannomas are benign encapsulated tumors that rarely undergo malignant transformation or metastasize frequently, making option D incorrect.",
+    "image": "/images/pyqs/ch89_fig4.png"
+  },
+  {
+    "id": 25,
+    "question": "A 30-year-old female presented with weight loss and a cough. On investigation, it was found that she had pleural effusion, lymphadenopathy, and tree-in-bud appearance on the CT scan. On aspiration of the pleural fluid sample, adenosine deaminase was low, lymphocytes were high. What would be the finding in the aspirate of the mediastinal lymph node?",
+    "options": [
+      "Necrotized epithelioid giant cells with necrosis",
+      "Reactive lymphoid hyperplasia",
+      "Fungal hyphae surrounded by lymphocytes",
+      "Anthracotic pigment"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical presentation, imaging, and lymphocytic effusion point towards tuberculosis; lymph node aspirate typically reveals caseating granulomas with necrotized epithelioid giant cells and necrosis."
+  },
+  {
+    "id": 26,
+    "question": "Match the following:",
+    "options": [
+      "a-iv, b-ii, c-iii, d-i",
+      "a-iii, b-i, c-iv, d-ii",
+      "a-i,b-iv,c-ii,d-iii",
+      "a-ii, b-iii, c-i, d-iv"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Rabies is associated with Negri bodies.\n• Parkinson's disease is associated with Lewy bodies.\n• Multiple myeloma is associated with Dutcher bodies.\n• Malakoplakia is associated with Michaelis-Gutmann bodies."
+  },
+  {
+    "id": 27,
+    "question": "All are hereditary causes of thrombosis except?",
+    "options": [
+      "PNH",
+      "Protein S deficiency",
+      "Antithrombin deficiency",
+      "Homocystinuria"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Paroxysmal nocturnal hemoglobinuria (PNH) is an acquired clonal hematopoietic stem cell disorder leading to thrombosis, not a hereditary thrombophilia."
+  },
+  {
+    "id": 28,
+    "question": "Which anticoagulant is used in the test tube for estimating HbA1c?",
+    "options": [
+      "Warfarin",
+      "Sodium Fluoride",
+      "EDTA",
+      "Heparin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• EDTA is the standard anticoagulant used in lavender-top tubes for complete blood counts and HbA1c estimation as it preserves cellular integrity."
+  },
+  {
+    "id": 29,
+    "question": "Most common cause of inherited coagulopathy",
+    "options": [
+      "Factor V leiden mutation",
+      "Antithrombin III deficiency",
+      "Protein C deficiency",
+      "Prothrombin G20210A"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Factor V Leiden mutation is the single most common inherited cause of hypercoagulability/thrombophilia."
+  },
+  {
+    "id": 30,
+    "question": "Match the Following diseases with their respective gene mutation",
+    "options": [
+      "a-i, b-ii, c-iii, d-iv",
+      "a-ii, b-iii, c-i, d-iv",
+      "a-iii, b-i, c-iv, d-ii",
+      "a-iv, b-ii, c-iii, d-i"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Familial adenomatous polyposis corresponds to APC.\n• Neurofibromatosis I corresponds to NF1.\n• Familial Retinoblastoma corresponds to RB.\n• Tuberous sclerosis corresponds to TSC1."
+  },
+  {
+    "id": 31,
+    "question": "Which of the following is not a component of MEN2B syndrome?",
+    "options": [
+      "Medullary thyroid carcinoma",
+      "Marfanoid habitus",
+      "Mucosal ganglioneuromatosis",
+      "Parathyroid hyperplasia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Parathyroid hyperplasia is a feature of MEN2A, not MEN2B.\n• MEN2B is characterized by medullary thyroid carcinoma, pheochromocytoma, mucosal neuromas/ganglioneuromatosis, and marfanoid habitus."
+  }
+]

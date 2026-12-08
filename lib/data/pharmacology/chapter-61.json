@@ -1,0 +1,375 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is a long-acting β-2 agonist that can be prescribed in a patient with moderately severe bronchial asthma?",
+    "options": [
+      "Salbutamol",
+      "Indacaterol",
+      "Terbutaline",
+      "Formoterol"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Formoterol is classified as a long-acting beta-2 agonist (LABA).\n• Short-acting beta-2 agonists (SABA) include salbutamol, terbutaline, and pirbuterol.\n• Indacaterol is an ultra-long-acting beta-2 agonist (V-LABA)."
+  },
+  {
+    "id": 2,
+    "question": "What is the current GINA recommendation for the prescription of long-acting β-2 agonists in patients suffering from bronchial asthma?",
+    "options": [
+      "As monotherapy",
+      "In combination with an inhaled anticholinergic",
+      "In combination with an inhaled corticosteroid",
+      "In combination with a short acting β-2 agonist"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• LABAs must always be combined with inhaled corticosteroids (ICS) in a combination inhaler for asthma management.\n• LABAs should never be used alone because they do not treat the underlying chronic inflammation of asthma.\n• SABAs can be added on an as-needed basis to the LABA-ICS regimen."
+  },
+  {
+    "id": 3,
+    "question": "Which among the following is the most appropriate therapy for bronchodilation in acute severe asthma?",
+    "options": [
+      "Intravenous aminophylline",
+      "Inhalational anticholinergics",
+      "Nebulized SABA",
+      "Intravenous SABA"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Nebulized short-acting beta-2 agonists are the most effective first-line therapy for bronchodilation in acute severe asthma.\n• Nebulization is preferred over intravenous routes due to comparable efficacy with a safer and easier delivery profile.\n• Aminophylline is less effective than SABA and reserved for resistant cases."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following is not a side effect of salbutamol?",
+    "options": [
+      "Hypoglycemia",
+      "Hypokalemia",
+      "Tremors",
+      "Tachycardia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Salbutamol causes hyperglycemia rather than hypoglycemia.\n• Extrapulmonary beta-2 receptor stimulation leads to side effects such as muscle tremors, tachycardia, and hypokalemia."
+  },
+  {
+    "id": 5,
+    "question": "An asthmatic patient complains of wheezing and shortness of breath most days of the week. Which of the following therapies is preferred in him?",
+    "options": [
+      "Inhaled SABA",
+      "Inhaled LABA",
+      "Inhaled LABA + inhaled corticosteroids",
+      "Inhaled SABA + inhaled corticosteroids"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Frequent symptoms occurring most days of the week indicate persistent asthma requiring daily maintenance therapy.\n• Preferred therapy for persistent asthma is a combination of inhaled LABA and inhaled corticosteroids."
+  },
+  {
+    "id": 6,
+    "question": "A 5-year-old child requires bronchodilator therapy. You attach the device shown below to the pressurized metered-dose inhaler for ease of use. Which of the following is false about this device?",
+    "options": [
+      "Decreases the deposition of drug on the oropharynx",
+      "Increases the delivery of drug to lower airways",
+      "Increases the incidence of oropharyngeal candidiasis",
+      "Systemic absorption of drugs is unaffected"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The described device is a spacer, which actually decreases the incidence of oropharyngeal candidiasis and dysphonia.\n• Spacers reduce particle velocity and size, minimizing drug impaction in the oropharynx while enhancing delivery to the lower airways.",
+    "image": "/images/pharmacology/ch61_fig1.png"
+  },
+  {
+    "id": 7,
+    "question": "An asthmatic patient has been taking theophylline tablets for symptomatic relief. On which of the following receptors does this drug have an antagonistic action?",
+    "options": [
+      "Histamine receptors",
+      "Bradykinin receptors",
+      "Adenosine receptors",
+      "Kallikrein receptors"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Theophylline acts as a non-selective phosphodiesterase inhibitor and an antagonist at adenosine receptors.\n• Adenosine receptor antagonism contributes to bronchodilation and CNS stimulation."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following statements about theophylline is not correct?",
+    "options": [
+      "Increase in dose is required in cardiopulmonary disease",
+      "Decreases the breakdown of cAMP in smooth muscles",
+      "Increase in dose is required in smokers",
+      "Is a non-selective phosphodiesterase inhibitor"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Decreased clearance of theophylline occurs in heart failure, liver disease, and pneumonia, meaning lower doses are required.\n• Smokers require higher doses due to CYP1A2 enzyme induction increasing drug clearance."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following is an indication for theophylline?",
+    "options": [
+      "Supraventricular tachycardia",
+      "Epilepsy",
+      "Acute severe asthma",
+      "Apnea of prematurity"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Theophylline and other methylxanthines are used in neonates to stimulate the central respiratory drive for apnea of prematurity.\n• It is no longer recommended as primary therapy for acute severe asthma due to a poor safety profile."
+  },
+  {
+    "id": 10,
+    "question": "A patient with severe persistent asthma continues to have symptoms despite being on high-dose ICS-LABA therapy. Which of the following is a leukotriene receptor antagonist, appropriate as an add-on therapy for this patient?",
+    "options": [
+      "Dupilumab",
+      "Roflumilast",
+      "Zafirlukast",
+      "Zileuton"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Zafirlukast and montelukast are competitive cysteinyl leukotriene receptor antagonists (cysLT1).\n• Dupilumab is an IL-4 receptor antagonist, roflumilast is a PDE-4 inhibitor for COPD, and zileuton is a 5-lipoxygenase inhibitor."
+  },
+  {
+    "id": 11,
+    "question": "The use of which of the following therapies for acute asthma requires serial monitoring of liver function tests?",
+    "options": [
+      "3 and 4",
+      "2 and 3",
+      "1, 2 and 5",
+      "1, 4 and 5"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Anti-asthma medications such as zileuton, montelukast, and zafirlukast are associated with rare hepatic dysfunction, requiring periodic LFT monitoring.\n• Beta-2 agonists do not require routine liver function monitoring."
+  },
+  {
+    "id": 12,
+    "question": "An elderly asthmatic on treatment presented with fever, malaise, and lower limb sensory deficit. Significant investigations are given below. Which of the following drugs is associated with these findings?",
+    "options": [
+      "Montelukast",
+      "Cromolyn sodium",
+      "Theophylline",
+      "Ketotifen"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical picture described corresponds to Churg-Strauss syndrome (eosinophilic granulomatosis with polyangiitis), a rare adverse event associated with montelukast and zafirlukast use."
+  },
+  {
+    "id": 13,
+    "question": "An asthmatic patient was brought to the ER in an agitated state. His respiratory rate was 32/min and pulse was 124/min. Pulse oximetry revealed a SpO2 of 88% on room air. Which of the following drugs is not useful in this scenario?",
+    "options": [
+      "Salbutamol",
+      "Hydrocortisone",
+      "Cromolyn sodium",
+      "Ipratropium bromide"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Cromolyn sodium is a mast cell stabilizer used strictly for chronic prophylaxis and has no role in acute severe asthma exacerbations."
+  },
+  {
+    "id": 14,
+    "question": "Omalizumab is added as a step-up therapy in a child with severe asthma, refractory to treatment. Which of the following is true about this drug?",
+    "options": [
+      "Is administered intravenously",
+      "Has anti interleukin-5 action",
+      "Is indicated in acute severe asthma",
+      "Is a monoclonal antibody against IgE"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Omalizumab is a recombinant humanized monoclonal antibody that binds to IgE, administered subcutaneously.\n• It is indicated for severe allergic asthma poorly controlled by standard step 4/5 treatments in patients aged 6 years or older."
+  },
+  {
+    "id": 15,
+    "question": "A patient diagnosed with Churg-Strauss syndrome is started on Mepolizumab. This drug acts against:",
+    "options": [
+      "IgE",
+      "IgA",
+      "IL-5",
+      "IL-12"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Mepolizumab is a monoclonal antibody targeted against Interleukin-5 (IL-5).\n• IL-5 plays a pivotal role in eosinophil differentiation, activation, and survival, making it effective in eosinophilic asthma and Churg-Strauss syndrome."
+  },
+  {
+    "id": 16,
+    "question": "What is the thromboxane receptor antagonist used in the treatment of asthma?",
+    "options": [
+      "Seratrodast",
+      "Rimanobant",
+      "Sacubitril",
+      "Roflumilast"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Seratrodast is a thromboxane A2 receptor antagonist indicated for long-term asthma prophylaxis.\n• Rimonabant is a cannabinoid receptor antagonist, sacubitril is a neprilysin inhibitor, and roflumilast is a PDE-4 inhibitor."
+  },
+  {
+    "id": 17,
+    "question": "In a case of acute exacerbation of asthma, salbutamol was given, however, no improvement was noticed. Intravenous corticosteroids and aminophylline were given and the condition improved. What is the probable mechanism by which the corticosteroids would have improved the condition?",
+    "options": [
+      "Corticosteroids increase bronchial responsiveness to salbutamol",
+      "Corticosteroids cause direct bronchodilatation when used with xanthines",
+      "Corticosteroids indirectly increase the effect of xanthines on adenosine receptor",
+      "Corticosteroids increase mucociliary clearance"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Corticosteroids upregulate the transcription of beta-2 receptor genes, thereby reversing tolerance and restoring bronchial responsiveness to beta-2 agonists like salbutamol."
+  },
+  {
+    "id": 18,
+    "question": "A patient has had 2 acute exacerbations of asthma over the span of 1-month despite being on therapy. Which of the following is a systemic steroid that can be used to treat her?",
+    "options": [
+      "Ciclesonide",
+      "Beclomethasone",
+      "Prednisolone",
+      "Budesonide"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Prednisolone is an oral systemic corticosteroid used for maintenance or acute management following exacerbations.\n• Ciclesonide, beclomethasone, and budesonide are inhaled corticosteroids."
+  },
+  {
+    "id": 19,
+    "question": "An asthmatic patient presented to the ER with dyspnea and wheezing. Intake of which of the following is unlikely to have precipitated this?",
+    "options": [
+      "Phenylbutazone",
+      "Naproxen",
+      "Caffeine",
+      "Aspirin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Caffeine is a dietary xanthine similar in structure to methylxanthines (theophylline) which are used as adjuvants in asthma treatment and do not precipitate bronchospasm.\n• NSAIDs like phenylbutazone, naproxen, and aspirin inhibit cyclooxygenase, diverting arachidonic acid toward the lipoxygenase pathway and increasing pro-inflammatory leukotrienes, which can trigger an acute asthma attack."
+  },
+  {
+    "id": 20,
+    "question": "A patient with mild episodic asthma is prescribed daily low-dose inhaled budesonide therapy. Which of the following conditions is he not at increased risk of developing?",
+    "options": [
+      "Dysphonia",
+      "Pulmonary TB",
+      "Oropharyngeal candidiasis",
+      "Carcinoma of lung"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Inhaled corticosteroids (ICS) like budesonide do not increase the risk of developing carcinoma of the lung.\n• Common local adverse effects of ICS include hoarseness of voice (dysphonia), oral candidiasis, and an increased risk of bacterial or mycobacterial lung infections."
+  },
+  {
+    "id": 21,
+    "question": "An elderly man with a 30-year history of smoking complains of breathing difficulty. A diagnosis of COPD is made, and treatment with a long-acting muscarinic antagonist is initiated. Which of the following will you not prescribe?",
+    "options": [
+      "Glycopyrronium",
+      "Umeclidinium",
+      "Ipratropium",
+      "Tiotropium"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Ipratropium is a short-acting muscarinic antagonist (SAMA), not a long-acting one, so it is not used for long-term maintenance therapy of COPD (though it can treat acute exacerbations).\n• Long-acting muscarinic antagonists (LAMAs) include tiotropium, glycopyrronium, umeclidinium, and aclidinium."
+  },
+  {
+    "id": 22,
+    "question": "Inhalational anticholinergics the mainstay of treatment in:",
+    "options": [
+      "Asthma",
+      "COPD",
+      "Both a and b",
+      "Status asthmaticus"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Inhalational anticholinergics are the mainstay of maintenance treatment in COPD.\n• In asthma, anticholinergics are less effective than beta-2 agonists and are not considered the primary mainstay of treatment."
+  },
+  {
+    "id": 23,
+    "question": "A chronic obstructive pulmonary disease (COPD) patient requires a step-up in therapy due to symptom persistence. Which PDE-4 inhibitor can you prescribe as an add-on drug to his treatment regimen?",
+    "options": [
+      "Seratrodast",
+      "Roflumilast",
+      "Zileuton",
+      "Nedocromil"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Roflumilast is a selective PDE-4 inhibitor approved as an add-on therapy for COPD.\n• PDE-4 is the major isoform in inflammatory cells, and its inhibition provides anti-inflammatory effects."
+  },
+  {
+    "id": 24,
+    "question": "Which of the following drugs are antitussives?",
+    "options": [
+      "1, 2 and 4",
+      "1, 2 and 5",
+      "3 and 5",
+      "3 and 4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Dextromethorphan, morphine, and gabapentin act as antitussives through central mechanisms.\n• Guaifenesin acts as an expectorant, and carbocisteine acts as a mucolytic."
+  },
+  {
+    "id": 25,
+    "question": "A known case of CREST syndrome presents with dyspnea. On auscultation, a Graham-Steele murmur is heard. On further investigation, her pulmonary artery pressure is found to be 28 mm Hg. Which drug will you use to manage her condition?",
+    "options": [
+      "Non selective PDE inhibitors",
+      "Lipoxygenase inhibitors",
+      "Selective PDE-5 inhibitors",
+      "Cyclo-oxygenase inhibitors"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical scenario indicates pulmonary arterial hypertension (PAH pressure > 20 mmHg) associated with CREST syndrome.\n• Selective PDE-5 inhibitors (such as sildenafil and tadalafil) are approved for managing PAH by increasing cGMP and causing pulmonary vasodilation."
+  },
+  {
+    "id": 26,
+    "question": "Which of the following groups does riociguat belong to?",
+    "options": [
+      "Soluble guanylate cyclase stimulator",
+      "Soluble guanylate cyclase inhibitor",
+      "Soluble adenylate cyclase stimulator",
+      "Soluble adenylate cyclase inhibitor"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Riociguat is a soluble guanylate cyclase (sGC) stimulator used to treat pulmonary arterial hypertension.\n• It sensitizes sGC to endogenous nitric oxide and directly stimulates the enzyme, increasing cGMP and causing vasodilation."
+  },
+  {
+    "id": 27,
+    "question": "Which of the following drugs is a prostacyclin analog that can be added to the treatment regimen of a patient with pulmonary artery hypertension?",
+    "options": [
+      "Sildenafil",
+      "Misoprostol",
+      "Dinoprost",
+      "Iloprost"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Iloprost is a prostacyclin analog (IP receptor agonist) indicated for the management of pulmonary arterial hypertension.\n• Other IP receptor agonists include epoprostenol, treprostinil, and selexipag."
+  },
+  {
+    "id": 28,
+    "question": "Which is a selective endothelin receptor A antagonist used in the management of pulmonary artery hypertension?",
+    "options": [
+      "Bosentan",
+      "Ambrisentan",
+      "Tezosentan",
+      "Macitentan"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Ambrisentan is a selective endothelin receptor A (ET-A) antagonist used in PAH.\n• Bosentan, tezosentan, and macitentan are non-selective (ET-A and ET-B) endothelin receptor antagonists."
+  },
+  {
+    "id": 29,
+    "question": "Dornase alfa is indicated in which of the following patients?",
+    "options": [
+      "Only 3",
+      "2, 4 and 5",
+      "3 and 5",
+      "1, 2 and 3"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Dornase alfa is a recombinant DNase 1 indicated for patients with cystic fibrosis and as rescue treatment for refractory atelectasis in pediatric/newborn populations.\n• It works by digesting extracellular neutrophil DNA in pulmonary secretions, decreasing viscosity."
+  },
+  {
+    "id": 30,
+    "question": "Which of the following should not be prescribed with theophylline?",
+    "options": [
+      "Erythromycin",
+      "Cefotaxime",
+      "Cotrimoxazole",
+      "Amoxicillin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Erythromycin should not be co-prescribed with theophylline because it inhibits CYP1A2 metabolism, decreasing theophylline clearance and predisposing to toxicity.\n• Other drugs decreasing theophylline clearance include cimetidine, ciprofloxacin, and allopurinol."
+  },
+  {
+    "id": 31,
+    "question": "If codiene is coming to the market in combination with dextromethorphan as an anti-tussive, this combination ________",
+    "options": [
+      "Should not be used due to risk of addiction",
+      "Can be used as both have different mechanism of action",
+      "Should not be used as it is irrational",
+      "Can be used to treat cough effectively"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Combining two centrally acting antitussives (like codeine and dextromethorphan) is irrational and should not be done.\n• Although they have different mechanisms, combining them provides no added clinical advantage and increases unnecessary side effects."
+  }
+]

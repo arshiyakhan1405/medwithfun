@@ -1,0 +1,326 @@
+[
+  {
+    "id": 1,
+    "question": "A synapse is a junction between _______.",
+    "options": [
+      "1 and 2",
+      "1, 2, 3",
+      "All 1, 2, 3, 4",
+      "1, 2, 4"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Impulses are transmitted from one nerve cell to another at junctions called synapses.\n• The presynaptic cell can terminate on dendrites, soma, axon of another neuron, or a muscle/gland cell.\n• There are two major types of synapses: chemical and electrical.\n• A neuromuscular junction is an example of a chemical synapse."
+  },
+  {
+    "id": 2,
+    "question": "All of the following are true regarding chemical synapses except_______",
+    "options": [
+      "These are the most common type of synapses",
+      "Neurotransmitter is produced by the presynaptic neuron",
+      "Protoplasmic continuity between pre- and post- synaptic membrane ensures faster conduction",
+      "Conduction is always orthodromic"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Chemical synapses are interneuronal junctions without protoplasmic continuity.\n• They are the most common type of synapses used for signal transmission in the central nervous system.\n• The presynaptic neuron secretes neurotransmitters that act on receptors of the postsynaptic neuron.\n• Conduction in chemical synapses is strictly orthodromic (unidirectional)."
+  },
+  {
+    "id": 3,
+    "question": "In a typical chemical synaptic cleft, the extracellular distance between the presynaptic plasma membrane and the postsynaptic plasma membrane is approximately_______",
+    "options": [
+      "2-4 nm",
+      "20-40 nm",
+      "200-400 nm",
+      "2-4 um"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• In a typical chemical synaptic cleft, the extracellular distance between the presynaptic and postsynaptic plasma membranes is approximately 20-40 nm."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following is true regarding neurotransmitters?",
+    "options": [
+      "All neurotransmitter are derived from amino acids",
+      "Nitric oxide is a neurotransmitter in the CNS",
+      "They do not act on ionotropic receptors",
+      "They are released on repolarization of the nerve"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Nitric oxide is a recognized neurotransmitter in the CNS.\n• Neurotransmitters can be choline esters, biogenic amines, amino acids, or neuropeptides.\n• They can act on ionotropic receptors and/or metabotropic receptors.\n• They are released on depolarization of the nerve terminal."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following is not a monoamine neurotransmitter?",
+    "options": [
+      "GABA",
+      "Norepinephrine",
+      "DOPA",
+      "Serotonin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• GABA is not a monoamine neurotransmitter; it is an amino acid.\n• Biogenic amines include dopamine, norepinephrine, epinephrine, and serotonin (5-HT).\n• Tyrosine-derived neurotransmitters include dopamine, norepinephrine, and epinephrine.\n• Tryptophan produces serotonin, and histidine produces histamine."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following is true regarding metabotropic neurotransmitters?",
+    "options": [
+      "They act through second messenger systems",
+      "They bind to cationic channels and increase influx of Na",
+      "They bind to anionic channels and increase influx of Cl",
+      "They inhibit the fusion of synaptic vesicle with the synaptic cleft"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Neurotransmitter receptors that act through second messenger systems are called metabotropic receptors.\n• They activate ion channels indirectly via G-protein coupled receptors or second messengers like cAMP, cGMP, or intracellular enzymes."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following is false regarding the neurotransmitter glutamate in the brain?",
+    "options": [
+      "It is involved in excitatory neurotransmission",
+      "It is a minor neurotransmitter in the brain",
+      "It acts via both ionotropic and metabotropic receptors",
+      "Glycine binding to the NMDA receptor is essential for the receptor to respond to glutamate"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Glutamate is a major excitatory neurotransmitter responsible for ~75% of excitatory neurotransmission in the CNS, not a minor one.\n• It acts via ionotropic receptors (AMPA, Kainate, NMDA) and metabotropic receptors (mGluR).\n• Glycine binding is essential for the NMDA receptor to respond to glutamate."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following is a well-known inhibitory brain neurotransmitter?",
+    "options": [
+      "Glutamate",
+      "Acetylcholine",
+      "GABA",
+      "Glycine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• GABA (gamma-amino-butyric acid) is the best-known inhibitory neurotransmitter in the brain, especially in the forebrain regions.\n• It mediates both presynaptic and postsynaptic inhibition.\n• Glutamate is an excitatory neurotransmitter."
+  },
+  {
+    "id": 9,
+    "question": "Correctly matched with its receptor is _______",
+    "options": [
+      "Nicotinic - G-Protein Coupled Receptor",
+      "GABA-A - Ionotropic",
+      "GABA-B - Ionotropic",
+      "Glycine - G-Protein Coupled Receptor"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• GABA-A is an ionotropic receptor that mediates Cl- influx resulting in IPSP.\n• GABA-B is a metabotropic receptor linked to G-protein causing increased K+ conductance and decreased Ca2+ influx.\n• Nicotinic receptors are ionotropic.\n• Glycine acts on ionotropic receptors."
+  },
+  {
+    "id": 10,
+    "question": "Which is not true about neuromodulators?",
+    "options": [
+      "Modify the postsynaptic neuron's response to a specific neurotransmitter",
+      "May change the presynaptic neuron's release of a transmitter",
+      "May be released by the presynaptic neuron along with the neurotransmitter",
+      "Actions are faster than neurotransmitters"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Neuromodulators typically have actions that are slower than neurotransmitters.\n• They are chemicals released by neurons with little or no direct effects on their own, but they can modify the effects of neurotransmitters.\n• They can modify the postsynaptic neuron's response to a neurotransmitter and change how much neurotransmitter the presynaptic neuron synthesizes or releases.\n• They can also be released by the presynaptic neuron along with the neurotransmitter."
+  },
+  {
+    "id": 11,
+    "question": "A medical student was doing research in a laboratory that studies the neuromuscular junction. Which of the following events at the junction are listed in correct sequential order?",
+    "options": [
+      "Motor neuron action potential, acetylcholine release, Ca2+ entry at the endplate",
+      "Ca2+ entry into the motor nerve terminal, acetylcholine release, Na+ entry at the endplate",
+      "Ca2+ entry into the motor nerve terminal, Na+ entry at the endplate, motor neuron action potential",
+      "Na+ entry at the endplate, acetylcholine release, muscle fiber action potential"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Action potential arriving at the nerve ending increases calcium permeability.\n• Ca2+ enters the nerve terminal and triggers exocytosis of acetylcholine-containing vesicles.\n• Acetylcholine binds to nicotinic receptors, increasing Na+ and K+ conductance.\n• Resultant influx of Na+ produces the endplate potential, depolarizing the adjacent muscle membrane to firing level and causing muscle contraction."
+  },
+  {
+    "id": 12,
+    "question": "Excitatory postsynaptic potential (EPSP) is due to the influx of ______.",
+    "options": [
+      "Na+",
+      "K+",
+      "Mg2+",
+      "Cl-"
+    ],
+    "correctAnswer": 0,
+    "explanation": "EPSP is caused by the influx of sodium ions (Na+).\n• Binding of neurotransmitter opens sodium or calcium channels, allowing positive charges to enter the interior of the postsynaptic cell.\n• This depolarizes the membrane, bringing it closer to the threshold and making it more likely to fire an action potential."
+  },
+  {
+    "id": 13,
+    "question": "Inhibitory Postsynaptic Potential (IPSP) is due to influx of ______",
+    "options": [
+      "Na+",
+      "K+",
+      "Ca2+",
+      "Cl-"
+    ],
+    "correctAnswer": 3,
+    "explanation": "IPSP is caused by the influx of chloride ions (Cl-) or efflux of potassium ions (K+).\n• Influx of negatively charged chloride ions increases intracellular negativity, leading to hyperpolarization.\n• Hyperpolarization moves the membrane potential further from the threshold, making the cell less likely to fire an action potential."
+  },
+  {
+    "id": 14,
+    "question": "The following effect in the motor neuron is due to:",
+    "options": [
+      "Opening of chloride ion channels through the pre-synaptic neuronal membrane",
+      "Increase in conductance of potassium ions to the inside of the neuron",
+      "Activation of receptor enzymes that increase the number of inhibitory synaptic receptors",
+      "Increase in conductance of sodium ions inside the neuron"
+    ],
+    "correctAnswer": 2,
+    "explanation": "IPSP can be generated by Cl- influx, K+ efflux, or activation of receptor enzymes that increase the number of inhibitory synaptic receptors or decrease excitatory receptors.\n• In the referenced context, an increased negativity in the motor neuron indicates an IPSP."
+  },
+  {
+    "id": 15,
+    "question": "Slow inhibitory postsynaptic potential (IPSP) is generated by all except _______",
+    "options": [
+      "Cardiac muscle",
+      "Skeletal muscle",
+      "Smooth muscle",
+      "Autonomic ganglia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Slow EPSPs and IPSPs are not generated by skeletal muscles.\n• Slow potentials are seen in autonomic ganglia, cardiac muscle, smooth muscle, and cortical neurons.\n• Slow EPSPs and IPSPs occur after a latency of 100-500 ms and last for several seconds, often mediated by changes in K+ conductance."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following physiologic processes is not correctly matched?",
+    "options": [
+      "Presynaptic inhibition : Axo-axonal synapse",
+      "Postsynaptic inhibition: GABA produces IPSP",
+      "Presynaptic inhibition: GABA-B receptors decrease K+ conductance.",
+      "Presynaptic inhibition: GABA-A receptors increase Cl- conductance."
+    ],
+    "correctAnswer": 2,
+    "explanation": "GABA-B receptors mediate presynaptic inhibition via a G-protein that produces an increase in K+ conductance (not a decrease), leading to hyperpolarization.\n• Presynaptic inhibition is mediated by axo-axonal synapses where GABA acts on GABA-A receptors to increase Cl- conductance or GABA-B receptors to increase K+ conductance."
+  },
+  {
+    "id": 17,
+    "question": "Renshaw cell inhibition is _________",
+    "options": [
+      "Feedback facilitation",
+      "Feedback inhibition",
+      "Feed forward inhibition",
+      "Indirect inhibition"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Renshaw cell inhibition is a classic example of feedback inhibition (negative feedback).\n• The axon of a spinal motor neuron gives off a recurrent collateral that synapses on an inhibitory interneuron (Renshaw cell), which in turn terminates on the cell body of the same or other motor neurons to inhibit them."
+  },
+  {
+    "id": 18,
+    "question": "Feedforward inhibition is seen in _________",
+    "options": [
+      "Medulla",
+      "Pituitary gland",
+      "Cerebellum",
+      "Renshaw cell"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Feedforward inhibition is seen in the cerebellum.\n• In the cerebellum, stimulation of basket cells or stellate cells produces IPSPs in Purkinje cells.\n• In feedforward inhibition, a presynaptic cell excites an inhibitory interneuron which then inhibits the next follower cell, limiting the duration of excitation."
+  },
+  {
+    "id": 19,
+    "question": "Presynaptic facilitation is due to prolonged opening of",
+    "options": [
+      "Na+ channels",
+      "K+ channels",
+      "Ca2+ channels",
+      "Cl- channels"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Presynaptic facilitation occurs when serotonin released at the axo-terminal increases intracellular cAMP levels, leading to phosphorylation and closure of K+ channels.\n• This prolongs repolarization and extends the duration of the action potential, resulting in prolonged opening of voltage-gated Ca2+ channels and increased neurotransmitter release."
+  },
+  {
+    "id": 20,
+    "question": "A person with myasthenia gravis notes increased muscle strength when he is treated with an acetylcholinesterase (AChE) inhibitor. The basis for his improvement is due to the increase in",
+    "options": [
+      "The amount of acetylcholine (ACh) released from motor nerves",
+      "The level of ACh at the muscle end plates",
+      "The number of ACh receptors on the motor end plates",
+      "Synthesis of norepinephrine in motor nerves"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Myasthenia gravis is characterized by skeletal muscle weakness and fatigue due to a reduced number of functional ACh receptors from autoimmune antibodies.\n• Treatment with AChE inhibitors (such as neostigmine) prevents the breakdown of acetylcholine, thereby increasing its level at the muscle end plate to partially compensate for the reduced receptor count."
+  },
+  {
+    "id": 21,
+    "question": "A 55-year-old woman had an autonomic neuropathy that disrupted the sympathetic nerve supply to the pupillary dilator muscle of her right eye. While having her eyes examined, the ophthalmologist placed a sympathomimetic drug in both her eyes. The right eye became much more dilated than the left eye. This suggests that:",
+    "options": [
+      "The sympathetic nerve to the right eye had regenerated",
+      "The parasympathetic nerve supply to the right eye remained intact and compensated for the loss of the sympathetic nerve",
+      "Denervation supersensitivity had developed",
+      "The left eye also had nerve damage and so was not responding as expected"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• When a motor nerve supplying an effector is cut or damaged, the target tissue gradually develops denervation supersensitivity, becoming extremely sensitive to the neurotransmitter due to receptor proliferation.\n• In this scenario, the sympathetically denervated right eye pupillary dilator muscle became hyperresponsive to the sympathomimetic drug compared to the normal left eye."
+  },
+  {
+    "id": 22,
+    "question": "Which of the following statements is not true about neurotransmitters?",
+    "options": [
+      "They must be present at the pre-synaptic membrane",
+      "Neurons must be able to synthesize the substance",
+      "They are released on repolarization of the nerve",
+      "Specific receptors must be present on the post-synaptic membrane"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Neurotransmitters must be present in the presynaptic terminal, synthesized by the neuron, and bind to specific postsynaptic receptors.\n• A critical criterion for a neurotransmitter is that it must be released upon depolarization (not repolarization) of the presynaptic nerve terminal."
+  },
+  {
+    "id": 23,
+    "question": "Neurotransmitter can be degraded by all except",
+    "options": [
+      "Can diffuse out of synaptic cleft",
+      "Enzymes inactivate it",
+      "Reuptake into glial cell",
+      "Autoreceptor"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Actions of neurotransmitters are terminated by three primary mechanisms: reuptake into the presynaptic nerve terminal or adjacent glial cells, enzymatic degradation, and diffusion away from the synaptic cleft.\n• Autoreceptors are presynaptic receptors that regulate neurotransmitter release, not mechanisms for neurotransmitter degradation or removal."
+  },
+  {
+    "id": 24,
+    "question": "Which of the following endogenous opioids is correctly matched with the receptor at which it has maximum potency?",
+    "options": [
+      "Enkephalins - delta receptors",
+      "Dynorphins - mu receptors",
+      "Endorphins - kappa receptors",
+      "Both B and C"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Enkephalins have maximum binding potency and affinity at delta (δ) opioid receptors.\n• Dynorphins act preferentially on kappa (κ) receptors, while endorphins have highest potency at mu (μ) receptors."
+  },
+  {
+    "id": 25,
+    "question": "Which of the following physiologic processes is not correctly paired with a structure?",
+    "options": [
+      "Electrical transmission : gap junction",
+      "Negative feedback inhibition : Renshaw cell",
+      "Synaptic vesicle docking and fusion : presynaptic nerve terminal",
+      "Endplate potential : muscarinic cholinergic receptor"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Electrical transmission occurs via gap junctions (connexons) allowing direct ionic flow.\n• Renshaw cell inhibition is a classic example of recurrent negative feedback in the spinal cord.\n• Endplate potentials (EPPs) at the neuromuscular junction are generated via nicotinic cholinergic receptors, not muscarinic receptors."
+  },
+  {
+    "id": 26,
+    "question": "Which of the following electrophysiologic events is correctly paired with the change in ionic currents causing the event?",
+    "options": [
+      "Fast inhibitory postsynaptic potentials (IPSPs) and closing of Cl- channels",
+      "Fast excitatory postsynaptic potentials (EPSPs) and an decrease in Ca2+ conductance",
+      "Endplate potential and an increase in Na+ conductance",
+      "Presynaptic inhibition and closure of voltage-gated K+ channels"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• An endplate potential is an EPSP caused by the binding of acetylcholine at the neuromuscular junction, which increases both Na+ and K+ conductance, with the resultant net influx of Na+ producing depolarization.\n• Fast IPSPs are typically due to opening (not closing) of Cl- channels, and presynaptic inhibition involves opening of K+ channels."
+  },
+  {
+    "id": 27,
+    "question": "How is an electrical synapse different from a chemical synapse?",
+    "options": [
+      "No cytoplasmic continuity between presynaptic and postsynaptic membrane",
+      "Direction of impulse is unidirectional",
+      "Connexons are involved in electrical synapse",
+      "Electrical synapse has more latent period than chemical synapse"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Electrical synapses feature cytoplasmic continuity between adjacent cells formed by gap junctions composed of connexons, allowing direct, bidirectional ion flow with minimal synaptic delay.\n• Chemical synapses have a distinct synaptic cleft, are unidirectional, and exhibit a noticeable synaptic delay compared to electrical synapses."
+  }
+]

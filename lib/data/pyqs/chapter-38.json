@@ -1,0 +1,304 @@
+[
+  {
+    "id": 1,
+    "question": "What is the effect of RNAi on gene expression?",
+    "options": [
+      "Knock out",
+      "Knock down",
+      "Knock up",
+      "Knock in"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• RNA interference (RNAi) uses miRNA or siRNA molecules to neutralize target mRNAs and inhibit gene expression, a process referred to as 'knockdown'.\n• Gene knockdown reduces target protein levels post-transcriptionally through degradation or translational repression.\n• In contrast, 'knock out' renders a specific genetic locus entirely non-functional, and 'knock in' involves targeted sequence insertion or replacement."
+  },
+  {
+    "id": 2,
+    "question": "Methyl-tetrahydro-folic acid gets accumulated in deficiency of which of the following?",
+    "options": [
+      "B2",
+      "B12",
+      "B1",
+      "B6"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Vitamin B12 acts as a cofactor for methionine synthase, which is required to regenerate tetrahydrofolate from 5-methyl-tetrahydrofolate.\n• In vitamin B12 deficiency, this reaction is blocked, leading to the accumulation of methyltetrahydrofolate in what is known as the 'folate trap'.\n• This functional folate deficiency impairs downstream nucleotide synthesis and causes megaloblastic anemia."
+  },
+  {
+    "id": 3,
+    "question": "Cytochrome oxidase is inhibited in all of the following poisonings except:",
+    "options": [
+      "Hydrogen sulphide",
+      "Carbon monoxide",
+      "Methane",
+      "Cyanide"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Cytochrome c oxidase (Complex IV of the electron transport chain) is inhibited by cyanide, carbon monoxide, hydrogen sulfide, and azide.\n• Inhibition of cytochrome oxidase halts cellular respiration and ATP production.\n• Methane does not inhibit cytochrome oxidase."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following molecular analysis methods is used to detect RNA?",
+    "options": [
+      "Sanger's method",
+      "G banding",
+      "Western blot",
+      "RT-PCR"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Reverse transcription PCR (RT-PCR) converts RNA into complementary DNA (cDNA) using reverse transcriptase and then amplifies it, making it ideal for RNA detection and quantification.\n• Sanger's method is used for protein or DNA sequencing, G-banding for cytogenetic karyotyping, and Western blot for protein detection."
+  },
+  {
+    "id": 5,
+    "question": "Insulin inhibits which of the following lipase enzymes?",
+    "options": [
+      "Lipoprotein lipase",
+      "Pancreatic lipase",
+      "Gastric lipase",
+      "Hormone sensitive lipase"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Insulin promotes fat storage and inhibits lipolysis by inhibiting hormone-sensitive lipase (HSL) in adipose tissue.\n• Conversely, insulin activates lipoprotein lipase (LPL) on capillary walls to promote triglyceride uptake into tissues.\n• HSL is activated during fasting or stress by counter-regulatory hormones like glucagon and epinephrine."
+  },
+  {
+    "id": 6,
+    "question": "Glycated hemoglobin (HbA1c) is best measured using?",
+    "options": [
+      "Ion exchange chromatography",
+      "Affinity chromatography",
+      "Isoelectric focussing",
+      "Electrophoresis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Ion-exchange chromatography separates hemoglobin variants based on ionic charge differences and is considered the standard method for measuring HbA1c.\n• HbA1c levels reflect average blood glucose concentrations over the preceding 6 to 8 weeks, corresponding to the lifespan of red blood cells.\n• It effectively separates HbA1c from other hemoglobin variants with minimal interference."
+  },
+  {
+    "id": 7,
+    "question": "What is the main substrate and metabolic fuel used by RBCs during fasting?",
+    "options": [
+      "Ketone bodies",
+      "Glucose",
+      "Free fatty acids",
+      "Amino acids"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Mature red blood cells lack mitochondria and depend entirely on anaerobic glycolysis and the pentose phosphate pathway for energy.\n• Glucose remains the primary substrate and metabolic fuel for RBCs under all conditions, including fasting.\n• Preservation of blood glucose during fasting is crucial to sustain continuous energy production in RBCs and the brain."
+  },
+  {
+    "id": 8,
+    "question": "miRNA binds to which part of the mRNA to inhibit translation?",
+    "options": [
+      "Gene body",
+      "Gene promoter",
+      "3' UTR",
+      "5' UTR"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• MicroRNAs (miRNAs) are non-coding RNAs that typically bind to complementary sequences within the 3'-untranslated region (3' UTR) of target mRNAs.\n• This binding induces post-transcriptional gene silencing via mRNA cleavage or translational repression.\n• The seed sequence in the 3' UTR determines the target specificity for miRNA binding."
+  },
+  {
+    "id": 9,
+    "question": "The enzyme kinetics depicted in the Graph is suggestive of-",
+    "options": [
+      "Allosteric Activation",
+      "Cooperative Binding",
+      "Michaelis Menten kinetics",
+      "Sigmoid Curve"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A hyperbolic plot of reaction velocity versus substrate concentration is characteristic of enzymes exhibiting classic Michaelis-Menten kinetics.\n• As substrate concentration increases, the reaction rate approaches Vmax in a hyperbolic fashion.\n• Cooperative binding and allosteric regulation typically yield sigmoidal rather than hyperbolic curves.",
+    "image": "/images/pyqs/ch38_fig1.png"
+  },
+  {
+    "id": 10,
+    "question": "Which of the following methods cannot be used to precipitate proteins?",
+    "options": [
+      "Add alcohol and acetone",
+      "Using heavy metal ions",
+      "Moving pH away from isoelectric pH",
+      "Adding trichloroacetic acid"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Protein solubility is lowest at the isoelectric pH (pI) because molecules carry a net zero charge, making precipitation maximal at this point.\n• Moving the pH away from the isoelectric point increases net charge and solubility, thus preventing precipitation.\n• Organic solvents, heavy metal ions, and trichloroacetic acid are all standard agents used to precipitate and denature proteins."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following diagnostic markers is/are incorrectly paired?",
+    "options": [
+      "1 only",
+      "1 and 2",
+      "1, 2 and 4",
+      "2, 3 and 4"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Beta-glucocerebrosidase deficiency is correctly associated with Gaucher's disease, the most common lysosomal storage disorder.\n• Lysosomal accumulation of glucocerebroside leads to characteristic lipid-laden Gaucher cells with a 'wrinkled-paper' appearance in bone marrow.\n• Clinical manifestations include hepatosplenomegaly, pancytopenia, and bone pain."
+  },
+  {
+    "id": 12,
+    "question": "Identify the type of marked chromosome in the given karyotype.",
+    "options": [
+      "Acrocentric",
+      "Metacentric",
+      "Submetacentric",
+      "Telocentric"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• An acrocentric chromosome has its centromere situated very close to one end, resulting in one very short arm (p) and one very long arm (q).\n• Human chromosomes 13, 14, 15, 21, and 22 are classified as acrocentric chromosomes, often bearing satellite bodies.\n• Metacentric chromosomes have centrally placed centromeres with roughly equal arms.",
+    "image": "/images/pyqs/ch38_fig2.png"
+  },
+  {
+    "id": 13,
+    "question": "Which of the following consumes the highest energy during assimilation?",
+    "options": [
+      "Proteins",
+      "Carbohydrates",
+      "Mono-unsaturated fatty acids",
+      "Poly-unsaturated fatty acids"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Diet-induced thermogenesis (DIT) or specific dynamic action represents the energy wasted as heat during food assimilation.\n• Proteins have the highest DIT value at approximately 30%, compared to 15% for lipids and 5% for carbohydrates.\n• Consequently, protein consumption requires and consumes the highest amount of energy during metabolic processing."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following is the best method to detect HbA1c?",
+    "options": [
+      "Ion-exchange chromatography",
+      "Electrophoresis",
+      "Immunoassay",
+      "Affinity chromatography"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Ion-exchange chromatography is considered the optimal and most widely used method to quantify HbA1c for glycemic monitoring in diabetes.\n• It separates hemoglobin variants based on surface charge differences effectively and with minimal interference.\n• Other methods like electrophoresis or immunoassays can be affected by fetal hemoglobin (HbF) or structural hemoglobinopathies."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following options is false in a patient with advanced liver disease?",
+    "options": [
+      "Hyperammonemia",
+      "Decreased ATP synthesis",
+      "Oxidative decarboxylation of alpha-keto glutarate",
+      "Increased synthesis of glutamine and glutamate from alpha-ketoglutarate"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• In advanced liver disease, impaired urea cycle function leads to hyperammonemia.\n• Excess ammonia binds alpha-ketoglutarate to form glutamate and glutamine, depleting citric acid cycle intermediates and decreasing ATP production.\n• Because alpha-ketoglutarate is consumed in this buffering process rather than undergoing normal oxidative decarboxylation by alpha-ketoglutarate dehydrogenase, option C is false."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following is associated with a defect in collagen maturity?",
+    "options": [
+      "Scurvy",
+      "Rickets",
+      "Beri-beri",
+      "Night blindness"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Scurvy is caused by vitamin C (ascorbic acid) deficiency, which serves as a necessary cofactor for prolyl hydroxylase.\n• Prolyl hydroxylase is essential for the hydroxylation of proline residues required for proper collagen triple-helix stabilization and maturation.\n• Defective collagen maturation leads to fragile connective tissues, bleeding gums, petechiae, and poor wound healing."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following is not a substrate for glucose formation?",
+    "options": [
+      "Acetyl coenzyme A",
+      "Glycerol",
+      "Alanine",
+      "Lactate"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Acetyl-CoA cannot yield a net synthesis of glucose because the pyruvate dehydrogenase reaction converting pyruvate to acetyl-CoA is irreversible.\n• Substrates for gluconeogenesis include glycerol, lactate, and glucogenic amino acids like alanine.\n• Ketogenic amino acids and compounds that yield exclusively acetyl-CoA form ketone bodies instead of glucose."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following is the best test for quantitative analysis of an RNA sample?",
+    "options": [
+      "Real time PCR",
+      "Reverse transcriptase PCR",
+      "PCR - Restriction Fragment Length Polymorphism",
+      "RTPCR followed by Real time PCR"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Combining reverse transcription PCR (RT-PCR) with real-time PCR (quantitative PCR) allows both conversion of RNA to cDNA and accurate real-time quantification.\n• Real-time PCR measures amplification cycle-by-cycle, enabling precise quantitative analysis of relative mRNA expression.\n• RT-PCR alone can generate cDNA and amplify it, but real-time detection is required for absolute or relative quantification."
+  },
+  {
+    "id": 19,
+    "question": "Wobble hypothesis explains which of the following concepts of the genetic code?",
+    "options": [
+      "Universal",
+      "Unambiguous",
+      "Degeneracy",
+      "Non-punctuated"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The wobble hypothesis explains the degeneracy of the genetic code, where a single tRNA anticodon can recognize multiple codons for the same amino acid.\n• Base pairing follows standard Watson-Crick rules for the first two bases of a codon but is more flexible ('wobbly') at the third base.\n• This flexibility explains why fewer than 61 distinct tRNA species are required to translate all sense codons."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following statements are true regarding mitochondrial DNA?",
+    "options": [
+      "1 and 3",
+      "1 and 2",
+      "2 and 4",
+      "2 and 3"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Mitochondrial DNA (mtDNA) is a circular, double-stranded molecule containing approximately 16,569 base pairs.\n• It has a significantly higher mutation rate (about 5-10 times higher) compared to nuclear DNA.\n• Mitochondrial inheritance is strictly maternal and non-Mendelian."
+  },
+  {
+    "id": 21,
+    "question": "What is the repair mechanism associated with CRISPR-Cas9?",
+    "options": [
+      "Non-homologous end joining",
+      "Base excision repair",
+      "Nucleotide excision repair",
+      "Mismatch repair"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The CRISPR-Cas9 endonuclease creates targeted double-stranded DNA breaks at specific genomic loci guided by single-guide RNA (sgRNA).\n• These induced double-strand breaks are typically repaired by non-homologous end joining (NHEJ), which often introduces small insertions or deletions.\n• In contrast, homologous recombination requires an intact homologous DNA template."
+  },
+  {
+    "id": 22,
+    "question": "A patient with thiamine deficiency develops lactic acidosis. Which of the following enzymes is affected?",
+    "options": [
+      "Pyruvate carboxylase",
+      "Pyruvate dehydrogenase",
+      "Phosphoenolpyruvate carboxykinase",
+      "Transketolase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Thiamine pyrophosphate is an essential coenzyme for the multi-enzyme pyruvate dehydrogenase complex (PDHC).\n• Thiamine deficiency inactivates PDHC, preventing pyruvate conversion to acetyl-CoA and shunting excess pyruvate toward lactate production.\n• This accumulation of lactate leads to severe metabolic lactic acidosis."
+  },
+  {
+    "id": 23,
+    "question": "Which of the following is not amphipathic?",
+    "options": [
+      "Sphingolipids",
+      "Phosphoglycerol",
+      "Triglycerides",
+      "Glycolipids"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Amphipathic molecules possess both hydrophilic (polar) and hydrophobic (non-polar) regions, making them vital components of biological membranes.\n• Phosphoglycerols, sphingolipids, and glycolipids are all amphipathic lipids with distinct polar head groups and non-polar hydrocarbon tails.\n• Triglycerides (triacylglycerols) are completely hydrophobic neutral lipids and lack polar head groups, meaning they are not amphipathic."
+  },
+  {
+    "id": 24,
+    "question": "Which of the following tests will be positive in the urine of a patient who has undergone prolonged starvation?",
+    "options": [
+      "1 and 3",
+      "Only 3",
+      "1, 2 and 3",
+      "1 and 2"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• During prolonged starvation, hepatic glycogen stores are depleted and ketogenesis accelerates due to high fatty acid oxidation.\n• Water-soluble ketone bodies appear in high concentrations in the blood and are subsequently excreted in the urine.\n• Rothera's test specifically detects urinary ketone bodies (acetone and acetoacetate), making Test 3 positive while reducing sugars (Benedict's) remain negative."
+  },
+  {
+    "id": 25,
+    "question": "The action of inhibition of acetylcholinesterase enzyme by organophosphorus compounds is through which of the following mechanisms?",
+    "options": [
+      "Non-competitive inhibition",
+      "Reversible competitive inhibition",
+      "Irreversible competitive inhibition",
+      "Suicidal inhibition"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Organophosphorus compounds bind to the active site of acetylcholinesterase, acting as irreversible competitive inhibitors.\n• They form strong covalent bonds with the enzyme, and subsequent esterase action leads to permanent inactivation known as 'aging'.\n• Because normal substrates cannot displace the covalently bound inhibitor, the inhibition is irreversible."
+  }
+]

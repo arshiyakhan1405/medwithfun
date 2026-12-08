@@ -1,0 +1,267 @@
+[
+  {
+    "id": 1,
+    "question": "What is the most common radiation used in radiotherapy?",
+    "options": [
+      "Gamma rays",
+      "X-rays",
+      "Beta rays",
+      "Alpha rays"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• X-rays are the most common form of radiation used in radiotherapy, typically produced from a Linear Accelerator (LINAC).\n• If X-rays are unavailable, gamma rays serve as the second best option.\n• Natural background radiation sources include cosmic rays, terrestrial and atmospheric radiation, and radioactive isotopes like K-40 and C-14.\n• Man-made sources include medical X-rays, radioisotopes, occupational exposure, and nuclear fallout."
+  },
+  {
+    "id": 2,
+    "question": "Which one of the following has maximum ionization potential?",
+    "options": [
+      "Electron",
+      "Proton",
+      "Helium ion",
+      "Gamma-photon"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Helium ion has the maximum ionizing potential and is identical to alpha particles (two protons and two neutrons).\n• It has the least penetrating ability and penetrates only superficial tissues to an extent of about 1 mm."
+  },
+  {
+    "id": 3,
+    "question": "What is the most radiosensitive phase of the cell cycle?",
+    "options": [
+      "G2-M",
+      "M",
+      "G1",
+      "S"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Cells are most radiosensitive in the G2-M phase of the cell cycle.\n• This occurs because cells lack sufficient time to repair DNA damage before division in G2-M, leading to mitotic catastrophe.\n• Radiosensitivity gradually decreases from G1 to early S phase and is lowest in the late S phase where homologous recombination repair is most active."
+  },
+  {
+    "id": 4,
+    "question": "Match the following SI units with the parameters measured.",
+    "options": [
+      "1-A, 2-D, 3-C, 4-B",
+      "1-B, 2-C, 3-D, 4-A",
+      "1-B, 2-A, 3-C, 4-D",
+      "1-A, 2-D, 3-B, 4-C"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Gray measures absorbed radiation.\n• Becquerel measures radioactivity.\n• Coulomb/kg measures total radiation exposure.\n• Sievert measures dose equivalent."
+  },
+  {
+    "id": 5,
+    "question": "The Bragg peak effect is pronounced in:",
+    "options": [
+      "X ray",
+      "Proton",
+      "Neutron",
+      "Electron"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The Bragg peak effect is pronounced in protons.\n• Protons are heavy, charged particles that gradually lose speed as they interact with human tissue, delivering maximum dose at a precise depth (up to 32 cm) before stopping completely.\n• This property allows proton therapy to target deep tumors while sparing surrounding healthy tissue."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following is not used for radionuclide therapy?",
+    "options": [
+      "I-131",
+      "P-32",
+      "Re-186",
+      "Ga-68"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Ga-68 (Gallium-68) is a radioisotope used exclusively for imaging purposes such as PET scans (e.g., Ga-68 PET for neuroendocrine tumors).\n• P-32, I-131, and Re-186 are used in therapeutic applications."
+  },
+  {
+    "id": 7,
+    "question": "A woman diagnosed with DCIS underwent surgery and is now posted for adjuvant radiotherapy with external beam radiotherapy. Which of the following isotopes is commonly used for the same?",
+    "options": [
+      "Cobalt-59",
+      "Cobalt-60",
+      "Radium-226",
+      "Strontium-89"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Cobalt-60 (Co-60) is commonly used for external beam radiotherapy (EBRT).\n• Co-60 emits gamma rays with an energy of 1.25 MeV."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following radioactive isotopes is not used for brachytherapy?",
+    "options": [
+      "Iodine-125",
+      "Iodine-131",
+      "Cobalt-60",
+      "Iridium-192"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Iodine-131 is a beta-emitter used for systemic radiotherapy (e.g., for thyroid conditions), but not for brachytherapy.\n• Brachytherapy utilizes sources like Iodine-125, Palladium-103, Gold-198, Iridium-192, Cesium-137, and Cobalt-60 placed directly into or near the tumor."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following modalities use remote afterloading?",
+    "options": [
+      "Teletherapy",
+      "Brachytherapy",
+      "Radioactive iodine therapy",
+      "Targeted therapy"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Remote afterloading is a technique used in brachytherapy.\n• It involves placing radioactive sources into the target region using automated remote devices, eliminating direct contact and radiation exposure for healthcare professionals."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following is not a radioprotector?",
+    "options": [
+      "Zinc oxide",
+      "Pentoxifylline",
+      "Oxygen",
+      "Amifostine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Oxygen acts as a radiosensitizer, enhancing radiation damage.\n• Zinc oxide, pentoxifylline, and amifostine act as radioprotectors."
+  },
+  {
+    "id": 11,
+    "question": "You are a radiation oncology resident explaining the harmful effects of radiation to a patient. Which of the following is not a deterministic effect of the same?",
+    "options": [
+      "Burns",
+      "Cataract",
+      "Hair loss",
+      "Mutations"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Mutations are stochastic effects, which occur randomly as a chance phenomenon independent of dose severity.\n• Deterministic effects (such as burns, cataracts, and hair loss) increase in severity with increasing absorbed dose above a threshold."
+  },
+  {
+    "id": 12,
+    "question": "What is the most radiosensitive tissue in our body?",
+    "options": [
+      "Skin",
+      "Muscles",
+      "Bone marrow",
+      "Nervous tissue"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Bone marrow is the most radiosensitive tissue in the body.\n• Nervous tissue is the least radiosensitive tissue in the body."
+  },
+  {
+    "id": 13,
+    "question": "Granisetron was prescribed to a patient with gastrointestinal radiation syndrome to manage his symptoms. At what dose of radiation does this condition typically occur?",
+    "options": [
+      "100–300 rad",
+      "300–400 rad",
+      "400–600 rad",
+      "600–1000 rad"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Gastrointestinal radiation syndrome occurs after exposure to doses of 600-1000 rad (6-10 Gy).\n• Hematopoietic syndrome occurs at 200-300 rad, while neurovascular syndrome occurs at doses >3000 rad (or sometimes >1000 rad)."
+  },
+  {
+    "id": 14,
+    "question": "Patients with which of the following tumors are best treated with radiotherapy?",
+    "options": [
+      "Seminoma",
+      "Melanoma",
+      "Osteosarcoma",
+      "Pancreatic carcinoma"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Seminoma is a highly radiosensitive tumor that responds exceptionally well to radiotherapy.\n• Melanoma, osteosarcoma, and pancreatic carcinoma are generally radioresistant."
+  },
+  {
+    "id": 15,
+    "question": "Patients with which of the following tumors are treated with craniospinal irradiation?",
+    "options": [
+      "Oligodendroglioma",
+      "Pilocytic astrocytoma",
+      "Mixed oligoastrocytoma",
+      "Medulloblastoma"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Medulloblastoma is a radiosensitive brain tumor treated with craniospinal irradiation.\n• Craniospinal irradiation is used therapeutically for radiosensitive CNS tumors and prophylactically for CNS malignancies prone to CSF dissemination."
+  },
+  {
+    "id": 16,
+    "question": "What is the recommended dose limit of cumulative radiation exposure during pregnancy?",
+    "options": [
+      "1 mSv",
+      "5 mSv",
+      "50 mSv",
+      "20 mSv"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The recommended dose limit of cumulative radiation exposure during pregnancy is 1 mSv per year.\n• Occupational exposure limit for non-pregnant workers is 20 mSv/year."
+  },
+  {
+    "id": 17,
+    "question": "A patient diagnosed with carcinoma cervix is undergoing the treatment modality in the image given below. Which of the following elements is most commonly used in this?",
+    "options": [
+      "Cobalt",
+      "Technetium",
+      "Radium",
+      "Cesium"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The image depicts brachytherapy used for carcinoma cervix, where cesium and iridium are the most common radioactive sources used.",
+    "image": "/images/radiology/ch14_fig1.png"
+  },
+  {
+    "id": 18,
+    "question": "A patient with inoperable small cell lung carcinoma is posted for thoracic external beam radiotherapy. How will the respiratory movement be counteracted during this procedure?",
+    "options": [
+      "Arc modulation",
+      "Gating",
+      "Fractionation",
+      "Afterloading"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Respiratory movement during radiotherapy is counteracted using respiratory gating.\n• Gating ensures the treatment beam is delivered only when the tumor is precisely in the correct target position, automatically turning off when respiratory movement shifts the tumor outside the target field."
+  },
+  {
+    "id": 19,
+    "question": "Patients with which of the following conditions can be treated with stereotactic radiosurgery?",
+    "options": [
+      "Stage 1 lung carcinoma",
+      "Miliary metastasis",
+      "Lymphangitis carcinomatosis",
+      "Carcinoma base of tongue with lymph nodes positive"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Stage 1 lung carcinoma is a localized tumor best treated with stereotactic radiosurgery (SRS), which is a technique reserved for confined lesions.\n• In contrast, miliary metastasis, lymphangitis carcinomatosis, and widespread nodal disease are disseminated conditions and unsuitable for localized SRS."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following conditions is treated using gamma knife?",
+    "options": [
+      "Glioblastoma",
+      "Arterio-venous malformation",
+      "Tuberculoma",
+      "Dandy-Walker malformation"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Gamma knife radiosurgery uses Cobalt-60 sources and is a specialized stereotactic radiosurgery technique for treating intracranial lesions such as arterio-venous malformations (AVMs), acoustic schwannomas, and pituitary adenomas.\n• It is not typically used to treat glioblastoma, tuberculomas, or developmental brain malformations."
+  },
+  {
+    "id": 21,
+    "question": "Personal monitoring of radiation is done by:",
+    "options": [
+      "TLD badge",
+      "Collimators",
+      "Linear accelerator",
+      "Grid"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Personal radiation monitoring for radiation workers is performed using a TLD (thermoluminescent dosimeter) badge.\n• TLD badges contain thermoluminescent materials like calcium sulfate or lithium fluoride to measure cumulative occupational radiation exposure over time."
+  },
+  {
+    "id": 22,
+    "question": "A patient with carcinoma endometrium is treated with pelvic external beam irradiation. Which of the following organs is likely to be affected the most?",
+    "options": [
+      "Ovary",
+      "Vagina",
+      "Bladder",
+      "Rectum"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Among the pelvic organs, the ovary is the most radiosensitive organ and is most likely to be affected by pelvic irradiation.\n• The order of radiosensitivity among pelvic organs is ovary > rectum > bladder > vagina, with the vagina being the most radioresistant."
+  }
+]

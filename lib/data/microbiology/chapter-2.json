@@ -1,0 +1,282 @@
+[
+  {
+    "id": 1,
+    "question": "What type of immunity is being conferred to a neonate receiving the BCG vaccine?",
+    "options": [
+      "Natural active immunity",
+      "Natural passive immunity",
+      "Artificial active immunity",
+      "Artificial passive immunity"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The BCG vaccine confers artificial active immunity by introducing a live attenuated vaccine form of Mycobacterium bovis to stimulate an adaptive immune response and long-term immunity.\n• Artificial active immunity is induced by vaccines containing killed or attenuated microorganisms or their products."
+  },
+  {
+    "id": 2,
+    "question": "A 33-year-old with a large dirty wound on his knee and abrasions on his palms presents to the casualty. He does not remember the last time he received a TT injection and was thus given tetanus immunoglobulin. Which of the following is false about this type of immunity?",
+    "options": [
+      "Acquired immediately",
+      "Memory is absent",
+      "Long lasting",
+      "No negative phase"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Giving pre-formed immunoglobulin directly provides passive immunity.\n• Passive immunity is short-lasting (days to weeks), unlike active immunity which is long-lasting.\n• Passive immunity has no negative phase and provides immediate protection with no immunological memory."
+  },
+  {
+    "id": 3,
+    "question": "A patient with chronic mucocutaneous candidiasis was administered transfer factor as treatment. What type of immunity does this result in?",
+    "options": [
+      "Active immunity",
+      "Passive immunity",
+      "Combined immunity",
+      "Adoptive immunity"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Adoptive immunity occurs when immunologically competent lymphocytes or transfer factors are administered.\n• Transfer factor is composed of an extract of immunologically competent lymphocytes which can passively transfer cell-mediated immunity."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following is not a pattern recognition receptor?",
+    "options": [
+      "NOD-like receptors",
+      "Toll-like receptors",
+      "RIG-like receptors",
+      "BMP-like receptors"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Bone morphogenetic protein (BMP) receptors are multifunctional transmembrane serine-threonine kinase receptors belonging to the TGF-beta superfamily, not pattern-recognition receptors.\n• Pattern recognition receptors (PRRs) include Toll-like receptors, NOD-like receptors, and RIG-like receptors."
+  },
+  {
+    "id": 5,
+    "question": "A 23-year-old presents with diarrhea, fever, and vomiting. The given bacteria is implicated. Which toll-like receptor binds to the structure of the bacteria marked A?",
+    "options": [
+      "TLR 2",
+      "TLR 4",
+      "TLR 5",
+      "TLR 9"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical history suggests a typhoid infection, and structure A refers to the flagella.\n• TLR 5 binds specifically to bacterial flagella to detect infecting pathogens.\n• TLR 4 recognizes Gram-negative bacterial lipopolysaccharide, whereas TLR 2 recognizes Gram-positive components."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following statements is true about T cell dependent antigens?",
+    "options": [
+      "Their response doesn't show immunological memory",
+      "They activate only mature B cells",
+      "They activate B cells polyclonally",
+      "They activate only IgG antibodies"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• T cell-dependent antigens require helper T cell participation for the production of an immune response and activate only mature B cells clonally.\n• They induce affinity maturation, class switching, and generate immunological memory."
+  },
+  {
+    "id": 7,
+    "question": "A 28-year-old woman presents with a fever of 103°F, hypotension, confusion, and a diffuse rash as shown below. 3 days back, she had uncontrollable epistaxis for which a nasal pack was placed. What is the likely mechanism of action of the microbial toxin that has caused her current illness?",
+    "options": [
+      "Enhancement of phagocytosis",
+      "Increased antigen presentation by macrophages",
+      "Polyclonal activation of T cells",
+      "Uncontrolled activation of complement"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The presentation is characteristic of toxic shock syndrome toxin-1 (TSST-1), which acts as a superantigen.\n• Superantigens bind outside the normal antigen groove directly to the lateral aspect of the TCR beta chain, leading to massive polyclonal activation of T cells and cytokine release.",
+    "image": "/images/microbiology/ch2_fig1.png"
+  },
+  {
+    "id": 8,
+    "question": "What are the changes in the variable regions of an immunoglobulin known as?",
+    "options": [
+      "Idiotype",
+      "Isotype",
+      "Allotype",
+      "Epitope"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Idiotypes represent changes in the variable regions of heavy and light chains of an immunoglobulin.\n• Isotypes are variations in the constant regions of heavy chains.\n• Allotypes refer to allelic differences within the constant region among members of the same species."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following statements about immunoglobulins is false?",
+    "options": [
+      "IgG is used to diagnose fetal infection",
+      "IgM has weak precipitation activity",
+      "IgG has four subclasses",
+      "IgM is mainly intravascular"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• IgG cannot be used to directly detect fetal infections because it is maternal in origin (transferred across the placenta) and IgG does not reliably indicate fetal synthesis unless specific IgM or rising titers are found.\n• IgG has four subclasses and IgM remains predominantly intravascular."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following immunoglobulins acts as surface immunoglobulin on B cells?",
+    "options": [
+      "Ig G",
+      "Ig A",
+      "Ig M",
+      "Ig E"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Monomeric IgM along with IgD acts as the major surface antibody receptor on the membrane of B lymphocytes for antigen recognition."
+  },
+  {
+    "id": 11,
+    "question": "A 3-year-old child presents with a history of repeated sinopulmonary infections caused by encapsulated organisms. Which of the following is most likely to be deficient in this case?",
+    "options": [
+      "IgG1",
+      "IgG2",
+      "IgG3",
+      "IgG4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Deficiency of IgG2 results in recurrent sinopulmonary infections with encapsulated organisms because IgG2 is the principal antibody against polysaccharide antigens.\n• IgG1 is directed against protein antigens, and IgG3 is mainly antiviral."
+  },
+  {
+    "id": 12,
+    "question": "Identify the class of immunoglobulin shown in the image below.",
+    "options": [
+      "Ig A",
+      "Ig G",
+      "Ig M",
+      "Ig E"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The image shows a dimeric structure characteristic of secretory IgA, which is the major immunoglobulin responsible for mucosal immunity.\n• Secretory IgA is a dimer joined by a J-chain and a secretory component.",
+    "image": "/images/microbiology/ch2_fig2.png"
+  },
+  {
+    "id": 13,
+    "question": "Which immunoglobulin is majorly responsible for the reaction demonstrated below?",
+    "options": [
+      "Ig G",
+      "Ig A",
+      "Ig M",
+      "Ig E"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The reaction demonstrated is blood typing based on agglutination, and IgM is the most efficient immunoglobulin for agglutination due to its pentameric structure.",
+    "image": "/images/microbiology/ch2_fig3.png"
+  },
+  {
+    "id": 14,
+    "question": "You are counseling a new mother about the importance of breastfeeding. What forms the secretory component of the antibody that is maximally present in breast milk?",
+    "options": [
+      "Plasma cell only",
+      "Epithelial cells of lining mucosa",
+      "Plasma cell and oligosaccharides",
+      "Oligosaccharides and epithelial cells"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The antibody maximally present in breast milk is secretory IgA.\n• The secretory component is synthesized by local mucosal epithelial cells, not by plasma cells, to protect IgA from enzymatic degradation."
+  },
+  {
+    "id": 15,
+    "question": "When papain acts on a molecule of immunoglobulin, which of the following are the end products?",
+    "options": [
+      "2 Fc and 1 Fab fragments",
+      "1 variable chain and 1 constant chain",
+      "1 Fc and 2 Fab fragments",
+      "1 Fab and 1 hypervariable region"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Enzymatic cleavage of an immunoglobulin molecule by papain yields 2 separate Fab fragments and 1 Fc fragment.\n• Pepsin cleavage yields one F(ab')2 fragment and smaller degraded peptides."
+  },
+  {
+    "id": 16,
+    "question": "Affinity maturation is due to:",
+    "options": [
+      "Isotype switching",
+      "Somatic hypermutation",
+      "mRNA splicing",
+      "VDJ rearrangement"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Affinity maturation is the process by which B cells increase the affinity of their antibodies during an immune response, driven by somatic hypermutation in the germinal centers.\n• Isotype switching alters the constant region, whereas VDJ rearrangement occurs early during B cell development."
+  },
+  {
+    "id": 17,
+    "question": "An immunologist is conducting an experiment to understand precipitation reactions. He notes that on adding excessive amount of antigen to a serum sample containing small amount of antibodies, the amount of precipitate formed is less, compared to adding smaller amount of antigen to the same sample. What is this phenomenon called?",
+    "options": [
+      "Pro-zone phenomenon",
+      "Zone of equivalence",
+      "Post-zone phenomenon",
+      "Flocculation phenomenon"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The post-zone phenomenon occurs when there is an excessive amount of antigen in the test system, leading to weak or completely absent precipitation.\n• The pro-zone phenomenon is caused by excessive antibodies, whereas the zone of equivalence has optimal proportions."
+  },
+  {
+    "id": 18,
+    "question": "Double diffusion in two dimensions is called as ___________.",
+    "options": [
+      "Oudin procedure",
+      "Oakley – Fulthrope procedure",
+      "Radial immunodiffusion",
+      "Ouchterlony procedure"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Double diffusion in two dimensions is known as the Ouchterlony procedure, commonly used to test antigen-antibody relationships and bacterial toxigenicity (e.g., Elek's test)."
+  },
+  {
+    "id": 19,
+    "question": "A patient presented to the casualty with the following finding. A positive Nagler's reaction confirmed the presence of lecithinase-producing organisms. What is the principle behind this test?",
+    "options": [
+      "Precipitation",
+      "Complement fixation test",
+      "Agglutination",
+      "Neutralisation"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Nagler's reaction is a classic example of a neutralization test.\n• It is used to detect lecithinase (alpha-toxin) produced by Clostridium perfringens.\n• The alpha-toxin reacts with egg yolk phospholipid, forming an opacity around colonies, which is inhibited by specific antitoxin.\n• Other examples include the plaque inhibition test, Schick test, and anti-streptolysin O (ASO) test."
+  },
+  {
+    "id": 20,
+    "question": "A patient presents with a painless ulcer on his penis. A Wassermann test is done and is reactive. What is the principle of this test?",
+    "options": [
+      "Precipitation",
+      "Complement fixation test",
+      "Agglutination",
+      "Neutralisation"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The Wassermann test is a non-specific complement fixation test used for the diagnosis of syphilis.\n• It involves an antigen combining with a specific antibody in the presence of complement.\n• The resulting antigen-antibody-complement complex is not visible and requires an indicator system of sheep erythrocytes and anti-erythrocyte antibodies."
+  },
+  {
+    "id": 21,
+    "question": "Which of the following activates the classical complement pathway?",
+    "options": [
+      "Immune complexes",
+      "Mannose residues",
+      "Hydrolysis of C3",
+      "Endotoxins"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The classical complement pathway is typically activated by antigen-antibody immune complexes, specifically involving IgM or IgG.\n• Lipopolysaccharides from gram-negative bacteria activate the alternative pathway.\n• Mannose-binding lectin binding to mannose residues activates the lectin pathway."
+  },
+  {
+    "id": 22,
+    "question": "In the alternate complement pathway, which of the following functions as C3 convertase?",
+    "options": [
+      "C4b2b",
+      "C3bB",
+      "C3bBb",
+      "C4b2a"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• C3 convertase in the alternative pathway is C3bBb.\n• In the classical and lectin pathways, C4b2a functions as the C3 convertase."
+  },
+  {
+    "id": 23,
+    "question": "A 23-year-old girl presents with the finding shown below. She has a history of multiple similar episodes in the past and reports that some of her family members have similar complaints. She has no itching. Which of the following is deficient in this patient?",
+    "options": [
+      "C3b inactivator",
+      "C1, C2, C4",
+      "C1 inhibitor",
+      "C5-C8"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical presentation is characteristic of hereditary angioneurotic edema (HAE).\n• HAE is caused by a deficiency of the C1 inhibitor.\n• C1 inhibitor deficiency leads to unregulated activation of kallikrein, increasing vasoactive peptides like bradykinin, causing recurrent edema of the skin and mucosal surfaces.\n• C1, C2, and C4 deficiencies are associated with collagen vascular disorders, while C5-C8 deficiencies cause recurrent Neisseria bacteremia.",
+    "image": "/images/microbiology/ch2_fig4.png"
+  }
+]

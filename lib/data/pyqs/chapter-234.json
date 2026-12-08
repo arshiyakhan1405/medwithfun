@@ -1,0 +1,220 @@
+[
+  {
+    "id": 1,
+    "question": "A patient underwent surgery for breast carcinoma. She now presents with painless swelling involving the arm as shown in the image below. What is the most likely diagnosis?",
+    "options": [
+      "Lymphedema",
+      "Lymphangiosarcoma",
+      "Venous thrombosis",
+      "Cellulitis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Generalized swelling of the arm following breast carcinoma surgery indicates post-mastectomy lymphedema caused by impaired lymphatic drainage from axillary lymph node dissection and radiotherapy.\n• Clinical signs include limb swelling, heaviness, tightness, numbness, and reduced mobility.\n• The difference in arm girth >2 cm compared to the normal limb is a diagnostic criterion.\n• Management includes limb elevation, compression stockings, pneumatic devices, and manual lymphatic drainage.",
+    "image": "/images/pyqs/ch234_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "Which of the following statements is true regarding the condition given below?",
+    "options": [
+      "Patient must be started on anti-gas gangrene serum therapy",
+      "It is a mixed flora aerobic and anaerobic infection",
+      "Bilateral orchidectomy is generally performed",
+      "Compulsory urinary diversion is performed"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical picture of extensive perineal soft tissue destruction with intact testes is Fournier's gangrene, a necrotizing fasciitis of the perineal, genital, and perianal regions.\n• It is typically a polymicrobial infection involving both aerobic and anaerobic flora.\n• Pathogenesis involves obliterative endarteritis of subcutaneous arterioles.\n• Management is an emergency requiring aggressive surgical debridement and broad-spectrum antibiotics, while the testes are usually spared.",
+    "image": "/images/pyqs/ch234_fig2.png"
+  },
+  {
+    "id": 3,
+    "question": "A baby playing unsupervised was brought with complaints of difficulty in swallowing for the last few hours. The X-ray image is given below. What is the diagnosis?",
+    "options": [
+      "Foreign body in the trachea",
+      "Foreign body in the esophagus",
+      "Artifact",
+      "Soft tissue calcification in the neck"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A circular homogeneous opacity in the neck region on AP and lateral X-rays with dysphagia points to an esophageal foreign body (coin).\n• Coins in the esophagus lie in the coronal plane, showing the flat surface on AP view and the edge on the lateral view.\n• Management requires endoscopic removal, which should be done urgently for symptomatic obstructions or disc batteries."
+  },
+  {
+    "id": 4,
+    "question": "A 75-year-old man with prostate carcinoma presents to you with a PSA of 9 ng/mL with a small tumor focus. His Gleason score is 6. What will be your most likely management?",
+    "options": [
+      "Radical prostatectomy",
+      "External beam radiation",
+      "Brachytherapy",
+      "Active surveillance"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Low-risk prostate carcinoma is defined by a Gleason score of 6, early-stage disease (T1c), small tumor volume on biopsy, and PSA <10 ng/mL.\n• The management of choice for low-risk prostate cancer in elderly patients is active surveillance.\n• Active surveillance protocol includes digital rectal examination and PSA monitoring every 3-6 months along with periodic repeat prostate biopsies."
+  },
+  {
+    "id": 5,
+    "question": "Identify the gross specimen obtained from a cystoprostatectomy.",
+    "options": [
+      "Malakoplakia",
+      "Bladder carcinoma",
+      "Prostate carcinoma",
+      "Schistosomiasis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The cystoprostatectomy gross specimen shows a large, fungating tumor involving the entire urinary bladder wall with unaffected prostate lobes, characteristic of bladder carcinoma.\n• The most common symptom of bladder carcinoma is painless gross hematuria.\n• Non-muscle-invasive bladder cancer is managed by TURBT and intravesical chemotherapy/immunotherapy, whereas muscle-invasive cancer requires radical cystectomy."
+  },
+  {
+    "id": 6,
+    "question": "A patient after a road traffic accident presented with pain abdomen. The resident examines the child and found that vitals were stable and tenderness was present in the left lumbar region. Which is the best investigation of choice?",
+    "options": [
+      "Contrast enhanced CT scan",
+      "Retrograde urethrogram",
+      "Wait and watch",
+      "Emergency laparotomy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Abdominal pain and tenderness in the lumbar region following blunt trauma suggests renal trauma.\n• Contrast-enhanced CT (CECT) scan is the investigation of choice for staging and evaluating renal injuries in a hemodynamically stable patient.\n• Blunt trauma is largely managed conservatively unless there are absolute indications like massive hemorrhage, renal pedicle avulsion, or expanding hematoma."
+  },
+  {
+    "id": 7,
+    "question": "A patient with rectal prolapse underwent surgery. The postoperative image is given below. Identify the procedure.",
+    "options": [
+      "Stapled hemorrhoidopexy",
+      "Well's procedure",
+      "Thiersch wiring",
+      "Altemeier repair"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The postoperative image shows a purse-string suture around the anal canal, which is characteristic of Thiersch wiring for rectal prolapse.\n• Thiersch wiring involves placing a steel wire, nylon, or silicone tape around the anal canal to mechanically narrow it.\n• It is rarely performed currently due to complications like chronic perineal sepsis, anal stenosis, and obstructed defecation."
+  },
+  {
+    "id": 8,
+    "question": "A patient presents after a motorcycle road traffic accident with no reported pain or injury. During examination, blood is observed at the tip of the urethral meatus, and the bladder is non-palpable. What would be your next step in management?",
+    "options": [
+      "Foley's catheterization",
+      "Wait for bladder to fill",
+      "Nephrogram",
+      "Suprapubic cystostomy"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Blood at the urethral meatus following a road traffic accident is a hallmark of urethral injury.\n• Initial management includes observation (wait and watch) alongside analgesia and antibiotics, avoiding routine catheterization which can convert a partial tear into a complete tear.\n• Retrograde urethrography using water-soluble contrast is used to localize the site of injury."
+  },
+  {
+    "id": 9,
+    "question": "A patient presents with a hernia medial to the inferior epigastric artery. What is the most likely diagnosis and appropriate management for the same?",
+    "options": [
+      "Direct hernia and Bassini repair",
+      "Direct hernia and Lichtenstein mesh repair",
+      "Indirect hernia and Bassini repair",
+      "Indirect hernia and Lichtenstein mesh repair"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A hernia located medial to the inferior epigastric artery protrudes through Hesselbach's triangle and is diagnosed as a direct inguinal hernia.\n• Lichtenstein mesh repair is an anterior tension-free repair using a synthetic mesh to reinforce the posterior wall/floor and is the standard approach.\n• Direct hernias do not pass through the deep inguinal ring into the scrotum like indirect hernias do."
+  },
+  {
+    "id": 10,
+    "question": "A patient following a road traffic accident presented with subcutaneous emphysema. On auscultation, there was no air entry on the right side. Vitals were unstable. What will be your immediate management?",
+    "options": [
+      "Insertion of wide bore needle in the 5th intercostal space (ICS)",
+      "Wide bore needle decompression and IV fluids",
+      "Intubation and positive pressure ventilation",
+      "eFAST"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Absence of air entry on one side combined with hemodynamic instability and subcutaneous emphysema following trauma indicates tension pneumothorax.\n• Tension pneumothorax is a life-threatening emergency requiring immediate needle decompression in the 5th intercostal space (anterior axillary line).\n• Definitive management follows needle decompression via chest tube insertion."
+  },
+  {
+    "id": 11,
+    "question": "A 54-year-old female patient presents with abdominal pain and bilious vomiting. She had a history of abdominal hysterectomy 2 years back. On examination, abdomen auscultation revealed high-pitched bowel sounds. Investigations showed air within the biliary tree. What is the most likely diagnosis?",
+    "options": [
+      "Gallstone ileus",
+      "Adhesive intestinal obstruction",
+      "Ischemic enterocolitis",
+      "Diverticulitis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Small bowel obstruction combined with pneumobilia (air within the biliary tree) forms part of Rigler's triad, diagnostic of gallstone ileus.\n• Gallstone ileus occurs when a gallstone erodes from the gallbladder through a cholecystoduodenal fistula and impacts usually in the terminal ileum.\n• Treatment involves exploratory laparotomy and enterolithotomy to relieve the obstruction."
+  },
+  {
+    "id": 12,
+    "question": "In a patient with abdominal pain and sterile pyuria, what is the finding shown in the image given?",
+    "options": [
+      "Putty kidney",
+      "Nephrocalcinosis",
+      "Staghorn calculus",
+      "Psoas calcification"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Abdominal pain with sterile pyuria and homogenous ground glass-like renal calcification is characteristic of a putty kidney seen in genitourinary tuberculosis (GUTB).\n• GUTB represents secondary hematogenous dissemination from a primary pulmonary focus.\n• CT of the abdomen is the most sensitive modality to detect renal calcifications and characteristic parenchymal destruction."
+  },
+  {
+    "id": 13,
+    "question": "A patient was found to have a mass arising from the antrum of the stomach which involves the head of the pancreas and metastasis to the right lobe of the liver. How will you manage this patient?",
+    "options": [
+      "Palliative gastrojejunostomy followed by chemotherapy",
+      "Radical gastrectomy",
+      "Whipple's procedure",
+      "Gastrectomy with right hepatectomy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A gastric antrum tumor with local invasion of the pancreatic head and distant liver metastasis represents stage IV gastric carcinoma.\n• Curative resections like Whipple's procedure or radical gastrectomy are not indicated in the presence of hepatic metastasis.\n• Management is primarily palliative, utilizing palliative gastrojejunostomy to relieve gastric outlet obstruction followed by systemic chemotherapy."
+  },
+  {
+    "id": 14,
+    "question": "A patient underwent cholecystectomy for gallstones over 2 years ago. She now presents with symptoms of obstructive jaundice. Investigation reveals a stone in the common bile duct. What is the stone most likely to be?",
+    "options": [
+      "Primary",
+      "Secondary",
+      "Tertiary",
+      "Retained"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Common bile duct stones found more than 2 years after a cholecystectomy are classified as primary common bile duct stones.\n• Primary CBD stones form de novo within the bile duct (usually brown pigment stones) due to stasis and infection.\n• Secondary stones originate in the gallbladder, retained stones are discovered within 2 years of cholecystectomy, and recurrent stones form after prolonged periods."
+  },
+  {
+    "id": 15,
+    "question": "A 70-year-old female patient presents with pain in the thigh during walking. Investigation reveals the following finding as given below. What will be the best surgical management?",
+    "options": [
+      "PTA with stenting",
+      "Iliofemoral bypass",
+      "Aortofemoral bypass",
+      "Aorto-iliac bypass"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Buttock and thigh claudication during walking accompanied by aortoiliac occlusion on angiography points to peripheral vascular disease.\n• Aortofemoral bypass is the preferred and most effective surgical revascularization procedure for extensive aortoiliac occlusive disease.\n• Percutaneous transluminal angioplasty (PTA) with stenting is typically reserved for shorter, isolated stenotic segments."
+  },
+  {
+    "id": 16,
+    "question": "A young air-hostess presented to the outpatient department with dilated veins on her left leg (image). According to the CEAP classification for varicose veins, what will be the C stage in this patient?",
+    "options": [
+      "C2A",
+      "C2S",
+      "C4a",
+      "C1"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical image demonstrating dilated, tortuous superficial veins of the lower limb corresponds to varicose veins, classified as stage C2.\n• The suffix 'A' denotes that the patient is symptomatic (experiencing aching, heaviness, or pain).\n• CEAP classification standardizes the reporting of chronic venous disorders based on Clinical, Etiological, Anatomical, and Pathophysiological parameters."
+  },
+  {
+    "id": 17,
+    "question": "An alcoholic patient presented with severe abdominal pain. Pancreatitis was suspected and a CT scan revealed lesions with fluid collected near the body of the pancreas. Which of the following enzymes is most likely to be elevated in this scenario?",
+    "options": [
+      "Serum GGT",
+      "CEA",
+      "Serum lipase",
+      "Serum bilirubin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical presentation and CT findings point toward acute pancreatitis, commonly caused by gallstones or heavy alcohol consumption.\n• Serum lipase is the most sensitive and specific enzyme marker for acute pancreatitis compared to serum amylase.\n• Lipase levels remain elevated longer than amylase, making it more reliable for delayed clinical presentations."
+  },
+  {
+    "id": 18,
+    "question": "A 25-year-old patient presents with abdominal pain and fever for 3 days duration. The chest X-ray in the erect position is given below. What will be the most likely diagnosis?",
+    "options": [
+      "Gastric volvulus",
+      "Hollow viscus perforation",
+      "Liver abscess",
+      "Empyema thoracis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The erect chest X-ray showing free air under the right hemidiaphragm (pneumoperitoneum) is the classic sign of hollow viscus perforation.\n• The most common cause is peptic ulcer disease leading to gastroduodenal perforation, resulting in acute peritonitis.\n• CECT abdomen is the most sensitive diagnostic tool used to confirm the site and etiology of the visceral perforation."
+  }
+]

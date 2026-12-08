@@ -1,0 +1,246 @@
+[
+  {
+    "id": 1,
+    "question": "Given below is the demonstration of tetanization in the gastrocnemius muscle of a frog. Identify the tetanising frequency.",
+    "options": [
+      "25-20 Hz",
+      "30-35 Hz",
+      "15-20 Hz",
+      "10-15 Hz"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The tetanizing frequency demonstrated by the muscle in the graph is 33 Hz.\n• Paper speed = 1000 mm/sec.\n• Contraction period covering 3 scales = 30 mm, leading to 30 msec duration.\n• Tetanizing frequency is calculated as 1 / contraction period (1000 / 30 = 33 Hz).",
+    "image": "/images/pyqs/ch16_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "The oxygen carrying capacity of a 18 year old boy with haemoglobin of 14g/dl is",
+    "options": [
+      "22",
+      "16",
+      "14",
+      "18"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Each gram of pure haemoglobin can bind 1.39 mL of O2 when 100% saturated.\n• In vivo, due to inactive haemoglobin derivatives, Hufner's constant is approximately 1.31 mL/g.\n• Oxygen-carrying capacity = Hb concentration × Hufner's constant = 14 g/dL × 1.31 mL/g = 18.34 mL/dL (approximately 18)."
+  },
+  {
+    "id": 3,
+    "question": "A 30-year-old patient with respiratory volume of 500 mL. The intraplueral pressure measured -4 before inspiration and -8 at the end of inspiration. The pulmonary compliance of the patient is",
+    "options": [
+      "125 ml/cm H2O",
+      "150 ml/cm H2O",
+      "50 ml/cm H2O",
+      "62.5 ml/cm H2O"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Compliance is defined as the change in lung volume per unit change in pressure (ΔV / ΔP).\n• Change in volume = 500 mL.\n• Change in pressure = -8 - (-4) = 4 cm H2O.\n• Compliance = 500 / 4 = 125 ml/cm H2O."
+  },
+  {
+    "id": 4,
+    "question": "The function of the Golgi tendon organ is to _________",
+    "options": [
+      "Sense changes in muscle direction",
+      "Sense changes in muscle tension",
+      "Sense changes in position of the muscle",
+      "Sense changes in length of the muscle"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Golgi tendon organs function as tension receptors located in series within tendons.\n• They mediate the inverse myotatic reflex, causing reflex relaxation of the muscle when tension becomes excessive to prevent injury."
+  },
+  {
+    "id": 5,
+    "question": "Difference in trajectory between inspiratory loop and the expiratory loop in the curve is due to:",
+    "options": [
+      "Difference in alveolar pressure during inspiration and expiration",
+      "Difference in conc. of surfactant during inspiration and expiration",
+      "Difference in airway resistance during inspiration and expiration",
+      "Inspiration is active and expiration is passive"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Pulmonary hysteresis refers to the difference between the inflation and deflation pathways on a pressure-volume curve.\n• It is caused by the difference in surfactant concentration at the air-water interface during filling versus emptying, requiring higher transpulmonary pressure to open previously closed airways."
+  },
+  {
+    "id": 6,
+    "question": "Reflex responsible for tachycardia during right atrial distension is:",
+    "options": [
+      "Bezold-Jarisch reflex",
+      "Bainbridge reflex",
+      "Cushing reflex",
+      "J reflex"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Bainbridge reflex is elicited by the distension of the atria, which stimulates atrial stretch receptors.\n• Afferent signals travel via the vagus nerve to the medulla, and efferent signals via vagal and sympathetic pathways increase heart rate, preventing blood damming in venous and pulmonary circulation."
+  },
+  {
+    "id": 7,
+    "question": "Identify the hormone from the picture",
+    "options": [
+      "Growth hormone",
+      "Cortisol",
+      "Estrogen",
+      "Insulin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The accompanying image depicts episodic, pulsatile fluctuations and peaks of growth hormone secretion predominantly occurring during sleep and strenuous activity.",
+    "image": "/images/pyqs/ch16_fig2.png"
+  },
+  {
+    "id": 8,
+    "question": "Feed forward control system is employed during the regulation of",
+    "options": [
+      "Blood volume",
+      "pH",
+      "Temperature",
+      "Dampening"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Feed-forward (anticipatory) control systems operate without requiring an error signal by anticipating changes.\n• Examples include behavioral thermoregulation, cephalic phase of gastric secretion, and the anticipatory heart and respiratory rate increases before physical exercise."
+  },
+  {
+    "id": 9,
+    "question": "Cellular junctions present in a cardiac muscle are all except:",
+    "options": [
+      "Zonula occludens",
+      "Fascia adherens",
+      "Gap junctions",
+      "Macula adherens"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Zonula occludens (tight junctions) are absent in cardiac muscle cells.\n• Cardiac muscle utilizes fascia adherens, macula adherens (desmosomes), and gap junctions within intercalated discs to function as a syncytium."
+  },
+  {
+    "id": 10,
+    "question": "Efferent arteriolar constriction causes all except:",
+    "options": [
+      "Decrease in GFR",
+      "Decreases renal blood flow",
+      "Decreases oncotic pressure in glomerular capillaries",
+      "Increases hydrostatic pressure in glomerular capillaries"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Moderate efferent arteriolar constriction increases glomerular capillary hydrostatic pressure and GFR while decreasing renal blood flow.\n• Severe efferent constriction increases plasma protein concentration and thereby increases (not decreases) glomerular capillary oncotic pressure."
+  },
+  {
+    "id": 11,
+    "question": "Absolute refractory period is due to:",
+    "options": [
+      "Opening of calcium channels",
+      "Closure of potassium channels",
+      "Closure of active gates of sodium channel",
+      "Closure of inactive gates of sodium channel"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The absolute refractory period occurs because voltage-gated sodium channels enter an inactivated state where the inactivation gate is closed.\n• During this state, no stimulus, regardless of strength, can elicit another action potential."
+  },
+  {
+    "id": 12,
+    "question": "X, Y, Z are three permeable ions. X = -50 and Y = -30. At RMP, if there is no net electrogenic transfer, what is the value of Z?",
+    "options": [
+      "+20",
+      "-20",
+      "+80",
+      "-80"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• At resting membrane potential (RMP) with no net electrogenic transfer, the sum of ionic contributions must equal zero: X + Y + Z = 0.\n• Given X = -50 and Y = -30, their sum is -80, meaning Z must be +80 to balance the equation."
+  },
+  {
+    "id": 13,
+    "question": "Slow waves are generated by:",
+    "options": [
+      "Myenteric neurons",
+      "Smooth muscle cells",
+      "Interstitial cells of Cajal",
+      "Parasympathetic neurons"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Interstitial cells of Cajal (ICC) act as the electrical pacemakers of the gastrointestinal tract, generating rhythmic slow-wave activity."
+  },
+  {
+    "id": 14,
+    "question": "A patient has a blood glucose level of 200 mg/dL and GFR of 90 ml/min. What is the amount of glucose excreted if the transport maximum of the patient is as shown below?",
+    "options": [
+      "80 mg/min",
+      "50 mg/min",
+      "40 mg/min",
+      "30 mg/min"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Total filtered load of glucose = GFR × Plasma Glucose = 90 mL/min × 2 mg/mL = 180 mg/min.\n• Transport maximum (Tm) is 150 mg/min.\n• Excretion rate = Filtered load - Tm = 180 mg/min - 150 mg/min = 30 mg/min."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following can be responsible for Bezold-Jarisch reflex?",
+    "options": [
+      "Serotonin",
+      "Histamine",
+      "Prostaglandin",
+      "Angiotensin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The Bezold-Jarisch reflex is triggered by the activation of chemosensitive vagal C fibers in the cardiopulmonary region by substances such as serotonin, capsaicin, and veratridine, leading to bradycardia and hypotension."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following is the constituent of the marked area in the electron microscopic picture of muscle?",
+    "options": [
+      "Alpha actinin",
+      "Actin",
+      "Titin",
+      "Tropomyosin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The electron micrograph highlights the Z-line of a sarcomere.\n• Alpha-actinin is the structural protein that anchors actin thin filaments to the Z-line.",
+    "image": "/images/pyqs/ch16_fig3.png"
+  },
+  {
+    "id": 17,
+    "question": "The fourth heart sound is caused by:",
+    "options": [
+      "Closure of aortic and pulmonary valves",
+      "Vibrations in the ventricular wall during systole",
+      "Ventricular filling",
+      "Closure of mitral and tricuspid valves"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The fourth heart sound (S4) is associated with late diastolic ventricular filling driven by atrial contraction.\n• It is typically pathological and heard when ventricular compliance is reduced (e.g., ventricular hypertrophy)."
+  },
+  {
+    "id": 18,
+    "question": "“a” wave on JVP is for",
+    "options": [
+      "Atrial contraction",
+      "Atrial filling",
+      "Ventricular relaxation",
+      "Ventricular filling"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The 'a' wave on the jugular venous pulse (JVP) corresponds to right atrial contraction (atrial systole)."
+  },
+  {
+    "id": 19,
+    "question": "In the 2 vessels shown below, assume the pressure along both the vessels is the same and both follow linear flow pattern. What will be the amount of blood flow in A compared to B",
+    "options": [
+      "4 times",
+      "32 times",
+      "8 times",
+      "16 times"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• According to Poiseuille's law, blood flow is directly proportional to the fourth power of the radius and inversely proportional to the length of the vessel.\n• Doubling the radius increases flow by 2^4 = 16 times, and doubling the length halves the flow (16 / 2 = 8 times net flow).",
+    "image": "/images/pyqs/ch16_fig4.png"
+  },
+  {
+    "id": 20,
+    "question": "A 13-year-old boy presents with involuntary dancing movements of his right hand. He was diagnosed with rheumatic fever. What constitutes the ganglia involved in the presenting complication?",
+    "options": [
+      "Caudate nucleus and globus pallidus",
+      "Globus pallidus and putamen",
+      "Globus pallidus and lentiform nucleus",
+      "Caudate nucleus and putamen"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical scenario describes Sydenham's chorea, a neurological complication of rheumatic fever involving damage to the striatum (neostriatum).\n• The neostriatum is anatomically composed of the caudate nucleus and the putamen."
+  }
+]

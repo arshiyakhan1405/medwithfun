@@ -1,0 +1,254 @@
+[
+  {
+    "id": 1,
+    "question": "Homeostasis is called as dynamic equilibrium because______",
+    "options": [
+      "All variables are given equal importance",
+      "Can achieve a constancy in extreme environmental challenge",
+      "The set-point for all homeostatic variables is always fixed",
+      "Body maintains an internal balance within fluctuating limits"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Homeostasis describes the maintenance of nearly constant conditions in the internal environment within a range of values rather than fixed values.\n• Variables are regulated within homeostatic ranges rather than being given equal importance; a hierarchy exists to maintain certain vital variables.\n• The disruption of homeostasis due to extreme environmental challenges or internal mechanism breakdown results in disease."
+  },
+  {
+    "id": 2,
+    "question": "Which is a component of homeostatic control system?",
+    "options": [
+      "Stimulus",
+      "Receptor",
+      "Effector",
+      "All of the above"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Homeostatic control systems consist of a stimulus, a receptor, an integrating centre, and an effector.\n• Stimulus represents a detectable change in the internal or external environment.\n• Receptors detect environmental changes, while effectors act in response to restore balance."
+  },
+  {
+    "id": 3,
+    "question": "Feedback regulation is seen in ______",
+    "options": [
+      "The increased heart rate that occurs in an athlete just before a sprint begins",
+      "Smell of food triggers secretion of salivary and gastric juices",
+      "An increase in insulin before glucose absorption has raised blood glucose levels",
+      "The increased heart rate in response to a decrease in blood pressure"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Feedback regulation involves the homeostatic response occurring after the change (such as increased heart rate following a drop in blood pressure).\n• In contrast, feedforward regulation (like anticipatory heart rate before a sprint or insulin release before glucose absorption) occurs in anticipation of a change to minimize fluctuations."
+  },
+  {
+    "id": 4,
+    "question": "Positive feedback is seen in all except______",
+    "options": [
+      "LH surge",
+      "Action potential",
+      "Gastric secretion",
+      "Thrombus formation"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Gastric secretion is regulated by negative feedback mechanisms, where an increase in gastric acids leads to a decrease in secretion.\n• Positive feedback pushes a variable further away from a mean value to achieve a rapid outcome.\n• Examples of positive feedback include blood clotting (thrombus formation), calcium release from the sarcoplasmic reticulum, LH surge, action potential generation, shock, and parturition."
+  },
+  {
+    "id": 5,
+    "question": "On infusion of a large volume of blood, the MAP rises from 100 mmHg to 175 mmHg. Due to the baroreceptor feedback mechanism, the MAP falls down to 125 mmHg. Calculate the gain of the feedback system.",
+    "options": [
+      "-2",
+      "-3",
+      "+2",
+      "+3"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The gain of a feedback system is calculated using the formula: Gain = Correction (C) / Remaining Error (E).\n• Original value = 100 mmHg, Deviated value = 175 mmHg, Corrected value = 125 mmHg.\n• Correction (C) = Corrected value - Deviated value = 125 - 175 = -50 mmHg.\n• Remaining Error (E) = Corrected value - Original value = 125 - 100 = 25 mmHg.\n• Gain = -50 / 25 = -2, where the negative sign denotes action opposite to initial deviation."
+  },
+  {
+    "id": 6,
+    "question": "Plasma membrane in eukaryotes is made up of all except ______",
+    "options": [
+      "Cholesterol",
+      "Lecithin",
+      "Sphingomyelin",
+      "Triglycerides"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The eukaryotic plasma membrane is composed primarily of proteins and lipids, but does not contain triglycerides.\n• Major membrane lipids include phospholipids (such as lecithin, cephalin, and phosphatidylserine), sphingolipids (such as sphingomyelin), and cholesterol."
+  },
+  {
+    "id": 7,
+    "question": "Membrane fluidity is increased by _____.",
+    "options": [
+      "Stearic acid",
+      "Palmitic acid",
+      "Myristic acid",
+      "Linoleic acid"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Membrane fluidity is increased by unsaturated fatty acids such as linoleic acid, because their kinked tails prevent tight packing.\n• Saturated fatty acids (such as stearic, palmitic, and myristic acids) have straight side chains that interact strongly, decreasing membrane fluidity.\n• Cholesterol acts as a fluidity buffer to help maintain optimal membrane properties."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following is an example of peripheral protein?",
+    "options": [
+      "Sodium potassium ATPase pump",
+      "Insulin receptor",
+      "G-Protein coupled receptors",
+      "Cell surface receptors"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Cell surface receptors and certain enzymes are classic examples of peripheral proteins found on the inner or outer membrane surface.\n• Integral proteins (like transmembrane proteins) include pumps, transport carriers, and G-protein coupled receptors spanning the entire thickness of the membrane."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following membranes has the highest protein content per gram tissue?",
+    "options": [
+      "Myelin sheath",
+      "Outer mitochondrial membrane",
+      "Sarcoplasmic reticulum",
+      "Inner mitochondrial membrane"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The inner mitochondrial membrane has the highest protein-to-lipid ratio (approximately 3.2), giving it the highest protein content per gram tissue.\n• Conversely, the myelin sheath has the lowest protein-to-lipid ratio (approximately 0.23)."
+  },
+  {
+    "id": 10,
+    "question": "The sequence of vesicular transport in a cell is",
+    "options": [
+      "ER - Trans - Cis - Mitochondria",
+      "ER - Cis - Trans - Mitochondria",
+      "ER - Trans - Cis - Cell membrane",
+      "ER - Cis - Trans - Cell membrane"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Vesicular transport follows the sequence: Endoplasmic Reticulum (ER) -> Cis Golgi -> Trans Golgi -> Cell membrane.\n• Proteins are synthesized in the rough ER, transported via vesicles to the cis end (receiving face) of the Golgi, pass through to the trans end (releasing face), and are finally secreted via exocytosis at the cell membrane."
+  },
+  {
+    "id": 11,
+    "question": "All of the following are enzyme markers of mitochondria except______",
+    "options": [
+      "ATP synthase",
+      "5'-nucleotidase",
+      "Glutamate dehydrogenase",
+      "Creatine kinase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• 5'-nucleotidase is an enzyme marker for the plasma membrane.\n• All other listed options (ATP synthase, glutamate dehydrogenase, and creatine kinase) are mitochondrial enzyme markers."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following will test negative for all mitochondrial markers?",
+    "options": [
+      "Spermatozoa",
+      "Ova",
+      "Mature red blood cells",
+      "White blood cells"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Mature red blood cells lack mitochondria entirely and thus test negative for all mitochondrial markers.\n• Because they lack mitochondria, red blood cells rely exclusively on anaerobic glycolysis for ATP generation."
+  },
+  {
+    "id": 13,
+    "question": "Which is the characteristic enzyme present in peroxisome?",
+    "options": [
+      "Arylsulfatases",
+      "Ribonuclease",
+      "Glycosidases",
+      "Catalase"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Catalase is the characteristic enzyme of peroxisomes.\n• The other choices are typical lysosomal enzymes."
+  },
+  {
+    "id": 14,
+    "question": "Gap junctions are found in all except ______",
+    "options": [
+      "Neurons",
+      "Cardiac muscle",
+      "Smooth muscle",
+      "Skeletal muscle"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Gap junctions are absent in adult skeletal muscle.\n• They form intercellular connections with central channels present in excitable tissues such as cardiac muscle, smooth muscle, and neurons."
+  },
+  {
+    "id": 15,
+    "question": "Tight junctions are not seen in ______.",
+    "options": [
+      "Cardiac muscle",
+      "Renal tubules",
+      "Sertoli cells",
+      "Choroid plexus"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Tight junctions are absent in cardiac muscle.\n• They form a water-tight seal between cells and are characteristically seen in the intestinal mucosa, renal tubules, choroid plexus, and Sertoli cells.\n• Their functions include preventing the diffusion of macromolecules, maintaining cell polarity, and sealing the paracellular pathway."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following is not a cell adhesion molecule (CAM)?",
+    "options": [
+      "Integrin",
+      "Selectin",
+      "Cadherin",
+      "Spectrin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Spectrin is a cytoskeletal protein, not a cell adhesion molecule.\n• Important classes of CAMs include integrins, IgG superfamily of immunoglobulins, cadherins, and selectins."
+  },
+  {
+    "id": 17,
+    "question": "Identify the incorrectly matched pair of intercellular connections and their structural units",
+    "options": [
+      "Desmosome - Desmoglein",
+      "Gap junctions - Cadherins",
+      "Hemidesmosome - Integrins",
+      "Zona occludens - Claudins"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Gap junctions are made of connexons, not cadherins.\n• Gap junctions consist of connexons, tight junctions/zona occludens consist of occludins and claudins, zonula adherens and desmosomes involve cadherins, and hemidesmosomes utilize integrins."
+  },
+  {
+    "id": 18,
+    "question": "Integrin connects with:",
+    "options": [
+      "Cadherin",
+      "Vitronectin",
+      "Fibronectin",
+      "Selectin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Integrins connect with fibronectin.\n• Integrins are transmembrane glycoproteins that allow cells to attach to extracellular matrix components such as laminin, fibronectin, and collagen."
+  },
+  {
+    "id": 19,
+    "question": "The force-generating proteins are ______.",
+    "options": [
+      "Myosin and myoglobin",
+      "Dynein and kinesin",
+      "Calmodulin and kinesin",
+      "Troponin and dynamins"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The primary molecular motor/force-generating proteins are kinesin, dynein, and myosin.\n• They move proteins, organelles, and other cell parts (collectively called cargo) throughout the cell."
+  },
+  {
+    "id": 20,
+    "question": "An absent dynein arm in cilia can lead to all of the following except:",
+    "options": [
+      "Chronic sinusitis",
+      "Bronchiectasis",
+      "Ciliocytophthoria",
+      "Situs inversus"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• An absent dynein arm in cilia leads to primary ciliary dyskinesia (Kartagener syndrome), characterized by situs inversus, chronic sinusitis, and bronchiectasis.\n• Ciliocytophthoria refers to the degradation of ciliated cells due to viral infections and is unrelated to primary ciliary dyskinesia."
+  },
+  {
+    "id": 21,
+    "question": "In dividing cells, mitotic spindles are formed by ______.",
+    "options": [
+      "Ubiquitin",
+      "Tubulin",
+      "Vimentin",
+      "Keratin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Tubulins constitute the microtubules that form the mitotic spindle in dividing cells.\n• Microfilaments are formed of actin, intermediate filaments include keratins and vimentin, and ubiquitin assists in protein degradation."
+  }
+]

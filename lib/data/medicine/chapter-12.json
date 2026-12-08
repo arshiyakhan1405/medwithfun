@@ -1,0 +1,194 @@
+[
+  {
+    "id": 1,
+    "question": "What is the most common cause of Cushing's syndrome?",
+    "options": [
+      "Pituitary adenoma",
+      "Adrenal adenoma",
+      "Ectopic ACTH secretion",
+      "Iatrogenic"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The most common overall cause of Cushing's syndrome is iatrogenic exogenous administration of corticosteroids."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following causes ACTH-dependent Cushing's syndrome?",
+    "options": [
+      "Cushing's disease",
+      "Adrenal adenoma",
+      "Adrenocortical carcinoma",
+      "McCune-Albright Syndrome"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Cushing's disease is an ACTH-dependent form of Cushing's syndrome caused by an ACTH-secreting pituitary adenoma."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following statements is false regarding Cushing's syndrome?",
+    "options": [
+      "It is commonly associated with MEN1 syndrome",
+      "Bronchial carcinoid is a possible cause",
+      "It is characterized by hypokalemia",
+      "It is associated with coronary heart disease"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Cushing's syndrome is rarely associated with MEN1 syndrome.\n• Bronchial carcinoids can cause ectopic ACTH secretion.\n• Excess cortisol can cause mineralocorticoid effects like hypokalemia, hypertension, and atherosclerosis."
+  },
+  {
+    "id": 4,
+    "question": "A patient with Cushing's syndrome is least likely to present with:",
+    "options": [
+      "Truncal obesity",
+      "Osteoporosis",
+      "Distal myopathy"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Proximal myopathy is a classic feature of Cushing's syndrome, whereas distal myopathy is not typical."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following would not be seen in a patient with Cushing's disease?",
+    "options": [
+      "Skin hyperpigmentation",
+      "Hypocoagulable state",
+      "Frank psychosis",
+      "Diastolic hypertension"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Cushing's syndrome causes a hypercoagulable state due to increased procoagulant factors and decreased fibrinolysis.\n• High ACTH levels lead to skin hyperpigmentation, and patients often exhibit psychiatric symptoms like anxiety, depression, or psychosis."
+  },
+  {
+    "id": 6,
+    "question": "A 28-year-old woman visits a gynecologist with complaints of irregular and infrequent menstrual cycles. She is also upset that she has gained 12 kg over the past few months. Her face appears as shown in the image below. Her blood pressure at this visit is 144/98 mm Hg and she has multiple purple striae over her abdomen. Which of the following investigations should you advise this patient?",
+    "options": [
+      "Cosyntropin stimulation test",
+      "Midnight serum cortisol measurement",
+      "Serum testosterone levels and abdominal USG",
+      "Serum LH:FSH ratio"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical presentation of moon facies, central weight gain, purple striae, and hypertension strongly suggests Cushing's syndrome.\n• Screening can be performed using a single midnight serum cortisol measurement, 24-hour urinary free cortisol, or overnight dexamethasone suppression test.",
+    "image": "/images/medicine/ch12_fig1.png"
+  },
+  {
+    "id": 7,
+    "question": "You can advise any of the following tests for screening of a patient suspected to be having Cushing's syndrome except:",
+    "options": [
+      "Midnight plasma cortisol measurement",
+      "Determination of plasma ACTH levels",
+      "24 hour urinary free cortisol measurement",
+      "Overnight dexamethasone suppression test"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Plasma ACTH levels are not used as a screening test; instead, they are used to determine whether a confirmed case of Cushing's syndrome is ACTH-dependent or independent."
+  },
+  {
+    "id": 8,
+    "question": "In patients with which of the following conditions would you expect to see the highest basal ACTH level?",
+    "options": [
+      "ACTH-secreting pituitary adenoma",
+      "Ectopic ACTH-secreting tumors.",
+      "Bilateral adrenal hyperplasia",
+      "Iatrogenic hypercortisolism"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Basal plasma ACTH levels are highest in ectopic ACTH-secreting tumors compared to pituitary adenomas."
+  },
+  {
+    "id": 9,
+    "question": "A patient with suspected Cushing's syndrome is found to have elevated ACTH levels. What is the investigation of choice?",
+    "options": [
+      "MRI brain",
+      "CRH stimulation test",
+      "High-dose dexamethasone suppression test",
+      "Inferior petrosal sinus sampling"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• An elevated ACTH level indicates ACTH-dependent Cushing's syndrome, and the initial investigation of choice is an MRI of the brain to look for a pituitary adenoma."
+  },
+  {
+    "id": 10,
+    "question": "A 56-year-old man chronic smoker presented with flecks of blood in his sputum. He is currently on treatment for COPD and hypertension. His BMI is 31 kg/m2 and he has central obesity. His RBS is 261 mg/dl. During further evaluation, he is found to have high ACTH levels that remained high even after administration of high-dose dexamethasone. What is the underlying cause of this patient's symptoms?",
+    "options": [
+      "Exogenous steroid intake",
+      "Pituitary adenoma",
+      "Adrenal cortical adenoma",
+      "Ectopic ACTH-secreting tumor"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• High ACTH levels that are not suppressed by a high-dose dexamethasone test strongly indicate an ectopic ACTH source, such as a lung tumor in a smoking patient presenting with hemoptysis."
+  },
+  {
+    "id": 11,
+    "question": "Evaluation of a patient with Cushing's syndrome reveals high ACTH levels that are responsive to CRH and suppressed by high-dose dexamethasone. What is the likely diagnosis?",
+    "options": [
+      "Steroid intake",
+      "Small cell lung cancer",
+      "Pituitary adenoma",
+      "Adrenocortical adenoma"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Responsiveness to CRH and suppression by high-dose dexamethasone are classic features of an ACTH-dependent Cushing's syndrome caused by a pituitary adenoma (Cushing's disease)."
+  },
+  {
+    "id": 12,
+    "question": "A 50-year-old woman was diagnosed with ACTH-dependent Cushing's syndrome. As MRI of the pituitary was normal and further testing was unequivocal, she was scheduled for inferior petrosal sinus sampling. It revealed a baseline petrosal:peripheral ACTH ratio > 2. What is the treatment of choice in this patient?",
+    "options": [
+      "Bilateral adrenalectomy",
+      "Transsphenoidal pituitary surgery",
+      "Removal of ectopic tumor",
+      "Stereotactic radiotherapy"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A petrosal to peripheral ACTH ratio > 2 at baseline confirms a pituitary source (Cushing's disease), and the treatment of choice is transsphenoidal surgery."
+  },
+  {
+    "id": 13,
+    "question": "Which of the following would not be used to treat patients with Cushing's syndrome?",
+    "options": [
+      "Etomidate",
+      "Metyrapone",
+      "Ketoconazole",
+      "Mitomycin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Mitomycin is not used in Cushing's syndrome treatment. Medical therapies include metyrapone, ketoconazole, etomidate, and mitotane."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following is the best adrenolytic agent that can be used in the management of patients with adrenocortical carcinoma?",
+    "options": [
+      "Mitotane",
+      "Metyrapone",
+      "Ketoconazole",
+      "Trilostane"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Mitotane is an adrenolytic agent derived from insecticides used primarily in the management of adrenocortical carcinoma."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following complications is associated with bilateral adrenalectomy?",
+    "options": [
+      "Sheehan's syndrome",
+      "Addison's disease",
+      "Waterhouse-Friderichsen syndrome",
+      "Nelson's syndrome"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Nelson's syndrome is characterized by hyperpigmentation, high ACTH levels, and corticotroph adenoma enlargement following total bilateral adrenalectomy."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following is not a cause of pseudo-Cushing's syndrome?",
+    "options": [
+      "Obesity",
+      "Alcoholism",
+      "Depression",
+      "Malignancy"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Malignancy causes true Cushing's syndrome via ectopic ACTH production, whereas obesity, alcoholism, and depression are well-known causes of pseudo-Cushing's syndrome."
+  }
+]

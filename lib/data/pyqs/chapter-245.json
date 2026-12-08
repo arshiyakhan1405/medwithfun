@@ -1,0 +1,124 @@
+[
+  {
+    "id": 1,
+    "question": "De Quervain's disease classically affects :",
+    "options": [
+      "Extensor pollicis longus and abductor pollicis longus",
+      "Extensor pollicis longus and abductor pollicis brevis",
+      "Extensor pollicis brevis and abductor pollicis brevis",
+      "Extensor pollicis brevis and abductor pollicis longus"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• De Quervain's disease is a stenosing tenosynovitis of the first dorsal compartment.\n• It involves noninflammatory thickening of both the extensor pollicis brevis (EPB) and abductor pollicis longus (APL) tendons and their sheath.\n• It is commonly diagnosed using a positive Finkelstein test."
+  },
+  {
+    "id": 2,
+    "question": "You are an intern in the casualty. For which of the following patients will you need to urgently call the orthopedic resident on call?",
+    "options": [
+      "Patient with recurrent shoulder dislocation",
+      "Patient with a fractured arm with capillary refill time of less than 3 seconds in his fingers",
+      "Patient with a fractured arm with a 10 cm long incision over the arm",
+      "Patient with a fractured arm with capillary refill time of 5 seconds in his fingers"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Capillary refill time of less than 3 seconds is normal, indicating adequate perfusion.\n• A prolonged capillary refill time of 5 seconds suggests compromised blood flow, indicating potential vascular injury or compartment syndrome.\n• Both conditions are surgical emergencies requiring immediate orthopedic intervention."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following is not associated with Sprengel deformity?",
+    "options": [
+      "Diastematomyelia",
+      "Klippel-Feil syndrome",
+      "Dextrocardia",
+      "Congenital scoliosis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Sprengel deformity is the congenital elevation of the scapula.\n• Associated abnormalities include Klippel-Feil syndrome, scoliosis, cervical ribs, omovertebral bar, spina bifida, and diastematomyelia.\n• Dextrocardia is not associated with Sprengel deformity."
+  },
+  {
+    "id": 4,
+    "question": "What is the most common bone to be fractured in children?",
+    "options": [
+      "Distal forearm bones",
+      "Humerus",
+      "Clavicle",
+      "Carpals"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The distal forearm bones (specifically the distal radius) are the most commonly fractured bones in childhood.\n• The clavicle is most commonly fractured specifically during birth, but overall distal forearm bones lead in childhood fractures."
+  },
+  {
+    "id": 5,
+    "question": "A patient has a history of a road traffic accident 2 years back, and has developed pain and swelling now at the same site. His X-ray image is shown in the image given below. What is the probable diagnosis?",
+    "options": [
+      "Osteogenic sarcoma",
+      "Ewing's sarcoma",
+      "Chronic osteomyelitis",
+      "Multiple myeloma"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A history of trauma with delayed onset of pain, swelling, and drainage points toward chronic osteomyelitis.\n• Radiographic features include sequestrum (dead bone) and involucrum (new reactive bone formation).\n• The clinical scenario and radiographical findings strongly confirm chronic post-traumatic osteomyelitis.",
+    "image": "/images/pyqs/ch245_fig1.png"
+  },
+  {
+    "id": 6,
+    "question": "A 35-year-old man comes with a history of musculoskeletal pain. Which of the following suggests that the pain is non-articular?",
+    "options": [
+      "Swelling",
+      "Pain in both movement and at rest",
+      "Painless on passive movement",
+      "Presence of crepitation"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Non-articular disorders involve extra-articular structures such as tendons, bursae, muscles, and fascia.\n• They typically present with localized pain and are characteristically painless on passive movement, unlike articular disorders which hurt on both active and passive motion."
+  },
+  {
+    "id": 7,
+    "question": "The pathognomonic sign of a simple bone cyst is ______",
+    "options": [
+      "Fallen fragment sign",
+      "Scalloping of cortex",
+      "Never breaches physis",
+      "Central radiolucent lesion"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The fallen fragment sign (or fallen leaf sign) on an X-ray is pathognomonic of a simple bone cyst.\n• It occurs when a pathological fracture causes a bone fragment to drop into the dependent portion of the fluid-filled cyst cavity."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following is incorrect about perilunate dislocation?",
+    "options": [
+      "Lunate is dislocated anteriorly but the rest of the carpals remains in position",
+      "Lunate remains in position but rest other dislocate dorsally",
+      "Involves median nerve injury",
+      "Tavernier's manoeuvre is used for closed reduction"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• In perilunate dislocation, the lunate remains in its normal position within the lunate fossa, while the rest of the carpal bones dislocate dorsally.\n• Statement A is incorrect because in pure lunate dislocation (not perilunate), the lunate dislocates anteriorly while remaining carpals stay in place."
+  },
+  {
+    "id": 9,
+    "question": "Identify the carpal bone that is most commonly fractured after fall on an outstretched hand.",
+    "options": [
+      "A",
+      "C",
+      "B",
+      "D"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The scaphoid bone is the most commonly fractured carpal bone following a fall on an outstretched hand.\n• It lies obliquely across the carpal rows and along the line of weight transmission, making it highly vulnerable to compressive stress.",
+    "image": "/images/pyqs/ch245_fig2.png"
+  },
+  {
+    "id": 10,
+    "question": "For hypertrophic non-union following a fracture, the most appropriate treatment would be __________",
+    "options": [
+      "Stabilization",
+      "Bone grafting",
+      "Stabilization and bone grafting",
+      "None of the above"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Hypertrophic non-unions have adequate biology and abundant callus formation, but lack sufficient mechanical stability.\n• Therefore, rigid stabilization alone (internal or external) is sufficient to induce union without needing bone grafts."
+  }
+]

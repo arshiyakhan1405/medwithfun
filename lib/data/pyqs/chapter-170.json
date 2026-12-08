@@ -1,0 +1,88 @@
+[
+  {
+    "id": 1,
+    "question": "A 15-year-old girl presents with itchy lesions on her arm as shown. Her family history is positive for asthma. What could be the most probable diagnosis?",
+    "options": [
+      "Seborrhoeic dermatitis",
+      "Atopic dermatitis",
+      "Allergic contact dermatitis",
+      "Erysipelas"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario showing pruritic lesions at flexural sites with a family history of atopy (asthma) is characteristic of atopic dermatitis (atopic eczema).\n• The hallmark feature is severe pruritus leading to scratch marks, excoriations, and lichenification.\n• Mutations in the FLG gene lead to filaggrin deficiency and epidermal barrier dysfunction.",
+    "image": "/images/pyqs/ch170_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "Which of the following is a primary skin lesion?",
+    "options": [
+      "Crust",
+      "Atrophy",
+      "Purpura",
+      "Induration"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Purpura is a primary skin lesion representing non-blanching red or purple discolored spots caused by bleeding beneath the skin.\n• It is commonly seen in vasculitis, thrombocytopenia, and vitamin C deficiency.\n• Crust, atrophy, and induration are classified as secondary skin lesions."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following statements is false regarding scleredema?",
+    "options": [
+      "The dermis is 3-4 times thicker than normal",
+      "Erythema and peau d'orange appearance of the skin can be seen",
+      "Can occur in association with diabetes",
+      "Associated with sclerodactyly or Raynauds phenomenon"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Scleredema is distinct from systemic sclerosis and is not associated with sclerodactyly, Raynaud's phenomenon, nail fold capillary changes, or serum autoantibodies.\n• The dermis is markedly thickened due to increased type 1 collagen synthesis.\n• Diabetic scleredema is the most common type, often linked to non-enzymatic glycosylation of collagen."
+  },
+  {
+    "id": 4,
+    "question": "Identify the pigmentation abnormality in the image shown below.",
+    "options": [
+      "Mongolian spot",
+      "Naevus of Ito",
+      "Congenital melanocytic naevus",
+      "Becker's naevus"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical presentation of a hyperpigmented lesion on the shoulder associated with hypertrichosis is diagnostic of Becker's naevus.\n• It is an epidermal melanocytic naevus with an onset around adolescence linked to increased androgen sensitivity.\n• The classic triad includes hyperpigmentation, hypertrichosis, and acne.",
+    "image": "/images/pyqs/ch170_fig2.png"
+  },
+  {
+    "id": 5,
+    "question": "What is the most common causative organism for verruca vulgaris?",
+    "options": [
+      "Human papillomavirus-1",
+      "Human papillomavirus-3",
+      "Human papillomavirus-10",
+      "Human papillomavirus-2"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Verruca vulgaris (common warts) is most commonly caused by human papillomavirus type 2 (HPV-2).\n• Other less common associated types include HPV-1, 4, 27, and 57.\n• Histologically, they show acanthosis, hyperkeratosis, and papillomatosis presenting as firm papules with a rough, horny surface."
+  },
+  {
+    "id": 6,
+    "question": "Cutis marmorata occurs due to ______",
+    "options": [
+      "Exposure to cold temperature",
+      "Humidity",
+      "Exposure to hot temperature",
+      "An adverse reaction to drugs"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Cutis marmorata is a physiological pinkish-blue mottled or marbled skin appearance triggered by exposure to cold temperatures.\n• It is caused by simultaneous dilation and constriction of superficial capillaries.\n• It resolves spontaneously upon rewarming and requires no treatment."
+  },
+  {
+    "id": 7,
+    "question": "Varicella-zoster virus remains dormant in the:",
+    "options": [
+      "Medulla oblongata",
+      "Dorsal root ganglion",
+      "Skin",
+      "Ventral root"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Following primary infection presenting as varicella (chickenpox), varicella-zoster virus (VZV) establishes latency in the dorsal root ganglia.\n• The virus can later reactivate to cause herpes zoster (shingles) along sensory nerve dermatomes."
+  }
+]

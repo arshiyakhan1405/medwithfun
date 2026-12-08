@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is not a first-generation cephalosporin?",
+    "options": [
+      "Cefadroxil",
+      "Cefazolin",
+      "Cephalexin",
+      "Cefaclor"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Cefaclor is a second-generation oral cephalosporin.\n• First-generation oral cephalosporins include Cefadroxil, Cephalexin, and Cephradine.\n• Cefazolin is a parenteral first-generation cephalosporin."
+  },
+  {
+    "id": 2,
+    "question": "A patient is undergoing orthopedic surgery. Which of the following first-generation cephalosporins can you use for surgical prophylaxis?",
+    "options": [
+      "Cephalexin",
+      "Cefadroxil",
+      "Cephradine",
+      "Cefazolin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Cefazolin is the preferred first-generation cephalosporin for surgical prophylaxis when skin flora is the likely pathogen.\n• Cephalexin, cefadroxil, and cephradine are first-generation oral cephalosporins."
+  },
+  {
+    "id": 3,
+    "question": "You want to prescribe an oral second-generation cephalosporin to a patient with pneumonia. Which of the following drugs will you choose?",
+    "options": [
+      "Cefepime",
+      "Cephradine",
+      "Cefaclor",
+      "Cefadroxil"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Cefaclor is a second-generation oral cephalosporin.\n• Cefepime is a fourth-generation cephalosporin.\n• Cefadroxil and Cephradine are oral first-generation cephalosporins."
+  },
+  {
+    "id": 4,
+    "question": "In comparison with first-generation cephalosporins, second-generation cephalosporins have which of the following properties?",
+    "options": [
+      "Greater activity against gram positive bacteria",
+      "Lesser activity against gram positive bacteria",
+      "Lesser activity against anaerobes",
+      "Lesser hepatotoxicity"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Second-generation cephalosporins have lesser activity against gram-positive bacteria compared to first-generation cephalosporins.\n• They have broader gram-negative activity (Hemophilus species, indole-positive Proteus, and Klebsiella species).\n• Selected second-generation agents (like cefoxitin and cefotetan) have activity against anaerobes such as B. fragilis."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following is a third-generation cephalosporin that can be given orally?",
+    "options": [
+      "Cefixime",
+      "Cefotaxime",
+      "Ceftriaxone",
+      "Cefoperazone"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Cefixime is a third-generation oral cephalosporin."
+  },
+  {
+    "id": 6,
+    "question": "Cephalosporins are not useful in which of the following infections?",
+    "options": [
+      "Gonorrhea",
+      "Lyme disease",
+      "Listeriosis",
+      "Pseudomonas infections"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Ampicillin is the drug of choice for listeriosis caused by Listeria monocytogenes; cephalosporins are not active against it.\n• Ceftriaxone is used for gonorrhea and severe Lyme disease.\n• Cefoperazone and ceftazidime possess anti-pseudomonal activity."
+  },
+  {
+    "id": 7,
+    "question": "The pus culture and sensitivity report of a hospitalized patient with diabetic ulcer is positive for pseudomonas. Which of the following cephalosporins can be used in this patient?",
+    "options": [
+      "Cefpodoxime proxetil",
+      "Cephradine",
+      "Cefotetan",
+      "Ceftazidime"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Ceftazidime is a third-generation parenteral cephalosporin with significant anti-pseudomonal action.\n• Cefpodoxime lacks significant anti-pseudomonal activity.\n• Cephradine and cefotetan do not cover Pseudomonas."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following statements about cefepime is false?",
+    "options": [
+      "Fourth generation cephalosporin",
+      "Dose should be reduced in renal failure",
+      "Possesses antipseudomonal activity",
+      "Has good activity against MRSA"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Cefepime is a fourth-generation cephalosporin with good activity against Pseudomonas, Enterobacter, and S. aureus, but it is not active against MRSA.\n• It is excreted renally, so dose reduction is required in renal failure.\n• Encephalopathy and non-convulsive status epilepticus have been reported with its use."
+  },
+  {
+    "id": 9,
+    "question": "A 34-year-old man presents with a discharging wound post-operatively. Cultures reveal infection with MRSA. Which of the following cephalosporins can be used for this patient?",
+    "options": [
+      "Cefepime",
+      "Cefpirome",
+      "Ceftolozane",
+      "Ceftaroline"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Ceftaroline is a fifth-generation anti-MRSA cephalosporin with enhanced gram-positive and gram-negative coverage.\n• Cefepime and cefpirome are fourth-generation with no significant MRSA activity.\n• Ceftolozane is a fifth-generation anti-pseudomonal cephalosporin with no action on MRSA."
+  },
+  {
+    "id": 10,
+    "question": "A patient is to be started on a cephalosporin antibiotic. His serum creatinine levels yesterday at the time of admission was 1.1 mg/dl and now it is 1.5 mg/dl. Which of the following cephalosporins can be started without dose reduction in this patient?",
+    "options": [
+      "Cefuroxime",
+      "Cefoperazone",
+      "Ceftazidime",
+      "Cefotaxime"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Most cephalosporins are excreted by glomerular filtration and require dose reduction in renal failure.\n• Cefoperazone and cefpiramide are exceptions as they have predominantly biliary excretion, making dose reduction unnecessary in renal impairment."
+  },
+  {
+    "id": 11,
+    "question": "What is the drug of choice for a patient who presents with an initial episode of Clostridium difficile infection?",
+    "options": [
+      "Metronidazole",
+      "Vancomycin",
+      "Fidaxomicin",
+      "Loracarbef"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• According to IDSA guidelines, fidaxomicin is now preferred over vancomycin for the treatment of an initial episode of Clostridium difficile infection due to its safety profile and efficacy."
+  },
+  {
+    "id": 12,
+    "question": "What is the mechanism of action of vancomycin?",
+    "options": [
+      "Cell wall synthesis inhibition",
+      "Cell membrane inhibition",
+      "Peptide synthesis inhibition",
+      "50s ribosome inhibition"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Vancomycin inhibits cell wall synthesis by binding to the D-alanyl-D-alanine terminus of cell wall peptidoglycan precursors, preventing transglycosylation and cross-linking."
+  },
+  {
+    "id": 13,
+    "question": "Oral vancomycin is used in the treatment of :",
+    "options": [
+      "1, 4 and 5",
+      "1, 2 and 4",
+      "1 and 3",
+      "3 and 5"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Oral vancomycin is not absorbed systemically and is used locally in the gastrointestinal tract for conditions like Clostridium difficile-associated diarrhea and staphylococcal enterocolitis."
+  },
+  {
+    "id": 14,
+    "question": "A patient on intravenous vancomycin develops flushing and erythematous lesions. On examination, tachycardia, and hypotension are noted. By what mechanism does vancomycin cause these effects?",
+    "options": [
+      "Allergic reaction",
+      "Direct toxic effect on mast cells",
+      "Histamine antagonist action",
+      "Immune-complex deposition"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• This describes Red Man Syndrome, a non-allergic infusion-related reaction caused by rapid intravenous infusion of vancomycin leading to direct toxic effect on mast cells and histamine release."
+  },
+  {
+    "id": 15,
+    "question": "Match the following bacteria with the drug of choice for each.",
+    "options": [
+      "A-1, B-3, C-4, D-2",
+      "A-2, B-1, C-4, D-3",
+      "A-3, B-4, C-1, D-2",
+      "A-4, B-1, C-2, D-3"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Vancomycin is the drug of choice for methicillin-resistant Staphylococcus aureus (MRSA).\n• Metronidazole is the drug of choice for anaerobic infections caused by Bacteroides.\n• Other choices map specific drugs to target conditions."
+  },
+  {
+    "id": 16,
+    "question": "A patient allergic to penicillin requires antibiotic therapy. Which of the following can you safely prescribe?",
+    "options": [
+      "Aztreonam",
+      "Cefepime",
+      "Imipenem",
+      "Ceftriaxone"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Aztreonam is a monobactam that lacks cross-reactivity with penicillin (except for ceftazidime) and can be safely given to penicillin-allergic patients."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following carbapenems has increased risk of causing seizures?",
+    "options": [
+      "Meropenem",
+      "Imipenem",
+      "Etrapenem",
+      "Doripenem"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Imipenem is associated with an increased risk of seizures, particularly at high doses or in patients with CNS lesions or renal failure."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following statements is false about extended-spectrum beta-lactamases?",
+    "options": [
+      "They can hydrolyse penicillins, cephalosporins as well as monobactam",
+      "Carbapenems are hydrolysed by ESBL",
+      "Ambler classification of ESBL is based on amino acid sequence",
+      "Third and fourth generation cephalosporins are used for detection of ESBL"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Carbapenems are resistant to hydrolysis by extended-spectrum beta-lactamases (ESBLs) and are used to treat infections caused by ESBL-producing organisms."
+  },
+  {
+    "id": 19,
+    "question": "Cilastatin is administered to prolong the action of which of the following drugs?",
+    "options": [
+      "Meropenem",
+      "Imipenem",
+      "Cefazolin",
+      "Piperacillin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Imipenem is rapidly degraded by the enzyme renal dehydropeptidase-I in the brush border of proximal renal tubules.\n• Cilastatin is a reversible inhibitor of dehydropeptidase-I and is co-administered with imipenem to prevent its breakdown and prolong its duration of action.\n• Meropenem is stable against renal dehydropeptidase and does not require co-administration with cilastatin."
+  },
+  {
+    "id": 20,
+    "question": "A patient with a complicated urinary tract infection is put on a newly approved combination of meropenem and a non-suicidal beta-lactamase inhibitor. Identify this drug.",
+    "options": [
+      "Sulbactam",
+      "Tazobactam",
+      "Vaborbactam",
+      "Clavulanic acid"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Vaborbactam is a non-suicidal (cyclic boronic acid) beta-lactamase inhibitor.\n• It is approved in combination with meropenem for the treatment of complicated urinary tract infections.\n• Sulbactam, tazobactam, and clavulanic acid are classical suicidal inhibitors that form covalent bonds with the beta-lactamase enzyme."
+  }
+]

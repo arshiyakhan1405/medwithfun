@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "question": "What is the site of the TCA cycle?",
+    "options": [
+      "Cytosol",
+      "Endoplasmic reticulum",
+      "Mitochondria",
+      "Lysosomes"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The TCA cycle (Krebs cycle) takes place entirely within the mitochondria.\n• It occurs in all aerobic cells and tissues throughout the body."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following is true about Krebs cycle?",
+    "options": [
+      "It is the final common pathway for the oxidation of carbohydrates, lipids and proteins",
+      "Pyruvate condenses with oxaloacetate to form citrate",
+      "Oxidative phosphorylation occurs in the cytoplasm",
+      "Alpha keto glutarate is a 4 carbon compound"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The Krebs cycle serves as the major final common pathway for the oxidation of carbohydrates, lipids, and proteins.\n• Acetyl-CoA condenses with oxaloacetate to form citrate.\n• Oxidative phosphorylation occurs via the electron transport chain in the inner mitochondrial membrane.\n• Alpha-ketoglutarate is a 5-carbon compound."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following is not an intermediate of the TCA cycle?",
+    "options": [
+      "Citrate",
+      "Acetyl CoA",
+      "Succinyl CoA",
+      "Fumarate"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Acetyl-CoA is not an intermediate formed within the cycle, but rather a starting substrate that enters the cycle.\n• Intermediates of the TCA cycle include citrate, succinyl-CoA, fumarate, and oxaloacetate."
+  },
+  {
+    "id": 4,
+    "question": "Hyperammonemia inhibits the TCA cycle, by depleting levels of which of the following substances?",
+    "options": [
+      "Oxaloacetate",
+      "Alpha ketoglutarate",
+      "Succinyl CoA",
+      "Fumarate"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Excess free ammonia binds to glutamate to form glutamine.\n• To compensate for depleted glutamate, alpha-ketoglutarate is aminated to form more glutamate.\n• This ultimately depletes cellular alpha-ketoglutarate levels, leading to a halt in the TCA cycle."
+  },
+  {
+    "id": 5,
+    "question": "Aconitase contains which of the following?",
+    "options": [
+      "Ca",
+      "Mg",
+      "Fe",
+      "Mn"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Aconitase is an iron-sulfur (Fe-S) protein and an iron-containing enzyme.\n• It catalyzes the reversible isomerization of citrate to isocitrate via cis-aconitate.\n• Aconitase also plays a regulatory role in cellular iron homeostasis."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following substances inhibits aconitase enzyme?",
+    "options": [
+      "Arsenite",
+      "Malonate",
+      "Fluoroacetate",
+      "Iodoacetate"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Fluoroacetate is converted to fluoroacetyl-CoA, which then condenses with oxaloacetate to form fluorocitrate.\n• Fluorocitrate acts as a potent inhibitor of the aconitase enzyme."
+  },
+  {
+    "id": 7,
+    "question": "At which level does valine enter the TCA cycle?",
+    "options": [
+      "Alpha ketoglutarate",
+      "Fumarate",
+      "Succinyl CoA",
+      "Acetyl CoA"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Valine is a ketogenic and glucogenic amino acid that is degraded to propionyl-CoA and subsequently enters the TCA cycle at the level of succinyl-CoA."
+  },
+  {
+    "id": 8,
+    "question": "In the Krebs cycle, Which of the following catalyses the step in which the first CO2 is released?",
+    "options": [
+      "Aconitase",
+      "Isocitrate dehydrogenase",
+      "Succinate thiokinase",
+      "Succinate dehydrogenase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Isocitrate dehydrogenase catalyzes the first oxidative decarboxylation step of the TCA cycle, yielding the first molecule of CO2 and reducing NAD+ to NADH."
+  },
+  {
+    "id": 9,
+    "question": "What is the co-factor needed for the isocitrate dehydrogenase enzyme for decarboxylation?",
+    "options": [
+      "Cu2+",
+      "Mn2+",
+      "Fe2+",
+      "Ca2+"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Isocitrate dehydrogenase requires either Mg2+ or Mn2+ ions as essential cofactors to facilitate the decarboxylation of isocitrate to alpha-ketoglutarate."
+  },
+  {
+    "id": 10,
+    "question": "Substrate level phosphorylation occurs in which of the following steps of the TCA cycle?",
+    "options": [
+      "Isocitrate to alpha keto glutarate",
+      "Alpha keto glutarate to succinyl CoA",
+      "Succinyl CoA to Succinate",
+      "Succinate to fumarate"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Substrate-level phosphorylation occurs during the conversion of succinyl-CoA to succinate by the enzyme succinate thiokinase (or succinyl-CoA synthetase).\n• This step yields GTP, which can be used in gluconeogenesis."
+  },
+  {
+    "id": 11,
+    "question": "How many ATPs are generated per turn of the TCA cycle?",
+    "options": [
+      "10",
+      "20",
+      "25",
+      "30"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• One complete turn of the TCA cycle generates: 3 NADH (7.5 ATP), 1 FADH2 (1.5 ATP), and 1 GTP (1 ATP).\n• This results in a total yield of 10 ATP equivalents per turn."
+  },
+  {
+    "id": 12,
+    "question": "All of the following serve as cofactors for the enzymes of the TCA cycle, except:",
+    "options": [
+      "Biotin",
+      "Pantothenic acid",
+      "Riboflavin",
+      "Niacin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Biotin (Vitamin B7) is not a cofactor for TCA cycle enzymes (it is utilized in carboxylation reactions like pyruvate carboxylase).\n• Riboflavin (FAD), Niacin (NAD+), and Pantothenic acid (Coenzyme A) all serve as vital cofactors or components for TCA cycle enzymes."
+  },
+  {
+    "id": 13,
+    "question": "Why is the TCA cycle called as an amphibolic pathway?",
+    "options": [
+      "Both oxidative and synthetic reactions take place",
+      "Metabolites are utilized in other pathways",
+      "It can proceed both in forward and backward direction",
+      "Same enzymes can be used in reverse direction"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The TCA cycle is termed amphibolic because it functions not only in the oxidative catabolism of carbohydrates, fats, and proteins but also provides key intermediates for anabolic (synthetic) pathways like gluconeogenesis and amino acid synthesis."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following substances inhibit the enzyme alpha-ketoglutarate dehydrogenase in the TCA cycle?",
+    "options": [
+      "Iodoacetate",
+      "Fluoroacetate",
+      "Arsenite",
+      "Malonate"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Arsenite inhibits enzymes that require lipoic acid as a cofactor, notably alpha-ketoglutarate dehydrogenase and pyruvate dehydrogenase complexes."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following is not a cofactor of the enzyme alpha-ketoglutarate dehydrogenase?",
+    "options": [
+      "Lipoate",
+      "Thiamine pyrophosphate",
+      "FAD",
+      "Pyridoxal phosphate"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The alpha-ketoglutarate dehydrogenase complex requires five coenzymes: Thiamine pyrophosphate (TPP), Lipoate, Coenzyme A, FAD, and NAD+.\n• Pyridoxal phosphate is not involved in this complex."
+  },
+  {
+    "id": 16,
+    "question": "All of the following enzymes are components of the pyruvate dehydrogenase enzyme complex, except",
+    "options": [
+      "Pyruvate dehydrogenase",
+      "Dihydrolipoyl transacetylase",
+      "Pyruvate kinase",
+      "Dihydrolipoyl dehydrogenase"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Pyruvate kinase is a glycolytic enzyme, not a component of the pyruvate dehydrogenase (PDH) complex.\n• The PDH complex consists of pyruvate dehydrogenase, dihydrolipoyl transacetylase, and dihydrolipoyl dehydrogenase."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following is inhibited in thiamine deficiency?",
+    "options": [
+      "Isocitrate to alpha-ketoglutarate",
+      "Succinate to fumarate",
+      "Pyruvate to acetyl-CoA",
+      "Fumarate to malate"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Thiamine (Vitamin B1) in the form of thiamine pyrophosphate is an essential cofactor for the pyruvate dehydrogenase complex.\n• In thiamine deficiency, the conversion of pyruvate to acetyl-CoA is impaired."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following is an allosteric inhibitor of pyruvate dehydrogenase?",
+    "options": [
+      "AMP",
+      "ADP",
+      "Acetyl CoA",
+      "Citrate"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The pyruvate dehydrogenase (PDH) complex is allosterically inhibited by its end-products, namely NADH, acetyl-CoA, and ATP."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following enzyme deficiencies is likely to cause congenital lactic acidosis in a patient?",
+    "options": [
+      "Pyruvate dehydrogenase enzyme complex",
+      "Pyruvate kinase",
+      "Pyruvate Decarboxylase",
+      "Transketolase"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Inherited pyruvate dehydrogenase deficiency results from defects in components of the PDH enzyme complex and typically presents with congenital lactic acidosis.\n• Other causes of lactic acidosis include tissue hypoxia, mitochondrial disorders, deficiencies in TCA cycle enzymes or Vitamin B1, and poisonings like cyanide, mercury, or arsenite."
+  },
+  {
+    "id": 20,
+    "question": "Identify the anaplerotic reaction among the following?",
+    "options": [
+      "Conversion of pyruvate to Acetyl CoA",
+      "Conversion of pyruvate to Oxaloacetate",
+      "Conversion of pyruvate to Acetaldehyde",
+      "Conversion of pyruvate to Lactic acid"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Anaplerotic reactions are chemical reactions that form intermediates of a metabolic pathway.\n• The conversion of pyruvate to oxaloacetate, catalyzed by pyruvate carboxylase, is an important anaplerotic reaction that maintains adequate oxaloacetate levels for the citrate synthase reaction.\n• Other examples include the metabolism of propionyl-CoA to succinyl-CoA and the formation of alpha-ketoglutarate from glutamate and glutamine."
+  }
+]

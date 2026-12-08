@@ -1,0 +1,279 @@
+[
+  {
+    "id": 1,
+    "question": "Cetuximab is approved for use in which of the following conditions?",
+    "options": [
+      "Palliation in head and neck cancer",
+      "Anal canal carcinoma",
+      "Gastric carcinoma",
+      "Lung carcinoma"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Cetuximab is a recombinant chimeric monoclonal antibody against the external domain of the epidermal growth factor receptor (EGFR).\n• It is approved for advanced squamous cell carcinoma of the head and neck in combination with radiotherapy, and for metastatic colorectal cancer."
+  },
+  {
+    "id": 2,
+    "question": "A patient diagnosed with metastatic colorectal carcinoma is being treated with panitumumab. This drug acts against which of the following receptors?",
+    "options": [
+      "PDGFR",
+      "EGFR",
+      "HER2/neu receptor",
+      "VEGF receptor"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Panitumumab is a recombinant fully-humanized monoclonal antibody that targets the external domain of the epidermal growth factor receptor (EGFR).\n• It is indicated for the treatment of patients with metastatic colorectal carcinoma."
+  },
+  {
+    "id": 3,
+    "question": "A 57-year-old woman is diagnosed with HER 2/neu positive breast cancer. Which of the following monoclonal antibodies is indicated for the management of this patient?",
+    "options": [
+      "Panitumumab",
+      "Cetuximab",
+      "Trastuzumab",
+      "Bevacizumab"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Trastuzumab is indicated for adjuvant therapy in early and metastatic HER2-positive breast cancer.\n• It is a humanized monoclonal antibody that binds to the extracellular domain of HER2/Neu."
+  },
+  {
+    "id": 4,
+    "question": "A 57-year-old woman diagnosed with breast carcinoma was prescribed trastuzumab. Which of the following statements regarding this drug is true?",
+    "options": [
+      "It is an antibody produced entirely from mouse containing no human component",
+      "It is a monoclonal antibody produced by injecting HER-2 antigen",
+      "It is a polyclonal antibody",
+      "It is a monoclonal antibody containing only human component"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Trastuzumab is a humanized monoclonal antibody against the extracellular domain of HER2/neu.\n• In humanized antibodies, framework regions are identical to human antibodies (95% human component), except the complementary region of the variable chain.\n• It is indicated for adjuvant therapy in early and metastatic HER-2 positive breast cancer."
+  },
+  {
+    "id": 5,
+    "question": "A patient was diagnosed with HER2/neu positive breast cancer and was started on adjuvant therapy with trastuzumab. Which of the following is the most serious and dose-limiting toxicity of this drug?",
+    "options": [
+      "Nephrotoxicity",
+      "Neurotoxicity",
+      "Cardiotoxicity",
+      "Ototoxicity"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The most serious toxicity of trastuzumab is cardiac failure, which can be disabling or fatal.\n• Cardiotoxicity is caused by the interruption of HER2/4 heterodimer signaling in cardiomyocytes, essential for contractile function.\n• Baseline ECG and ejection fraction should be monitored, and clinical follow-up is necessary for signs of CHF."
+  },
+  {
+    "id": 6,
+    "question": "A patient diagnosed with wet age-related macular degeneration is being administered ranibizumab intravitreally. All of the following are known side effects of the drug, except ______.",
+    "options": [
+      "Eye pain",
+      "Fall in IOP",
+      "Conjunctival hemorrhage",
+      "Floaters"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Ranibizumab is associated with a rise in intraocular pressure (IOP), not a fall.\n• It is a monoclonal antibody directed against VEGF-A and is indicated in wet age-related macular degeneration to inhibit VEGF-A induced ocular neovascularization."
+  },
+  {
+    "id": 7,
+    "question": "Which among the following is the monoclonal antibody that is targeted specifically against VEGFR?",
+    "options": [
+      "Bevacizumab",
+      "Ranibizumab",
+      "Ramucirumab",
+      "Aflibercept"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Ramucirumab is a monoclonal antibody that binds to VEGFR-2 and inhibits the binding of VEGFR ligands.\n• Bevacizumab, aflibercept, and ranibizumab are monoclonal antibodies against VEGF ligands, not the receptor itself."
+  },
+  {
+    "id": 8,
+    "question": "Rituximab is not used in which of the following conditions?",
+    "options": [
+      "Non-Hodgkin lymphoma",
+      "Paroxysmal nocturnal hemoglobinuria",
+      "Rheumatoid arthritis",
+      "Systemic lupus erthematosis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Rituximab is used in CLL, Autoimmune hemolytic anemia, Non-Hodgkin lymphoma, TTP, autoimmune conditions like RA, SLE, and ITP, but not in paroxysmal nocturnal hemoglobinuria.\n• It is a chimeric monoclonal antibody targeted against the CD20 receptor on B lymphocytes."
+  },
+  {
+    "id": 9,
+    "question": "A 70-year-old man is found to have leukocytosis on his yearly health check-up. Further evaluation led to a diagnosis of chronic lymphocytic leukemia. Immunophenotyping was positive for CD52. Which is the monoclonal antibody indicated in this condition?",
+    "options": [
+      "Rituximab",
+      "Alemtuzumab",
+      "Cetuximab",
+      "Obinutuzumab"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Alemtuzumab is a humanized monoclonal antibody against CD52 indicated in the management of chronic lymphocytic leukemia (CLL).\n• Rituximab and obinutuzumab are directed against CD20."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following monoclonal antibodies is not a HER1 inhibitor?",
+    "options": [
+      "Pertuzumab",
+      "Cetuximab",
+      "Necitumumab",
+      "Panitumumab"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Pertuzumab is a monoclonal antibody against the HER2 receptor, not HER1.\n• Monoclonal antibodies against EGFR (HER1) include cetuximab, panitumumab, and necitumumab."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following is a monoclonal antibody directed against PDGFR-alpha?",
+    "options": [
+      "Panitumumab",
+      "Pertuzumab",
+      "Cetuximab",
+      "Olaratumab"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Olaratumab is a monoclonal antibody directed against PDGFR-alpha, blocking ligand-mediated receptor activation.\n• It is indicated along with doxorubicin for adult patients with soft tissue sarcoma."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following is a bispecific monoclonal antibody?",
+    "options": [
+      "Daratumumab",
+      "Alemtuzumab",
+      "Blinatumomab",
+      "Panitumumab"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Blinatumomab is a bispecific monoclonal antibody that simultaneously binds to CD3 on T cells and CD19 on B cells, linking them to exert cytotoxic activity against CD19 B cells."
+  },
+  {
+    "id": 13,
+    "question": "A 40-year-old man who presented with fever, night sweats and weight loss was evaluated and diagnosed with diffuse large B-cell lymphoma. Which of the following is a radioimmunoconjugate that can be used in this condition?",
+    "options": [
+      "Gemtuzumab ozogamicin",
+      "Brentuximab vedotin",
+      "Denileukin diftitox",
+      "Ibritumomab tiuxetan"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Ibritumomab tiuxetan is a radioimmunoconjugate approved for use in non-Hodgkin's lymphoma, including diffuse large B-cell lymphoma.\n• It consists of an anti-CD20 monoclonal antibody attached to radioactive yttrium-90 via the tiuxetan chelator."
+  },
+  {
+    "id": 14,
+    "question": "What is basiliximab?",
+    "options": [
+      "IL-1 receptor antagonist",
+      "Anti-CD3 antibody",
+      "IL-2 receptor antagonist",
+      "TNF inhibitor"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Basiliximab exhibits a high affinity towards the IL-2 receptor and inhibits it, functioning as an anti-CD25 monoclonal antibody.\n• It is used to prevent transplant rejection reactions."
+  },
+  {
+    "id": 15,
+    "question": "A 2-year-old girl was brought to the hospital by her mother with complaints of abdominal pain and diarrhea. Examination revealed a palpable abdominal mass. Investigations showed elevated levels of urinary homovanillic acid and vanillyl mandelic acid. The lesion could not be completely resected during surgery and histopathology findings are shown in the image. Which of the following is a monoclonal antibody approved for use in this condition?",
+    "options": [
+      "Alirocumab",
+      "Alemtuzumab",
+      "Dinutuximab",
+      "Denosumab"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The case and findings point towards paediatric neuroblastoma (small round blue tumor cells with Homer-Wright pseudorosettes).\n• Dinutuximab is a monoclonal antibody against the glycolipid GD2, which is expressed on neuroblastoma cells and approved for this condition.",
+    "image": "/images/pharmacology/ch66_fig1.png"
+  },
+  {
+    "id": 16,
+    "question": "Which of the following drugs is recently approved for the treatment of colorectal cancer arising through Lynch Syndrome?",
+    "options": [
+      "Ipilimumab",
+      "Nivolumab",
+      "Pembrolizumab",
+      "Atezolizumab"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Pembrolizumab is an immune checkpoint inhibitor (humanized IgG4-kappa monoclonal antibody against PD-1) approved for colorectal cancer arising through Lynch syndrome due to impaired DNA mismatch repair."
+  },
+  {
+    "id": 17,
+    "question": "Pembrolizumab is not approved for use in which of the following malignancies?",
+    "options": [
+      "Non-metastatic small cell lung cancer",
+      "Metastatic squamous cell lung cancer",
+      "Refractory classical hodgkin's lymphoma",
+      "Urothelial cancer"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Pembrolizumab is not approved for non-metastatic small-cell lung cancer, though it is approved for metastatic small cell lung cancer (SCLC)."
+  },
+  {
+    "id": 18,
+    "question": "Which among the following is the Interleukin-5 antagonist indicated in the management of asthma?",
+    "options": [
+      "Omalizumab",
+      "Lebrikizumab",
+      "Reslizumab",
+      "Atezolizumab"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Reslizumab is a monoclonal antibody against interleukin-5 approved for use in severe asthma.\n• Omalizumab is an anti-IgE antibody, and lebrinkizumab targets IL-13."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following is the monoclonal antibody developed against Bacillus anthracis?",
+    "options": [
+      "Alemtuzumab",
+      "Omalizumab",
+      "Obiltoxaximab",
+      "Abciximab"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Obiltoxaximab is a monoclonal antibody directed against the protective antigen of Bacillus anthracis.\n• It is used in the treatment and prophylaxis of inhalational anthrax in combination with appropriate antibacterial drugs."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following is an immune checkpoint inhibitor?",
+    "options": [
+      "Alemtuzumab",
+      "Denosumab",
+      "Durvalumab",
+      "Abciximab"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Durvalumab is an immune checkpoint inhibitor that acts as an antagonist of PD-L1.\n• PD-L1 is a protein-ligand present on antigen-presenting cells, T cells, B cells, and certain cancer cells.\n• Blocking these proteins releases the immune system's brake, allowing T cells to more efficiently target and destroy cancer cells."
+  },
+  {
+    "id": 21,
+    "question": "A patient with rheumatoid arthritis has inadequate disease control with methotrexate. Which Janus kinase inhibitor can you add to his treatment regimen?",
+    "options": [
+      "Ruxolitinib",
+      "Baricitinib",
+      "Dasatinib",
+      "Ponatinib"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Baricitinib is an oral Janus kinase (JAK) inhibitor approved for the management of moderate-to-severe rheumatoid arthritis inadequate to methotrexate.\n• Other approved oral JAK inhibitors for rheumatoid arthritis include tofacitinib.\n• Ruxolitinib is used for myelofibrosis, polycythemia vera, and graft-versus-host disease, while dasatinib and ponatinib are BCR-ABL inhibitors for CML."
+  },
+  {
+    "id": 22,
+    "question": "A patient has presented to the OPD with raised erythematous plaques on his arms and torso covered in silvery scales. You decide to prescribe a monoclonal antibody targeting interleukin-23 for treatment. Identify this drug.",
+    "options": [
+      "Secukinumab",
+      "Ixekizumab",
+      "Brodalumab",
+      "Tildrakizumab"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The presentation described is characteristic of chronic plaque psoriasis.\n• Tildrakizumab is a monoclonal antibody directed against IL-23, which is involved in inflammatory and immune responses, and is indicated for moderate-to-severe plaque psoriasis.\n• Secukinumab, ixekizumab, and brodalumab target IL-17A or its receptor."
+  },
+  {
+    "id": 23,
+    "question": "Dupilumab is indicated in the management of _______.",
+    "options": [
+      "Resistant osteoporosis",
+      "Moderate atopic dermatitis",
+      "Guttate psoriasis",
+      "Severe rheumatoid arthritis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Dupilumab is indicated for the treatment of moderate-to-severe atopic dermatitis.\n• It inhibits interleukins IL-4 and IL-13, which are crucial for the cascade leading to the release of proinflammatory cytokines, chemokines, and IgE."
+  }
+]

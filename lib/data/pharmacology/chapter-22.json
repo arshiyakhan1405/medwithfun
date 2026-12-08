@@ -1,0 +1,170 @@
+[
+  {
+    "id": 1,
+    "question": "Which is a mood stabiliser with an anti-suicidal role?",
+    "options": [
+      "Carbamazepine",
+      "Lamotrigine",
+      "Lithium",
+      "Valproate"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Lithium is a well-established mood stabilizer with a proven anti-suicidal role in mood disorders. Maintenance treatment with lithium decreases the rate of suicide compared to other mood stabilizers."
+  },
+  {
+    "id": 2,
+    "question": "A 25-year-old man is brought to the psychiatry OPD by his mother with complaints that he has been behaving aggressively for the last 10 days. He believes he owns the biggest automobile company in the world and talks about how his made-up company will put satellites into space someday. She also says that he sleeps for only 3 hours a day. Which of the following drugs cannot be used to treat this patient?",
+    "options": [
+      "Sodium valproate",
+      "Lamotrigine",
+      "Carbamazepine",
+      "Lithium"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The patient presents with acute mania. Lamotrigine is used for the maintenance phase of bipolar disorder, not for acute mania, because it requires slow titration to minimize the risk of Stevens-Johnson syndrome."
+  },
+  {
+    "id": 3,
+    "question": "A patient is being treated with lithium for manic-depressive psychosis. Which of the following is true about the use of this drug?",
+    "options": [
+      "Can be given alone for acute episodes",
+      "Serum concentration monitoring is not used for dose adjustment",
+      "Cause benign and reversible flattening of T wave on ECG",
+      "Causes significant weight loss"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Prolonged use of lithium can cause benign and reversible flattening or inversion of T waves on ECG. Lithium is usually not given alone for acute mania due to its delayed onset, has a narrow therapeutic index requiring serum monitoring, and causes significant weight gain rather than weight loss."
+  },
+  {
+    "id": 4,
+    "question": "A patient on lithium therapy is diagnosed to be hypertensive. Which of the following antihypertensive drugs is contraindicated here?",
+    "options": [
+      "Clonidine",
+      "Beta blockers",
+      "Calcium channel blockers",
+      "Thiazide diuretics"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Thiazide diuretics are contraindicated in patients on lithium therapy because they cause significant reductions in renal lithium clearance, leading to toxic serum lithium levels."
+  },
+  {
+    "id": 5,
+    "question": "A patient with a history of mania, on lithium therapy, is brought with complaints of vomiting and multiple episodes of diarrhea. On examination, coarse tremors and an ataxic gait are noted. What is the expected level of serum lithium in this patient?",
+    "options": [
+      "> 1.2 mEq/L",
+      "> 0.8 mEq/L",
+      "> 1.5 mEq/L",
+      "> 0.5 mEq/L"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Toxic effects of lithium usually start manifesting when serum levels exceed 1.5 mEq/L. Symptoms of acute intoxication include vomiting, profuse diarrhea, coarse tremors, ataxia, and confusion."
+  },
+  {
+    "id": 6,
+    "question": "At what serum lithium levels would you consider dialysis in acute lithium toxicity?",
+    "options": [
+      "> 2.0 mEq/L",
+      "> 4.0 mEq/L",
+      "> 3.0 mEq/L",
+      "> 1.5 mEq/L"
+    ],
+    "correctAnswer": 1,
+    "explanation": "In acute overdoses, hemodialysis is indicated when the serum lithium level is greater than 4.0 mEq/L or in patients exhibiting severe symptoms of toxicity, whereas clinical toxicity signs typically appear above 1.5 mEq/L."
+  },
+  {
+    "id": 7,
+    "question": "Patients with which of the following conditions do not warrant lithium therapy?",
+    "options": [
+      "Chemotherapy induced neutropenia",
+      "Major depression",
+      "Vasculogenic headache",
+      "Generalised anxiety disorder"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Lithium is not indicated in generalized anxiety disorder. Primary indications include bipolar disorder, and it may be used as an adjuvant in unipolar depression, leukopenia/agranulocytosis recovery, and certain cluster headaches."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following must be administered initially in patients with acute mania with psychotic features?",
+    "options": [
+      "Lithium",
+      "Olanzapine",
+      "Carbamazepine",
+      "Sodium valproate"
+    ],
+    "correctAnswer": 1,
+    "explanation": "In acute mania, atypical antipsychotics like olanzapine are used initially for rapid control of psychosis because the therapeutic onset of lithium, carbamazepine, and valproic acid is delayed."
+  },
+  {
+    "id": 9,
+    "question": "A patient with mania has been initiated on lithium therapy. While counseling the patient about the medication, which of the following effects do you mention as the most common CNS adverse effect?",
+    "options": [
+      "Ataxia",
+      "Slurred speech",
+      "Fine tremors",
+      "Coarse tremors"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Fine postural hand tremors are the most common CNS adverse effect of lithium within the therapeutic dose range. Coarse tremors are seen in lithium toxicity."
+  },
+  {
+    "id": 10,
+    "question": "A patient on chronic lithium therapy is diagnosed to have hypothyroidism. What should be the next course of action?",
+    "options": [
+      "Stop lithium immediately and start exogenous thyroid replacement",
+      "Stop lithium immediately and wait for normalisation of thyroid status",
+      "Continue lithium along with exogenous thyroid replacement",
+      "Decrease the dose of lithium and wait for normalisation of thyroid status"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Hypothyroidism induced by lithium therapy should be managed by continuing lithium while providing exogenous thyroid hormone replacement. It is not an absolute indication to discontinue lithium."
+  },
+  {
+    "id": 11,
+    "question": "A 34-year-old woman presents with complaints of increased frequency of urination and fatigue. She gives a history of lithium intake for bipolar mood disorder for the past 6 years. On investigations, her serum osmolality was 300 mOsm/L and urine osmolality was 250 mOsm/L. Which of the following drugs is used to treat this patient?",
+    "options": [
+      "Amiloride",
+      "Demeclocycline",
+      "Thiazide diuretics",
+      "Indomethacin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical presentation of increased urination and fatigue with high serum osmolality and low urine osmolality indicates nephrogenic diabetes insipidus induced by lithium.\n• Amiloride is the drug of choice as it blocks the entry of lithium ions through epithelial sodium channels (ENaC) in the collecting ducts.\n• Thiazide diuretics and loop diuretics have different mechanisms or roles and are not the primary treatment of choice for this condition."
+  },
+  {
+    "id": 12,
+    "question": "A female patient is on first-line pharmacological therapy for bipolar disorder for 6 months. She is fasting for a few days due to religious reasons and presented with seizures, coarse tremors, confusion, and weakness of limbs. Which of the following investigations should be done to help diagnose her condition?",
+    "options": [
+      "Serum potassium level",
+      "Serum lithium level",
+      "ECG",
+      "MRI"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The patient's symptoms of confusion, coarse tremors, and seizures are classic features of acute lithium toxicity.\n• Fasting or dehydration leads to decreased sodium and increased lithium reabsorption in the proximal tubules, predisposing the patient to toxicity.\n• Measuring serum lithium levels is essential to confirm the diagnosis."
+  },
+  {
+    "id": 13,
+    "question": "A 28-year-old woman on lithium therapy now presents with a positive urine pregnancy test. Which of the following teratogenic effects can be expected in the fetus?",
+    "options": [
+      "Cardiac defects",
+      "Facial defects",
+      "CNS defects",
+      "Urogenital defects"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Lithium exposure during pregnancy is associated with an increased risk of congenital abnormalities.\n• The classic cardiac defect associated with lithium use in the first trimester is Ebstein's anomaly.\n• Ebstein's anomaly classically presents with a box-shaped heart on radiological imaging."
+  },
+  {
+    "id": 14,
+    "question": "Which drug, when given to a mother in her third trimester of pregnancy, would result in the following finding in her newborn?",
+    "options": [
+      "Venlafaxine",
+      "Diazepam",
+      "Promethazine",
+      "Clozapine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Benzodiazepines administered during the third trimester of pregnancy can lead to 'floppy baby syndrome' in the newborn.\n• Floppy baby syndrome is characterized by neonatal hypotonia, hypothermia, respiratory depression, and lethargy due to withdrawal or drug effect.\n• First trimester exposure to benzodiazepines is classically associated with cleft palate and gastrointestinal anomalies."
+  }
+]

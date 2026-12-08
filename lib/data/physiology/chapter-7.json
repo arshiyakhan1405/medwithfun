@@ -1,0 +1,423 @@
+[
+  {
+    "id": 1,
+    "question": "All of the following are the connective tissue layers of the skeletal muscle except",
+    "options": [
+      "Endomysium",
+      "Sarcolemma",
+      "Perimysium",
+      "Epimysium"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Sarcolemma is the cell membrane of the skeletal muscle fiber rather than a connective tissue layer.\n• Connective tissue layers surrounding skeletal muscles include the endomysium, perimysium, and epimysium."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following is a regulatory muscle protein?",
+    "options": [
+      "Actin",
+      "Tropomodulin",
+      "Tropomyosin",
+      "Dystrophin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Tropomyosin is a key regulatory protein in muscle contraction that blocks myosin-binding sites on actin.\n• Actin and myosin are contractile proteins, while dystrophin provides structural support."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following does not belong to dystrophin-glycoprotein complex?",
+    "options": [
+      "Perlecan",
+      "Dystrophin",
+      "Dystroglycan",
+      "Sarcoglycan"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Perlecan is a large extracellular matrix proteoglycan involved in tissue development, not part of the dystrophin-glycoprotein complex.\n• The dystrophin-glycoprotein complex includes dystrophin, dystroglycans, and sarcoglycans to stabilize the sarcolemma."
+  },
+  {
+    "id": 4,
+    "question": "Thin filaments consists of all of the following except",
+    "options": [
+      "Actin",
+      "Myosin",
+      "Troponin",
+      "Tropomyosin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Myosin is the primary component of thick filaments, not thin filaments.\n• Thin filaments are composed of actin, troponin, and tropomyosin."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following proteins is present in skeletal muscles, but absent in a smooth muscle?",
+    "options": [
+      "Troponin",
+      "Tropomyosin",
+      "Actin",
+      "Myosin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Troponin is present in skeletal and cardiac muscle but absent in smooth muscle.\n• Smooth muscle utilizes calmodulin instead of troponin for calcium-mediated regulation."
+  },
+  {
+    "id": 6,
+    "question": "Myosin filament has a fixed length of",
+    "options": [
+      "16 nanometers",
+      "1.6 micrometers",
+      "1.6 nanometers",
+      "16 micrometers"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The total length of each myosin (thick) filament is uniform and measures approximately 1.6 micrometers."
+  },
+  {
+    "id": 7,
+    "question": "The thick filament is made up of 1. Heavy chain of myosin 2. Light chain of myosin 3. Dystrophin 4. Titin",
+    "options": [
+      "1, 3 and 4",
+      "2, 3 and 4",
+      "1 and 2",
+      "3 and 4"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Thick filaments (myosin) are composed of myosin heavy chains and myosin light chains.\n• Dystrophin and titin are separate structural proteins and do not make up the thick filament itself."
+  },
+  {
+    "id": 8,
+    "question": "Pseudo H zone in a sarcomere extends between the",
+    "options": [
+      "Two Z lines",
+      "Two I bands",
+      "Two sides of M line",
+      "A and I band"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The pseudo H zone is the lighter region located on either side of the M line within the H band due to the absence of myosin cross-bridges."
+  },
+  {
+    "id": 9,
+    "question": "A cross-sectional view of a skeletal muscle fiber through the H zone would reveal the presence of",
+    "options": [
+      "Actin and Titin",
+      "Actin and Myosin",
+      "Myosin only",
+      "Actin only"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• In the H zone, thin (actin) filaments do not overlap with thick filaments during rest.\n• Therefore, a cross-section through the H zone reveals only thick (myosin) filaments."
+  },
+  {
+    "id": 10,
+    "question": "The titin protein present in the muscle fiber binds",
+    "options": [
+      "The tail ends of actin filaments to Z disc",
+      "The head ends of myosin filaments to the Z disc",
+      "The tail ends of myosin filaments to M disc",
+      "The myofibrils to each other, and also to the cell membrane"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Titin is a giant elastic protein that spans from the M line to the Z disc and anchors the head/thick myosin filaments to the Z disc.\n• It provides passive elasticity and maintains structural alignment within the sarcomere."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following is the constituent of the marked area in the electron microscopic picture of muscle?",
+    "options": [
+      "Alpha actinin",
+      "Actin",
+      "Titin",
+      "Tropomyosin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Alpha-actinin is the primary structural protein found at the Z-disc, anchoring actin filaments.\n• The marked region points to the Z-line in the electron micrograph.",
+    "image": "/images/physiology/ch7_fig1.png"
+  },
+  {
+    "id": 12,
+    "question": "Muscle myosin and actin filaments are kept in place by ______",
+    "options": [
+      "Tropomyosin",
+      "Troponin",
+      "Actinin",
+      "Titin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The side-by-side arrangement of myosin and actin filaments in the sarcomere is maintained by the structural and elastic protein titin.\n• Titin acts as a molecular spring that anchors the myosin thick filament to the Z disc.\n• It provides structural integrity, elasticity, and prevents overstretching of the sarcomere during muscle contraction and relaxation."
+  },
+  {
+    "id": 13,
+    "question": "Choose the true statement regarding the sarcomere in skeletal muscle.",
+    "options": [
+      "Desmin binds Z line to sarcoplasmic reticulum",
+      "Actinin binds M line to actin",
+      "Titin binds M line to z line",
+      "The length of myosin changes with contraction"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Titin is a giant structural protein that spans from the M line to the Z line, forming scaffolding and providing elasticity to the sarcomere.\n• Desmin binds the Z line to the sarcolemma (not the sarcoplasmic reticulum).\n• Alpha-actinin binds the Z line to actin (not the M line).\n• The length of myosin (thick filaments) remains constant during muscle contraction; instead, the zones of overlap change."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following occurs during skeletal muscle contraction?",
+    "options": [
+      "A band shorten",
+      "Both H and I band shorten",
+      "Both A and I band shorten",
+      "Both A and H band shorten"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• During skeletal muscle contraction, thin filaments slide over thick filaments (sliding filament theory).\n• The I band (isotropic band containing only thin filaments) and the H zone (containing only thick filaments) both shorten as the Z lines are pulled closer together.\n• The A band (anisotropic band corresponding to the length of the thick filaments) remains constant in length throughout contraction."
+  },
+  {
+    "id": 15,
+    "question": "The cross-bridges of the sarcomere in skeletal muscle are made up of ______.",
+    "options": [
+      "Titin",
+      "Myosin",
+      "Troponin",
+      "Tropomyosin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Muscle cross-bridges are formed by the globular heads of myosin molecules extending outward to interact with actin filaments.\n• When an action potential triggers calcium release, calcium binds to troponin C and moves tropomyosin away from the myosin-binding sites on actin.\n• Myosin heads then bind to actin, tilt to execute the power stroke, and break away through ATP hydrolysis to generate force."
+  },
+  {
+    "id": 16,
+    "question": "ATPase activity is present in ______.",
+    "options": [
+      "Myosin Head",
+      "Myosin Tail",
+      "Actin filaments",
+      "Desmin filaments"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The myosin head functions as an adenosine triphosphatase (ATPase) enzyme essential for muscle contraction.\n• Before contraction begins, the myosin head binds ATP and immediately cleaves it into ADP and an inorganic phosphate ion, which remain bound to the head to power the cross-bridge cycle."
+  },
+  {
+    "id": 17,
+    "question": "Myosin head detaches from actin by which of the following mechanism?",
+    "options": [
+      "Binding of ATP",
+      "Entry of calcium into sarcoplasmic reticulum",
+      "Change in troponin C configuration",
+      "Release of ADP and Pi"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The binding of a new ATP molecule to the free site on the myosin head causes the detachment of the myosin head from the thin actin filament.\n• Hydrolysis of this bound ATP subsequently provides energy for the recovery stroke and repositioning of the myosin head."
+  },
+  {
+    "id": 18,
+    "question": "In human skeletal muscles, calcium ions are stored in?",
+    "options": [
+      "Terminal cistern",
+      "Sarcolemma",
+      "Transverse tubules",
+      "All are correct"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Calcium ions are primarily stored in the terminal cisterns of the sarcoplasmic reticulum in skeletal muscle cells.\n• Terminal cisterns are enlarged lateral sacs of the sarcoplasmic reticulum that release stored calcium upon depolarization and arrival of the action potential via T-tubules."
+  },
+  {
+    "id": 19,
+    "question": "All of the following are true about excitation-contraction coupling in skeletal muscle except that ______",
+    "options": [
+      "Acetylcholine is released at the nerve terminal.",
+      "Ca2+ is released from sarcoplasmic reticulum during contraction.",
+      "Ca2+ is pumped back into sarcoplasmic reticulum during relaxation.",
+      "Ca2+ binds to tropomyosin to initiate muscle contraction."
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Calcium ions bind to troponin C (specifically not tropomyosin) to initiate muscle contraction by uncovering the myosin-binding sites on actin.\n• Acetylcholine release, calcium release from the sarcoplasmic reticulum during contraction, and calcium reuptake via SERCA pumps during relaxation are all correct steps of excitation-contraction coupling."
+  },
+  {
+    "id": 20,
+    "question": "A skeletal muscle contraction ends when ______.",
+    "options": [
+      "Ions move out of the cytoplasm",
+      "Ach is metabolised at the Neuromusclular junction (NMR)",
+      "Decreased calcium outside the sarcoplasmic reticulum",
+      "Myosin filaments are degraded"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Muscle relaxation occurs when the concentration of calcium ions in the cytoplasm (sarcoplasm) is significantly lowered by SERCA pumps actively re-sequestering calcium back into the sarcoplasmic reticulum.\n• Once cytosolic calcium levels decrease sufficiently, interactions between actin and myosin cease and the muscle relaxes."
+  },
+  {
+    "id": 21,
+    "question": "A bodybuilder is regularly working out in a gym. Which of the following is true regarding total heat production during muscle contraction?",
+    "options": [
+      "Activation heat is produced when a muscle is contracting",
+      "Initial heat produced is due to the basal metabolic processes.",
+      "Relaxation heat is present in both isotonic and isometric contractions",
+      "Recovery heat of muscle is greater than the initial heat"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Activation heat is the heat produced by a muscle whenever it contracts.\n• Resting heat is produced by basal metabolic processes at rest.\n• Initial heat comprises activation heat and shortening/relaxation heat produced during contraction.\n• Recovery heat is due to oxidative processes restoring the muscle to its precontraction state and is roughly equal to the initial heat."
+  },
+  {
+    "id": 22,
+    "question": "In a 100-m dash, most of the energy consumed by skeletal muscles to replenish ATP is derived from ______",
+    "options": [
+      "Phosphocreatine",
+      "Aerobic glycolysis",
+      "Oxidation of Fatty acids",
+      "None of the above"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• In short, high-intensity exercises such as a 100-meter dash lasting about 10 seconds, roughly 85% of energy consumed is derived anaerobically via phosphocreatine.\n• Phosphocreatine is rapidly hydrolyzed to creatine and phosphate groups to quickly regenerate ATP stores in muscle cells."
+  },
+  {
+    "id": 23,
+    "question": "The length of the muscle fiber at the onset of contraction which is required to attain the maximum active tension is known as",
+    "options": [
+      "Equilibrium Length",
+      "Resting Length",
+      "Initial length",
+      "Overlapping Length"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Resting length is the optimal length of a muscle fiber (approximately 2 micrometers in humans) prior to contraction.\n• At this length, there is an optimal overlap between actin and myosin filaments, allowing the maximum possible number of cross-bridge binding sites to form and generate maximum active tension upon stimulation."
+  },
+  {
+    "id": 24,
+    "question": "All of the following are true regarding the resting length of a muscle fiber except _______.",
+    "options": [
+      "There are maximum cross-bridges between actin and myosin",
+      "The passive tension is maximum",
+      "The resting length is around 2µm in humans",
+      "The velocity of contraction is maximum for any given load"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Passive tension is the tension in a muscle when it is not stimulated and is not at its maximum at the resting length.\n• At the resting length (around 2µm in humans), there is optimal overlap between actin and myosin filaments, producing maximum active tension and maximal cross-bridge formation.\n• The velocity of contraction is also maximal at the resting length for any given load."
+  },
+  {
+    "id": 25,
+    "question": "Active tension in a muscle depends upon which of the following?",
+    "options": [
+      "Number of muscle fibres",
+      "Number of motor units recruited",
+      "Aerobic capacity of muscle",
+      "Action potential amplitude"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Active tension in a muscle depends directly on the number of motor units recruited (and thus the number of active muscle fibers and cross-bridges formed).\n• Other factors affecting active tension include action potential frequency, fiber length, fiber diameter, and fatigue."
+  },
+  {
+    "id": 26,
+    "question": "Which of the following have the maximum density of white muscle fibers?",
+    "options": [
+      "Calf muscles",
+      "Extraocular muscles",
+      "Back",
+      "Hip"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Extraocular muscles have the maximum density of white muscle fibers (type IIB).\n• These fibers contract quickly with peak tension attained within 7.5 msec of stimulation."
+  },
+  {
+    "id": 27,
+    "question": "All are true about red muscle fibers except -",
+    "options": [
+      "More mitochondria",
+      "High glycolytic metabolism",
+      "More myoglobin",
+      "More oxidative capacity"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Red muscle fibers are Type 1 muscle fibers characterized by low to moderate glycolytic metabolism and high oxidative capacity.\n• They contain more mitochondria, more myoglobin, and are resistant to fatigue."
+  },
+  {
+    "id": 28,
+    "question": "A motor unit is made up of _______________.",
+    "options": [
+      "All the muscle fibers within a given muscle",
+      "A motor neuron and the muscle fibers it innervates",
+      "All the neurons going into an muscle of the body",
+      "A fascicle and a nerve"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A motor unit consists of a single motor neuron and all the muscle fibers it innervates.\n• The number of muscle fibers per motor unit varies depending on the precision required, ranging from 3-6 in extraocular muscles to up to 600 in large leg or back muscles."
+  },
+  {
+    "id": 29,
+    "question": "Which of the following is correct about the recruitment of fast fatiguable motor unit ?",
+    "options": [
+      "Recruited first",
+      "Recruited last",
+      "During relaxation",
+      "For the less demanding tasks"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Motor units are recruited based on the size principle, starting with small slow (S) units, followed by fatigue-resistant fast (FR) units, and lastly fast fatiguable (FF) units.\n• Fast fatiguable motor units are recruited last for the most demanding, powerful tasks."
+  },
+  {
+    "id": 30,
+    "question": "Twitch of a single muscle fiber is called ______",
+    "options": [
+      "Fibrillation",
+      "Fasciculation",
+      "Myoclonus",
+      "Jerk"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Fibrillation refers to the spontaneous contraction of a single muscle fiber, typically resulting from the denervation of a single motor neuron or its axon.\n• Fasciculation is the jerky, visible contraction of groups of muscle fibers."
+  },
+  {
+    "id": 31,
+    "question": "A scientist found that the latent period of muscle twitch is 10 ms and the contraction period is 40 ms. What is the tetanizing frequency (Hz)?",
+    "options": [
+      "25",
+      "50",
+      "100",
+      "75"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Tetanizing frequency is calculated as 1 / contraction period.\n• Given a contraction period of 40 ms (0.04 s), the tetanizing frequency is 1 / 0.04 s = 25 Hz."
+  },
+  {
+    "id": 32,
+    "question": "Tetanic contraction is due to the accumulation of _______ ions.",
+    "options": [
+      "Na+",
+      "Ca2+",
+      "K+",
+      "Cl-"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Tetanic contraction occurs due to the progressive accumulation of intracellular Ca2+ ions during rapidly repeated stimulation of skeletal muscle.\n• Because the muscle is stimulated before it fully relaxes, calcium is maintained in the sarcoplasm, amplifying contraction force."
+  },
+  {
+    "id": 33,
+    "question": "The function of the Golgi tendon organ is to _________",
+    "options": [
+      "Sense changes in muscle direction",
+      "Sense changes in muscle tension",
+      "Sense changes in position of the muscle",
+      "Sense changes in length of the muscle"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Golgi tendon organs sense changes in muscle tension and mediate the inverse myotatic (lengthening) reflex to prevent muscle tearing or tendon avulsion.\n• Muscle spindles, by contrast, sense changes in muscle length (stretch)."
+  },
+  {
+    "id": 34,
+    "question": "Which of the following statements are correct regarding mechanisms of depolarisation, repolarisation, and hyperpolarisation in a skeletal muscle action potential?",
+    "options": [
+      "2 and 4 are correct",
+      "1, 3, and 5 are correct",
+      "1, 4, and 5 are correct",
+      "2, 4, and 5 are correct"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Motor-neuron discharge causes end-plate potential, triggering an action potential in the muscle fiber when threshold is reached.\n• Depolarization is caused by the activation of voltage-gated sodium channels causing sodium influx.\n• During repolarization, sodium channels close and voltage-gated potassium channels open, causing potassium efflux, which slowly closes and leads to transient hyperpolarisation."
+  },
+  {
+    "id": 35,
+    "question": "Which of the following statements is true about skeletal muscle contraction?",
+    "options": [
+      "2, 3, 4",
+      "3 only",
+      "1, 2, 4",
+      "1, 3, 4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• During skeletal muscle contraction, calcium ions are released from the sarcoplasmic reticulum (specifically statement 3).\n• Excitation-contraction coupling involves motor-neuron release of acetylcholine, generation of an end-plate potential, action potential propagation via T-tubules, release of Ca2+ from terminal cisternae, binding of Ca2+ to troponin C, and cross-bridge cycling."
+  }
+]

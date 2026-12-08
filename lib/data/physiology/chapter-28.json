@@ -1,0 +1,327 @@
+[
+  {
+    "id": 1,
+    "question": "The basal cardiac output in adults is around ______",
+    "options": [
+      "10 litres",
+      "5.5 litres",
+      "7.5 litres",
+      "6.5 litres"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The basal cardiac output in a normal resting adult is approximately 5.5 litres per minute.\n• Cardiac output is determined by multiplying heart rate by stroke volume.\n• In a resting, supine individual, this averages around 5.0 L/min using typical values of 70 mL stroke volume and 72 beats/min heart rate."
+  },
+  {
+    "id": 2,
+    "question": "The cardiac output can be determined by all except:",
+    "options": [
+      "Fick's principle",
+      "Thermodilution",
+      "Echocardiography",
+      "V/Q ratio"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The V/Q ratio is used to assess ventilation-perfusion mismatch in the lungs, not to measure cardiac output.\n• Methods used to determine cardiac output include Fick's principle, dye dilution/thermodilution, Doppler echocardiography, and MRI."
+  },
+  {
+    "id": 3,
+    "question": "Cardiac output in litre per minute divided by heart rate gives ______",
+    "options": [
+      "Mean arterial pressure",
+      "Cardiac index",
+      "Cardiac efficiency",
+      "Stroke volume"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Cardiac output equals heart rate multiplied by stroke volume; therefore, dividing cardiac output by heart rate yields stroke volume.\n• Stroke volume represents the volume of blood pumped out by each ventricle per beat, typically about 70 mL in a resting supine individual."
+  },
+  {
+    "id": 4,
+    "question": "Ejection fraction is",
+    "options": [
+      "SV/ESV",
+      "ESV/EDV",
+      "EDV/SV",
+      "SV/EDV"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Ejection fraction is defined as the stroke volume (SV) divided by the end-diastolic volume (EDV).\n• Normal stroke volume is around 70-90 mL and normal end-diastolic volume is about 130 mL.\n• The resulting fraction is expressed as a percentage, normally around 65%."
+  },
+  {
+    "id": 5,
+    "question": "A patient with cardiac output 5L/min and body surface area 1.7m2. What will be the cardiac index (L/min/m2)?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Cardiac index is defined as cardiac output per minute per square meter of body surface area.\n• Cardiac Index = Cardiac Output / Body Surface Area.\n• Calculation: 5 L/min / 1.7 m2 = 2.94 L/min/m2, which is approximately 3."
+  },
+  {
+    "id": 6,
+    "question": "Volume determining preload is",
+    "options": [
+      "End systolic volume",
+      "Volume of blood in aorta",
+      "Ventricular ejection volume",
+      "End diastolic volume"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Preload is determined by the end-diastolic volume.\n• It represents the initial stretch of the cardiac muscle at the end of diastole, which is directly related to the venous return to the heart."
+  },
+  {
+    "id": 7,
+    "question": "Starling's law implies:",
+    "options": [
+      "Increased heart rate leads to increased cardiac output",
+      "Increased discharge leads to increased cardiac output",
+      "Increased venous return leads to increased cardiac output",
+      "Increased blood pressure leads to increased cardiac output"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Starling's law states that an increase in venous return leads to increased end-diastolic volume, stretching the myocardial fibers and resulting in increased cardiac output.\n• The force of contraction is directly proportional to the initial length of the cardiac muscle fiber."
+  },
+  {
+    "id": 8,
+    "question": "Venous return to the heart during quiet standing is facilitated by all of the following factors except ______.",
+    "options": [
+      "Calf muscle contraction during standing",
+      "Valves in perforators.",
+      "Deep fascia.",
+      "Increased arterial pressure due to gravitation."
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Increased arterial pressure due to gravitation does not facilitate venous return; in fact, gravitational pooling in the lower limbs increases venous pressure and reduces venous return during quiet standing.\n• Factors that do facilitate venous return include skeletal muscle contractions (calf pump), venous valves preventing retrograde flow, and deep fascia providing structural support."
+  },
+  {
+    "id": 9,
+    "question": "When a person changes position from standing to supine, ______",
+    "options": [
+      "Heart rate increases",
+      "Venous return to heart rises immediately",
+      "Cerebral blood flow increases",
+      "Decrease in blood flow to the lung apices"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• When changing from standing to supine, gravitational pooling in the legs is eliminated, causing venous return to the heart to rise immediately.\n• This redistribution equalizes blood volume across the body, increasing central blood volume and stroke volume."
+  },
+  {
+    "id": 10,
+    "question": "A 30-year-old woman has a resting heart rate of 70-beats/min. Her pressure-volume diagram of the left ventricle is given below. What is her cardiac output (in mL/min)? (Point 2 corresponds to 120 ml)",
+    "options": [
+      "2000",
+      "3000",
+      "4900",
+      "7000"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• End-diastolic volume (EDV) from the pressure-volume loop is 120 mL.\n• End-systolic volume (ESV) is 50 mL.\n• Stroke volume (SV) = EDV - ESV = 120 - 50 = 70 mL.\n• Cardiac Output = Heart Rate (HR) × Stroke Volume (SV) = 70 × 70 = 4900 mL/min.",
+    "image": "/images/physiology/ch28_fig1.png"
+  },
+  {
+    "id": 11,
+    "question": "A sister donated one of her kidneys to her brother. What would be the effect on her cardiac output?",
+    "options": [
+      "Decrease",
+      "Increase",
+      "No effect",
+      "Variable effect"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Surgical removal of a kidney removes a parallel vascular circuit, thereby increasing total peripheral vascular resistance.\n• As resistance and afterload increase, the stroke volume decreases.\n• Since Cardiac Output = Heart Rate × Stroke Volume, a decrease in stroke volume leads to a decreased cardiac output."
+  },
+  {
+    "id": 12,
+    "question": "The duration of atrial diastole is _____",
+    "options": [
+      "0.1 sec",
+      "0.3 sec",
+      "0.7 sec",
+      "0.5 sec"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• During a standard 0.8-second cardiac cycle, atrial systole lasts for 0.1 seconds.\n• Atrial diastole comprises the remaining duration of the cardiac cycle, which is 0.7 seconds."
+  },
+  {
+    "id": 13,
+    "question": "The indication of the end of the isovolumetric relaxation phase is when ______",
+    "options": [
+      "Ventricular pressure raise above atrial pressure",
+      "Ventricular pressure falls below atrial pressure",
+      "Ventricular pressure falls below aortic pressure",
+      "ventricular pressure rises above aortic pressure"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Isovolumetric relaxation ends when ventricular pressure drops below atrial pressure.\n• This pressure gradient causes the atrioventricular (AV) valves to open, initiating the ventricular filling phase."
+  },
+  {
+    "id": 14,
+    "question": "During the cardiac cycle, the opening of the aortic valve takes place at the ______",
+    "options": [
+      "End of isovomuterc relaxation.",
+      "Begining of isovolumetric relaxation.",
+      "Begining of isovolumetric contraction.",
+      "End of isovolumetric contraction."
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The aortic valve opens at the end of the isovolumetric contraction phase.\n• When ventricular pressure exceeds aortic pressure, the semilunar valves open to begin ventricular ejection."
+  },
+  {
+    "id": 15,
+    "question": "The effect of increased heart rate on cardiac cycle is that it_____.",
+    "options": [
+      "Decrease the duration of systole and diastole.",
+      "Increase the duration of systole and diastole.",
+      "Decrease the duration of systole more than diastole.",
+      "Decrease the duration of diastole more than systole."
+    ],
+    "correctAnswer": 3,
+    "explanation": "• When heart rate increases, the overall duration of the cardiac cycle shortens.\n• The duration of systole remains relatively constant, so the reduction predominantly affects diastole."
+  },
+  {
+    "id": 16,
+    "question": "Electromechanical systole is the time interval between _______",
+    "options": [
+      "Q wave and T wave",
+      "S wave and T wave",
+      "R wave and first heart sound",
+      "Q wave and second heart sound"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Electromechanical systole is defined as the time interval between the Q wave on the ECG and the second heart sound.\n• Measuring this requires both an electrocardiogram and a phonocardiogram."
+  },
+  {
+    "id": 17,
+    "question": "The pressure-volume curve is shifted to the left in:",
+    "options": [
+      "Aortic regurgitation",
+      "Mitral regurgitation",
+      "Aortic stenosis",
+      "Mitral stenosis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The pressure-volume (PV) loop shifts to the left in conditions like mitral stenosis due to a decreased end-diastolic volume (EDV).\n• Conversely, volume overload shifts the PV loop to the right."
+  },
+  {
+    "id": 18,
+    "question": "Dicrotic notch is caused by _________",
+    "options": [
+      "Closing of mitral valve",
+      "Closing of aortic valve",
+      "Opening of mitral valve",
+      "Opening of aortic valve"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The dicrotic notch is a small transient dip in the arterial pulse wave.\n• It is produced by vibrations set up when the aortic valve abruptly closes at the end of ventricular systole."
+  },
+  {
+    "id": 19,
+    "question": "First heart sound and second heart sound are respectively due to",
+    "options": [
+      "Opening of semilunar and atrioventricular valves",
+      "Closure of semilunar and atrioventricular valves",
+      "Closure of atrioventricular and semilunar valves",
+      "Opening of atrioventricular and semilunar valves"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The first heart sound is produced by the closure of atrioventricular (AV) valves.\n• The second heart sound is produced by the closure of semilunar valves."
+  },
+  {
+    "id": 20,
+    "question": "The fourth heart sound is caused by:",
+    "options": [
+      "Closure of aortic and pulmonary valves",
+      "Vibrations in the ventricular wall during systole",
+      "Ventricular filling",
+      "Closure of mitral and tricuspid valves"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The fourth heart sound is caused by ventricular filling during atrial contraction.\n• It is normally heard just before the first sound when atrial pressure is high or the ventricle is stiff."
+  },
+  {
+    "id": 21,
+    "question": "\"a\" wave on JVP is for",
+    "options": [
+      "Atrial contraction",
+      "Atrial filling",
+      "Ventricular relaxation",
+      "Ventricular filling"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The 'a' wave in jugular venous pressure (JVP) represents right atrial contraction.\n• It is caused by the active contraction of the right atrium pushing blood into the right ventricle."
+  },
+  {
+    "id": 22,
+    "question": "'c' wave in JVP is seen in",
+    "options": [
+      "Iso-volumetric contraction",
+      "Slow filling at end of diastole",
+      "End of systole",
+      "Start of diastole"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The 'c' wave is produced by the bulging of the tricuspid valve into the right atrium during isovolumetric contraction of the right ventricle."
+  },
+  {
+    "id": 23,
+    "question": "The x descent in jugular venous pressure corresponds to ________ phase of the cardiac cycle.",
+    "options": [
+      "Atrial systole",
+      "Ventricular systole",
+      "Ventricular diastole",
+      "Joint diastole"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The x descent in JVP corresponds to the ventricular systole of the cardiac cycle.\n• It occurs due to atrial relaxation and the downward pulling of the tricuspid valve by the contracting ventricle during ejection."
+  },
+  {
+    "id": 24,
+    "question": "C wave of JVP represents:",
+    "options": [
+      "Tricuspid bulge into right atrium during isovolumetric ventricular contraction",
+      "Contraction of right atrium",
+      "Passive filling of right atrium",
+      "Passive emptying of right atrium"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The 'c' wave represents the bulging of the tricuspid valve into the right atrium during isovolumetric contraction of the right ventricle."
+  },
+  {
+    "id": 25,
+    "question": "Reflex responsible for tachycardia during right atrial distension is:",
+    "options": [
+      "J reflex",
+      "Cushing reflex",
+      "Bezold jarisch reflex",
+      "Bainbridge reflex"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The Bainbridge reflex is responsible for increasing heart rate in response to right atrial distension (increased venous return).\n• Stretch receptors in the atria transmit signals via the vagus nerve to the medulla to increase heart rate."
+  },
+  {
+    "id": 26,
+    "question": "Arrange the following events in the sequence in which they occur, after 'p wave' in ECG:",
+    "options": [
+      "1-2-3-4",
+      "1-2-4-3",
+      "3-1-2-4",
+      "1-3-2-4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The P wave in ECG represents atrial depolarization, leading to atrial contraction ('a' wave in JVP).\n• Atrial contraction is followed by the closure of the mitral valve (first heart sound), ventricular repolarization (T wave), and rapid ventricular filling."
+  },
+  {
+    "id": 27,
+    "question": "Cardiac output is increased in:",
+    "options": [
+      "Pregnancy",
+      "Sleep",
+      "Sitting",
+      "Standing"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Cardiac output increases during pregnancy due to increased metabolic demand and blood volume.\n• Conditions like sleep, sitting, and standing typically decrease or maintain basal cardiac output compared to exercise and anxiety."
+  }
+]

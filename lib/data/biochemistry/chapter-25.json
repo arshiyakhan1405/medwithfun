@@ -1,0 +1,338 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is true about DNA?",
+    "options": [
+      "Each nucleotide pair includes two purines.",
+      "The information from DNA is copied in the form of tRNA.",
+      "The nucleotide of one strand binds with the nucleotide of opposite strand.",
+      "Cytosine and uracil differ by one ribose sugar."
+    ],
+    "correctAnswer": 2,
+    "explanation": "• DNA is a polymeric molecule containing genetic information, structured as a double-stranded helix.\n• Each nucleotide pair includes one purine and one pyrimidine.\n• The nucleotides of opposing strands bind together specifically via hydrogen bonds."
+  },
+  {
+    "id": 2,
+    "question": "Identify the marked bond:",
+    "options": [
+      "Ionic bond",
+      "Covalent bond",
+      "Hydrogen bond",
+      "Phosphodiester bond"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The marked bond represents a hydrogen bond linking complementary nitrogenous bases between the two strands of the DNA double helix.\n• Adenine and thymine are linked by two hydrogen bonds, while cytosine and guanine are linked by three.\n• A Beta-N-glycosidic bond links the base to the pentose sugar, and a 3'-5' phosphodiester bond links adjacent nucleotides within the same strand."
+  },
+  {
+    "id": 3,
+    "question": "What is the percentage of cytosine in DNA if the percentage of thymine residues is 28%?",
+    "options": [
+      "22",
+      "28",
+      "36",
+      "44"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• According to Chargaff's rule in cellular DNA, A = T and G = C, meaning purines equal pyrimidines (A + G = C + T).\n• If thymine is 28%, adenine is also 28% (total A + T = 56%).\n• The remaining percentage for guanine + cytosine is 44% (100 - 56). Since guanine equals cytosine, the percentage of cytosine is 44 / 2 = 22%."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following is true about the types of DNA?",
+    "options": [
+      "Z-DNA is a right handed double helix.",
+      "B-DNA is found in conditions of high salt concentration and low humidity.",
+      "A-DNA is found in high humidity and low salt concentration.",
+      "B-DNA is the physiologically most common form"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• There are six main types of DNA: A, B, C, D, E, and Z.\n• Z-DNA is a left-handed double helix with a zigzag conformation, whereas A, B, C, D, and E are right-handed.\n• A-DNA is found in conditions of low humidity and high salt concentration.\n• B-DNA is the physiologically most common form of DNA found under high humidity and low salt concentration."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following is a feature of denatured DNA?",
+    "options": [
+      "Breaking of phosphodiester bond",
+      "Alteration of primary structure",
+      "Increase in viscosity",
+      "Hyperchromicity at 260 nm"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Denaturation or melting of DNA separates the two strands by breaking hydrogen bonds without breaking the phosphodiester bonds or altering the primary structure.\n• As DNA denatures, its viscosity decreases and it exhibits hyperchromicity at 260 nm, which is an increase in UV light absorbance due to the unstacking of nitrogenous bases."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following is not a histone found in nucleosome?",
+    "options": [
+      "H1",
+      "H2A",
+      "H2B",
+      "H3"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Chromatin is formed by nucleosomes containing an octamer core of four major types of histones: H2A, H2B, H3, and H4.\n• These core histones are subject to various post-translational modifications such as acetylation, methylation, phosphorylation, and ADP-ribosylation.\n• H1 is not part of the core octamer; instead, it binds to the linker DNA region between nucleosomes."
+  },
+  {
+    "id": 7,
+    "question": "What is the role of the (H3–H4)2 tetramer in the nucleosome?",
+    "options": [
+      "Central role in the formation of the nucleosome",
+      "Stabilizes the primary particle",
+      "Firmly binds two additional half-turns of DNA",
+      "Stabilize the 30-nm chromatin fiber"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The (H3-H4)2 tetramer plays a central role in the formation of the nucleosome, conferring nucleosome-like properties on DNA.\n• H2A-H2B dimers stabilize the primary particle and firmly bind two additional half-turns of DNA.\n• H1 histone stabilizes the 30-nm chromatin fiber."
+  },
+  {
+    "id": 8,
+    "question": "Which among the following statements is incorrect?",
+    "options": [
+      "Acetylation of H3 and H4 is associated with the activation of gene transcription",
+      "Acetylation of core histones is associated with chromosomal assembly during DNA replication",
+      "ADP-ribosylation of histones is associated with DNA repair",
+      "De-phosphorylation of histone H1 is associated with chromosome condensation during replication"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Phosphorylation (not de-phosphorylation) of histone H1 is associated with chromosome condensation during the replication/mitotic cycle.\n• Acetylation of H3 and H4 correlates with the activation or inactivation of gene transcription.\n• Acetylation of core histones is linked to chromosomal assembly during DNA replication, and ADP-ribosylation is linked to DNA repair."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following statements is true regarding heterochromatin?",
+    "options": [
+      "It is transcriptionally active",
+      "It is less densely packed",
+      "It stains densely",
+      "It is replicated earlier than euchromatin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Heterochromatin is transcriptionally inactive, densely packed, and stains densely compared to euchromatin.\n• The chromatin in heterochromatic regions is often high in mC content (methylated deoxycytidine residues).\n• Euchromatin is generally replicated earlier than heterochromatin."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following is true about DNA organization in chromosomes?",
+    "options": [
+      "Centromere is an adenine-thymine (A–T)-rich region containing repeated DNA sequences",
+      "Telomeres consist of short TTAGGG-rich repeats",
+      "Each sister chromatid contains one dsDNA molecule",
+      "All of the above"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Chromosomes visualized during metaphase consist of identical sister chromatids connected at the centromere.\n• The centromere is an A-T rich region containing repeated DNA sequences, and each sister chromatid contains a single dsDNA molecule.\n• Telomeres at chromosome ends consist of short repeats with the sequence 5'-TTAGGG-3', and their shortening is linked to aging and cancer."
+  },
+  {
+    "id": 11,
+    "question": "What percentage of cellular DNA is in mitochondria?",
+    "options": [
+      "1%",
+      "10%",
+      "0.1%",
+      "20%"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Mitochondria contain approximately 1% of total cellular DNA in the form of small, circular double-stranded DNA molecules.\n• Human mitochondrial DNA (mtDNA) encodes 37 genes including 22 tRNAs, 2 rRNAs, and 13 respiratory chain proteins.\n• mtDNA exhibits maternal non-mendelian inheritance as all mitochondria are contributed by the ovum during fertilization."
+  },
+  {
+    "id": 12,
+    "question": "True regarding mitochondrial DNA is:",
+    "options": [
+      "One set from each parents",
+      "It has a higher mutation rate than nuclear DNA",
+      "It codes for more than 25% of oxidative phosphorylation proteins",
+      "It has 3 X 10^9 base pairs"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Mitochondrial DNA is circular, double-stranded, comprises about 16,569 base pairs (roughly 1% of cellular DNA), and is maternally inherited.\n• It encodes 13 protein subunits of the respiratory chain (out of ~67 total proteins), which accounts for about 20%.\n• mtDNA mutates at a rate 5-10 times higher than that of nuclear DNA."
+  },
+  {
+    "id": 13,
+    "question": "Klenow fragment lacks the activity of",
+    "options": [
+      "3' to 5' Exonuclease",
+      "5' to 3' Exonuclease",
+      "5' to 3' DNA polymerase",
+      "3' to 5' DNA polymerase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• DNA polymerase I possesses both 5' to 3' and 3' to 5' exonuclease activities, alongside 5' to 3' polymerase activity.\n• When the 5' to 3' exonuclease domain is removed by proteolytic cleavage, the remaining fragment is called the Klenow fragment.\n• The Klenow fragment retains polymerase and proofreading (3' to 5' exonuclease) activities but lacks 5' to 3' exonuclease activity."
+  },
+  {
+    "id": 14,
+    "question": "DNA synthesis occurs in which phase?",
+    "options": [
+      "G1 Phase",
+      "G2 Phase",
+      "S Phase",
+      "Go Phase"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• DNA replication in the cell cycle occurs exclusively during the synthesis or S phase.\n• During the S phase, cellular levels of DNA polymerase and associated replication proteins peak to ensure accurate genome duplication.\n• G1 phase involves cell growth and preparation for DNA synthesis, whereas G2 phase prepares the cell for mitosis."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following is not a feature of DNA replication?",
+    "options": [
+      "Semi-discontinuous",
+      "Template independent",
+      "Bidirectional",
+      "RNA primer is required."
+    ],
+    "correctAnswer": 1,
+    "explanation": "• DNA replication is strictly template-dependent, meaning new strands are synthesized using existing strands as templates.\n• It is characterized as semi-conservative, semi-discontinuous, and bidirectional.\n• DNA replication requires an RNA primer and always proceeds in the 5' to 3' direction."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following is true about DNA replication?",
+    "options": [
+      "Replication can occur only from a single stranded DNA template",
+      "Replication can occur only from a double stranded DNA template",
+      "Deoxynucleotide polymerization is catalyzed by helicases",
+      "Only DNA polymerase functions at the replication fork"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• In all cells, DNA replication can occur only from a single-stranded DNA (ssDNA) template.\n• The replication fork requires the concerted action of helicases (to unwind dsDNA), primase (to synthesize RNA primers), and DNA polymerases (for deoxynucleotide polymerization in the 3' to 5' template direction).\n• Multiple enzymes and proteins cooperate at the replication fork."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following initiates local denaturation and unwinding of DNA during replication?",
+    "options": [
+      "Helicase",
+      "Topoisomerase",
+      "Single strand binding protein",
+      "Ori-binding protein"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Local denaturation and unwinding at the origin of replication are initiated by ori-binding proteins (such as DnaA in prokaryotes) that bind to the origin of replication (ori).\n• This binding introduces positive supercoiling and causes local melting at A+T rich DNA unwinding elements (DUE).\n• Helicases then bind to further unwind the DNA, while single-strand binding proteins prevent reannealing."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following is the function of the replication protein-A during eukaryotic DNA replication?",
+    "options": [
+      "Unwinds DNA template at replication fork",
+      "Create a single- or double-stranded break in the helix to add or remove supercoils",
+      "Prevent strands from reannealing",
+      "Catalyzes the formation of a phosphodiester bond within a strand of double-stranded DNA"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Replication protein-A (RPA) acts as a single-stranded DNA-binding protein (SSB) in eukaryotic cells.\n• It binds to ssDNA generated by helicases at the replication fork, preventing strands from reannealing and protecting ssDNA from nucleolytic degradation.\n• Helicase unwinds the template, topoisomerases alter supercoiling, and DNA ligase catalyzes phosphodiester bond formation."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following is synthesized by DNA primase during replication?",
+    "options": [
+      "DNA primer",
+      "RNA primer",
+      "Okazaki fragments",
+      "Leading strand"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• DNA primase synthesizes RNA primers during replication of DNA.\n• DNA polymerases require an RNA primer which is a short double-stranded region consisting of RNA paired to the DNA template.\n• These RNA primers serve as scaffolds to which deoxyribonucleotides are added and are later replaced by DNA."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following is true about DNA polymerase I?",
+    "options": [
+      "It is involved in the creation of okazaki fragments.",
+      "It is found in prokaryotes.",
+      "It synthesises RNA primers.",
+      "It is the primary enzyme of DNA synthesis."
+    ],
+    "correctAnswer": 1,
+    "explanation": "• DNA polymerase I is found in prokaryotes and is involved in recognizing nicks in the phosphate backbone to remove RNA primers and fill gaps.\n• It possesses both 5' to 3' and 3' to 5' exonuclease activity as well as repair functions.\n• DNA polymerase III is the primary enzyme for the synthesis of the leading strand."
+  },
+  {
+    "id": 21,
+    "question": "Which of the following is not a function of the DNA polymerase complex?",
+    "options": [
+      "Chain elongation",
+      "Processing",
+      "Proofreading",
+      "Unwinding of DNA"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• DNA polymerase complexes share key properties including chain elongation, processivity, and proofreading.\n• Unwinding of DNA is not a function of DNA polymerase; it is carried out by the enzyme helicase."
+  },
+  {
+    "id": 22,
+    "question": "Which of the following is two-base alteration DNA damage?",
+    "options": [
+      "Oxidative free-radical formation",
+      "Alkylation of base",
+      "Base-analog incorporation",
+      "Bifunctional alkylating agent cross-linkage"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Bifunctional alkylating agents, such as cyclophosphamide and chlorambucil, contain two reactive sites.\n• They can cause intrastrand and interstrand cross-links between two nucleotides, representing a two-base alteration DNA damage."
+  },
+  {
+    "id": 23,
+    "question": "A patient who has been diagnosed with multiple gastrointestinal polyps and carcinoma, with a positive family history/history of hereditary non-polyposis colon carcinoma has a defect in which of the following?",
+    "options": [
+      "Mismatch repair",
+      "Nucleotide excision repair",
+      "Base excision repair",
+      "Point mutation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Hereditary non-polyposis colon cancer (HNPCC) or Lynch syndrome is associated with a defect in the DNA mismatch repair mechanism.\n• Mismatch repair corrects single-nucleotide mismatches, insertions, and deletions introduced by DNA polymerase during replication.\n• HNPCC is frequently linked to defects in genes such as MLH1 and MSH2."
+  },
+  {
+    "id": 24,
+    "question": "A 10-year-old girl is brought to the dermatologist by her parents. She has many freckles on her face and limbs as shown below. She is also unusually sensitive to sunlight. Early changes of squamous cell carcinomas are also noted on her face. Which of the following processes is most like to be defective in this patient?",
+    "options": [
+      "Defective DNA nucleotide excision repair",
+      "Defective DNA base excision repair",
+      "Defective DNA mismatch repair",
+      "Defective homologous repair"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Photosensitivity, freckling, and skin cancer in a child are classic clinical features of xeroderma pigmentosum.\n• Xeroderma pigmentosum is caused by a defect in the nucleotide excision repair pathway, which normally repairs pyrimidine dimers induced by UV exposure."
+  },
+  {
+    "id": 25,
+    "question": "What is the defective DNA repair mechanism in a patient with SCID?",
+    "options": [
+      "Mismatch repair",
+      "Nucleotide excision repair",
+      "Non-homologous end joining repair",
+      "Homologous recombination"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Severe combined immunodeficiency (SCID) is associated with a defect in the non-homologous end joining (NHEJ) repair pathway.\n• NHEJ is a major pathway for repairing DNA double-stranded breaks and is also crucial for V(D)J recombination in T and B cell diversity."
+  },
+  {
+    "id": 26,
+    "question": "By which mechanism does gene repair occur when mediated by CRISPR-Cas9?",
+    "options": [
+      "Base excision",
+      "Non-homologous end joining",
+      "Homologous end joining",
+      "Mismatch repair"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• CRISPR-Cas9 system introduces double-stranded breaks in target DNA using RNA-guided endonucleases.\n• The cell predominantly repairs these targeted double-stranded breaks using the non-homologous end joining (NHEJ) pathway."
+  },
+  {
+    "id": 27,
+    "question": "Chimeric DNA is associated with:",
+    "options": [
+      "Paternity test",
+      "Maternity test",
+      "Personal identification",
+      "Organ transplantation"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• In organ transplantation, chimeric DNA refers to the mixture of donor and recipient genetic material present when donor cells function within the recipient's body.\n• It is used for long-term monitoring of bone marrow transplant recipients to detect early warning signs of graft failure or rejection."
+  },
+  {
+    "id": 28,
+    "question": "Which of the following is not a true statement regarding telomerase?",
+    "options": [
+      "Has reverse transcriptase activity",
+      "Present only in eukaryotes",
+      "Maintain the chromosome length",
+      "Involved in DNA repair"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Telomerase is a ribonucleoprotein enzyme with reverse transcriptase activity that maintains chromosome length by adding TTAGGG repeats to chromosome ends.\n• It is present exclusively in eukaryotes (as prokaryotic DNA is circular and lacks free ends).\n• Telomerase is not directly involved in general DNA repair processes."
+  }
+]

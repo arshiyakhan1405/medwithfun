@@ -1,0 +1,459 @@
+[
+  {
+    "id": 1,
+    "question": "Each muscle spindle consists of ______ intrafusal fibers.",
+    "options": [
+      "12 to 24",
+      "3 to 12",
+      "1 to 3",
+      "24 to 50"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Each muscle spindle is 3 to 10 millimeters long and contains around 3 to 12 tiny intrafusal muscle fibers attached to the surrounding large extrafusal skeletal muscle fibers. The central portion of each intrafusal fiber lacks actin and myosin filaments and functions as a sensory receptor, while the contracting ends are excited by small gamma motor nerve fibers."
+  },
+  {
+    "id": 2,
+    "question": "Motor supply to muscle spindle is _______",
+    "options": [
+      "I°",
+      "II",
+      "γ",
+      "None"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Muscle spindles receive their own motor supply via gamma (γ) efferent nerve fibers. These fibers belong to Erlanger and Gasser's A-gamma group, measure 3-6 micrometers in diameter, and go exclusively to muscle spindles."
+  },
+  {
+    "id": 3,
+    "question": "Identify the type of nerve fibre in the diagram below.",
+    "options": [
+      "Gamma Neuron",
+      "Alpha Neuron",
+      "Beta Neuron",
+      "Delta Neuron"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The fiber shown in yellow in the diagram innervates the ends of the muscle spindle, identifying it as a gamma motor neuron. Gamma motor neurons originate in the anterior horns of the spinal cord, have an average diameter of 5 micrometers, and help control muscle tone.",
+    "image": "/images/physiology/ch14_fig1.png"
+  },
+  {
+    "id": 4,
+    "question": "Which of the following is false with respect to muscle spindles?",
+    "options": [
+      "The intrafusal and extrafusal fibers are positioned paralleled to each other",
+      "The primary endings of intrafusal fibers are most sensitive to a dynamic response",
+      "Type II nerve fibers do not innervate static nuclear bag fibers",
+      "Two types of γ motor neurons supply the muscle spindle"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Type II nerve fibers (secondary endings) innervate both static nuclear bag fibers and nuclear chain fibers, making the statement that they do not innervate static nuclear bag fibers false."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following is sensed by the nuclear bag fibers?",
+    "options": [
+      "Dynamic length of muscle",
+      "Muscle tension",
+      "Joint position",
+      "None"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Nuclear bag fibers (specifically dynamic nuclear bag fibers) are specialized intrafusal fibers that detect the dynamic length and velocity of change in muscle length via primary (annulospiral) endings."
+  },
+  {
+    "id": 6,
+    "question": "The afferents for deep tendon reflexes innervate ______",
+    "options": [
+      "Dynamic intrafusal fibers",
+      "Golgi tendon organ",
+      "Nuclear bag and chain fibers",
+      "Golgi tendon and muscle spindle"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Deep tendon reflexes (DTRs) are mediated by stretch reflexes where the afferent fibers (Type Ia and Type II) innervate both nuclear bag and nuclear chain fibers of the muscle spindle."
+  },
+  {
+    "id": 7,
+    "question": "Stimulus for stretch reflex is______",
+    "options": [
+      "Passive stretch",
+      "Active stretch",
+      "Both",
+      "None"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The stretch (myotatic) reflex is monosynaptic and is specifically initiated when a skeletal muscle is passively stretched, activating the muscle spindle receptors."
+  },
+  {
+    "id": 8,
+    "question": "Withdrawal reflexes are not____",
+    "options": [
+      "Initiated by nociceptive stimuli",
+      "Prolonged if the stimulus is strong",
+      "An example of a flexor reflex",
+      "Accompanied by the same response on both sides of the body"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Withdrawal reflexes feature reciprocal innervation: ipsilateral flexors contract while extensors relax to pull away from a painful stimulus, whereas on the contralateral side, extensors contract and flexors relax to maintain balance. Thus, the response is not identical on both sides of the body."
+  },
+  {
+    "id": 9,
+    "question": "The maintenance of normal posture depends on_____",
+    "options": [
+      "Integrity of reflex arc",
+      "Muscle power",
+      "Type of muscle fiber",
+      "Joint movement in physiological range"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Postural maintenance against gravity is controlled by higher brain centers, brainstem/cerebellum, and spinal reflex mechanisms, all depending fundamentally on the integrity of the reflex arc."
+  },
+  {
+    "id": 10,
+    "question": "Receptor for inverse stretch reflex_____",
+    "options": [
+      "Muscle spindle",
+      "Extrafusal fiber",
+      "Intrafusal fiber",
+      "Golgi tendon organ"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The Golgi tendon organ acts as the receptor for the inverse stretch reflex (autogenic inhibition), responding to excessive muscle tension caused by either passive stretch or active muscle contraction."
+  },
+  {
+    "id": 11,
+    "question": "The number of muscle fibers per Golgi tendon organ is ___.",
+    "options": [
+      "3-20",
+      "200-300",
+      "50-60",
+      "80-100"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Each Golgi tendon organ is connected in series with a small bundle consisting typically of 3 to 20 skeletal muscle fibers."
+  },
+  {
+    "id": 12,
+    "question": "The inverse stretch reflex_____",
+    "options": [
+      "Occurs when Ia spindle afferents are inhibited",
+      "Is a monosynaptic reflex initiated by activation of the Golgi tendon organ",
+      "Is a disynaptic reflex with a single interneuron inserted between the afferent and efferent limbs",
+      "Is a polysynaptic reflex with many interneurons inserted between the afferent and efferent limbs"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The inverse stretch reflex (Golgi tendon reflex) is disynaptic, featuring one inhibitory interneuron between the Ib afferent fibers from the Golgi tendon organ and the alpha motor neurons supplying the muscle."
+  },
+  {
+    "id": 13,
+    "question": "All of the following are true about withdrawal reflex except ______",
+    "options": [
+      "Diverging circuits to spread the reflex to the necessary muscles for withdrawal are present",
+      "Circuits to inhibit the antagonist muscles, called reciprocal inhibition circuits are present",
+      "Circuits to cause afterdischarge that lasts many fractions of a second after the stimulus is over are present",
+      "The pathways for eliciting the flexor withdrawal reflex pass directly to the anterior motor neurons making it a monosynaptic reflex"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The flexor withdrawal reflex pathway does not pass directly to anterior motor neurons.\n• It is a polysynaptic reflex that involves spinal cord interneurons.\n• Basic circuit types include diverging circuits, reciprocal inhibition circuits, and circuits causing afterdischarge."
+  },
+  {
+    "id": 14,
+    "question": "Muscle tone is maintained by______",
+    "options": [
+      "Golgi tendon organ",
+      "Muscle spindle",
+      "Renshaw cell",
+      "None"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Muscle tone is the resistance of a muscle to stretch.\n• Tonic stretch reflex via muscle spindles and their group Ia/II afferent baseline activity helps control and maintain basic muscle tone."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following is true during initiation of voluntary movements?",
+    "options": [
+      "A degree symbol motor neurons are activated followed by gamma motor neuron",
+      "A gamma motor neurons are activated followed by degree symbol motor neuron",
+      "Both degree symbol and block motor neurons are activated together",
+      "Only degree symbol motor neurons are activated"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Alpha and gamma motor neurons to a given muscle lie close together and are coactivated during many voluntary and involuntary movements.\n• Alpha-gamma coactivation keeps the length of the spindle receptor portion constant during muscle contraction, preventing opposition from the stretch reflex."
+  },
+  {
+    "id": 16,
+    "question": "Righting reflex is_____",
+    "options": [
+      "Stretch reflex",
+      "Postural reflex",
+      "Spinal reflex",
+      "Ocular reflex"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Righting reflexes operate to maintain normal standing posture and keep an animal's head upright.\n• These are a series of responses integrated mainly in the nuclei of the midbrain."
+  },
+  {
+    "id": 17,
+    "question": "In a patient with decerebrate rigidity, on applying pressure on the footpad, extension of that limb occurs. Which of the following statements is false regarding this phenomenon?",
+    "options": [
+      "It is Magnet Reaction",
+      "It is integrated at the Spinal Level",
+      "It helps to prevent falling on that side",
+      "It is a righting reflex integrated at midbrain level"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Pressure on the footpad causing extension in that direction is called the magnet reaction.\n• It is seen in infants and following spinal transection, meaning it is integrated at the spinal level rather than the midbrain level."
+  },
+  {
+    "id": 18,
+    "question": "Pyramids are formed by_____",
+    "options": [
+      "Arcuate nucleus",
+      "Vestibular nuclei",
+      "Interstitials cells of kajal",
+      "Corticospinal tract"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The corticospinal pathways are called pyramidal tracts because of their triangular shape as they pass along the ventral surface of the medulla oblongata."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following is true about corticospinal tract?",
+    "options": [
+      "Mostly crossed",
+      "Uncrossed",
+      "Crossed at midspinal level",
+      "20% crossed"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• About 80% of corticospinal fibers decussate (cross) in the medullary pyramids to form the lateral corticospinal tract.\n• The remaining 20% form the uncrossed ventral corticospinal tract."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following is false regarding the origin of corticospinal tract?",
+    "options": [
+      "Corticospinal tract fibers originate from Betz Cells",
+      "30% from premotor and supplementary motor areas",
+      "40% from somatosensory areas",
+      "90% from the primary motor cortex"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Only about 30% of corticospinal fibers originate from the primary motor cortex, not 90%.\n• 30% originate from premotor and supplementary motor areas, and 40% from somatosensory areas posterior to the central sulcus."
+  },
+  {
+    "id": 21,
+    "question": "Which of the following is not an extrapyramidal tract?",
+    "options": [
+      "Reticulospinal tract",
+      "Rubrospinal tract",
+      "Corticospinal tract",
+      "Vestibulospinal tract"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The corticospinal tract is a pyramidal tract.\n• Pyramidal tracts pass through the medullary pyramids, while all other motor tracts are extrapyramidal."
+  },
+  {
+    "id": 22,
+    "question": "Which pathway is not involved in maintainence of posture?",
+    "options": [
+      "Reticulospinal tract",
+      "Rubrospinal tract",
+      "Tectospinal tract",
+      "Vestibulospinal tract"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The rubrospinal tract is involved in controlling distal muscles for fine, skilled movements rather than posture maintenance.\n• Reticulospinal, vestibulospinal, and tectospinal tracts are involved in posture and medial motor control."
+  },
+  {
+    "id": 23,
+    "question": "Gamma motor neurons are mainly influenced by ______",
+    "options": [
+      "Reticulospinal tract",
+      "Rubrospinal tract",
+      "Tectospinal tract",
+      "Vestibulospinal tract"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Pontine and medullary reticulospinal tracts are involved in maintaining muscle tone, primarily via an input to gamma motor neurons."
+  },
+  {
+    "id": 24,
+    "question": "According to Herrington classification, the decerebrate rigidity is characterized by all except",
+    "options": [
+      "Rigidity occurs in all the muscles of the body",
+      "Increase in the rate of discharge of the block efferent neuron",
+      "Increased excitability of the motor neuron pool",
+      "Decerebration produces no phenomenon akin to spinal shock"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• In decerebrate rigidity, rigidity occurs in extensor muscles of all four extremities, not in all muscles of the body."
+  },
+  {
+    "id": 25,
+    "question": "Which of the following is true for decorticate rigidity?",
+    "options": [
+      "It is produced by the removal of cerebral cortex and basal ganglia",
+      "Flexion of lower limbs and extension of upper limbs occurs",
+      "Rigidity is pronounced",
+      "It is characterized by flexion of upper limbs and extension of lower limbs"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Decorticate rigidity results from removal of the cerebral cortex and is characterized by flexion of upper extremities at the elbow and extensor hyperactivity in lower extremities."
+  },
+  {
+    "id": 26,
+    "question": "Which of the following reflex is absent in a decorticate animal?",
+    "options": [
+      "Righting reflex",
+      "Hopping and Placing Reflex",
+      "Labyrnthine Reflex",
+      "Crossed Extensor Reflex"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The hopping and placing reflexes are absent in a decorticate animal because they require an intact cerebral cortex for integration.\n• Most other basic and lower-level reflexes remain intact below the level of the cortex."
+  },
+  {
+    "id": 27,
+    "question": "Destruction of anterior cerebellum in a decerebrate animal leads to _________.",
+    "options": [
+      "No effect on rigidity",
+      "Increased flexor muscle tone",
+      "Increased rigidity via alpha motor neuron",
+      "Decrease in rigidity"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Removing the anterior lobe of the cerebellum in a decerebrate animal exaggerates extensor muscle hyperactivity (decerebrate rigidity).\n• This cut eliminates cortical and cerebellar inhibition of vestibular nuclei, increasing excitation to vestibulospinal pathways and alpha motor neurons independently of the gamma loop."
+  },
+  {
+    "id": 28,
+    "question": "Upper Motor Neurons (UMN) include ______",
+    "options": [
+      "Pyramidal cells",
+      "Peripheral nerves",
+      "Glial cells",
+      "Anterior horn cells"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Upper motor neurons typically refer to corticospinal and corticobulbar tract neurons that originate in the motor cortex and synapse onto lower motor neurons.\n• This includes giant pyramidal cells (Betz cells) located in the primary motor cortex."
+  },
+  {
+    "id": 29,
+    "question": "A 30-year-old man meets with an accident and develops spinal cord transection. Which of the following features will be seen as a result of pyramidal tract injury below the level of motor decussation?",
+    "options": [
+      "Positive Babinski sign",
+      "Loss of deep tendon reflex",
+      "Loss of proprioception",
+      "Flaccidity"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Cutting the pyramidal tract below the decussation (UMN lesion) causes abnormal extensor plantar response, also known as a positive Babinski sign.\n• While spinal transection initially causes flaccidity and areflexia (spinal shock), chronic features of upper motor neuron lesions include spasticity, hypertonia, and hyperactive deep tendon reflexes."
+  },
+  {
+    "id": 30,
+    "question": "A 36-year-old male patient presented to the ER following a road traffic accident. Which of the following features would not be present if there is a corticospinal tract involvement?",
+    "options": [
+      "Cog-Wheel Rigidity",
+      "Extensor Plantar response",
+      "Spasticity",
+      "Loss of superficial reflex"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Cogwheel rigidity is associated with extrapyramidal tract involvement (e.g., Parkinsonism) rather than pure corticospinal tract lesions.\n• Corticospinal tract injury typically leads to spasticity, loss of superficial reflexes, and an extensor plantar response (Babinski sign)."
+  },
+  {
+    "id": 31,
+    "question": "While exercising, a 42-year-old woman developed sudden onset of tingling in her right leg and an inability to control movement in that limb. A neurologic exam showed a hyperactive knee jerk reflex and a positive Babinski sign. Which of the following is not true regarding her condition?",
+    "options": [
+      "Reflexes can be modified by impulses from various parts of the CNS",
+      "Reflexes may involve simultaneous contraction of some muscles and relaxation of others",
+      "Reflexes are chronically suppressed after spinal cord transection",
+      "Reflexes often occur without conscious perception"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical presentation is suggestive of spinal cord transection or upper motor neuron lesion, which results in hyperactive reflexes rather than chronic suppression.\n• Upper motor neuron lesions lead to spasticity, hypertonia, hyperactive deep tendon reflexes, and a positive Babinski sign."
+  },
+  {
+    "id": 32,
+    "question": "A 50-year-old man with a history of medically controlled atrial fibrillation develops sudden onset weakness in the right side of his body. Which of the following Broadman's area is most likely affected?",
+    "options": [
+      "4",
+      "1,2,3",
+      "5,7",
+      "16,18"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical vignette suggests an acute stroke due to cardioembolic event resulting in contralateral motor weakness (right-sided weakness).\n• The primary motor cortex (M1) is located in the precentral gyrus of the frontal lobe and corresponds to Brodmann area 4."
+  },
+  {
+    "id": 33,
+    "question": "Skilled voluntary movement is initiated by_____",
+    "options": [
+      "Association cortex",
+      "Basal ganglia",
+      "Cerebral cortex",
+      "Cerebellum"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Commands for voluntary movements originate in the cortical association areas before being planned and executed via the motor cortex and corticospinal tracts.\n• The motor cortex serves as the primary pathway for initiating skilled voluntary movement."
+  },
+  {
+    "id": 34,
+    "question": "In the homunculus, which of the following has maximum representation?",
+    "options": [
+      "Low control and skilled movements",
+      "More muscle fibres are present",
+      "Increased preciseness of movements",
+      "None of the above"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• In the motor and sensory homunculus, areas responsible for intricate and precise movements (such as the hands, lips, and tongue) have disproportionately larger representation.\n• The size of the cortical representation is directly proportional to the preciseness and skill of movements controlled in that area."
+  },
+  {
+    "id": 35,
+    "question": "In the degrees of representation of the different muscle areas as mapped by Penfield and Rasmussen in the primary motor cortex, which of the following has the maximum representation?",
+    "options": [
+      "Vocalization",
+      "Mastication",
+      "Salivation",
+      "Thumb"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• According to Penfield and Rasmussen's cortical mapping of the primary motor cortex, vocalization and areas controlling the face and hands have the largest representation.\n• The order of representation for these specific functions typically prioritizes vocalization and intricate facial and manual control."
+  },
+  {
+    "id": 36,
+    "question": "While doing a neurosurgical procedure, the paracentral lobules of both hemispheres were damaged. It will lead to which of the following?",
+    "options": [
+      "Hemiplegia",
+      "Monoplegia",
+      "Paraplegia",
+      "Quadriplegia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Bilateral damage to the paracentral lobules leads to paraplegia because these lobules contain the motor and sensory innervation for the lower extremities.\n• The paracentral lobule is the medial continuation of the precentral and postcentral gyri."
+  },
+  {
+    "id": 37,
+    "question": "Setting posture before planned movement is associated with _____.",
+    "options": [
+      "Premotor cortex",
+      "Motor cortex",
+      "Frontal",
+      "Supplementary"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The premotor cortex is involved in setting posture at the start of planned movements and preparing proximal limb muscles for action.\n• It receives sensory input from the parietal cortex and projects directly to the primary motor cortex and spinal cord to orient the body before movement."
+  },
+  {
+    "id": 38,
+    "question": "A quadriplegic man with a high cervical lesion develops sudden onset of flushing, sweating, pounding headache and hypertension. He has a distended bladder due to a blocked urinary catheter. On immediate drainage of the urinary bladder and repositioning him from supine to reclining, his symptoms resolve. Which of the following is false regarding the most likely diagnosis?",
+    "options": [
+      "SBP may rise over 200 mm Hg",
+      "Major portion of the body's skeletal muscle go into extensor spasm",
+      "Large areas of the body break out into profuse sweating",
+      "Colon and Bladder evacuate"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical vignette describes autonomic dysreflexia (mass reflex) seen in patients with high spinal cord lesions following noxious visceral stimuli like a distended bladder.\n• In a mass reflex, a major portion of the body's skeletal muscles go into strong flexor spasms, not extensor spasms."
+  }
+]

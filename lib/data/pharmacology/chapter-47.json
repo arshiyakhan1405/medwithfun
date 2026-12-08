@@ -1,0 +1,254 @@
+[
+  {
+    "id": 1,
+    "question": "Glucocorticoids act on which of the following?",
+    "options": [
+      "G protein couple receptor",
+      "Intracellular cytoplasmic receptor",
+      "Ligand gated ion channel",
+      "JAK-STAT pathway"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Glucocorticoids act on intracellular cytoplasmic receptors.\n• They diffuse into the cytosol and bind to these receptors to influence nuclear changes and gene expression."
+  },
+  {
+    "id": 2,
+    "question": "Glucocorticoids do not have permissive action on which of the following?",
+    "options": [
+      "Angiotensin",
+      "Adrenaline",
+      "Noradrenaline",
+      "Bradykinin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Glucocorticoids do not have permissive action on bradykinin; they actually inhibit inflammatory mediators such as histamine, bradykinin, and eicosanoids.\n• They possess permissive action on the vasoconstrictor effect of angiotensin and the lipolytic action of adrenaline and noradrenaline."
+  },
+  {
+    "id": 3,
+    "question": "A pregnant woman diagnosed with Cushing's syndrome does not want surgery and requests medical treatment. Which of the following drugs can be recommended?",
+    "options": [
+      "Mifepristone",
+      "Flutamide",
+      "Finasteride",
+      "Metyrapone"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Metyrapone can be recommended as it is approved for treating pregnant women with Cushing's syndrome.\n• It inhibits cortisol synthesis by reversibly inhibiting steroid 11 beta-hydroxylase."
+  },
+  {
+    "id": 4,
+    "question": "The enzyme A in the following image corresponds to?",
+    "options": [
+      "17beta-Hydroxysteroid dehydrogenase",
+      "3beta-Hydroxysteroid dehydrogenase",
+      "11beta-Hydroxysteroid dehydrogenase1",
+      "11beta-Hydroxysteroid dehydrogenase2"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Enzyme A corresponds to 11beta-Hydroxysteroid dehydrogenase 2 (11beta-HSD2), which converts active cortisol to inactive cortisone.\n• This protects mineralocorticoid receptors in the kidney from cortisol binding."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following is a prodrug?",
+    "options": [
+      "Prednisolone",
+      "Methylprednisolone",
+      "Hydrocortisone",
+      "Prednisone"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Prednisone is a prodrug.\n• It is a synthetic glucocorticoid that is biologically inert until converted via hepatic metabolism (11-beta HSD1) to the active component, prednisolone."
+  },
+  {
+    "id": 6,
+    "question": "A patient with moderate COVID-19 was started on a long-acting glucocorticoid. Which of the following drugs could it be?",
+    "options": [
+      "Triamcinolone",
+      "Prednisolone",
+      "Dexamethasone",
+      "Hydrocortisone"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Dexamethasone is the longest-acting glucocorticoid with a half-life greater than 36 hours."
+  },
+  {
+    "id": 7,
+    "question": "Highest mineralocorticoid activity is seen with which of the following?",
+    "options": [
+      "Aldosterone",
+      "DOCA",
+      "Fludrocortisone",
+      "Triamcinolone"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The highest mineralocorticoid activity is seen with aldosterone, though it is not used clinically.\n• The highest mineralocorticoid activity in a drug used clinically is fludrocortisone."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following is not a mineralocorticoid receptor antagonist?",
+    "options": [
+      "Spironolactone",
+      "Eplerenone",
+      "Drospirenone",
+      "Metyrapone"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Metyrapone is not a mineralocorticoid receptor antagonist; it is a selective inhibitor of 11beta-hydroxylase.\n• Spironolactone, eplerenone, and drospirenone possess mineralocorticoid receptor antagonist activity."
+  },
+  {
+    "id": 9,
+    "question": "A woman diagnosed with Sheehan's syndrome is planned for the initiation of hormone replacement. Glucocorticoids should be administered prior to thyroxine supplementation due to what concern?",
+    "options": [
+      "Interference in absorption of glucocorticoids",
+      "Precipitation acute adrenal insufficiency",
+      "Decrease in the metabolism of glucocorticoids",
+      "Suppression the HPA axis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• In combined adrenal insufficiency and hypothyroidism (such as Sheehan's syndrome), adrenal insufficiency should be treated first.\n• Giving thyroxine first increases basal metabolic rate and cortisol clearance, which can precipitate an acute adrenal crisis."
+  },
+  {
+    "id": 10,
+    "question": "A pregnant woman came for routine antenatal screening. During prenatal testing, the fetus was suspected to have congenital adrenal hyperplasia. What is the drug of choice for treating the fetus in-utero?",
+    "options": [
+      "Dexamethasone",
+      "Betamethasone",
+      "Hydrocortisone",
+      "Prednisolone"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Dexamethasone is the drug of choice for treating a fetus in-utero when congenital adrenal hyperplasia is suspected.\n• It crosses the placenta and suppresses fetal adrenal androgen secretion."
+  },
+  {
+    "id": 11,
+    "question": "A patient is started on hormone replacement for chronic adrenal insufficiency. What is the replacement dose of hydrocortisone that has to be given (in mg/day)?",
+    "options": [
+      "10",
+      "15",
+      "20",
+      "5"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The replacement dose of hydrocortisone for chronic adrenal insufficiency is 20 mg/day.\n• This mimics the physiological daily cortisol production and is usually divided into 2-3 doses following the circadian rhythm."
+  },
+  {
+    "id": 12,
+    "question": "A pregnant woman at 33 weeks of gestation presents to your antenatal clinic with preterm labour. Which corticosteroid will you administer for stimulation of fetal lung maturation?",
+    "options": [
+      "Hydrocortisone",
+      "Triamcinolone",
+      "Methylprednisolone",
+      "Betamethasone"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Betamethasone is indicated for the stimulation of fetal lung maturation in preterm labor.\n• It binds less to maternal proteins and has less placental metabolism compared to cortisol, allowing better transfer to the fetus."
+  },
+  {
+    "id": 13,
+    "question": "A patient with chronic adrenal insufficiency is on long term corticosteroid therapy. Which of the following side effects is he unlikely to experience?",
+    "options": [
+      "Muscular hypertrophy",
+      "Peptic ulceration",
+      "Psychosis",
+      "Hypertension"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Muscular hypertrophy is not caused by corticosteroids; excess glucocorticoid activity leads to muscle wasting and myopathy.\n• Peptic ulceration, psychosis, and hypertension are known adverse effects."
+  },
+  {
+    "id": 14,
+    "question": "You are planning to add oral steroids to manage a case of severe asthma. Presence of which of the following comorbidities is not a relative contraindication for starting the medication?",
+    "options": [
+      "Diabetes mellitus",
+      "Hypertension",
+      "Eczematous skin disease",
+      "Peptic ulcer disease"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Eczematous skin diseases are not a contraindication for oral corticosteroids; in fact, they are highly effective and indicated for this condition.\n• Diabetes, hypertension, and peptic ulcer disease are relative contraindications requiring careful risk-benefit assessment."
+  },
+  {
+    "id": 15,
+    "question": "A 54-year-old woman is being evaluated for chronic back pain. She mentions that she had been on corticosteroids for asthma since childhood. Which of the following actions of the drug would not cause her condition?",
+    "options": [
+      "Inhibition of gonadal steroidal hormones",
+      "Reduced gastrointestinal absorption of calcium",
+      "Suppressive action on osteoblasts",
+      "Inhibition of action of osteoclasts"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Glucocorticoids do not inhibit osteoclast action; they stimulate osteoclasts and increase bone resorption, leading to osteoporosis.\n• They also suppress osteoblasts and reduce calcium absorption."
+  },
+  {
+    "id": 16,
+    "question": "Osteonecrosis following glucocorticoid therapy is most commonly associated with which site?",
+    "options": [
+      "Femoral head",
+      "Distal femur",
+      "Jaw bone",
+      "Humeral head"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The femoral head is the most frequently affected site by osteonecrosis due to glucocorticoid therapy.\n• The earliest symptoms typically include joint pain and stiffness."
+  },
+  {
+    "id": 17,
+    "question": "A patient with Cushing's syndrome has very high levels of ACTH. Which of the following is a CRH preparation that can be used to determine if it is a pituitary source or an ectopic source?",
+    "options": [
+      "Gonadorelin",
+      "Corticorelin",
+      "Ganirelix",
+      "Cosyntropin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Corticorelin is a corticotropin-releasing hormone (CRH) preparation used in CRH stimulation tests to differentiate pituitary sources from ectopic sources of ACTH-dependent hypercortisolism."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following is a steroid receptor antagonist that can be given to a patient with Cushing's syndrome due to ectopic ACTH?",
+    "options": [
+      "Ketoconazole",
+      "Metyrapone",
+      "Mifepristone",
+      "Aminoglutethimide"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Mifepristone is a steroid receptor antagonist used in Cushing's syndrome, particularly for inoperable cases with ectopic ACTH secretion or adrenal carcinoma."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following intravenous anaesthetics can be used for acute control of hypercortisolism?",
+    "options": [
+      "Thiopentone",
+      "Propofol",
+      "Ketamine",
+      "Etomidate"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Etomidate at sub-hypnotic doses is used off-label for the rapid acute control of hypercortisolism.\n• It acts by selectively inhibiting 11-beta-hydroxylase activity, thereby suppressing cortisol synthesis when rapid medical control is necessary and oral medications cannot be tolerated."
+  },
+  {
+    "id": 20,
+    "question": "A patient is diagnosed with inoperable adrenocortical carcinoma and needs medical adrenalectomy. Which of the following drugs could be used for him?",
+    "options": [
+      "Mitotane",
+      "Methotrexate",
+      "Doxorubicin",
+      "5-Fluorouracil"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Mitotane is indicated for medical adrenalectomy in inoperable adrenocortical carcinoma.\n• It exhibits a non-selective toxic action specifically on the adrenal cortex, leading to suppression of adrenal steroid hormone secretion comparable to a surgical adrenalectomy."
+  },
+  {
+    "id": 21,
+    "question": "Which of the following antifungal drugs can be used in the treatment of a patient with Cushing syndrome?",
+    "options": [
+      "Ketoconazole",
+      "Fluconazole",
+      "Itraconazole",
+      "Miconazole"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Ketoconazole can be used to treat Cushing syndrome due to its ability to control symptoms.\n• It acts as a non-selective inhibitor of both adrenal and gonadal steroid synthesis, though these endocrine effects usually require higher doses than those typically used for fungal infections."
+  }
+]

@@ -1,0 +1,266 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is not included in the WHO definition of health?",
+    "options": [
+      "Social well-being",
+      "Emotional well-being",
+      "Mental well-being",
+      "Physical well-being"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• According to WHO, health is a state of complete physical, mental, and social well-being, not merely the absence of disease or infirmity.\n• Emotional well-being is not explicitly part of the classic WHO definition of health."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following is the biomedical concept of disease based upon?",
+    "options": [
+      "Germ theory of disease",
+      "Combination of social, economic and political influences",
+      "Social and psychological factors",
+      "Equilibrium between man and environment"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The biomedical concept of disease is based on the germ theory of disease, postulated by Louis Pasteur.\n• It views disease as a malfunction of the body's biological mechanisms, neglecting social and environmental factors."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following is a mortality indicator?",
+    "options": [
+      "Disability adjusted life years",
+      "Sullivan's Index",
+      "Life expectancy",
+      "Health adjusted life expectancy"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Life expectancy is a positive mortality indicator.\n• DALY, HALE, and Sullivan's Index are disability or health-gap/expectancy indicators rather than direct mortality indicators."
+  },
+  {
+    "id": 4,
+    "question": "An epidemiologist is tasked with measuring the overall health status of a community using a morbidity indicator. Which of the following indicators will she not use?",
+    "options": [
+      "Duration of stay in hospital",
+      "Attendance rates at OPD",
+      "Number of days of restricted activity",
+      "Notification rates"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Morbidity indicators measure disease frequency and healthcare utilization.\n• Standard morbidity indicators include incidence, prevalence, notification rates, attendance rates at OPD, and hospital admission rates.\n• Number of days of restricted activity is classified as a disability indicator, not a morbidity indicator."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following indicators can be used to estimate the number of years a newborn would be expected to live in full health based on the current rates of ill health and mortality?",
+    "options": [
+      "DALY",
+      "Sullivan's index",
+      "HALE",
+      "Life expectancy"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Health Adjusted Life Expectancy (HALE) estimates the number of equivalent years of full health that a newborn can expect to live based on current mortality and morbidity rates.\n• It captures both fatal and non-fatal health outcomes."
+  },
+  {
+    "id": 6,
+    "question": "While assessing the health needs of a community, an epidemiologist is tasked with estimating the burden of cholera in the area. Which of the following is the simplest measure he can use?",
+    "options": [
+      "Case fatality rate",
+      "Incidence",
+      "Crude death rate",
+      "Proportional mortality rate"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Proportional mortality rate is the simplest measure of estimating disease burden in a community when population data is difficult to acquire, representing the proportion of all deaths due to a specific disease."
+  },
+  {
+    "id": 7,
+    "question": "You are researching the overall burden of COVID on a given population. Which of the following disability indicators is the best measure of this?",
+    "options": [
+      "Sullivan's index",
+      "DALY",
+      "QALY",
+      "YLL"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Disability-adjusted life years (DALY) is the best measure of overall disease burden in a defined population, combining both mortality (YLL) and disability (YLD)."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following is not a health utilisation rate?",
+    "options": [
+      "Bed occupancy rate",
+      "Bed turnover ratio",
+      "Bed disability days",
+      "Average length of stay in hospital"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Bed disability days is an event-type disability indicator, not a health utilization rate.\n• Utilization rates measure the proportion of a population using available health services, such as immunization rates and bed occupancy rates."
+  },
+  {
+    "id": 9,
+    "question": "As the medical superintendent of a hospital, you wish to optimise the utilization of health services. What bed turnover interval should you aim for?",
+    "options": [
+      "Slightly positive",
+      "Slightly negative",
+      "Largely positive",
+      "Equal to zero"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• For optimum bed utilization and efficiency in a hospital, the bed turnover interval should be slightly positive, indicating minimal empty time between patient discharge and admission."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following is the best indicator of availability, utilization, and effectiveness of health services?",
+    "options": [
+      "Infant mortality rate",
+      "Maternal mortality rate",
+      "Proportional mortality rate",
+      "Disability adjusted life expectancy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Infant mortality rate (IMR) is widely considered the best indicator of the availability, utilization, and effectiveness of health services, particularly primary health care in a population."
+  },
+  {
+    "id": 11,
+    "question": "While reviewing a national health programme, you are asked to assess the cost-effectiveness of the interventions provided under it. Which indicator will you use to measure this?",
+    "options": [
+      "Admission, readmission and discharge rates",
+      "QALY",
+      "HALE",
+      "Bed turnover rates"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Quality-Adjusted Life Years (QALY) is specifically used in health economics to assess the cost-effectiveness of medical interventions by measuring both quantity and quality of life gained."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following is not a socio-economic determinant of health?",
+    "options": [
+      "Lifestyle",
+      "Political system",
+      "Education",
+      "GNP per capita"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Lifestyle is classified as a behavioural and socio-cultural determinant of health, whereas political system, education, and economic status are socio-economic determinants."
+  },
+  {
+    "id": 13,
+    "question": "Which of the following is not a socio-economic indicator of health?",
+    "options": [
+      "Per capita GNP",
+      "Family size",
+      "Literacy rate",
+      "Annual family income"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Socio-economic indicators include per capita GNP, family size, literacy rate, housing, employment, and dependency ratio. Annual family income is not standardly listed as a macro-level socio-economic indicator."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following statements is false regarding positive health in today's world?",
+    "options": [
+      "It is dependent on social, economic, and cultural determinants",
+      "It is a mirage because of changing environment",
+      "It means that the body and mind are at peace",
+      "It includes provision of free health camps by the government"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The provision of free health camps by the government falls under state medicine or healthcare delivery, not the conceptual definition of positive health."
+  },
+  {
+    "id": 15,
+    "question": "As per the WHO, which of the following is not included in the standard of living?",
+    "options": [
+      "Income",
+      "Occupation",
+      "Sanitation",
+      "Social security"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• According to WHO, standard of living includes income, occupation, housing, sanitation, nutrition, and level of provision of health/educational services. Social security is not a direct component of standard of living."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following are components of the physical quality of life index (PQLI)?",
+    "options": [
+      "1,3 and 5",
+      "2 and 5",
+      "1,2 and 4",
+      "1,3 and 4"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The Physical Quality of Life Index (PQLI) comprises infant mortality rate, literacy rate, and life expectancy at age one."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following is the best measure of the standard of living?",
+    "options": [
+      "Under 5 mortality rate",
+      "Sullivan index",
+      "HDI",
+      "PQLI"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Human Development Index (HDI) is considered the best and most comprehensive measure of the standard of living and human development of a population."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following is not a component of the human development index (HDI)?",
+    "options": [
+      "Infant Mortality Rate",
+      "Income",
+      "Longevity",
+      "Knowledge"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• HDI consists of three dimensions: longevity (life expectancy at birth), knowledge (education index), and a decent standard of living (GNI per capita). Infant Mortality Rate is not a component of HDI."
+  },
+  {
+    "id": 19,
+    "question": "What are the minimum and maximum values established for the calculation of the life expectancy index in HDI?",
+    "options": [
+      "0 years and 65 years",
+      "20 years and 85 years",
+      "25 years and 75 years",
+      "0 years and 100 years"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The life expectancy index in the Human Development Index (HDI) uses a minimum value of 20 years and a maximum value of 85 years.\n• These goalposts are used to standardize the indicators onto a scale between 0 and 1 using the dimension index formula."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following is not true regarding the education index used for calculating the HDI?",
+    "options": [
+      "It includes expected years of schooling",
+      "Gross enrollment ratio is considered",
+      "Adult literacy rate is not considered",
+      "Minimum and maximum values are based on global data"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The education index in the HDI is calculated using mean years of schooling and expected years of schooling.\n• Gross enrollment ratio is no longer used in calculating the education index in HDI (phased out around 2009).\n• Adult literacy rate was also replaced by schooling years metrics."
+  },
+  {
+    "id": 21,
+    "question": "Which of the following indices measures the deprivation in basic dimensions of the country in human development?",
+    "options": [
+      "HDI",
+      "PQLI",
+      "HPI",
+      "DALY"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The Human Poverty Index (HPI) measures the deprivation in basic dimensions of human development.\n• HPI-1 is used for developing countries while HPI-2 is used for selected OECD (developed) countries.\n• HPI has largely been superseded by the Multidimensional Poverty Index (MPI)."
+  },
+  {
+    "id": 22,
+    "question": "Which of the following is not included in the Ottawa charter for health promotion?",
+    "options": [
+      "Develop personal skills",
+      "Strengthen community action for health",
+      "Build social security system",
+      "Reorient health services"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The Ottawa Charter for Health Promotion (1986) identified five key action areas: build healthy public policy, create supportive environments for health, strengthen community action for health, develop personal skills, and reorient health services.\n• Building a social security system is not one of the core pillars of the Ottawa Charter."
+  }
+]

@@ -1,0 +1,149 @@
+[
+  {
+    "id": 1,
+    "question": "What is the most common cause of intestinal obstruction in children younger than 2 years of age?",
+    "options": [
+      "Adhesions",
+      "Congenital hernia",
+      "Volvulus",
+      "Intussusception"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Intussusception is the most common cause of intestinal obstruction in children under 2 years of age.\n• It occurs when a segment of the intestine telescopes into the immediately distal segment, often idiopathically or secondary to viral infections and rotavirus vaccines.\n• Untreated cases can lead to ischemia, bowel obstruction, and infarction."
+  },
+  {
+    "id": 2,
+    "question": "A 30-year-old man presented with a history of long-standing diarrhea. Serologic evaluation showed positive anti-tissue transglutaminase antibodies. Duodenal biopsy showed crypt hyperplasia, villi atrophy, and CD8+ cells in lamina propria. Which of the following HLA alleles is associated with this condition?",
+    "options": [
+      "HLA-DR3",
+      "HLA-DR4",
+      "HLA-DQ8",
+      "HLA-DQ4"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical and histologic findings are diagnostic of celiac disease (gluten-sensitive enteropathy).\n• Celiac disease is strongly associated with HLA-DQ2 and HLA-DQ8 alleles.\n• The condition is an immune-mediated enteropathy triggered by ingested gluten, leading to characteristic villous atrophy, crypt hyperplasia, and intraepithelial lymphocytosis."
+  },
+  {
+    "id": 3,
+    "question": "A 34-year-old male patient presented to the clinic with a history of diarrhea and poor appetite. He has been having 4-5 episodes of non-bloody, loose stools per day for the last 3 months. A duodenal biopsy is taken and the histopathology is as shown below. Which of the following is the most common cancer associated with this condition?",
+    "options": [
+      "B cell lymphoma",
+      "Carcinoid",
+      "T cell lymphoma",
+      "Small intestinal adenocarcinoma"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical and histopathological findings are characteristic of celiac disease.\n• Enteropathy-associated T-cell lymphoma (EATL) is the most common malignancy associated with celiac disease.\n• Small intestinal adenocarcinoma is also associated with celiac disease, but T-cell lymphoma is more prevalent.",
+    "image": "/images/pathology/ch55_fig1.png"
+  },
+  {
+    "id": 4,
+    "question": "Malabsorption is not due to intestinal mucosal defects in which of the following disorders?",
+    "options": [
+      "Tropical sprue",
+      "Whipple disease",
+      "Cystic fibrosis",
+      "Crohn disease"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• In cystic fibrosis, malabsorption results from exocrine pancreatic insufficiency due to thick mucous secretions blocking pancreatic ducts, rather than an intrinsic intestinal mucosal defect.\n• Cystic fibrosis is caused by mutations in the CFTR gene on chromosome 7.\n• Tropical sprue, Whipple disease, and Crohn disease all involve primary intestinal mucosal or lymphatic abnormalities causing malabsorption."
+  },
+  {
+    "id": 5,
+    "question": "A 33-year-old man presented to the ER with severe abdominal pain. He gives a history of fever for the past 2 weeks. On examination, faint salmon-colored macules were noted on the trunk and abdomen. Which of the following diseases would you suspect?",
+    "options": [
+      "Typhoid",
+      "Infective endocarditis",
+      "Amoebiasis",
+      "Leishmaniasis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The presentation of fever and faint salmon-colored macules (rose spots) on the trunk and abdomen is classic for typhoid fever.\n• Rose spots are small erythematous maculopapular lesions seen during the second week of illness.\n• Typhoid ulcers are typically oval and oriented along the axis of the ileum, carrying a high risk of perforation by the third week."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following phases is impaired in patients diagnosed with Whipple's disease?",
+    "options": [
+      "Lymphatic transport",
+      "Terminal digestion",
+      "Intraluminal digestion",
+      "Transepithelial transport"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Whipple's disease causes malabsorption primarily due to impaired lymphatic transport.\n• The condition is characterized by the accumulation of periodic acid-Schiff (PAS)-positive, bacilli-laden macrophages in the lamina propria and mesenteric lymph nodes, leading to lymphatic obstruction.\n• Clinical manifestations typically present as a triad of diarrhea, weight loss, and arthralgia."
+  },
+  {
+    "id": 7,
+    "question": "A 35-year-old HIV-positive man is referred for evaluation of malabsorption. A duodenal biopsy shows the following finding. Which special stain can be used further to confirm the diagnosis?",
+    "options": [
+      "PAS stain",
+      "Acid fast stain",
+      "Alcian blue stain",
+      "Mucicarmine stain"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Both Whipple's disease and intestinal tuberculosis (common in immunocompromised patients) show distended foamy macrophages in the lamina propria and are PAS-positive.\n• Acid-fast staining is used to differentiate between the two, as mycobacteria are acid-fast whereas Tropheryma whipplei is not.\n• This helps confirm the diagnosis of intestinal tuberculosis in appropriate clinical settings.",
+    "image": "/images/pathology/ch55_fig2.png"
+  },
+  {
+    "id": 8,
+    "question": "A 2-year-old boy was brought by his parents with complaints of vomiting, watery diarrhea, and fever. A rapid ELISA test for rotavirus was positive. Which of the following viral proteins causes damage to the intestinal epithelium?",
+    "options": [
+      "NSP1",
+      "NSP2",
+      "NSP3",
+      "NSP4"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Rotavirus damages the intestinal epithelium primarily via the non-structural protein 4 (NSP4), which acts as an enterotoxin and induces epithelial cell apoptosis.\n• Rotavirus selectively infects and destroys mature enterocytes in the small intestine, leading to secretory diarrhea.\n• It is a leading cause of severe childhood diarrhea and dehydration worldwide."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following is the most common parasitic pathogen in humans?",
+    "options": [
+      "Roundworm",
+      "Hookworm",
+      "Plasmodium",
+      "Giardia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Giardia lamblia is recognized as the most common parasitic intestinal pathogen in humans globally.\n• It typically presents as a tear-drop or pear-shaped trophozoite with paired nuclei.\n• Transmission occurs via contaminated water or food, leading to malabsorption and foul-smelling diarrhea."
+  },
+  {
+    "id": 10,
+    "question": "A 55-year-old man who presented with diarrhea and flushing was found to have an ileal tumor. The histological image of the resected specimen is given below. Which of the following markers will these cells be positive for?",
+    "options": [
+      "C-KIT",
+      "S-100",
+      "Synaptophysin",
+      "DOG1"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical scenario (diarrhea, flushing, ileal tumor) and histology point towards a neuroendocrine (carcinoid) tumor.\n• Carcinoid tumors typically test positive for general neuroendocrine immunohistochemical markers, including synaptophysin, neuron-specific enolase, and chromogranin A.\n• Histologically, they show islands and nests of uniform cells with salt-and-pepper chromatin and dense-core neurosecretory granules on electron microscopy.",
+    "image": "/images/pathology/ch55_fig3.png"
+  },
+  {
+    "id": 11,
+    "question": "A 10 month old infant is brought to the OPD with complaints of intractable diarrhea. His past history is significant for autoimmune thyroiditis. On examination, eczematous rashes were seen on the chest and back. Sequencing of which of the following genes would help to arrive at a definitive diagnosis?",
+    "options": [
+      "PTPN22",
+      "FOXP3",
+      "MTP",
+      "CETP"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario and presentation of intractable diarrhea, autoimmune thyroiditis, and eczematous rashes is characteristic of IPEX syndrome (Immune dysregulation, Polyendocrinopathy, Enteropathy, X-linked).\n• Definitive diagnosis is established by gene sequencing to identify mutations in the FOXP3 gene.\n• FOXP3 is a vital transcription factor expressed in CD4+ regulatory T cells."
+  },
+  {
+    "id": 12,
+    "question": "A 7-day-old infant was brought with complaints of profuse watery diarrhea and severe dehydration. On detailed evaluation, labs showed metabolic acidosis and electron microscopy of small bowel biopsy showed characteristic intracellular microvillus inclusions. Mutations in which of the following genes is associated with this condition?",
+    "options": [
+      "Microsomal triglyceride transfer protein",
+      "MYO5B",
+      "SMAD4",
+      "FOXP3"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical features of profuse watery secretory diarrhea starting within the first few days of life, metabolic acidosis, and electron microscopy showing intracellular microvillus inclusions are diagnostic of Microvillus Inclusion Disease (MVID).\n• MVID is an autosomal recessive disorder caused by mutations in the MYO5B gene.\n• MYO5B encodes a motor protein essential for normal transport of plasma membrane components and apical vesicular trafficking in enterocytes.\n• Electron microscopy confirms the diagnosis by showing inclusion bodies containing microvilli in the apical cytoplasm."
+  }
+]

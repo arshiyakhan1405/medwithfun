@@ -1,0 +1,170 @@
+[
+  {
+    "id": 1,
+    "question": "A child, upon disturbing a beehive, had several stings. After a few minutes, he developed shock, respiratory failure, and vascular collapse. What is the pathogenesis of this condition?",
+    "options": [
+      "NK cell-mediated cytotoxicity",
+      "IgE-mediated reaction",
+      "Type 4 hypersensitivity reaction",
+      "IgA-mediated hypersensitivity reaction"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario describes acute anaphylaxis following a bee sting.\n• This is a classic example of a Type 1 (IgE-mediated) hypersensitivity reaction.\n• Allergens bind to IgE on mast cells, triggering degranulation and the release of vasoactive mediators like histamine."
+  },
+  {
+    "id": 2,
+    "question": "Arthus reaction is caused by which of the following process?",
+    "options": [
+      "Localized immune-complex-mediated",
+      "Systemic immune-complex-mediated",
+      "Complement-mediated",
+      "Antibody-mediated"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Arthus reaction is characterized by a localized area of tissue necrosis due to immune-complex-mediated (Type III) hypersensitivity.\n• It occurs when preformed antibodies react with an intradermal injection of antigen, leading to local immune complex precipitation and complement activation in vessel walls."
+  },
+  {
+    "id": 3,
+    "question": "A 42-year-old female patient presents with ptosis, diplopia, and progressive muscular weakness towards the end of the day. She has improvements in symptoms after administering edrophonium. The given clinical condition is an example of which of the following?",
+    "options": [
+      "Type 1 hypersensitivity reaction",
+      "Type 2 hypersensitivity reaction",
+      "Type 3 hypersensitivity reaction",
+      "Type 4 hypersensitivity reaction"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical presentation is highly suggestive of Myasthenia Gravis.\n• Myasthenia gravis is an autoimmune disease caused by autoantibodies directed against acetylcholine receptors at the neuromuscular junction, classifying it as a Type II hypersensitivity reaction."
+  },
+  {
+    "id": 4,
+    "question": "A 6-year-old child abruptly develops malaise, fever, nausea, oliguria, and smoky, cola-colored urine 2 weeks after recovery from a sore throat. He is found to have periorbital edema and mild hypertension. Urine examination shows dysmorphic red cells and red cell casts in the urine with mild proteinuria. Which type of hypersensitivity is responsible for this condition?",
+    "options": [
+      "Type I hypersensitivity",
+      "Type II hypersensitivity",
+      "Type III hypersensitivity",
+      "Type IV hypersensitivity"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical picture indicates post-streptococcal glomerulonephritis, which is nephritic syndrome.\n• It represents a Type III hypersensitivity reaction mediated by circulating immune complexes that deposit in glomerular basement membranes, activating complement and causing inflammation."
+  },
+  {
+    "id": 5,
+    "question": "A 25-year-old man with a fever and chronic cough is administered 0.1 mL of purified protein derivative intradermally over the forearm. After a few hours, the injection site appears as follows. Which of the following does this represent?",
+    "options": [
+      "Type I hypersensitivity",
+      "Immune-complex-mediated hypersensitivity",
+      "Antibody-mediated hypersensitivity",
+      "Cell-mediated hypersensitivity"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The scenario describes a positive tuberculin (PPD) skin test.\n• This is a classic example of delayed-type (Type IV) hypersensitivity mediated by T-cells (specifically CD4+ T cells and macrophages) rather than antibodies."
+  },
+  {
+    "id": 6,
+    "question": "True about anaphylactoid reaction are all except:",
+    "options": [
+      "Involves degranulation of mast cells",
+      "IgE mediated",
+      "Can occur on first exposure",
+      "Most commonly caused by NSAIDs"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Anaphylactoid reactions (now classified under non-immunologic anaphylaxis) mimic anaphylaxis clinically but are not IgE-mediated.\n• They involve direct non-immunologic degranulation of mast cells or basophils and can occur upon the very first exposure to causative agents like NSAIDs or radiocontrast media."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following autoimmune diseases are not mediated by antibodies?",
+    "options": [
+      "Pemphigus vulgaris",
+      "Pernicious anemia",
+      "Rheumatoid arthritis",
+      "Goodpasture syndrome"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Rheumatoid arthritis is a classic example of a T cell-mediated autoimmune disease, whereas the others are primarily antibody-mediated.\n• Antibody-mediated diseases include pemphigus vulgaris, pernicious anemia, and Goodpasture syndrome."
+  },
+  {
+    "id": 8,
+    "question": "Which gene is most frequently implicated in autoimmunity?",
+    "options": [
+      "FOXP3",
+      "PTPN22",
+      "NOD2",
+      "AIRE"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• PTPN22 encodes the protein tyrosine phosphatase and is the gene most frequently implicated in various common autoimmune disorders like rheumatoid arthritis and type 1 diabetes.\n• FOXP3 mutations cause IPEX syndrome, NOD2 is linked to Crohn's disease, and AIRE causes APS-1."
+  },
+  {
+    "id": 9,
+    "question": "During development, thymic cells recognizing self-antigens are removed to prevent autoimmunity. Which gene among the following is involved in the process?",
+    "options": [
+      "NOTCH1",
+      "RB gene",
+      "CPK gene",
+      "AIRE"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The process of removing self-reactive T cells in the thymus is central tolerance (negative selection).\n• The AIRE (AutoImmune REgulator) gene/protein is essential for expressing peripheral tissue antigens in the thymus to facilitate this negative selection."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following is responsible for autoimmunity in Epstein-Barr virus infection?",
+    "options": [
+      "Molecular mimicry",
+      "Polyclonal B-cell activation",
+      "Upregulation of co-stimulatory molecules",
+      "Antigenic cross-reactivity"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Epstein-Barr virus (EBV) and HIV induce autoimmunity primarily through polyclonal B-cell activation.\n• Microbial infections can bypass normal tolerance mechanisms, leading to the production of diverse autoantibodies via non-specific lymphocyte stimulation."
+  },
+  {
+    "id": 11,
+    "question": "Homogeneous or diffuse nuclear staining pattern may reflect antibodies to all the following except:",
+    "options": [
+      "RNA",
+      "Double stranded DNA",
+      "Chromatin",
+      "Histones"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Homogeneous or diffuse nuclear staining patterns are characteristic of antibodies directed against double-stranded DNA, chromatin, and histones.\n• Antibodies to RNA typically produce a nucleolar staining pattern rather than a homogeneous or diffuse pattern."
+  },
+  {
+    "id": 12,
+    "question": "What type of cell is the lupus erythematosus cell?",
+    "options": [
+      "Lymphocyte",
+      "Endothelial cell",
+      "Eosinophil",
+      "Neutrophil"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The lupus erythematosus (LE) cell is classically defined as a phagocytic neutrophil or macrophage that has engulfed the denatured, homogenous nucleus of an injured cell.\n• It is formed in vitro when damaged cell nuclei react with anti-nuclear antibodies and lose their chromatin pattern."
+  },
+  {
+    "id": 13,
+    "question": "A 32-year-old lady presents with the following finding. On further investigations, anti-ds DNA and anti-Smith antibodies are found to be positive. Which of the following is not seen in the given clinical condition?",
+    "options": [
+      "Hematoxylin bodies in lymph nodes",
+      "Onion-skin lesions in the spleen",
+      "Vasculitis with fibrinoid necrosis",
+      "Lymphocytic infiltration in salivary gland"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical scenario and antibody profile are highly suggestive of systemic lupus erythematosus (SLE).\n• Characteristic findings of SLE include hematoxylin bodies, onion-skin lesions in the spleen, and acute necrotizing vasculitis with fibrinoid necrosis.\n• Lymphocytic infiltration in salivary glands is a classic histological hallmark seen in Sjögren's syndrome, not SLE."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following is not a part of the IgG4 spectrum?",
+    "options": [
+      "Mikulicz syndrome",
+      "Riedel thyroiditis",
+      "Idiopathic retroperitoneal fibrosis",
+      "Celiac disease"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• IgG4-related disease is a systemic fibro-inflammatory condition characterized by tissue infiltrates rich in IgG4-producing plasma cells and lymphocytes, storiform fibrosis, and obliterative phlebitis.\n• The spectrum includes Mikulicz syndrome, Riedel thyroiditis, idiopathic retroperitoneal fibrosis, autoimmune pancreatitis, and inflammatory pseudotumors.\n• Celiac disease is an immune-mediated enteropathy triggered by dietary gluten, completely unrelated to the IgG4 spectrum."
+  }
+]

@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "question": "A 70-year-old male patient is brought to the OPD by his son, with complaints of increasing forgetfulness. Neuroimaging shows marked cortical atrophy of temporal and parietal lobes. What is the most striking neurochemical disturbance in this condition?",
+    "options": [
+      "Deficiency of acetylcholine",
+      "Deficiency of dopamine",
+      "Deficiency of serotonin",
+      "Deficiency of glutamate"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical scenario suggests Alzheimer's disease (AD).\n• The most striking neurochemical defect is acetylcholine deficiency in the subcortical area, specifically the nucleus basalis of Meynert.\n• Treatment relies on central acetylcholinesterase inhibitors and NMDA antagonists."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following is not a reversible cholinesterase inhibitor indicated in a patient with Alzheimer's disease?",
+    "options": [
+      "Donepezil",
+      "Rivastigmine",
+      "Galantamine",
+      "Memantine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Memantine is an NMDA receptor antagonist used for moderate to severe Alzheimer's disease, not a cholinesterase inhibitor.\n• Donepezil, rivastigmine, and galantamine are reversible cholinesterase inhibitors indicated for AD.\n• Irreversible cholinesterase inhibitors are not used in AD."
+  },
+  {
+    "id": 3,
+    "question": "A neurology resident changed the current oral medication of a patient with Alzheimer's disease to a transdermal patch of a cholinesterase inhibitor. What must be the new drug that was prescribed?",
+    "options": [
+      "Tacrine",
+      "Donepezil",
+      "Rivastigmine",
+      "Galantamine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Rivastigmine is available as a transdermal patch that can be applied for over 24 hours.\n• Transdermal delivery reduces plasma fluctuation and avoids direct gastric irritation associated with oral formulations.\n• Tacrine is obsolete due to hepatotoxicity."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following NMDA receptor antagonist would you prescribe to a patient with severe Alzheimer's disease?",
+    "options": [
+      "Memantine",
+      "Ketamine",
+      "Piracetam",
+      "Amantadine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Memantine is a noncompetitive NMDA receptor antagonist indicated for moderate to severe Alzheimer's disease.\n• Ketamine is an NMDA receptor antagonist used as an anesthetic agent.\n• Piracetam is a nootropic agent, and amantadine is primarily used in Parkinson's disease."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following statements is incorrect regarding the management of Alzheimer's disease?",
+    "options": [
+      "Monoclonal antibodies can be used in the treatment",
+      "Cholinesterase inhibitors are commonly used",
+      "Memantine is approved only in moderate to severe disease",
+      "Cholinesterase inhibitors and memantine have no effect on behavioral and psychiatric symptoms"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Cholinesterase inhibitors and memantine do help reduce some of the behavioral and psychiatric symptoms of Alzheimer's disease.\n• Monoclonal antibodies like lecanemab, donanemab, and aducanumab target amyloid beta.\n• Cholinesterase inhibitors are first-line in early/mild-to-moderate AD."
+  },
+  {
+    "id": 6,
+    "question": "A 35-year-old lady came to the OPD with complaints of occasional shock-like sensations down her spine and muscle spasms. T2 weighted MRI shows typical Dawson fingers and oligoclonal bands were detected in the CSF study. Which of the following is approved for the treatment of her condition?",
+    "options": [
+      "Interferon alpha",
+      "Interferon beta",
+      "Interferon gamma",
+      "Infliximab"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario and MRI findings are suggestive of multiple sclerosis (MS).\n• Interferon beta is approved to reduce the frequency of attacks in relapsing-remitting multiple sclerosis.\n• Its mechanisms include immune modulation, decreasing T cell proliferation, and reducing pro-inflammatory cytokines."
+  },
+  {
+    "id": 7,
+    "question": "You plan to start disease-modifying therapy in a 40-year-old patient with relapsing-remitting multiple sclerosis. Which of the following drugs would you not include in the treatment regimen?",
+    "options": [
+      "Glatiramer acetate",
+      "Methylprednisolone",
+      "Fingolimod",
+      "Cladribine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Methylprednisolone is used for acute attacks and exacerbations of MS symptom control, not as a long-term disease-modifying therapy.\n• Glatiramer acetate, fingolimod, and cladribine are FDA-approved disease-modifying therapies for relapsing-remitting MS."
+  },
+  {
+    "id": 8,
+    "question": "John Cunningham (JC) virus antibody titer is being measured in a patient with multiple sclerosis. During treatment with which of the following drugs are the titres mandatory?",
+    "options": [
+      "Alemtuzumab",
+      "Natalizumab",
+      "Glatiramer",
+      "Interferon"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• John Cunningham virus antibody titer measurement is mandatory during treatment with natalizumab to assess the risk of progressive multifocal leukoencephalopathy (PML).\n• Natalizumab should ideally be started only in patients who test negative for JC antibodies."
+  },
+  {
+    "id": 9,
+    "question": "A 30-year-old lady presents with complaints of sudden, involuntary, and uncontrollable dance-like movements. Her mother had also developed similar symptoms at the age of 40. Which of the following drugs is indicated for the treatment of the involuntary movements associated with her condition?",
+    "options": [
+      "Benzhexol",
+      "Tetrabenazine",
+      "Tetrahydrazoline",
+      "Benztropine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The patient is suffering from chorea associated with Huntington's disease.\n• Tetrabenazine is a reversible inhibitor of vesicular monoamine transporter-2 (VMAT-2) indicated for treating these involuntary movements.\n• Benzhexol and benztropine are central anticholinergics used in parkinsonism/dystonia."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following is not a mechanism of action of Riluzole?",
+    "options": [
+      "Inhibition of glutamate release",
+      "Inhibition of GABA reuptake",
+      "NMDA glutamate receptor antagonism",
+      "Kainate glutamate receptor antagonism"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Riluzole does not act by inhibiting GABA reuptake.\n• Riluzole improves survival in amyotrophic lateral sclerosis (ALS) by reducing glutamate-induced excitotoxicity via inhibition of glutamate release and NMDA/kainate receptor antagonism."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following new drugs has been approved for the treatment of amyotrophic lateral sclerosis?",
+    "options": [
+      "Edaravone",
+      "Piracetam",
+      "Dabrafenib",
+      "Trametinib"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Edaravone is FDA-approved for the management of amyotrophic lateral sclerosis (ALS).\n• It functions as a free-radical scavenger, which helps attenuate oxidative stress and neuronal damage.\n• Administration is via intravenous infusion in cyclical schedules (an initial daily 14-day cycle followed by a 14-day drug-free period; subsequent cycles administer doses on 10 out of 14 days).\n• Hypersensitivity is a notable adverse effect due to sodium bisulfite in the formulation; other side effects include headache, gait instability, and bruising.\n• Dabrafenib and trametinib are kinase inhibitors used in BRAF-mutated malignancies such as melanoma and anaplastic thyroid cancer.\n• Piracetam is a nootropic agent utilized off-label for cognitive improvement and myoclonus."
+  }
+]

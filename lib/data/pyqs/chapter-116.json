@@ -1,0 +1,100 @@
+[
+  {
+    "id": 1,
+    "question": "Identify the gun that caused the wound and the range of the shot.",
+    "options": [
+      "Shot gun, intermediate range",
+      "Shot gun, close range",
+      "Pistol, near shot",
+      "Pistol, close shot"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The wound shown features a circular entry with a narrow zone of abrasion and powder tattooing around it, characteristic of a near-shot injury caused by a pistol.\n• A near-shot injury occurs when the range of flame is within 60 cm.\n• Intermediate range wounds show abraded edges (rat hole appearance) with no burning and tattooing visible up to 3-4 feet.",
+    "image": "/images/pyqs/ch116_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "Identify the type of wound from the image.",
+    "options": [
+      "Defense wounds",
+      "Antemortem wound",
+      "Postmortem wound",
+      "Hesitation cuts"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The image displays irregular and ragged cut wounds over the palmar surface of the hands and fingers, typical of defense wounds.\n• Defense wounds occur when the victim attempts to protect themselves from an attack.\n• They can be active (grasping a weapon) or passive (raising hands or limbs to shield the head, neck, or eyes).\n• Such wounds strongly suggest homicide and may indicate sexual assault in female victims.",
+    "image": "/images/pyqs/ch116_fig2.png"
+  },
+  {
+    "id": 3,
+    "question": "A 56-year-old man presents with fatigue, pallor, and abdominal pain. He reports memory loss and reveals that he works at a battery recycling plant. On examination, a noticeable foot drop in both lower extremities is seen. Laboratory testing shows elevated blood lead levels. Which enzyme is affected in the given scenario?",
+    "options": [
+      "Aminolevulinic acid (ALA) dehydratase",
+      "Uroporphyrinogen III",
+      "Uroporphyrinogen I",
+      "Pyruvate dehydrogenase"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical presentation of fatigue, abdominal pain, foot drop, and occupational history of battery recycling indicates chronic lead poisoning (plumbism/saturnism).\n• Lead inhibits heme synthesis by depressing enzymes, specifically blocking aminolevulinic acid (ALA) dehydratase and ferrochelatase.\n• Key features include facial pallor, Burtonian lines (blue gum lines), abdominal colic, and peripheral neuropathy leading to wrist or foot drop."
+  },
+  {
+    "id": 4,
+    "question": "A 45-year-old female patient is told about the benefits and complications of hysterectomy and she agrees to the procedure. What kind of consent is this?",
+    "options": [
+      "Informed consent",
+      "Implied consent",
+      "Opt out",
+      "Passive consent"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Informed consent occurs when a patient understands the nature of their condition, proposed treatment, outcomes, alternatives, and associated risks and benefits before agreeing.\n• It is also referred to as the rule of full disclosure and must be voluntary.\n• Implied consent refers to non-verbal or unstated agreement for general examination or procedures, such as exposing an arm for an injection."
+  },
+  {
+    "id": 5,
+    "question": "A patient came with complaints of hair loss. His wife mentions that she has noticed some behavioral changes. The doctor notices that there is a loss of eyebrows on the lateral side. He then comes to a conclusion by examining the nails. What is the type of poisoning in this case?",
+    "options": [
+      "Thallium",
+      "Arsenic",
+      "Mercury",
+      "Lead"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The combination of hair loss, behavioral changes, lateral eyebrow loss (characteristic feature), and nail evaluation (Mees lines) points toward thallium poisoning.\n• Thallium salts are widely used as rodenticides, pesticides, and in dyes and glass industries.\n• Severe cases present with colic, vomiting, tremors, psychosis, peripheral neuropathy, and characteristic butterfly-pattern maculopapular facial rashes."
+  },
+  {
+    "id": 6,
+    "question": "A dead body is brought for evaluation. On post-mortem examination, a ligature that was completely encircling the neck, horizontal, and below the level of the thyroid was seen. There was no dribbling of saliva. What is the cause of death?",
+    "options": [
+      "Throttling",
+      "Ligature strangulation",
+      "Gagging",
+      "Hanging"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A ligature mark that completely encircles the neck in a horizontal plane below the thyroid cartilage without salivary dribbling is classic for ligature strangulation.\n• Ligature strangulation is an asphyxial death where neck constriction is produced by a force other than the victim's body weight.\n• In contrast, hanging usually features an incomplete, oblique ligature mark located above the thyroid cartilage with saliva dribbling."
+  },
+  {
+    "id": 7,
+    "question": "A surgeon returns home from a party after many pegs of alcohol and was called to perform an emergency operation. During the operation, the assisting staff noticed the surgeon's hand shaking and instruments falling. He eventually nicks an artery and the patient collapses. Under which of the following terms will this incident be tried?",
+    "options": [
+      "Criminal negligence",
+      "Civil negligence not amounting to criminal negligence",
+      "Therapeutic misadventure",
+      "Dichotomy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Criminal negligence applies when a doctor demonstrates gross lack of skill or care while treating a patient, leading to serious injury or death, particularly when compounded by alcohol or drug intoxication.\n• In such cases, the doctor is prosecuted in a criminal court because no medical professional in ordinary senses would have acted in that manner.\n• Contributory negligence cannot be used as a defense against criminal negligence."
+  },
+  {
+    "id": 8,
+    "question": "During the court proceedings, the defense lawyer asks a leading question, which the prosecutor appeals against. The judge grants the appeal. Leading questions are not allowed in all of the following except?",
+    "options": [
+      "Re-examination",
+      "Cross examination",
+      "Examination in chief",
+      "Dying declaration"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• As per the Indian Evidence Act, leading questions are generally not permitted during examination-in-chief, re-examination, or dying declarations.\n• However, leading questions are explicitly allowed during cross-examination to test the credibility and accuracy of a witness's statements and uncover facts.\n• A leading question is one that suggests the desired answer or leads to a conclusive yes/no response."
+  }
+]

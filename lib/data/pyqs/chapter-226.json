@@ -1,0 +1,364 @@
+[
+  {
+    "id": 1,
+    "question": "A man met with a road traffic accident resulting in paralysis of both upper and lower limbs, no passage of urine, and cervical tenderness. What is the appropriate advice regarding radiography?",
+    "options": [
+      "The patient should not be shifted and a portable X-ray machine should be used after neck stabilization.",
+      "Instruct the radiographer to take cervical and chest X-rays.",
+      "Instruct the radiographer to take cervical X-ray AP and lateral views without any cervical support.",
+      "Order a cervical X-ray and shift the patient from the trolley by himself."
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Spinal immobilization using a rigid cervical collar and long spine board is mandatory in suspected cervical trauma.\n• Portable X-ray machines are preferred to avoid further movement-induced injury during transport.\n• Clinical assessment of spinal cord function should precede definitive imaging."
+  },
+  {
+    "id": 2,
+    "question": "A 42-year-old woman presented with a painless breast lump measuring 6.2 x 4.5 cm in the left upper outer quadrant without axillary nodes. Core cut biopsy showed ductal carcinoma in situ. Following tumor resection with adequate margins, postoperative HPE showed DCIS with intermediate-grade necrosis and 6-mm clearance on margins. What is the next step of treatment?",
+    "options": [
+      "No additional treatment",
+      "Adjuvant radiotherapy",
+      "Adjuvant chemotherapy",
+      "Adjuvant chemoradiotherapy"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• According to the Silverstein Van Nuys prognostic index for DCIS, the total score is 9.\n• Scores of 9 with margins > 5 mm require a mastectomy, but radiotherapy is indicated based on intermediate-grade features and high risk scores as per guidelines.\n• Adjuvant radiotherapy follows breast conservation surgery to reduce local recurrence risk."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following is false regarding imaging in the primary survey of a trauma patient?",
+    "options": [
+      "Hemodynamically unstable patient should not be sent for CT scan",
+      "All patients should have chest X-ray PA view only",
+      "X-ray of the pelvis is essential in primary survey",
+      "X-rays in primary survey must also be done in pregnant women"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• During the primary survey adjuncts, chest X-rays and pelvis X-rays are typically taken in AP view rather than PA view.\n• Hemodynamically unstable patients should not leave the resuscitation area for CT scans.\n• Pelvis X-rays are essential to rule out major pelvic hemorrhage."
+  },
+  {
+    "id": 4,
+    "question": "A patient presents with a renal calculus of > 4 cm of the staghorn type. What is the best management?",
+    "options": [
+      "Extracorporeal shockwave lithotripsy",
+      "Percutaneous nephrolithotomy",
+      "Ureteroscopic removal",
+      "Retrorenal surgery"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Percutaneous nephrolithotomy (PCNL) is the preferred gold-standard treatment for renal stones > 2 cm and complex staghorn calculi.\n• Extracorporeal shockwave lithotripsy (ESWL) is generally reserved for smaller stones (0.6 to 1.5 cm).\n• Ureteroscopy and RIRS are alternative options for smaller lower-pole stones."
+  },
+  {
+    "id": 5,
+    "question": "All of the following can be done to transport a polytrauma patient who is conscious except?",
+    "options": [
+      "Strap their thorax, abdomen and lower limbs on a stretcher",
+      "Place in prone position to prevent aspiration",
+      "Put patient on lateral position and shift him immediately",
+      "Roll the patient onto a hard board"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Polytrauma patients must be transported in either a supine or prone position while maintaining spinal alignment, avoiding lateral positioning due to spinal instability risks.\n• Rigid cervical collars and long spine boards with straps are standard.\n• Log-rolling is utilized to safely transfer patients onto spine boards without twisting."
+  },
+  {
+    "id": 6,
+    "question": "Identify the condition shown in the image.",
+    "options": [
+      "Cholesterolosis",
+      "Strawberry gallbladder",
+      "Gallbladder polyps",
+      "Gallbladder carcinoma"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The provided gross surgical specimen demonstrates a gallbladder containing a polyp on its inner mucosal surface.\n• Cholesterolosis (strawberry gallbladder) exhibits multiple small yellow mucosal lipid deposits rather than a distinct solitary polyp mass.\n• Gallbladder polyps are typically incidental findings categorized into adenomatous, cholesterol, or inflammatory types.",
+    "image": "/images/pyqs/ch226_fig1.png"
+  },
+  {
+    "id": 7,
+    "question": "What is the color of a 22G IV cannula?",
+    "options": [
+      "Pink",
+      "Green",
+      "Blue",
+      "Yellow"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A 22-gauge peripheral intravenous cannula is universally color-coded blue.\n• Pink corresponds to 20G, green to 18G, and yellow to 24G cannulas.\n• Cannula color coding follows standard international gauge specifications."
+  },
+  {
+    "id": 8,
+    "question": "Fr in size of Foley's catheter refers to:",
+    "options": [
+      "Outer Diameter",
+      "Inner Diameter",
+      "Inner Circumference",
+      "Radius"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The French (Fr) measurement unit refers to the outer diameter.\n• As per the French system, the outer circumference equals 3 times the outer diameter.\n• One French unit (1 Fr) equals 1 mm of the outer circumference and 0.3 mm of the outer diameter.\n• Therefore, the outer diameter in mm can be determined by dividing the Fr size by 3."
+  },
+  {
+    "id": 9,
+    "question": "A school bus full of children met with an accident. As the doctor in charge of triage, which of the following will you attend to first?",
+    "options": [
+      "Airway Obstruction",
+      "Grade 4 Shock",
+      "Flail Chest",
+      "Severe head injury"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The patient with airway obstruction, categorized as red, should be attended to first.\n• Triage is used to classify the priority of treatment based on which injuries constitute the greatest immediate threat to life.\n• In general, airway problems are more rapidly lethal than breathing problems > circulation problems > neurologic injuries."
+  },
+  {
+    "id": 10,
+    "question": "Which parameter is the best guide to monitor the adequacy of fluid resuscitation in a patient?",
+    "options": [
+      "Central venous pressure",
+      "Urine output",
+      "Blood pressure",
+      "Oxygen saturation"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Urine output is the best measure of organ perfusion and the best monitor for adequacy of fluid resuscitation.\n• Adequate end-organ perfusion is best indicated by urine output of >0.5 to 1 mL/kg/h."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following is the most common presentation of abdominal desmoid tumor?",
+    "options": [
+      "Abdominal pain",
+      "Abdominal mass",
+      "Fever",
+      "Rectal prolapse"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The most common presentation of an abdominal desmoid tumor is an abdominal mass.\n• Desmoid tumors arise from fibro-aponeurotic tissue and typically present as firm, non-painful, non-tender masses in the abdominal wall, shoulder, hip, limbs, mesentery, and pelvis."
+  },
+  {
+    "id": 12,
+    "question": "A 10-year-old child came with complaints of pain over the right lower quadrant and lower back pain. On examination, the patient had pain over the right side of the hip on passive extension with a mass in the right lumbar region pointing towards the groin. What is the most probable diagnosis?",
+    "options": [
+      "Pyelonephritis",
+      "Psoas abscess",
+      "Appendicitis",
+      "Torsion of right undescended testis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical history of lower back pain, a mass in the right lumbar region pointing towards the groin, and pain on passive extension of the ipsilateral hip is suggestive of a psoas abscess.\n• Psoas abscess is a retroperitoneal abscess causing flank pain, fever, chills, and referred pain to the hip, groin, or knee."
+  },
+  {
+    "id": 13,
+    "question": "Which layer is involved in blister formation in a superficial partial thickness burn?",
+    "options": [
+      "Epidermis",
+      "Subcutaneous tissue",
+      "Papillary dermis",
+      "Reticular dermis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The papillary dermis is involved in blister formation in a superficial partial-thickness burn.\n• Superficial partial-thickness burns involve the upper part of the dermis (papillary) and present with pain, blisters, and severe swelling."
+  },
+  {
+    "id": 14,
+    "question": "Proper functioning of ICD tube is indicated by _____.",
+    "options": [
+      "Continuous air bubbles coming out of the underwater drain",
+      "Oscillation of water column in the tube",
+      "Chest X-ray",
+      "Auscultation"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Oscillation of the water column level (moving up and down during respiration) within the tube in the water seal chamber is indicative of a functioning (patent) ICD tube.\n• This oscillation is also known as tidaling."
+  },
+  {
+    "id": 15,
+    "question": "In a preoperative surgical safety checklist, which of the following is not present?",
+    "options": [
+      "Signature of the doctor",
+      "Consent",
+      "Functioning pulse oximeter",
+      "Sterility of instruments"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• In a preoperative patient surgical safety checklist, a doctor's signature is not required.\n• The checklist focuses on verification of patient identity, surgical site, consent, pulse oximetry function, and instrument sterility."
+  },
+  {
+    "id": 16,
+    "question": "A trauma patient suffers a renal laceration with urine extravasation. He is managed conservatively. However, after a few days, he presents with a urinoma. The next best management for this patient would be?",
+    "options": [
+      "Ureteral stenting",
+      "Surgical repair and exploration",
+      "Observation",
+      "Percutaneous drainage"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Grade IV renal injury with urine extravasation that develops a persistent urinoma is best managed by placing an internal ureteral stent.\n• Stenting promotes internal drainage and allows the urinary leak to heal.\n• If ureteral stenting fails, percutaneous nephrostomy or transcutaneous drainage may be needed."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following is considered balanced resuscitation?",
+    "options": [
+      "Maintaining airway, breathing and circulation",
+      "Allow permissible hypotension",
+      "Maintain ph by ensuring acid-base balance",
+      "Fluid resuscitation by giving colloids and crystalloids"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Damage control resuscitation (balanced resuscitation) is utilized in major trauma to prevent the trauma triad of death (hypothermia, acidosis, and coagulopathy).\n• Key components include permissive hypotension until definitive surgical control is achieved, avoiding excessive crystalloids, and early transfusion of blood products in a 1:1:1 ratio."
+  },
+  {
+    "id": 18,
+    "question": "The flap shown in the picture is which of the following?",
+    "options": [
+      "Serratus anterior flap",
+      "Pectoral myocutaneous flap",
+      "TRAM flap",
+      "VRAM flap"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The image depicts a serratus anterior flap, which is a highly reliable flap with a consistently long pedicle useful for covering complex wounds.\n• The underlying rib can also be included to form a myoosseous flap.",
+    "image": "/images/pyqs/ch226_fig2.png"
+  },
+  {
+    "id": 19,
+    "question": "A 25-year-old patient presented with neck swelling which moves with deglutition as shown below. What is your diagnosis?",
+    "options": [
+      "Branchial cyst",
+      "Cystic hygroma",
+      "Thyroglossal cyst",
+      "Cervical lymphadenopathy"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A thyroglossal cyst is a congenital midline neck swelling that characteristically moves upwards with deglutition and tongue protrusion because it is attached to the hyoid bone.\n• Sistrunk's operation is the definitive surgical treatment to remove the entire tract, mid-portion of the hyoid bone, and surrounding core tissue."
+  },
+  {
+    "id": 20,
+    "question": "A 28-year-old patient was brought to the casualty ward with high fever and pain abdomen. He had a history of bloody diarrhea for several months. His past history was negative for long-term medications and previous surgeries. The abdominal X-ray image obtained is shown below. What is the most probable diagnosis?",
+    "options": [
+      "Toxic megacolon",
+      "Volvulus",
+      "Ogilvie syndrome",
+      "Pneumatosis intestinalis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Toxic megacolon presents with fever, abdominal pain, distension, and signs of systemic toxicity, often associated with chronic inflammatory bowel diseases like ulcerative colitis.\n• Abdominal X-ray typically shows colonic dilatation greater than 6 cm with loss of haustrations.\n• Initial management is medical and supportive, but urgent colectomy is required if perforation or lack of improvement occurs."
+  },
+  {
+    "id": 21,
+    "question": "A USG can detect lymph node metastases in a patient with breast cancer and clinically negative lymph nodes by what percentage?",
+    "options": [
+      "50 - 60%",
+      "10 - 20%",
+      "20 - 30%",
+      "30 - 50%"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Ultrasound (USG) is more sensitive than physical examination alone in staging axillary lymph nodes in breast cancer.\n• USG can detect node metastasis in clinically negative nodes in approximately 50% to 60% of cases.\n• Suspicious sonographic features include cortical thickening, rounded shape, size > 10 mm, absence of fatty hilum, and hypoechoic internal echoes."
+  },
+  {
+    "id": 22,
+    "question": "A young boy was brought to the casualty with a history of fever and abdominal pain. On examination, he was febrile and his pulse rate was 104 beats/min. The CT scan image is shown below. Which of the following signs is not seen in this disease?",
+    "options": [
+      "McBurney's tenderness",
+      "Rovsing's sign",
+      "Psoas sign",
+      "Ballance sign"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The history, examination findings, and CT scan are indicative of acute appendicitis.\n• Common signs include McBurney's tenderness, Rovsing's sign, and Psoas sign.\n• Ballance sign is associated with a ruptured spleen, characterized by fixed dullness to percussion in the left flank and shifting dullness in the right flank."
+  },
+  {
+    "id": 23,
+    "question": "A 12-year-old boy presented to the OPD with a scald injury of his arm. The lesion was pink, oozing, and painful to moving air and touch. Which of the following is the most appropriate management?",
+    "options": [
+      "Silver sulphadiazine cream dressing",
+      "Excision and grafting",
+      "Paraffin gauze dressing",
+      "Collagen dressing"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A pink, oozing, and painful burn with intact sensation indicates a superficial second-degree (partial-thickness) burn.\n• Biological dressings, such as collagen dressings, are the preferred dressing material for partial-thickness burns as they act as a good skin substitute and promote healing."
+  },
+  {
+    "id": 24,
+    "question": "A 25-year-old pregnant women came with a history of thyroid swelling. FNAC report was suggestive of papillary carcinoma thyroid and the nodule was \"cold\" on scan. Which of the following will not be a treatment option for her?",
+    "options": [
+      "Total thyroidectomy",
+      "Total thyroidectomy plus lymph node dissection",
+      "Radioiodine ablation of thyroid",
+      "Right hemithyroidectomy"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Radioactive iodine ablation is an absolute contraindication during pregnancy and lactation due to the high risk of causing fetal goiter and hypothyroidism.\n• Surgery (thyroidectomy) may be postponed to the second trimester or after delivery depending on the stage and progression of differentiated thyroid cancer."
+  },
+  {
+    "id": 25,
+    "question": "A 41-year-old woman underwent treatment for breast cancer of 1.2 X 1 cm with positive axillary nodes. She completed radiotherapy and chemotherapy and is now receiving tamoxifen. How will you follow up the patient?",
+    "options": [
+      "Annual mammogram",
+      "Regular checking of LFT once in 6 months",
+      "Follow-up with tumour markers once in 6 months",
+      "Yearly bone scans"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Follow-up after primary breast cancer treatment consists of clinical physical exams every 3-6 months for the first 3 years, then annually, alongside an annual mammogram.\n• Routine surveillance does not require tumor markers, routine blood tests, or imaging like bone scans unless clinically indicated."
+  },
+  {
+    "id": 26,
+    "question": "A patient underwent laparoscopic cholecystectomy and was discharged after removing the drain tube on the first postoperative day. On day three, the patient came back to the hospital and was febrile. On ultrasound examination, there was a 5 x 5 cm collection in the subhepatic space. Next best step is ______.",
+    "options": [
+      "To give oral antibiotics since the given accumulation is normal",
+      "To re-explore the wound and insert a T-tube",
+      "Insert pigtail catheter for drainage",
+      "ERCP"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Postoperative collections or bile leaks following cholecystectomy are managed initially by controlling inflammation with broad-spectrum parenteral antibiotics and percutaneous drainage (such as inserting a pigtail catheter).\n• Further investigations like MRCP or ERCP help delineate biliary anatomy if the leak persists."
+  },
+  {
+    "id": 27,
+    "question": "A 22-year-old boy was admitted to the casualty with a history of breathlessness following massage by his mother. He had a history of hairline ankle fracture and was on a below-knee cast which was removed recently. The most probable diagnosis is",
+    "options": [
+      "Pneumonitis",
+      "Septicemia",
+      "Acute MI",
+      "Pulmonary thromboembolism"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Recent immobilization in a cast is a major risk factor for deep vein thrombosis (DVT).\n• Vigorous massaging of the leg can dislodge a thrombus, leading to acute pulmonary thromboembolism (PE), which presents with sudden breathlessness, tachycardia, and chest pain."
+  },
+  {
+    "id": 28,
+    "question": "A 65-year-old man has the following lesion over the face. He complains of bleeding while itching. The most likely diagnosis is",
+    "options": [
+      "Dermatofibrosarcoma",
+      "Marjolin's ulcer",
+      "BCC",
+      "Naevus"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Basal cell carcinoma (BCC) is the most common cutaneous malignancy, typically presenting on sun-exposed areas of the face as a pearly nodule with rolled borders and telangiectasias that easily bleeds on minor trauma.\n• Histology demonstrates characteristic peripheral palisading of basaloid tumor cells."
+  },
+  {
+    "id": 29,
+    "question": "A 54-year-old comes to the casualty with a history of massive hemoptysis. His routine investigation and chest X-ray were normal. Which of the following you will not do to prevent hemoptysis?",
+    "options": [
+      "Bronchial artery embolization",
+      "Pulmonary artery embolization",
+      "Procoagulant drugs",
+      "Surgical removal of lobe"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Massive hemoptysis requires airway stabilization, oxygenation, and identification of the bleeding source.\n• Interventions include bronchial artery embolization, selective endobronchial occlusion or laser therapy, and surgical resection if needed.\n• Procoagulant drugs are not standard primary interventions to prevent recurrent hemoptysis unless an underlying coagulopathy is present."
+  },
+  {
+    "id": 30,
+    "question": "A 30-year-old male met with an accident and came to the casualty with a contusion on the left precordium. His vitals are BP 120/80 mmHg, RR - 16/min. Normal heart sounds were heard, but decreased breath sounds on the left side, and the trachea deviated to the right. Which of the following is the first line of management?",
+    "options": [
+      "Needle thoracocentesis",
+      "Pericardiocentesis",
+      "Chest tube insertion",
+      "Open surgery"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical presentation of decreased breath sounds on the left side, tracheal deviation, and stable vital signs point to a simple pneumothorax or tension pneumothorax presentation requiring chest tube insertion.\n• For simple pneumothorax with hemodynamic stability, prompt chest tube insertion is the definitive treatment."
+  }
+]

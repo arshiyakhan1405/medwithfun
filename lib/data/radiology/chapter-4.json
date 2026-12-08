@@ -1,0 +1,259 @@
+[
+  {
+    "id": 1,
+    "question": "Chest X-ray is most commonly performed in which of the following views?",
+    "options": [
+      "PA view",
+      "AP view",
+      "Lateral view",
+      "Oblique view"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Posteroanterior (PA) view minimizes magnification of the cardiac silhouette.\n• In a PA view, anterior structures are closer to the detector in full inspiration and standing position without rotation.\n• In AP radiographs, posterior structures are closer to the detector."
+  },
+  {
+    "id": 2,
+    "question": "What is the best chest X-ray view to visualise the right lung?",
+    "options": [
+      "Right anterior oblique",
+      "Left anterior oblique",
+      "Right posterior oblique",
+      "Left posterior oblique"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The left anterior oblique view demonstrates the maximum area of the right lung field.\n• The right anterior oblique view demonstrates the maximum area of the left lung field."
+  },
+  {
+    "id": 3,
+    "question": "What is the best view to visualise middle lobe pathologies?",
+    "options": [
+      "Left anterior oblique",
+      "PA view",
+      "Lordotic view",
+      "Oblique view"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Middle lobe pathologies are better seen on a lordotic view.\n• Lordotic AP projection brings the displaced fissure into the line of the X-ray, elegantly demonstrating middle lobe or lingula pathology."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following structures do not form the hilar shadow in a chest X-ray?",
+    "options": [
+      "Pulmonary artery",
+      "Bronchus",
+      "Lower lobe veins",
+      "Upper lobe veins"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The radiological hilum is formed by pulmonary arteries and their bifurcations, upper lobe veins, and bronchi.\n• Lower lobe pulmonary veins pass inferiorly and form no component of the normal hilar shadow."
+  },
+  {
+    "id": 5,
+    "question": "A 25-year-old male with Marfanoid features presented with sudden onset breathlessness. The chest X-ray is given below. What is the likely diagnosis?",
+    "options": [
+      "Pneumothorax",
+      "Pleural effusion",
+      "Consolidation",
+      "Fibrosis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Tracheal deviation and displacement of the heart away from the affected side along with partial lung collapse points to left-sided pneumothorax.\n• Marfan's syndrome is a known cause of secondary spontaneous pneumothorax in adults.",
+    "image": "/images/radiology/ch4_fig1.png"
+  },
+  {
+    "id": 6,
+    "question": "A 62-year-old male with COPD presents with sudden onset chest pain and shortness of breath. On auscultation, breath sounds were absent on the left side. What is the best chest x-ray view to diagnose this condition?",
+    "options": [
+      "PA view in full inspiration",
+      "PA view in full expiration",
+      "AP view in full inspiration",
+      "AP view in full expiration"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The patient most likely has a pneumothorax.\n• Expiratory chest X-ray is performed to diagnose pneumothorax and conditions causing air trapping."
+  },
+  {
+    "id": 7,
+    "question": "All of the following features can be seen in patients with pneumothorax except:",
+    "options": [
+      "Deep sulcus sign",
+      "Mediastinal shift to the ipsilateral side",
+      "Area of hypertranslucency on the ipsilateral side",
+      "Collapse of ipsilateral lung"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• In pneumothorax, especially tension pneumothorax, there is a mediastinal shift to the contralateral side, not the ipsilateral side."
+  },
+  {
+    "id": 8,
+    "question": "The given USG of lung shows:",
+    "options": [
+      "Stratosphere sign",
+      "Sea shore sign",
+      "Troposphere sign",
+      "Mirror image artifact"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The image shows the seashore sign in M-mode imaging of a normal lung.\n• The motionless portion of the chest creates waves, and the sliding below creates sand, resembling the seashore sign.",
+    "image": "/images/radiology/ch4_fig2.png"
+  },
+  {
+    "id": 9,
+    "question": "A 42-year-old man is brought to the emergency department with complaints of right-sided chest pain after a motor vehicle collision. Physical examination revealed bilateral breath sounds and a supine chest radiograph was unremarkable. On performing an ultrasound the following was seen. What is the diagnosis?",
+    "options": [
+      "Pneumothorax",
+      "Pleural effusion",
+      "Consolidation",
+      "Collapse"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The M-mode ultrasound shows a stratosphere or barcode sign specific for pneumothorax.\n• Lung sliding is abolished on M-mode in pneumothorax, replacing the granular seashore appearance with parallel lines.",
+    "image": "/images/radiology/ch4_fig3.png"
+  },
+  {
+    "id": 10,
+    "question": "A term neonate born by vacuum-assisted delivery developed mild respiratory distress 1 hour after birth. Arterial oxygen saturation remained > 95% without supplemental oxygen. Chest radiography performed 6 hours after birth is given below. What is the diagnosis?",
+    "options": [
+      "Pneumomediastinum",
+      "Pneumothorax",
+      "Pneumoperitoneum",
+      "Consolidation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical scenario and radiograph showing a spinnaker sign are suggestive of pneumomediastinum.\n• Spinnaker sign (angel wing sign) occurs in neonates when gas in the mediastinum displaces the thymic lobes upward and laterally.",
+    "image": "/images/radiology/ch4_fig4.png"
+  },
+  {
+    "id": 11,
+    "question": "A patient presented with pleuritic chest pain and absent breath sounds on the right side. A pleural effusion is suspected. What is the best chest x-ray view to diagnose this condition?",
+    "options": [
+      "PA view",
+      "Right anterior oblique",
+      "Left anterior oblique",
+      "Lateral decubitus view"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Lateral decubitus view is the best view to identify pleural effusion, capable of detecting as little as 25 ml of pleural fluid."
+  },
+  {
+    "id": 12,
+    "question": "A 30-year-old man presented with a history of fever and chest pain for the last 7 days. A chest X-ray was done. What is the probable diagnosis?",
+    "options": [
+      "Loculated pleural effusion",
+      "Pneumothorax",
+      "Consolidation",
+      "Fibrosis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical scenario and X-ray suggest loculated pleural effusion.\n• Pleural lesions make an obtuse angle with the chest wall, whereas parenchymal lesions make an acute angle.",
+    "image": "/images/radiology/ch4_fig5.png"
+  },
+  {
+    "id": 13,
+    "question": "Split pleura sign is seen in:",
+    "options": [
+      "Pneumothorax",
+      "Pleural effusion",
+      "Empyema",
+      "Hydropneumothorax"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Empyema is defined as pus collection in the pleural cavity.\n• A hallmark feature of empyema on CT is the split pleura sign, where the pleura divides into thickened parietal and visceral layers."
+  },
+  {
+    "id": 14,
+    "question": "The chest radiograph of a patient showed silhouetting of the left border of the heart. Pathology of which part of the lung does this indicate?",
+    "options": [
+      "Right lower lobe",
+      "Hilar",
+      "Apex of left lower lobe",
+      "Lingula"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Silhouetting of the left border of the heart indicates pathology in the lingula segments.\n• The silhouette sign principle states that mediastinal borders can be obscured only by adjacent pathology."
+  },
+  {
+    "id": 15,
+    "question": "In which of the following conditions will you not see an air bronchogram?",
+    "options": [
+      "Consolidation",
+      "Pulmonary oedema",
+      "Pleural effusion",
+      "Hyaline membrane disease"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• In pleural effusion, there is homogeneous opacity with absent broncho-vascular markings, obliteration of costophrenic angles, and no air bronchograms."
+  },
+  {
+    "id": 16,
+    "question": "In which of the following conditions is pleural calcification least likely to be seen?",
+    "options": [
+      "Asbestosis",
+      "Hemothorax",
+      "Healed empyema",
+      "Sarcoidosis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Pleural calcification is extremely rare in sarcoidosis, distinguishing it from asbestosis, hemothorax, and empyema where calcification is more common."
+  },
+  {
+    "id": 17,
+    "question": "A 65-year-old man presents with complaints of sudden onset pleuritic chest pain and dyspnea. He had arrived from an international trip three days ago. A chest x-ray was done. What is this finding called?",
+    "options": [
+      "Westermark sign",
+      "McConell's sign",
+      "Palla's sign",
+      "Sausage sign"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Clinical presentation after air travel strongly points to pulmonary embolism.\n• Westermark sign on chest X-ray is defined as a hyper-lucent area with decreased vascularity due to reduced blood supply."
+  },
+  {
+    "id": 18,
+    "question": "In which of the following patients, hypertranslucent lungs is not seen on chest X-ray?",
+    "options": [
+      "Middle aged man with Macleod syndrome",
+      "Smoker with emphysema",
+      "Patient who has undergone pneumonectomy",
+      "Teenager with Poland syndrome"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Pneumonectomy causes opacification of the hemithorax, not hypertranslucency."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following statements is true regarding Kerley A lines?",
+    "options": [
+      "Radiate from the hilum of lungs",
+      "Runs perpendicular to the pleural surface and extend out to it",
+      "Has spider web appearance",
+      "Short lines which do not reach the pleura"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Kerley A lines are thin, oblique lines radiating from the hilum to the upper lobes.\n• They typically measure 2-6 cm in length with a thickness under 1 mm.\n• They occur due to lymphatic engorgement or edema of the connective tissues of interlobular septa when pulmonary capillary wedge pressure reaches 20-25 mmHg."
+  },
+  {
+    "id": 20,
+    "question": "Bat-wing appearance is seen in:",
+    "options": [
+      "Pulmonary oedema",
+      "Pulmonary embolism",
+      "Pneumoconiosis",
+      "Sarcoidosis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Bat-wing appearance refers to bilateral opacities extending in a fan-shaped manner away from the hilum.\n• It is classically seen in pulmonary oedema due to fluid accumulation in the extravascular compartments of the lung.\n• Associated findings often include peribronchial cuffing, perihilar haze, and Kerley B lines."
+  },
+  {
+    "id": 21,
+    "question": "Which lung segment is most commonly sequestered?",
+    "options": [
+      "Apical segment of right upper lobe",
+      "Apical segment of left upper lobe",
+      "Posterobasal segment of left lower lobe",
+      "Posterobasal segment of right lower lobe"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The posterobasal segment of the left lower lobe is the most commonly sequestered lung segment.\n• Pulmonary sequestration is a bronchopulmonary foregut malformation where dysplastic lung tissue is disconnected from the tracheobronchial tree.\n• It receives an anomalous systemic vascular supply and represents non-functional tissue."
+  }
+]

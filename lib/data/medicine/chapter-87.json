@@ -1,0 +1,270 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is not a hypoproliferative anemia?",
+    "options": [
+      "Sideroblastic anemia",
+      "Anemia of chronic disease",
+      "Hemolytic anemia",
+      "Megaloblastic anemia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Hemolytic anemia is characterized by increased destruction of red blood cells, not impaired production.\n• Hypoproliferative anemias are characterized by reduced RBC production and a low reticulocyte index (<2-2.5).\n• Examples of hypoproliferative anemias include iron-deficiency anemia, anemia of chronic disease, aplastic anemia, and sideroblastic anemia."
+  },
+  {
+    "id": 2,
+    "question": "A 25-year-old woman came to the OPD one year after the birth of her last child. She had been treated for iron deficiency anemia while pregnant. On examination, she is pale and investigations show a Hb of 5g/dl and a reticulocyte count of 9%. What is her corrected reticulocyte count? (Take normal Hb as 15g/dl)",
+    "options": [
+      "6",
+      "4.5",
+      "3",
+      "1"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Corrected Reticulocyte Count (CRC) = Reticulocyte % x (Patient Hb / Normal Hb).\n• Plugging in the values: CRC = 9% x (5 / 15) = 3%.\n• CRC accounts for the degree of anemia to provide a more accurate assessment of red blood cell production."
+  },
+  {
+    "id": 3,
+    "question": "What does the red cell distribution width deal with?",
+    "options": [
+      "Hypochromia",
+      "Anisocytosis",
+      "Poikilocytosis",
+      "Anisochromia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Red cell distribution width (RDW) measures the variation in red blood cell volume and size (anisocytosis).\n• The normal range of RDW is 11-14%, which increases in conditions with uneven cell size.\n• High RDW is particularly useful in differentiating iron deficiency anemia (high RDW) from thalassemia (normal RDW)."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following patients is unlikely to have the following finding on a peripheral smear study?",
+    "options": [
+      "A 55-year-old alcoholic man with ascites and jaundice",
+      "A 19-year-old girl who underwent emergency splenectomy after a road accident",
+      "A 25-year-old man with hemoglobin C disease",
+      "A 70-year-old woman undergoing dialysis for the past 3 years"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Target cells (codocytes) are seen in liver disease, post-splenectomy, thalassemia, hemoglobin C disease, and iron deficiency anemia.\n• Chronic kidney disease patients on dialysis do not characteristically present with target cells as a primary feature.",
+    "image": "/images/medicine/ch87_fig1.png"
+  },
+  {
+    "id": 5,
+    "question": "A first-year pathology resident prepares the following smear from a patient's blood sample. Which of the following is it suggestive of?",
+    "options": [
+      "Thalassemia",
+      "Autoimmune hemolysis",
+      "Iron deficiency anaemia",
+      "Lead poisoning"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Spherocytes are small, dense RBCs lacking central pallor due to decreased membrane surface area.\n• They are typically seen in autoimmune hemolytic anemia, hereditary spherocytosis, clostridial sepsis, and snake bites.",
+    "image": "/images/medicine/ch87_fig2.png"
+  },
+  {
+    "id": 6,
+    "question": "The following finding is not typically seen in which of the following conditions?",
+    "options": [
+      "Myelodysplasia",
+      "Myelofibrosis",
+      "Thalassemia",
+      "Sideroblastic anemia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Tear drop cells (dacrocytes) are characteristic of myelofibrosis, myelodysplastic syndromes, thalassemia, and severe iron deficiency anemia.\n• They are not typically a primary feature of sideroblastic anemia.",
+    "image": "/images/medicine/ch87_fig3.png"
+  },
+  {
+    "id": 7,
+    "question": "The following blood picture is seen in patients with which of the following conditions?",
+    "options": [
+      "1, 2, 5",
+      "2, 4, 5",
+      "1, 3, 5",
+      "1, 3, 4"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Howell-Jolly bodies are nuclear remnants of RBCs seen in conditions of hyposplenism, postsplenectomy, severe hemolytic anemia, megaloblastic anemia, and dyshematopoiesis.\n• They appear as small, dark purple-to-black spherical inclusions within the red blood cell.",
+    "image": "/images/medicine/ch87_fig4.png"
+  },
+  {
+    "id": 8,
+    "question": "A 30-year-old man with a BMI of 41 kg/m2 is being evaluated for bariatric surgery. Which of the following procedures does not reduce the surface area for iron absorption?",
+    "options": [
+      "Duodenal switch",
+      "Sleeve gastrectomy",
+      "Roux-en-Y gastric bypass",
+      "Biliopancreatic diversion"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Iron is primarily absorbed in the duodenum.\n• Sleeve gastrectomy resects a portion of the stomach while leaving the duodenum and proximal small bowel intact, thus preserving the primary surface area for iron absorption."
+  },
+  {
+    "id": 9,
+    "question": "You have prescribed oral iron supplements for an anemic young woman. Which of the following foods should she avoid taking along with these supplements?",
+    "options": [
+      "Grapefruit juice",
+      "Fresh kiwi fruit",
+      "Broccoli",
+      "Black tea"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Black tea contains tannins, which bind to iron and significantly inhibit its absorption.\n• Citrus fruits (grapefruit, kiwi) and vegetables rich in ascorbic acid (broccoli) enhance iron absorption by providing an acidic pH and reducing ferric to ferrous iron."
+  },
+  {
+    "id": 10,
+    "question": "The levels of which of the following will be detected first in a patient with iron deficiency?",
+    "options": [
+      "Marrow iron stores",
+      "Serum iron",
+      "Serum ferritin",
+      "Transferrin saturation"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The earliest detectable sign of iron depletion is a decrease in serum ferritin levels, indicating empty iron stores.\n• Serum iron and transferrin saturation decrease only in later stages of iron-deficient erythropoiesis."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following is not seen in the stage of negative iron balance in iron-deficiency anemia?",
+    "options": [
+      "Decrease in marrow iron stores",
+      "Decrease in TIBC",
+      "Normal RBC morphology",
+      "Normal serum iron"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Total iron-binding capacity (TIBC) increases, rather than decreases, during the stage of negative iron balance and iron deficiency.\n• Marrow iron stores are depleted, serum iron remains normal, and RBC morphology is still normal at this early stage."
+  },
+  {
+    "id": 12,
+    "question": "Patients with which of the following do not need to be evaluated for iron deficiency?",
+    "options": [
+      "Unusual craving to eat clay and paper",
+      "Insomnia due to a compulsive urge to keep moving the legs",
+      "Incidental finding of esophageal webs on upper GI endoscopy",
+      "Tingling and numbness of lower extremities"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Tingling and numbness of the lower extremities suggest peripheral neuropathy, which is a classic feature of Vitamin B12 deficiency rather than iron deficiency.\n• Iron deficiency is associated with pica, restless legs syndrome, koilonychia, angular cheilitis, and esophageal webs (Plummer-Vinson syndrome)."
+  },
+  {
+    "id": 13,
+    "question": "Which of the following PBF findings is least likely to be seen in patients with iron deficiency anemia?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Spherocytes (represented in image 4) are characteristic of autoimmune hemolytic anemia and hereditary spherocytosis, not iron deficiency anemia.\n• Peripheral blood smear in iron deficiency typically shows microcytic hypochromic cells, target cells, pencil-shaped cells, anisocytosis, and poikilocytosis."
+  },
+  {
+    "id": 14,
+    "question": "A 28-year-old woman is brought to the ER after she faints at home. Her husband says that she is very body-conscious and does intermittent fasting. She has been on a vegan diet for the past 2 months. Lab values are given below. What is the most likely diagnosis?",
+    "options": [
+      "Anemia of chronic disease",
+      "B12 deficiency anemia",
+      "Iron deficiency anemia",
+      "Folate deficiency anemia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A vegan diet and restrictive eating habits frequently lead to inadequate iron intake.\n• Laboratory findings typical of iron deficiency include low MCV, low MCH, high RDW, and elevated TIBC."
+  },
+  {
+    "id": 15,
+    "question": "A 62-year-old woman is found to have a Hb of 7.2 g/dl and high ferritin levels. She has been undergoing chemotherapy for breast cancer since last year. Which of the following is responsible for this presentation?",
+    "options": [
+      "Ferritin",
+      "DMT1",
+      "Hemojuvelin",
+      "Hepcidin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Elevated ferritin levels combined with anemia in the setting of chronic disease or malignancy indicate anemia of chronic disease (ACD).\n• Hepcidin is the key acute-phase reactant and master iron-regulatory hormone responsible for trapping iron inside macrophages and reducing intestinal iron absorption."
+  },
+  {
+    "id": 16,
+    "question": "Normocytic normochromic anemia is seen in patients with which of the following?",
+    "options": [
+      "Liver disease",
+      "Kidney disease",
+      "Lead toxicity",
+      "Thalassemia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Chronic kidney disease (CKD) characteristically presents as a normocytic normochromic hypoproliferative anemia due to decreased erythropoietin production.\n• Other causes include early anemia of chronic disease, RBC membrane disorders, and certain enzymopathies."
+  },
+  {
+    "id": 17,
+    "question": "A 38-year-old woman presented to the OPD with progressive tiredness over the last 2 months. She also reported having heavy menstrual bleeding during her previous 2 cycles. She is a known case of rheumatoid arthritis. Lab investigations are given below. What is the likely diagnosis?",
+    "options": [
+      "Iron deficiency anemia",
+      "Anemia of chronic disease",
+      "Sideroblastic anemia",
+      "Anemia due to blood loss"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Rheumatoid arthritis is a chronic inflammatory condition associated with elevated cytokines and high hepcidin levels.\n• This leads to impaired iron utilization characteristic of anemia of chronic disease, often accompanied by normal or elevated ferritin and low TIBC."
+  },
+  {
+    "id": 18,
+    "question": "A 60-year-old man with stage 4 chronic kidney disease on hemodialysis is found to have a hemoglobin of 6.3 mg/dl. Which of the following will be additionally seen in this patient?",
+    "options": [
+      "Increased serum ferritin",
+      "Increased TIBC",
+      "Increased serum iron",
+      "Decreased reticulocytes"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Anemia of chronic kidney disease is a hypoproliferative anemia resulting primarily from inadequate erythropoietin production by damaged kidneys.\n• Bone marrow response is blunted, leading to a prominent decrease in the reticulocyte count."
+  },
+  {
+    "id": 19,
+    "question": "What is the predominant inheritance pattern of sideroblastic anemia?",
+    "options": [
+      "Autosomal dominant",
+      "Polygenic",
+      "X linked",
+      "Autosomal recessive"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The majority of inherited forms of sideroblastic anemia show an X-linked inheritance pattern.\n• Rarely, autosomal recessive forms may also occur.\n• X-linked sideroblastic anemia results from deficient activity of the erythroid form of ALA-synthase (ALA-synthase 2) and is associated with ineffective erythropoiesis."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following would not be seen in patients with sideroblastic anemia?",
+    "options": [
+      "Erythroid hyperplasia",
+      "Low serum iron",
+      "High transferrin saturation",
+      "Dimorphic blood picture"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• High serum iron levels are seen in patients with sideroblastic anemia.\n• Sideroblastic anemia presents with high serum iron, high transferrin saturation, high serum ferritin levels, and low/normal TIBC.\n• Peripheral smear shows a dimorphic population (both microcytes and macrocytes), and bone marrow studies show marked erythroid hyperplasia.\n• The iron profile of sideroblastic anemia is opposite to that of iron deficiency anemia."
+  },
+  {
+    "id": 21,
+    "question": "The bone marrow biopsy sample of a patient with chronic anemia is stained with Prussian blue, as shown below. The stained deposits are present in which of the following?",
+    "options": [
+      "Lysosome",
+      "Ribosome",
+      "Mitochondria",
+      "Endoplasmic reticulum"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The image shows ringed sideroblasts, which are erythroid precursors in the marrow.\n• In these cells, iron deposits in the mitochondria form a ring around the nucleus and are stained by Prussian blue.\n• Ringed sideroblasts and Pappenheimer bodies are pathognomonic of sideroblastic anemia."
+  },
+  {
+    "id": 22,
+    "question": "Which of the following drugs is known to cause sideroblastic anemia?",
+    "options": [
+      "Cyclophosphamide",
+      "Chloramphenicol",
+      "Ethionamide",
+      "Rifampicin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Chloramphenicol is known to cause acquired sideroblastic anemia.\n• Other drugs and agents known to cause sideroblastic anemia include Isoniazid, Linezolid, and excessive alcohol."
+  }
+]

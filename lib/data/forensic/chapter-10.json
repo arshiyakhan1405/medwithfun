@@ -1,0 +1,354 @@
+[
+  {
+    "id": 1,
+    "question": "What is the study of the processes in a firearm known as?",
+    "options": [
+      "Forensic ballistics",
+      "Internal ballistics",
+      "External ballistics",
+      "Terminal ballistics"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Internal ballistics deals with the processes that occur within the firearm.\n• External ballistics studies the behavior of the projectile after leaving the barrel.\n• Terminal ballistics examines the interaction and effects of the projectile with its target."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following is a smooth barrel weapon?",
+    "options": [
+      "Shotgun",
+      "Revolver",
+      "Single shot pistol",
+      "Machine guns"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Shotguns are smooth barrel weapons designed to fire multiple small spherical pellets (shot) or a solid projectile (slug).\n• Rifles, revolvers, and machine guns contain rifling grooves inside their barrels."
+  },
+  {
+    "id": 3,
+    "question": "The term 'choking' as understood in ballistics, applies to which of the following?",
+    "options": [
+      "Barrel of a shotgun",
+      "Ammunition of a shotgun",
+      "Barrel of a rifled gun",
+      "Mechanism to increase the range of shots fired"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Choking is a slight tapering of the shotgun barrel towards the muzzle.\n• It controls the dispersion and pattern of the shot pellets rather than increasing the overall range."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following is useful in identifying the make and model of a gun?",
+    "options": [
+      "Primary markings",
+      "Secondary markings",
+      "Bullet fingerprinting"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Primary markings are specific to the make and model of the firearm and are imprinted on the bullet as it passes through the barrel.\n• Secondary markings (characteristic markings) are unique irregularities inside the barrel used for individual identification and bullet fingerprinting."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following marked distances is described as the caliber of a rifled gun?",
+    "options": [
+      "Distance D",
+      "Distance C",
+      "Distance B",
+      "Distance A"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The caliber of a rifled gun is measured as the distance between two diametrically opposite lands.",
+    "image": "/images/forensic/ch10_fig1.png"
+  },
+  {
+    "id": 6,
+    "question": "Which of the following structures is not found in a shotgun ammunition?",
+    "options": [
+      "Wads",
+      "Metal cylinder",
+      "Percussion detonator",
+      "Primer"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Shotgun ammunition consists of a cardboard or plastic cylinder attached to a metal base, not a solid metal cylinder.\n• It contains a primer, propellant charge, wads, and lead pellets."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following are constituents of smokeless gunpowder?",
+    "options": [
+      "1, 2 and 5",
+      "2, 4 and 5",
+      "2, 3 and 4",
+      "1, 3 and 4"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Smokeless gunpowder typically contains nitrocellulose, nitroglycerine, and nitroguanidine as primary explosive propellants."
+  },
+  {
+    "id": 8,
+    "question": "A patient presents to the E.R. with a history of a gunshot wound sustained while on a hunting trip. X-ray findings are as given below. Which of the following weapons is most likely to produce this type of lesion?",
+    "options": [
+      "Shotgun",
+      "Assault rifle",
+      "Sporting rifle",
+      "Machine gun"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Birdshot pellets visible on X-ray around shattered bone structures (like the patella and distal femur) indicate a shotgun blast injury.",
+    "image": "/images/forensic/ch10_fig2.png"
+  },
+  {
+    "id": 9,
+    "question": "In a patient presenting to the emergency with a firearm injury, you notice peppering around the wound. Which of the following agents is most likely responsible for that effect?",
+    "options": [
+      "Smoke",
+      "Primer",
+      "Pellets",
+      "Gunpowder"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Gunpowder tattooing (peppering) is caused by unburnt and partially burnt propellant flakes embedding into the skin surrounding the entry wound at close range."
+  },
+  {
+    "id": 10,
+    "question": "An autopsy of a victim who sustained a revolver gun injury is being done. On examination of the entry wound, singeing of hair can be seen. What is the likely distance between the gun and the victim?",
+    "options": [
+      "<15 cm",
+      "<30 cm",
+      "<45 cm",
+      "<1 m"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Singeing of hair and skin due to hot gases from a revolver or pistol occurs typically up to a distance of 15 cm (close range)."
+  },
+  {
+    "id": 11,
+    "question": "In a shotgun-injury victim, you note rat hole appearance of the entry wound. From what range was it most likely fired?",
+    "options": [
+      "Contact shot",
+      "Close range",
+      "15-30 cm",
+      "30 cm - 5 metres"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A circular rat-hole wound without peripheral pellet dispersion is seen at ranges from 30 cm to 1 meter, while central rat-hole wounds with satellite holes occur from 1 to 5 meters."
+  },
+  {
+    "id": 12,
+    "question": "A person has been shot by a full choke shotgun. On examination, the dispersion of pellets is 25 centimetres. The range of firing is most likely to be?",
+    "options": [
+      "12.5 metres",
+      "10 metres",
+      "50 metres",
+      "100 metres"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Based on standard spread tables for full choke shotguns, a pellet spread of 25 cm corresponds approximately to a 10-meter firing range."
+  },
+  {
+    "id": 13,
+    "question": "What is the retrograde propulsion of tissue from the entry wound towards the firearm known as?",
+    "options": [
+      "Blowback phenomenon",
+      "Retrodispersion",
+      "Backward scatter",
+      "Backspatter"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Backspatter refers to blood and tissue fragments driven backward into the firearm muzzle due to negative pressure created immediately following discharge in contact or close-range shots."
+  },
+  {
+    "id": 14,
+    "question": "The skeletal remains of a person were brought to a forensic lab. The following gunshot wounds were found on his skull. Which of the following is true about these wounds?",
+    "options": [
+      "A is the entry wound",
+      "B is the entry wound",
+      "A and B both are entry wounds",
+      "B is a close-range shot"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Entry wounds on the skull present as clean, punched-in holes on the outer table, whereas exit wounds show external beveling (sloping outwards).",
+    "image": "/images/forensic/ch10_fig3.png"
+  },
+  {
+    "id": 15,
+    "question": "A gunshot victim is brought to you for an autopsy. On examination, you note 2 wounds. Which of the following is a reliable sign to differentiate entry from an exit wound?",
+    "options": [
+      "Inverted edges of the wound",
+      "Round shape of entry wound",
+      "Abrasion collar",
+      "Grease ring"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The grease ring (or abrasion collar) is caused by dirt, soot, and lubricant wiped off the bullet as it enters tissue, serving as a reliable sign of an entry wound."
+  },
+  {
+    "id": 16,
+    "question": "All of the following bullets are modified to ensure that it slows down in the body to impart maximum damage except?",
+    "options": [
+      "Dumdum bullet",
+      "Softheaded bullet",
+      "Explosive-tipped bullet",
+      "Tracer bullet"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Tracer bullets contain pyrotechnic compositions (like barium nitrate and magnesium) to illuminate their flight path, rather than slowing down inside the body to maximize tissue damage."
+  },
+  {
+    "id": 17,
+    "question": "The following image shows the resulting wound cavity from a bullet. Which of the following explains the shape of the wound cavity?",
+    "options": [
+      "Yawing bullet",
+      "Tandem bullet",
+      "Ricochet",
+      "Souvenir bullet"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Yawing refers to the rotation of a bullet around its lateral axis while traveling through dense media, creating changing cross-sectional areas and characteristic wound profiles.",
+    "image": "/images/forensic/ch10_fig4.png"
+  },
+  {
+    "id": 18,
+    "question": "In a case of suspected homicide, the wife has been arrested for allegedly shooting the husband. She was found to be guilty based on the presence of gunpowder residue on her hands. Which of the following tests is most sensitive for the detection of gunpowder residue?",
+    "options": [
+      "Inductively coupled plasma atomic emission spectroscopy",
+      "Neutron activation analysis",
+      "Scanning electron microscopy with energy dispersive X-ray analysis",
+      "Flameless atomic absorption spectroscopy"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Scanning Electron Microscopy with Energy Dispersive X-ray Analysis (SEM-EDX) is the most sensitive and widely accepted definitive test for gunshot residue detection."
+  },
+  {
+    "id": 19,
+    "question": "The lead fragments when stripped from the bullet as it travels through the body, cause multiple fragments along the wound track. What is this phenomenon called?",
+    "options": [
+      "Lead snowstorm",
+      "Wound peppering",
+      "Bullet scatter",
+      "All of the above"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Lead snowstorm refers to the X-ray appearance of multiple small lead fragments scattered along the wound track when a semi-jacketed bullet breaks up inside the body."
+  },
+  {
+    "id": 20,
+    "question": "While recovering a bullet from the crime scene, which of the following should be followed?",
+    "options": [
+      "Bullet should be picked up with metallic toothed forceps",
+      "Bullet should be removed with bare hands",
+      "Bullet should be packed in leakproof packaging made of hard plastic",
+      "Bullet should be wiped with a clean cloth to remove dirt"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Bullets must be handled carefully to preserve trace evidence and prevent surface damage.\n• Use plastic forceps or rubber-tipped extractors rather than bare hands or metal forceps.\n• Pack bullets in leakproof, hard plastic containers."
+  },
+  {
+    "id": 21,
+    "question": "A police inspector presents to the E.R. with an abrasion on his forearm as shown in the image below. He gives a history of being shot at while trying to prevent an armed burglary. Identify the type of injury.",
+    "options": [
+      "Bullet bruise",
+      "Bullet graze",
+      "Bullet mark",
+      "Bullet wipe"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Bullet graze occurs when a bullet skims the skin tangentially without penetrating, producing an abrasion or laceration.\n• Bullet bruise results when a bullet impacts the skin and drops without breaking the skin surface.",
+    "image": "/images/forensic/ch10_fig5.png"
+  },
+  {
+    "id": 22,
+    "question": "What is bullet wipe?",
+    "options": [
+      "Residual from barrel of gun",
+      "Blackening",
+      "Gutter fracture of skull",
+      "Tattooing"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Bullet wipe is a dark, greasy ring around the entrance wound composed of lead, lubricant, soot, and dirt wiped off the bullet as it enters the skin.\n• It helps distinguish entrance from exit wounds."
+  },
+  {
+    "id": 23,
+    "question": "What is the bullet recovered from the victim of a homicidal shooting known as?",
+    "options": [
+      "Crime bullet",
+      "Test bullet",
+      "Exhibit bullet",
+      "Suspect Bullet"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A bullet retrieved from a victim during surgery or autopsy is referred to as a crime bullet.\n• Test bullets are fired in laboratory settings for comparison purposes."
+  },
+  {
+    "id": 24,
+    "question": "A retired army officer was advised to undergo a complete health check-up. During an examination, the radiologist identifies a bullet present in the body surrounded by a dense fibrous tissue capsule. What type of bullet is it called?",
+    "options": [
+      "Tandem bullet",
+      "Piggyback bullet",
+      "Incendiary bullets",
+      "Souvenir bullet"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A souvenir bullet is one that has remained inside the body for a long time, becoming encapsulated in fibrous tissue without causing acute bleeding."
+  },
+  {
+    "id": 25,
+    "question": "Choose the option with correct matches:",
+    "options": [
+      "1-d, 2-b, 3-a, 4-c",
+      "1-b, 2-c, 3-a, 4-d",
+      "1-c, 2-a, 3-b, 4-d",
+      "1-d, 2-a, 3-b, 4-c"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Puppe's rule determines the chronological sequence of intersecting skull fractures.\n• Kennedy's phenomenon refers to surgical artifacts mimicking wound types.\n• Rayalseema phenomenon involves planting a bullet inside a stab wound.\n• Ewing's postulates link trauma to subsequent tumor development."
+  },
+  {
+    "id": 26,
+    "question": "A forensic expert receives the skull of a gunshot victim. What is the sequence of gunshots in this case?",
+    "options": [
+      "3° 2° 1",
+      "2° 1° 3",
+      "2° 3° 1",
+      "1° 2° 3"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• According to Puppe's rule, a later fracture line terminates when it meets an existing fracture line from a previous impact.\n• Tracing fracture lines helps establish the exact chronological order of multiple skull impacts."
+  },
+  {
+    "id": 27,
+    "question": "What is a Molotov cocktail?",
+    "options": [
+      "Alcoholic poison",
+      "Incendiary bomb",
+      "Acid bomb",
+      "Rifled firearm"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A Molotov cocktail is a crude, hand-thrown incendiary device consisting of a glass bottle filled with flammable liquid and a lit fabric wick."
+  },
+  {
+    "id": 28,
+    "question": "Which is the most severely injured organ in blast injuries in underwater and air respectively?",
+    "options": [
+      "Intestine, Lung",
+      "Lung, Intestine",
+      "Tympanic membrane, Lung",
+      "Lung, Tympanic membrane"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• In underwater blasts, the gastrointestinal tract (intestines) suffers the most severe damage due to shockwave properties.\n• In air blasts, the lungs and tympanic membranes are typically the most vulnerable."
+  },
+  {
+    "id": 29,
+    "question": "Following a blast, a man was brought from the scene to the emergency with multiple small puncture wounds to the right side of the chest, below the nipple, and multiple small abrasions and bruising over the left lower abdomen. Which of the following mechanisms is responsible for these injuries?",
+    "options": [
+      "Flying missiles",
+      "Blast of air",
+      "Explosion burns",
+      "Building collapse"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Secondary blast injuries are caused by flying debris, shrapnel, and secondary missiles propelled by the explosion, resulting in puncture wounds, abrasions, and lacerations."
+  }
+]

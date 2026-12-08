@@ -1,0 +1,287 @@
+[
+  {
+    "id": 1,
+    "question": "Sulfonamides are structural analogs of which of the following compounds?",
+    "options": [
+      "Para-amino benzoic acid",
+      "Pteridine",
+      "Dihydropteroic acid",
+      "Dihydrofolic acid"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Sulfonamides are structural analogs of para-aminobenzoic acid (PABA).\n• They competitively inhibit dihydropteroate synthase, the enzyme involved in the incorporation of PABA into dihydropteroate, which is a precursor of folic acid."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following is not a topically used sulfonamide?",
+    "options": [
+      "Sulfacetamide",
+      "Sulfasalazine",
+      "Silver sulfadiazine",
+      "Mafenide"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Sulfasalazine is used orally for inflammatory bowel conditions like ulcerative colitis, regional enteritis, and rheumatoid arthritis.\n• Sulfacetamide is used topically as eye drops for ophthalmic infections.\n• Silver sulfadiazine and mafenide are used topically to prevent burn infections."
+  },
+  {
+    "id": 3,
+    "question": "Trimethoprim is an inhibitor of which of the following enzymes?",
+    "options": [
+      "Dihydropteroate synthase",
+      "Dihydrofolate reductase",
+      "Dihydropteroate reductase",
+      "Dihydrofolate synthase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Trimethoprim is a selective inhibitor of microbial dihydrofolate reductase.\n• Dihydrofolate reductase reduces dihydrofolate to tetrahydrofolate."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following combinations is indicated for the prophylaxis of malaria?",
+    "options": [
+      "Sulfamethoxazole-trimethoprim",
+      "Sulfadoxine-pyrimethamine",
+      "Sulfadiazine-pyrimethamine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Sulfadoxine-pyrimethamine is used for the prophylaxis and treatment of malaria caused by mefloquine-resistant strains of Plasmodium falciparum.\n• Sulfamethoxazole-trimethoprim is used for Pneumocystis jirovecii pneumonia.\n• Sulfadiazine-pyrimethamine is used for toxoplasmosis."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following options correctly describes the dose ratio of trimethoprim and sulfamethoxazole in co-trimoxazole?",
+    "options": [
+      "1 : 20 (trimethoprim : sulfamethoxazole)",
+      "1 : 5 (trimethoprim : sulfamethoxazole)",
+      "20 : 1 (trimethoprim : sulfamethoxazole)",
+      "5 : 1 (trimethoprim : sulfamethoxazole)"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Co-trimoxazole is a fixed-dose combination of trimethoprim and sulfamethoxazole in the ratio of 1:5.\n• Because trimethoprim is more lipid-soluble and has a larger volume of distribution, a 1:5 dose ratio yields peak plasma concentrations in the ratio of 1:20, which is optimal for synergistic antimicrobial effects."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following is the drug of choice for Pneumocystis jiroveci pneumonia prophylaxis in a patient who has undergone organ transplantation?",
+    "options": [
+      "Aerosolized pentamidine",
+      "Cotrimoxazole",
+      "Dapsone",
+      "Dapsone plus pyrimethamine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Cotrimoxazole is the drug of choice for Pneumocystis jirovecii pneumonia prophylaxis in immunocompromised patients like transplant recipients and HIV-positive patients.\n• Other prophylactic options include aerosolized pentamidine, dapsone, dapsone plus pyrimethamine, and atovaquone."
+  },
+  {
+    "id": 7,
+    "question": "Co-trimoxazole is not prescribed in which of the following conditions?",
+    "options": [
+      "Chancroid",
+      "Lower urinary tract infection",
+      "Prostatitis",
+      "Nocardiosis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Chancroid was earlier treated with co-trimoxazole, but it is no longer preferred due to better alternatives like ceftriaxone, azithromycin, erythromycin, and ciprofloxacin.\n• Co-trimoxazole is indicated for upper and lower urinary tract infections, prostatitis, and nocardiosis."
+  },
+  {
+    "id": 8,
+    "question": "An infant had a serum bilirubin level of 33 mg/dL. The mother might have taken which of the following drugs during the third trimester for this to occur?",
+    "options": [
+      "Ampicillin",
+      "Co-trimoxazole"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Co-trimoxazole contains sulfamethoxazole, a sulfonamide that displaces bilirubin from plasma albumin, leading to elevated serum bilirubin.\n• Sulfonamides can cross the placenta, potentially causing kernicterus in newborns if given near term."
+  },
+  {
+    "id": 9,
+    "question": "A girl presents to the emergency room with severe abdominal pain, dark-colored urine, and seizures. You find out that she was recently prescribed co-trimoxazole for a UTI. What is the probable diagnosis?",
+    "options": [
+      "Acute intermittent porphyria",
+      "Porphyria cutanea tarda",
+      "Congenital erythropoietic porphyria",
+      "Hepatoerythropoietic porphyria"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Neurovisceral symptoms following sulfonamide use point towards acute intermittent porphyria (AIP).\n• AIP is caused by a partial deficiency of porphobilinogen deaminase (PBG deaminase), and drugs like sulfonamides can precipitate acute attacks."
+  },
+  {
+    "id": 10,
+    "question": "What is the mechanism of action of fluoroquinolones in gram-negative bacteria?",
+    "options": [
+      "Inhibits bacterial DNA helicase enzyme",
+      "Inhibits bacterial primase enzyme",
+      "Inhibits bacterial DNA gyrase enzyme",
+      "Inhibits bacterial topoisomerase IV"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Fluoroquinolones primarily inhibit two essential type II topoisomerases: DNA gyrase in gram-negative bacteria and topoisomerase IV in gram-positive bacteria.\n• DNA gyrase introduces negative supercoils and relieves the torsional strain that occurs during DNA unwinding."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following fluoroquinolones has maximum bioavailability?",
+    "options": [
+      "Ciprofloxacin",
+      "Levofloxacin",
+      "Gatifloxacin",
+      "Norfloxacin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Levofloxacin and ofloxacin exhibit nearly 100% oral bioavailability, which is the highest among the fluoroquinolones.\n• Because of this high bioavailability, intravenous and oral dosages are virtually identical for these agents."
+  },
+  {
+    "id": 12,
+    "question": "A patient who is a known case of cystic fibrosis presents to the OPD with complaints of fever and increased cough with expectoration. Sputum culture is positive for Pseudomonas aeruginosa. Which of the following fluoroquinolones can be used in this condition?",
+    "options": [
+      "1 and 5 only",
+      "1, 3 and 5 only",
+      "1 and 3 only",
+      "2 and 4 only"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Ciprofloxacin and levofloxacin possess substantial bactericidal activity against Pseudomonas aeruginosa and are used to treat pulmonary infections in patients with cystic fibrosis.\n• Mild to moderate respiratory exacerbations caused by P. aeruginosa respond favorably to oral ciprofloxacin or levofloxacin.\n• Other quinolones, such as moxifloxacin, have strong coverage against anaerobes and Gram-positive organisms but lack reliable efficacy against Pseudomonas."
+  },
+  {
+    "id": 13,
+    "question": "Which of the following quinolones is not approved for use in a patient diagnosed with urinary tract infection?",
+    "options": [
+      "Nalidixic acid",
+      "Ciprofloxacin",
+      "Moxifloxacin",
+      "Norfloxacin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Moxifloxacin undergoes hepatic metabolism and biliary excretion rather than significant renal elimination, resulting in inadequate urinary concentrations.\n• Consequently, moxifloxacin is not indicated or approved for the treatment of urinary tract infections (UTIs).\n• In contrast, agents like ciprofloxacin, norfloxacin, and nalidixic acid achieve high urinary concentrations and are suitable for UTIs caused by susceptible pathogens."
+  },
+  {
+    "id": 14,
+    "question": "A patient presents with a wound on his leg with purulent discharge. Pus culture was positive for MRSA. Which of the following drugs will you prescribe?",
+    "options": [
+      "Ciprofloxacin",
+      "Sparfloxacin",
+      "Delafloxacin",
+      "Levofloxacin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Delafloxacin is a broad-spectrum fluoroquinolone approved for acute bacterial skin and skin structure infections (ABSSSI), including infections caused by methicillin-resistant Staphylococcus aureus (MRSA).\n• Unlike most fluoroquinolones, which are zwitterionic, delafloxacin is anionic at neutral pH, allowing enhanced intracellular accumulation and heightened antimicrobial activity under acidic conditions found in skin abscesses."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following fluoroquinolones can be used in a patient with rifampicin-resistant leprosy?",
+    "options": [
+      "Ciprofloxacin",
+      "Norfloxacin",
+      "Ofloxacin",
+      "Pefloxacin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Ofloxacin demonstrates potent bactericidal activity against Mycobacterium leprae and is recommended as a component of alternative multidrug therapy regimens in patients with rifampicin-resistant leprosy.\n• It is also an established second-line agent for multidrug-resistant tuberculosis."
+  },
+  {
+    "id": 16,
+    "question": "A patient presents to the OPD with sudden onset abdominal cramps, fever, and diarrhea. He is a foreigner who is on a tour in India and is a known asthmatic on theophylline. You decide to start antibiotics. However, you would avoid ciprofloxacin in this patient because _______.",
+    "options": [
+      "Theophylline inhibits ciprofloxacin metabolism",
+      "Ciprofloxacin inhibits theophylline metabolism",
+      "Ciprofloxacin decreases the effect of theophylline",
+      "Theophylline induces metabolism of ciprofloxacin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Ciprofloxacin is an inhibitor of the cytochrome P450 enzyme system.\n• It inhibits the hepatic metabolism of theophylline, impairing its clearance and potentially leading to theophylline toxicity.\n• Other quinolones, such as pefloxacin, similarly inhibit theophylline metabolism."
+  },
+  {
+    "id": 17,
+    "question": "A 52-year-old man diagnosed with multi-drug resistant tuberculosis requires second-line agents for his therapy. However, he is found to have a creatinine clearance of 50 ml/min. Which of the following fluoroquinolones can be started in this patient without dosage adjustment?",
+    "options": [
+      "Ciprofloxacin",
+      "Levofloxacin",
+      "Moxifloxacin",
+      "Ofloxacin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Moxifloxacin is eliminated predominantly via hepatic metabolism and biliary excretion, making it safe to administer without dose reduction in renal impairment.\n• In contrast, most other fluoroquinolones (such as ciprofloxacin, levofloxacin, and ofloxacin) undergo primary renal excretion and require dose adjustments in renal failure."
+  },
+  {
+    "id": 18,
+    "question": "A 65-year-old man presents with symptoms suggestive of Achilles tendon rupture. He had undergone renal transplantation and is now being treated with an antimicrobial agent. Which of the following antimicrobials might he be on?",
+    "options": [
+      "Cotrimoxazole",
+      "Ciprofloxacin",
+      "Capreomycin",
+      "Clotrimazole"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Tendinitis and tendon rupture (most commonly affecting the Achilles tendon) are well-recognized adverse effects of fluoroquinolones like ciprofloxacin.\n• High-risk populations include elderly patients (>60 years), individuals receiving systemic corticosteroids, and solid organ transplant recipients."
+  },
+  {
+    "id": 19,
+    "question": "A 60-year-old woman undergoing treatment with moxifloxacin was brought to the casualty with delirium and seizures. According to her son, she had been taking diclofenac tablets over the counter to relieve her ankle pain, which recently started. Which of the following best describes the reason for her current ER admission?",
+    "options": [
+      "Inhibition of GABA metabolism",
+      "Enhanced GABA binding to its receptor",
+      "Displacement of GABA from receptor",
+      "Inhibition of glycine metabolism"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Fluoroquinolones act as selective antagonists of central GABA-A receptors, reducing inhibitory neurotransmission.\n• Co-administration of NSAIDs (such as diclofenac) displaces GABA from its receptors, potentiating central nervous system excitation and significantly precipitating seizures and neurotoxicity."
+  },
+  {
+    "id": 20,
+    "question": "The ECG of a patient undergoing treatment with a quinolone is given below and you notice that QTc = 477 ms. Which of the following drugs has the highest risk of causing this condition?",
+    "options": [
+      "Moxifloxacin",
+      "Ciprofloxacin",
+      "Gemifloxacin",
+      "Ofloxacin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Moxifloxacin carries the highest propensity for QT interval prolongation among the fluoroquinolones listed.\n• Ciprofloxacin possesses the lowest risk of causing QT prolongation and torsades de pointes.\n• Historically, sparfloxacin had the highest overall risk and was widely withdrawn due to cardiotoxicity."
+  },
+  {
+    "id": 21,
+    "question": "Which of the following is a urinary antiseptic?",
+    "options": [
+      "Galantamine",
+      "Methenamine",
+      "Mecamylamine",
+      "Pyrimethamine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Methenamine is a urinary antiseptic indicated for urinary tract infections.\n• At pH<5.5, methenamine decomposes to release formaldehyde, which inhibits bacteria.\n• Galantamine is a central anticholinesterase for Alzheimer disease.\n• Mecamylamine is a ganglionic blocker used as an antihypertensive.\n• Pyrimethamine is an antimalarial agent."
+  },
+  {
+    "id": 22,
+    "question": "Which of the following drugs would you prescribe to a patient in order to relieve pain due to urinary tract infection?",
+    "options": [
+      "Methenamine",
+      "Nitrofurantoin",
+      "Phenazopyridine",
+      "Phenacetin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Phenazopyridine is a urinary analgesic used to relieve pain, burning sensation, frequency, and urgency associated with lower urinary tract irritation (such as in cystitis, urethritis, or prostatitis).\n• It provides local anesthetic action in the urinary tract but has no antibacterial properties."
+  },
+  {
+    "id": 23,
+    "question": "A patient presents to the casualty with fever with chills and chest pain. He also gives history of passing brown-colored urine. He was prescribed an antimicrobial drug for urinary tract infection three days ago and his symptoms began after he had started this medication. Which of the following antimicrobial agents had most likely been prescribed?",
+    "options": [
+      "Methenamine",
+      "Nitrofurantoin",
+      "Norfloxacin",
+      "Gatifloxacin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Nitrofurantoin is a urinary antiseptic used against lower UTI caused by E. coli and enterococci, and its use can result in brown urine.\n• It is associated with acute pneumonitis with fever, chills, cough, dyspnea, chest pain, and pulmonary infiltration within hours to days of initiation.\n• Its antibacterial activity is due to intracellular conversion to highly reactive intermediates by bacterial reductases."
+  },
+  {
+    "id": 24,
+    "question": "Which of the following fluoroquinolone is not given in liver disease?",
+    "options": [
+      "Ofloxacin",
+      "Levofloxacin",
+      "Pefloxacin",
+      "Lomefloxacin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Pefloxacin is mainly metabolized by the liver and should be avoided or used with caution in patients with liver disease.\n• Quinolones with primarily hepatic metabolism include moxifloxacin, pefloxacin, and trovafloxacin.\n• Quinolones primarily excreted by the kidneys include ciprofloxacin, levofloxacin, norfloxacin, lomefloxacin, and ofloxacin."
+  }
+]

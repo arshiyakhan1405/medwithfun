@@ -1,0 +1,157 @@
+[
+  {
+    "id": 1,
+    "question": "What is the hypothesis which states that an apparent effect is only due to chance, called as?",
+    "options": [
+      "Experimental hypothesis",
+      "Null hypothesis",
+      "Inferential hypothesis",
+      "Alternative hypothesis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The hypothesis that states an apparent effect is only due to chance is known as the null hypothesis.\n• If this hypothesis is rejected as false, we accept the alternative hypothesis."
+  },
+  {
+    "id": 2,
+    "question": "What is the significance level in hypothesis testing called as?",
+    "options": [
+      "Probability level",
+      "Alpha level",
+      "Beta level",
+      "Rejection level"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The significance level in hypothesis testing is referred to as the alpha level (alpha) or criterion."
+  },
+  {
+    "id": 3,
+    "question": "What is the p value?",
+    "options": [
+      "Probability of declaring a significant difference when there is none in reality",
+      "Probability of declaring a significant difference when it is actually present",
+      "Probability of not declaring a significant difference when actually it is not present",
+      "Probability of not declaring a significant difference when actually it is present"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The p-value is defined as the probability of declaring a significant difference when there is no difference in reality."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following statements is false about the p-value?",
+    "options": [
+      "It is equal to the probability of committing a type I error",
+      "It is equal to 1-beta",
+      "It is the chance that the presence of difference is concluded when actually there may be none"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The power of a test is equal to 1 - beta.\n• The p-value represents the probability of committing a Type I error."
+  },
+  {
+    "id": 5,
+    "question": "A randomized control trial comparing the efficacy of two chemotherapy regimens for Hodgkin's lymphoma showed that their difference is statistically significant with p < 0.001. However, in reality the two drugs do not differ in their efficacy. What type of error is this an example of?",
+    "options": [
+      "Type I error",
+      "Type II error",
+      "Alpha II error",
+      "Beta I error"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• When the null hypothesis is true (no difference in efficacy) but is rejected in favor of the alternative hypothesis, a Type I error (alpha error) has been committed."
+  },
+  {
+    "id": 6,
+    "question": "An investigator is conducting a study to assess the effect of a mood stabiliser on patients with bipolar I disorder. What does it mean if the difference is significant in the results?",
+    "options": [
+      "p > 0.05 and it is likely by chance",
+      "p > 0.05 and it is unlikely by chance",
+      "p < 0.05 and it is unlikely by chance",
+      "p < 0.05 and it is likely by chance"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A statistically significant result means the observed difference is unlikely to be due to chance and typically corresponds to a p-value of less than or equal to 0.05."
+  },
+  {
+    "id": 7,
+    "question": "While assessing the effect of a new intervention for type II DM, you obtain the p-value of the study as 0.023. Based on this observation, what is your inference?",
+    "options": [
+      "Null hypothesis is accepted and the study is rejected",
+      "Null hypothesis is rejected and the study is accepted",
+      "Null hypothesis is accepted and the study is accepted",
+      "Null hypothesis is rejected and the study is also rejected"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Since the p-value (0.023) is less than the conventional threshold of 0.05, the result is statistically significant, meaning the null hypothesis is rejected and the study findings are accepted."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following is a false statement regarding hypothesis testing?",
+    "options": [
+      "Alpha is the maximum tolerable probability of a type 1 error being made",
+      "Beta is the probability of a type II error",
+      "When the null hypothesis is true but rejected, it is a type II error",
+      "p value can be more or less than alpha"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Rejecting the null hypothesis when it is actually true constitutes a Type I error, not a Type II error."
+  },
+  {
+    "id": 9,
+    "question": "You are conducting a randomised clinical trial to see if a new drug 'A' has better efficacy than the standard drug 'B', in patients with grade III hypertension. While analysing the results of this study, you conclude that no difference exists between the two. But in reality, a difference between them truly exists. What type of error are you making?",
+    "options": [
+      "Type I error",
+      "Type II error",
+      "Sampling error",
+      "Interpretation error"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Failing to reject the null hypothesis when a true difference actually exists in reality is the definition of a Type II error (beta error)."
+  },
+  {
+    "id": 10,
+    "question": "Power of a study is the ability of a test to ______",
+    "options": [
+      "Decrease type I error",
+      "Decrease beta error",
+      "Increase alpha error",
+      "Increase beta error"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The statistical power of a study represents its ability to detect a true effect, which corresponds to minimizing or decreasing beta errors (Type II errors)."
+  },
+  {
+    "id": 11,
+    "question": "A randomised control trial is being conducted in patients with direct inguinal hernia, to compare the outcomes of a new surgery 'A' and the gold standard surgery 'B'. The p value of this trial is found to be 0.04. What can we conclude from this?",
+    "options": [
+      "Type II error is small and we can accept the findings of the study",
+      "The probability of false negative conclusion that operation A is better than B is 4%",
+      "The power of the study to detect the difference between operation A and B is 96%",
+      "The probability of a false positive conclusion that operation A is better than B is 4%"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A p-value of 0.04 is statistically significant and indicates a 4% probability of a false positive conclusion (Type I error) that operation A is superior to B."
+  },
+  {
+    "id": 12,
+    "question": "You are an investigator conducting a statistical test. You obtain the p value as 0.01 for your study. What does this mean?",
+    "options": [
+      "The probability of finding a significant difference is 1%",
+      "There is a 1% probability that the difference is not by chance",
+      "The difference is not significant 1% of times and significant 99% of times",
+      "The power of the test used is 99%"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A p-value of 0.01 indicates that the observed difference is expected to occur by chance only 1% of the time, meaning it is statistically significant 99% of the time."
+  },
+  {
+    "id": 13,
+    "question": "In a well-designed cancer study, similar remission rates were obtained for a new treatment (32.2%) and the usual treatment (32.2%), with the p-value being 0.04. Which of the following statements is true regarding the study?",
+    "options": [
+      "Both the treatments are equally effective",
+      "Neither of the treatments is effective",
+      "The new treatment is more effective than the usual treatment",
+      "The information given is not adequate to compare the efficacy of the treatments"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Although the numerical remission rates may appear similar, a p-value of 0.04 is statistically significant (< 0.05), leading to the rejection of the null hypothesis and supporting the conclusion that the new treatment is more effective."
+  }
+]

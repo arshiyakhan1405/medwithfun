@@ -1,0 +1,303 @@
+[
+  {
+    "id": 1,
+    "question": "In a patient undergoing surgery, which of the following would not be used to monitor the cardiovascular system?",
+    "options": [
+      "Radial artery cannulation",
+      "Capnography",
+      "Transthoracic echocardiography",
+      "Pulmonary artery catheterization"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Capnography is used to assess ventilation and confirm endotracheal tube placement, not for cardiovascular monitoring.\n• Cardiovascular monitoring includes heart rate, pulse rate, blood pressure, central venous pressure, pulmonary artery catheterization, and cardiac output measurements."
+  },
+  {
+    "id": 2,
+    "question": "A patient with heart failure in the ICU is being administered fluids. Which is the method of non-invasive cardiac monitoring used to titrate the treatment for this patient on a regular basis?",
+    "options": [
+      "Radial artery cannulation",
+      "Pulmonary artery catheterization",
+      "Transesophageal echocardiography",
+      "Transthoracic echocardiography"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Transthoracic echocardiography (TTE) is a non-invasive cardiac monitoring method useful for regular assessment and fluid titration in heart failure.\n• Transesophageal echocardiography (TEE) is minimally invasive and carries risks like esophageal rupture and mediastinitis, making TTE the safer non-invasive choice."
+  },
+  {
+    "id": 3,
+    "question": "In a patient requiring invasive BP monitoring, which is the preferred artery used for canulation and measurement?",
+    "options": [
+      "Ulnar",
+      "Radial",
+      "Brachial",
+      "Femoral"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The radial artery is the preferred site for invasive blood pressure monitoring due to ease of cannulation, good collateral blood flow, and fewer complications.\n• A modified Allen's test should be performed before cannulation to ensure adequate collateral circulation."
+  },
+  {
+    "id": 4,
+    "question": "A 25-year-old is admitted to the ER after being involved in a road traffic accident. Which type of IV cannula would achieve the maximum flow rate to provide fluid resuscitation?",
+    "options": [
+      "Orange",
+      "Blue",
+      "Pink",
+      "Green"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The orange IV cannula (14 Gauge) has the largest diameter among standard sizes and achieves the maximum flow rate (approximately 270 mL/min) for rapid fluid resuscitation."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following nerves is popularly used in clinical anaesthesia to monitor neuromuscular blockade?",
+    "options": [
+      "Ulnar Nerve",
+      "Median Nerve",
+      "Radial nerve",
+      "Mandibular nerve"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The ulnar nerve stimulation at the wrist is the most popularly used site to assess neuromuscular blockade using a peripheral nerve stimulator.\n• Response is typically measured via contraction of the adductor pollicis muscle."
+  },
+  {
+    "id": 6,
+    "question": "You observe the catheter shown in the image being used by your attending in the ICU. Which of the following procedures is it used for?",
+    "options": [
+      "Gastro-Esophageal varices",
+      "Embolectomy",
+      "Pulmonary artery catheterization",
+      "Urinary catheterization"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The image depicts a Swan-Ganz catheter, which is used for pulmonary artery catheterization.\n• It is typically 110 cm long with a circumference of 7.0 to 9.0 Fr and is utilized for measuring pressures, cardiac output, and oxygen saturation.",
+    "image": "/images/anaesthesia/ch3_fig1.png"
+  },
+  {
+    "id": 7,
+    "question": "What is the most common complication of pulmonary artery catheterization?",
+    "options": [
+      "Infection",
+      "Thromboembolism",
+      "Arrhythmia",
+      "Pulmonary artery rupture"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Cardiac arrhythmias are the most frequent complication during pulmonary artery catheterization, usually resulting from catheter passage through cardiac chambers, and are often self-limiting."
+  },
+  {
+    "id": 8,
+    "question": "You are assisting your attending in conducting a pulmonary artery catheterisation for a patient in the ICU. You are asked to explain your understanding of the procedure in brief. Which of the following statements would be incorrect?",
+    "options": [
+      "It involves direct measurement of left atrial pressure.",
+      "Swan ganz catheter is used.",
+      "Cardiac arrhythmia is the most frequent complication.",
+      "It estimates cardiac output."
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Left atrial pressure is measured indirectly through pulmonary capillary wedge pressure (PCWP), not directly.\n• Pulmonary artery catheterization uses a Swan-Ganz catheter, carries a risk of arrhythmias, and accurately estimates cardiac output."
+  },
+  {
+    "id": 9,
+    "question": "In a patient undergoing pulmonary artery catheterisation, which of the following would denote entry into the pulmonary artery?",
+    "options": [
+      "Increase in systolic pressure",
+      "Decrease in systolic pressure",
+      "Increase in diastolic pressure",
+      "Decrease in diastolic pressure"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Entry into the pulmonary artery during catheterization is specifically indicated by a characteristic increase in diastolic pressure compared to right ventricular pressure waveforms."
+  },
+  {
+    "id": 10,
+    "question": "A patient who is planned for cardiac surgery requires central venous pressure (CVP) monitoring. What is the preferred site for central venous cannulation?",
+    "options": [
+      "Left internal jugular vein",
+      "Right internal jugular vein",
+      "Subclavian vein",
+      "Axillary vein"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The right internal jugular vein is the preferred site for central venous cannulation due to its straight, direct pathway to the right atrium, consistent anatomy, and easily identifiable landmarks."
+  },
+  {
+    "id": 11,
+    "question": "Cardiac output can be determined using the following except?",
+    "options": [
+      "Thermal dilution technique",
+      "Capnography",
+      "Esophageal doppler",
+      "Echocardiography"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Capnography measures end-tidal CO2 to assess ventilation and tracheal tube placement, not cardiac output.\n• Thermodilution, esophageal doppler, and echocardiography are established methods for cardiac output measurement."
+  },
+  {
+    "id": 12,
+    "question": "In a patient undergoing surgery, which is the single best lead in the ECG to diagnose arrhythmias?",
+    "options": [
+      "Lead I",
+      "Lead V2",
+      "Lead II",
+      "Lead V5"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Lead II is widely considered the best standard ECG lead for detecting arrhythmias and inferior wall myocardial infarction.\n• Lead V5 is preferred for detecting anterior and lateral wall ischemia."
+  },
+  {
+    "id": 13,
+    "question": "In a patient undergoing mitral valve repair, which is the most sensitive indicator of myocardial ischemia?",
+    "options": [
+      "ECG - Lead V5",
+      "Pulmonary artery catheterisation",
+      "Thoracic bioimpedance",
+      "Transesophageal echocardiography"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Transesophageal echocardiography (TEE) is the most sensitive monitor for detecting intraoperative myocardial ischemia via regional wall motion abnormalities before ECG changes occur."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following investigations provides the most accurate prognostic information with respect to predicting risks of perioperative cardiac complications?",
+    "options": [
+      "Exercise ECG testing",
+      "Dobutamine stress echocardiography",
+      "Myocardial perfusion scintigraphy",
+      "Coronary angiography"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Dobutamine stress echocardiography provides superior prognostic information and positive likelihood ratios for predicting perioperative cardiac complications compared to routine stress testing or angiography in high-risk patients."
+  },
+  {
+    "id": 15,
+    "question": "You are a junior resident conducting research on the efficacy of different methods to monitor the depth of anaesthesia. Which of the following methods will not be considered for evaluation in your research?",
+    "options": [
+      "EEG",
+      "Capnography",
+      "Bispectral index",
+      "Auditory evoked potential"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Capnography measures respiratory carbon dioxide and ventilation, and is not a valid monitor for assessing depth of anaesthesia.\n• EEG, Bispectral index (BIS), and evoked potentials are established modalities used to monitor depth of anaesthesia."
+  },
+  {
+    "id": 16,
+    "question": "After administering the induction agent for a patient, the anaesthesia junior resident is observing the EEG machine to check the depth of anaesthesia. He observes beta waves on the EEG. What does it signify?",
+    "options": [
+      "Light anaesthesia",
+      "Profound hypothermia",
+      "Deep anaesthesia",
+      "Arousable state"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Beta waves (13–30 Hz) on an EEG typically signify light anaesthesia or a concentrating/arousable state during the initial stages of inhalational anaesthesia."
+  },
+  {
+    "id": 17,
+    "question": "A young boy is scheduled for a sigmoidoscopy. He has a history of epilepsy and aggressive behaviour. The procedure was conducted under general anaesthesia when an isoelectric pattern was observed on the EEG monitor. Which of the following is not a differential diagnosis?",
+    "options": [
+      "Normally during anaesthesia",
+      "Profound hypothermia",
+      "Profound hyperthermia",
+      "Anesthetic induced coma"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• An isoelectric (flatline) EEG can be seen during normal brief maintenance periods, profound hypothermia, or anesthetic-induced coma, but not during hyperthermia."
+  },
+  {
+    "id": 18,
+    "question": "In a patient who is under anaesthesia, which is the most common method used to evaluate intraoperative awareness?",
+    "options": [
+      "Capnography",
+      "EEG",
+      "Bispectral index",
+      "Transesophageal echocardiography"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The Bispectral index (BIS) derived from processed EEG is the most commonly used and clinically accepted method to monitor the depth of anaesthesia and help prevent intraoperative awareness."
+  },
+  {
+    "id": 19,
+    "question": "In a patient who is under general anaesthesia, what are the recommended bispectral index (BIS) values?",
+    "options": [
+      "20-40",
+      "40-60",
+      "60-80",
+      "80-100"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The recommended BIS value range for adequate general anaesthesia is 40 to 60.\n• BIS ranges from 0 (flatline EEG) to 100 (fully awake).\n• Values between 40-60 ensure proper hypnosis and prevent intraoperative awareness."
+  },
+  {
+    "id": 20,
+    "question": "Which among the following is most commonly used to monitor the depth of anaesthesia?",
+    "options": [
+      "EEG",
+      "Provoked lower oesophageal contractility",
+      "Entropy",
+      "Bispectral index"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Bispectral index (BIS) is the most commonly used and practical method to monitor the depth of anaesthesia.\n• It processes raw EEG data and provides an index value between 0 and 100.\n• It helps prevent both awareness and excessive depth of anaesthesia."
+  },
+  {
+    "id": 21,
+    "question": "A young boy developed masseter spasm and tachycardia after being administered succinylcholine for RSI. Which of the following is the best site for monitoring core body temperature in this patient?",
+    "options": [
+      "Oral cavity",
+      "Esophagus",
+      "Axilla",
+      "Rectum"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical features strongly suggest malignant hyperthermia triggered by succinylcholine.\n• The distal esophagus is the best and most practical site for core temperature monitoring in this condition.\n• Pulmonary artery is the most accurate overall but not routinely used due to high complication rates."
+  },
+  {
+    "id": 22,
+    "question": "Which of the following sites most accurately measures the brain temperature?",
+    "options": [
+      "Oral",
+      "Tympanic membrane",
+      "Nasopharynx",
+      "Distal esophagus"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The tympanic membrane shares a common blood supply with the internal carotid artery and brain.\n• Measuring temperature here accurately reflects brain and core thermal status.\n• Disadvantages include risk of insertion trauma and cerumen insulation."
+  },
+  {
+    "id": 23,
+    "question": "Which thermoregulatory mechanism is best preserved during anesthesia?",
+    "options": [
+      "Shivering",
+      "Sweating",
+      "Vasoconstriction",
+      "Non shivering thermogenesis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Sweating is the best-preserved thermoregulatory mechanism during anaesthesia.\n• General anaesthetics significantly decrease the thresholds for vasoconstriction and shivering (triggering core temperatures lowered by 2°C to 3°C).\n• Non-shivering thermogenesis does not typically occur in anesthetized adult patients."
+  },
+  {
+    "id": 24,
+    "question": "Which of the following is a true statement regarding Allen's test?",
+    "options": [
+      "Used to confirm Ryle's tube position",
+      "Used to confirm tracheal intubation",
+      "Used to diagnose wrist dislocation",
+      "Used to assess adequacy of collateral blood flow"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Allen's test is used to assess the adequacy of collateral circulation of the hand prior to radial artery cannulation.\n• It involves occluding both radial and ulnar arteries, asking the patient to make a fist, and then releasing the ulnar artery to check for reperfusion.\n• A negative test indicates abnormal collateral flow and mandates choosing an alternative site."
+  },
+  {
+    "id": 25,
+    "question": "You are an intern posted in the ICU. While taking a blood sample for ABG, which of the following steps would you not do?",
+    "options": [
+      "Normal ph can't rule out acid base disorder",
+      "Add 0.5 ml Heparin to the syringe before taking blood",
+      "If modified Allens test is negative, alternate site is chosen",
+      "Radial artery is the preferred site"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• 0.5 ml of heparin should not be added directly to the syringe; excessive heparin can alter pH and blood gas measurements.\n• Only a very small amount of heparin (0.05 to 0.10 ml of a dilute solution) is needed to coat the syringe and flush it out to prevent clotting without altering pH.\n• Radial artery remains the preferred site for ABG sampling, and a negative Allen's test necessitates an alternate site."
+  }
+]

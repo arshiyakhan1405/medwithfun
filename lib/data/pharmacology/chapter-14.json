@@ -1,0 +1,291 @@
+[
+  {
+    "id": 1,
+    "question": "A patient diagnosed with ventricular tachycardia was started on a class1B anti-arrhythmic drug. Identify the drug.",
+    "options": [
+      "Mexiletine",
+      "Quinidine",
+      "Flecainide",
+      "Propafenone"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Mexiletine is a class 1B antiarrhythmic drug.\n• It acts as a lidocaine analog used mainly for ventricular arrhythmias."
+  },
+  {
+    "id": 2,
+    "question": "The additional mechanism by which class 1A drugs additionally prolong action potential duration is:",
+    "options": [
+      "Blocking Na+ channels",
+      "Opening Na+ channels",
+      "Blocking K+ channels",
+      "Opening K+ channels"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Class IA antiarrhythmics block K+ channels leading to prolongation of action potential duration.\n• Their main action is blocking Na+ channels, causing slowed upstroke, slowed conduction, and prolonged QRS duration."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following antiarrhythmics has the fastest rate of recovery on Na+ channel blockade?",
+    "options": [
+      "1, 3 and 5",
+      "2 and 4",
+      "4 and 5",
+      "2 only"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Phenytoin and mexiletine (class IB antiarrhythmic drugs) have the fastest rate of recovery on Na+ channel blockade.\n• They show the fastest dissociation kinetics to Na+ channel blockade (<1 sec)."
+  },
+  {
+    "id": 4,
+    "question": "Dofetilide belongs to which class of anti-arrhythmic drugs?",
+    "options": [
+      "Class I",
+      "Class II",
+      "Class III",
+      "Class IV"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Dofetilide belongs to class III anti-arrhythmic drugs."
+  },
+  {
+    "id": 5,
+    "question": "An athlete diagnosed with atrial fibrillation was administered an antiarrhythmic drug. Several hours later, he complains of lower abdominal pain and not having passed urine since admission. Examination reveals a palpable bladder. Which was the most probable drug administered?",
+    "options": [
+      "Quinidine",
+      "Disopyramide",
+      "Procainamide",
+      "Quinine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Disopyramide is a class 1A antiarrhythmic that causes prominent anticholinergic side effects like urinary retention, dry mouth, blurred vision, and precipitation of glaucoma.\n• It is the drug of choice for vagally mediated atrial fibrillation such as sleep-induced or in athletes."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following drugs is associated with QT prolongation?",
+    "options": [
+      "Lignocaine",
+      "Quinidine",
+      "Magnesium sulfate",
+      "All of the above"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Quinidine causes QT prolongation and can lead to torsades de pointes, a life-threatening form of polymorphic ventricular tachycardia."
+  },
+  {
+    "id": 7,
+    "question": "A patient presents with sinus bradycardia and bronchospasm. She was previously diagnosed with AV nodal reentrant tachycardia and had been started on an antiarrhythmic drug. Which of the following drugs is most likely being used?",
+    "options": [
+      "Flecainide",
+      "Propafenone",
+      "Mexiletine",
+      "Lidocaine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Propafenone can cause sinus bradycardia and bronchospasm as adverse effects due to its weak beta-blocking activity."
+  },
+  {
+    "id": 8,
+    "question": "Blurred vision in a patient being treated for paroxysmal supraventricular tachycardia is most likely due to:",
+    "options": [
+      "Esmolol",
+      "Dronedarone",
+      "Dofetilide",
+      "Flecainide"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Blurred vision is the most common dose-related non-cardiac adverse effect of flecainide therapy.\n• Flecainide is a class 1C antiarrhythmic agent used for paroxysmal supraventricular tachycardias."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following antiarrhythmics has both class II and class III action?",
+    "options": [
+      "Propranolol",
+      "Esmolol",
+      "Sotalol",
+      "Nadolol"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Sotalol is a class III antiarrhythmic agent with additional beta-adrenergic blocking effects (class II antiarrhythmic action)."
+  },
+  {
+    "id": 10,
+    "question": "A patient presented to the ER with dizziness and palpitations. ECG is shown below. Which of the following drugs cannot be used in this condition?",
+    "options": [
+      "Digoxin",
+      "Verapamil",
+      "Quinidine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The scenario and ECG findings indicate atrial fibrillation, for which lignocaine is not used.\n• Lignocaine is a class IB agent acting on Na+ channels and is used primarily for ventricular arrhythmias.",
+    "image": "/images/pharmacology/ch14_fig1.png"
+  },
+  {
+    "id": 11,
+    "question": "Which of the following is incorrect regarding lignocaine?",
+    "options": [
+      "Gastrointestinal absorption is good",
+      "High volume of distribution",
+      "In heart failure patients, both loading and maintenance doses are decreased",
+      "Indicated for prophylaxis of arrythmias in all cases of suspected MI"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Lignocaine is a class 1B antiarrhythmic agent.\n• While its GI absorption is good, it undergoes a high first-pass metabolism, making oral bioavailability very low.\n• It has a high volume of distribution and requires a loading dose.\n• Prophylactic use in all suspected MI patients is not recommended because it can precipitate heart block or heart failure, increasing mortality."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following is a correct statement regarding antiarrhythmics?",
+    "options": [
+      "Sotalol has additional class II action",
+      "Esmolol has additional class IV action",
+      "Propranolol has additional class I action",
+      "Both A and C"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Sotalol is a non-selective beta-blocker (class II) with additional class III (K+ channel blockade) action.\n• Propranolol is a non-selective beta-blocker with additional membrane-stabilizing/class I (Na+ channel blocking) action at higher doses.\n• Esmolol is a selective beta-1 blocker with no additional class effects."
+  },
+  {
+    "id": 13,
+    "question": "A 60-year-old man presents to the OPD with complaints of bluish discoloration of the skin on the sun-exposed areas. He has been on medication for monomorphic ventricular tachycardia for the past 3 years. Which drug is most likely implicated in this condition?",
+    "options": [
+      "Lidocaine",
+      "Adenosine",
+      "Amiodarone",
+      "Mexiletine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Amiodarone is known to cause photosensitivity and blue-man syndrome or ceruloderma (bluish discoloration of sun-exposed skin due to drug accumulation).\n• Other side effects include pulmonary fibrosis, corneal microdeposits, hepatotoxicity, neuropathies, and thyroid dysfunction."
+  },
+  {
+    "id": 14,
+    "question": "Chronic usage of an antiarrhythmic drug leads to optic neuritis and smurf skin or ceruloderma in a patient. Which of the following is not a mechanism of action of this drug?",
+    "options": [
+      "K+ and Na+ channel blockade",
+      "Ca2+ channel blockade",
+      "Adrenergic blockade",
+      "Cl- channel blockade"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The drug described is amiodarone, which causes optic neuritis and ceruloderma.\n• Its mechanisms include K+, Na+, and Ca2+ channel blockade as well as non-competitive adrenergic blockade.\n• It does not block chloride channels."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following adverse effects is least likely in a patient who is on chronic amiodarone therapy?",
+    "options": [
+      "Dry cough",
+      "Corneal microdeposits",
+      "Hepatic dysfunction",
+      "Nephrotoxicity"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Nephrotoxicity is not a recognized adverse effect of chronic amiodarone therapy.\n• Pulmonary fibrosis (which presents with dry cough), corneal microdeposits, hepatic dysfunction, neuropathies, photosensitivity, and thyroid dysfunction are well-known adverse effects."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following antiarrhythmic drugs is contraindicated in a patient with interstitial lung disease?",
+    "options": [
+      "Amiodarone",
+      "Sotalol",
+      "Quinidine",
+      "Lignocaine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Amiodarone is contraindicated in patients with pre-existing pulmonary disease, such as interstitial lung disease.\n• This is because pulmonary fibrosis is its most serious and potentially fatal adverse effect."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following statements about dronedarone is incorrect?",
+    "options": [
+      "It does not contain iodine moiety",
+      "Has stronger antiadrenergic effects than amiodarone",
+      "Less effective antiarrhythmic when compared to amiodarone",
+      "Dose adjustment has to be done in renal failure"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Dronedarone undergoes hepatic metabolism and is not excreted through the kidneys; therefore, dose adjustment is not required in renal failure.\n• It is a non-iodinated analog of amiodarone with stronger antiadrenergic effects but lower efficacy in maintaining sinus rhythm."
+  },
+  {
+    "id": 18,
+    "question": "Given below is the ECG of a patient who presented to the emergency room with sudden onset palpitations and breathlessness. Which of the following drugs can be used in this condition?",
+    "options": [
+      "Atropine",
+      "Mexiletine",
+      "Verapamil",
+      "Lidocaine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical scenario and ECG findings indicate paroxysmal supraventricular tachycardia (PSVT).\n• Verapamil and diltiazem (along with adenosine and digoxin) are used in the acute treatment and prophylaxis of PSVT by slowing SA node automaticity and AV nodal conduction.",
+    "image": "/images/pharmacology/ch14_fig2.png"
+  },
+  {
+    "id": 19,
+    "question": "Vernakalant is indicated in which of the following types of arrhythmias?",
+    "options": [
+      "Ventricular fibrillation",
+      "Atrial fibrillation",
+      "Atrial flutter",
+      "Ventricular flutter"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Vernakalant is a newer antiarrhythmic agent specifically indicated for the rapid termination of atrial fibrillation.\n• It blocks frequency- and voltage-dependent sodium channels and the atrial-specific potassium current (IKAch)."
+  },
+  {
+    "id": 20,
+    "question": "A patient presented with palpitations and light-headedness. His ECG is shown below. Which of the following drugs is least likely to cause this condition?",
+    "options": [
+      "Quinidine",
+      "Disopyramide",
+      "Procainamide",
+      "Lidocaine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical presentation and ECG findings (rapid asynchronous complexes and undulating baseline) are diagnostic of Torsades de pointes.\n• Class IA and class III antiarrhythmics prolong the QT interval and frequently cause Torsades de pointes.\n• Lidocaine is a class IB drug that shortens or has no effect on action potential duration and has the least arrhythmogenic potential among antiarrhythmics."
+  },
+  {
+    "id": 21,
+    "question": "Which of the following is the drug of choice for the immediate management of a patient with paroxysmal supraventricular tachycardia?",
+    "options": [
+      "Verapamil",
+      "Diltiazem",
+      "Digoxin",
+      "Adenosine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Adenosine is the drug of choice for the acute termination of paroxysmal supraventricular tachycardia (PSVT).\n• Other options like verapamil, diltiazem, and digoxin are also used for supraventricular arrhythmias."
+  },
+  {
+    "id": 22,
+    "question": "A patient who was recently diagnosed with a seizure disorder presents to the casualty with altered mental status. His ECG shows a prolonged QTc. There is history of sudden cardiac deaths in his family at an early age. On further evaluation, a diagnosis of congenital long QT syndrome is made. Which is the most suitable pharmacological agent to treat this condition?",
+    "options": [
+      "Metoprolol",
+      "Mexiletine",
+      "Nicorandil",
+      "Isoprenaline"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Beta-blockers like metoprolol are the mainstay of pharmacological therapy for both asymptomatic and symptomatic patients with congenital long QT syndrome (LQTS).\n• They reduce both syncope and sudden cardiac death."
+  },
+  {
+    "id": 23,
+    "question": "An elderly patient with heart failure and atrial fibrillation is stabilized with digoxin. By what mechanism does it control the arrhythmia in this patient?",
+    "options": [
+      "Vagolytic action",
+      "Sympatholytic action",
+      "Increasing vagal tone",
+      "Decreasing atrial repolarization by blocking Na+ channels"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Digoxin results in an increased vagal tone, which helps control the ventricular rate in atrial fibrillation.\n• Increased vagal tone increases AV nodal refractoriness due to calcium channel blockade and causes hyperpolarization and shortening of atrial action potentials via activation of acetylcholine-mediated potassium channels."
+  },
+  {
+    "id": 24,
+    "question": "A male patient who is suffering from a psychotic disorder is on antipsychotic, antidepressant and antihypertensive treatment. He suddenly developed tachycardia and chest tightness. On evaluation he had metabolic acidosis. ECG showed widened QRS complex and prolonged QT interval. Which of the following drugs is responsible for this?",
+    "options": [
+      "Amitriptyline",
+      "Amlodipine",
+      "Chlorthalidone",
+      "Enalapril"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical scenario and ECG findings are suggestive of tricyclic antidepressant (TCA) toxicity.\n• TCAs cause widening of QRS and QT prolongation, leading to life-threatening ventricular arrhythmias like Torsades de pointes."
+  }
+]

@@ -1,0 +1,174 @@
+[
+  {
+    "id": 1,
+    "question": "A patient presents to the casualty following blunt trauma to the chest. A chest X-ray was done. Among the following radiographs, in which case would you further evaluate the patient before putting a chest tube?",
+    "options": [
+      "4",
+      "1",
+      "2",
+      "3"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Image 1 shows dilated bowel loops in the hemithorax, suggestive of diaphragmatic hernia.\n• Placing a chest tube blindly can cause injury to the abdominal contents in the thorax.\n• Further evaluation with nasogastric tube placement or advanced imaging like laparoscopy/thoracoscopy is needed before intervention.",
+    "image": "/images/pyqs/ch205_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "A 30-year-old patient presents with progressive difficulty in swallowing both solids and liquids for 8 months. A barium swallow was done and is shown in the image below. What other investigations should be done to confirm the diagnosis in this patient?",
+    "options": [
+      "UGIE + manometry",
+      "UGIE + contrast enhanced CT",
+      "UGIE + PET",
+      "UGIE + 24 hr pH monitoring"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical presentation and barium swallow showing 'bird beak sign' are characteristic of achalasia cardia.\n• Diagnosis is confirmed using upper gastrointestinal endoscopy (UGIE) and esophageal manometry.",
+    "image": "/images/pyqs/ch205_fig2.png"
+  },
+  {
+    "id": 3,
+    "question": "A 28-year-old woman with a severe headache is scheduled to undergo a CT scan. During history taking, which of the following will you definitely ask for before the commencement of the scan?",
+    "options": [
+      "Use of cochlear implant",
+      "LMP",
+      "History of fall",
+      "History of hypertension"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• In a woman of reproductive age group, last menstrual period (LMP) must be ascertained prior to a CT scan to rule out pregnancy.\n• Ionizing radiation from CT scans poses potential risks to the developing fetus."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following findings are seen in a high-resolution CT scan of fungal pneumonia?",
+    "options": [
+      "1, 2, 4",
+      "1, 3, 4",
+      "1, 2, 3",
+      "2, 3, 4"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• High-resolution CT (HRCT) of fungal pneumonia characteristically shows interlobular septations, peripheral wedge-shaped consolidation, and pleural effusion.\n• A nodule with surrounding ground-glass opacity (halo sign) may also be present, rather than typical cavitation."
+  },
+  {
+    "id": 5,
+    "question": "An elderly lady presents with abdominal pain and distension. She has a history of scoliosis. Given below is the erect X-ray abdomen radiograph of the lady. What is the most likely diagnosis?",
+    "options": [
+      "Large bowel obstruction due to sigmoid volvulus",
+      "Large bowel obstruction due to fecolith",
+      "Cecal volvulus",
+      "Small bowel obstruction due to bowel perforation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The erect abdominal radiograph shows a characteristic 'coffee bean' appearance, which is highly suggestive of sigmoid volvulus.\n• Sigmoid volvulus presents as a large bowel obstruction with a dilated colon loop and absence of rectal gas.",
+    "image": "/images/pyqs/ch205_fig3.png"
+  },
+  {
+    "id": 6,
+    "question": "A child presents with cyanosis. His chest radiograph is shown below. What is the diagnosis?",
+    "options": [
+      "Tetralogy of Fallot (TOF)",
+      "Ebstein's anomaly",
+      "Transposition of great arteries (TGA)",
+      "Total anomalous pulmonary venous return (TAPVC)"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The chest X-ray shows a 'coeur en sabot' or boot-shaped heart, characteristic of Tetralogy of Fallot (TOF).\n• TOF features right ventricular hypertrophy, overriding aorta, ventricular septal defect, and pulmonary stenosis.",
+    "image": "/images/pyqs/ch205_fig4.png"
+  },
+  {
+    "id": 7,
+    "question": "An HIV patient presented with a headache and altered sensorium. Consider the following statements and identify the essential criteria for the diagnosis of neurocysticercosis.",
+    "options": [
+      "1 and 2 only",
+      "1 and 4 only",
+      "1, 3, and 4",
+      "1, 2, and 4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Essential diagnostic criteria for neurocysticercosis include absolute criteria (such as brain biopsy showing the parasite) or specific neuroradiologic demonstrations like cystic lesions with a scolex."
+  },
+  {
+    "id": 8,
+    "question": "Identify the condition based on the non-contrast CT scan of a patient given below.",
+    "options": [
+      "Hepatocellular carcinoma",
+      "Fibronodular hyperplasia",
+      "Liver abscess",
+      "Hydatid cyst"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The non-contrast CT scan shows a hepatic cyst with a serpentine sign and areas of calcification, which are classic for a hydatid cyst caused by Echinococcus species."
+  },
+  {
+    "id": 9,
+    "question": "Match the following:",
+    "options": [
+      "1-b, 2-d, 3-a, 4-c",
+      "1-c, 2-a, 3-b, 4-d",
+      "1-c, 2-b, 3-a, 4-c",
+      "1-d, 2-a, 3-b, 4-c"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Football sign corresponds to pneumoperitoneum.\n• String sign corresponds to hypertrophic pyloric stenosis or Crohn's disease.\n• Rat tail sign corresponds to achalasia cardia.\n• Inverted umbrella sign corresponds to ileocecal TB."
+  },
+  {
+    "id": 10,
+    "question": "Whole-body CT scan protocol for a trauma patient includes all, except ______.",
+    "options": [
+      "CT Head",
+      "CT Cervical spine",
+      "CT Limbs",
+      "CT Abdomen"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A whole-body trauma CT protocol (panscan) typically includes non-contrast CT of the head and neck, contrast-enhanced CT of the chest (arterial phase), and abdomen (portal venous phase).\n• CT of the limbs is not routinely included in standard primary trauma whole-body protocols."
+  },
+  {
+    "id": 11,
+    "question": "A patient presents with hematuria and a mass in the right kidney on a CT scan, as shown below. What is the diagnosis?",
+    "options": [
+      "Renal cell carcinoma",
+      "Renal oncocytoma",
+      "Renal angiomyolipoma",
+      "Renal cyst"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The CT image demonstrates a renal lesion containing macroscopic fat (hypo-attenuating components less than -20 HU), which is characteristic of renal angiomyolipoma."
+  },
+  {
+    "id": 12,
+    "question": "Egg shell calcification is seen in all the following, except _______.",
+    "options": [
+      "Silicosis",
+      "Sarcoidosis",
+      "Post-radiation therapy lymph nodes",
+      "Metastatic lymph nodes"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Eggshell calcification (peripheral rim calcification of lymph nodes) is classically seen in silicosis, sarcoidosis, and post-radiation therapy lymph nodes.\n• It is typically absent in metastatic lymph nodes."
+  },
+  {
+    "id": 13,
+    "question": "A 55-year-old man presents with hematuria and a mass in the left kidney on a CECT scan, as shown below. What is the diagnosis?",
+    "options": [
+      "Renal angiomyolipoma",
+      "Renal oncocytoma",
+      "Renal cell carcinoma",
+      "Renal cyst"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The CECT scan shows a renal mass with irregular enhancement due to necrosis, typical for renal cell carcinoma (RCC), the most common malignant renal tumor in adults."
+  },
+  {
+    "id": 14,
+    "question": "A patient who was diagnosed with prostate cancer is being investigated. The bone scan is reported as a super scan with increased uptake in the bones and reduced activity in the kidney and soft tissue. What is the reason for this super scan appearance?",
+    "options": [
+      "Increased uptake due to diffuse metastasis",
+      "Increased uptake by carcinoma prostate",
+      "Increased uptake by the bone",
+      "Decreased uptake by adrenal glands and kidney"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A 'super scan' occurs in widespread osteoblastic skeletal metastases (e.g., from prostate or breast cancer), causing diffuse intense radiotracer uptake throughout the skeleton with markedly diminished renal and soft tissue visualization."
+  }
+]

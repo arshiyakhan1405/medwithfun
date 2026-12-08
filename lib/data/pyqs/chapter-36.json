@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following diseases have autosomal recessive inheritance?",
+    "options": [
+      "Albinism",
+      "G6PD deficiency",
+      "Marfan's syndrome",
+      "Lesch-Nyhan syndrome"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Albinism is inherited in an autosomal recessive pattern.\n• G6PD deficiency and Lesch-Nyhan syndrome are X-linked recessive disorders.\n• Marfan's syndrome is an autosomal dominant disorder."
+  },
+  {
+    "id": 2,
+    "question": "Deficiency of which of the following causes increased glutamine in blood?",
+    "options": [
+      "Arginosuccinate lyase",
+      "Alpha-galactosidase-A",
+      "Ornithine transcarbamoylase",
+      "Arginase"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Ornithine transcarbamoylase deficiency leads to the accumulation of carbamoyl phosphate, which is shunted to pyrimidine biosynthesis, causing hyperammonemia type 2.\n• As a compensatory mechanism, excess ammonia combines with glutamate to form glutamine via glutamine synthetase, elevating glutamine levels in the blood, cerebrospinal fluid, and urine."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following amino acid is necessary for the conversion of nor-epinephrine to epinephrine",
+    "options": [
+      "Tyrosine",
+      "Tryptophan",
+      "Phenyl alanine",
+      "Methionine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Methionine (in the form of S-adenosylmethionine or SAM) is necessary as a methyl donor for the conversion of norepinephrine to epinephrine by the enzyme phenylethanolamine N-methyltransferase."
+  },
+  {
+    "id": 4,
+    "question": "An infant presents with hypotonia and seizures. It was confirmed to be cerebrohepatorenal syndrome. Which of the following is accumulated in the brain in cerebrohepatorenal syndrome?",
+    "options": [
+      "Glucose",
+      "Long chain fatty acid",
+      "Lactic acid",
+      "Triglycerides"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Cerebrohepatorenal syndrome (Zellweger syndrome) is caused by the absence of functional peroxisomes due to peroxin gene mutations.\n• It is characterized by the accumulation of very-long-chain fatty acids (C26-C38 polyenoic acids) in brain and other tissues, leading to severe neurological symptoms."
+  },
+  {
+    "id": 5,
+    "question": "Excess ammonia reduces which of the following substrates of the Krebs cycle?",
+    "options": [
+      "Malate",
+      "Oxaloacetate",
+      "Fumarate",
+      "Alpha ketoglutarate"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Excess ammonia reacts with alpha-ketoglutarate to form glutamate via glutamate dehydrogenase, primarily in the central nervous system.\n• This reaction depletes the intracellular pool of alpha-ketoglutarate, thereby inhibiting the Krebs cycle."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following is autosomal dominant?",
+    "options": [
+      "Cystic fibrosis",
+      "Duchenne muscular dystrophy",
+      "Sickle cell anemia",
+      "Achondroplasia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Achondroplasia is an autosomal dominant disorder caused by a mutation in the fibroblast growth factor receptor-3 (FGFR-3) gene.\n• Cystic fibrosis and sickle cell anemia are autosomal recessive, while Duchenne muscular dystrophy is X-linked recessive."
+  },
+  {
+    "id": 7,
+    "question": "In Menke's disease, which of the following enzymes would be affected?",
+    "options": [
+      "Lysyl hydroxylase",
+      "Lysyl oxidase",
+      "Prolyl oxidase",
+      "Prolyl hydroxylase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Menkes disease is an X-linked recessive disorder caused by mutations in ATP7A, which encodes a copper-transporting ATPase.\n• Copper is an essential cofactor for lysyl oxidase, an enzyme required for the cross-linking of collagen and elastin."
+  },
+  {
+    "id": 8,
+    "question": "Common precursor amino acid for urea, creatine and nitric oxide is_____.",
+    "options": [
+      "Glycine",
+      "Arginine",
+      "Aspartate",
+      "Alanine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Arginine serves as the common precursor amino acid for urea (via the urea cycle), creatine (via guanidinoacetate synthesis), and nitric oxide (via nitric oxide synthase)."
+  },
+  {
+    "id": 9,
+    "question": "True regarding mitochondrial genome:",
+    "options": [
+      "Maternal inheritance",
+      "Low rate of mutation",
+      "Single stranded DNA",
+      "Paternal inheritance"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The mitochondrial genome is circular double-stranded DNA that exhibits strict maternal inheritance because sperm mitochondria are typically degraded or shed upon fertilization.\n• It has a higher mutation rate compared to the nuclear genome."
+  },
+  {
+    "id": 10,
+    "question": "In a patient with lipoprotein lipase deficiency, which of the following is increased following a fatty meal?",
+    "options": [
+      "Chylomicron",
+      "LDL",
+      "HDL",
+      "Apo A"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Lipoprotein lipase (activated by Apo C-II) hydrolyzes triglycerides in chylomicrons and VLDL.\n• Deficiency of lipoprotein lipase or Apo C-II results in Type I hyperlipoproteinemia, characterized by marked accumulation of chylomicrons in the blood following a fatty meal."
+  },
+  {
+    "id": 11,
+    "question": "In a patient with Wilson's disease which of the following is decreased in urine?",
+    "options": [
+      "Tyrosine",
+      "Phosphorous",
+      "Serine",
+      "3-methylhistidine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Wilson's disease is an autosomal recessive disorder caused by ATP7B mutations leading to impaired copper excretion.\n• Urinary levels of free amino acids like 3-methylhistidine are abnormally decreased because conjugated amino acid excretion predominates and free amino acid pools are altered."
+  },
+  {
+    "id": 12,
+    "question": "NADPH is used in ______.",
+    "options": [
+      "Fatty acid synthesis",
+      "Ketone synthesis",
+      "Gluconeogenesis",
+      "Glycolysis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• NADPH acts as a source of reducing equivalents primarily required for reductive biosynthetic pathways such as fatty acid synthesis, cholesterol synthesis, and steroidogenesis.\n• The major source of NADPH is the HMP shunt pathway."
+  }
+]

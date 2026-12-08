@@ -1,0 +1,382 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is a subepidermal disease?",
+    "options": [
+      "Darier's Disease",
+      "Bullous impetigo",
+      "Pemphigus foliaceus",
+      "Bullous pemphigoid"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Bullous pemphigoid is a subepidermal vesiculobullous disorder. In bullous pemphigoid, separation occurs at the dermo-epidermal junction (DEJ) with eosinophilic and neutrophilic infiltration, and it is not associated with acantholysis."
+  },
+  {
+    "id": 2,
+    "question": "The skin biopsy from a patient with a vesiculobullous disease is shown below. What is the diagnosis?",
+    "options": [
+      "Pemphigus vulgaris",
+      "Pemphigus foliaceus",
+      "Dermatitis herpetiformis",
+      "Bullous pemphigoid"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The image shows a sub-epidermal split that is suggestive of bullous pemphigoid. Autoantibodies are directed against BPag2 and BPag1 located in the basement membrane zone, leaving intercellular junctions intact without acantholysis.",
+    "image": "/images/dermatology/ch12_fig1.png"
+  },
+  {
+    "id": 3,
+    "question": "A patient presented with pruritic blisters. Direct immunofluorescence microscopy for IgG was done. Which of the following statements is incorrect regarding this condition?",
+    "options": [
+      "It is a disease of the elderly",
+      "Oral erosions are frequently seen",
+      "Tense bullae are seen",
+      "Nikolsky sign is negative"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Linear IgG deposits on direct immunofluorescence (DIF) are characteristic of bullous pemphigoid. Bullous pemphigoid typically affects elderly individuals (70 to 80 years) and presents with very pruritic tense bullae on the flexural aspects of limbs and abdomen. Oral erosions are a rare feature."
+  },
+  {
+    "id": 4,
+    "question": "A patient presents with the following itchy lesions. On examination, Nikolsky sign is negative. Autoantibodies against which of the following antigens are most commonly seen in this condition?",
+    "options": [
+      "BP180",
+      "BP230",
+      "BP280",
+      "Desmoglein 1"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Tense bullae over the flexor aspect with a negative Nikolsky sign are suggestive of bullous pemphigoid. Autoantibodies against BP180 (also known as BPag2) are most commonly seen in 75-90% of bullous pemphigoid patients."
+  },
+  {
+    "id": 5,
+    "question": "While examining a patient with pemphigus vulgaris, you notice that applying pressure on top of the bulla causes it to extend to the adjacent unblistered skin. What is this sign known as?",
+    "options": [
+      "Asboe-Hansen sign",
+      "Nikolsky sign",
+      "Dimple sign",
+      "Bulla spread sign"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The extension of a blister to adjacent unblistered skin when pressure is applied over the top of the bulla is known as the Asboe-Hansen sign. Nikolsky sign refers to easy peeling of skin on applying tangential pressure over a bony prominence."
+  },
+  {
+    "id": 6,
+    "question": "A 4-year-old girl was brought by her parents with itchy blisters on her face and buttocks that developed quite suddenly. History revealed an episode of streptococcal pharyngitis 2 weeks ago that was treated with penicillin. Direct immunofluorescence microscopy revealed IgA deposition, as shown in the image below. What is the most likely diagnosis?",
+    "options": [
+      "Hailey-Hailey disease",
+      "Chronic bullous disease of childhood",
+      "Epidermolysis bullosa dystrophicans",
+      "Epidermolysis bullosa simplex"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The clinical presentation and linear deposition of IgA at the dermo-epidermal junction are diagnostic of linear IgA disease or chronic bullous disease of childhood. It is the most common immunobullous disease in infants and children, and target antigens include BP180 or BPag2.",
+    "image": "/images/dermatology/ch12_fig2.png"
+  },
+  {
+    "id": 7,
+    "question": "A child presents to OPD with tense bullae over the torso. Biopsy of the lesion showed a subepidermal level of blistering and neutrophil infiltration. What is the drug of choice?",
+    "options": [
+      "Rituximab",
+      "Dapsone",
+      "Cyclosporine",
+      "Azathioprine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "This clinical scenario with tense bullae, subepidermal separation, and neutrophil infiltration points to a diagnosis of IgA pemphigoid or linear IgA disease or chronic bullous disease of childhood. The drug of choice is dapsone."
+  },
+  {
+    "id": 8,
+    "question": "In patients with which of the following conditions would you perform direct immunofluorescence microscopy for diagnosis?",
+    "options": [
+      "Epidermolysis bullosa simplex",
+      "Epidermolysis bullosa acquisita",
+      "Hailey-Hailey disease",
+      "Darier's disease"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Direct immunofluorescence microscopy is used in the diagnosis of epidermolysis bullosa acquisita, showing positive staining against type VII collagen. Congenital blistering conditions have negative DIF results."
+  },
+  {
+    "id": 9,
+    "question": "Direct immunofluorescence microscopy of a patient's skin biopsy reveals intraepidermal intercellular deposition of IgA. What is the diagnosis?",
+    "options": [
+      "Linear IgA disease",
+      "Pemphigoid gestationis",
+      "Bullous pemphigoid",
+      "IgA pemphigus"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Intraepidermal intercellular deposition of IgA on immunofluorescence is seen in IgA pemphigus, characterized by IgA antibodies against desmosomal components with an intraepidermal and intercellular pattern."
+  },
+  {
+    "id": 10,
+    "question": "A 40-year-old man presented with blisters on his upper chest and back and mucosal lesions as shown. On examination, the bullae were flaccid and filled with clear fluid. What is the diagnosis?",
+    "options": [
+      "Pemphigus vulgaris",
+      "Bullous pemphigoid",
+      "Pemphigus foliaceus",
+      "Epidermolysis bullosa acquisita"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Flaccid bullae on the skin and oral erosions suggest a diagnosis of mucocutaneous pemphigus vulgaris. Oral erosions typically precede skin manifestations, and lesions easily rupture to produce painful erosions over the face, scalp, upper chest, back, and neck.",
+    "image": "/images/dermatology/ch12_fig3.png"
+  },
+  {
+    "id": 11,
+    "question": "Match the following:",
+    "options": [
+      "1-b ; 2-a ; 3-c ; 4-d",
+      "1-d ; 2-c ; 3-b ; 4-a",
+      "1-d ; 2-b ; 3-a ; 4-c",
+      "1-b ; 2-d ; 3-c ; 4-a"
+    ],
+    "correctAnswer": 1,
+    "explanation": "In pemphigus vulgaris, autoantibodies are directed towards desmoglein 3 (and desmoglein 1). Desmoglein 3 is present predominantly in mucosal epithelium, leading to mucosal blistering. Pemphigus foliaceus features anti-desmoglein 1 antibodies."
+  },
+  {
+    "id": 12,
+    "question": "A 40-year-old man presents with recurrent episodes of oral ulcers, large areas of denuded skin, and flaccid blisters. What is the first-line investigation for this condition?",
+    "options": [
+      "Direct immunofluorescence microscopy",
+      "Indirect immunofluorescence microscopy",
+      "Enzyme linked immunosorbent assay",
+      "Tzanck smear from the floor of blister"
+    ],
+    "correctAnswer": 3,
+    "explanation": "This clinical picture suggests pemphigus vulgaris, for which the first-line investigation is a Tzanck smear. It allows visualization of histology by collecting material from the floor of a fresh blister and staining with Giemsa or Romanowsky stain to reveal acantholytic Tzanck cells."
+  },
+  {
+    "id": 13,
+    "question": "A patient presents with flaccid bullous lesions involving the oral cavity and the skin. He has lesions as shown below. Acantholytic cells are seen on Tzanck smear. What is the most probable diagnosis?",
+    "options": [
+      "Pemphigus foliaceus",
+      "Pemphigus vulgaris",
+      "Dermatitis herpetiformis",
+      "Bullous pemphigoid"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Flaccid lesions, mucosal involvement, and the presence of acantholytic cells are diagnostic of pemphigus vulgaris. Pemphigus foliaceus lacks mucosal involvement, whereas bullous pemphigoid and dermatitis herpetiformis present with tense bullae and no acantholysis.",
+    "image": "/images/dermatology/ch12_fig4.png"
+  },
+  {
+    "id": 14,
+    "question": "A patient with a bullous disorder is referred to the dermatology OPD for further investigations. Direct immunofluorescence microscopy is performed. What is the diagnosis?",
+    "options": [
+      "Bullous pemphigoid",
+      "Pemphigus vulgaris",
+      "Epidermolysis bullosa acquisita",
+      "Dermatitis herpetiformis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The given image shows a characteristic fish-net appearance on direct immunofluorescence, which is diagnostic of pemphigus vulgaris due to intraepidermal intercellular deposition of IgG and C3.",
+    "image": "/images/dermatology/ch12_fig5.png"
+  },
+  {
+    "id": 15,
+    "question": "What is the most accurate diagnostic test for Pemphigus vulgaris?",
+    "options": [
+      "Indirect immunofluorescence testing",
+      "Direct immunofluorescence testing",
+      "Histopathology",
+      "Enzyme Linked Immunosorbent Assay (ELISA)"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Direct immunofluorescence (DIF) is the most accurate test to diagnose Pemphigus Vulgaris, utilizing anti-IgG antibodies that detect anti-desmoglein IgG antibodies deposited on desmosomes at cell junctions, leading to a fishnet pattern."
+  },
+  {
+    "id": 16,
+    "question": "A skin biopsy from a patient with an immunobullous condition is shown below. What is the diagnosis?",
+    "options": [
+      "Pemphigus vulgaris",
+      "Pemphigus foliaceus",
+      "Bullous pemphigoid",
+      "Epidermolysis bullosa"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The given image shows a row of tombstones appearance, which is classically seen in pemphigus vulgaris. Suprabasal splitting of the epidermis leads to blister formation, leaving the basal layer adherent to the basement membrane.",
+    "image": "/images/dermatology/ch12_fig6.png"
+  },
+  {
+    "id": 17,
+    "question": "A 43-year-old man is referred to the dermatology OPD with the following skin lesions that have been present for 4 months. The lesions are extremely painful. On examination, there are flaccid blisters that rupture easily and mucosal surfaces are normal. Where does the bullous split occur in this condition?",
+    "options": [
+      "Subcorneal layer",
+      "Spinous layer",
+      "Suprabasal layer",
+      "Dermo-epidermal junction"
+    ],
+    "correctAnswer": 0,
+    "explanation": "This clinical scenario is suggestive of pemphigus foliaceus, a less severe variant of pemphigus vulgaris with antibodies against desmoglein-1, where blisters form due to a split at the subcorneal layer."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following are causes of drug-induced pemphigus?",
+    "options": [
+      "1, 3, 5",
+      "1, 2, 5",
+      "2, 3, 4",
+      "2, 3, 5"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Commonly implicated drugs causing drug-induced pemphigus include penicillamine (most common), ACE inhibitors, penicillins, cephalosporins, rifampicin, piroxicam, glibenclamide, phenobarbital, and aspirin (mnemonic PCR: penicillamine, captopril, rifampicin)."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following is the most common cause of paraneoplastic pemphigus?",
+    "options": [
+      "Chronic lymphocytic leukemia",
+      "Castleman disease",
+      "Non-Hodgkin's lymphoma",
+      "Waldenstrom's disease"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Paraneoplastic pemphigus (PNP) is a fatal autoimmune blistering disease associated with underlying benign or malignant neoplasms.\n• It is most commonly associated with non-Hodgkin's lymphoma.\n• Other associated malignancies include chronic lymphocytic leukemia, Castleman disease, spindle cell tumor, and thymoma."
+  },
+  {
+    "id": 20,
+    "question": "A 28-year-old woman in her 37th week of gestation develops the following intensely pruritic skin lesions. On examination, a few tense bullae are noted and mucous membranes are spared. Which of the following statement is incorrect regarding this condition?",
+    "options": [
+      "The initial site of involvement is the thigh",
+      "It resolves spontaneously in postpartum period",
+      "Associated with antibodies against BP180",
+      "Usually flares during delivery"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The described clinical presentation is herpes gestationis or pemphigoid gestationis, which is a variant of bullous pemphigoid occurring during pregnancy.\n• The initial site of involvement is typically the periumbilical region, not the thigh.\n• It is associated with antibodies against BP180 (NC16A domain), presents with pruritic grouped vesicles, and usually flares in the intrapartum period or resolves postpartum."
+  },
+  {
+    "id": 21,
+    "question": "A 45-year-old man presents to the OPD with skin fragility. On examination, he is noted to have erosions, bullae, and scarring over the extensor aspects of his elbows, hands, and knees. Direct immunofluorescence microscopy is given below. Presence of antibodies against which of the following is diagnostic of this condition?",
+    "options": [
+      "Collagen V",
+      "Collagen VII",
+      "Collagen III",
+      "Collagen VIII"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario and linear IgG deposition in a u-serrated pattern on direct immunofluorescence are diagnostic of epidermolysis bullosa acquisita (EBA).\n• EBA is an acquired autoimmune disorder where autoantibodies are directed against collagen VII.\n• It presents with mechanical bullae or an inflammatory bullous pemphigoid-like phenotype.",
+    "image": "/images/dermatology/ch12_fig7.png"
+  },
+  {
+    "id": 22,
+    "question": "A 24-year-old patient comes to you with the following lesions. He tells you that he used to develop similar lesions since childhood but they always heal without scarring. His father also suffers from a similar condition. Which protein is defective in this patient?",
+    "options": [
+      "Collagen VII",
+      "K5/K14",
+      "Laminin",
+      "BP180"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical presentation of superficial blisters healing without scarring in a patient with a family history suggests epidermolysis bullosa simplex.\n• Epidermolysis bullosa simplex is an autosomal dominant condition associated with a defect in keratin 5 and keratin 14 (K5/K14).\n• It features intraepidermal blistering with a split in the basal layer."
+  },
+  {
+    "id": 23,
+    "question": "A 28-year-old patient complains of the following intensely itchy rash over his elbows, knees, buttocks, and upper back. He has been having persistent watery loose stools for the past 3 months and reports feeling more tired than usual. A complete blood count shows microcytic, hypochromic anemia. What is the likely diagnosis?",
+    "options": [
+      "Pemphigus vulgaris",
+      "Bullous pemphigoid",
+      "Linear IgA disease",
+      "Dermatitis herpetiformis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The combination of intensely pruritic grouped vesicles and papules on extensor surfaces with celiac disease (gluten-sensitive enteropathy) and iron deficiency anemia is classic for dermatitis herpetiformis.\n• It is strongly associated with HLA-DQ2/DQ8/B8.\n• IgA autoantibodies target epidermal transglutaminase."
+  },
+  {
+    "id": 24,
+    "question": "A young woman with celiac disease comes to you for a follow-up. She strictly follows a gluten-free diet, which has resulted in improvement of her diarrhea. However, the following itchy skin lesions have persisted despite her altered diet. What drug will you prescribe?",
+    "options": [
+      "Dapsone",
+      "Oral steroids",
+      "Mycophenolate mofetil",
+      "Topical steroids"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The initial and primary treatment for dermatitis herpetiformis is a gluten-free diet.\n• If skin lesions persist despite dietary modification or response is slow, dapsone is the drug of choice due to its rapid efficacy.\n• It acts as an anti-inflammatory and is highly effective within one week."
+  },
+  {
+    "id": 25,
+    "question": "Immunofluorescence microscopy of a skin biopsy from a patient shows IgA deposits as shown. Which of the following is incorrect about this condition?",
+    "options": [
+      "It is intensely pruritic",
+      "Patients present with papules and vesicles over extensor areas",
+      "Lymphocytic microabscesses are seen in dermis",
+      "Histopathology reveals subepidermal blisters"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The condition shown is dermatitis herpetiformis, which presents with granular IgA deposition at papillary tips.\n• It is intensely pruritic with grouped vesicles and papules over extensor surfaces.\n• Histopathology reveals subepidermal blisters with neutrophil microabscesses at the papillary tips, not lymphocytic microabscesses.",
+    "image": "/images/dermatology/ch12_fig8.png"
+  },
+  {
+    "id": 26,
+    "question": "In which of the following conditions is Nikolsky's sign seen?",
+    "options": [
+      "1, 3, 4",
+      "1, 2, 3",
+      "2, 4, 5",
+      "1, 4, 5"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Nikolsky's sign is positive in conditions with intraepidermal blistering caused by acantholysis.\n• These conditions include pemphigus vulgaris (1), pemphigus foliaceus (4), and staphylococcal scalded skin syndrome (5).\n• It is negative in subepidermal conditions like bullous pemphigoid (2) and epidermolysis bullosa acquisita (3)."
+  },
+  {
+    "id": 27,
+    "question": "A 50-year-old man is referred to the dermatology OPD with the following painful and malodorous skin lesions over his trunk, face, and scalp. He also has longitudinal erythronychia and distal v-shaped nicks on his nails. Which of the following genes is mutated in this condition?",
+    "options": [
+      "ATP 2C2",
+      "ATP 2A2",
+      "ATP 3A2",
+      "ATP 2C1"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The presentation of greasy hyperkeratotic papules in seborrheic areas combined with characteristic nail changes points to Darier's disease.\n• Darier's disease is caused by a mutation in the ATP2A2 gene, which encodes the SERCA2 calcium pump.\n• This mutation leads to abnormal calcium signaling, acantholysis, and dyskeratosis."
+  },
+  {
+    "id": 28,
+    "question": "Corps ronds are a feature of which of the following conditions?",
+    "options": [
+      "Keratosis follicularis",
+      "Hailey-Hailey disease",
+      "Duhring's disease",
+      "Keratosis pilaris"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Keratosis follicularis is another name for Darier's disease.\n• Histopathologically, Darier's disease features acantholysis, dyskeratosis, lacunae, corps ronds (rounded dyskeratotic cells with eosinophilic cytoplasm), and corps grains."
+  },
+  {
+    "id": 29,
+    "question": "In which of the following conditions does acantholysis lead to a dilapidated brick wall appearance?",
+    "options": [
+      "Pemphigus vulgaris",
+      "Bullous pemphigoid",
+      "Hailey-Hailey disease",
+      "Darier's disease"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A dilapidated brick wall appearance is characteristic of Hailey-Hailey disease (familial benign chronic pemphigus).\n• It is caused by a mutation in the ATP2C1 gene (encoding SERCA1).\n• Histology shows widespread incomplete loss of cohesion between suprabasal keratinocytes, making separated cells look like a broken brick wall."
+  },
+  {
+    "id": 30,
+    "question": "What are Tzanck cells?",
+    "options": [
+      "Langerhans cells",
+      "Keratinocytes",
+      "Multinucleated giant cells",
+      "Histiocytes"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Tzanck cells are modified keratinocytes seen in vesiculobullous disorders resulting from acantholysis.\n• During acantholysis, keratinocytes lose their polyhedral shape, become round with hyperchromatic nuclei and a perinuclear halo, and are visualized using a Tzanck smear."
+  },
+  {
+    "id": 31,
+    "question": "Which of the following is diagnosed by the presence of multinucleated giant cells on a Tzanck smear?",
+    "options": [
+      "Pemphigus vulgaris",
+      "Molluscum contagiosum",
+      "Varicella-zoster infection",
+      "Bullous pemphigoid"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Multinucleated giant cells on a Tzanck smear are diagnostic of herpesvirus infections, such as varicella-zoster and herpes simplex infections.\n• They are formed due to viral-induced cell fusion, distinguishing them from single acantholytic Tzanck cells seen in pemphigus."
+  }
+]

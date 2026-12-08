@@ -1,0 +1,293 @@
+[
+  {
+    "id": 1,
+    "question": "Cancer-'The emperor of all maladies spares no one'. Which of the following is the most common childhood malignancy?",
+    "options": [
+      "Neuroblastoma",
+      "Astrocytoma",
+      "Acute lymphoblastic leukemia",
+      "Acute myeloid leukemia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Leukemias are the most common childhood malignancies. Among these, acute lymphoblastic leukemia (ALL) is the most common, accounting for approximately 77% of childhood leukemias. Second most common malignancy in childhood is brain tumor."
+  },
+  {
+    "id": 2,
+    "question": "You are asked to review an article titled, 'Childhood cancers- a menace'. Which of the following statements is wrong and needs to be edited out?",
+    "options": [
+      "Acute lymphoblastic leukemia is the most common type of leukemia in children with Down syndrome.",
+      "The most common intra-abdominal malignancy is Wilm's tumor.",
+      "The most common extracranial solid malignancy is neuroblastoma.",
+      "The most common brain tumors in children are infratentorial."
+    ],
+    "correctAnswer": 1,
+    "explanation": "The most common intra-abdominal malignancy in children is neuroblastoma, not Wilm's tumor (Wilm's tumor is the most common primary renal neoplasm)."
+  },
+  {
+    "id": 3,
+    "question": "What is the most common leukemia you would encounter in a child with the following findings?",
+    "options": [
+      "Acute myeloid leukemia",
+      "Acute lymphoblastic leukemia",
+      "Chronic myeloid leukemia",
+      "Chronic lymphoid leukemia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The image description and clinical context typically show Down's facies. The most common leukemia in children with Down syndrome is acute lymphoblastic leukemia (ALL), although they are also at higher risk for AML.",
+    "image": "/images/pediatrics/ch34_fig1.png"
+  },
+  {
+    "id": 4,
+    "question": "Jeevit, a 7-year-old boy brought to you by his mother, complains of bone pain so severe that he cannot sleep. Investigations reveal:",
+    "options": [
+      "TdT+, HLA DR+, CD20+, Cy Ig +",
+      "CD19+, CD20+, CD24+, Surface Ig+",
+      "CD3+, CD4+, CD5+, CD34+",
+      "CD2+, CD7+, TdT+"
+    ],
+    "correctAnswer": 0,
+    "explanation": "B-lymphoblastic leukemia (pre-B-ALL) is the most common immunophenotype presenting with markers like TdT+, HLA DR+, CD10+, CD19+, CD20+, CD24+, and Cy Ig+."
+  },
+  {
+    "id": 5,
+    "question": "You are posted in the pediatric hematology department as a first-year postgraduate. All of the following cases you encounter are at an increased risk of developing leukemias except:",
+    "options": [
+      "1,4",
+      "2,5",
+      "1,3,4",
+      "5 only"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Fanconi's anemia predisposes to childhood leukemias due to defective DNA repair, whereas congenital pernicious anemia does not predispose to leukemias."
+  },
+  {
+    "id": 6,
+    "question": "To diagnose a 5-year-old child with acute lymphoblastic leukemia, a pathologist has to see at least ___ percentage of blast cells in a bone marrow biopsy.",
+    "options": [
+      "15",
+      "10",
+      "25",
+      "30"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The lower cut-off percentage for diagnosing acute lymphoblastic leukemia on bone marrow biopsy is 25%, unlike myeloid leukemias which generally require 20%."
+  },
+  {
+    "id": 7,
+    "question": "A 4-year-old child who was being evaluated for pancytopenia is diagnosed with acute lymphoblastic leukemia. Which of the following findings would indicate a poor prognosis?",
+    "options": [
+      "Minimal residual disease>0.01% at the end of induction therapy",
+      "t(12,21) on cytogenetic study",
+      "Early B- cell immunophenotype.",
+      "Initial WBC count of 20,000 cells/mm3"
+    ],
+    "correctAnswer": 0,
+    "explanation": "MRD (Minimal residual disease) >0.01% at the end of induction therapy suggests a poorer prognosis. t(12,21), early pre-B immunophenotype, and lower WBC count indicate standard or favorable risk."
+  },
+  {
+    "id": 8,
+    "question": "A 14-year-old boy is rushed to the casualty due to difficulty in breathing and swelling of the face and neck. Clinically, he has features suggestive of superior vena cava obstruction. Chest X-ray image shows superior mediastinal widening. Which of the following is the most likely diagnosis?",
+    "options": [
+      "B-cell acute lymphoblastic leukemia",
+      "T-cell acute lymphoblastic leukemia",
+      "Chronic myeloid leukemia",
+      "Chronic lymphocytic leukemia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "T-cell acute lymphoblastic leukemia (T-ALL) is most likely in adolescents presenting with a mediastinal mass and superior vena cava obstruction."
+  },
+  {
+    "id": 9,
+    "question": "A 2-month-old infant with seizures and failure to thrive has cutaneous nodules and hepatosplenomegaly. On investigations, CBC reveals hyperleukocytosis with a leukocyte count of 1,10,000cells/mm3. Peripheral smear and immunophenotyping studies reveal,",
+    "options": [
+      "t(11, 14)",
+      "t (4,11)",
+      "t (12,21)",
+      "t (15,21)"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Infantile acute lymphoblastic leukemia is characterized by t(4;11) involving the MLL gene, presenting with very high leukocyte counts, skin infiltration (leukemia cutis), and a very poor prognosis."
+  },
+  {
+    "id": 10,
+    "question": "A mother has noticed recently that her child refuses to be touched, seems to be in distress, and cries inconsolably. She brings her child to you who was investigated thoroughly and was diagnosed to have acute lymphoblastic leukemia. Which of the following drugs can be used to treat her?",
+    "options": [
+      "Imatinib",
+      "L-asparaginase",
+      "Tretinoin",
+      "Cladribine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "L-asparaginase is used in the treatment of acute lymphoblastic leukemia. Certain lymphoid malignancies cannot synthesize asparagine and rely on circulating blood levels, which L-asparaginase depletes."
+  },
+  {
+    "id": 11,
+    "question": "You are posted in the hematology department as a pathologist. You are reported to evaluate the bone marrow biopsy slide given below, which belongs to a 3-year-old child who is being evaluated for pancytopenia. To make a diagnosis of acute myeloid leukemia, what percentage of such cells should you visualize at the least?",
+    "options": [
+      "10",
+      "20",
+      "25",
+      "30"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The diagnosis of acute myeloid leukemia (AML) is confirmed by the presence of at least 20% myeloblast cells in the bone marrow.",
+    "image": "/images/pediatrics/ch34_fig2.png"
+  },
+  {
+    "id": 12,
+    "question": "A 3-year-old boy was brought to the pediatric OPD with complaints of persistent fever for the past 1 week. His CBC is given below:",
+    "options": [
+      "t(8;21)",
+      "t(15;17)",
+      "Inv 16",
+      "Monosomy 7"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Monosomy 7 in acute myeloid leukemia (AML) is associated with a poor prognosis."
+  },
+  {
+    "id": 13,
+    "question": "A child with a violaceous, raised nodular skin lesion which on biopsy is found to be infiltrated by myeloblasts is likely suffering from which type of Acute myeloid leukemia (AML)?",
+    "options": [
+      "AML M2",
+      "AML M3",
+      "AML M7",
+      "AML M1"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Chloromas (granulocytic sarcomas) can present as nodular skin lesions and are frequently seen in AML subtypes M2, M4, M5a, and M5b, often associated with t(8;21)."
+  },
+  {
+    "id": 14,
+    "question": "Erythemic myelosis is ______.",
+    "options": [
+      "AML M2",
+      "AML M5",
+      "AML M7",
+      "AML M6"
+    ],
+    "correctAnswer": 3,
+    "explanation": "AML M6 includes erythroleukaemia (M6a) and pure erythroid leukemia / erythemic myelosis (M6b, Di Guglielmo disease)."
+  },
+  {
+    "id": 15,
+    "question": "A neonate with trisomy 21 has anemia, petechiae, hepatosplenomegaly, and no life-threatening complications on examination.CBC reveals high leucocyte count and peripheral smear shows numerous myeloblasts. The genetic makeup of blast cells when studied reveals GATA-1 mutations. At 3 months of age, his CBC counts come back to normal and there are no blast cells in his peripheral smear. As his treating physician, what would you recommend?",
+    "options": [
+      "Chemotherapy",
+      "Radiotherapy",
+      "Bone marrow transplant",
+      "A close follow-up"
+    ],
+    "correctAnswer": 3,
+    "explanation": "This infant has transient myeloproliferative disorder (TMD) associated with Down syndrome, which typically resolves spontaneously within the first 3 months of life, requiring close follow-up since 20-30% may later develop acute leukemia."
+  },
+  {
+    "id": 16,
+    "question": "An 18-month-old child presents to the pediatric OPD with complaints of fever and rashes for the past 1 week after extensive workup gets diagnosed as Juvenile chronic myeloid leukemia. Which of the following findings is not consistent with this baby's diagnosis?",
+    "options": [
+      "The genetic study may reveal NF-1 mutation",
+      "The presence of Philadelphia chromosome on FISH",
+      "The bone marrow shows a myelodysplastic pattern with <20% blasts.",
+      "The peripheral smear reveals nucleated RBCs"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Juvenile myelomonocytic leukemia (JMML) characteristically lacks the Philadelphia chromosome, distinguishing it from adult CML."
+  },
+  {
+    "id": 17,
+    "question": "The most common non-Hodgkin's lymphoma in children is ____________.",
+    "options": [
+      "B-cell acute lymphoblastic leukemia (B-ALL)",
+      "Mantle cell lymphoma",
+      "Diffuse large B-cell lymphoma (DLBCL)",
+      "Burkitt lymphoma"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Burkitt lymphoma is the most common non-Hodgkin lymphoma in children under 15 years of age."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following statements best describe the behavior of Non-Hodgkin lymphoma in a 10-year-old child?",
+    "options": [
+      "Is dominantly nodal",
+      "Is of high grade and aggressive",
+      "Has variable growth fraction",
+      "Has poor outcome"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Unlike adult NHL which is typically indolent, pediatric NHL is predominantly high-grade and aggressive, but generally has a good outcome with modern therapy."
+  },
+  {
+    "id": 19,
+    "question": "A 6-year-old boy is brought with complaints of abdominal distension, fatigue, and night sweats for the past 4 months. He also has a 2-month history of postprandial fullness and recurrent non-bilious vomiting. On examination, he is pale, has hepatosplenomegaly and shifting dullness. A CT scan shows mesenteric and retroperitoneal lymph node enlargement. A biopsy specimen of the mesenteric lymph node reveals tumor cells with high mitotic index and starry sky pattern. The cytogenetic study revealed t(8;14).To stage the disease, which of the following systems would you use?",
+    "options": [
+      "Ann-Arbor staging",
+      "Binet staging",
+      "St Jude staging",
+      "RAI staging"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical presentation of retroperitoneal/mesenteric lymphadenopathy, hepatosplenomegaly, and t(8;14) with a starry sky appearance points to Burkitt lymphoma.\n• Burkitt lymphoma is a non-Hodgkin lymphoma (NHL) in children.\n• The staging system used for childhood non-Hodgkin lymphoma is the St Jude staging system (also known as the Murphy staging system)."
+  },
+  {
+    "id": 20,
+    "question": "A lymph node biopsy of a 9-year-old child with cervical lymphadenopathy showed the following picture. The diagnosis is_____.",
+    "options": [
+      "Burkitt Lymphoma",
+      "Hodgkin's disease",
+      "Acute lymphoblastic leukemia",
+      "Chloroma"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The lymph node biopsy picture shows Reed-Sternberg (RS) cells, which are pathognomonic for Hodgkin's lymphoma.\n• Reed-Sternberg cells are large, multinucleated or bilobed cells resembling 'owl's eye' appearance with prominent eosinophilic nucleoli.\n• Hodgkin lymphoma typically arises in a single lymph node or chain of nodes and spreads contiguously.",
+    "image": "/images/pediatrics/ch34_fig3.png"
+  },
+  {
+    "id": 21,
+    "question": "A 12- year-old female comes to you with a flu-like illness and left supraclavicular swelling of uncertain nature. Her chest X-ray shows left mediastinal enlargement. CT scan of the chest and abdomen reveals the presence of enlarged lymph nodes in the neck, mediastinum, and liver, and an FDG-PET/CT scan shows multiple scattered consolidation lesions involving also the bones. The diagnosis of classical Hodgkin's lymphoma, nodular sclerosis subtype, is made on cervical lymph node biopsy. According to Ann-Arbor's staging system, how will you stage her disease?",
+    "options": [
+      "2",
+      "1",
+      "4",
+      "3"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical vignette describes Hodgkin's lymphoma with involvement of the liver and bone marrow.\n• According to the Ann-Arbor staging system, extranodal involvement beyond designated sites (such as liver and bone marrow) classifies the disease as Stage 4."
+  },
+  {
+    "id": 22,
+    "question": "The following parameter in ALL indicate a poor prognosis ________.",
+    "options": [
+      "Age >10 years",
+      "Leukocyte count <50,000/mm3",
+      "Hyperdiploidy",
+      "Trisomy of chromosomes 4, 10, and 17"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Age greater than 10 years indicates a poor prognosis in acute lymphoblastic leukemia (ALL).\n• Leukocyte count less than 50,000/mm3, hyperdiploidy, and trisomy of chromosomes 4, 10, and 17 are all associated with a good prognosis in ALL."
+  },
+  {
+    "id": 23,
+    "question": "Sanctuary sites of acute lymphoblastic leukemia are______.",
+    "options": [
+      "Central nervous system",
+      "Testis",
+      "Both A and B",
+      "None of the above"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Both the central nervous system (CNS) and the testes are recognized sanctuary sites of acute lymphoblastic leukemia (ALL).\n• A sanctuary site is an area of the body poorly penetrated by systemic pharmacological agents, allowing tumor cells to evade chemotherapy.\n• Early CNS prophylaxis (such as intrathecal methotrexate) is essential to eradicate escaped leukemic cells in these sites."
+  },
+  {
+    "id": 24,
+    "question": "A 4-year-old boy presents with pancytopenia and hepatosplenomegaly. Bony tenderness is also present. He is most likely suffering from the following type of ALL_____.",
+    "options": [
+      "B cell",
+      "T cell",
+      "Both B and T cell",
+      "None of the above"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• B-cell acute lymphoblastic leukemia (B-ALL/L1) is the most common immunophenotype of ALL in children aged 1-10 years.\n• Patients present with features of bone marrow failure and organ infiltration such as pancytopenia and hepatosplenomegaly.\n• Bony tenderness may be present due to subperiosteal infiltration by lymphoblasts."
+  }
+]

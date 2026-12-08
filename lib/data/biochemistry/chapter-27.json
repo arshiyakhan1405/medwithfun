@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "question": "All of the following are examples of housekeeping genes except ______",
+    "options": [
+      "Ribosomal protein genes",
+      "rRNA genes",
+      "Beta galactosidase",
+      "RNA polymerase"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Housekeeping genes are expressed at a constant rate in all cells for basic cellular functions, such as RNA polymerase, ribosomal proteins, and rRNA.\n• Beta galactosidase is an inducible gene, meaning its expression increases in response to specific environmental circumstances rather than remaining constant."
+  },
+  {
+    "id": 2,
+    "question": "Which protein is produced by a regulatory gene?",
+    "options": [
+      "Operon",
+      "Inducer",
+      "Promoter",
+      "Repressor"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Regulatory genes code for repressor proteins that interact with operator sites to regulate transcription.\n• Repressor proteins block transcription by binding to the operator site and interfering with RNA polymerase progression, providing negative regulation."
+  },
+  {
+    "id": 3,
+    "question": "What does the operon model attempt to explain?",
+    "options": [
+      "The coordinated control of gene expression in bacteria",
+      "Bacterial resistance to antibiotics",
+      "How genes move between homologous regions of DNA",
+      "The mechanism of viral attachment to a host cell"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The operon model describes the coordinated regulation of gene expression in bacteria, where genes with related metabolic functions are grouped together on a chromosome.\n• This allows bacteria to respond rapidly to environmental stimuli, adjust promptly to changes in growth media, and alter biochemical capabilities based on available substrates."
+  },
+  {
+    "id": 4,
+    "question": "In the Lac operon model, how does the presence of lactose activate transcription?",
+    "options": [
+      "Lactose directly activates RNA polymerase",
+      "Lactose binds to the operator region and blocks the attachment of RNA polymerase to the promoter",
+      "Lactose binds directly to the promoter region and activates transcription",
+      "Lactose binds to repressor protein and inactivates it"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• In the lac operon, the presence of lactose leads to the formation of allolactose, which binds to the repressor protein and causes a conformational change.\n• This prevents the repressor from binding to the operator site, thereby allowing RNA polymerase to transcribe the structural genes (negative regulation)."
+  },
+  {
+    "id": 5,
+    "question": "The lactose operon is likely to be transcribed when ______",
+    "options": [
+      "There is more glucose in the cell than lactose",
+      "Cyclic AMP levels are low",
+      "There is glucose but no lactose in the cell",
+      "Cyclic AMP and lactose levels are both high within the cell"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The lac operon is induced when both lactose and cyclic AMP levels are high inside the cell.\n• High cyclic AMP levels occur in the absence of glucose, forming a cAMP-CAP complex that binds to the CAP site to enhance transcription via positive regulation."
+  },
+  {
+    "id": 6,
+    "question": "A mutation in which section of DNA could influence the binding of RNA polymerase to the DNA?",
+    "options": [
+      "Operon",
+      "Inducer",
+      "Promoter",
+      "Corepressor"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The promoter region of DNA is the binding site for RNA polymerase.\n• Mutations in the promoter region can directly affect the ability of RNA polymerase to bind and initiate transcription of the downstream genes."
+  },
+  {
+    "id": 7,
+    "question": "The tryptophan operon is a repressible operon that is ______",
+    "options": [
+      "Permanently turned on",
+      "Turned on only when tryptophan is present in the growth medium",
+      "Turned off only when glucose is present in the growth medium",
+      "Turned off whenever tryptophan is added to the growth medium"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The tryptophan operon is a repressible operon containing five structural genes responsible for synthesizing tryptophan.\n• It is turned off whenever tryptophan (acting as a corepressor) is added to the growth medium, as it binds to the repressor protein to block transcription."
+  },
+  {
+    "id": 8,
+    "question": "Two potential devices that eukaryotic cells use to regulate transcription are ______",
+    "options": [
+      "DNA methylation and histone amplification",
+      "DNA amplification and histone methylation",
+      "DNA acetylation and methylation",
+      "DNA methylation and histone acetylation"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Eukaryotic cells utilize DNA methylation and histone modification (such as acetylation) to regulate transcription at the epigenetic level.\n• DNA methylation generally silences gene expression, whereas histone acetylation relaxes chromatin structure to promote transcription."
+  },
+  {
+    "id": 9,
+    "question": "The phenomenon in which RNA molecules in a cell are destroyed if they have a sequence complementary to an introduced double-stranded RNA is called ______",
+    "options": [
+      "RNA interference",
+      "RNA obstruction",
+      "RNA blocking",
+      "RNA targeting"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• RNA interference (RNAi) is a biological mechanism of gene silencing through decreased expression of mRNA caused by targeted degradation or translation repression.\n• It plays a crucial role in fundamental processes such as cell proliferation, differentiation, and apoptosis."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following describes the function of an enzyme known as dicer?",
+    "options": [
+      "It degrades single-stranded DNA",
+      "It degrades single-stranded mRNA",
+      "It degrades mRNA with no poly(A) tail",
+      "It trims small double-stranded RNAs into molecules that can block translation"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Dicer is an endonuclease that cleaves cytosolic double-stranded RNA into short fragments.\n• These fragments are loaded into the RISC complex to generate mature single-stranded miRNAs that can inhibit translation or promote mRNA degradation."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following does not favor euchromatin formation due to changes occurring at cytosine residues at CpG islands in DNA?",
+    "options": [
+      "Methylation",
+      "Phosphorylation",
+      "Alkylation",
+      "Sumoylation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• DNA methylation at CpG islands inactivates DNA and promotes heterochromatin formation, hindering transcriptionally active euchromatin.\n• Conversely, modifications such as histone acetylation generally favor transcriptionally active euchromatin."
+  },
+  {
+    "id": 12,
+    "question": "DNA methylation is not involved in?",
+    "options": [
+      "1 and 2",
+      "2 and 3",
+      "1 and 4",
+      "2 and 4"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• DNA methylation is an epigenetic modification used to regulate gene expression and maintain chromatin structure.\n• It is not involved in RNA splicing (statement 2) or the base pair excision repair mechanism (statement 4)."
+  }
+]

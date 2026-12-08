@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "question": "The function of the Golgi tendon organ is to _________",
+    "options": [
+      "Sense changes in muscle direction",
+      "Sense changes in muscle tension",
+      "Sense changes in position of the muscle",
+      "Sense changes in length of the muscle"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Golgi tendon organs function as tension receptors located in tendons.\n• They mediate the inverse myotatic reflex (lengthening reaction), causing sudden relaxation of a heavily contracted muscle to prevent injury.\n• Muscle spindles, by contrast, sense changes in muscle length (stretch)."
+  },
+  {
+    "id": 2,
+    "question": "Which is the first-order neuron in the optic pathway?",
+    "options": [
+      "Rods and cones",
+      "Ganglion cells",
+      "Cells in lateral geniculate body",
+      "Bipolar cells"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Photoreceptors (rods and cones) are specialized sensory receptors that act as the first-order neurons in the visual pathway.\n• Bipolar cells represent the second-order neurons, and retinal ganglion cells represent the third-order neurons."
+  },
+  {
+    "id": 3,
+    "question": "Pacemaker generating the rhythm for breathing is _________",
+    "options": [
+      "Pneumotaxic centre",
+      "Dorsal group of neurons in the medulla",
+      "Pre-Botzinger complex",
+      "Apneustic centre"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The Pre-Botzinger complex located in the ventrolateral medulla contains the primary pacemaker cells responsible for generating the spontaneous respiratory rhythm.\n• It initiates rhythmic discharges that drive motor neurons supplying the respiratory muscles."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following is not an example of feed forward control mechanism?",
+    "options": [
+      "Temperature Regulation",
+      "Cephalic phase of gastric secretion",
+      "Cerebellar action in motor coordination",
+      "Exercise resulting in heart rate increase"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Feedforward control involves anticipatory or adaptive physiological responses without waiting for feedback from a specific stimulus.\n• Shivering prior to core temperature drop, cephalic phase responses to the thought of food, and cerebellar anticipatory inhibitions are examples of feedforward mechanisms.\n• Exercise resulting in an actual increase in heart rate due to metabolic demand relies heavily on feedback regulation, though thinking about exercise can be feedforward."
+  },
+  {
+    "id": 5,
+    "question": "Single breath nitrogen method is used for measuring _____.",
+    "options": [
+      "Dead space volume",
+      "FRC",
+      "Tidal volume",
+      "Diffusion capacity"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The single-breath nitrogen washout curve (Fowler's method) is the standard technique used to measure anatomical dead space volume.\n• Functional residual capacity (FRC) is typically measured via body plethysmography or gas dilution methods.\n• Diffusion capacity is measured using carbon monoxide (DLCO)."
+  },
+  {
+    "id": 6,
+    "question": "I-125 labelled albumin is used for measurement of:",
+    "options": [
+      "Plasma volume",
+      "Interstitial fluid volume",
+      "ICF",
+      "ECF"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Radio-iodinated albumin (such as I-125 or I-131 labeled albumin) binds strongly to plasma proteins and is classically used as a tracer to measure plasma volume via the dilution principle."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following hormones is exclusively secreted by adrenal gland but not by the ovaries of females?",
+    "options": [
+      "Progesterone",
+      "DHEA",
+      "Estrogen",
+      "DHEA-S"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Dehydroepiandrosterone sulfate (DHEA-S) is produced exclusively by the adrenal glands because ovarian tissue lacks the sulfotransferase enzyme required to sulfate DHEA.\n• Both DHEA and other sex steroids can be produced to varying degrees by both the adrenals and gonads."
+  },
+  {
+    "id": 8,
+    "question": "Which hormone crosses the plasma membrane for its action?",
+    "options": [
+      "Epinephrine",
+      "Thyroxine",
+      "Glucagon",
+      "Insulin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Thyroid hormones (such as thyroxine/T4) are amine derivatives that cross the plasma membrane via specialized transporters to bind intracellular nuclear receptors.\n• Peptide hormones and catecholamines (like epinephrine, glucagon, and insulin) bind to cell surface transmembrane receptors."
+  },
+  {
+    "id": 9,
+    "question": "Afferent fibers from baroreceptors for blood pressure control goes to?",
+    "options": [
+      "Nucleus ambiguous",
+      "Rostral-ventro lateral medulla",
+      "Nucleus Tractus Solitarius",
+      "Caudal ventrolateral medulla"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Primary visceral afferents from the carotid sinus and aortic arch baroreceptors terminate directly in the Nucleus Tractus Solitarius (NTS) in the medulla.\n• The NTS then coordinates autonomic responses to regulate and buffer blood pressure changes."
+  },
+  {
+    "id": 10,
+    "question": "If the lung is allowed to undergo elastic recoil without the chest wall, the resultant volume of the lung would be?",
+    "options": [
+      "Minimum volume",
+      "Zero",
+      "Functional residual capacity",
+      "Residual volume"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• When the opposing expansive outward force of the chest wall is completely removed, the lung collapses to its absolute unstressed state, known as the minimum volume (which is less than residual volume).\n• At this point, transpulmonary pressure is zero and no air remains inside."
+  },
+  {
+    "id": 11,
+    "question": "Myosin head detaches from actin by which of the following mechanism?",
+    "options": [
+      "Binding of ATP",
+      "Entry of calcium into sarcoplasmic reticulum",
+      "Change in troponin C configuration",
+      "Release of ADP and Pi"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• During cross-bridge cycling, the binding of a fresh molecule of ATP to the myosin head causes a conformational change that lowers its affinity for actin, leading to detachment.\n• Hydrolysis of this ATP then powers the recovery stroke."
+  },
+  {
+    "id": 12,
+    "question": "You are an intern and want to determine the quantity of IV fluids needed for a patient. How much amount of transient loss/insensible loss per day would you account for in your calculations?",
+    "options": [
+      "150-200 ml",
+      "500-600 ml",
+      "200-350 ml",
+      "350-400 ml"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Insensible water loss through the skin and respiratory tract at rest typically ranges between 500 to 600 ml/day (often cited up to 700 ml/day).\n• This continuous loss must be accounted for when calculating daily fluid maintenance requirements in patients."
+  },
+  {
+    "id": 13,
+    "question": "A soldier posted in Siachen is brought to you in the ER. In order to rule out hypothermia, how do you best measure his temperature?",
+    "options": [
+      "Oral",
+      "Rectal",
+      "Infrared tympanic thermometer",
+      "Axillary"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Core body temperature is best and most reliably measured using invasive or deep sites such as rectal, esophageal, or bladder measurements, especially in extreme environmental conditions.\n• Oral and axillary readings are highly prone to environmental artifact during extreme cold exposure."
+  },
+  {
+    "id": 14,
+    "question": "\"Vasopressin escape\" in SIADH results due to:",
+    "options": [
+      "Downregulation of aquaporin 2 production",
+      "Increase in urine osmolarity",
+      "Decrease in ADH secretion",
+      "Upregulation of aquaporin 2 production"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Prolonged high levels of vasopressin (ADH) lead to the compensatory downregulation of aquaporin-2 water channels in the collecting ducts.\n• This phenomenon, known as vasopressin escape, prevents profound dilutional hyponatremia despite persistent ADH excess."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following hormones do not act on the pancreas?",
+    "options": [
+      "Secretin",
+      "Gastrin",
+      "Cholecystokinin",
+      "GIP"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Gastrin stimulates gastric acid secretion and mucosal growth in the stomach but does not act on the exocrine or endocrine pancreas.\n• Secretin, cholecystokinin (CCK), and gastric inhibitory peptide (GIP) all have well-documented physiological actions on pancreatic secretion and hormone release."
+  }
+]

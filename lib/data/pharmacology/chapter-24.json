@@ -1,0 +1,314 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following best describes the mechanism of action of antidepressants?",
+    "options": [
+      "Change in neurotransmitter receptor sensitivity",
+      "Decrease in level of neurotransmitters",
+      "Change in efficacy of neurotransmitters",
+      "Increase the reuptake of neurotransmitters"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Antidepressants increase neurotransmitter levels at the synapse by preventing reuptake.\n• Prolonged high levels lead to a change in neurotransmitter receptor sensitivity, which is the major mechanism for treating depression.\n• Chronic treatment desensitizes presynaptic autoreceptors and heteroreceptors, leading to long-term changes in monoaminergic neurotransmission."
+  },
+  {
+    "id": 2,
+    "question": "Moclobemide belongs to which class of drugs?",
+    "options": [
+      "SSRI",
+      "SNRI",
+      "MAO inhibitor",
+      "Tricyclic antidepressant"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Moclobemide is a reversible and selective inhibitor of the MAO-A enzyme.\n• MAO inhibitors increase monoamines (serotonin, norepinephrine, dopamine) by inhibiting monoamine oxidase.\n• Moclobemide is categorized specifically under monoamine oxidase inhibitors (MAOI)."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following is a selective MAO-B inhibitor?",
+    "options": [
+      "Moclobemide",
+      "Isocarboxazid",
+      "Phenelzine",
+      "Selegiline"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Selegiline is a selective MAO-B inhibitor.\n• Phenelzine and isocarboxazid are non-selective MAO inhibitors.\n• Moclobemide is a selective MAO-A inhibitor."
+  },
+  {
+    "id": 4,
+    "question": "In which of the following patients is transdermal selegiline approved for use?",
+    "options": [
+      "30-year-old man with obsessive compulsive disorder",
+      "64-year-old man with Parkinson's disease",
+      "29-year-old woman with depression",
+      "33-year-old woman with generalized anxiety disorder"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The transdermal selegiline patch is approved for major depression because it provides high concentrations required for antidepressant action.\n• At lower oral doses, selegiline is a selective MAO-B inhibitor used for Parkinson's disease."
+  },
+  {
+    "id": 5,
+    "question": "A college student on MAO inhibitor therapy for depression consumed two bottles of beer during a party. The next day he started experiencing severe headache, nausea, and vomiting. He was taken to the casualty by his friends where his BP was recorded to be 180/110mmHg. Which of the following compounds would be responsible for this complication?",
+    "options": [
+      "Tyramine",
+      "Tyrptophan",
+      "Threonine",
+      "Thiamine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical presentation of a hypertensive crisis after consuming beer and MAO inhibitors is known as the 'cheese reaction', caused by tyramine.\n• Tyramine is an indirect sympathomimetic that induces catecholamine release from neurons.\n• Dietary tyramine is normally inactivated by MAO in the liver; when MAO is inhibited, tyramine accumulates, causing severe hypertension. IV phentolamine is the drug of choice."
+  },
+  {
+    "id": 6,
+    "question": "A patient presents to the medicine OPD with hypertension. He is already on imipramine for depression. Which of the following antihypertensive drugs will not be effective in him?",
+    "options": [
+      "Enalapril",
+      "Atenolol",
+      "Diltiazem",
+      "Clonidine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Clonidine will not be effective in this patient.\n• Imipramine is a tricyclic antidepressant that abolishes the antihypertensive effect of clonidine by inhibiting its transport into adrenergic neurons."
+  },
+  {
+    "id": 7,
+    "question": "Which tricyclic antidepressant has an additional dopaminergic receptor antagonist action?",
+    "options": [
+      "Clomipramine",
+      "Doxepin",
+      "Imipramine",
+      "Amoxapine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Amoxapine is a tricyclic antidepressant that possesses an additional dopaminergic receptor antagonist action.\n• Most TCAs block both norepinephrine (NET) and serotonin (SERT) reuptake transporters equally or selectively.\n• Clomipramine, doxepin, and imipramine do not possess dopamine receptor antagonist properties."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following antidepressants can be used for the treatment of a 6-year-old child diagnosed with nocturnal enuresis?",
+    "options": [
+      "Imipramine",
+      "Amitriptyline",
+      "Desipramine",
+      "Clomipramine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Imipramine is a tricyclic antidepressant used for the treatment of nocturnal enuresis in children above 5 years of age at a bedtime dose of 25 mg.\n• Amitriptyline is used for postherpetic neuralgia and neuropathic pain.\n• Desipramine is used for cocaine dependence.\n• Clomipramine is the best TCA for OCD."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following side effects of tricyclic antidepressants are correctly matched to the receptor involved in their pathogenesis?",
+    "options": [
+      "1, 4 and 5",
+      "1, 2 and 3",
+      "3, 4 and 5",
+      "4 and 5 only"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Blockade of H1 receptors causes sedation.\n• Blockade of alpha-1 adrenergic receptors causes postural hypotension.\n• Blockade of muscarinic receptors causes dry mouth, constipation, and urinary retention."
+  },
+  {
+    "id": 10,
+    "question": "A 30-year-old woman having depression took multiple tablets of amitriptyline in an attempt to commit suicide. Which of the following statements regarding the management is incorrect?",
+    "options": [
+      "Physostigmine is not recommended",
+      "Sodium bicarbonate should be administered to treat acidosis",
+      "Atropine sulphate should be administered as an antidote",
+      "Diazepam should be injected to control seizures"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Tricyclic antidepressants like amitriptyline act as competitive antagonists of muscarinic receptors; administering atropine is contraindicated as it worsens anticholinergic toxicity.\n• Physostigmine can reverse anticholinergic effects but can also aggravate cardiac depression and cause seizures, so it is not recommended.\n• Sodium bicarbonate helps overcome Na+ channel blockade and metabolic acidosis.\n• Benzodiazepines like diazepam are used to control seizures."
+  },
+  {
+    "id": 11,
+    "question": "A psychiatrist plans to prescribe an SSRI to a patient diagnosed with generalized anxiety disorder. Which of the following was not likely prescribed?",
+    "options": [
+      "Fluoxetine",
+      "Citalopram",
+      "Paroxetine",
+      "Duloxetine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Duloxetine is an SNRI (serotonin-norepinephrine reuptake inhibitor), not an SSRI.\n• SSRIs include fluoxetine, citalopram, escitalopram, sertraline, fluvoxamine, and paroxetine.\n• Both drug classes are used for generalized anxiety disorder, but Duloxetine belongs to the SNRI class."
+  },
+  {
+    "id": 12,
+    "question": "In a middle-aged man with a history of closed-angle glaucoma, which of the following SNRIs should be avoided?",
+    "options": [
+      "Venlafaxine",
+      "Duloxetine",
+      "Desvenlafaxine",
+      "Fluoxetine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Duloxetine should be avoided in patients with closed-angle glaucoma because SNRIs can cause mydriasis and precipitate acute glaucoma attacks.\n• Duloxetine is the longest-acting SNRI and is also used in fibromyalgia, peripheral neuropathy, and stress incontinence.\n• Fluoxetine is an SSRI, not an SNRI."
+  },
+  {
+    "id": 13,
+    "question": "A 27-year-old man on antidepressant therapy with TCAs for the past five years is being switched to SSRIs. Which of the following would not be an advantage of this change?",
+    "options": [
+      "Minimal lowering of seizure threshold",
+      "Minimal anticholinergic side effects",
+      "Minimal sexual dysfunction",
+      "Minimal sedation"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• SSRIs actually have a higher incidence of sexual dysfunction compared to tricyclic antidepressants (TCAs).\n• TCA-induced adverse effects include lowering the seizure threshold, prominent anticholinergic effects, and sedation, all of which are significantly reduced when switching to an SSRI.\n• SSRI-induced sexual dysfunction can involve loss of libido, delayed ejaculation, and difficulty achieving orgasm."
+  },
+  {
+    "id": 14,
+    "question": "Selective serotonin reuptake inhibitors are not the drug of choice in which of the following patients?",
+    "options": [
+      "A college student with an acute panic attack",
+      "An adolescent girl with social phobia",
+      "A young lady with post traumatic stress disorder",
+      "A middle-aged-man with generalized anxiety disorder"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• In acute panic attacks, benzodiazepines or propranolol are preferred anxiolytics due to the delayed onset (long latent period) of SSRIs.\n• SSRIs are the drugs of choice for social anxiety disorder, post-traumatic stress disorder, generalized anxiety disorder, and obsessive-compulsive disorder."
+  },
+  {
+    "id": 15,
+    "question": "A patient diagnosed with depression has improved symptomatically after initiating SSRIs. On discontinuing the drug, he became irritable and complained of insomnia, nausea, and flu-like symptoms. Which of the following drugs has the least risk of causing these symptoms?",
+    "options": [
+      "Paroxetine",
+      "Fluoxetine",
+      "Sertraline",
+      "Fluvoxamine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Abrupt discontinuation of SSRIs can cause discontinuation/withdrawal symptoms including nausea, paresthesia, flu-like symptoms, and insomnia.\n• Fluoxetine has the lowest risk of causing discontinuation syndrome because its active metabolite, norfluoxetine, has an extremely long half-life.\n• Paroxetine carries the highest risk of withdrawal symptoms."
+  },
+  {
+    "id": 16,
+    "question": "A young man with obsessive-compulsive disorder is taking SSRIs. Which of the following adverse effects would you not expect in him?",
+    "options": [
+      "Diarrhea",
+      "Nausea",
+      "Weight loss",
+      "Loss of libido"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Weight loss is not an adverse effect of SSRIs; patients typically experience weight gain or no change.\n• Common side effects of SSRIs include early nausea and diarrhea due to 5-HT3 stimulation, loss of libido, erectile dysfunction, headache, and sleep disturbances."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following drugs is a serotonin receptor antagonist?",
+    "options": [
+      "Milnacipran",
+      "Trazodone",
+      "Citalopram",
+      "Fluoxetine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Trazodone is an atypical antidepressant that acts as a serotonin receptor antagonist by blocking postsynaptic 5-HT2A receptors.\n• Milnacipran is an SNRI.\n• Citalopram and Fluoxetine are SSRIs."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following drugs inhibit dopamine and noradrenaline reuptake?",
+    "options": [
+      "Clozapine",
+      "Bupropion",
+      "Zolpidem",
+      "Mirtazapine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Bupropion is an atypical antidepressant that inhibits the reuptake of norepinephrine and dopamine.\n• It is indicated for depression, smoking cessation, and ADHD.\n• Clozapine is an atypical antipsychotic blocking dopamine D4 receptors; Zolpidem is a nonbenzodiazepine hypnotic; Mirtazapine blocks alpha-2 and histamine H1 receptors."
+  },
+  {
+    "id": 19,
+    "question": "A young woman diagnosed with major depressive disorder is refractory to first-line antidepressant therapy. The psychiatrist now decides to prescribe a recently approved NMDA antagonist. Which of the following was most likely prescribed?",
+    "options": [
+      "Brexanolone",
+      "Esketamine",
+      "Lurasidone",
+      "Lemborexant"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Esketamine is a non-selective, non-competitive NMDA receptor antagonist administered intranasally and approved for treatment-resistant depression.\n• Brexanolone is used for post-partum depression via GABA modulation.\n• Lurasidone is a second-generation antipsychotic.\n• Lemborexant is an orexin receptor antagonist for insomnia."
+  },
+  {
+    "id": 20,
+    "question": "A 30-year-old married man complains of low energy and lack of motivation. He mentions that he feels useless and has no hope for the future. He is willing to take medication but is apprehensive about its side effects on his sexual life. Which of the following drugs would you prescribe to him?",
+    "options": [
+      "Fluoxetine",
+      "Venlafaxine",
+      "Mirtazapine",
+      "Imipramine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Mirtazapine is ideal because it does not cause sexual dysfunction and is sedating, making it useful for depressed patients presenting with insomnia.\n• SSRIs and SNRIs frequently cause sexual dysfunction.\n• TCAs like imipramine are associated with anticholinergic effects and orthostatic hypotension."
+  },
+  {
+    "id": 21,
+    "question": "Which group does the antianxiety drug buspirone belong to?",
+    "options": [
+      "Partial antagonist of 5-HT 1A",
+      "Partial agonist of 5-HT 1A",
+      "Partial antagonist of 5-HT 2A",
+      "Partial agonist of 5-HT 2A"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Buspirone is an antianxiety medication that acts as a partial agonist at 5-HT1A receptors.\n• It is primarily used to treat generalized anxiety disorder without causing significant sedation or dependence."
+  },
+  {
+    "id": 22,
+    "question": "A psychiatry resident should not prescribe a tricyclic antidepressant to a patient having which of the following co-morbidities?",
+    "options": [
+      "Essential hypertension",
+      "Asthma",
+      "Narrow angle glaucoma",
+      "Increased intracranial tension"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Tricyclic antidepressants possess strong anticholinergic properties which can cause mydriasis and precipitate acute angle closure glaucoma.\n• Therefore, they are contraindicated in patients with a history of narrow-angle glaucoma."
+  },
+  {
+    "id": 23,
+    "question": "A 35-year-old man was admitted to the emergency ward with priapism lasting for about 7 hours. A detailed history revealed the initiation of a drug for a mood disorder by a psychiatrist 3 weeks ago. Which of the following drugs is responsible for his condition?",
+    "options": [
+      "Trazodone",
+      "Venlafaxine",
+      "Bupropion",
+      "Mirtazapine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Trazodone is well-known for causing priapism (a prolonged, painful erection) due to alpha-1 adrenergic receptor blockade.\n• Management includes intracavernous injection of an alpha-agonist like phenylephrine."
+  },
+  {
+    "id": 24,
+    "question": "A man feels frustrated because of his wife's decreased sexual desire. She was recently diagnosed with depression and started on a drug for the same. Which of the following drugs was most likely prescribed?",
+    "options": [
+      "Fluoxetine",
+      "Mirtazapine",
+      "Bupropion",
+      "Trazodone"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Fluoxetine is a selective serotonin reuptake inhibitor (SSRI) commonly associated with sexual dysfunction, including decreased libido and anorgasmia.\n• This side effect profile is characteristic of the entire class of SSRIs."
+  },
+  {
+    "id": 25,
+    "question": "Which of the following is not an adverse effect of escitalopram?",
+    "options": [
+      "Nausea",
+      "Vivid dreams",
+      "Anorgasmia",
+      "Sialorrhoea"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Escitalopram is an SSRI commonly associated with nausea, vivid dreams, and sexual dysfunction such as anorgasmia.\n• Sialorrhoea (excessive salivation) is not a typical adverse effect of SSRIs; rather, these drugs can sometimes cause dry mouth."
+  },
+  {
+    "id": 26,
+    "question": "In children and adolescents treated with an SSRI, there appears to be an increased risk of particular ideations. Clinicians are therefore advised to remain vigilant of which of the following?",
+    "options": [
+      "Nihilistic ideations",
+      "Schizotypal ideations",
+      "Suicidal ideations",
+      "Homicidal ideations"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• SSRIs carry a black box warning for increased risk of suicidal ideations and behaviors in children, adolescents, and young adults.\n• Clinicians must closely monitor patients, especially during the initial weeks of treatment when energy levels improve before depressive mood symptoms resolve."
+  }
+]

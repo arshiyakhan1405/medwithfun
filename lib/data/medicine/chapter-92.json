@@ -1,0 +1,290 @@
+[
+  {
+    "id": 1,
+    "question": "What is the most common type of leukemia in adults?",
+    "options": [
+      "Acute myeloid leukemia",
+      "Adult acute lymphoblastic leukemia",
+      "Chronic myeloid leukemia",
+      "Chronic lymphoid leukemia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Chronic lymphoid leukemia (CLL) is the most common leukemia overall in adults.\n• Acute myeloid leukemia (AML) is the most common acute leukemia in adults.\n• Acute lymphoblastic leukemia (ALL) is the most common acute leukemia in children and the most common cancer in children overall.\n• Non-Hodgkin lymphoma (NHL) is the most common lymphoid malignancy in adults."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following is not a risk factor for acute myeloid leukemia?",
+    "options": [
+      "Down's syndrome",
+      "Bloom syndrome",
+      "Fanconi anemia",
+      "Evan's syndrome"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Evan's syndrome is an autoimmune condition involving immune cytopenias and does not predispose to acute myeloid leukemia.\n• Down's syndrome is associated with an increased risk of acute leukemia, particularly transient myeloproliferative disorder and AML (especially M7 subtype).\n• Conditions with defective DNA repair such as Bloom syndrome, Fanconi anemia, and ataxia telangiectasia are known risk factors.\n• Environmental risk factors include exposure to ionizing radiation, alkylating agents, and topoisomerase II inhibitors."
+  },
+  {
+    "id": 3,
+    "question": "A 2-year-old girl was referred with recurrent bacterial infections. Parents report that their first child also had similar features and died at the age of 18 months from myeloid leukemia. Investigations revealed markedly reduced absolute neutrophil count. What is the likely diagnosis?",
+    "options": [
+      "Bloom syndrome",
+      "Kostmann disease",
+      "Diamond-Blackfan syndrome",
+      "Chediak-Higashi syndrome"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• This clinical presentation of severe congenital neutropenia associated with a high risk of developing acute myeloid leukemia is characteristic of Kostmann disease (severe congenital neutropenia due to mutations in the G-CSF receptor or neutrophil elastase).\n• Bloom syndrome presents with chromosomal instability and sun-sensitive facial erythema but is not characterized by congenital neutropenia.\n• Diamond-Blackfan syndrome is a congenital pure red cell aplasia.\n• Chediak-Higashi syndrome is characterized by oculocutaneous albinism and recurrent pyogenic infections due to defective phagolysosome formation."
+  },
+  {
+    "id": 4,
+    "question": "A 60-year-old man is being evaluated for suspected acute myeloid leukemia. He reports a fast-growing swelling in his mouth for the past 1 week. On examination, there is a greenish gingival mass with a necrotic surface. This presentation is likely associated with which of the following?",
+    "options": [
+      "AML M2",
+      "AML M3",
+      "AML M7",
+      "AML M5a"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A green-colored extramedullary tumor mass of myeloid blasts (chloroma or granulocytic sarcoma) is classically associated with the M2 subtype of AML (AML with maturation).\n• Chloromas are caused by the high myeloperoxidase content in the neoplastic myeloblasts.\n• Common sites include the periosteum of bones, orbit, skull, paranasal sinuses, and oral cavity (gingiva).\n• They can appear before or concurrently with bone marrow involvement."
+  },
+  {
+    "id": 5,
+    "question": "Patients suffering from which type of AML are more prone to develop disseminated intravascular coagulation?",
+    "options": [
+      "Monocytic",
+      "Myelomonocytic",
+      "Monoblastic",
+      "Acute promyelocytic"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Disseminated intravascular coagulation (DIC) is a well-known, potentially life-threatening complication most classically seen in acute promyelocytic leukemia (APL, AML-M3).\n• APL is characterized by the presence of abnormal promyelocytes containing numerous primary granules that release tissue factor into the circulation, triggering the coagulation cascade.\n• Early recognition and prompt initiation of targeted therapy with ATRA are crucial to manage this coagulopathy."
+  },
+  {
+    "id": 6,
+    "question": "Oral cavity examination of a 56-year-old man with suspected leukemia revealed the following. What subtype of AML is he likely to be suffering from?",
+    "options": [
+      "M7",
+      "M5",
+      "M3",
+      "M2"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Gingival hypertrophy, hyperplasia, and infiltration by leukemic blasts are characteristic features of acute monocytic leukemia (AML-M5) and acute myelomonocytic leukemia (AML-M4).\n• Monocytic subtypes have a particular propensity to infiltrate extramedullary sites such as the gingiva, skin, soft tissues, and meninges.\n• CD4 and CD56 are frequently positive on flow cytometry in monocytic leukemias."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following would be seen on flow cytometry of a patient with acute megakaryoblastic leukemia?",
+    "options": [
+      "CD113",
+      "CD 117",
+      "CD 61",
+      "CD 13"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Acute megakaryoblastic leukemia (AML-M7) is characterized by platelet-specific antigens on flow cytometry, most notably CD41 and CD61.\n• CD117 is typically seen in myeloblastic leukemias.\n• CD13 and CD33 are pan-myeloid markers found across multiple AML subtypes.\n• CD11b and CD14 are typical markers for monocytic differentiation."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following is true about the WHO classification of acute myeloid leukemia?",
+    "options": [
+      "The clinical features are not considered to define the subtype",
+      "The cutoff value of blast cells for diagnosis is 20%",
+      "It is only based on morphological features of myeloid precursors",
+      "Chromosomal translocations along with > 20% blasts are needed for diagnosis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The World Health Organization (WHO) diagnostic threshold for bone marrow or peripheral blood blast percentage in AML is 20% (lowered from the older FAB classification threshold of 30%).\n• The WHO classification integrates clinical features, morphology, immunophenotyping, and cytogenetic/molecular genetic abnormalities.\n• Certain specific genetic translocations (such as t(8;21), inv(16), and t(15;17)) allow a diagnosis of AML even if the blast count is below 20%."
+  },
+  {
+    "id": 9,
+    "question": "A 50-year-old man is referred for evaluation of severe anemia, persistent fever, and recurrent epistaxis. Lab investigations are given below. What is the diagnosis?",
+    "options": [
+      "Acute lymphoblastic leukemia",
+      "Acute myeloblastic leukemia",
+      "Preleukemia",
+      "Aleukemic leukemia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical picture of pancytopenia, fever, and bleeding manifestations combined with elevated blast cells points towards acute myeloid leukemia (AML).\n• Diagnosis requires at least 20% blasts in the peripheral blood or bone marrow, or the presence of defining recurrent genetic abnormalities.\n• Associated clinical signs include bone pain, hepatosplenomegaly, and lymphadenopathy."
+  },
+  {
+    "id": 10,
+    "question": "Patients with all of the following are classified as AML with recurrent cytogenetic abnormalities except:",
+    "options": [
+      "t(16,16)",
+      "NPM1 mutation",
+      "CEBPA mutation",
+      "t(9,22)"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The chromosomal translocation t(9,22) produces the Philadelphia chromosome, which is the hallmark of chronic myeloid leukemia (CML), not AML with recurrent genetic abnormalities.\n• AML with recurrent genetic abnormalities classically includes t(8;21), inv(16) or t(16;16), and t(15;17).\n• NPM1 mutations and CEBPA mutations are recognized as distinct genetic categories within AML classifications associated with favorable prognosis, but t(9,22) defines CML or Philadelphia-positive ALL."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following cytogenetic abnormalities is seen in patients with acute promyelocytic leukemia?",
+    "options": [
+      "t(15;17)",
+      "t(16;16)",
+      "RUNX1-RUNX1T1",
+      "CBF-beta mutation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Acute promyelocytic leukemia (APL) is characterized by the balanced reciprocal translocation t(15;17)(q22;q21), which fuses the PML gene on chromosome 15 with the retinoic acid receptor alpha (RARA) gene on chromosome 17.\n• This fusion protein blocks myeloid differentiation at the promyelocyte stage.\n• Treatment with all-trans retinoic acid (ATRA) induces terminal differentiation of these malignant promyelocytes."
+  },
+  {
+    "id": 12,
+    "question": "A 65-year-old woman presented with fatigue and fever for the past 2 months. Investigations revealed pancytopenia and the following peripheral smear findings. What is the most likely diagnosis?",
+    "options": [
+      "AML",
+      "ALL",
+      "CML",
+      "CLL"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Peripheral smear findings showing circulating blasts with myeloperoxidase-positive granules (Auer rods) are diagnostic of acute myeloid leukemia (AML).\n• Myeloperoxidase cytochemical stain is characteristically positive in AML myeloblasts and negative in ALL lymphoblasts.\n• CML presents with a spectrum of myeloid cells at various stages of maturation rather than isolated blast predominance, except during blast crisis."
+  },
+  {
+    "id": 13,
+    "question": "Which of the following patients with AML has a better prognosis than the others?",
+    "options": [
+      "A 48-year-old man newly diagnosed with AML with a family history of lymphoma",
+      "A 60-year-old woman who developed AML following chemotherapy for ovarian cancer",
+      "A 71-year-old man with a longstanding history of myelodysplastic syndrome",
+      "A 67-year-old woman evaluated with a 4-month history of pancytopenia prior to diagnosis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Younger age of onset (typically < 60 years) is associated with a more favorable prognosis in AML.\n• Family history of lymphoma does not negatively impact prognosis.\n• Therapy-related AML (following chemotherapy for prior cancers) carries a poor prognosis.\n• AML arising from preexisting myelodysplastic syndromes or with a long history of prior cytopenias also carries an unfavorable prognosis."
+  },
+  {
+    "id": 14,
+    "question": "A pathologist is examining the peripheral smear of a patient with suspected leukemia. All of the following features are suggestive of a myeloblast except:",
+    "options": [
+      "Auer rods",
+      "Prominent nucleoli",
+      "Phi bodies",
+      "Pelger-Huet anomaly"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Pelger-Huet anomaly refers to neutrophils with bilobed (spectacle-like) nuclei, which is typically seen in congenital conditions, myelodysplastic syndrome, or as an acquired anomaly in CML/AML.\n• Auer rods (needle-shaped azurophilic cytoplasmic inclusions formed by fusion of primary granules) are pathognomonic of AML.\n• Phi bodies and prominent nucleoli are also characteristic morphological features of myeloblasts."
+  },
+  {
+    "id": 15,
+    "question": "A patient presents to the ER with a sudden-onset fever and the following painful rash over her face and upper limbs. CBC reveals neutrophilia. This presentation is associated with all of the following conditions except:",
+    "options": [
+      "Acute myeloid leukemia",
+      "Crohn's disease",
+      "Systemic lupus erythematosus",
+      "Aplastic anemia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• This clinical presentation describes Sweet syndrome (febrile neutrophilic dermatosis), which presents with painful erythematous plaques, fever, and a dense neutrophilic dermal infiltrate.\n• Sweet syndrome is not associated with aplastic anemia.\n• It is classically associated with acute myeloid leukemia (the most common hematological malignancy linked to it), inflammatory bowel disease, solid tumors, systemic lupus erythematosus, and certain drugs like G-CSF and ATRA."
+  },
+  {
+    "id": 16,
+    "question": "What is the most commonly used complete remission induction regimen in patients with AML?",
+    "options": [
+      "All-trans-retinoic acid and arsenic trioxide",
+      "L- asparaginase",
+      "Cytarabine with anthracyclines",
+      "Cytarabine with alkylating agents"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The standard induction regimen for non-APL acute myeloid leukemia is the '7+3' regimen.\n• This consists of 7 days of continuous infusion cytarabine combined with 3 days of an anthracycline such as daunorubicin or idarubicin.\n• ATRA combined with arsenic trioxide is specifically used for acute promyelocytic leukemia (APL)."
+  },
+  {
+    "id": 17,
+    "question": "A 60-year-old man came with generalized bone pain, and easy bruisability for the past 6 months. His WBC count was 60,000 cu. mm and bone marrow aspiration revealed the following. Immunohistochemistry was positive for MPO and cytogenetic studies showed presence of t(15:17). What is the preferred treatment regimen?",
+    "options": [
+      "Cytarabine",
+      "Arsenic trioxide",
+      "All transretinoic acid",
+      "Arsenic trioxide and all transretinoic acid"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The combination of all-trans retinoic acid (ATRA) and arsenic trioxide (ATO) is the preferred standard of care for treating low-to-intermediate risk acute promyelocytic leukemia (APL).\n• APL is defined by the t(15;17) translocation creating the PML-RARA fusion gene.\n• This targeted therapy induces differentiation and apoptosis of the malignant promyelocytes, achieving very high cure rates without traditional intensive chemotherapy in many cases."
+  },
+  {
+    "id": 18,
+    "question": "An 18-year-old girl with the diagnosis of acute promyelocytic leukemia was treated medically. She developed fever and tachypnea and a chest X-ray showed pulmonary infiltrates. What drug should she be given next?",
+    "options": [
+      "Cytarabine",
+      "Dexamethasone",
+      "Doxorubicin",
+      "Methotrexate"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario describes APL differentiation syndrome (previously retinoic acid syndrome), a well-recognized, potentially fatal complication of ATRA treatment characterized by fever, respiratory distress, pulmonary infiltrates, and weight gain.\n• Management requires prompt administration of corticosteroids (such as dexamethasone) along with temporary cessation of ATRA in severe cases.\n• Cytarabine and doxorubicin are components of traditional chemotherapy regimens rather than the specific treatment for differentiation syndrome."
+  },
+  {
+    "id": 19,
+    "question": "A 47-year-old man with a diagnosis of acute myeloid leukemia with a blood type O negative blood group presents to the transplant clinic to discuss proceeding with an allogeneic stem cell transplant. Which of the following would be an optimal donor?",
+    "options": [
+      "His identical twin brother",
+      "Umbilical cord transplant",
+      "His HLA identical 50-year-old brother who is otherwise healthy and is blood type O+",
+      "An HLA identical matched unrelated donor who is blood type O–"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Allogeneic stem cell transplantation in acute myeloid leukemia (AML) relies preferably on an HLA-identical sibling donor.\n• ABO compatibility is important, but a minor ABO mismatch (such as Rh or minor group differences) does not negatively impact graft-versus-leukemia (GvL) effect, graft failure, or survival.\n• Identical twin donors lack the desirable GvL effect, leading to significantly higher rates of relapse compared to matched siblings.\n• Unrelated donors are second-line choices when an HLA-identical sibling is unavailable."
+  },
+  {
+    "id": 20,
+    "question": "Individuals in which age group have the highest incidence of T-cell acute lymphoblastic lymphoma?",
+    "options": [
+      "20-25 years",
+      "1-10 years",
+      "10-19 years",
+      "26-30 years"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• T-cell acute lymphoblastic leukemia/lymphoma (T-ALL) has its peak incidence at 10-19 years of age during adolescence when the thymus reaches its maximum size.\n• In contrast, B-ALL is much more common in early childhood, peaking around 3 years of age (1-10 years range).\n• The peak incidence of B-ALL correlates with the highest number of normal bone marrow pre-B cells during early childhood development."
+  },
+  {
+    "id": 21,
+    "question": "Children with Down's syndrome are at an increased risk of developing all of the following except:",
+    "options": [
+      "Acute lymphoid leukemia",
+      "Acute myeloid leukemia",
+      "Transient myeloproliferative disorder",
+      "Myelodysplastic disorder"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Down syndrome is not associated with an increased risk of developing myelodysplastic disorder.\n• Down syndrome patients are at significantly increased risk for acute lymphoblastic leukemia (ALL, particularly B-cell ALL) and acute myeloid leukemia (AML, particularly M7/megakaryoblastic subtype).\n• They also have a unique predisposition to transient myeloproliferative disorder (TAM) associated with GATA1 mutations, which typically appears in neonates and resolves within the first 3 months of life."
+  },
+  {
+    "id": 22,
+    "question": "An 8-year-old boy was brought with fever, weight loss, and easy bruisability. Initial examination revealed severe pallor and significant lymphadenopathy. Peripheral smear revealed the following cells, which were also seen on bone marrow studies. Further investigations revealed CD10+ cells. What is the likely diagnosis?",
+    "options": [
+      "T-cell ALL",
+      "Pro B-cell ALL",
+      "Pre B-cell ALL",
+      "Mature B-cell ALL"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical presentation, pediatric age group, and CD10 positivity are characteristic of pre-B cell acute lymphoblastic leukemia (pre-B ALL).\n• CD10 is also known as the common ALL antigen (CALLA) and is a specific immunohistochemical marker for pre-B cell ALL.\n• CD10 expression is typically associated with a good prognosis in ALL, whereas CD10 negativity is seen in infantile leukemia and carries a worse prognosis."
+  },
+  {
+    "id": 23,
+    "question": "Which of the following indicate a good prognosis in children diagnosed with acute lymphoblastic leukemia?",
+    "options": [
+      "Low WBC count, female sex, hyperdiploidy",
+      "High WBC count, male sex, hypodiploidy",
+      "Low WBC count, male sex, hypodiploidy",
+      "High WBC count, female sex, hyperdiploidy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Favorable prognostic factors in pediatric acute lymphoblastic leukemia (ALL) include a low initial white blood cell (WBC) count, female sex, and hyperdiploidy.\n• Cytogenetic abnormalities such as t(12,21) and hyperdiploidy indicate a good prognosis.\n• Adverse prognostic indicators include high WBC count, hypodiploidy, and translocations such as t(9,22), t(4,11), and Burkitt lymphoma-associated variants."
+  },
+  {
+    "id": 24,
+    "question": "A 3-year-old boy with Down's syndrome was brought with recurrent infections and bruising over his legs. Further workup was diagnostic of acute lymphoblastic leukemia and he was started on chemotherapy. Which of the following must be added on to prevent metastases to the central nervous system?",
+    "options": [
+      "L-Asparaginase",
+      "Prednisolone",
+      "Cytarabine",
+      "Methotrextate"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Intrathecal methotrexate is used for central nervous system (CNS) prophylaxis in acute lymphoblastic leukemia (ALL).\n• CNS prophylaxis is essential because nearly one-third of patients develop CNS involvement at relapse if prophylactic therapy is omitted.\n• The standard induction therapy for ALL includes L-asparaginase, vincristine, and prednisolone, while maintenance and consolidation protocols incorporate methotrexate and 6-mercaptopurine."
+  }
+]

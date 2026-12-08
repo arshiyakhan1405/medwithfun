@@ -1,0 +1,75 @@
+[
+  {
+    "id": 1,
+    "question": "What is the mechanism of action of the curare group of muscle relaxants?",
+    "options": [
+      "Persistently depolarizing at neuromuscular junction",
+      "Competitively blocking the binding of ACh to its receptors",
+      "Repetitive stimulation of ACh receptors on muscle endplate",
+      "Inhibiting the calcium channels on presynaptic membrane"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The curare group of drugs consists of non-depolarizing neuromuscular blocking agents.\n• They act by competitively blocking the binding of acetylcholine (ACh) to its receptors on the postsynaptic membrane.\n• This decreases the effect of ACh, preventing neuronal transmission to the muscle."
+  },
+  {
+    "id": 2,
+    "question": "Which among the following IV anaesthetics does not cause myocardial depression?",
+    "options": [
+      "Etomidate",
+      "Propofol",
+      "Thiopentone",
+      "Ketamine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Etomidate is a short-acting intravenous anesthetic that does not cause myocardial depression.\n• It is the most cardiac-stable intravenous agent due to its lack of effect on the sympathetic nervous system and baroreceptors.\n• It is the agent of choice in patients with coronary artery disease, cardiomyopathy, and cerebrovascular disease."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following is not used for induction of anaesthesia in pediatric patients?",
+    "options": [
+      "Halothane",
+      "Sevoflurane",
+      "Desflurane",
+      "Nitrous oxide"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Desflurane is a highly pungent gas that can cause severe laryngospasm and coughing when used for inhalational induction (incidence up to 50%).\n• It is therefore not used as an induction agent and is reserved for maintenance of anesthesia.\n• Sevoflurane is the preferred inhalational agent for pediatric induction due to its pleasant odor and non-pungent nature."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following agents does not elicit pain on injection?",
+    "options": [
+      "Ketamine",
+      "Propofol",
+      "Etomidate",
+      "Thiopentone"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Ketamine does not elicit pain on injection and instead provides profound analgesia.\n• Propofol (lipid emulsion), etomidate, and thiopentone (at concentrations > 2.5%) are commonly associated with varying degrees of pain on injection and venous irritation."
+  },
+  {
+    "id": 5,
+    "question": "Which among the following is most commonly used to monitor the depth of anaesthesia?",
+    "options": [
+      "EEG",
+      "Provoked lower oesophageal contractility",
+      "Entropy",
+      "Bispectral index"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The bispectral index (BIS) is the most commonly used processed EEG parameter to monitor the depth of anesthesia.\n• Middle latency auditory evoked potential is noted to be the most sensitive indicator for evaluating anesthetic depth."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following is measured by the device shown in the given image?",
+    "options": [
+      "Oxygen saturation",
+      "Oxygen content of the blood",
+      "Partial pressure of oxygen",
+      "Amount of inspired oxygen"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The image depicts a pulse oximeter, which is used for non-invasive monitoring of pulse rate and oxygen saturation (SpO2) of arterial blood.\n• It works by measuring the relative light absorption of oxyhemoglobin and deoxyhemoglobin using red and infrared wavelengths.",
+    "image": "/images/pyqs/ch156_fig1.png"
+  }
+]

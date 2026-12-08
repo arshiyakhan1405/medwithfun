@@ -1,0 +1,147 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following are transmitted biologically by invertebrate vectors?",
+    "options": [
+      "Direct zoonoses",
+      "Cyclo-zoonoses",
+      "Meta-zoonoses",
+      "Sapro-zoonoses"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Metazoonoses are infectious agents transmitted by invertebrate vectors where they multiply and develop before transmission to a vertebrate host.\n• Direct zoonoses are transmitted from vertebrate to vertebrate by direct contact, fomites, or mechanical vectors.\n• Cyclo-zoonoses require more than one vertebrate host to complete their developmental cycle.\n• Sapro-zoonoses have both a vertebrate host and a non-animal developmental site or reservoir such as soil or food."
+  },
+  {
+    "id": 2,
+    "question": "Multiple members of the same community presented with sudden-onset fever, chills, and painful inguinal swellings as shown below. Further questioning leads to the identification of a rat infestation in the locality. Which of the following is the likely source of transmission of this disease?",
+    "options": [
+      "Hard tick",
+      "Sand fly",
+      "Rat flea",
+      "Mite"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical scenario and image showing painful inguinal buboes are characteristic of bubonic plague.\n• It is transmitted by the bite of the infected rat flea, Xenopsylla cheopis.\n• Rodents serve as the natural reservoirs of infection.\n• Pneumonic plague, unlike bubonic plague, spreads from person to person via droplet infection.",
+    "image": "/images/psm/ch19_fig1.png"
+  },
+  {
+    "id": 3,
+    "question": "Which of the following indices is the best determinant of a potential plague outbreak?",
+    "options": [
+      "Total flea index",
+      "Cheopsis index",
+      "Burrow index",
+      "Special percentage of fleas"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The Cheopsis index is the average number of Xenopsylla cheopis fleas per rodent.\n• It is considered the best determinant of potential plague outbreaks.\n• A Cheopsis index > 1 indicates a high likelihood of a plague outbreak."
+  },
+  {
+    "id": 4,
+    "question": "All of the following are causes of different types of typhus except:",
+    "options": [
+      "R. rickettsii",
+      "R.prowazekii",
+      "R. tsutsugamushi",
+      "R.typhi"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Rickettsia rickettsii causes Rocky Mountain spotted fever, which is a spotted fever rather than a typhus.\n• R. prowazekii causes epidemic typhus.\n• R. typhi causes endemic (murine) typhus.\n• Orientia tsutsugamushi (formerly R. tsutsugamushi) causes scrub typhus."
+  },
+  {
+    "id": 5,
+    "question": "Which of the following rickettsial diseases is correctly matched with their respective vectors?",
+    "options": [
+      "Scrub typhus - hard tick",
+      "Rocky mountain spotted fever - louse",
+      "Endemic typhus - flea",
+      "Epidemic typhus - mite"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Endemic typhus is correctly matched and transmitted by the flea (Xenopsylla cheopis).\n• Scrub typhus is transmitted by trombiculid mites, not hard ticks.\n• Rocky Mountain spotted fever is transmitted by hard ticks, not lice.\n• Epidemic typhus is transmitted by body lice, not mites."
+  },
+  {
+    "id": 6,
+    "question": "A 38-year-old woman is being evaluated for fever and rash. All of the following can be included in the differential except:",
+    "options": [
+      "Epidemic typhus",
+      "Endemic typhus",
+      "Scrub typhus",
+      "Q-fever"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Q-fever does not present with rashes or local skin lesions, distinguishing it from rickettsial diseases like typhus.\n• It is caused by Coxiella burnetii, typically acquired by inhaling infected dust or consuming contaminated milk.\n• Epidemic typhus, endemic typhus, and scrub typhus all characteristically present with fever and rash."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following is false about scrub typhus?",
+    "options": [
+      "Mites are the vectors",
+      "Adult mite feeds on vertebral host",
+      "Caused by R. tsutsugamushi",
+      "Treated with tetracyclines"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Adult and nymphal stages of trombiculid mites are free-living and do not feed on vertebrate hosts; only the larval stage feeds on vertebrates.\n• Scrub typhus is caused by Orientia tsutsugamushi and transmitted by larval trombiculid mites.\n• It features a characteristic eschar at the bite site and is treated with tetracyclines."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following are the causative agent and vector of epidemic typhus respectively?",
+    "options": [
+      "Rickettsia prowazekii and louse",
+      "Rickettsia rickettsii and louse",
+      "Rickettsia prowazekii and tick",
+      "Rickettsia rickettsii and tick"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Epidemic typhus is caused by Rickettsia prowazekii and transmitted by the human body louse (Pediculus humanus corporis).\n• The incubation period is typically 10 to 14 days.\n• Brill-Zinsser disease refers to the mild, recurrent form of epidemic typhus years after the primary infection."
+  },
+  {
+    "id": 9,
+    "question": "A patient presents with fever for 1 week, with abdominal distension, loss of appetite, and lymphadenopathy. There is a poor response to antibiotics and antimalarials. The Widal test is negative but rk39 is positive. Which drug can be used in the treatment of this patient?",
+    "options": [
+      "Liposomal Amphotericin B",
+      "Fluconazole",
+      "Linezolid",
+      "Bedaquiline"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical presentation of prolonged fever, hepatosplenomegaly, and a positive rK39 test is diagnostic of visceral leishmaniasis (kala-azar).\n• The first-line treatment recommended by NVBDCP in India is single-dose liposomal amphotericin B.\n• Fluconazole is an antifungal, linezolid treats gram-positive bacterial infections like MRSA, and bedaquiline is used for MDR-TB."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following is not true about Leishmania?",
+    "options": [
+      "Leishmania is an extracellular parasite",
+      "Extrinsic incubation period of kala-azar is 4 to 25 days",
+      "It is transmitted by sandfly",
+      "Post kala-azar dermal leishmaniasis is caused by L. donovani"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Leishmania is an intracellular parasite that multiplies inside the macrophages of the vertebrate host.\n• The vector is the female Phlebotomus sandfly.\n• The extrinsic incubation period in the sandfly ranges from 4 to 25 days.\n• Post-kala-azar dermal leishmaniasis (PKDL) is a sequela caused by Leishmania donovani."
+  },
+  {
+    "id": 11,
+    "question": "Kala-Azar is endemic in all these areas except:",
+    "options": [
+      "West Bengal",
+      "UP",
+      "Bihar",
+      "Assam"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Kala-azar is endemic in several states across India, primarily Bihar, Jharkhand, West Bengal, and Uttar Pradesh.\n• Assam is not currently considered one of the endemic states for visceral leishmaniasis under active national control programs."
+  },
+  {
+    "id": 12,
+    "question": "In patients with vagabond disease, which of the following is implicated?",
+    "options": [
+      "Louse",
+      "Mite",
+      "Tick",
+      "Black fly"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Vagabond's disease (also known as pediculosis corporis) is caused by infestation with the body louse (Pediculus humanus corporis).\n• It typically occurs in individuals living in poor hygienic conditions with chronic louse infestations."
+  }
+]

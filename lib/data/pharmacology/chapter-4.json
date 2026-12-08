@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "question": "The elimination after 3 half-lives in first-order kinetics is around:",
+    "options": [
+      "12.5%",
+      "75%",
+      "87.5%",
+      "94%"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• After each half-life, 50% of the remaining drug is eliminated.\n• After 3 half-lives, 87.5% of the drug has been eliminated."
+  },
+  {
+    "id": 2,
+    "question": "You have to give 180 mg of ceftriaxone to a patient in a 2 ml syringe that has 10 divisions per ml. The concentration of the drug in the vial is 500 mg/5 ml. How many divisions should be filled in 2 ml of the syringe to give 180 mg?",
+    "options": [
+      "18",
+      "1.8",
+      "2",
+      "20"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Vial concentration is 500 mg/5 ml, which equals 100 mg/1 ml.\n• Each division in the syringe corresponds to 0.1 ml (1 ml / 10 divisions).\n• To deliver 180 mg, a volume of 1.8 ml is required, which corresponds to 18 divisions."
+  },
+  {
+    "id": 3,
+    "question": "500mg of a drug was administered to a patient. 100mg was cleared in 1 hour. How much of the drug would be left in his body after 3 hours if the excretion of the drug follows zero-order kinetics?",
+    "options": [
+      "300 mg",
+      "200 mg",
+      "400 mg",
+      "100 mg"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• In zero-order kinetics, a constant amount of drug is eliminated per unit time.\n• 100 mg is eliminated every hour.\n• After 3 hours, 300 mg is eliminated, leaving 200 mg in the body."
+  },
+  {
+    "id": 4,
+    "question": "200 mg of a drug is administered to a patient, of which 20 mg is excreted in 90 minutes. How much of the drug will remain after 3 hours if it follows first-order kinetics?",
+    "options": [
+      "162 mg",
+      "145.8 mg",
+      "50 mg",
+      "40 mg"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• In first-order kinetics, a constant fraction of the drug is excreted over a given time interval.\n• 20 mg out of 200 mg represents a 10% elimination every 90 minutes.\n• After 90 minutes, 180 mg remains, and after another 90 minutes (total 3 hours), 18 mg more is eliminated, leaving 162 mg."
+  },
+  {
+    "id": 5,
+    "question": "Calculate the half-life of a drug X administered to a patient if it has a volume of distribution of 50 liters and clearance of 0.1 L/min.",
+    "options": [
+      "500 minutes",
+      "440 minutes",
+      "420 minutes",
+      "350 minutes"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Half-life equation: t1/2 = (0.693 * Vd) / CL.\n• Substituting values: (0.7 * 50) / 0.1 = 350 minutes."
+  },
+  {
+    "id": 6,
+    "question": "Calculate hepatic clearance of a drug with hepatic blood flow of 2000 mL/min and hepatic extraction ratio of 0.5.",
+    "options": [
+      "4000 mL/min",
+      "2000 mL/min",
+      "1500 mL/min",
+      "1000 mL/min"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Hepatic clearance equation: CL = Q * E.\n• Substituting values: 2000 mL/min * 0.5 = 1000 mL/min."
+  },
+  {
+    "id": 7,
+    "question": "A patient is administered drug X that follows first-order kinetics. 40 mg intravenous dose results in a plasma concentration of 2mg/L initially and 1mg/L, 4 hours later. What is the clearance of drug X?",
+    "options": [
+      "5 L/hr",
+      "10 L/hr",
+      "3.5 L/hr",
+      "7 L/hr"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The half-life is 4 hours since plasma concentration drops from 2 mg/L to 1 mg/L in 4 hours.\n• Volume of distribution (Vd) = Dose / Initial concentration = 40 mg / 2 mg/L = 20 L.\n• Clearance = (0.693 * Vd) / t1/2 = (0.7 * 20) / 4 = 3.5 L/hr."
+  },
+  {
+    "id": 8,
+    "question": "A male patient weighing 50 kg has acute severe asthma, for which theophylline infusion is planned. The target plasma concentration is 10 mg/L. The volume of distribution of theophylline is 0.6 L/kg. What will be the loading dose in this patient for intravenous administration?",
+    "options": [
+      "200 mg",
+      "250 mg",
+      "300 mg",
+      "350 mg"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Total volume of distribution (Vd) = 0.6 L/kg * 50 kg = 30 L.\n• Loading dose = Target concentration (Cp) * Vd = 10 mg/L * 30 L = 300 mg."
+  },
+  {
+    "id": 9,
+    "question": "Calculate maintenance dose for a drug M with 100% oral bioavailability, which needs a target concentration of 2 mg/L and clearance of 20L/hr and dosed QID.",
+    "options": [
+      "300 mg",
+      "160 mg",
+      "250 mg",
+      "240 mg"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Maintenance dose equation = (Target Concentration * Clearance * Dosing Interval) / Bioavailability.\n• Dosing interval for QID is every 6 hours (24/4).\n• Maintenance dose = 2 mg/L * 20 L/hr * 6 hours / 1 = 240 mg."
+  },
+  {
+    "id": 10,
+    "question": "You have started an infusion of drug Y in a patient at a rate of 200 mg/hr. Drug Y has Vd of 100 liters and clearance of 100 ml/min. What will be the drug concentration at a steady state?",
+    "options": [
+      "50 mg/h",
+      "25 mg/h",
+      "36.66 mg/L",
+      "33.33 mg/L"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Steady-state concentration (Css) = Rate of infusion / Clearance.\n• Clearance = 100 mL/min = 6 L/h.\n• Css = (200 mg/h) / (6 L/h) = 33.33 mg/L."
+  },
+  {
+    "id": 11,
+    "question": "The clearance of a drug which follows first-order kinetics (in one compartment model) is 0.2 L/min and volume of distribution is 40 L. What is the t1/2 of that drug?",
+    "options": [
+      "140 min",
+      "220 min",
+      "240 min",
+      "180 min"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Half-life (t1/2) measures the time required for plasma concentration or amount of drug in the body to decrease by 50%.\n• The formula for half-life in first-order kinetics is t1/2 = (0.693 x Vd) / Cl.\n• Substituting the given values: t1/2 = (0.7 x 40 L) / 0.2 L/min = 140 minutes."
+  },
+  {
+    "id": 12,
+    "question": "A drug was given IV at a rate of 1.6mg/min. The clearance of the drug is 640ml/min. The half life of the drug is 1.8 hour. Calculate the plasma concentration of the drug at steady state.",
+    "options": [
+      "2.88mg/ml",
+      "0.004mg/ml",
+      "3.55mg/ml",
+      "0.002mg/ml"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Plasma steady-state concentration (Css) is achieved when the rate of drug administration equals the rate of drug elimination.\n• Formula: Css = Rate of Infusion / Clearance.\n• Rate of infusion = 1.6 mg/min and Clearance = 640 mL/min.\n• Css = 1.6 mg/min / 640 mL/min = 0.002 mg/mL."
+  }
+]

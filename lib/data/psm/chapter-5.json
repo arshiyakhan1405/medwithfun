@@ -1,0 +1,207 @@
+[
+  {
+    "id": 1,
+    "question": "A researcher is planning to study the etiology of certain painful idiopathic peripheral neuropathies. Which of the following study methods shall he choose?",
+    "options": [
+      "Cohort study",
+      "Randomized clinical trial",
+      "Ecological study",
+      "Descriptive study"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Descriptive studies are used to describe a disease of unknown etiology or new diseases.\n• They help formulate hypotheses rather than test them definitively."
+  },
+  {
+    "id": 2,
+    "question": "The preliminary observations made by Burkitt in Africa eventually found that the Epstein-Barr Virus is an etiological factor for Burkitt lymphoma. What is this study an example of?",
+    "options": [
+      "Descriptive study",
+      "Analytical study",
+      "Case-control study",
+      "Retrospective cohort study"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Preliminary observations leading to the discovery of new etiological agents represent descriptive epidemiology."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following are included in descriptive epidemiology?",
+    "options": [
+      "1, 2 and 3",
+      "1, 3 and 4",
+      "2, 3 and 5",
+      "1, 4 and 5"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Descriptive epidemiology involves describing the disease in terms of time, place, and person distribution."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following best describes the term hypothesis?",
+    "options": [
+      "Axiom",
+      "Verified variable",
+      "Variable to be tested",
+      "Established theory"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• An epidemiological hypothesis is a supposition or variable derived from observations that needs to be tested."
+  },
+  {
+    "id": 5,
+    "question": "The National Institute of Allergy and Infectious Diseases is planning to study the natural history of COVID-19. Which of the following studies can be used?",
+    "options": [
+      "Longitudinal studies",
+      "Cross-sectional studies",
+      "Descriptive studies",
+      "Case-control studies"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Longitudinal studies are useful to study the natural history of a disease, identify risk factors, and find the incidence rate by observing the same population over time."
+  },
+  {
+    "id": 6,
+    "question": "What are prevalence studies also known as?",
+    "options": [
+      "Longitudinal studies",
+      "Cohort studies",
+      "Case-control studies",
+      "Cross-sectional studies"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Cross-sectional studies help in obtaining the prevalence of a disease, hence they are also known as prevalence studies."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following statements about point source epidemic is false?",
+    "options": [
+      "Secondary waves do not occur",
+      "Clustering of cases occur within a short period of time",
+      "It occurs only due to an infectious agent",
+      "All cases usually develop within one incubation period"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Point source epidemics are caused not only by infectious agents but also by environmental pollution and contamination of food."
+  },
+  {
+    "id": 8,
+    "question": "Identify the type of epidemic depicted from the following epidemic curve.",
+    "options": [
+      "Point-source epidemic",
+      "Continuous epidemic",
+      "Progressive epidemic",
+      "Propagated epidemic"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A point-source epidemic shows a sharp rise and fall of the curve with no secondary waves, clustering within a narrow period.",
+    "image": "/images/psm/ch5_fig1.png"
+  },
+  {
+    "id": 9,
+    "question": "An outbreak of viral hepatitis A was reported from a town between June and September of a particular year. The peak of the outbreak occurred in July. What is this an example of?",
+    "options": [
+      "Common source, multiple exposures",
+      "Common source, single exposure",
+      "Propagated epidemic, single exposure",
+      "Propagated epidemic, multiple exposure"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• When the period of the outbreak exceeds one incubation period of the disease (such as 3 months for Hepatitis A), it indicates a common source, multiple exposure outbreak."
+  },
+  {
+    "id": 10,
+    "question": "The sales team of a corporate company presents to the hospital with complaints of sudden onset nausea, vomiting and loose stools. They give a history of having food from a nearby bakery three hours ago. What is this an example of?",
+    "options": [
+      "Common source, single exposure epidemic",
+      "Common source, multiple exposure epidemic",
+      "Propagated epidemic, single exposure",
+      "Progressive epidemic, single exposure"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Food poisoning presenting abruptly after a short interval from a single shared meal indicates a common-source, single-exposure epidemic."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following is an example of disease following a seasonal trend?",
+    "options": [
+      "Occurrence of rubella every 6-9 years in the pre-vaccination era",
+      "Occurrence of influenza pandemic every 7-10 years",
+      "Occurrence of bacterial gastroenteritis in summer",
+      "Increase in the occurrence of diabetes in developed countries"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Seasonal trend refers to periodic fluctuations influenced by environmental factors; bacterial gastroenteritis in summer is a classic example."
+  },
+  {
+    "id": 12,
+    "question": "The influenza pandemic is anticipated to occur every 7-10 years due to the antigenic variation of the virus. What is this an example of?",
+    "options": [
+      "Seasonal trend",
+      "Secular trend",
+      "Progressive trend",
+      "Cyclical trend"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Diseases occurring in cycles spread over years show cyclical trends, which are a type of periodic fluctuation."
+  },
+  {
+    "id": 13,
+    "question": "How often did the cyclical trends of measles occured in the pre-vaccination era?",
+    "options": [
+      "Every 2-3 years",
+      "Every 5-7 years",
+      "Every 6-9 years",
+      "Every 3-5 years"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• In the pre-vaccination era, measles showed cyclical trends every 2-3 years, while rubella occurred every 6-9 years."
+  },
+  {
+    "id": 14,
+    "question": "What is known as the change in the occurrence of a disease over very long periods of time?",
+    "options": [
+      "Propagated epidemic",
+      "Secular trend",
+      "Cyclical trend",
+      "Modern epidemic"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• A secular trend refers to changes in disease occurrence over long periods of time (decades)."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following cannot be depicted by the image given below?",
+    "options": [
+      "Frequency of disease distribution",
+      "Rural - urban distributions of a disease",
+      "Pattern of disease distribution",
+      "Boundaries of disease distribution"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Spot maps (shaded maps) are used to understand local distributions, frequencies, and boundaries of a disease, but not rural-urban distributions directly."
+  },
+  {
+    "id": 16,
+    "question": "What are migration studies used to evaluate?",
+    "options": [
+      "Socio-demographic reasons for migration of a population",
+      "Prevalence of diseases in a population",
+      "Environmental and genetic factors of a disease in a population",
+      "Incidence of disease in the immigrant population"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Migration studies evaluate the role of genetic and environmental factors in disease causation by comparing migrant rates with kin at home and host populations."
+  },
+  {
+    "id": 17,
+    "question": "What does bimodality in person distribution refer to?",
+    "options": [
+      "Description of two etiological hypotheses of a disease in one person",
+      "Evaluation of two different environmental factors of a person in disease causation",
+      "Two separate peaks in the age incidence curve of a disease",
+      "Equal incidence of a disease in male and female population"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Bimodality refers to the occurrence of two separate peaks in the age-incidence curve of a disease, such as in Hodgkin's lymphoma."
+  }
+]

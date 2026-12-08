@@ -1,0 +1,224 @@
+[
+  {
+    "id": 1,
+    "question": "Tidal volume is _____",
+    "options": [
+      "Inspiratory capacity minus inspiratory reserve volume",
+      "Total lung capacity minus residual volume",
+      "Functional residual capacity minus residual volume",
+      "Vital capacity minus expiratory reserve volume"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Tidal volume equals inspiratory capacity minus inspiratory reserve volume."
+  },
+  {
+    "id": 2,
+    "question": "Functional residual capacity is:",
+    "options": [
+      "Volume expired after normal inspiration",
+      "Volume that remains after forced expiration",
+      "Expiratory reserve volume + residual volume",
+      "Tidal volume + inspiratory reserve volume"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Functional residual capacity (FRC) is the sum of expiratory reserve volume and residual volume (FRC = ERV + RV).\n• It represents the volume of air remaining in the lungs after expiration of a normal breath."
+  },
+  {
+    "id": 3,
+    "question": "A 27-year-old man is breathing quietly. He then inhales as much air as possible and exhales as much air as he can, producing the spirogram shown in the figure. What is his expiratory reserve volume (in liters)?",
+    "options": [
+      "2.0",
+      "2.5",
+      "3.0",
+      "3.5"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Expiratory Reserve Volume = Functional Residual Capacity - Residual Volume.\n• In the given spirogram, FRC = 3L and RV = 1L.\n• Therefore, ERV = 3 - 1 = 2L.",
+    "image": "/images/physiology/ch23_fig1.png"
+  },
+  {
+    "id": 4,
+    "question": "A nurse in the pulmonology clinic administered a test using the following instrument. Which of the following parameters cannot be measured?",
+    "options": [
+      "Tidal volume",
+      "Residual volume",
+      "Vital capacity",
+      "Inspiratory reserve capacity"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Spirometry can measure parameters like tidal volume, vital capacity, and inspiratory capacity, but it cannot measure residual volume.\n• Residual volume can be measured by nitrogen washout method, helium dilution method, or body plethysmography.",
+    "image": "/images/physiology/ch23_fig2.png"
+  },
+  {
+    "id": 5,
+    "question": "Total lung capacity depends on_____",
+    "options": [
+      "Size of airways",
+      "Closing volume",
+      "Lung compliance",
+      "Residual volume"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Total lung capacity depends on the distensibility of lungs (lung compliance) and chest wall.\n• Closing volume is the lung volume above residual volume at which airways in the lower, dependent parts of the lungs begin to close off."
+  },
+  {
+    "id": 6,
+    "question": "Single breath nitrogen method is used for measuring _____",
+    "options": [
+      "Dead space volume",
+      "FRC",
+      "Tidal volume",
+      "Diffusion capacity"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Anatomical dead space can be measured using the single-breath nitrogen curve (Fowler's method).\n• Anatomical dead space is the volume of the respiratory system excluding alveoli."
+  },
+  {
+    "id": 7,
+    "question": "Calculate the alveolar ventilation in a young man if the respiratory rate is 10/min and tidal volume is 600ml.",
+    "options": [
+      "1.5 L/min",
+      "3.5 L/min",
+      "4.5 L/min",
+      "5.0 L/min"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Alveolar ventilation = Respiratory rate x (Tidal volume - Dead space volume).\n• Assuming a normal dead space of 150 mL: 10 x (600 - 150) = 4500 mL/min = 4.5 L/min."
+  },
+  {
+    "id": 8,
+    "question": "Normal VD(Dead space volume)/ VT (Tidal volume) is_____",
+    "options": [
+      "20",
+      "0.3",
+      "4",
+      "50"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Normal dead space volume (VD) is approximately 150 ml.\n• Normal tidal volume (VT) is approximately 500 ml.\n• Normal VD/VT ratio = 150/500 = 0.3."
+  },
+  {
+    "id": 9,
+    "question": "A patient has a dead space of 150 mL, a functional residual capacity of 3L, tidal volume of 650 mL, expiratory reserve volume of 1.5 L, a total lung capacity of 8L, respiratory rate of 15 breaths/min. What is the rate of alveolar ventilation?",
+    "options": [
+      "5 L/min",
+      "7.5 L/min",
+      "6.0 L/min",
+      "9.0 L/min"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Alveolar ventilation = Respiratory rate x (Tidal volume - Physiologic dead space).\n• Calculation: 15 x (650 - 150) = 7500 mL/min or 7.5 L/min."
+  },
+  {
+    "id": 10,
+    "question": "Closing volume of the lung is___",
+    "options": [
+      "Above residual volume in upper portions of the lungs",
+      "Above the residual volume in dependent portions of the lungs",
+      "Above tidal volume in dependent portions of the lungs",
+      "Above tidal volume in upper portions of the lungs"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Closing volume is defined as the lung volume above the residual volume at which airways in the lower, dependent parts of the lungs begin to close off due to reduced transmural pressure.\n• In young adults, closing volume is approximately 10% of vital capacity, increasing with age to about 40% (matching FRC at around 65 years)."
+  },
+  {
+    "id": 11,
+    "question": "A 66-year-old man presented with gradually progressive dyspnea and a non-productive cough. On examination, he has bi-basilar inspiratory crackles and clubbing. Which of the following pulmonary function tests will be true if he is to be diagnosed with interstitial pulmonary fibrosis?",
+    "options": [
+      "↑FRC, ↑Compliance",
+      "↑FEV1/FVC, ↓Compliance",
+      "↓FEV1/FVC, ↑Compliance",
+      "↑Compliance"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Interstitial pulmonary fibrosis is a restrictive lung disease characterized by decreased lung compliance and reduced total lung capacity.\n• In restrictive disorders, FVC and FEV1 both decrease, but FEV1/FVC ratio is typically normal or increased (↑FEV1/FVC).\n• Other parameters include normal or increased DLCO and decreased FRC/TLC."
+  },
+  {
+    "id": 12,
+    "question": "Flow volume given below indicates______",
+    "options": [
+      "Normal",
+      "Intrathoracic obstruction",
+      "Extrathoracic obstruction",
+      "Fixed"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The inspiratory flow-volume curve is truncated in patients with variable extrathoracic obstructions.\n• During forced inspiration, the pressure inside the upper airway decreases below atmospheric pressure, causing the extrathoracic airway to narrow and truncate the inspiratory curve.",
+    "image": "/images/physiology/ch23_fig3.png"
+  },
+  {
+    "id": 13,
+    "question": "Which of the following best describes the changes in lung volume and thoracic volume in a case of pneumothorax, compared to normal?",
+    "options": [
+      "↓lung volume, ↓thoracic volume",
+      "↓lung volume, ↑thoracic volume",
+      "↓lung volume, thoracic volume no change",
+      "↑lung volume, ↓thoracic volume"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• In pneumothorax, air enters the pleural space, abolishing the normally subatmospheric intrapleural pressure and causing it to equal atmospheric pressure.\n• The chest wall springs outward (increasing thoracic volume) while the lung collapses due to its elastic recoil (decreasing lung volume)."
+  },
+  {
+    "id": 14,
+    "question": "A 45-year-old man inhaled as much air as possible and then expired with a maximum effort until no more air could be expired. This produced the maximum expiratory flow-volume curve shown in the following diagram. What is the forced vital capacity of this man (in liters)?",
+    "options": [
+      "1.5",
+      "2.5",
+      "3.5",
+      "4.5"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Forced vital capacity (FVC) is the maximum amount of air that can be expired after a maximal inspiratory effort.\n• FVC = Total Lung Capacity (TLC) - Residual Volume (RV).\n• From the given flow-volume curve: TLC = 5.5 L and RV = 1.0 L, yielding an FVC of 4.5 L.",
+    "image": "/images/physiology/ch23_fig4.png"
+  },
+  {
+    "id": 15,
+    "question": "A 71-year-old woman presents with cough and shortness of breath. The physician conducts a pulmonary function screening test in his office, and the patient generates the maximum expiratory flow–volume curve shown to the right of the normal curve in the diagram below. These findings are consistent with which of the following conditions?",
+    "options": [
+      "Asbestosis",
+      "Asthma",
+      "Bronchospasm",
+      "Emphysema"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The findings are consistent with asbestosis, which is a restrictive lung disease caused by diffuse interstitial fibrosis.\n• In restrictive lung diseases, the maximum expiratory flow-volume (MEFV) curve begins and ends at abnormally low lung volumes (\"witch's hat\" appearance scaled down).",
+    "image": "/images/physiology/ch23_fig5.png"
+  },
+  {
+    "id": 16,
+    "question": "The maximum expiratory flow-volume (MEFV) curves shown in the figure below were obtained from a healthy man (purple curve) and a 57-year-old man with shortness of breath (green curve). What is the most probable diagnosis in this patient?",
+    "options": [
+      "Asbestosis",
+      "Emphysema",
+      "Kyphosis",
+      "Tuberculosis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The green curve demonstrates features characteristic of an obstructive airway disease like emphysema.\n• In emphysema, airways are prone to early collapse during expiration, leading to significantly reduced maximal expiratory flow rates, air trapping, and markedly increased residual volume and total lung capacity.",
+    "image": "/images/physiology/ch23_fig6.png"
+  },
+  {
+    "id": 17,
+    "question": "Which of the following increases in COPD?",
+    "options": [
+      "1 only",
+      "1 and 4",
+      "1 and 3",
+      "1 and 2"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• In chronic obstructive pulmonary disease (COPD), functional residual capacity (FRC) and total lung capacity (TLC) typically increase due to air trapping and loss of elastic recoil.\n• Both parameter 1 (functional residual capacity) and parameter 2 (total lung capacity/residual volume) show increases."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following factors is most likely to stimulate ventilation after strenuous exercise?",
+    "options": [
+      "Collateral impulses from higher than brain centres",
+      "Increased mean arterial H+",
+      "Decreased mean arterial Po2",
+      "Decreased mean arterial Pco2"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• After strenuous exercise, the respiratory rate does not immediately return to baseline until the O2 debt is repaid.\n• The primary stimulus driving ventilation post-exercise is the increased mean arterial H+ concentration resulting from elevated blood lactic acid levels."
+  }
+]

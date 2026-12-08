@@ -1,0 +1,207 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following antimalarial drugs is a slow acting schizonticide?",
+    "options": [
+      "Artemether",
+      "Mefloquine",
+      "Pyrimethamine",
+      "Quinine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Pyrimethamine is classified as a slow-acting schizonticide.\n• Antimalarial drugs are categorized based on their onset of action: fast-acting (artemisinin derivatives, chloroquine), intermediate (mefloquine, quinine, proguanil, lumefantrine), and slow-acting (pyrimethamine, sulfonamides, tetracyclines, clindamycin)."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following is gametocidal to all the species causing malaria?",
+    "options": [
+      "Primaquine",
+      "Chloroquine",
+      "Quinine",
+      "None"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Primaquine is gametocidal to all species causing malaria and inhibits transmission.\n• High-activity gametocidal drugs against all species include artemisinins and primaquine."
+  },
+  {
+    "id": 3,
+    "question": "A researcher who was studying plasmodium species decided to visit a malaria-endemic place in Odisha to do his clinical study for 5 weeks. He is planning to leave after 2 days. Which of the following drugs can be taken as prophylaxis before visiting the malaria-endemic place?",
+    "options": [
+      "Artesunate",
+      "Mefloquine",
+      "Doxycycline",
+      "Chloramphenicol"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Doxycycline is suitable for short-term prophylaxis when travel duration is less than 6 weeks (100mg once daily started 2 days before travel and continued for at least 4 weeks after).\n• Mefloquine is started 2 weeks before travel for trips lasting more than 6 weeks."
+  },
+  {
+    "id": 4,
+    "question": "A 35-year-old woman presented with fever and chills. Peripheral blood smear revealed findings suggestive of P. vivax malaria. Which among the following is the most appropriate drug for this patient?",
+    "options": [
+      "Chloroquine",
+      "Primaquine",
+      "Sulfadoxine-pyrimethamine",
+      "Artesunate"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Chloroquine is the drug of choice for chloroquine-susceptible P. vivax infections.\n• ACT is used for chloroquine-resistant infections or in the absence of resistance data, though chloroquine remains the standard appropriate answer."
+  },
+  {
+    "id": 5,
+    "question": "Radical cure is required for malaria caused by which of the following species?",
+    "options": [
+      "P. falciparum and P. vivax",
+      "P. falciparum and P. malariae",
+      "P. vivax and P. malariae",
+      "P. vivax and P. ovale"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Radical cure is required for P. vivax and P. ovale to eradicate dormant liver hypnozoites responsible for relapses.\n• Primaquine is administered for 14 days to achieve radical cure."
+  },
+  {
+    "id": 6,
+    "question": "Tafenoquine is used in which of the following conditions?",
+    "options": [
+      "Radical cure of plasmodium vivax",
+      "Prophylaxis of malaria in pregnancy",
+      "Treatment of severe falciparum malaria",
+      "Treatment of malaria in children <2 years"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Tafenoquine is a derivative of primaquine with high activity against latent tissue forms (hypnozoites).\n• It is used for the chemoprophylaxis and radical cure of P. vivax and P. ovale infections."
+  },
+  {
+    "id": 7,
+    "question": "Chloroquine is not useful in the treatment of which of the following conditions?",
+    "options": [
+      "Systemic lupus erythematosus",
+      "Porphyria cutanea tarda",
+      "Giardiasis",
+      "Sjogren's Syndrome"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Chloroquine concentrates in lysosomes and possesses anti-inflammatory, antihistaminic, and antiarrhythmic properties.\n• It is used in rheumatoid arthritis, SLE, discoid lupus erythematosus, porphyria cutanea tarda, and hepatic amoebiasis, but not in Sjogren's Syndrome."
+  },
+  {
+    "id": 8,
+    "question": "A 26-year-old woman who is 10 weeks pregnant, comes with history of fever and chills. She is diagnosed with falciparum malaria. Which of the following drugs will you choose for her treatment?",
+    "options": [
+      "Quinine plus clindamycin",
+      "Quinine plus doxycycline",
+      "Artemether plus lumefantrine",
+      "Artesunate plus pyrimethamine-sulfadoxine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Quinine combined with clindamycin is the treatment of choice for uncomplicated chloroquine-resistant falciparum malaria during the first trimester of pregnancy.\n• ACTs are generally avoided in the first trimester due to lack of safety data."
+  },
+  {
+    "id": 9,
+    "question": "A 32-year-old man presents with fever with chills and seizures. On examination, his blood pressure was 70/50 mm of Hg and labored breathing was present. Routine blood investigations revealed Hb of 4.8 g/dl. ABG was done and the pH was 7.21. Findings in peripheral blood smear are shown below. Which of the following is the drug of choice in this condition?",
+    "options": [
+      "Chloroquine",
+      "Quinine",
+      "Artesunate",
+      "Artemether"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical scenario and peripheral smear findings (binucleate ring forms characteristic of P. falciparum with hyperparasitemia and signs of severe complicated malaria) indicate severe malaria.\n• WHO guidelines recommend intravenous or intramuscular artesunate as the drug of choice for severe malaria.",
+    "image": "/images/pharmacology/ch31_fig1.png"
+  },
+  {
+    "id": 10,
+    "question": "Which of the following is not a WHO recommended artemisinin-based combination therapy?",
+    "options": [
+      "Artesunate plus amodiaquine",
+      "Artesunate plus quinine",
+      "Artesunate plus pyrimethamine-sulfadoxine",
+      "Artesunate plus mefloquine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• WHO-recommended ACTs include artemether-lumefantrine, artesunate-sulfadoxine/pyrimethamine, artesunate-mefloquine, artesunate-amodiaquine, and dihydroartemisinin-piperaquine.\n• Artesunate plus quinine is not a standard ACT combination."
+  },
+  {
+    "id": 11,
+    "question": "You are posted in a health centre in Nagaland as part of your rural service and a patient is diagnosed with uncomplicated falciparum malaria. Which of the following artemisinin-based combination therapy is recommended by NVBDCP for this patient?",
+    "options": [
+      "Artesunate - sulfadoxine+pyrimethamine",
+      "Artesunate - chloroquine",
+      "Artesunate - mefloquine",
+      "Artemether - lumefantrine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• According to NVBDCP guidelines, artemether plus lumefantrine is the recommended ACT for uncomplicated falciparum malaria in northeastern states of India, including Nagaland.\n• In the rest of the country, artesunate plus sulfadoxine-pyrimethamine (AS+SP) is the preferred regimen.\n• Artemether-lumefantrine is employed in the northeastern region due to documented treatment failures with AS+SP."
+  },
+  {
+    "id": 12,
+    "question": "Loading dose is essential for chloroquine because of which of the following properties?",
+    "options": [
+      "Undergoes fast hofmann degradation",
+      "Rapid hepatic elimination",
+      "High volume of distribution",
+      "High first-pass metabolism"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Chloroquine possesses an exceptionally high volume of distribution due to extensive sequestration in tissues such as the liver, spleen, lungs, and kidneys.\n• A loading dose is required to saturate these tissue binding sites rapidly and attain effective therapeutic concentrations in the plasma."
+  },
+  {
+    "id": 13,
+    "question": "While writing a prescription for a patient diagnosed with malaria, the medical officer instructed the patient to take a particular drug along with a high fatty meal. Identify the drug.",
+    "options": [
+      "Mefloquine",
+      "Lumefantrine",
+      "Chloroquine",
+      "Amodiaquine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Lumefantrine is a highly lipophilic antimalarial agent with poor aqueous solubility.\n• Administering lumefantrine with fatty food or milk significantly enhances its systemic absorption and bioavailability."
+  },
+  {
+    "id": 14,
+    "question": "A patient who was diagnosed with malaria was initiated on treatment about 3 days ago. Now she presents with seizures and confusion. Which of the following drugs is most likely to have caused this condition?",
+    "options": [
+      "Artesunate",
+      "Arteether",
+      "Lumefantrine",
+      "Mefloquine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Mefloquine is associated with neuropsychiatric adverse reactions and carries an FDA black box warning regarding potentially permanent CNS toxicities.\n• Common central nervous system side effects include confusion, acute psychosis, vertigo, and seizures."
+  },
+  {
+    "id": 15,
+    "question": "The finding shown in the image below is seen as a side effect of which of the following drugs?",
+    "options": [
+      "1, 4 and 5 only",
+      "1, 3 and 5 only",
+      "1 and 3 only",
+      "2 and 4 only"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Bull's-eye maculopathy is a classic toxic retinopathy caused by 4-aminoquinolines, predominantly chloroquine and hydroxychloroquine.\n• It is characterized by a central ring of depigmentation of the retinal pigment epithelium surrounding the macula."
+  },
+  {
+    "id": 16,
+    "question": "A pregnant patient with severe malaria is undergoing treatment with quinine. Which of the following adverse effects is not associated with this drug?",
+    "options": [
+      "Tinnitus",
+      "Hypoglycemia",
+      "Hypertension",
+      "Blackwater fever"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Quinine causes hypotension (not hypertension), often provoked by rapid intravenous infusion due to peripheral vasodilation.\n• Adverse reactions caused by quinine include cinchonism (tinnitus, visual disturbances, headache), stimulation of pancreatic beta cells causing hypoglycemia, and hypersensitivity-mediated intravascular hemolysis (blackwater fever)."
+  },
+  {
+    "id": 17,
+    "question": "A patient who was initiated on treatment for malaria two days ago, now presents with complaints of passage of dark-colored urine. Hemolysis due to G6PD deficiency is suspected. With which of the following drugs is this condition more common?",
+    "options": [
+      "Quinine",
+      "Chloroquine",
+      "Hydroxychloroquine",
+      "Primaquine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Primaquine possesses strong oxidant properties that precipitate severe acute intravascular hemolysis in patients with G6PD deficiency.\n• Hemoglobinuria results in the classical passage of dark-colored urine, necessitating immediate cessation of the drug and supportive therapy."
+  }
+]

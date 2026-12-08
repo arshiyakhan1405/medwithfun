@@ -1,0 +1,170 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is a benzodiazepine?",
+    "options": [
+      "Flurazepam",
+      "Flumazenil",
+      "Amobarbital",
+      "Zaleplon"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Flurazepam is a long-acting benzodiazepine used as a sedative-hypnotic.\n• Flumazenil functions as a benzodiazepine receptor antagonist.\n• Amobarbital belongs to the barbiturate family.\n• Zaleplon is a non-benzodiazepine hypnotic categorized as a Z-drug."
+  },
+  {
+    "id": 2,
+    "question": "A physician prescribes clonazepam to a patient with generalized anxiety disorder. Choose the false statement regarding its mechanism of action.",
+    "options": [
+      "Bind at the α/γ interface of GABA-A receptor",
+      "Increase the affinity of the GABA-A receptor for GABA",
+      "Activate GABA-A receptors directly opening the Cl channel",
+      "Increase the frequency of opening of GABA receptor Cl channel"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Benzodiazepines are allosteric modulators that bind at the alpha/gamma subunit interface of GABAA receptors.\n• They increase receptor affinity for endogenous GABA, enhancing the frequency of chloride channel opening.\n• They do not open the chloride channel directly in the absence of GABA, unlike high-dose barbiturates."
+  },
+  {
+    "id": 3,
+    "question": "Which is the shortest acting benzodiazepine?",
+    "options": [
+      "Remimazolam",
+      "Midazolam",
+      "Lorazepam",
+      "Temazepam"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Remimazolam is an ultra-short-acting benzodiazepine with an elimination half-life of approximately 37 to 53 minutes due to rapid hydrolysis by tissue esterases.\n• Midazolam is short-acting, whereas lorazepam and temazepam possess intermediate durations of action."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following does not act via GABA potentiation?",
+    "options": [
+      "Zopiclone",
+      "Midazolam",
+      "Thiopentone",
+      "Promethazine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Promethazine is a first-generation H1 receptor antagonist that induces sedation via central histaminergic blockade rather than GABAergic enhancement.\n• Zopiclone, midazolam, and thiopentone enhance inhibitory transmission through distinct regulatory sites on the GABAA receptor complex."
+  },
+  {
+    "id": 5,
+    "question": "A patient diagnosed with insomnia is taking a drug belonging to the Z-compounds family. Which of the following does not belong to this family?",
+    "options": [
+      "Zopiclone",
+      "Zaleplon",
+      "Zonisamide",
+      "Eszopiclone"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Zonisamide is a sulfonamide anticonvulsant that targets voltage-gated sodium and calcium channels rather than GABAA receptors.\n• The Z-compound family consists of non-benzodiazepine hypnotics including zopiclone, eszopiclone, zaleplon, and zolpidem."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following agents does not bind to GABA receptor chloride channel complex?",
+    "options": [
+      "Ethanol",
+      "Alphaxolone",
+      "Zolpidem",
+      "Buspirone"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Buspirone is a partial agonist at 5-HT1A serotonin receptors used to treat generalized anxiety; it lacks direct activity at the GABAA macromolecular complex.\n• Ethanol, alphaxolone (a neurosteroid), and zolpidem all modulate chloride conductance by binding to distinct sites on GABAA receptors."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following is an inverse agonist at the benzodiazepine receptor?",
+    "options": [
+      "Phenobarbitone",
+      "Beta-carboline",
+      "Flumazenil",
+      "Picrotoxin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Beta-carbolines act as inverse agonists at the benzodiazepine recognition site, reducing GABA-mediated chloride conductance to produce anxiogenic and proconvulsant effects.\n• Flumazenil is a neutral competitive antagonist, phenobarbitone binds an allosteric barbiturate pocket, and picrotoxin acts as a non-competitive pore blocker."
+  },
+  {
+    "id": 8,
+    "question": "A 33-year-old woman with suspected diazepam overdose was administered the antidote for benzodiazepine poisoning. Which of the following statements is false about this antidote?",
+    "options": [
+      "It is a specific antagonist of benzodiazepines",
+      "It may be used to treat barbiturate poisoning",
+      "It is administered intravenously",
+      "It acts at the same site on GABA channel where benzodiazepines bind"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Flumazenil specifically binds the benzodiazepine recognition site on GABAA receptors to reverse benzodiazepine toxicity.\n• It is ineffective in barbiturate overdose because barbiturates act at a completely separate allosteric site.\n• Flumazenil is administered exclusively via the intravenous route due to extensive first-pass metabolism."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following is a competitive antagonist of GABA at the GABA-A receptor?",
+    "options": [
+      "Flumazenil",
+      "Picrotoxin",
+      "Bicuculline",
+      "Propofol"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Bicuculline competitively blocks the binding of GABA at its orthosteric recognition site on GABAA receptors.\n• Flumazenil antagonizes the allosteric benzodiazepine site, picrotoxin blocks the channel pore directly, and propofol functions as an allosteric agonist."
+  },
+  {
+    "id": 10,
+    "question": "In which of the following patients is the administration of barbiturates contraindicated?",
+    "options": [
+      "29-year-old lady with history of anxiety disorder",
+      "33-year-old man with history of acute intermittent porphyria",
+      "50-year-old man with refractory status epilepticus",
+      "11-day-old neonate with kernicterus"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Barbiturates induce hepatic delta-aminolevulinic acid (ALA) synthase, accelerating porphyrin synthesis and precipitating severe neurovisceral attacks in acute intermittent porphyria.\n• They can be utilized to treat refractory status epilepticus and reduce bilirubin levels in neonatal jaundice by inducing glucuronosyltransferase."
+  },
+  {
+    "id": 11,
+    "question": "A 28-year-old man with insomnia is prescribed a melatonin analog by his physician. Which of the following drugs would have been prescribed?",
+    "options": [
+      "Doxepin",
+      "Suvorexant",
+      "Ramelteon",
+      "Trazodone"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Ramelteon is a melatonin receptor agonist used for the treatment of insomnia, particularly for difficulties with sleep onset.\n• It acts on both MT1 and MT2 receptors.\n• MT1 receptor promotes the onset of sleep, while MT2 receptor shifts the timing of the circadian system."
+  },
+  {
+    "id": 12,
+    "question": "A young woman, who is blind, presented with complaints of night-time insomnia. What is the drug of choice for her condition?",
+    "options": [
+      "Agomelatine",
+      "Zolpidem",
+      "Tasimelteon",
+      "Ramelteon"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Tasimelteon is the drug of choice for insomnia in blind people.\n• It is a selective agonist of the melatonin (MT1, MT2) receptors.\n• Tasimelteon is approved for the treatment of non-24-hour sleep-wake disorder in totally blind patients experiencing circadian rhythm disorder."
+  },
+  {
+    "id": 13,
+    "question": "Your senior resident asks you to prescribe an orexin receptor inhibitor to a patient with insomnia. Which of the following drugs would you prescribe?",
+    "options": [
+      "Suvorexant",
+      "Doxepin",
+      "Ritanserin",
+      "Agomelatine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Suvorexant is an inhibitor of both orexin1 and orexin2 receptors.\n• It is approved for the treatment of insomnia.\n• Orexins are produced in the lateral hypothalamus neurons and play a major role in promoting wakefulness."
+  },
+  {
+    "id": 14,
+    "question": "A 68-year-old man with alcoholic liver disease is scheduled to undergo surgery. Which of the following benzodiazepines should be avoided in him?",
+    "options": [
+      "Lorazepam",
+      "Oxazepam",
+      "Triazolam",
+      "Diazepam"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Diazepam and its long-acting metabolites can accumulate significantly in elderly patients with liver disease and should be avoided in such cases.\n• Diazepam is metabolized in the liver to active metabolites like nordazepam which are long-acting.\n• Lorazepam, oxazepam, and triazolam do not form long-acting active metabolites and are safer alternatives."
+  }
+]

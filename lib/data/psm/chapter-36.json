@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is the method of choice for the purification of highly polluted water on a large scale?",
+    "options": [
+      "Multi-stage reverse osmosis",
+      "Superchlorination with dechlorination",
+      "Treatment with ultraviolet light",
+      "Filtration using Pasteur Chamberland filter"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Superchlorination followed by dechlorination is the method of choice for purifying heavily polluted water supplies on a large scale.\n• It ensures rapid and complete microbial destruction despite high organic loads before neutralizing excess chlorine."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following is true regarding chlorination of water?",
+    "options": [
+      "Orthotolidine test measures only combined chlorine",
+      "Chlorine acts best when the pH of water is around seven",
+      "It kills bacteria, viruses, spores and slime organisms",
+      "Hypochlorite ions are mainly responsible for its disinfectant activity"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Chlorine is most effective as a disinfectant when the water pH is around 6.5 to 7.0 due to the high proportion of undissociated hypochlorous acid.\n• Orthotolidine measures both free and combined chlorine, spores are resistant to routine chlorination, and hypochlorous acid (not hypochlorite ions) is the main active disinfectant."
+  },
+  {
+    "id": 3,
+    "question": "You assign a male health worker at a sub-centre with the task of chlorinating public water resources. What is the minimum concentration of free residual chlorine that should be maintained for effective chlorination?",
+    "options": [
+      "0.5 mg/litre for a contact period of 1 hour",
+      "0.5 mg/litre for a contact period of 1/2 hour",
+      "0.8 mg/litre for a contact period of 1 hour",
+      "0.8 mg/litre for a contact period of 1/2 hour"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The standard guideline for routine public water supplies is to maintain a free residual chlorine level of 0.5 mg/litre.\n• A contact period of at least 1 hour is required for proper germicidal action."
+  },
+  {
+    "id": 4,
+    "question": "As an epidemiologist, you are investigating an outbreak of cholera. What is the minimum free residual chlorine level that should be maintained in pipelines to prevent further spread of the outbreak?",
+    "options": [
+      "2.0 mg/litre",
+      "1.0 mg/litre",
+      "1.5 mg/litre",
+      "0.5 mg/litre"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Under normal conditions, the recommended free residual chlorine is 0.5 mg/litre.\n• During disease outbreaks (such as cholera) or post-disaster scenarios, higher levels between 0.7 to 0.9 mg/litre (often cited or rounded up depending on protocol, with standard outbreak guidelines requiring robust residual) are implemented."
+  },
+  {
+    "id": 5,
+    "question": "The municipal corporation in your area is performing routine chlorination of drinking water supplies. Which of the following statements about chlorination is incorrect?",
+    "options": [
+      "Free chlorine is released in water after breakpoint chlorination",
+      "Chlorine demand is the amount needed to kill spores, protozoal cysts and helminthic ova",
+      "0.5 ppm of free chlorine must be present in water after the breakpoint has been reached",
+      "Contact period of 1 hour is necessary"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Chlorine demand is defined as the amount of chlorine required to destroy bacteria and oxidize all organic matter and ammonia in water, not specifically to kill spores, protozoal cysts, and helminthic ova (which are mostly resistant to standard chlorine levels).\n• Free chlorine appears after breakpoint chlorination, 0.5 ppm residual is required, and a 1-hour contact time is standard."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following tests identifies free and combined chlorine in water separately?",
+    "options": [
+      "Chick Martin test",
+      "Orthotolidine test",
+      "Orthotolidine-arsenite test",
+      "Garrod's test"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The orthotolidine-arsenite (OTA) test allows separate estimation of free and combined chlorine fractions.\n• The standard orthotolidine test measures both together, while Chick Martin and Garrod's tests evaluate disinfectant efficiency."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following compounds is predominantly responsible for the disinfecting property of bleaching powder?",
+    "options": [
+      "Hypochlorite ion",
+      "Hydrochloric acid",
+      "Hypochlorous acid",
+      "Chloride ion"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Hypochlorous acid is primarily responsible for the rapid germicidal and disinfecting action of bleaching powder in water.\n• When bleaching powder dissolves, it forms hypochlorous acid, which is 70-80 times more effective than hypochlorite ions."
+  },
+  {
+    "id": 8,
+    "question": "A village health and sanitation team is planning to disinfect 100 wells. Which of the following is the most cost-effective method in this scenario?",
+    "options": [
+      "Disinfection using lime",
+      "Disinfection using potassium permanganate",
+      "Disinfection using bleaching powder",
+      "Disinfection using alum"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Bleaching powder is the cheapest, most widely available, and most effective chemical agent for emergency or routine well disinfection."
+  },
+  {
+    "id": 9,
+    "question": "An outbreak of viral hepatitis A has been reported in a village. On investigating, you find a contaminated well in the locality to be the source of the outbreak. Which of the following methods would you advise for chlorinating the well in this scenario?",
+    "options": [
+      "Disinfection using Horrock's apparatus",
+      "Double pot method",
+      "Hypochlorite testing method",
+      "Disinfection using chloronome"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The double pot method provides continuous, sustained chlorination of wells over a period of 2 to 3 weeks, making it ideal for community outbreaks like hepatitis A in rural settings.\n• Horrock's apparatus is used to estimate chlorine demand rather than providing continuous disinfection."
+  },
+  {
+    "id": 10,
+    "question": "In your community medicine practicals, you are given an apparatus as shown in the image given below. Which of the following statements regarding the apparatus is true?",
+    "options": [
+      "The indicator used is bromocresol purple",
+      "The indicator used is starch-iodide",
+      "It is used to estimate free chlorine levels",
+      "It is used to estimate combined chlorine levels"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The apparatus described and shown in standard practical manuals is Horrock's apparatus, which utilizes starch-iodide solution as an indicator to detect free chlorine.\n• It is designed to find the chlorine demand of water."
+  },
+  {
+    "id": 11,
+    "question": "What is the amount of bleaching powder required to disinfect 455 litres of water if the 4th, 5th, and 6th cups of a Horrock's apparatus show distinct blue color?",
+    "options": [
+      "2 grams",
+      "4 grams",
+      "8 grams",
+      "6 grams"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The formula for Horrock's test is (n x 2) grams for 455 litres, where n is the number of the first cup showing a distinct blue color.\n• For cup 4, the calculation is (4 x 2) = 8 grams."
+  },
+  {
+    "id": 12,
+    "question": "The water sample from a well is tested using Horrock's apparatus. It is observed that the 3rd cup shows a blue color after the addition of the starch-iodide indicator. How much bleaching powder will be required to disinfect 2275 litres of the well water?",
+    "options": [
+      "6 grams",
+      "15 grams",
+      "25 grams",
+      "30 grams"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• First find the dose for 455 liters: n = 3, so (3 x 2) = 6 grams.\n• For 2275 litres, multiply by the volume ratio (2275 / 455 = 5), yielding 6 x 5 = 30 grams."
+  },
+  {
+    "id": 13,
+    "question": "Which of the following agents have residual germicidal effect when used for treatment of water?",
+    "options": [
+      "3 only",
+      "1, 4 and 5",
+      "2 and 3",
+      "1 only"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Chlorine possesses a residual germicidal effect, allowing it to protect water during distribution.\n• Agents like UV radiation, ozone, and potassium permanganate leave no active residual disinfection capacity."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following properties of ozone makes it less suitable for the disinfection of water on a large scale?",
+    "options": [
+      "Ozone requires a long time period for action",
+      "It has no virucidal effect",
+      "It is teratogenic",
+      "It has no residual disinfectant action"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Although ozone is a powerful primary disinfectant, its major drawback is that it leaves no residual disinfectant action in the distribution network.\n• Consequently, secondary chlorination is often required when ozone is used."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following is a lower-pressure membrane process for treatment of water?",
+    "options": [
+      "Reverse osmosis",
+      "Nanofiltration",
+      "Microfiltration",
+      "Ozonation"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Microfiltration and ultrafiltration are classified as lower-pressure membrane processes used to remove suspended solids, colloids, and large macromolecules.\n• Reverse osmosis and nanofiltration are high-pressure membrane processes."
+  }
+]

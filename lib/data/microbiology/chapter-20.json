@@ -1,0 +1,247 @@
+[
+  {
+    "id": 1,
+    "question": "Identify the organism.",
+    "options": [
+      "Leptospira interrogans",
+      "Treponema pallidum",
+      "Borrelia burgdorferi",
+      "Helicobacter pylori"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The given image shows Treponema pallidum demonstrated by dark ground microscopy.\n• Treponemes are short, slender with regular and sharp spirals.\n• Leptospira have a large number of closely wound spirals and characteristic hooked ends.\n• Borrelia species are large with irregular and wide open coils.",
+    "image": "/images/microbiology/ch20_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "A 30-year-old truck driver presented with a painless ulcer in the genital area. On examination, a single ulcer with an indurated base was found. An image of the tissue section is shown below. Identify the staining method.",
+    "options": [
+      "Fontana's method",
+      "Levaditi's method",
+      "Castaneda's method",
+      "Albert's method"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical presentation of a painless genital ulcer with an indurated base indicates primary syphilis caused by Treponema pallidum.\n• Treponema pallidum can be stained using silver impregnation methods.\n• Fontana's method is used on smears, whereas Levaditi's method is used for tissue sections.",
+    "image": "/images/microbiology/ch20_fig2.png"
+  },
+  {
+    "id": 3,
+    "question": "What type of motility is shown by Treponema pallidum?",
+    "options": [
+      "Tumbling motility",
+      "Gliding motility",
+      "Corkscrew motility",
+      "Darting motility"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Treponema pallidum exhibits corkscrew motility, which is movement by rotation around the long axis.\n• This characteristic motility is facilitated by endoflagella located in the periplasmic space between the outer membrane and cell wall."
+  },
+  {
+    "id": 4,
+    "question": "A 32-year-old pregnant lady tests VDRL positive at her 1st-trimester antenatal check-up. An FTA-ABS confirms the diagnosis. Which of the following is a false statement about the organism causing this disease?",
+    "options": [
+      "It cannot be cultured in vitro",
+      "Endoflagella is in the periplasmic space.",
+      "Humans are the only known natural hosts",
+      "Reiter's strain is pathogenic"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• VDRL positive status in pregnancy with a confirmatory FTA-ABS indicates syphilis caused by Treponema pallidum.\n• Reiter's strain is a cultivable, non-pathogenic treponeme used as an antigen in group-specific treponemal tests.\n• Nichols strain is virulent and non-cultivable in artificial media."
+  },
+  {
+    "id": 5,
+    "question": "A patient had a solitary, painless penile ulcer 2 months back. Now, he presents with a generalized maculopapular rash over the body. What is the sensitivity of VDRL at this stage of the disease?",
+    "options": [
+      "25%",
+      "50%",
+      "75%",
+      "100%"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The sensitivity of VDRL is 100% in secondary syphilis, which presents with a generalized maculopapular rash following a painless ulcer.\n• VDRL sensitivity varies by stage: primary syphilis is 60-75%, secondary is 100%, and tertiary is usually negative."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following is a false statement regarding the serological tests of syphilis?",
+    "options": [
+      "Rapid plasma reagin test is a group specific treponemal test",
+      "VDRL test is the test of choice for response to therapy",
+      "VDRL test is the test of choice for examining CSF",
+      "Treponemal tests are likely to remain reactive even after adequate therapy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Rapid Plasma Reagin (RPR) is a non-specific (non-treponemal) test, not a group-specific treponemal test.\n• VDRL is the test of choice for monitoring treatment response and evaluating neurosyphilis via CSF examination.\n• Treponemal tests (like TPHA or FTA-ABS) remain reactive for life even after successful treatment."
+  },
+  {
+    "id": 7,
+    "question": "A 55-year-old man was brought to the OPD with complaints of rapid decline in cognition, impaired position, and vibratory sense. There is a history of sporadic short-term relationships with many promiscuous sexual partners. Romberg's sign is positive and bilateral Argyll Robertson pupils are seen on checking for pupillary reflex. Which of the following is the investigation of choice?",
+    "options": [
+      "Treponema pallidum haemagglutination test",
+      "Venereal disease research laboratory (VDRL) test",
+      "Fluorescent Treponemal Antibody Absorption test",
+      "EIA-Enzyme-linked ImmunoAssay"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario describes neurosyphilis.\n• The investigation of choice for neurosyphilis is the CSF VDRL test, which is highly specific when reactive.\n• CSF analysis also reveals mononuclear pleocytosis and increased protein concentration."
+  },
+  {
+    "id": 8,
+    "question": "You treated a case of secondary syphilis with a single dose of benzathine penicillin-G 2.4 million IU IM. What follow-up advice would you give for the assessment of the patient's response to treatment?",
+    "options": [
+      "Follow up with VDRL after 6 months and 12 months",
+      "Follow up with VDRL after 3 months and 6 months",
+      "Follow up with TPHA after 6 months and 12 months",
+      "Follow up with TPHA after 3 months and 6 months"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• VDRL is used to assess treatment response in secondary syphilis.\n• Follow-up VDRL testing for primary or secondary syphilis should be performed at 6 and 12 months after treatment.\n• Non-treponemal titers decline after treatment, whereas treponemal tests remain positive indefinitely."
+  },
+  {
+    "id": 9,
+    "question": "A pregnant woman at 10 weeks of gestational age tested VDRL positive but negative for specific treponemal tests. What is your interpretation?",
+    "options": [
+      "Positive for syphilis",
+      "False negative",
+      "Positive for non pathogenic treponema",
+      "Biological false positive"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Pregnancy can cause biological false-positive (BFP) reactions in non-specific VDRL tests.\n• BFP reactions occur when non-treponemal tests are positive in the absence of actual treponemal infection and without technical errors, confirmed by negative specific treponemal tests."
+  },
+  {
+    "id": 10,
+    "question": "A 2-month-old infant presented with a runny nose and bullous lesions on the skin and legs. Her X-ray (given below) showed features suggestive of periostitis. Which of the following is the initial investigation of choice?",
+    "options": [
+      "Venereal disease research laboratory (VDRL) test",
+      "Treponema pallidum haemagglutination (TPHA) assay",
+      "Fluorescent treponema antibody absorbed (FTA-ABS) test",
+      "Culture"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The infant's presentation and periostitis indicate congenital syphilis.\n• Nontreponemal tests (VDRL or RPR) are the initial investigations of choice for congenital syphilis.\n• Confirmatory testing is done using specific treponemal tests performed on the neonate's serum to avoid maternal antibody interference.",
+    "image": "/images/microbiology/ch20_fig3.png"
+  },
+  {
+    "id": 11,
+    "question": "What is the causative agent of yaws?",
+    "options": [
+      "T. pallidum",
+      "T. pertenue",
+      "T. carateum",
+      "T. endemicum"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Treponema pertenue is the causative agent of yaws, an endemic treponematosis spread by direct contact.\n• T. pallidum causes venereal syphilis, T. carateum causes pinta, and T. endemicum causes endemic syphilis (bejel)."
+  },
+  {
+    "id": 12,
+    "question": "What is the causative organism and the corresponding vector for epidemic relapsing fever?",
+    "options": [
+      "Borrelia burgdorferi - louse",
+      "Borrelia recurrentis - tick",
+      "Borrelia recurrentis - louse",
+      "Borrelia burgdorferi - tick"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Epidemic relapsing fever is caused by Borrelia recurrentis and is transmitted by the body louse.\n• Endemic relapsing fever is caused by various Borrelia species and is transmitted by ticks."
+  },
+  {
+    "id": 13,
+    "question": "During a louse outbreak among jail inmates, a few of them developed fevers that subsided after 3-5 days. The fever relapsed after a week and subsided again. Many patients had tender splenomegaly on examination. Which culture medium is used to isolate the organism implicated here?",
+    "options": [
+      "Thayer-Martin medium",
+      "Thiosulphate, citrate, bile salt agar",
+      "Barbour-Stoenner-Kelly broth medium",
+      "Mannitol, egg-yolk, phenol red, polymyxin agar"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical scenario describes louse-borne relapsing fever caused by Borrelia recurrentis.\n• Barbour-Stoenner-Kelly (BSK) broth medium is used to isolate Borrelia species.\n• Tender splenomegaly and relapsing fever in the context of a louse outbreak are classic for this infection."
+  },
+  {
+    "id": 14,
+    "question": "Which one of the following micro-organisms uses antigenic variation as a major means of evading the host immune system?",
+    "options": [
+      "Treponema pallidum",
+      "Borrelia recurrentis",
+      "Leptospira",
+      "Listeria"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Borrelia recurrentis undergoes frequent antigenic variation in vivo, which allows it to evade the host immune response and causes relapsing fevers.\n• This variation is mediated by DNA rearrangements in linear plasmids."
+  },
+  {
+    "id": 15,
+    "question": "A 23 year old presented with fever, myalgia, and skin lesion as shown in the image. What is the causative organism for the above condition?",
+    "options": [
+      "Orientia tsutsugamushi",
+      "Ehrlichia chaffeensis",
+      "Borrelia burgdorferi",
+      "Coxiella burnetti"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The image shows erythema migrans, the characteristic skin lesion of Lyme disease caused by Borrelia burgdorferi.\n• The vector involved is the black-legged tick (Ixodes scapularis).\n• Lyme neuroborreliosis is a severe manifestation occurring in a subset of patients.",
+    "image": "/images/microbiology/ch20_fig4.png"
+  },
+  {
+    "id": 16,
+    "question": "Following a flood, there is an outbreak of fever. Water samples from various sources are being studied for pathogens. The bacteria shown in the given image was isolated as a potential cause of disease. Which of the following animals is the most important reservoir of these organisms?",
+    "options": [
+      "Rat",
+      "Cat",
+      "Fish",
+      "Dog"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The electron micrograph shows Leptospira interrogans, the causative agent of leptospirosis, which often spreads via floodwaters.\n• Rats and rodents serve as the most important natural reservoirs for Leptospira.",
+    "image": "/images/microbiology/ch20_fig5.png"
+  },
+  {
+    "id": 17,
+    "question": "A farmer who works in paddy fields presented with fever, intense myalgia, and hematochezia. Lab investigations showed sharply elevated creatinine levels and high liver enzymes. What is the causative organism?",
+    "options": [
+      "Leptospira",
+      "Borrelia",
+      "Legionella",
+      "Listeria"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical scenario describes Weil's disease, the severe form of leptospirosis characterized by jaundice, renal dysfunction, and hemorrhage.\n• Occupational exposure in paddy fields is a high-risk factor for Leptospira infection."
+  },
+  {
+    "id": 18,
+    "question": "At a relief camp in Karnataka, a few people developed fever, myalgia, and conjunctival suffusion. Rapid diagnostic IgM ELISA tests performed in the field showed leptospirosis. Which of the following culture media can be used to confirm this diagnosis?",
+    "options": [
+      "EMJH",
+      "BCYE",
+      "TCBS",
+      "CCFA"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Ellinghausen, McCullough, Johnson, Harris (EMJH) medium is the standard culture medium used for growing Leptospira.\n• Other media include Korthof's, Stuart's, and Fletcher's media.\n• Growth typically occurs beneath the surface in an optimal oxygen tension zone forming Dinger's ring."
+  },
+  {
+    "id": 19,
+    "question": "A 16-year-old boy is admitted with fever, icterus, conjunctival suffusion, and hematuria for 15 days. Which serological test should be done for diagnosis?",
+    "options": [
+      "Widal test",
+      "Microscopic agglutination test",
+      "Weil felix reaction",
+      "Paul Bunnell test"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• History of fever combined with liver and kidney involvement suggests leptospirosis (Weil's disease).\n• Microscopic agglutination test (MAT) is the serotype-specific test used for the diagnosis of leptospirosis.\n• Widal test screens for typhoid fever, Weil-Felix reaction is used for rickettsial fevers, and Paul-Bunnell test is used for infectious mononucleosis."
+  },
+  {
+    "id": 20,
+    "question": "A 12-year-old boy presents with right upper quadrant pain, calf pain, conjunctival suffusion, icterus, and fever. Examination shows tender hepatomegaly. What is the most likely diagnosis?",
+    "options": [
+      "Chikungunya",
+      "Leptospirosis",
+      "Dengue hemorrhagic fever",
+      "Encephalopathy caused by hepatitis A"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical presentation of sudden-onset fever with chills, headache, abdominal pain, conjunctival suffusion, and severe calf muscle pain strongly points to leptospirosis.\n• Severe leptospirosis (Weil's syndrome) classically includes the triad of hemorrhage, jaundice, and acute kidney injury.\n• Other choices present with different clinical profiles such as saddle-back fever and arthralgia in Chikungunya, or plasma leakage and thrombocytopenia in dengue hemorrhagic fever."
+  }
+]

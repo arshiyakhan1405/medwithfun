@@ -1,0 +1,248 @@
+[
+  {
+    "id": 1,
+    "question": "A father brought his 9-year-old unimmunized child to the pediatric OPD with complaints of fever, sore throat and difficulty in swallowing. The findings of oropharyngeal examination are shown in the image below. Which of the following is the most likely causative organism of this condition?",
+    "options": [
+      "Gram-negative diplococci",
+      "Spiral gram-negative bacteria",
+      "Club-shaped gram-positive bacilli",
+      "Gram-positive cocci in chains"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical presentation of fever, sore throat, and a dirty white pseudomembrane on the pharynx/tonsils in an unimmunized child is characteristic of diphtheria.\n• Corynebacterium diphtheriae is a non-motile, non-sporing, non-capsulated, club-shaped gram-positive bacillus that often exhibits a beaded appearance and contains metachromatic granules.",
+    "image": "/images/microbiology/ch8_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "A patient has complains of fever with chills. A throat examination reveals swollen glands and a thick, whitish membrane over his tonsils. Albert staining is to be done. What are the constituents of Albert's stain?",
+    "options": [
+      "Carbol fuschin and methylene blue",
+      "Carbol fuschin and malachite green",
+      "Toluidine and malachite green",
+      "Toluidine and methylene blue"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Albert's stain is used to demonstrate metachromatic granules (Volutin / Babes Ernst granules) in Corynebacterium diphtheriae.\n• It consists of toluidine blue and malachite green, which stain the bacilli green and the metachromatic granules purple-blue."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following is not a selective medium for Corynebacterium diphtheriae?",
+    "options": [
+      "Tinsdale medium",
+      "Loeffler's serum slope",
+      "Potassium tellurite agar",
+      "McLeod's medium"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Loeffler's serum slope is an enriched medium used for rapid growth (6-8 hours) and enhanced metachromatic granule production, but it is not a selective medium.\n• Potassium tellurite agar, Tinsdale medium, and McLeod's medium are selective media that inhibit normal flora while allowing C. diphtheriae to grow."
+  },
+  {
+    "id": 4,
+    "question": "A throat swab taken from a patient who presented with fever, dysphagia and cervical lymphadenopathy was sent for culture on potassium tellurite agar. The resultant colonies had a poached egg appearance. Which among the following is the most likely organism implicated here?",
+    "options": [
+      "Corynebacterium diphtheriae gravis",
+      "Corynebacterium diphtheriae mitis",
+      "Corynebacterium diphtheriae intermedius",
+      "Corynebacterium pseudotuberculosis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• C. diphtheriae mitis produces poached egg appearance colonies on potassium tellurite agar and is hemolytic.\n• C. gravis forms daisy head colonies, and C. intermedius forms frog's egg colonies."
+  },
+  {
+    "id": 5,
+    "question": "The toxin produced by the organisms shown below acts via?",
+    "options": [
+      "Increase in cAMP",
+      "Increase in cGMP",
+      "ADP ribosylation of EF2",
+      "RNA glycosidase"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Diphtheria toxin inhibits protein synthesis by inactivating elongation factor-2 (EF-2) via ADP-ribosylation.\n• The toxin has two fragments: fragment B binds to host cells, and fragment A inactivates EF-2.",
+    "image": "/images/microbiology/ch8_fig2.png"
+  },
+  {
+    "id": 6,
+    "question": "Which of the following bacteria gain toxigenicity by lysogenic conversion?",
+    "options": [
+      "Corynebacterium diphtheriae",
+      "Enterotoxigenic E. coli",
+      "Shigella dysenteriae",
+      "Klebsiella pneumoniae"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Toxigenicity in Corynebacterium diphtheriae depends on the presence of a corynephage (tox+).\n• When the bacillus is cured of the phage, it loses its toxigenic capacity, a process known as lysogenic or phage conversion."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following factors does not affect the toxin production of Corynebacterium diphtherea?",
+    "options": [
+      "Concentration of iron in the medium",
+      "Tox Phage",
+      "Biotype",
+      "Concentration of zinc in the medium"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Diphtheria toxin production is influenced by the concentration of iron, presence of the tox phage, and biotype, but zinc concentration has no effect.\n• High iron concentration represses toxin production, whereas low iron stimulates it."
+  },
+  {
+    "id": 8,
+    "question": "What is Elek's gel precipitation test used to test?",
+    "options": [
+      "Susceptibility to Corynebacterium diphtheriae",
+      "Biotype of Corynebacterium diphtheriae",
+      "Toxigenicity of Corynebacterium diphtheriae",
+      "Antibody titer against Corynebacterium diphtheriae"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Elek's test is an in vitro immunoprecipitation (immunodiffusion) test used to determine the toxigenicity of a strain of Corynebacterium diphtheriae.\n• A line of precipitation forms where the toxin meets the antitoxin at optimum concentration."
+  },
+  {
+    "id": 9,
+    "question": "What diphtheria antibody titer is considered optimally protective?",
+    "options": [
+      ">>0.1 IU/ml",
+      ">>0.01 IU/ml",
+      ">>0.05 IU/ml",
+      ">>0.5 IU/ml"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• An antibody titer greater than 0.1 IU/mL is considered optimally protective against diphtheria.\n• Levels below 0.01 IU/mL offer no protection, and 0.01 to 0.1 IU/mL provide minimal protection."
+  },
+  {
+    "id": 10,
+    "question": "A 5-year-old boy presented with fever, sore throat, dysphagia, and a tonsillar pseudomembrane. Which of the following complications will you not anticipate in him?",
+    "options": [
+      "Asphyxia",
+      "Otitis media",
+      "Myocarditis",
+      "Pupillary paralysis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Diphtheria complications include airway obstruction (asphyxia), myocarditis, polyneuropathy (palatine and ciliary nerve paralysis), and septic complications like pneumonia and otitis media.\n• Pupillary reactions remain normal and pupillary paralysis is not a standard complication."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following features is not typically seen in diphtheroids?",
+    "options": [
+      "They possess few or no metachromatic granules",
+      "They are usually arranged in parallel rows",
+      "Most of them do not produce toxins",
+      "They do not ferment sucrose"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Diphtheroids ferment both sucrose and glucose, whereas Corynebacterium diphtheriae ferments only glucose.\n• Sucrose fermentation is used in the laboratory to differentiate C. diphtheriae from diphtheroids."
+  },
+  {
+    "id": 12,
+    "question": "A 45-year-old fisherman presents with pain and a lesion in his hand similar to what is shown in the image. What is the causative organism for this condition?",
+    "options": [
+      "Streptococcus pyogenes",
+      "Corynebacterium xerosis",
+      "Erysipelothrix rhusiopathiae",
+      "Bacillus anthracis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical scenario and presentation of a violaceous lesion on the hand of a fisherman or handler of animal products points to Erysipelothrix rhusiopathiae infection (erysipeloid).\n• E. rhusiopathiae is a slender, non-motile, gram-positive bacillus.",
+    "image": "/images/microbiology/ch8_fig3.png"
+  },
+  {
+    "id": 13,
+    "question": "A 1-day-old newborn developed severe sepsis and died after 1 day despite aggressive treatment. On examination, multiple granulomas are present over the skin. The organism isolated from the blood sample shows the motility depicted below. What is the most likely causative organism?",
+    "options": [
+      "Treponema pallidum",
+      "Vibrio cholera",
+      "Listeria monocytogenes",
+      "Clostridium"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Early-onset neonatal sepsis with cutaneous granulomas (granulomatosis infantiseptica) is classically caused by Listeria monocytogenes.\n• L. monocytogenes exhibits characteristic tumbling motility at 25°C.",
+    "image": "/images/microbiology/ch8_fig4.png"
+  },
+  {
+    "id": 14,
+    "question": "A 45-year-old man presents to the OPD with complaints of fever with chills, headache, abdominal pain, and diarrhoea. He gives a history of consuming raw refrigerated cucumbers the previous day. What is the most likely etiologic organism?",
+    "options": [
+      "Staphylococcus aureus",
+      "Bacillus cereus",
+      "Listeria monocytogenes",
+      "Vibrio cholerae"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Listeria monocytogenes is a psychrophile that can survive and multiply at refrigerator temperatures (4°C) and low pH, making refrigerated vegetables or ready-to-eat foods common sources.\n• Exposure can lead to febrile gastroenteritis characterized by fever, chills, myalgias, headache, and diarrhea."
+  },
+  {
+    "id": 15,
+    "question": "Multiple abscesses with discharging sinuses, demonstrating sulphur granules in pus, are caused by",
+    "options": [
+      "Actinomyces",
+      "Nocardia",
+      "Salmonella",
+      "Tularemia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Actinomycosis is a chronic granulomatous infection characterized by indurated swellings, suppuration, and the formation of sulfur granules in the discharge.\n• The most common causative agent is Actinomyces israelii."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following is a false statement regarding Nocardia?",
+    "options": [
+      "They are aerobes",
+      "They are acid-fast",
+      "They are commensals",
+      "They produce urease"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Nocardia species are free-living organisms found in soil and are not normal commensals in humans.\n• They are aerobic, catalase-positive, urease-positive, and weakly acid-fast filamentous bacilli."
+  },
+  {
+    "id": 17,
+    "question": "Identify the organism from the given image.",
+    "options": [
+      "Mycobacterium leprae",
+      "Mycobacterium tuberculosis",
+      "Actinomyces israelli",
+      "Nocardia asteroides"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Nocardia asteroides appears as weakly acid-fast, branching filamentous bacilli under microscopy.\n• Infection typically occurs via traumatic inoculation from soil, leading to pulmonary or cutaneous manifestations with abscesses and sinus tracts.",
+    "image": "/images/microbiology/ch8_fig5.png"
+  },
+  {
+    "id": 18,
+    "question": "A patient presents with a mobile, warm to touch nodule in the neck. On the anaerobic culture of the biopsy material from this swelling, it showed colonies as shown in the image which had gram-positive branching rods on staining. Which of the following is the drug of choice in this condition?",
+    "options": [
+      "Doxycycline",
+      "Cotrimoxazole",
+      "Penicillin",
+      "Surgical drainage"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Cervicofacial actinomycosis ('lumpy jaw syndrome') is characterized by a warm, indurated swelling that can form draining fistulae.\n• The drug of choice for Actinomyces infection is prolonged administration of high-dose Penicillin (for 6-12 months).",
+    "image": "/images/microbiology/ch8_fig6.png"
+  },
+  {
+    "id": 19,
+    "question": "Which of the following toxins act by inhibiting elongation factor -2?",
+    "options": [
+      "1 & 4",
+      "2 & 4",
+      "3 & 4",
+      "4 & 5"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Both diphtheria toxin (produced by Corynebacterium diphtheriae) and Pseudomonas exotoxin A exert their cytotoxic effects via the inhibition of eukaryotic elongation factor-2 (EF-2).\n• These toxins catalyze the ADP-ribosylation of EF-2, halting peptide chain elongation and host cell protein synthesis."
+  },
+  {
+    "id": 20,
+    "question": "The most common clinical form of actinomycosis is",
+    "options": [
+      "Abdominal",
+      "Cervicofacial",
+      "Pelvic",
+      "Thoracic"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Cervicofacial actinomycosis (commonly referred to as 'lumpy jaw') is the most prevalent clinical presentation of infection caused by Actinomyces species.\n• It typically presents as an indurated, chronic granulomatous soft-tissue swelling or mass lesion near the angle of the jaw following local oral trauma or dental work.\n• The lesions characteristically form multiple draining sinus tracts that exude purulent discharge containing macroscopic sulfur granules."
+  }
+]

@@ -1,0 +1,267 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is an inhibitor of DNA synthesis?",
+    "options": [
+      "6-mercaptopurine",
+      "Mitomycin",
+      "Actinomycin",
+      "Asparaginase"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• 6-Mercaptopurine is an antimetabolite and inhibitor of DNA synthesis, acting after conversion by HGPRT to 6-thioinosinic acid.\n• Mitomycin acts as an alkylating agent cross-linking DNA.\n• Actinomycin causes single-strand breaks and blocks RNA transcription.\n• L-Asparaginase breaks down asparagine and interferes with protein synthesis."
+  },
+  {
+    "id": 2,
+    "question": "A patient on lithium therapy developed hypertension. He was started on thiazides for hypertension. After few days, he developed coarse tremors and other symptoms suggestive of lithium toxicity. Explain the likely mechanism of this interaction.",
+    "options": [
+      "Thiazide inhibits the metabolism of lithium",
+      "Thiazides act as an add on drug to lithium",
+      "Thiazides increase the tubular reabsorption of lithium",
+      "Thiazides cause water loss therby increase lithium levels"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Thiazide diuretics induce sodium loss, which leads to compensatory increased reabsorption of sodium in the proximal tubules.\n• Because the kidney handles lithium similarly to sodium, lithium reabsorption is also increased, decreasing lithium excretion and causing toxicity."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following should not be prescribed with theophylline?",
+    "options": [
+      "Erythromycin",
+      "Cefotaxime",
+      "Cotrimoxazole",
+      "Amoxicillin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Theophylline is primarily metabolized by hepatic CYP1A2.\n• Erythromycin inhibits CYP1A2, thereby decreasing the clearance of theophylline and increasing toxicity risk."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following drugs gets deposited in cornea?",
+    "options": [
+      "Leflunamide",
+      "Chloroquine",
+      "Methotrexate",
+      "Sulfasalazine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Chloroquine is an antimalarial drug that can deposit in the cornea, causing corneal opacity and whorl-like epithelial deposits (cornea verticillata) upon long-term use."
+  },
+  {
+    "id": 5,
+    "question": "A patient was prescribed an antipsychotic drug following which he developed parkinsonism. Which of the following drugs can be given?",
+    "options": [
+      "Trihexyphenidyl",
+      "Entacapone",
+      "Rasagiline",
+      "Pramipexole"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Drug-induced parkinsonism results from dopamine D2 receptor blockade by antipsychotics, creating relative cholinergic excess.\n• Central anticholinergics like trihexyphenidyl are the drugs of choice to restore this balance."
+  },
+  {
+    "id": 6,
+    "question": "Which of the following antiarrhythmic drugs is contraindicated in a patient with interstitial lung disease?",
+    "options": [
+      "Amiodarone",
+      "Sotalol",
+      "Quinidine",
+      "Lignocaine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Amiodarone is a class III antiarrhythmic drug associated with severe and potentially fatal pulmonary toxicity, most notably pulmonary fibrosis.\n• It is therefore contraindicated in patients with pre-existing interstitial lung disease."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following drugs acts by inhibiting the late sodium current in the heart?",
+    "options": [
+      "Ivabradine",
+      "Ranolazine",
+      "Trimetazidine",
+      "Fasudil"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Ranolazine acts by selectively inhibiting the late sodium current (INa) in the heart.\n• This reduces intracellular calcium accumulation, decreasing diastolic tension and myocardial oxygen demand."
+  },
+  {
+    "id": 8,
+    "question": "A patient with diabetes and COPD developed post-operative urinary retention. Which of the following drugs can be used for short-term treatment of the condition?",
+    "options": [
+      "Tamsulosin",
+      "Bethanechol",
+      "Terazosin",
+      "Methacoline"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Tamsulosin is an alpha-1 blocker that relieves urinary retention with minimal effects on blood pressure and bronchus tone.\n• Bethanechol is a muscarinic agonist that can cause dangerous bronchoconstriction in patients with COPD."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following drugs is used for the treatment of motion sickness?",
+    "options": [
+      "Cetrizine",
+      "Promethazine",
+      "Misolastin",
+      "Loratidine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Promethazine is an H1 antihistaminic agent with significant central anticholinergic properties, making it effective for preventing and treating motion sickness and emesis."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following is not a prokinetic?",
+    "options": [
+      "5HT4 agonist",
+      "Dopamine antagonist",
+      "Motilin",
+      "Diphenylmethane"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Diphenylmethane derivatives (such as bisacodyl) function as stimulant laxatives, not prokinetics.\n• Prokinetic agents include 5HT4 agonists, dopamine antagonists, and motilin receptor agonists."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following is used in the first-line management of postmenopausal osteoporosis?",
+    "options": [
+      "Estrogen",
+      "Bisphosphonates",
+      "Raloxifene",
+      "Combined oral contraceptives"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Bisphosphonates specifically inhibit osteoclast-mediated bone resorption by inducing apoptosis and are the first-line treatment for postmenopausal osteoporosis."
+  },
+  {
+    "id": 12,
+    "question": "What is the mechanism of resistance by lactamases to beta-lactam antibiotics?",
+    "options": [
+      "Alteration of penicillin binding protein",
+      "Degradation of antibiotics",
+      "Drug efflux",
+      "Alteration in 50s ribosome structure"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Beta-lactamases are bacterial enzymes that hydrolyze the beta-lactam ring, thereby inactivating and degrading beta-lactam antibiotics."
+  },
+  {
+    "id": 13,
+    "question": "A female patient is on first-line pharmacological therapy for bipolar disorder for 6 months. She is fasting for a few days due to religious reasons and presented with seizures, coarse tremors, confusion, and weakness of limbs. Which of the following investigations should be done to help diagnose her condition?",
+    "options": [
+      "Serum potassium level",
+      "Serum lithium level",
+      "ECG",
+      "MRI"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical presentation points to severe lithium toxicity precipitated by dehydration and fasting due to decreased renal clearance.\n• Serum lithium levels must be measured to confirm the diagnosis."
+  },
+  {
+    "id": 14,
+    "question": "Pegloticase is used in management of:",
+    "options": [
+      "Chronic gout",
+      "Rheumatoid arthritis",
+      "Psoriatic arthritis",
+      "Calcium pyrophosphate dihydrate crystal deposition (CPPD)"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Pegloticase is a pegylated recombinant uricase that oxidizes uric acid to the highly soluble, inactive metabolite allantoin, used for refractory chronic gout."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following is an inhibitor of RNA synthesis?",
+    "options": [
+      "5-Fluorouracil",
+      "Rifampicin",
+      "Nitrofurantoin",
+      "Novobiocin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Rifampicin binds to the beta subunit of DNA-dependent RNA polymerase, blocking transcription and RNA synthesis."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following fluoroquinolone is not given in liver disease?",
+    "options": [
+      "Ofloxacin",
+      "Levofloxacin",
+      "Pefloxacin",
+      "Lomefloxacin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Pefloxacin is predominantly metabolized by the liver, making it necessary to avoid its use in patients with compromised liver disease."
+  },
+  {
+    "id": 17,
+    "question": "Theophylline causes diuresis by:",
+    "options": [
+      "Adenosine antagonism",
+      "PDE 4 inhibition",
+      "Beta 2 agonism",
+      "PDE 3 inhibition"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Theophylline causes diuresis primarily through adenosine receptor antagonism (specifically blockade of A1 receptors in the kidney)."
+  },
+  {
+    "id": 18,
+    "question": "The graph below shows the relationship between the log(dose) and the response of three drugs, A, B, and C. Which of these drugs has the highest potency?",
+    "options": [
+      "A",
+      "B",
+      "Both A and B",
+      "C"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Potency is reflected by the horizontal position of the dose-response curve; the further to the left a curve lies, the higher its potency.\n• Drug A lies furthest to the left, indicating it has the highest potency.",
+    "image": "/images/pyqs/ch52_fig1.png"
+  },
+  {
+    "id": 19,
+    "question": "A patient presented with biliary colic. The intern has administered an analgesic, following which the pain got aggravated. Which of the following could be responsible for the aggravation of the patient's symptoms?",
+    "options": [
+      "Morphine",
+      "Diclofenac",
+      "Nefopam",
+      "Etoricoxib"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Morphine causes contraction of the sphincter of Oddi, leading to increased pressure in the common bile duct and worsening of biliary colic pain."
+  },
+  {
+    "id": 20,
+    "question": "A patient with gout develops hypertension. The uric acid level was found to be elevated. Which of the following is not administered?",
+    "options": [
+      "Hydrochlorothiazide",
+      "Atenolol",
+      "Enalapril",
+      "Prazosin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Thiazide diuretics like hydrochlorothiazide promote urate reabsorption in the proximal tubule, elevating serum uric acid and potentially precipitating gout attacks."
+  },
+  {
+    "id": 21,
+    "question": "Voriconazole is not effective against which of the following?",
+    "options": [
+      "Candida albicans",
+      "Mucormycosis",
+      "Candida tropicalis",
+      "Aspergillosis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Voriconazole lacks activity against Mucorales fungi causing mucormycosis; treatment of choice for mucormycosis is amphotericin B."
+  },
+  {
+    "id": 22,
+    "question": "A patient who was diagnosed with ADPKD was prescribed tolvaptan. After a few weeks, he presented with dry mouth and increased thirst. What is the likely cause?",
+    "options": [
+      "Increased free water clearance",
+      "V2 receptor agonism",
+      "Increased renal cAMP levels",
+      "Increase in urine osmolality"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Tolvaptan is a vasopressin V2 receptor antagonist that blocks antidiuretic effects, leading to an increase in free water clearance (aquaresis) and subsequent dehydration, dry mouth, and thirst."
+  }
+]

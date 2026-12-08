@@ -1,0 +1,329 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is a polyene antifungal agent?",
+    "options": [
+      "Capsafungin",
+      "Griseofulvin",
+      "Amphotericin B",
+      "Terbinafine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Amphotericin B is a polyene antifungal agent.\n• Other polyene antifungals include nystatin, natamycin, and hamycin.\n• Amphotericin B is the least toxic among polyenes and is used systemically, while nystatin and hamycin have high systemic toxicity and are reserved for topical actions."
+  },
+  {
+    "id": 2,
+    "question": "What is the site of action of amphotericin B in fungi?",
+    "options": [
+      "Nucleic acid",
+      "Ribosome",
+      "Cell membrane",
+      "Cytoplasm"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Amphotericin B acts on the cell membrane of fungi.\n• It binds to ergosterol in the fungal cell membrane and forms pores or channels, increasing membrane permeability to ions and causing leakage of cytosolic molecules.\n• This leads to loss of membrane integrity and fungicidal effects, with recent evidence suggesting it also sequesters ergosterol from lipid layers like a sponge."
+  },
+  {
+    "id": 3,
+    "question": "Which formulation of amphotericin B has the highest risk of nephrotoxicity?",
+    "options": [
+      "Liposomal amphotericin B",
+      "Conventional amphotericin B",
+      "Amphotericin B lipid complex",
+      "Amphotericin B colloidal dispersion"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Nephrotoxicity risk is highest with conventional amphotericin B (C-AMB).\n• C-AMB is not lipid-based and is formulated with bile salt deoxycholate to make it suitable for intravenous infusion.\n• Lipid formulations (ABLC, L-AMB, ABCD) are significantly less nephrotoxic than conventional amphotericin B."
+  },
+  {
+    "id": 4,
+    "question": "A diabetic patient presents with periorbital swelling as shown below. She complains of significant visual impairment and a fungal etiology is suspected. What is the most appropriate drug for this patient?",
+    "options": [
+      "Itraconazole",
+      "Liposomal amphotericin B",
+      "Ketoconazole",
+      "Broad spectrum antibiotics"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical presentation and scenario are suggestive of invasive mucormycosis in the form of orbital cellulitis.\n• Intravenous administration of amphotericin B is the treatment of choice for invasive mucormycosis.\n• Mucormycosis is an opportunistic infection seen in patients with diabetes mellitus, leukemia, lymphoma, and other immunosuppressed states, with Rhizopus Oryza being the most prevalent species.",
+    "image": "/images/pharmacology/ch40_fig1.png"
+  },
+  {
+    "id": 5,
+    "question": "A patient diagnosed with mucormycosis is being treated with intravenous amphotericin B. Following administration of the drug, he starts experiencing chills, fever and dyspnea. These symptoms occur most frequently with which formulation?",
+    "options": [
+      "Liposomal amphotericin B",
+      "Conventional amphotericin B",
+      "Amphotericin B lipid complex",
+      "Amphotericin B colloidal dispersion"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Development of fever and chills following intravenous administration is suggestive of infusion-related reactions, which occur most frequently with amphotericin B colloidal dispersion (ABCD).\n• These reactions are commonly seen with amphotericin B and are nicknamed 'shake and bake syndrome' due to associated chills and fever.\n• Decreasing order of frequency of infusion-related reactions: ABCD > conventional amphotericin B > amphotericin B lipid complex > liposomal amphotericin B."
+  },
+  {
+    "id": 6,
+    "question": "An immunocompromised patient with invasive mucormycosis is administered intravenous amphotericin B. Which frequently associated electrolyte disturbance would you be concerned about?",
+    "options": [
+      "Hypokalemia",
+      "Hyperkalemia",
+      "Hypermagnesemia",
+      "Hyponatremia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Amphotericin B causes hypokalemia, and potassium levels must be monitored in these patients.\n• It can cause renal tubular acidosis and renal wasting of K+ and Mg2+, leading to hypokalemia and hypomagnesemia during and after therapy.\n• Potassium supplements are required in around one-third of patients on prolonged amphotericin B therapy."
+  },
+  {
+    "id": 7,
+    "question": "An HIV-positive patient presents with headache and nuchal stiffness. The CD4 count is 90 and CSF sample with India-ink staining shows the presence of encapsulated yeast cells. Which of the following is the treatment of choice for the patient?",
+    "options": [
+      "Fluconazole",
+      "Amphotericin B",
+      "Flucytosine",
+      "Amphotericin B plus flucytosine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical scenario and presence of encapsulated yeast cells in CSF with India-ink staining indicate cryptococcal meningitis.\n• Amphotericin B combined with flucytosine is the current gold standard treatment in immunocompromised patients, especially in AIDS patients.\n• Oral fluconazole is used for consolidation and maintenance therapy after two weeks of induction therapy with amphotericin B."
+  },
+  {
+    "id": 8,
+    "question": "Identify the wrongly matched pair of antifungals with its mechanism of action:",
+    "options": [
+      "Ketoconazole : Lanosterol-14-demethylase inhibition",
+      "Flucytosine : Inhibits microtubule synthesis and thus hinders mitosis",
+      "Terbinafine : Squalene epoxidase inhibition",
+      "Amphotericin B : Sequesters ergosterol"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Flucytosine acts by inhibition of fungal DNA synthesis, not by inhibiting microtubule synthesis.\n• It is a pyrimidine antimetabolite that is converted intracellularly to 5-fluorouracil, which is further converted into metabolites that inhibit thymidylate synthase necessary for DNA synthesis.\n• Griseofulvin is the antifungal drug that inhibits microtubule synthesis and hinders mitosis."
+  },
+  {
+    "id": 9,
+    "question": "A washerman presents with itchy, annular scaly plaques in the groin. He is prescribed with an antifungal that acts by interfering with mitosis. Identify the drug.",
+    "options": [
+      "Caspofungin",
+      "Ciclopirox",
+      "Natamycin",
+      "Griseofulvin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Itchy annular plaques in the groin are suggestive of tinea cruris (jock itch or dhobi's itch).\n• Griseofulvin is an antifungal that acts by interfering with fungal mitosis and microtubule function.\n• Microtubule function is necessary for mitotic spindle formation during cell division, and griseofulvin disrupts this process."
+  },
+  {
+    "id": 10,
+    "question": "To which of the following patients will you not prescribe griseofulvin?",
+    "options": [
+      "A middle aged man with tinea capitis",
+      "A student with tinea cruris",
+      "A child with tinea versicolor",
+      "An athlete with tinea pedis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Griseofulvin is not useful in the treatment of tinea versicolor, which is a superficial mycosis caused by the lipophilic yeast Malassezia.\n• Griseofulvin is indicated only for dermatophytoses caused by species of Microsporum, Epidermophyton, and Trichophyton (such as tinea capitis, tinea cruris, and tinea pedis).\n• It is considered the drug of choice for tinea capitis in children."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following can cause contraceptive failure in a lady on oral contraceptive pills?",
+    "options": [
+      "Ketoconazole",
+      "Fluconazole",
+      "Griseofulvin",
+      "Flucytosine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Griseofulvin is a cytochrome enzyme inducer and can cause contraceptive failure when taken with oral contraceptive pills.\n• It induces hepatic CYP enzymes, increasing the metabolism and clearance of low-dose estrogen-based oral contraceptives.\n• Ketoconazole, by contrast, is a cytochrome enzyme inhibitor."
+  },
+  {
+    "id": 12,
+    "question": "Fungal cell wall synthesis is altered by which of the following drugs?",
+    "options": [
+      "Caspofungin",
+      "Amphotericin B",
+      "Nystatin",
+      "Flucytosine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Fungal cell wall synthesis is altered by caspofungin.\n• 1,3-beta-D glucan is an essential component of the fungal cell wall; echinocandins (like caspofungin) inhibit its synthesis, thereby weakening the fungal cell wall and increasing osmotic susceptibility.\n• Echinocandins are fungicidal against Candida species and fungistatic against Aspergillus species."
+  },
+  {
+    "id": 13,
+    "question": "What is the mechanism of triazoles?",
+    "options": [
+      "Interferes with DNA and RNA synthesis",
+      "Inhibition of ergosterol synthesis",
+      "Forms pores in fungal membranes",
+      "Inhibits epoxidation of squalene in fungi"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Triazoles act by inhibition of ergosterol synthesis.\n• Azoles inhibit the fungal cytochrome P450 enzyme 14-alpha-sterol demethylase, impairing the conversion of lanosterol to ergosterol and causing a depletion of membrane ergosterol.\n• Azoles are divided into imidazoles and triazoles."
+  },
+  {
+    "id": 14,
+    "question": "A patient was diagnosed with coccidioidal meningitis. What is the drug of choice for the condition?",
+    "options": [
+      "Itraconazole",
+      "Fluconazole",
+      "Amphotericin B",
+      "Griseofulvin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Fluconazole is the drug of choice for coccidioidal meningitis caused by Coccidioides immitis because of its excellent CSF penetration.\n• Itraconazole is also effective but is not the drug of choice.\n• Amphotericin B is the drug of choice for initial treatment of cryptococcal meningitis, while fluconazole is used for maintenance."
+  },
+  {
+    "id": 15,
+    "question": "A middle aged man presents with the condition shown in the image. Which of the following drugs can cause this condition?",
+    "options": [
+      "Fluconazole",
+      "Itraconazole",
+      "Ketoconazole",
+      "Voriconazole"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The image depicts gynecomastia, which can be caused by ketoconazole due to its antiandrogenic action.\n• Ketoconazole is a potent nonselective inhibitor of steroidogenesis, decreasing testosterone production and displacing it from protein binding sites, resulting in adverse effects like gynecomastia, loss of libido, and oligospermia.\n• Fluconazole, itraconazole, and voriconazole do not share this antiandrogenic action.",
+    "image": "/images/pharmacology/ch40_fig2.png"
+  },
+  {
+    "id": 16,
+    "question": "Which of the following is not an indication for ketoconazole use?",
+    "options": [
+      "Cushing's syndrome",
+      "Dermal leishmaniasis",
+      "Addison's disease",
+      "Kala azar"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Ketoconazole is not indicated for use in Addison's disease; in fact, it can worsen it because it inhibits 17-alpha-hydroxylase involved in adrenal steroidogenesis.\n• However, this inhibitory property makes it useful in the treatment of Cushing's syndrome.\n• Azoles also interfere with leishmanial cell membrane biosynthesis and are used in dermal leishmaniasis and kala-azar."
+  },
+  {
+    "id": 17,
+    "question": "While administering which of the following drugs will you counsel patients regarding transient visual and auditory hallucinations?",
+    "options": [
+      "Oral voriconazole",
+      "Intravenous voriconazole",
+      "Oral itraconazole",
+      "Intravenous itraconazole"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Transient visual or auditory hallucinations are commonly seen with the use of intravenous voriconazole, typically occurring at night.\n• Other side effects of voriconazole include hepatotoxicity, prolonged QTc interval, and anaphylactoid reactions when given intravenously."
+  },
+  {
+    "id": 18,
+    "question": "Omeprazole dose is reduced when given along with voriconazole because of what action of the latter drug?",
+    "options": [
+      "CYP3A4 inhibition",
+      "CYP3A4 induction",
+      "CYP2C19 inhibiton",
+      "CYP2C19 induction"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Voriconazole is a strong inhibitor and substrate of CYP2C19.\n• Concomitant omeprazole administration results in increased omeprazole levels because of the inhibition of its metabolism by voriconazole.\n• Therefore, the dose of omeprazole should be reduced to half when voriconazole is initiated."
+  },
+  {
+    "id": 19,
+    "question": "In a patient with athlete's foot, which keratolytic ointment would you prescribe to enhance treatment outcome?",
+    "options": [
+      "Benzoic acid",
+      "Salicylic acid",
+      "Undecylenic acid",
+      "Ciclopirox olamine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Salicylic acid acts as a keratolytic agent to enhance treatment outcomes in tinea pedis.\n• It accelerates desquamation of the stratum corneum, allowing infected skin layers to shed.\n• It is combined with benzoic acid in Whitfield's ointment for treating fungal skin infections."
+  },
+  {
+    "id": 20,
+    "question": "A patient presented with multiple annular itchy skin lesions with central clearing over his back. You may prescribe any of the following except?",
+    "options": [
+      "Itraconazole",
+      "Terbinafine",
+      "Amphotericin B",
+      "Griseofulvin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Pruritic annular skin lesions with central clearing are classic for dermatophytosis (tinea corporis).\n• Azoles, terbinafine, and griseofulvin are indicated treatments for dermatophytosis.\n• Amphotericin B is ineffective at skin concentrations for dermatophytes and is reserved for systemic or invasive mycoses."
+  },
+  {
+    "id": 21,
+    "question": "Which of the following drugs is not used to treat candida infections?",
+    "options": [
+      "Ketoconazole",
+      "Nystatin",
+      "Amphotericin B",
+      "Griseofulvin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Griseofulvin is active against dermatophytes but lacks efficacy against Candida species and deep mycoses.\n• Ketoconazole, nystatin, and amphotericin B are all established treatment options for candidiasis."
+  },
+  {
+    "id": 22,
+    "question": "Which of the following is not true about antifungal drugs?",
+    "options": [
+      "Amphotericin B is more effective parenterally",
+      "Griseofulvin is effective orally",
+      "Ciclopirox olamine is effective in systemic mycoses",
+      "Fluconazole is effective orally as well as intravenously"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Ciclopirox olamine is a topical antifungal agent and is not effective in systemic mycoses.\n• Amphotericin B is primarily administered parenterally for systemic infections, though local drops are used for keratomycosis.\n• Griseofulvin is administered orally, with absorption improved by microfinishing and fatty meals.\n• Fluconazole has excellent bioavailability and is effective both orally and intravenously."
+  },
+  {
+    "id": 23,
+    "question": "Topical antifungal agents have no role in the treatment of patients with which of the following conditions?",
+    "options": [
+      "Dermatophytosis",
+      "Tinea versicolor",
+      "Tinea nigra",
+      "Chromoblastomycosis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Topical antifungals are ineffective in treating subcutaneous mycoses such as chromoblastomycosis.\n• Systemic therapy, typically with Itraconazole, is the first-line approach for subcutaneous mycoses.\n• Topical agents are commonly used for superficial conditions including dermatophytosis, candidiasis, tinea versicolor, and tinea nigra."
+  },
+  {
+    "id": 24,
+    "question": "Which of the following antifungal drugs are used topically?",
+    "options": [
+      "1, 2, 3",
+      "1, 3, 5",
+      "1, 2, 3, 4, 5",
+      "1, 3, 4, 5"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Allylamines used topically include terbinafine, naftifine, and butenafine.\n• Topical azoles include clotrimazole, miconazole, and econazole.\n• Tolnaftate is another effective topical synthetic antifungal agent used for dermatophytosis."
+  },
+  {
+    "id": 25,
+    "question": "A 48-year-old woman presented with yellowish discolouration of toenails. The discolouration spread proximally as a streak in the nail and later, the entire nail separated from the nailbed. What is the mechanism of action of the drug of choice for her?",
+    "options": [
+      "Inhibition of microtubule formation",
+      "Binding to ergosterol and altering membrane functions",
+      "Formation of pore in cell membrane",
+      "Inhibition of ergosterol synthesis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical presentation describes tinea unguium or onychomycosis, for which oral terbinafine is the drug of choice.\n• Terbinafine acts by inhibiting squalene epoxidase, an early-step enzyme in fungal ergosterol synthesis.\n• Inhibition leads to toxic accumulation of squalene and cell death in the fungus."
+  },
+  {
+    "id": 26,
+    "question": "A farmer presented with complaints of redness and excessive watering from the right eye. Slit-lamp examination reveals the following finding. Microscopy of the corneal ulcer scraping shows branched septate hyphae. Which of the following drugs can be used in the treatment of this patient?",
+    "options": [
+      "Nystatin 3.5%",
+      "Fluconazole 0.2%",
+      "Natamycin 5%",
+      "Oral voriconazole"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Filamentous fungal keratitis caused by Aspergillus or Fusarium typically shows branched septate hyphae on scrapings.\n• Natamycin 5% suspension is the topical drug of choice for treating fungal keratitis caused by filamentous fungi.\n• Topical amphotericin B and voriconazole are alternative topical options, while systemic azoles may be needed for severe cases.",
+    "image": "/images/pharmacology/ch40_fig3.png"
+  },
+  {
+    "id": 27,
+    "question": "Voriconazole is not effective against which of the following?",
+    "options": [
+      "Candida albicans",
+      "Mucormycosis",
+      "Candida tropicalis",
+      "Aspergillosis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Voriconazole is broad-spectrum but lacks activity against fungi of the order Mucorales causing mucormycosis.\n• Amphotericin B is the primary treatment of choice for mucormycosis.\n• Voriconazole remains a drug of choice for aspergillosis and is active against various Candida species."
+  }
+]

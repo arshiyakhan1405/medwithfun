@@ -1,0 +1,298 @@
+[
+  {
+    "id": 1,
+    "question": "What is the minimum amount of proteinuria required to diagnose a patient with nephrotic syndrome?",
+    "options": [
+      "> 2.5 g/day",
+      "> 3 g/day",
+      "> 3.5 g/day",
+      "> 2.8 g/day"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The minimum amount of proteinuria required to diagnose nephrotic syndrome is 3.5 g/day.\n• Proteinuria exceeding this threshold is a core diagnostic criterion for nephrotic syndrome."
+  },
+  {
+    "id": 2,
+    "question": "A 7-year-old girl is brought with complaints of generalized swelling of the body and frothy urine. Urinary examination revealed grade 3 proteinuria and the presence of hyaline and fatty casts. There were no red blood cells in the urine. Which of the following statements about her condition is true?",
+    "options": [
+      "IgA nephropathy is the likely diagnosis.",
+      "It is associated with low C3 levels.",
+      "No IgG or C3 deposition is seen on renal biopsy.",
+      "Alport syndrome is the likely diagnosis."
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical scenario and age of presentation (peak between 2-6 years) strongly suggest minimal change disease (MCD).\n• MCD is the most common cause of nephrotic syndrome in children.\n• Light microscopy shows normal-appearing glomeruli (hence 'minimal change').\n• Immunofluorescence studies show no Ig or complement (C3/IgG) deposits.\n• Electron microscopy typically reveals diffuse effacement of podocyte foot processes."
+  },
+  {
+    "id": 3,
+    "question": "A 10-year-old boy is brought for a follow-up visit. He was diagnosed with nephrotic syndrome 3 months ago and had been started on a course of oral prednisolone. During the current visit, no improvement is noted with regards to facial puffiness and urine analysis reveals grade 3 proteinuria. Mutations in all of the following are associated with this condition except:",
+    "options": [
+      "Nephrin",
+      "Megalin",
+      "Alpha-actinin 4",
+      "Podocin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario describes steroid-resistant nephrotic syndrome.\n• Nephrin, podocin, and alpha-actinin 4 are molecular components or cytoskeletal proteins of the slit diaphragm/podocytes whose mutations cause familial or resistant forms.\n• Megalin is not a component of the glomerular filtration barrier; it is present in proximal convoluted tubular cells.\n• Mutations in megalin may lead to mild proteinuria but not nephrotic-range proteinuria."
+  },
+  {
+    "id": 4,
+    "question": "A 67-year-old man presents with sudden onset flank pain and hematuria. Ultrasound reveals enlargement of both kidneys. He is a known case of membranous nephropathy. What is the likely pathophysiology for his current presentation?",
+    "options": [
+      "Loss of antithrombin III",
+      "Increased fibrinogen",
+      "Factor 5 Leiden mutation",
+      "Increase in protein C"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The presentation is suggestive of renal vein thrombosis, which is a known complication of nephrotic syndrome, particularly in membranous nephropathy.\n• It is caused by the urinary loss of antithrombin III (an endogenous anticoagulant).\n• Adults with membranous nephropathy are especially susceptible to hypercoagulable states leading to thrombosis."
+  },
+  {
+    "id": 5,
+    "question": "In a patient with nephrotic syndrome, all of the following are decreased except:",
+    "options": [
+      "Thyroid-binding globulin",
+      "Transferrin",
+      "Fibrinogen",
+      "Ferritin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• In nephrotic syndrome, urinary loss of proteins leads to decreases in albumin, transferrin, cholecalciferol-binding protein, thyroxine-binding globulin, ferritin, and antithrombin III.\n• Conversely, fibrinogen and lipids are increased due to increased hepatic synthesis."
+  },
+  {
+    "id": 6,
+    "question": "A patient with radiologically confirmed reflux nephropathy develops nephrotic-range proteinuria. What is the most likely cause?",
+    "options": [
+      "Membranous glomerulopathy",
+      "Focal segmental glomerulosclerosis",
+      "Nodular glomerulosclerosis",
+      "Proliferative glomerulonephritis with crescents"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Reflux nephropathy is a secondary cause of nephrotic syndrome.\n• Secondary nephrotic syndrome in adults is most commonly due to focal segmental glomerulosclerosis (FSGS).\n• FSGS is a podocytopathy characterized by hyalinosis, sclerosis, and podocyte foot process effacement."
+  },
+  {
+    "id": 7,
+    "question": "Patients diagnosed with which variant of focal segmental glomerulosclerosis are likely to have the worst prognosis?",
+    "options": [
+      "Tip variant",
+      "Collapsing variant",
+      "Cellular variant",
+      "Perihilar variant"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• There are 5 variants of FSGS: collapsing variant, glomerular tip variant, cellular variant, perihilar variant, and not otherwise specified (most common).\n• The collapsing variant is associated with the worst prognosis.\n• The glomerular tip variant has a relatively good prognosis."
+  },
+  {
+    "id": 8,
+    "question": "Given below is an electron microscopy image showing deposits in the kidney. What could be the diagnosis?",
+    "options": [
+      "Goodpasture syndrome",
+      "Membranoproliferative glomerulonephritis",
+      "Membranous nephropathy",
+      "Minimal change disease"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Electron microscopy showing subepithelial deposits and diffuse thickening of the glomerular capillary wall is characteristic of membranous nephropathy.\n• It is a chronic immune-complex-mediated disease affecting adults and elderly populations.",
+    "image": "/images/pathology/ch43_fig1.png"
+  },
+  {
+    "id": 9,
+    "question": "A 40-year-old man presents with complaints of facial puffiness and frothy urine. Given below is his renal biopsy findings. What is the likely diagnosis?",
+    "options": [
+      "Membranous nephropathy",
+      "Focal segmental glomerulosclerosis",
+      "Membranoproliferative nephritis",
+      "Dense deposit disease"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical scenario and histopathological findings of uniform, diffuse thickening of the glomerular capillary wall along with characteristic subepithelial deposits or spikes are suggestive of membranous nephropathy.",
+    "image": "/images/pathology/ch43_fig2.png"
+  },
+  {
+    "id": 10,
+    "question": "Mesangial deposits are seen in which of the following conditions?",
+    "options": [
+      "1, 2, 5",
+      "3, 4, 5",
+      "2, 3, 4",
+      "1, 2, 4"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Mesangial deposits are typically seen in IgA nephropathy (Berger disease), Henoch-Schonlein purpura, and Lupus nephritis classes I and II, as well as resolving postinfectious glomerulonephritis."
+  },
+  {
+    "id": 11,
+    "question": "A 29-year-old man presented with complaints of blood in his urine. Urine analysis was positive for proteins and red cell casts. A renal biopsy was done as shown below. Immunofluorescence microscopy revealed granular deposits of C3 on either side of the glomerular basement membrane but was negative for IgG, C1q, and C4. What is the likely diagnosis?",
+    "options": [
+      "Membranoproliferative glomerulonephritis type 1",
+      "Membranoproliferative glomerulonephritis type 2",
+      "Fibrillary glomerulonephritis",
+      "Rapidly progressive glomerulonephritis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical scenario and bright C3 staining along the GBM without IgG, C1q, or C4 point toward C3 glomerulonephritis / dense deposit disease (MPGN type 2).\n• It is characterized by dysregulation of the alternative complement pathway mediated by C3 nephritic factor, leading to hypocomplementemia.\n• Histology and immunofluorescence classically show prominent C3 deposition with a poor prognosis.",
+    "image": "/images/pathology/ch43_fig3.png"
+  },
+  {
+    "id": 12,
+    "question": "What is the most likely diagnosis based on the given serum electrophoresis image?",
+    "options": [
+      "Multiple myeloma",
+      "Tuberculosis",
+      "Hepatic cirrhosis",
+      "Nephrotic syndrome"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Serum electrophoresis in nephrotic syndrome classically shows hypoalbuminemia and increased alpha-2 globulin.\n• This pattern reflects the loss of lower molecular weight proteins in urine while larger proteins like alpha-2 macroglobulin are retained or synthesized in excess by the liver.",
+    "image": "/images/pathology/ch43_fig4.png"
+  },
+  {
+    "id": 13,
+    "question": "What is the most common cause of primary nephritic syndrome?",
+    "options": [
+      "Post-streptococcal glomerulonephritis",
+      "Diabetic nephropathy",
+      "IgA nephropathy",
+      "Membranoproliferative glomerulonephritis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• IgA nephropathy (Berger disease) is the most common cause of primary nephritic syndrome and glomerulonephritis worldwide.\n• It typically presents with hematuria (often following respiratory or GI infections), mild to moderate proteinuria, and sometimes hypertension."
+  },
+  {
+    "id": 14,
+    "question": "A 28-year-old man is being evaluated for hematuria after UTI. Histopathology showed mesangial widening and endocapillary proliferation. The following finding is seen on immunofluorescence, which was positive for C3 and negative for IgG. What is the likely diagnosis?",
+    "options": [
+      "Goodpasture syndrome",
+      "IgA nephropathy",
+      "MPGN type I",
+      "MPGN type 2"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Mesangial widening, endocapillary proliferation, and C3 positivity with negative IgG point directly to IgA nephropathy (Berger's disease).\n• It is the most common form of glomerulonephritis worldwide, typically presenting with gross hematuria following mucosal infections."
+  },
+  {
+    "id": 15,
+    "question": "A 6-year-old child abruptly develops fever, oliguria, periorbital edema and smoky cola-colored urine 2-weeks after recovery from sore throat. His renal biopsy image is given below. Which of the following statements is false about the given condition?",
+    "options": [
+      "A rapidly progressive form with oliguria develops in 50% of children",
+      "It is a form of proliferative glomerulonephritis",
+      "Granular IgG and C3 deposits are seen on immunofluorescence",
+      "Dome-shaped subepithelial humps are seen on electron microscopy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical scenario and subepithelial humps are classic for post-streptococcal glomerulonephritis (PSGN).\n• RPGM / rapidly progressive form with severe oliguria is very rare, occurring in less than 1% of patients.\n• Majority of affected children (>95%) recover renal function with conservative therapy.",
+    "image": "/images/pathology/ch43_fig5.png"
+  },
+  {
+    "id": 16,
+    "question": "A pathologist is examining the following renal biopsy specimen. What does it show?",
+    "options": [
+      "Proliferating parietal and visceral epithelial cells and WBCs in Bowman space",
+      "Diffuse thickening of the glomerular capillary wall",
+      "Proliferating mesangial cells and increased matrix deposition in the mesangium",
+      "Proliferation of capillaries with fibrin deposition"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The image shows crescent formation, which consists of proliferating parietal and visceral epithelial cells and leukocytes in Bowman's space.\n• This is the hallmark histologic feature of rapidly progressive glomerulonephritis (RPGN).\n• It is associated with severe glomerular injury and can be immune-mediated (anti-GBM, immune complex, or pauci-immune ANCA-associated).",
+    "image": "/images/pathology/ch43_fig6.png"
+  },
+  {
+    "id": 17,
+    "question": "A patient with recurrent hemoptysis and renal failure underwent renal biopsy. It revealed the presence of crescents in most of the glomeruli. Immunofluorescence finding is shown in the image below. What is the diagnosis?",
+    "options": [
+      "Acute post-infectious glomerulonephritis",
+      "Membranous nephropathy",
+      "Goodpasture's syndrome",
+      "Wegeners granulomatosis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The combination of hemoptysis, renal failure, crescents on biopsy, and linear immunofluorescence IgG/C3 deposits along the GBM is diagnostic of Goodpasture's syndrome.\n• It is an anti-GBM antibody-mediated disease directed against the alpha-3 chain of type IV collagen.",
+    "image": "/images/pathology/ch43_fig7.png"
+  },
+  {
+    "id": 18,
+    "question": "An 18-year-old otherwise healthy boy presents with complaints of hematuria. His father has also had similar complaints since childhood. Light microscopy of the renal biopsy specimen showed no abnormalities. Diffuse thinning of the glomerular basement membrane was seen on electron microscopy. What is the most likely diagnosis?",
+    "options": [
+      "Benign familial hematuria",
+      "Goodpasture syndrome",
+      "Alport syndrome",
+      "Berger's disease"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Normal light microscopy combined with diffuse thinning of the GBM on electron microscopy is characteristic of benign familial hematuria (thin basement membrane nephropathy).\n• It typically presents with persistent microscopic hematuria and a favorable prognosis without progressive renal failure."
+  },
+  {
+    "id": 19,
+    "question": "What is the most common manifestation of Alport's syndrome?",
+    "options": [
+      "Hematuria",
+      "Oliguria",
+      "Deafness",
+      "Proteinuria"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Hematuria (gross or microscopic) is the most common manifestation of Alport syndrome, often accompanied by red cell casts.\n• Proteinuria and progressive renal failure develop later in the disease course.\n• High-tone sensorineural deafness and ocular abnormalities are also classic features."
+  },
+  {
+    "id": 20,
+    "question": "A middle-aged male patient has proteinuria. Looking at the immunofluorescence image below, what is the diagnosis?",
+    "options": [
+      "Focal segmental glomerulosclerosis (FSGS)",
+      "Post-streptococcal glomerulonephritis (PSGN)",
+      "Good pasture syndrome",
+      "Lupus nephritis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Positive staining for multiple immunoglobulins and complement components (IgG, IgA, IgM, C3, C1q, kappa, and lambda) is known as the full-house effect.\n• This pattern is highly characteristic of lupus nephritis.",
+    "image": "/images/pathology/ch43_fig8.png"
+  },
+  {
+    "id": 21,
+    "question": "Urinary albumin excretion of how much is considered as microalbuminuria?",
+    "options": [
+      "100-150 mg/24 hours",
+      "151-200 mg/24 hours",
+      "30-300 mg/24 hours",
+      "3-30 mg/24 hours"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Urinary albumin excretion between 30 to 300 mg/24 hours is classified as microalbuminuria.\n• Microalbuminuria serves as the hallmark of early diabetic nephropathy."
+  },
+  {
+    "id": 22,
+    "question": "A 50-year-old man presented with the blurring of vision. Urine examination showed proteinuria. Fundus examination showed dot and blot hemorrhages, microaneurysms, and cotton wool spots. Histopathology of the kidney was as shown below. What is your diagnosis?",
+    "options": [
+      "Renal amyloidosis",
+      "Focal segmental glomerulosclerosis",
+      "Kimmelstiel-Wilson disease",
+      "Lupus nephritis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical scenario and histopathology showing acellular periodic acid Schiff (PAS)-positive nodules are characteristic of Kimmelstiel-Wilson disease.\n• This condition occurs in patients with long-standing diabetic nephropathy."
+  },
+  {
+    "id": 23,
+    "question": "A 51-year-old male patient came with complaints of hematuria to the clinic. On examination, he was normotensive and had pedal edema. Investigations revealed the patient had no glycosuria and had a creatinine of 9. His renal biopsy is shown below. Which of the following investigations should be done to identify the disease?",
+    "options": [
+      "ANA",
+      "Anti GBM antibodies",
+      "HIV RNA",
+      "Urine immunoelectrophoresis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Based on the clinical history and microscopy showing crescents, rapidly progressive glomerulonephritis (RPGN) is suspected.\n• Testing for anti-GBM antibodies should be performed as part of the diagnostic work-up for RPGN, particularly to rule out Goodpasture's disease."
+  },
+  {
+    "id": 24,
+    "question": "Membranoproliferative glomerulonephritis is seen in:",
+    "options": [
+      "1, 2, 3",
+      "1, 2, 3, 4",
+      "2, 3, 4",
+      "1, 2"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Membranoproliferative glomerulonephritis (MPGN) is caused by immune-mediated injury and is associated with various secondary causes.\n• It is seen in conditions such as Hepatitis B, Hepatitis C, Systemic Lupus Erythematosus (SLE), chronic lymphocytic leukemia (CLL), and alpha-1 antitrypsin deficiency."
+  }
+]

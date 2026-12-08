@@ -1,0 +1,362 @@
+[
+  {
+    "id": 1,
+    "question": "What is the lifespan of a platelet?",
+    "options": [
+      "24 hours",
+      "5 days",
+      "7 days",
+      "2 weeks"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The average lifespan of circulating platelets is 7–10 days.\n• Thrombopoietin (TPO) regulates platelet production, and increased megakaryocyte/platelet mass leads to elevated TPO levels.\n• The shelf life of donor platelets is 5 days (stored at 20–24 °C on an agitator), and the half-life of transfused platelets is 3–5 days."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following would you not expect to see in patients with a platelet disorder?",
+    "options": [
+      "Petechiae",
+      "Ecchymosis",
+      "Hemarthrosis",
+      "Gastrointestinal bleeds"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Hemarthrosis is a hallmark of coagulation disorders, not platelet disorders.\n• Platelet disorders classically present with mucocutaneous bleeding (petechiae, purpura, ecchymoses, epistaxis, menorrhagia, and GI bleeds).\n• Coagulation disorders manifest with hemarthrosis, muscle hematomas, and soft tissue bleeding."
+  },
+  {
+    "id": 3,
+    "question": "Which of the following is a disorder of platelet adhesion?",
+    "options": [
+      "Glanzmann's thrombasthenia",
+      "Bernard Soulier syndrome",
+      "Wiskott Aldrich syndrome",
+      "Hermansky Pudlak syndrome"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Bernard-Soulier syndrome is an inherited disorder of platelet adhesion caused by a defect in the GPIb-IX-V complex."
+  },
+  {
+    "id": 4,
+    "question": "Patients with which of the following conditions would have a low platelet count?",
+    "options": [
+      "Platelet storage pool disorder",
+      "Wiskott-Aldrich syndrome",
+      "Henoch-Schonlein purpura",
+      "Hemophilia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Thrombocytopenia is a defining feature of Wiskott-Aldrich syndrome.\n• It is an X-linked recessive condition caused by mutations in the WASP gene affecting T-cells and platelets.\n• Key clinical features include eczema, thrombocytopenia (with decreased platelet size and impaired aggregation), and immunodeficiency leading to recurrent bacterial infections."
+  },
+  {
+    "id": 5,
+    "question": "Immune-mediated destruction of platelets is seen in patients with which of the following conditions?",
+    "options": [
+      "Bernard-Soulier syndrome",
+      "Hermansky-Pudlak syndrome",
+      "Thrombotic thrombocytopenic purpura",
+      "Drug-induced thrombocytopenia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Immune-mediated destruction of platelets occurs in drug-induced thrombocytopenia (e.g., quinidine, heparin, sulfa compounds).\n• Drug-dependent antibody binding occurs in the presence of the drug and typically resolves 7–10 days after drug cessation.\n• Other immune-mediated thrombocytopenias include infection-induced thrombocytopenia and immune thrombocytopenic purpura (ITP)."
+  },
+  {
+    "id": 6,
+    "question": "A young man comes to you with complaints of bleeding gums and the following skin rash. He reports that he had diarrhea last week after eating at a roadside eatery. History is significant for deep vein thrombosis 6 months ago that was treated with heparin. His CBC report revealed a platelet count of 15,000/uL, normal RBC and WBC count. His peripheral smear was normal. What is the likely diagnosis?",
+    "options": [
+      "Hemolytic uremic syndrome",
+      "Thrombotic thrombocytopenic purpura",
+      "Immune thrombocytopenic purpura",
+      "Heparin-induced thrombocytopenia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical presentation of mucocutaneous bleeding with isolated severe thrombocytopenia strongly suggests immune thrombocytopenic purpura (ITP).\n• ITP is an acquired disorder characterized by autoantibodies against platelet glycoproteins (GPIIb-IIIa or GPIb-IX) and can be primary (idiopathic) or secondary to conditions like SLE, HIV, or hepatitis C.\n• Peripheral smear does not reveal hemolysis, ruling out microangiopathies like TTP and HUS."
+  },
+  {
+    "id": 7,
+    "question": "Two weeks after an upper respiratory tract infection, a 5-year-old presents with ecchymosis and petechiae all over the body. Abdominal examination revealed no hepatosplenomegaly. The platelet count is 15,000/uL and the coagulation profile is normal. Which of the following is false regarding this condition?",
+    "options": [
+      "Peripheral blood smear is normal",
+      "Bone marrow biopsy shows increased megakaryocytes",
+      "Bleeding into the joints is a common manifestation",
+      "The condition resolves spontaneously in 80% patients"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• This scenario is typical of acute immune thrombocytopenic purpura (ITP) in a child.\n• Hemarthrosis is seen in coagulation disorders, not in ITP.\n• Laboratory findings include thrombocytopenia (<20,000/uL), prolonged bleeding time, normal PT/aPTT, normal/increased megakaryocytes on bone marrow, and a normal peripheral blood smear.\n• Acute ITP resolves spontaneously in about 80% of pediatric patients."
+  },
+  {
+    "id": 8,
+    "question": "A 50-year-old woman comes to the ER after developing a spontaneous nosebleed. Over the past 1 week, she has noticed blood on her toothbrush while brushing her teeth. She was diagnosed with hepatitis C three months ago. Investigations reveal a platelet count of 32,000/uL and a bleeding time of 9 minutes . Which of the following is false regarding the treatment of this patient?",
+    "options": [
+      "She requires regular platelet transfusions until platelet count is normalized",
+      "Prednisone or anti-D immunoglobulins can be used as the first-line treatment",
+      "Splenectomy may be done if she relapses after medical management",
+      "Romiplostim and eltrombopag can be used if there is no response to splenectomy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Adult patients with chronic ITP do not require routine platelet transfusions unless they have severe, life-threatening bleeding or very low counts (<5,000/uL).\n• First-line management consists of oral glucocorticoids or IVIG (anti-D in Rh-positive patients).\n• Second-line options for relapse include splenectomy, while thrombopoietin receptor agonists (romiplostim, eltrombopag) are reserved for refractory cases."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following is the best treatment for the relapse of immune thrombocytopenic purpura?",
+    "options": [
+      "IV immunoglobulins",
+      "Steroids",
+      "Splenectomy",
+      "Blood transfusion"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Splenectomy is the treatment of choice for patients with chronic ITP who relapse after initial steroid taper.\n• Vaccination against encapsulated organisms (pneumococcus, meningococcus, H. influenzae) is required prior to splenectomy."
+  },
+  {
+    "id": 10,
+    "question": "It is your first day as an intern in the medicine ward. The senior resident tells you to check the platelet count of a patient who is being monitored for thrombocytopenia. He was started on a new medication the previous night. What drug was most likely prescribed?",
+    "options": [
+      "Phenytoin",
+      "Ampicillin",
+      "Abciximab",
+      "Amiodarone"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Abciximab is a GPIIb/IIIa inhibitor that can cause a precipitous drop in platelet count (drug-induced thrombocytopenia) within 24 hours of initial exposure due to naturally occurring antibodies cross-reacting with the drug-platelet complex."
+  },
+  {
+    "id": 11,
+    "question": "Patients with all of the following usually present with bleeding except:",
+    "options": [
+      "Heparin-induced thrombocytopenia",
+      "Drug-induced thrombocytopenia",
+      "Inherited thrombocytopenia",
+      "Infection-induced thrombocytopenia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Heparin-induced thrombocytopenia (HIT) is uniquely associated with an increased risk of thrombosis rather than bleeding.\n• HIT is caused by antibodies against the heparin-PF4 complex which activate platelets and lead to a hypercoagulable state 5–14 days after exposure."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following cannot be used in the treatment of patients with heparin-induced thrombocytopenia?",
+    "options": [
+      "Danaparoid",
+      "Lepirudin",
+      "Argatroban",
+      "Enoxaparin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Low molecular weight heparin (LMWH), such as enoxaparin, cannot be used to treat HIT because HIT antibodies cross-react with LMWH.\n• Treatment of HIT involves discontinuing heparin and administering non-heparin anticoagulants like direct thrombin inhibitors (argatroban, lepirudin, bivalirudin) or danaparoid."
+  },
+  {
+    "id": 13,
+    "question": "The CBC of a 33-year-old woman revealed a low platelet count. However, further evaluation revealed this to be an in vitro sampling error. Which of the following is the likely cause of this finding?",
+    "options": [
+      "EDTA",
+      "Sodium citrate",
+      "Heparin",
+      "Finger stick sample"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Pseudothrombocytopenia is an in vitro artifact caused by EDTA-dependent agglutinins in blood samples.\n• EDTA causes platelet clumping mediated by naturally occurring antibodies, leading to spuriously low automated platelet counts.\n• Confirmation requires collecting blood using sodium citrate or heparin tubes, or obtaining a fresh fingerstick sample."
+  },
+  {
+    "id": 14,
+    "question": "Which of the following is false regarding patients with Bernard-Soulier syndrome?",
+    "options": [
+      "Platelet aggregation tests with epinephrine and ADP are normal",
+      "Ristocetin aggregation test is normal",
+      "Peripheral smear shows large platelets",
+      "Mild thrombocytopenia is seen"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The ristocetin aggregation test is abnormal (no aggregation) in Bernard-Soulier syndrome because the GPIb-IX-V receptor (which binds vWF) is deficient.\n• Platelet aggregation with ADP, epinephrine, and collagen remains normal.\n• Peripheral smear characteristically shows giant platelets along with mild thrombocytopenia."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following is the most common inherited bleeding disorder?",
+    "options": [
+      "Hemophilia A",
+      "Hemophilia B",
+      "Immune thrombocytopenia purpura",
+      "Von Willebrand disease"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Von Willebrand disease (vWD) is the most common inherited bleeding disorder, caused by a deficiency or qualitative defect of von Willebrand factor (vWF)."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following is called autosomal hemophilia?",
+    "options": [
+      "Type 2M von Willebrand disease",
+      "Type 2N von Willebrand disease",
+      "Type 2A von Willebrand disease",
+      "Type 2B von Willebrand disease"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Type 2N von Willebrand disease is known as autosomal hemophilia because vWF has decreased affinity for Factor VIII, mimicking the clinical presentation of hemophilia A while being inherited in an autosomal recessive manner."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following patients has Heyde's syndrome?",
+    "options": [
+      "A man with aortic stenosis with gastrointestinal bleeding",
+      "A woman with aortic stenosis with intracranial bleed",
+      "A man with aortic regurgitation with gastrointestinal bleeding",
+      "A woman with aortic regurgitation with intracranial bleed"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Heyde's syndrome is characterized by the association of aortic stenosis and gastrointestinal bleeding due to angiodysplasia.\n• High shear stress across the stenotic valve degrades high-molecular-weight multimers of von Willebrand factor, leading to an acquired von Willebrand disease."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following laboratory findings is seen in a patient with von Willebrand's disease?",
+    "options": [
+      "Normal ristocetin aggregation test",
+      "Increased bleeding time",
+      "Increased prothrombin time",
+      "Decreased activated partial thromboplastin time"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Bleeding time is increased in von Willebrand's disease due to defective platelet adhesion combined with low Factor VIII levels.\n• Other laboratory findings include abnormal (decreased) ristocetin aggregation, prolonged aPTT, normal PT, and decreased vWF activity."
+  },
+  {
+    "id": 19,
+    "question": "A 28-year-old woman is being evaluated for prolonged bleeding following a tooth extraction. She also reports heavy bleeding during menses and recurrent gum bleeds. Labs show increased aPTT, normal PT, and increased bleeding time. Which of the following is the first-line treatment for this patient?",
+    "options": [
+      "Tranaxemic acid",
+      "Factor VIII concentrate",
+      "Von Willebrand factor concentrate",
+      "Desmopressin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical presentation and lab findings (increased aPTT, normal PT, increased bleeding time) point to von Willebrand's disease (vWD).\n• The preferred first-line treatment is desmopressin (DDAVP), which acts on endothelial V2 receptors to release vWD and factor VIII from storage sites.\n• DDAVP can be given intravenously or as an intranasal spray, with side effects including tachyphylaxis and hyponatremia.\n• VWF concentrate and factor VIII concentrate are reserved for severe disease or prior to major procedures."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following features is not seen in patients with Glanzmann's thrombasthenia?",
+    "options": [
+      "Abnormal platelet aggregation on adding ADP",
+      "Decreased platelet count",
+      "Normal von Willebrand factor levels",
+      "Normal platelet aggregation to ristocetin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Thrombocytopenia is not seen in Glanzmann's thrombasthenia; platelet count is normal.\n• Glanzmann's thrombasthenia is a primary defect of platelet function (aggregation) caused by a congenital absence of the GpIIb/IIIa receptor.\n• It presents with superficial mucocutaneous bleeding, normal platelet count, and single isolated platelets without clumping on peripheral smear.\n• ADP causes normal platelets to change shape and bind fibrinogen via GpIIb/IIIa; in Glanzmann's thrombasthenia, this receptor absence causes abnormal aggregation with ADP, while aggregation to ristocetin remains normal (dependent on GPIb and vWF)."
+  },
+  {
+    "id": 21,
+    "question": "A physician decides to start a patient with stroke on antiplatelet medication. All of the following drugs would be effective except:",
+    "options": [
+      "Clopidogrel",
+      "Ticlopidine",
+      "Ticagrelor",
+      "Pagoclone"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Pagoclone is an anxiolytic medication and is not an antiplatelet drug.\n• The thienopyridine drugs (clopidogrel, ticlopidine, prasugrel) and ticagrelor are ADP receptor or P2Y12 antagonists that inhibit ADP-mediated platelet aggregation.\n• Clopidogrel and prasugrel are prodrugs requiring activation by cytochrome P450 enzymes (CYP2C19 polymorphisms can cause reduced platelet inhibition).\n• Ticagrelor is a reversible drug with a shorter t1/2, does not require activation, and may cause mild, self-limited dyspnea."
+  },
+  {
+    "id": 22,
+    "question": "A 24-year-old woman underwent evaluation for bleeding manifestations and severe anemia. Investigations revealed combined autoimmune hemolytic anemia and idiopathic thrombocytopenic purpura. What is the likely diagnosis?",
+    "options": [
+      "Evans syndrome",
+      "May-Hegglin anomaly",
+      "Fechtner syndrome",
+      "Rosenthal syndrome"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Combined autoimmune hemolytic anemia (AIHA) and idiopathic thrombocytopenic purpura (ITP) is called Evans syndrome.\n• May-Hegglin anomaly and Fechtner syndrome are autosomal dominant hereditary conditions presenting with bleeding, sensorineural hearing loss, glomerulonephritis, and/or eye abnormalities, along with a moderately decreased platelet count.\n• Rosenthal syndrome or hemophilia C refers to factor XI deficiency."
+  },
+  {
+    "id": 23,
+    "question": "What is the most common side effect experienced by patients taking enteric-coated aspirin?",
+    "options": [
+      "Gastrointestinal symptoms",
+      "Aspirin sensitivity",
+      "Aspirin tolerance",
+      "Medication overuse headache"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The most common side effect of aspirin is gastrointestinal symptoms (e.g., dyspepsia, erosive gastritis, peptic ulcers with bleeding and perforation).\n• The use of enteric-coated aspirin does not reduce these GI side effects.\n• Aspirin irreversibly acetylates and inhibits platelet cyclooxygenase (COX)-1, reducing thromboxane A2 synthesis; at high doses, it also inhibits COX-2.\n• The risk of major bleeding increases 2-3 fold with aspirin, especially when used concurrently with other antiplatelets or anticoagulants, which can be mitigated by H. pylori eradication and proton pump inhibitors (PPIs)."
+  },
+  {
+    "id": 24,
+    "question": "Which of the following is incorrect about the mechanism of action of dipyridamole?",
+    "options": [
+      "Increases levels of cyclic AMP in platelets",
+      "Blocks the reuptake of adenosine",
+      "Inhibits phosphodiesterase-mediated cyclic AMP degradation",
+      "Increases intracellular adenosine levels"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Dipyridamole increases extracellular adenosine levels, not intracellular adenosine levels.\n• It is an antiplatelet drug that increases levels of cyclic AMP (cAMP) in platelets by blocking the reuptake of adenosine and inhibiting phosphodiesterase-mediated cAMP degradation.\n• This increase in cyclic AMP reduces intracellular levels of calcium, thereby inhibiting platelet activation and aggregation.\n• Dipyridamole is a weak antiplatelet used in combination with aspirin for the secondary prevention of stroke in patients with TIA."
+  },
+  {
+    "id": 25,
+    "question": "A 62-year-old man diagnosed with myocardial infarction is planned for percutaneous intervention. He was diagnosed with diabetic nephropathy 2 months ago. The cardiologist decides to start him on aspirin and an additional antiplatelet drug. Which of the following can be used for this patient?",
+    "options": [
+      "Abciximab only",
+      "Abciximab or eptifibatide",
+      "Tirofiban or eptifibatide",
+      "Tirofiban only"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Abciximab is safe to use in patients with renal impairment, unlike eptifibatide and tirofiban which undergo renal clearance.\n• GpIIb/IIIa receptor antagonists (abciximab, eptifibatide, tirofiban) are parenteral drugs used in the management of acute coronary syndrome.\n• Abciximab has a short plasma half-life (minutes) but a long platelet-bound half-life (days) and is cleared without renal elimination, making it the preferred agent in renal impairment.\n• Common side effects include immune-mediated thrombocytopenia and bleeding."
+  },
+  {
+    "id": 26,
+    "question": "Plasmapheresis is the mainstay of treatment in patients with which of the following?",
+    "options": [
+      "Autoimmune hemolytic anemia",
+      "Disseminated intravascular coagulation",
+      "Thrombotic thrombocytopenic purpura",
+      "Hemolytic uremic syndrome"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Plasmapheresis is the mainstay of treatment in patients with thrombotic thrombocytopenic purpura (TTP), providing the best response especially in patients with ADAMTS13 autoantibodies.\n• Plasmapheresis is continued until the normalization of platelet count and resolution of hemolysis for at least 2 days.\n• Autoimmune hemolytic anemia is primarily treated with glucocorticoids (first line), followed by rituximab and splenectomy.\n• Disseminated intravascular coagulation and hemolytic uremic syndrome are primarily managed with supportive care and treatment of the underlying cause."
+  },
+  {
+    "id": 27,
+    "question": "Which of the following is not seen in patients with thrombotic thrombocytopenic purpura?",
+    "options": [
+      "Hemolytic anemia",
+      "Focal neurological deficits",
+      "Venous thromboembolism",
+      "Elevated serum creatinine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Venous thromboembolism and large vessel arterial/venous thromboembolism are not seen in TTP; the condition is associated with microvascular thrombosis.\n• TTP is characterized by a pentad of clinical features: microangiopathic hemolytic anemia (MAHA), thrombocytopenia, renal failure, neurologic findings (headache, confusion, transient focal deficits), and fever.\n• It occurs due to deficiency or autoantibodies against ADAMTS13, which normally cleaves vWF multimers, leading to pathogenic platelet adhesion, aggregation, and microthrombi formation.\n• Large vessel thromboses are not a component of the classic TTP pentad."
+  },
+  {
+    "id": 28,
+    "question": "Which of the following is incorrect regarding patients with thrombotic thrombocytopenic purpura?",
+    "options": [
+      "Clinical features overlap with hemolytic uremic syndrome",
+      "PT and aPTT are prolonged",
+      "It is common in patients with HIV infection",
+      "It can be associated with use of quinine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• In patients with TTP, PT and aPTT are normal, as consumptive coagulopathy is not a feature (unlike DIC where PT and aPTT are prolonged due to consumption of clotting factors).\n• TTP and HUS are thrombotic microangiopathies with overlapping clinical features.\n• TTP can be primary (ADAMTS13 deficiency) or secondary (associated with conditions like HIV infection and drugs like quinine).\n• Microangiopathic hemolytic anemia and thrombocytopenia are key diagnostic hallmarks of TTP."
+  },
+  {
+    "id": 29,
+    "question": "What is the most common genetic abnormality seen in patients with recurrent history of venous thrombosis?",
+    "options": [
+      "Factor V Leiden mutation",
+      "Prothrombin mutation",
+      "Protein C deficiency",
+      "Antithrombin III deficiency"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Factor V Leiden mutation is the most common inherited cause of venous thrombosis (manifesting typically as deep vein thrombosis and pulmonary thromboembolism).\n• Inherited thrombophilias in decreasing order of prevalence include Factor V Leiden mutation, prothrombin mutation, protein C deficiency, protein S deficiency, and antithrombin III deficiency.\n• Acquired causes of hypercoagulability include surgery, malignancy, antiphospholipid syndrome, trauma, pregnancy, long-haul travel, obesity, and oral contraceptives."
+  },
+  {
+    "id": 30,
+    "question": "Which of the following qualitative platelet disorders are inherited as autosomal dominant?",
+    "options": [
+      "Glanzman thrombastenia",
+      "Bernard Soulier syndrome",
+      "Chediak-Higashi syndrome",
+      "Platelet storage pool syndrome"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Platelet storage pool disease (SPD) is an example of an autosomal dominant qualitative platelet disorder characterized by a deficiency of platelet granules causing secretion defects.\n• Bernard-Soulier syndrome, Glanzmann's thrombasthenia, and Chediak-Higashi syndrome are inherited as autosomal recessive traits.\n• Qualitative platelet disorders impair normal primary hemostasis despite normal or near-normal platelet counts."
+  }
+]

@@ -1,0 +1,159 @@
+[
+  {
+    "id": 1,
+    "question": "Coronaviruses are _____",
+    "options": [
+      "Naked helically symmetrical viruses",
+      "Enveloped icosahedrally symmetrical viruses",
+      "Enveloped helically symmetrical viruses",
+      "Variably enveloped viruses with a complex symmetry"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Coronaviruses are enveloped viruses with helical nucleocapsid symmetry.\n• They possess a single-stranded positive-sense RNA genome, which is the largest among RNA viruses.\n• Their lipid envelope makes them susceptible to lipid solvents and alcohol-based hand sanitizers."
+  },
+  {
+    "id": 2,
+    "question": "An elderly diabetic man presents with difficulty breathing, cough, and fever. He came back after visiting his son in New York, 10 days ago. His SpO2 is 89%. HRCT shows bilateral, multilobar ground-glass opacification. What is the receptor used by the likely causative organism to gain entry into the cells?",
+    "options": [
+      "Angiotensin-converting enzyme 1",
+      "Angiotensin-converting enzyme 2",
+      "Dipeptidylpeptidase 2",
+      "Dipeptidylpeptidase 4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The clinical presentation and HRCT findings of ground-glass opacities in a traveler are indicative of COVID-19 caused by SARS-CoV-2.\n• Angiotensin-converting enzyme 2 (ACE-2) serves as the functional receptor for SARS-CoV-2 entry into human cells.\n• ACE-2 is highly expressed on type 2 alveolar epithelial cells in the respiratory system, making them the primary target."
+  },
+  {
+    "id": 3,
+    "question": "Which viral structure determines the infectious nature and host specificity of SARS-CoV-2?",
+    "options": [
+      "2",
+      "1",
+      "4",
+      "3"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The spike protein determines the infectious nature and host specificity of SARS-CoV-2.\n• The S1 subunit is responsible for binding to the host cell receptor (ACE-2), while the S2 subunit drives membrane fusion.\n• Host proteases such as TMPRSS2 cleave and activate the spike protein to facilitate viral entry.",
+    "image": "/images/medicine/ch101_fig1.png"
+  },
+  {
+    "id": 4,
+    "question": "Which of the following scenarios is unlikely for transmission of SARS-CoV-2?",
+    "options": [
+      "A gym trainer transmitted the virus to his client following a sudden, involuntary cough.",
+      "A librarian got infected from a reader through the share and exchange of books.",
+      "A resident transmitted the virus to his neighbour who entered the same apartment lift after a few hours.",
+      "A thalassemic girl got infected following routine blood transfusion."
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Blood transfusion is not recognized as a mode of transmission for SARS-CoV-2.\n• Common transmission routes include droplet transmission through coughing or sneezing, fomite transmission via contaminated surfaces, and airborne transmission through aerosolized droplet nuclei."
+  },
+  {
+    "id": 5,
+    "question": "A relative of a COVID-19 positive man, who came in his contact yesterday, reported to the flu clinic. Within how many days is he most likely to develop the disease?",
+    "options": [
+      "7-14 days",
+      "2-3 weeks",
+      "1-3 weeks",
+      "1-14 days"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The incubation period for SARS-CoV-2 infection ranges widely from 1 to 14 days.\n• The median incubation period is typically around 4 to 6 days.\n• Incubation period represents the time from infection to the appearance of the first symptom."
+  },
+  {
+    "id": 6,
+    "question": "Covid 19 outbreak is a type of which of the following kinds of the epidemic?",
+    "options": [
+      "Propagated epidemic",
+      "Point source, single exposure",
+      "Point source, multiple exposures",
+      "Slow epidemic"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The COVID-19 outbreak is a classic example of a propagated epidemic.\n• A propagated epidemic results from person-to-person transmission of the infectious agent over a prolonged period.\n• Other examples of propagated epidemics include hepatitis A and polio."
+  },
+  {
+    "id": 7,
+    "question": "What is not included in the definition of a suspect case of SARS-CoV-2?",
+    "options": [
+      "Myalgia",
+      "Coryza",
+      "Altered mental status",
+      "Convulsions"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Convulsions are not included as a standard defining symptom for a suspect case of SARS-CoV-2.\n• Suspect case criteria include acute onset of fever and cough, or acute onset of any 3 or more symptoms including fatigue, headache, myalgia, sore throat, coryza, dyspnea, nausea, vomiting, diarrhea, or altered mental status."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following is not considered a probable case of SARS-CoV-2?",
+    "options": [
+      "An asymptomatic contact of a probable case with a positive COVID-19 rapid antigen test.",
+      "A person with acute onset fever and cough who is a contact of a confirmed case.",
+      "A suspect case with positive chest radiological findings suggestive of COVID-19 disease.",
+      "A person with recent onset of anosmia or ageusia in the absence of any other identified cause."
+    ],
+    "correctAnswer": 0,
+    "explanation": "• An asymptomatic contact of a probable case with a positive rapid antigen test is considered a confirmed case, not a probable case.\n• Probable cases include patients meeting clinical criteria with epidemiologic links, suspect cases with chest imaging findings, or patients presenting with unexplained anosmia/ageusia."
+  },
+  {
+    "id": 9,
+    "question": "Which of the following people would you not classify as a high risk contact of SARS-CoV2?",
+    "options": [
+      "A family member who lives in the same household as the patient",
+      "A doctor who examined the patient with a surgical mask and gloves",
+      "A passenger in the same bus as a symptomatic patient for 6 hours and the patient later tested positive",
+      "A sanitary worker who cleaned the linens of the patient"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A passenger traveling in the same environment without significant or close contact exposure is classified as a low-risk contact.\n• High-risk contacts include household members, healthcare workers examining patients without proper PPE, individuals touching body fluids, and people handling contaminated linens without precautions."
+  },
+  {
+    "id": 10,
+    "question": "You would classify all of the following patients as having major risk factors for severe COVID-19 except:",
+    "options": [
+      "A 19 year old female undergoing dialysis for CKD",
+      "A 49 year old male who has recently undergone liver transplantation",
+      "A 42 year old man who had malaria 2 months ago",
+      "A 65 year old male with no comorbidities"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A middle-aged man with a history of malaria two months ago is not considered at major risk for severe COVID-19.\n• Major risk factors for severe COVID-19 include advanced age (>60 years), chronic kidney disease, immunosuppression (such as post-transplantation), diabetes, cardiovascular disease, and chronic lung disease."
+  },
+  {
+    "id": 11,
+    "question": "A woman presents with breathlessness and hemoptysis since yesterday. Examination findings are given below. CT scan shows localised ground-glass opacity in the left posterior lobe of the lung. What is the likely diagnosis?",
+    "options": [
+      "Tuberculosis",
+      "Necrotising pneumonia",
+      "Viral pneumonitis",
+      "Invasive aspergillosis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical scenario and CT findings of localized ground-glass opacity along with breathlessness and fever are suggestive of viral pneumonitis due to COVID-19.\n• Hemoptysis is recognized as one of the atypical manifestations of COVID-19."
+  },
+  {
+    "id": 12,
+    "question": "What is the most common lung pathology seen during the autopsy of COVID-19 patients?",
+    "options": [
+      "Pulmonary infarction",
+      "Endothelial injury",
+      "Diffuse alveolar damage",
+      "Fibrin clots"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Diffuse alveolar damage (DAD) is the most common lung pathology noted in autopsies of COVID-19 patients.\n• Other histopathological changes include hyaline membrane formation, desquamation of pneumocytes, and fibrin deposits in the lungs.\n• DAD is characteristic of acute respiratory distress syndrome (ARDS) seen in severe viral pneumonias."
+  },
+  {
+    "id": 13,
+    "question": "You are posted as an intern in casualty. An elderly 60-year-old man is brought to you with complaints of chest pain. He has tested positive for COVID. Which of the following features will prompt you to get this patient admitted to dedicated COVID Health Centre?",
+    "options": [
+      "A & B only",
+      "A, B, C & E only",
+      "A, B & C only",
+      "A, B, C, D & E"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Clinical criteria for admission under dedicated COVID health facilities typically encompass multiple parameters representing moderate to severe illness.\n• Options A, B, C, and E form the established clinical criteria for ward admission in COVID-19 management guidelines."
+  }
+]

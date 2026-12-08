@@ -1,0 +1,338 @@
+[
+  {
+    "id": 1,
+    "question": "Physiological calcification is seen in all of the structures except:",
+    "options": [
+      "Pineal gland",
+      "Habenular commissure",
+      "Dura",
+      "Red nucleus"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Physiological calcification is not seen in the red nucleus.\n• Common sites of physiological intracranial calcification include the pineal gland, habenular commissure, choroid plexus, basal ganglia, and dura (falx/tentorium)."
+  },
+  {
+    "id": 2,
+    "question": "Basal ganglia calcification can be seen on imaging of patients with all of the following conditions, except:",
+    "options": [
+      "Hypoparathyroidism",
+      "Hypothyroidism",
+      "Hemochromatosis",
+      "Carbon monoxide poisoning"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Basal ganglia calcification is not a feature of hemochromatosis.\n• Causes of pathological basal ganglia calcification include endocrinopathies (hypoparathyroidism, pseudohypoparathyroidism, hypothyroidism), vasculitis (e.g., SLE), mitochondrial disorders, infections (TORCH, HIV, Brucellosis), radiation, chemotherapy, and carbon monoxide or lead poisoning."
+  },
+  {
+    "id": 3,
+    "question": "Patients with which of the following conditions are likely to have calcified lesions on CT head?",
+    "options": [
+      "2, 4 and 5 only",
+      "3, 4 and 5 only",
+      "4 and 5 only",
+      "1, 2, 3 and 5 only"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Common calcified brain lesions include oligodendrogliomas (up to 90%), choroid plexus tumours, ependymomas, central neurocytomas, meningiomas, craniopharyngiomas, teratomas, and chordomas.\n• Common hemorrhagic lesions prone to calcification or high-density appearances include glioblastoma multiforme, oligodendroglioma, and metastases (melanoma, lung, breast)."
+  },
+  {
+    "id": 4,
+    "question": "A cystic lesion in the suprasellar region with calcification is seen on the MRI. What is the most likely diagnosis?",
+    "options": [
+      "Craniopharyngioma",
+      "Pituitary adenoma",
+      "Meningioma",
+      "Oligodendroglioma"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A cystic suprasellar lesion with calcification is classic for a craniopharyngioma.\n• Craniopharyngiomas arise from remnants of Rathke's pouch near the pituitary stalk and often extend into the suprasellar cistern.\n• Pituitary adenomas are sellar region tumors; macroadenomas can show a snowman appearance but lack typical calcifications.\n• Meningiomas are extra-axial dural-based masses typically without cystic suprasellar presentation.\n• Oligodendrogliomas are cerebral hemispheric tumors showing CT calcifications up to 90%."
+  },
+  {
+    "id": 5,
+    "question": "Bracket calcification on skull X-Ray is seen in which of the following conditions?",
+    "options": [
+      "Tuberous sclerosis",
+      "Sturge Weber syndrome",
+      "Lipoma of corpus callosum",
+      "Meningioma"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Lipoma of the corpus callosum typically shows characteristic 'bracket' or curvilinear calcification on skull X-ray.\n• Intracranial lipomas are congenital malformations associated with dysgenesis of the corpus callosum and are classified into tubulo-nodular and curvilinear types.\n• Tuberous sclerosis shows subependymal calcified hamartomas.\n• Sturge-Weber syndrome shows 'tram-track' cortical gyral calcification.\n• Meningioma X-rays can show focal hyperostosis, increased vascular markings, and calcification."
+  },
+  {
+    "id": 6,
+    "question": "What is the probable diagnosis based on the image of the scan given below?",
+    "options": [
+      "Pituitary apoplexy",
+      "Pituitary macroadenoma",
+      "Rathke cleft cyst",
+      "Craniopharyngioma"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The given MRI demonstrates a craniopharyngioma, a suprasellar tumor arising from Rathke's pouch remnants.\n• Craniopharyngiomas have adamantinomatous (common in children with wet keratin and calcifications) and papillary (common in adults) variants.\n• They are large, heterogeneous tumors containing solid and cystic components filled with machine-oil-like fluid.\n• Clinical features include headaches, visual abnormalities (bitemporal hemianopia), and endocrine deficiencies.\n• Pituitary macroadenoma may show a 'snowman' or 'figure of eight' appearance due to diaphragma sellae indentation, but calcification is uncommon.",
+    "image": "/images/radiology/ch8_fig1.png"
+  },
+  {
+    "id": 7,
+    "question": "A 7-year-old boy is brought to the pediatric OPD by his parents with a history of headache, dizziness, and unsteady gait. Based on the provided scan image, what is the most likely diagnosis?",
+    "options": [
+      "Astrocytoma",
+      "Medulloblastoma",
+      "Ependymoma",
+      "Craniopharyngioma"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Medulloblastoma is the most common malignant brain tumor of childhood, arising exclusively in the cerebellum.\n• On CT/MRI, it typically appears as a hyperdense/iso- to hypointense midline mass in the vermis adjoining the roof of the 4th ventricle, causing hydrocephalus.\n• DWI shows restricted diffusion, and MR spectroscopy shows a reduced NAA peak with an increased choline-to-creatine ratio.\n• Management includes surgical resection, craniospinal radiotherapy (for age >3 years), and chemotherapy.",
+    "image": "/images/radiology/ch8_fig2.png"
+  },
+  {
+    "id": 8,
+    "question": "A 40-year-old woman presented with recurrent headaches. MRI shows the following finding. What is the most likely diagnosis?",
+    "options": [
+      "Astrocytoma",
+      "Meningioma",
+      "Pituitary adenoma",
+      "Acoustic Schwannoma"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Meningiomas are extra-axial dural-based tumors arising from meningocytes or arachnoid cap cells, showing female predominance and progesterone receptor expression.\n• On T1/T2 weighted MRI, typical meningiomas are iso-intense to grey matter and demonstrate avid contrast enhancement.\n• They classically exhibit the 'CSF vascular cleft sign', which is a rim of CSF and vessels separating the mass from the underlying brain parenchyma.\n• The 'dural tail sign' shows linear dural enhancement extending beyond the tumor base.",
+    "image": "/images/radiology/ch8_fig3.png"
+  },
+  {
+    "id": 9,
+    "question": "Which of the following findings would you not see on the skull X-ray of a patient with meningioma?",
+    "options": [
+      "Calcification",
+      "Hyperostosis",
+      "Increased vascular markings",
+      "Erosion"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Bone erosion is not a typical X-ray feature of meningioma; rather, meningiomas cause local hyperostosis (thickening of the skull bone).\n• Other skull X-ray findings in meningioma include prominent frontal vascular markings due to tumor hypervascularity and calcification."
+  },
+  {
+    "id": 10,
+    "question": "A 65-year-old man has been experiencing worsening headaches and new-onset seizures. MRI with contrast was done and is given below. What is the most likely diagnosis?",
+    "options": [
+      "Glioblastoma",
+      "Ependymoma",
+      "Meningioma",
+      "Acoustic schwannoma"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Glioblastoma is a high-grade (WHO IV) malignant astrocytoma that frequently crosses the corpus callosum into both frontal lobes, creating the classic 'butterfly glioma' appearance.\n• Post-contrast MRI demonstrates a large, heterogeneous, ring-enhancing mass crossing the midline via white matter tracts.\n• It is the second most common adult primary intracranial neoplasm with a very poor prognosis.",
+    "image": "/images/radiology/ch8_fig4.png"
+  },
+  {
+    "id": 11,
+    "question": "A 7-year-old girl presents with progressive ataxia and symptoms of increased intracranial tension, including headaches and vomiting. MR spectroscopy is performed, as shown below. Based on the findings, what is the most likely diagnosis?",
+    "options": [
+      "Glioma",
+      "Tuberculoma",
+      "Canavan disease",
+      "Lymphoma"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical presentation and MR spectroscopy showing an elevated choline peak are diagnostic of a glioma.\n• MR spectroscopy provides non-invasive metabolic tissue information; gliomas typically display an elevated choline peak (indicating membrane synthesis and high cellularity) alongside decreased NAA and creatine.\n• Tuberculomas typically show lipid peaks, while Canavan disease shows marked NAA increase.",
+    "image": "/images/radiology/ch8_fig5.png"
+  },
+  {
+    "id": 12,
+    "question": "A patient is found to have a cerebellopontine angle mass. The differential diagnosis can include all except:",
+    "options": [
+      "Meningioma",
+      "Acoustic schwannoma",
+      "Tuberculoma",
+      "Epidermoid cyst"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Tuberculoma is not a common cause of cerebellopontine (CP) angle mass.\n• The most common CP angle tumor is acoustic schwannoma (approx 90%).\n• Other CP angle tumors follow the mnemonic SAME: Schwannoma (8th nerve), Aneurysm/arachnoid cyst, Meningioma/metastases, and Epidermoid/ependymoma cysts."
+  },
+  {
+    "id": 13,
+    "question": "A 60-year-old woman presented with hearing loss and tinnitus. MRI was done and showed the following finding. What is the most probable diagnosis?",
+    "options": [
+      "Otosclerosis",
+      "Meniere's disease",
+      "Acoustic schwannoma",
+      "Glioblastoma"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Acoustic schwannoma (vestibular schwannoma) is the most common tumor of the cerebellopontine angle, accounting for about 90% of cases.\n• It typically extends into the internal acoustic meatus and can create an 'ice cream cone' appearance on imaging.\n• Bilateral acoustic schwannomas are highly characteristic of neurofibromatosis type 2 (NF2).\n• Contrast-enhanced MRI is the diagnostic imaging modality of choice.",
+    "image": "/images/radiology/ch8_fig6.png"
+  },
+  {
+    "id": 14,
+    "question": "Snowman or figure of eight appearance as shown in this MRI is seen in which of the following conditions?",
+    "options": [
+      "Ependymoma",
+      "Craniopharyngioma",
+      "Vestibular Schwannomma",
+      "Pituitary adenoma"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• A snowman or figure-of-eight appearance on sagittal post-contrast MRI is characteristic of a pituitary macroadenoma (>1 cm).\n• This appearance is caused by the constriction/indentation of the tumor by the diaphragma sellae as it extends superiorly into the suprasellar cistern.\n• Pituitary adenomas are the most common sellar region tumors.",
+    "image": "/images/radiology/ch8_fig7.png"
+  },
+  {
+    "id": 15,
+    "question": "In which of the following conditions is the 'salt and pepper' sign observed?",
+    "options": [
+      "Meningioma",
+      "Schwannoma",
+      "Paraganglioma",
+      "Ependymoma"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The 'salt and pepper' sign is a highly sensitive and specific MRI sign for head and neck paragangliomas.\n• 'Salt' represents foci of subacute hemorrhage (high T1 signal), and 'pepper' represents multiple flow voids from hypervascular tumor vessels (low T1 signal)."
+  },
+  {
+    "id": 16,
+    "question": "Myelography of a patient showed expansion of the contrast-filled space. This finding is seen in which of the following conditions?",
+    "options": [
+      "Intramedullary tumor",
+      "Intradural extramedullary tumor",
+      "Spinal dysraphism",
+      "Extradural tumor"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Expansion of the contrast-filled subarachnoid space (widening of the CSF space) on myelography is characteristic of intradural extramedullary tumors (e.g., neurofibroma, meningioma), often showing a meniscus-like appearance.\n• Intramedullary tumors lead to cord expansion and a 'trouser leg' appearance on myelography."
+  },
+  {
+    "id": 17,
+    "question": "A 50 -year-old woman presents with a gradual loss of visual acuity in the right eye. A CT head post-contrast reveals thickening of the optic nerve-sheath complex with a tram-track appearance. What is the most likely diagnosis?",
+    "options": [
+      "Optic nerve sheath meningioma",
+      "Optic nerve glioma",
+      "Retinoblastoma",
+      "Optic neuritis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A tram-track sign on post-contrast CT or MRI of the orbit is characteristic of optic nerve sheath meningioma, a benign tumor arising from arachnoid cap cells.\n• It is most commonly seen in middle-aged women, with bilateral cases linked to NF2.\n• Optic nerve gliomas typically show fusiform enlargement rather than the characteristic tram-track calcification/enhancement pattern of meningiomas."
+  },
+  {
+    "id": 18,
+    "question": "A 50-year-old male presented with cognitive deficit, involuntary hand and finger movements, and muscle incoordination. The MRI image is given below. What is the probable diagnosis?",
+    "options": [
+      "Huntington's disease",
+      "Wilson's disease",
+      "Creutzfeldt-Jakob disease",
+      "Parkinson's disease"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Huntington's disease presents with bilateral caudate nuclei atrophy and compensatory lateral ventricle dilation ('boxcar ventricles') on coronal T1-weighted MRI.\n• It is an autosomal-dominant neurodegenerative disorder caused by CAG trinucleotide repeat expansion in the HTT gene on chromosome 4p, typically affecting young adults with choreiform movements and dementia.",
+    "image": "/images/radiology/ch8_fig8.png"
+  },
+  {
+    "id": 19,
+    "question": "A 25-year-old man presented with personality changes, abnormal movements, jaundice and pruritus. MRI of the brain was taken and is given below. What is the probable diagnosis?",
+    "options": [
+      "Wilson's disease",
+      "Huntington's disease",
+      "Hemochromatosis",
+      "Sarcoidosis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Wilson's disease is an autosomal recessive disorder due to ATP7B gene mutation, causing excess copper deposition.\n• Brain MRI shows characteristic 'giant panda face sign' in the midbrain.\n• Other features include hypointense superior colliculus, hyperintense tegmentum, and normal substantia nigra pars reticulata.",
+    "image": "/images/radiology/ch8_fig9.png"
+  },
+  {
+    "id": 20,
+    "question": "A 35-year-old woman presented with tingling and numbness of upper and lower limb extremities. The MRI image is shown below. What is the diagnosis?",
+    "options": [
+      "Wilson's disease",
+      "Multiple sclerosis",
+      "Multiple system atrophy",
+      "Progressive multifocal leukoencephalopathy"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Clinical presentation and MRI findings of ovoid hyperintense demyelinating plaques oriented perpendicular to ventricles (Dawson fingers) are characteristic of multiple sclerosis (MS).\n• MS is an autoimmune demyelinating disease affecting central nervous system white matter.\n• Diagnosis is best made on FLAIR and T2-weighted MRI scans.",
+    "image": "/images/radiology/ch8_fig10.png"
+  },
+  {
+    "id": 21,
+    "question": "The hot cross bun sign on MRI would be seen in patients with which of the following conditions?",
+    "options": [
+      "Multiple system atrophy type C",
+      "Multiple system atrophy type P",
+      "Progressive supranuclear palsy",
+      "Bovine spongiform encephalopathy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The hot cross bun sign on MRI represents cruciform pontine hyperintensity due to selective neuronal loss and gliosis of transverse pontocerebellar fibres.\n• It is most commonly seen in multiple system atrophy-cerebellar type (MSA-C).\n• MSA is a neurodegenerative disorder classified into cerebellar (MSA-C) and parkinsonian (MSA-P) variants."
+  },
+  {
+    "id": 22,
+    "question": "Owl's eye sign on T2 MRI is seen in which of the following conditions?",
+    "options": [
+      "Tuberculous meningitis",
+      "Multiple system atrophy type C",
+      "Progressive supranuclear palsy",
+      "Central pontine myelinolysis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Owl's eye sign is a characteristic radiological finding seen on T2 MRI in central pontine myelinolysis (osmotic demyelination syndrome).\n• It occurs due to rapid correction of severe hyponatremia leading to osmotic stress and non-inflammatory demyelination at the base of the pons.\n• The finding represents sparing of peripheral pontine fibers and descending corticospinal tracts."
+  },
+  {
+    "id": 23,
+    "question": "During MRI brain scan of a patient, the radiologist notices the absence of swallow tail appearance. What is the likely diagnosis?",
+    "options": [
+      "Wilson's disease",
+      "Progressive supranuclear palsy",
+      "Multiple systems atrophy",
+      "Parkinson's disease"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The absence of the swallow tail sign on high-resolution T2/SWI MRI is suggestive of Parkinson's disease.\n• The normal swallow tail appearance corresponds to the nigrosome-1 within the substantia nigra.\n• Loss of this hyperintense signal reflects neurodegeneration and depletion in Parkinson's disease."
+  },
+  {
+    "id": 24,
+    "question": "A 28-year-old man presented with a headache and new-onset seizures. There is history of consumption of pork. MRI was taken and given below. What is the most likely diagnosis?",
+    "options": [
+      "Neurocysticercosis",
+      "Tuberculoma",
+      "Primary CNS lymphoma",
+      "Brain abscess"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Neurocysticercosis is caused by encysted larvae of the pork tapeworm Taenia solium, typically transmitted via contaminated food or water.\n• MRI brain often reveals a cyst with a dot sign, which represents an eccentrically placed scolex within the parasitic cyst.\n• Clinical manifestations frequently include seizures, headaches, and increased intracranial pressure.",
+    "image": "/images/radiology/ch8_fig11.png"
+  },
+  {
+    "id": 25,
+    "question": "Which of the following may not present with a ring-enhancing lesion on imaging?",
+    "options": [
+      "Tuberculoma",
+      "Toxoplasmosis",
+      "Brain abscess",
+      "Primary CNS lymphoma"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Primary CNS lymphomas usually present as homogeneously enhancing solid masses on imaging.\n• In immunocompromised patients (such as those with HIV), lymphomas can occasionally show ring-like enhancement.\n• Tuberculomas, toxoplasmosis, and brain abscesses characteristically present with classic ring enhancement."
+  },
+  {
+    "id": 26,
+    "question": "The given MRI finding is seen in which of the following conditions?",
+    "options": [
+      "Sporadic Creutzfeldt-Jakob disease",
+      "Variant Creutzfeldt-Jakob disease",
+      "Familial Creutzfeldt-Jakob disease",
+      "Iatrogenic Creutzfeldt-Jakob disease"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The provided MRI demonstrates the cortical ribbon sign, which is indicative of sporadic Creutzfeldt-Jakob disease (sCJD).\n• Creutzfeldt-Jakob disease is a fatal transmissible spongiform encephalopathy caused by prions (PrPSc accumulation).\n• Imaging typically shows hyperintensities along the cerebral cortical gyri and basal ganglia on DWI/FLAIR sequences.",
+    "image": "/images/radiology/ch8_fig12.png"
+  },
+  {
+    "id": 27,
+    "question": "A T2 weighted MRI was done for a child who presented with delayed milestones. It showed hyperintensity in frontal white matter with bilateral and symmetrical involvement. What is the likely diagnosis?",
+    "options": [
+      "Canavan disease",
+      "Alexander's disease",
+      "X linked adrenoleukodystrophy",
+      "Metachromatic leukodystrophy"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Alexander disease is a leukodystrophy characterized on T2-weighted MRI by prominent hyperintensity in the frontal white matter with bilateral symmetrical involvement.\n• It is an inherited neurodegenerative disorder primarily affecting myelin integrity.\n• Typically progresses posteriorly to involve parietal white matter and internal/external capsules, often with cyst formation."
+  }
+]

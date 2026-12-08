@@ -1,0 +1,77 @@
+[
+  {
+    "id": 1,
+    "question": "Which method of measurement of scoliosis has been depicted in the image given below?",
+    "options": [
+      "Cobb's angle",
+      "Baumann's angle",
+      "Ferguson angle",
+      "Bohler's angle"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The given image shows Cobb's angle used to measure the spinal curvature in scoliosis.\n• Cobb's angle is measured by drawing perpendiculars from the superior end-vertebra and inferior end-vertebra of the curve.\n• A Cobb's angle greater than 10 degrees is diagnostic of scoliosis.",
+    "image": "/images/pyqs/ch247_fig1.png"
+  },
+  {
+    "id": 2,
+    "question": "A 30-year-old woman developed a tumor at the knee joint. Biopsy-image is given below. What is the most likely condition?",
+    "options": [
+      "Osteosarcoma",
+      "Ewing's sarcoma",
+      "Giant cell tumour",
+      "Osteoblastoma"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The biopsy image demonstrates multinucleated osteoclast-like giant cells with scattered mononuclear cells.\n• This histology is characteristic of a giant cell tumor (GCT) or osteoclastoma.\n• GCT typically affects young adults between 20 to 40 years, predominantly at the epiphysis of long bone ends like the distal femur and proximal tibia.",
+    "image": "/images/pyqs/ch247_fig2.png"
+  },
+  {
+    "id": 3,
+    "question": "A patient presented with pain in the hand. The joints involved were proximal interphalangeal joint, distal interphalangeal joint and first carpometacarpal joint. The wrist and metacarpophalangeal joints were spared. What is the likely diagnosis?",
+    "options": [
+      "Osteoarthritis",
+      "Rheumatoid arthritis",
+      "Psoriatic arthritis",
+      "Pseudogout"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Involvement of the DIP, PIP, and first carpometacarpal joints with sparing of the MCP and wrist joints is classic for osteoarthritis of the hand.\n• Nodules at the DIP joints are known as Heberden's nodes, while those at the PIP joints are Bouchard's nodes."
+  },
+  {
+    "id": 4,
+    "question": "A 55 year old female complains of lower backache. The radiographic image of her lumbosacral spine is given below. What is the probable diagnosis?",
+    "options": [
+      "Osteoporosis",
+      "Ankylosing spondylitis",
+      "Diffuse idiopathic skeletal hyperostosis",
+      "Renal osteodystrophy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The lumbosacral spine radiograph shows ballooning of disc spaces and a biconcave 'codfish' appearance of the vertebral bodies.\n• These are classic radiological findings of osteoporosis due to decreased bone mass and vertebral collapse.\n• DEXA scan is the investigation of choice for diagnosis, with a T-score of -2.5 or less indicating osteoporosis.",
+    "image": "/images/pyqs/ch247_fig3.png"
+  },
+  {
+    "id": 5,
+    "question": "A maid is playing with a child by spinning him while holding his hands. A few hours later, the child starts crying, does not use his arm, and does not let anybody touch him. What is the possible diagnosis?",
+    "options": [
+      "Pulled elbow",
+      "Olecranon fracture",
+      "Fracture head of radius",
+      "Elbow dislocation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The clinical history of axial traction on a pronated arm while swinging a child is characteristic of a pulled elbow (nursemaid's elbow).\n• It involves the subluxation or dislocation of the radial head over the annular ligament.\n• Treatment involves reduction via prompt supination and flexion or hyperpronation maneuver."
+  },
+  {
+    "id": 6,
+    "question": "A patient was admitted to ICU 48 hours after the fracture of the femur. The saturation of oxygen in the rebreathing unit was 100% but his SpO2 remained 60%. The patient was in a state of confusion. Chest radiograph showed lung fields to be clear. What is the most likely diagnosis?",
+    "options": [
+      "Pulmonary embolism",
+      "Fat embolism",
+      "ARDS",
+      "Occult pneumothorax"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The presentation of reduced SpO2, confusion, and petechiae within 72 hours following a long bone fracture suggests fat embolism syndrome.\n• Fat globules from the bone marrow cause microvascular occlusion leading to hypoxemia and neurological symptoms despite clear lung fields initially.\n• Management is primarily supportive with oxygen therapy and early stabilization of the fracture."
+  }
+]

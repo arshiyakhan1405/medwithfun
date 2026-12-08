@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following is not a low-flow variable performance device?",
+    "options": [
+      "Nasal cannula",
+      "Non-rebreathing mask",
+      "Nasal mask",
+      "Anaesthetic bag"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Anaesthetic bags are high-flow fixed performance systems where delivered FiO2 is not affected by patient breathing patterns.\n• Nasal cannula, non-rebreathing masks, and nasal masks are low-flow variable performance systems whose delivered FiO2 varies with breathing patterns."
+  },
+  {
+    "id": 2,
+    "question": "What is the maximum percentage of oxygen that can be delivered via nasal cannula?",
+    "options": [
+      "100 %",
+      "90 %",
+      "40 %",
+      "10 %"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• A nasal cannula is a low-flow variable performance oxygen delivery system.\n• It can achieve a maximum inspired oxygen concentration of 40-50% if flow rates are greater than 10L/min for short periods.\n• Flow rates greater than 5 L/min are generally poorly tolerated due to mucosal drying and crusting."
+  },
+  {
+    "id": 3,
+    "question": "In which of the following situations should nasal cannula be avoided?",
+    "options": [
+      "Requiring inspiratory oxygen flow rate of 45 L/min",
+      "Minute ventilation of 8 L/min",
+      "Respiratory rate at 15 breaths/min",
+      "Tidal volume less than 0.8 L"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A nasal cannula is unsuited for patients requiring high FiO2 or inspiratory oxygen flow rates greater than 40 L/min.\n• Indications for nasal cannula include minute ventilation < 8-10 L/min, breathing frequencies < 20 breaths/min, and tidal volumes < 0.8 L."
+  },
+  {
+    "id": 4,
+    "question": "What is the maximum oxygen concentration delivered by a venturi mask?",
+    "options": [
+      "20%",
+      "40%",
+      "60%",
+      "100%"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Venturi mask is a high-flow, fixed-performance oxygen delivery system.\n• The highest oxygen concentration delivered is 60% at a flow rate of 15 L/min using the green valve.\n• It is highly useful in COPD patients where controlled oxygenation is critical."
+  },
+  {
+    "id": 5,
+    "question": "An 18-year-old boy is rushed to the emergency department after having choked on a bone while eating. He is responsive but unable to speak. What is to be done next?",
+    "options": [
+      "Bag and mask ventilation",
+      "Endoscopic removal",
+      "Deliver 5 backslaps and 5 chest compressions",
+      "Perform Heimlich maneuver"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• In a responsive child (> 1 year old) or adult with a severe foreign body airway obstruction, the first step is the Heimlich maneuver involving abdominal thrusts.\n• If the patient becomes unresponsive, immediately start CPR.\n• Backslaps and chest compressions are reserved for responsive infants."
+  },
+  {
+    "id": 6,
+    "question": "In an intubated patient, after what duration of endotracheal intubation will you need to perform a tracheostomy?",
+    "options": [
+      "2 hours",
+      "2 days",
+      "2 weeks",
+      "2 months"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Tracheostomy is typically performed in an intubated patient after 2-3 weeks.\n• Leaving an orotracheal or nasotracheal tube in situ for longer than 2-3 weeks risks subglottic stenosis.\n• Early tracheostomy reduces pneumonia incidence, duration of mechanical ventilation, and hospital stay in major head injuries."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following is not an indication for mechanical ventilation?",
+    "options": [
+      "Arterial oxygen tension < 50 mm Hg",
+      "Arterial CO2 tension < 50 mm Hg",
+      "Tidal volume < 5 ml/kg",
+      "Vital capacity < 15 ml/kg"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Arterial CO2 tension > 50 mm Hg (in the absence of metabolic alkalosis) is an indication, whereas < 50 mm Hg is normal or hypocapnic.\n• Direct measured indications include PaO2 < 50 mm Hg on room air and PaCO2 > 50 mm Hg.\n• Mechanical indices include tidal volume < 5 ml/kg, vital capacity < 15 ml/kg, and maximum inspiratory force < -25 cm H2O."
+  },
+  {
+    "id": 8,
+    "question": "Which of the following is associated with respiratory alkalosis?",
+    "options": [
+      "Assisted control mode ventilation",
+      "Controlled mandatory",
+      "Pressure controlled",
+      "SIMV"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Assist Control Mode Ventilation (ACMV) can cause potential hyperventilation leading to respiratory alkalosis due to ventilator-delivered breaths matching patient triggers.\n• Other disadvantages include barotrauma and volutrauma."
+  },
+  {
+    "id": 9,
+    "question": "You are planning to wean a patient off mechanical ventilation. Which of the following is not a criterion to do so?",
+    "options": [
+      "Tidal volume of 5 ml/kg",
+      "Vital capacity of 5 ml/kg",
+      "Minute ventilation of 10L/min",
+      "Inspiratory pressure of -25 cm H 2 O"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Weaning off mechanical ventilation is indicated when vital capacity is > 10 ml/kg.\n• A vital capacity of 5 ml/kg is too low and indicates inadequate respiratory reserve for successful weaning."
+  },
+  {
+    "id": 10,
+    "question": "Following a road traffic accident, an unresponsive young man was brought to the emergency room. In order to declare him as brain dead, which of the following criteria can be used?",
+    "options": [
+      "2, 3 and 5",
+      "1, 2 and 4",
+      "1, 3 and 5",
+      "2, 3 and 4"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Brain death criteria include coma, absent motor activity (no decerebrate or decorticate posturing), and absent brainstem reflexes (including pupillary, corneal, vestibulo-cochlear, and gag/cough reflexes).\n• Absent spinal cord reflexes and decorticate posturing do not preclude brain death, as spinal cord reflexes below C1 may still be preserved."
+  }
+]

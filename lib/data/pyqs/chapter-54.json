@@ -1,0 +1,195 @@
+[
+  {
+    "id": 1,
+    "question": "A female patient on oral contraceptive pills (OCP) was diagnosed to have tuberculosis and started on antitubercular therapy (ATT). She was advised to use an additional barrier method of contraception. What is the reason for this advice?",
+    "options": [
+      "Teratogenic",
+      "Failure of ATT",
+      "Rifampicin decreases OCP metabolism",
+      "Rifampicin induces OCP metabolism and cause failure"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Rifampicin is a potent CYP450 enzyme inducer.\n• When given alongside oral contraceptive pills, it increases OCP metabolism, leading to decreased hormone levels and contraceptive failure.\n• Patients on ATT and OCPs must use alternative or additional barrier contraception."
+  },
+  {
+    "id": 2,
+    "question": "A 35-year-old chronic hypertensive woman visits the outpatient department for pre-conceptional counseling. Which of the following anti-hypertensives should she discontinue?",
+    "options": [
+      "Labetalol",
+      "Calcium channel blockers",
+      "Angiotensin-converting enzyme inhibitors",
+      "Alpha methyldopa"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• ACE inhibitors are teratogenic and should be discontinued during pregnancy or pre-conceptional planning.\n• They cause fetal abnormalities, oligohydramnios, renal hypoplasia, and growth restriction.\n• Safe alternatives in pregnancy include Labetalol, Methyldopa, and Nifedipine."
+  },
+  {
+    "id": 3,
+    "question": "A pregnant woman was prescribed indomethacin. Which of the following effects does the drug have on the fetus?",
+    "options": [
+      "Premature closure of ductus arteriosus",
+      "Keeps ductus arteriosus patent",
+      "Closure of fossa ovalis",
+      "Premature closure of ductus venosus"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Indomethacin is a non-selective NSAID and COX inhibitor.\n• Administration during pregnancy can cause premature closure of the fetal ductus arteriosus.\n• Conversely, it is used therapeutically in neonates to promote the closure of a patent ductus arteriosus (PDA)."
+  },
+  {
+    "id": 4,
+    "question": "Which of the following can be prescribed in case of an open angle glaucoma with bronchial asthma?",
+    "options": [
+      "Timolol",
+      "Gemeprost",
+      "Latanoprost",
+      "Mannitol infusion"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Latanoprost is a PGF2alpha analog used as first-line treatment for open-angle glaucoma.\n• Unlike topical beta-blockers like Timolol, prostaglandin analogs do not cause bronchospasm and are safe in asthmatic patients."
+  },
+  {
+    "id": 5,
+    "question": "As a medical practitioner in India, how will you prescribe alprazolam to a patient?",
+    "options": [
+      "1 mg OD before bedtime for 7 days",
+      "1/2 mg HS for 7 days",
+      "0.5 mg BD for 7 days",
+      "0.5 mg daily before bedtime for 7 days"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Ideal prescription writing discourages Latin abbreviations (like OD, BD, HS) to avoid medication errors.\n• Dosages should be written in metric measurements clearly (e.g., 0.5 mg daily before bedtime for 7 days)."
+  },
+  {
+    "id": 6,
+    "question": "A patient started on antihypertensive presented with the following picture. Which of the following drugs is the most likely cause?",
+    "options": [
+      "Lisinopril",
+      "Nifedipine",
+      "Atenolol",
+      "Clonidine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The provided image shows facial and lip swelling characteristic of drug-induced angioedema.\n• Lisinopril, an ACE inhibitor, inhibits bradykinin breakdown, leading to accumulation and angioedema.\n• This is a class effect and requires immediate discontinuation of the medication.",
+    "image": "/images/pyqs/ch54_fig1.png"
+  },
+  {
+    "id": 7,
+    "question": "A patient on aspirin presented with occult blood in the stool. This is due to inhibition of_____ by aspirin",
+    "options": [
+      "Phospholipase A2",
+      "Thromboxane",
+      "Phospholipase C",
+      "Phospholipase D"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Aspirin irreversibly inhibits cyclooxygenase (COX-1), blocking the synthesis of thromboxane A2 in platelets.\n• Thromboxane A2 is a potent vasoconstrictor and promoter of platelet aggregation.\n• Inhibition leads to reduced hemostasis and gastrointestinal bleeding complications."
+  },
+  {
+    "id": 8,
+    "question": "A 60-year-old postmenopausal female patient with a previous history of Colle's fracture came with complaints of lower backache. On evaluation, her T score was -2.5. Which of the following statements are false about the management of her condition?",
+    "options": [
+      "Teriparatide should be started before supplementing with bisphosphonates",
+      "Bisphosphonates are not given for more than a year",
+      "Calcium requirement is 1200 mg per day",
+      "Oral vitamin D3 is given along with oral calcium"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Bisphosphonate therapy for osteoporosis is typically given for 3 to 5 years, not restricted to just one year.\n• Teriparatide is indicated in patients with prior osteoporotic fractures or severe disease.\n• Daily calcium (1200 mg) and Vitamin D3 supplementation are standard components of management."
+  },
+  {
+    "id": 9,
+    "question": "A patient presented with a history of multiple episodes of vomiting. He was given an intravenous drug, and later, he developed abnormal movements. Which of the following can be used to treat him?",
+    "options": [
+      "Hyoscine",
+      "Cyproheptadine",
+      "Levodopa",
+      "Benzhexol"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The patient likely received metoclopramide, which commonly causes extrapyramidal symptoms and acute dystonia upon IV administration.\n• Central anticholinergics like Benzhexol (trihexyphenidyl) are used to reverse these extrapyramidal adverse effects."
+  },
+  {
+    "id": 10,
+    "question": "What formula is the dosing rate of a drug based on?",
+    "options": [
+      "Clearance / plasma concentration",
+      "Clearance x plasma concentration",
+      "Clearance x loading dose",
+      "Clearance / loading dose"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• At steady-state, the rate of drug elimination equals the rate of drug administration (input).\n• The dosing rate formula is calculated as Clearance (CL) multiplied by the target steady-state plasma concentration (Cpss)."
+  },
+  {
+    "id": 11,
+    "question": "A patient on digoxin, potassium chloride, clarithromycin, atenolol, and triamterene developed atrial fibrillation with controlled ventricular rate. Serum digoxin levels were raised. Which of his medications is responsible for the same?",
+    "options": [
+      "Potassium chloride",
+      "Clarithromycin",
+      "Atenolol",
+      "Triamterene"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Digoxin is cleared largely via P-glycoprotein efflux pumps in the kidneys and gut.\n• Macrolides like clarithromycin inhibit P-glycoprotein, reducing digoxin clearance and leading to elevated serum levels and toxicity."
+  },
+  {
+    "id": 12,
+    "question": "What is the mechanism of action of methotrexate in osteosarcoma?",
+    "options": [
+      "Analog of UMP",
+      "Competitive inhibitor of DHFR",
+      "Blocks purine synthesis",
+      "Blocks pyrimidine synthesis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Methotrexate is an antimetabolite and a folic acid analog used in cancer chemotherapy.\n• It acts as a competitive inhibitor of dihydrofolate reductase (DHFR), preventing the formation of tetrahydrofolate required for DNA and RNA synthesis."
+  },
+  {
+    "id": 13,
+    "question": "What should not be consumed by patients with bacterial vaginosis and trichomoniasis on metronidazole?",
+    "options": [
+      "Grapefruit juice",
+      "Alcohol",
+      "Benzodiazepine",
+      "MAOI/SSRI"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Metronidazole inhibits aldehyde dehydrogenase, producing a disulfiram-like reaction when ingested with alcohol.\n• Patients should be warned to avoid alcohol during therapy and for 3 days after completion to prevent severe flushing, nausea, vomiting, and headache."
+  },
+  {
+    "id": 14,
+    "question": "A patient with chronic kidney disease underwent a nephrectomy. Which of the following can be administered as a postoperative analgesic in this patient?",
+    "options": [
+      "Naproxen",
+      "Indomethacin",
+      "Diclofenac",
+      "Acetaminophen"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Traditional NSAIDs (like naproxen, indomethacin, and diclofenac) are nephrotoxic and contraindicated in chronic kidney disease.\n• Acetaminophen is considered a safer non-narcotic analgesic option for pain management in patients with renal impairment."
+  },
+  {
+    "id": 15,
+    "question": "A patient with renal insufficiency presented with very low urine output, pedal edema, headache and BP 160/90. Which anti-hypertensive can be administered?",
+    "options": [
+      "Aliskiren",
+      "Chlorthalidone",
+      "Amlodipine",
+      "Prazosin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The patient presents with renal insufficiency, fluid overload (pedal edema, low urine output), and hypertension.\n• Thiazide or thiazide-like diuretics such as Chlorthalidone are ideal for managing hypertension associated with fluid retention in early-to-moderate CKD stages."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following interleukin (IL) is inhibited by tocilizumab?",
+    "options": [
+      "IL-6",
+      "IL-2",
+      "IL-4",
+      "IL-5"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Tocilizumab is a humanized monoclonal antibody directed against both soluble and membrane-bound IL-6 receptors.\n• By blocking IL-6-mediated signaling, it reduces acute-phase inflammation and is used in conditions like rheumatoid arthritis."
+  }
+]

@@ -1,0 +1,89 @@
+[
+  {
+    "id": 1,
+    "question": "A 30-year-old female presents to the outpatient department with back pain. On examination, the Schober test is positive, and her eyes and nose show hyperpigmentation. What is the most probable diagnosis?",
+    "options": [
+      "Hypoparathyroidism",
+      "Fluorosis",
+      "Ochronosis",
+      "Ankylosing spondylitis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Ochronosis (alkaptonuria) is an autosomal recessive disorder caused by homogentisic acid oxidase deficiency, leading to homogentisic acid accumulation.\n• Clinical triad includes homogentisic aciduria (dark urine upon standing), eumelanin-like pigmentation of skin, sclera, and cartilage, and degenerative chronic arthropathies of the spine, hips, and knees."
+  },
+  {
+    "id": 2,
+    "question": "A 30-year-old woman presents with bone pain, abdominal cramps, and a family history of abnormal behavior. Based on the clinical features, which investigation is the best choice to reach a definitive diagnosis?",
+    "options": [
+      "MRI",
+      "Ultrasonogram",
+      "Sestamibi scan",
+      "CT scan"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The clinical presentation of bones, stones, groans, and moans is characteristic of primary hyperparathyroidism.\n• Sestamibi scan is the best localization investigation to identify parathyroid adenoma, which is the most common cause of primary hyperparathyroidism."
+  },
+  {
+    "id": 3,
+    "question": "Based on the given angiographic image, what is the most likely diagnosis?",
+    "options": [
+      "Carotico-cavernous fistula",
+      "Pseudoaneurysm of internal carotid artery",
+      "Tumour blush of angiofibroma",
+      "Extensive head and neck hemangioma"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The digital subtraction angiogram demonstrates a pseudoaneurysm arising from the cavernous segment of the internal carotid artery.\n• Angiography clearly outlines the neck of the pseudoaneurysm originating from the internal carotid artery.",
+    "image": "/images/pyqs/ch196_fig1.png"
+  },
+  {
+    "id": 4,
+    "question": "Which of the following neuroendocrine tumors typically exhibits reduced uptake on an FDG PET scan?",
+    "options": [
+      "Typical carcinoid",
+      "Small cell carcinoma",
+      "Atypical carcinoid",
+      "Large cell neuroendocrine carcinoma"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Low metabolic rate tumors like typical carcinoids and bronchioloalveolar carcinoma typically show reduced uptake (are PET-negative) on FDG PET scans compared to higher-grade neuroendocrine malignancies."
+  },
+  {
+    "id": 5,
+    "question": "A thin, 34-year-old male presents with sharp chest pain and sudden onset dyspnea. Chest X-ray is performed. What is the most probable diagnosis?",
+    "options": [
+      "Pulmonary embolism",
+      "Pneumothorax",
+      "Hydropneumothorax",
+      "Pleural effusion"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The chest radiograph shows unilateral hyperlucency (blackening) in the hemithorax, absence of lung markings, visible visceral pleural edge, and a contralateral mediastinal shift.\n• These imaging findings are classic for a pneumothorax, particularly tension pneumothorax.",
+    "image": "/images/pyqs/ch196_fig2.png"
+  },
+  {
+    "id": 6,
+    "question": "A 45-year-old woman presents to the emergency department with severe back pain, vomiting, and hypotension. CT findings reveal well-circumscribed lesions with low attenuation representing fat density in the kidney. What is the diagnosis?",
+    "options": [
+      "Renal cyst",
+      "Renal cell carcinoma",
+      "Para pelvic cyst",
+      "Renal angiomyolipoma"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Renal angiomyolipomas (AMLs) are benign mesenchymal tumors composed of fat, smooth muscle, and blood vessels.\n• CT characteristically demonstrates macroscopic fat attenuation (low attenuation, black areas) within the lesion.",
+    "image": "/images/pyqs/ch196_fig3.png"
+  },
+  {
+    "id": 7,
+    "question": "A 25-year-old male presents with acute abdominal pain. A plain X-ray of the abdomen in the erect position is performed. What is your diagnosis?",
+    "options": [
+      "Subdiaphragmatic abscess",
+      "Pneumoperitoneum",
+      "Pneumopericardium",
+      "Intestinal obstruction"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The erect abdominal X-ray clearly demonstrates subdiaphragmatic free gas in the right upper quadrant under the diaphragm.\n• This finding is diagnostic of pneumoperitoneum, most commonly caused by bowel perforation or peptic ulcer disease."
+  }
+]

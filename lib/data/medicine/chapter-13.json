@@ -1,0 +1,195 @@
+[
+  {
+    "id": 1,
+    "question": "Addison's disease is commonly associated with _____",
+    "options": [
+      "Autoimmune adrenalitis",
+      "Adrenocortical carcinoma",
+      "Hypernephroma",
+      "Medullary carcinoma thyroid"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Primary adrenal insufficiency, also known as Addison's disease, is most commonly caused by autoimmune adrenalitis.\n• Tuberculous adrenalitis remains a frequent cause in developing countries like India.\n• Glucocorticoid deficiency causes fatigue, weight loss, fever, and hypoglycemia.\n• Mineralocorticoid deficiency causes nausea, vomiting, hypotension, hyponatremia, and hyperkalemia."
+  },
+  {
+    "id": 2,
+    "question": "What is the most common cause of adrenal insufficiency in India?",
+    "options": [
+      "Tuberculosis",
+      "Exogenous steroid use",
+      "Post-partum pituitary insufficiency",
+      "Autoimmune adrenal insufficiency"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Tuberculosis is the most common cause of adrenal insufficiency in India and other developing countries.\n• Idiopathic atrophy due to autoimmune conditions is the most common cause in developed countries."
+  },
+  {
+    "id": 3,
+    "question": "In a patient with reduced cortisol and elevated ACTH, which of the following would not be part of your differential diagnoses?",
+    "options": [
+      "Kearns-Sayre syndrome",
+      "Autoimmune polyglandular syndrome type 2",
+      "Triple-A syndrome",
+      "MEN 4 syndrome"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Elevated ACTH and reduced cortisol levels are seen in primary adrenal insufficiency.\n• MEN 4 syndrome is not associated with primary adrenal insufficiency.\n• Syndromes associated with primary adrenal insufficiency include Autoimmune polyglandular syndrome types 1 and 2, Triple-A syndrome, Smith-Lemli-Opitz syndrome, Kearns-Sayre syndrome, and IMAGE syndrome."
+  },
+  {
+    "id": 4,
+    "question": "A 50-year-old woman was diagnosed with Hashimoto's thyroiditis and was started on levothyroxine 2 weeks ago. She now presents to your clinic with abdominal pain and dizziness. The left and right images below show her current appearance and her appearance last month, respectively. Which of the following is not a feature of this condition?",
+    "options": [
+      "Hyperglycemia",
+      "Hyponatremia",
+      "Hyperkalemia",
+      "Metabolic acidosis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The given image shows skin hyperpigmentation, pointing to a diagnosis of Addison's disease.\n• Hypocortisolsim leads to hypoglycemia, not hyperglycemia.\n• Addison's disease is characterized by the disruption of glucocorticoid, mineralocorticoid, and androgen secretion.",
+    "image": "/images/medicine/ch13_fig1.png"
+  },
+  {
+    "id": 5,
+    "question": "What is the most common biochemical abnormality seen at presentation in patients with adrenal insufficiency?",
+    "options": [
+      "Hypernatremia",
+      "Hypokalemia",
+      "Hyponatremia",
+      "Hyperkalemia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Hyponatremia is the most common biochemical abnormality seen in approximately 80% of patients with adrenal insufficiency at presentation.\n• It is caused by mineralocorticoid deficiency and diminished inhibition of ADH release by cortisol resulting in mild SIADH.\n• Hyperkalemia is seen in about 40% of patients."
+  },
+  {
+    "id": 6,
+    "question": "A 27-year-old woman is brought to the casualty with severe abdominal pain, vomiting, and diarrhea for the past 3 days. She has been excessively tired and dizzy for the past 2 weeks. On examination, there are patches of hyperpigmented skin. Blood pressure is 70/40 mm Hg and blood glucose is 50 mg/dl. How will you confirm the diagnosis?",
+    "options": [
+      "Serum Na+, K+, renin",
+      "Serum Na+, K+, saline suppression test",
+      "Determination of plasma ACTH levels",
+      "ACTH stimulation test"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• The clinical scenario is suggestive of adrenal insufficiency.\n• The confirmatory test for diagnosis is the ACTH stimulation test or short cosyntropin stimulation test.\n• Electrolyte abnormalities like hyponatremia and hyperkalemia may be present."
+  },
+  {
+    "id": 7,
+    "question": "A 20-year-old woman is being evaluated for adrenal insufficiency. You decide to check her serum levels of ACTH, renin, and aldosterone. Which of the following laboratory findings would prompt you to subsequently order a pituitary MRI?",
+    "options": [
+      "High renin and low aldosterone levels",
+      "High ACTH levels",
+      "Low renin and high aldosterone levels",
+      "Normal renin and aldosterone levels"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Pituitary MRI is indicated in secondary adrenal insufficiency which presents with low-normal ACTH levels, normal renin levels, and normal aldosterone levels.\n• Primary adrenal insufficiency shows high ACTH levels, high renin, and low aldosterone levels.\n• Pituitary MRIs are not required in primary adrenal insufficiency."
+  },
+  {
+    "id": 8,
+    "question": "A 33-year-old man collapses during a family vacation. At the hospital, blood pressure is found to be 86/52 mm Hg, and random blood sugar is 49 mg/dl. His wife says that he has been on treatment for Addison's disease for two years but had forgotten to pack his medication for the trip. What is the drug of choice for this patient?",
+    "options": [
+      "Norepinephrine",
+      "Hydrocortisone",
+      "Dexamethasone",
+      "Fludrocortisone"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• This clinical scenario suggests an adrenal crisis triggered by missed medication in a known case of Addison's disease, for which IV hydrocortisone is the drug of choice.\n• In newly diagnosed adrenal insufficiency, dexamethasone is preferred as it does not interfere with cortisol assays.\n• Acute adrenal crisis requires immediate rehydration, glucocorticoid replacement (100 mg bolus of hydrocortisone), and mineralocorticoid replacement."
+  },
+  {
+    "id": 9,
+    "question": "A patient who presented with an adrenal crisis is undergoing treatment with dexamethasone. Which of the following abnormalities will not improve with this treatment?",
+    "options": [
+      "Hyponatremia",
+      "Postural hypotension",
+      "Hypoglycemia",
+      "Hyperkalemia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Hyperkalemia will not improve following administration of dexamethasone because dexamethasone lacks mineralocorticoid activity, which is specifically responsible for potassium regulation.\n• Hyponatremia and postural hypotension will improve due to glucocorticoid activity and restored vascular tone."
+  },
+  {
+    "id": 10,
+    "question": "A 62-year-old woman who was diagnosed with a non-functioning pituitary adenoma develops features of adrenal insufficiency. Which of the following is not a feature of this condition?",
+    "options": [
+      "Hyperpigmentation",
+      "Postural hypotension",
+      "Hypoglycemia",
+      "Lassitude"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A non-functioning pituitary adenoma causes hypopituitarism and secondary adrenal insufficiency.\n• Secondary adrenal insufficiency is characterized by a lack of ACTH secretion, hence hyperpigmentation does not occur (unlike primary adrenal insufficiency where ACTH is elevated)."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following is incorrect with respect to Addisonian pigmentation?",
+    "options": [
+      "Presence of moles and scars",
+      "Represented by palmar creases",
+      "Does not affect the oral mucosa",
+      "Decreased fibrosis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Addison's disease causes patchy hyperpigmentation of the oral mucosa.\n• Hyperpigmentation is also present in areas of increased friction including palmar creases, dorsal aspect of the foot, nipples, and the axillary region."
+  },
+  {
+    "id": 12,
+    "question": "What is the most common cause of mineralocorticoid excess?",
+    "options": [
+      "Bilateral micronodular adrenal hyperplasia",
+      "Unilateral adrenal adenoma",
+      "Congenital adrenal hyperplasia",
+      "Liddle's syndrome"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Bilateral adrenal hyperplasia is the most common cause of primary hyperaldosteronism (mineralocorticoid excess).\n• Conn's syndrome (unilateral adrenal adenoma) is the next most common cause.\n• Other causes include Glucocorticoid-remediable aldosteronism, CAH, and Liddle's syndrome."
+  },
+  {
+    "id": 13,
+    "question": "Which of the following clinical features will you not expect to see in a patient with Conn's syndrome?",
+    "options": [
+      "Hypertension",
+      "Hypokalemia",
+      "Edema",
+      "Muscle weakness"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• In Conn's syndrome, despite volume expansion, an underlying salt-escape mechanism and release of atrial natriuretic peptide (ANP) lead to diuresis and the absence of pedal edema.\n• Features of primary hyperaldosteronism include hypokalemia, hypertension, metabolic alkalosis, polyuria, polydipsia, and muscle weakness."
+  },
+  {
+    "id": 14,
+    "question": "A 39-year-old man is referred for evaluation of severe hypertension that has not improved despite being on 3 anti-hypertensive drugs. The presence of decreased plasma renin activity in this patient would point to which of the following diagnoses?",
+    "options": [
+      "Conn syndrome",
+      "Bartter syndrome",
+      "Chronic kidney disease",
+      "Bilateral renal artery hypertension"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Conn syndrome is a cause of primary hyperaldosteronism that presents with hypertension and low levels of renin.\n• Elevated aldosterone levels cause negative feedback in the renin-angiotensin-aldosterone system (RAAS), resulting in decreased renin production."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following is the best initial investigation in a patient with hypokalemic hypertension?",
+    "options": [
+      "ACTH stimulation test",
+      "CT abdomen",
+      "Adrenal vein sampling",
+      "Aldosterone-renin ratio"
+    ],
+    "correctAnswer": 3,
+    "explanation": "• Hypokalemic hypertension is suggestive of hyperaldosteronism.\n• The screening test of choice is the measurement of plasma renin and aldosterone levels to calculate the aldosterone-renin ratio (ARR)."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following tests is not performed in patients with an elevated aldosterone-renin ratio?",
+    "options": [
+      "Saline infusion test",
+      "Metyrapone stimulation test",
+      "Oral sodium loading test",
+      "Fludrocortisone suppression test"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• An elevated aldosterone-renin ratio (ARR) is indicative of primary hyperaldosteronism.\n• Metyrapone stimulation test is used in the diagnosis of adrenal insufficiency, not hyperaldosteronism.\n• Tests to confirm autonomous aldosterone production include the saline infusion test, oral sodium loading test, and fludrocortisone suppression test."
+  }
+]

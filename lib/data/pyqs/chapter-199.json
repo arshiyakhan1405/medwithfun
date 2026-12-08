@@ -1,0 +1,77 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following statements is false regarding acute radiation syndrome?",
+    "options": [
+      "GI manifestations occurs at a lower radiation dose than bone marrow depression",
+      "Bone marrow suppression appear at doses greater than 1 Gy",
+      "Bone marrow suppression occurs earlier than neurovascular effects",
+      "GI manifestations occur at a lower radiation dose than neurovascular effects"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Gastrointestinal (GI) manifestations do not occur at a lower radiation dose than bone marrow depression.\n• Hematopoietic sub-syndrome occurs at ~1-2 Gy presenting with bone marrow suppression.\n• GI sub-syndrome occurs at ~6-10 Gy presenting with nausea, vomiting, and GI bleeding.\n• Neurovascular sub-syndrome occurs at ~20 Gy presenting with irritability and seizures."
+  },
+  {
+    "id": 2,
+    "question": "A 46-year-old male presented with chronic back pain and neck stiffness. X-ray cervical spine is given below. What is the diagnosis?",
+    "options": [
+      "Ankylosing spondylitis",
+      "Diffuse idiopathic skeletal hyperostosis",
+      "Klippel feil syndrome",
+      "Sprengel deformity"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The radiograph shows flowing or dripping-like candle wax ossification of the anterior longitudinal ligament in front of the C2 to C7 vertebral bodies, characteristic of Diffuse Idiopathic Skeletal Hyperostosis (DISH).\n• DISH is common in middle-aged or elderly individuals and affects ligamentous insertions.\n• Unlike ankylosing spondylitis, sacroiliac joints are typically spared in DISH.",
+    "image": "/images/pyqs/ch199_fig1.png"
+  },
+  {
+    "id": 3,
+    "question": "An 18-year-old girl presented with seizures and her radiological image is as given below. Knowing that the MR spectroscopy of the lesion showed elevated choline, alanine, and lactate, what is the likely diagnosis?",
+    "options": [
+      "Cerebral toxoplasmosis",
+      "Neurocysticercosis",
+      "Cryptococcosis",
+      "Multiple tuberculomas"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The radiological image shows multilobulated cystic lesions with scolex in the subarachnoid space and parenchymal brain calcifications.\n• Cyst with a dot sign is characteristic of neurocysticercosis (dot represents the scolex).\n• MR spectroscopy reveals elevated lactate, alanine, succinate, and choline, and reduced N-acetyl aspartate and creatine.",
+    "image": "/images/pyqs/ch199_fig2.png"
+  },
+  {
+    "id": 4,
+    "question": "Which of the following is a finding of large bowel obstruction?",
+    "options": [
+      "Dilated loops of intestine with plica circularis",
+      "Dilated loops with haustrations",
+      "String of pearls sign",
+      "Central dilated bowel loops"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• Dilated bowel loops with haustrations is a feature of large bowel obstruction.\n• The colon is considered dilated if it exceeds 6 cm in diameter, while the caecum cut-off is 9 cm.\n• Plica circularis, central loops, and the string of pearls sign are features of small bowel obstruction."
+  },
+  {
+    "id": 5,
+    "question": "A 25-year-old male with Marfanoid features presented with sudden onset breathlessness. The chest X-ray is given below. What is the likely diagnosis?",
+    "options": [
+      "Pneumothorax",
+      "Pleural effusion",
+      "Consolidation",
+      "Fibrosis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The chest X-ray demonstrates tracheal deviation and displacement of the heart away from the affected side, along with partial collapse of the left lung.\n• These features point to a left-sided tension/spontaneous pneumothorax.\n• Marfan's syndrome is a recognized cause of secondary spontaneous pneumothorax in adults.",
+    "image": "/images/pyqs/ch199_fig3.png"
+  },
+  {
+    "id": 6,
+    "question": "A 22-year-old male was brought to the emergency room following a road traffic accident. On examination, his GCS was E2M2V3. He had no fractures and no hydrocephalus or raised intracranial pressure. Non-contrast CT was performed and was found to be normal. The likely diagnosis is",
+    "options": [
+      "Diffuse axonal injury",
+      "Post concussion syndrome",
+      "Extra dural hemorrhage",
+      "Herniation of brain"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• A clinical scenario of an RTA with normal or near-normal NCCT despite a disproportionately severe clinical presentation (low GCS) strongly suggests diffuse axonal injury (DAI).\n• DAI is caused by shearing/stretching of axons in subcortical white matter due to sudden deceleration.\n• It is best visualized on T2-weighted or GRE MRI showing microbleeds or linear hypointensities."
+  }
+]

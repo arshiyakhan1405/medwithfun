@@ -9,7 +9,7 @@
       "Crigler Najjar type 1"
     ],
     "correctAnswer": 1,
-    "explanation": "• Prolonged unconjugated hyperbilirubinemia past 3 weeks of life in a healthy neonate without hemolysis points toward Crigler-Najjar syndrome.\n• Crigler-Najjar type 2 is characterized by partial UGT1A1 deficiency, resulting in unconjugated hyperbilirubinemia that characteristically responds to phenobarbital therapy by lowering serum bilirubin levels.\n• Crigler-Najjar type 1 is completely unresponsive to phenobarbital, while Dubin-Johnson and Rotor syndromes cause conjugated hyperbilirubinemia."
+    "explanation": "• Jaundice persisting 3 weeks after birth is suggestive of pathological jaundice.\n• Crigler Najjar type 2 presents with unconjugated hyperbilirubinemia which responds to phenobarbital therapy.\n• Dubin Johnson and Rotor syndromes lead to conjugated hyperbilirubinemia.\n• Crigler Najjar type 2 is caused by homozygous missense mutations in the enzyme UDP UGT1A1 resulting in reduced enzymatic activity."
   },
   {
     "id": 2,
@@ -21,7 +21,7 @@
       "Flaccid paralysis"
     ],
     "correctAnswer": 3,
-    "explanation": "• Cerebral palsy (CP) is fundamentally an upper motor neuron disorder, typically characterized by spasticity, rigidity, hyperreflexia, and scissoring gait.\n• Flaccid paralysis is a manifestation of lower motor neuron disease rather than upper motor neuron lesions.\n• Clinical variants of cerebral palsy include hypotonic (often associated with athetoid CP), ataxic, and spastic forms, and microcephaly can result from perinatal brain insults."
+    "explanation": "• Flaccid paralysis is not a feature of cerebral palsy (CP).\n• CP is an upper motor neuron disease characterized by rigidity and scissoring gait, whereas flaccid paralysis is seen in lower motor neuron disease."
   },
   {
     "id": 3,
@@ -33,7 +33,7 @@
       "Contraction alkalosis"
     ],
     "correctAnswer": 2,
-    "explanation": "• Cystic fibrosis causes excessive loss of chloride and sodium through sweat, resulting in hypochloremia and hyponatremia.\n• This leads to activation of the renin-angiotensin-aldosterone system and an intracellular shift of potassium, leading to hypokalemia, not hyperkalemia.\n• Increased renal bicarbonate reabsorption secondary to salt depletion leads to contraction alkalosis (hypochloremic, hyponatremic metabolic alkalosis).\n• Sweat chloride concentrations above 60 mEq/L and elevated immunoreactive trypsinogen are standard diagnostic or screening criteria for cystic fibrosis."
+    "explanation": "• Patients with cystic fibrosis (CF) can present with hypokalemia and not hyperkalemia due to excessive loss of chloride ions and subsequent intracellular shift of potassium.\n• Sweat chloride concentration >60 mEq/L is diagnostic.\n• Immunoreactive trypsinogen levels are elevated for newborn screening."
   },
   {
     "id": 4,
@@ -45,8 +45,8 @@
       "Polyarteritis Nodosa (PAN)"
     ],
     "correctAnswer": 1,
-    "explanation": "• Henoch-Schönlein purpura (HSP), or IgA vasculitis, is the most common systemic small vessel vasculitis in children aged 3 to 15 years.\n• It classically presents with a tetrad of palpable purpura (non-blanching rashes typically on extensor surfaces and lower limbs), arthritis/arthralgia (knee/ankle swelling), abdominal pain, and renal involvement (hematuria/proteinuria).\n• Platelet counts are characteristically normal or elevated, differentiating it from thrombocytopenic purpuras.",
-    "image": "/images/pyqs/ch261_fig1.png"
+    "explanation": "• The clinical scenario showing arthritis, palpable purpura, and hematuria/proteinuria in a child suggests Henoch Schonlein purpura (HSP).\n• HSP (IgA vasculitis) is a small vessel vasculitis characterized by leukocytoclastic vasculitis and IgA deposition.\n• Diagnosis is primarily clinical, supported by palpable purpura on extensor surfaces and renal involvement.",
+    "image": "/images/pyqs/ch261_q4.png"
   },
   {
     "id": 5,
@@ -58,7 +58,7 @@
       "Weight for height less than - 3SD"
     ],
     "correctAnswer": 3,
-    "explanation": "• According to WHO child growth standards, severe acute malnutrition (SAM) in children aged 6 to 59 months is defined by a weight-for-height/length measurement below -3 standard deviations (SD) of the median.\n• Other criteria for SAM include the presence of bipedal edema of nutritional origin or a mid-upper arm circumference (MUAC) < 11.5 cm."
+    "explanation": "• Severe acute malnutrition (SAM) in children ages 6 to 59 months is defined by weight-for-length or height below −3 SD of the median WHO child growth standards.\n• Other criteria include bipedal edema and mid-upper arm circumference <11.5 cm."
   },
   {
     "id": 6,
@@ -70,11 +70,11 @@
       "Thrombocytopenia"
     ],
     "correctAnswer": 1,
-    "explanation": "• Chorioretinitis is the single most common clinical manifestation of congenital toxoplasmosis.\n• The classic triad of congenital toxoplasmosis consists of chorioretinitis, hydrocephalus, and diffuse intracranial calcifications.\n• Other manifestations include jaundice, thrombocytopenia, hepatosplenomegaly, and intrauterine growth restriction."
+    "explanation": "• Chorioretinitis is the most common manifestation of congenital toxoplasmosis.\n• The characteristic triad includes chorioretinitis, hydrocephalus, and diffuse intracranial calcifications."
   },
   {
     "id": 7,
-    "question": "Molecular defect causing liver disease in Dubin-Johnson syndrome is_______",
+    "question": "Molecular defect causing liver disease in Dubin-Johnson syndrome is__________",
     "options": [
       "ATP7A",
       "ATP7B",
@@ -82,7 +82,7 @@
       "SERPINA 1"
     ],
     "correctAnswer": 2,
-    "explanation": "• Dubin-Johnson syndrome is an autosomal recessive conjugated hyperbilirubinemia caused by mutations in the ABCC2 gene.\n• The ABCC2 gene encodes the canalicular multispecific organic anion transporter protein 2 (MRP2), which is responsible for excreting conjugated bilirubin from hepatocytes into bile.\n• Defective MRP2 leads to hepatic accumulation of epinephrine metabolites, resulting in the characteristic grossly black liver on biopsy."
+    "explanation": "• Dubin-Johnson syndrome is an autosomal recessive disorder due to a defect in ABCC2.\n• ABCC2 codes for canalicular protein with ATP-binding cassette, leading to a defective transfer of conjugated bilirubin from the liver to bile."
   },
   {
     "id": 8,
@@ -94,7 +94,7 @@
       "Right lower limb"
     ],
     "correctAnswer": 2,
-    "explanation": "• Pre-ductal oxygen saturation in a newborn is measured by placing the pulse oximeter probe on the right upper limb (typically the right hand or wrist).\n• The right upper limb receives arterial blood directly from the brachiocephalic artery, which branches off the aorta prior to the ductus arteriosus, reflecting blood flow before ductal shunting.\n• Lower limbs and the left upper limb receive post-ductal blood, which may include desaturated blood shunted from the pulmonary artery via the patent ductus arteriosus."
+    "explanation": "• The right upper limb is the best area to check pre-ductal oxygen saturation because it receives blood supply from the right brachial artery arising before the ductus arteriosus.\n• Saturation probes are placed on the right upper limb (pre-ductal) and right lower limb (post-ductal) during CCHD screening."
   },
   {
     "id": 9,
@@ -106,7 +106,7 @@
       "Metabolic alkalosis"
     ],
     "correctAnswer": 3,
-    "explanation": "• Necrotizing enterocolitis (NEC) typically causes metabolic or respiratory acidosis rather than metabolic alkalosis, driven by sepsis, tissue hypoperfusion, lactic acidosis, and decreased intestinal bicarbonate reabsorption.\n• Typical clinical features of NEC include abdominal distension, vomiting, occult or gross blood in stools, a palpable abdominal mass, and localized abdominal wall erythema or cellulitis due to bowel necrosis or perforation."
+    "explanation": "• Necrotizing enterocolitis (NEC) can cause metabolic or respiratory acidosis, not alkalosis.\n• Acidosis is attributed to sepsis, lactic acidosis due to decreased tissue perfusion, and reduced bicarbonate reabsorption."
   },
   {
     "id": 10,
@@ -118,7 +118,7 @@
       "Exchange transfusion with infected blood"
     ],
     "correctAnswer": 0,
-    "explanation": "• Perinatal (intrapartum) transmission is responsible for the vast majority (around 70% to 80%) of pediatric HIV cases acquired via vertical transmission.\n• Infection typically occurs during labor and delivery due to infant mucosal exposure to maternal blood and cervicovaginal secretions.\n• In utero transmission and postpartum transmission via breastfeeding occur less frequently."
+    "explanation": "• Perinatal transmission is the most common cause of HIV infection in a newborn, with 70 to 80% acquiring the virus intrapartum.\n• Transmission occurs mainly via mucosal exposure to infected blood and cervicovaginal secretions."
   },
   {
     "id": 11,
@@ -130,7 +130,7 @@
       "Decrease in pulmonary venous resistance"
     ],
     "correctAnswer": 0,
-    "explanation": "• An increase in arterial partial pressure of oxygen (PaO2) following the initiation of regular breathing at birth is the primary physiologic trigger for the functional closure of the ductus arteriosus.\n• Increased oxygen tension causes contraction of the smooth muscle within the ductal wall.\n• Conversely, circulating prostaglandins maintain patency during fetal life, and maternal levels decline rapidly after placental separation."
+    "explanation": "• Oxygen is the most important physiological factor controlling ductal closure postnatally.\n• Functional closure of the ductus arteriosus typically occurs within 10-15 hours after birth."
   },
   {
     "id": 12,
@@ -142,7 +142,7 @@
       "Riboflavin"
     ],
     "correctAnswer": 1,
-    "explanation": "• Thiamine (vitamin B1) deficiency is classically associated with beriberi, which manifests in two main forms: wet beriberi and dry beriberi.\n• Wet beriberi presents with high-output cardiac failure, generalized edema, and tachycardia.\n• Dry beriberi presents with peripheral neuropathy, loss of deep tendon reflexes, and symmetrical sensory and motor impairments."
+    "explanation": "• Cardiac edema (wet beriberi) and neuropathy (dry beriberi) are associated with thiamine (vitamin B1) deficiency.\n• Early symptoms include peripheral neuropathy and irritability, while wet beriberi presents with tachycardia, cardiomegaly, and heart failure."
   },
   {
     "id": 13,
@@ -151,10 +151,10 @@
       "Alagille syndrome",
       "Biliary atresia",
       "Caroli disease",
-      "Hepatocellular carcinoma"
+      "Hepatcellular carcinoma"
     ],
     "correctAnswer": 1,
-    "explanation": "• Biliary atresia is the single most common indication for pediatric liver transplantation worldwide.\n• It is an idiopathic inflammatory fibrosing condition of the extrahepatic biliary tree causing progressive obstruction to bile flow.\n• When primary surgical drainage via Kasai portoenterostomy fails to restore adequate bile flow, progressive cirrhosis makes liver transplantation necessary within the first year of life."
+    "explanation": "• Biliary atresia is the most common indication for liver transplantation in children.\n• Children who fail to achieve successful drainage after Kasai's procedure require liver transplantation within the first year of life."
   },
   {
     "id": 14,
@@ -166,7 +166,7 @@
       "7 months"
     ],
     "correctAnswer": 0,
-    "explanation": "• Bidetxtrous reach (reaching for an object with both hands simultaneously) is typically achieved by approximately 4 months of age.\n• This fine motor milestone appears shortly after the primitive palmar grasp reflex begins to fade.\n• Unidextrous reaching typically develops later, around 6 months of age."
+    "explanation": "• The earliest age of appearance of bidextrous reach is 4 months.\n• Fine motor reflexes begin to appear after the palmar grasp reflex disappears at 3-4 months."
   },
   {
     "id": 15,
@@ -178,7 +178,7 @@
       "4"
     ],
     "correctAnswer": 3,
-    "explanation": "• Appearance (Color): Blue/pale scores 0.\n• Pulse (Heart Rate): < 100 beats/min scores 1.\n• Grimace (Reflex Irritability): Minimal response/grimace to stimulation scores 1.\n• Activity (Muscle Tone): Some flexion of extremities scores 1.\n• Respiration: Irregular, gasping breathing scores 1.\n• Summing these components yields a total Apgar score of 4."
+    "explanation": "• Appearance: blue scores 0.\n• Pulse <100 beats/min scores 1.\n• Grimace with minimal response scores 1.\n• Activity with some flexion scores 1.\n• Respiratory effort with irregular respiration scores 1.\n• Total Apgar score equals 4."
   },
   {
     "id": 16,
@@ -190,7 +190,7 @@
       "PS"
     ],
     "correctAnswer": 2,
-    "explanation": "• Patent ductus arteriosus (PDA) is the most frequent congenital cardiac anomaly associated with congenital rubella syndrome.\n• Other cardiovascular lesions commonly seen include pulmonary artery stenosis (PS), ventricular septal defects (VSD), and atrial septal defects (ASD).\n• Infection during the first trimester significantly raises the risk and severity of these malformations."
+    "explanation": "• Patent ductus arteriosus (PDA) is the most common congenital heart disease associated with rubella, followed by pulmonary artery stenosis (PS).\n• Incidence order in congenital rubella syndrome: PDA > PS > VSD > ASD."
   },
   {
     "id": 17,
@@ -202,7 +202,7 @@
       "Snow man sign"
     ],
     "correctAnswer": 1,
-    "explanation": "• The 'coeur-en-sabot' (boot-shaped heart) appearance on chest radiography is characteristic of tetralogy of Fallot (TOF).\n• This classic silhouette is produced by right ventricular hypertrophy causing elevation of the cardiac apex combined with concavity of the pulmonary arterial segment due to hypoplasia of the pulmonary outflow tract.\n• 'Egg on string' is seen in transposition of the great arteries, 'snow man' in total anomalous pulmonary venous return, and 'scimitar' in scimitar syndrome.",
-    "image": "/images/pyqs/ch261_fig2.png"
+    "explanation": "• The chest x-ray shows 'coeur-en-sabot' or boot-shaped heart, seen in tetralogy of Fallot (TOF).\n• The silhouette results from cardiac apex elevation caused by right ventricular hypertrophy and diminished pulmonary blood flow.",
+    "image": "/images/pyqs/ch261_q17.png"
   }
 ]

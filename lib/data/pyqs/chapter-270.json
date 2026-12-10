@@ -9,7 +9,8 @@
       "Only 1"
     ],
     "correctAnswer": 1,
-    "explanation": "• Growth curve 3 shows growth failure due to fluctuation in growth percentiles and a drop below -2SD.\n• A drop below -2SD is significant and indicates that the child is significantly below the normal range."
+    "explanation": "• Out of the growth curves (weight-for-age), only growth curve 3 shows growth failure.\n• This pattern shows fluctuation in growth percentiles, which might indicate a history of growth issues or inconsistent growth.\n• The drop to below -2SD is significant and suggests growth failure as it indicates the child is significantly below the normal range.",
+    "image": "/images/pyqs/ch270_q1.png"
   },
   {
     "id": 2,
@@ -21,7 +22,7 @@
       "Cytomegalovirus"
     ],
     "correctAnswer": 1,
-    "explanation": "• The characteristic triad of congenital toxoplasmosis consists of chorioretinitis, hydrocephalus, and diffuse intracranial calcifications.\n• The causative agent is Toxoplasma gondii, an obligate intracellular protozoan acquired transplacentally during gestation."
+    "explanation": "• The presence of bilateral chorioretinitis with intraparenchymal calcifications and hydrocephalus in a neonate is suggestive of congenital toxoplasmosis.\n• The characteristic triad of congenital toxoplasmosis is chorioretinitis, hydrocephalus, and diffuse intracranial calcifications.\n• The causative agent is Toxoplasma gondii, an obligate intracellular protozoan."
   },
   {
     "id": 3,
@@ -33,7 +34,8 @@
       "1- Brain, 2- Waldeyer's ring, 3- somatic growth, 4- Testicular growth"
     ],
     "correctAnswer": 3,
-    "explanation": "• Curve 1 represents neural growth (brain), attaining 90% of growth by 2 years of age.\n• Curve 2 represents lymphatic/tonsillar growth (Waldeyer's ring), peaking between 4-8 years and then shrinking.\n• Curve 3 represents somatic growth following a sigmoid pattern.\n• Curve 4 represents testicular or gonadal growth starting during puberty."
+    "explanation": "• Curve 1: The neural growth(brain) attains 90% of the growth by the age of 2 years.\n• Curve 2: Tonsils/lymphatic growth in children occur between 4-8 years of age and then shrink down in adult age, forming Waldeyer's ring.\n• Curve 3: Somatic growth shows a sigmoid curve, rapid growth in the initial years, and then during puberty.\n• Curve 4: Testicular growth/Gonadal growth starts during puberty, before that the curve is flat.",
+    "image": "/images/pyqs/ch270_q3.png"
   },
   {
     "id": 4,
@@ -45,7 +47,8 @@
       "Intestinal malabsorption"
     ],
     "correctAnswer": 1,
-    "explanation": "• Celiac disease is an autoimmune gluten-induced enteropathy associated with HLA-DQ2 and HLA-DQ8.\n• Patients present with gastrointestinal symptoms like chronic diarrhea, abdominal pain, weight loss, and response to a gluten-free diet."
+    "explanation": "• The clinical presentation and the histopathological findings are suggestive of celiac disease.\n• Celiac disease is an autoimmune gluten-induced enteropathy where HLA DQ2 and DQ8 are expressed.\n• Biopsy Findings show villous atrophy, crypt hyperplasia, and intraepithelial lymphocytosis.\n• Management requires a strict gluten-free diet leading to clinical and weight improvement.",
+    "image": "/images/pyqs/ch270_q4.png"
   },
   {
     "id": 5,
@@ -57,8 +60,8 @@
       "Corpus callosum agenesis"
     ],
     "correctAnswer": 0,
-    "explanation": "• The MRI image shows downward displacement of the cerebellar tonsils through the foramen magnum, characteristic of Chiari type 1 malformation.\n• It is often associated with syringomyelia and headaches or neck pain.",
-    "image": "/images/pyqs/ch270_fig1.png"
+    "explanation": "• The MRI image in the question shows a downward displacement of the cerebellar tonsils through the foramen magnum, which is characteristic of Chiari type 1 malformation.\n• Chiari I malformation is the more common type and may be associated with syringomyelia.",
+    "image": "/images/pyqs/ch270_q5.png"
   },
   {
     "id": 6,
@@ -66,11 +69,11 @@
     "options": [
       "Esophageal opening",
       "Left posterolateral",
-      "Between sternum and costal cartilage",
+      "Between sternum and coastal cartlage",
       "Central tendon"
     ],
     "correctAnswer": 1,
-    "explanation": "• Bochdalek hernia is the most common congenital diaphragmatic hernia, occurring on the left posterolateral side due to pleuroperitoneal membrane defect.\n• Abdominal contents herniate into the thorax, leading to pulmonary hypoplasia and respiratory distress."
+    "explanation": "• Congenital diaphragmatic hernia with the features given in the clinical vignette occurs most commonly in a left posterolateral defect.\n• Bochdalek hernia is the most common congenital diaphragmatic hernia which occurs on the left posterolateral side due to a defect in the pleuroperitoneal membrane.\n• Abdominal contents in the thorax compress the developing lungs causing pulmonary hypoplasia."
   },
   {
     "id": 7,
@@ -82,7 +85,7 @@
       "Friedrich's ataxia"
     ],
     "correctAnswer": 2,
-    "explanation": "• Adenosine deaminase (ADA) deficiency causes an autosomal recessive form of Severe Combined Immunodeficiency (SCID).\n• Affected children suffer from severe recurrent infections, failure to thrive, and absent lymphoid structures like tonsils."
+    "explanation": "• The given clinical scenario is suggestive of severe combined immunodeficiency (SCID) due to a deficiency of adenosine deaminase.\n• SCID affects both humoral and cell-mediated immune responses, primarily impacting T cells and resulting in the absence or severe underdevelopment of lymphoid tissues like lymph nodes and tonsils.\n• ADA deficiency causes toxic metabolite accumulation that damages T cells, and the thymus uniquely features remnants of Hassall’s corpuscles."
   },
   {
     "id": 8,
@@ -94,6 +97,7 @@
       "Rota virus"
     ],
     "correctAnswer": 3,
-    "explanation": "• Rotavirus is a non-enveloped, double-stranded RNA virus whose electron microscopy appearance shows a characteristic spoke-wheel or cartwheel pattern.\n• It is the most common cause of viral gastroenteritis and dehydrating diarrhea in young children."
+    "explanation": "• The given clinical scenario along with the electron micrograph image of the stool sample showing a spoke wheel pattern with complaints of non-bloody diarrhea and dehydration in a child is suggestive of rotavirus.\n• Rotavirus is a nonenveloped, double-stranded (ds) RNA virus appearing as cartwheel-shaped structures with short spokes radiating from them.\n• It is the most common identifiable viral cause of diarrhea in children below the age of 5 years.",
+    "image": "/images/pyqs/ch270_q8.png"
   }
 ]

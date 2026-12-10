@@ -35,7 +35,7 @@ export default async function SubjectChaptersPage({
   const slug = subjectName.toLowerCase();
   const baseChapters = allSubjectsChapters[slug];
 
-  if (slug === 'pyqs' || !baseChapters) {
+  if (!baseChapters) {
     notFound();
   }
 

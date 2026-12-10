@@ -9,8 +9,8 @@
       "DC cardioversion"
     ],
     "correctAnswer": 3,
-    "explanation": "• The clinical scenario describes an unconscious, hemodynamically unstable patient with narrow QRS complex tachycardia (PSVT).\n• Hemodynamically unstable tachyarrhythmias are an immediate indication for synchronized DC cardioversion.\n• Vagal maneuvers and IV adenosine are used in stable cases of PSVT.",
-    "image": "/images/pyqs/ch216_fig1.png"
+    "explanation": "• The patient is unconscious and hemodynamically unstable with a narrow QRS complex tachycardia.\n• The ECG shows regular RR intervals and absent P waves, consistent with paroxysmal supraventricular tachycardia (PSVT).\n• QRS-synchronized DC cardioversion is the immediate treatment of choice for unstable tachyarrhythmias.\n• Vagal maneuvers and IV adenosine or verapamil are reserved for hemodynamically stable patients.",
+    "image": "/images/pyqs/ch216_q1.png"
   },
   {
     "id": 2,
@@ -22,7 +22,7 @@
       "Exercise-induced asthma"
     ],
     "correctAnswer": 0,
-    "explanation": "• Nasal polyps are strongly associated with intrinsic asthma, specifically part of Samter’s triad (intrinsic asthma + aspirin hypersensitivity + nasal polyposis).\n• Intrinsic asthma is typically non-atopic, adult-onset, and severe.\n• Extrinsic asthma is allergen-mediated (atopic)."
+    "explanation": "• Nasal polyps are strongly associated with intrinsic (non-atopic) asthma, famously characterized by Samter’s triad (intrinsic asthma, aspirin hypersensitivity, and nasal polyposis).\n• Intrinsic asthma patients have negative skin prick tests for common allergens and typically present with severe, persistent, adult-onset disease.\n• Extrinsic asthma is allergen-mediated and atopic.\n• Brittle asthma and exercise-induced asthma represent distinct clinical variants and are not classically linked to nasal polyps."
   },
   {
     "id": 3,
@@ -34,7 +34,7 @@
       "Oral candidiasis"
     ],
     "correctAnswer": 3,
-    "explanation": "• Oral candidiasis is a common opportunistic infection in HIV, but it is not an AIDS-defining illness.\n• Candidiasis of the esophagus, trachea, bronchi, and lungs constitutes an AIDS-defining illness.\n• HIV encephalopathy, invasive cervical cancer, and pulmonary/extrapulmonary tuberculosis are classified as AIDS-defining conditions."
+    "explanation": "• Oral candidiasis is a common fungal infection in HIV-positive patients but is not classified as an AIDS-defining illness.\n• Candidiasis of the esophagus, trachea, bronchi, or lungs represents an AIDS-defining condition.\n• Encephalopathy attributed to HIV and invasive cervical cancer are both established AIDS-defining illnesses.\n• Pulmonary or extrapulmonary Mycobacterium tuberculosis at any site is also considered an AIDS-defining condition."
   },
   {
     "id": 4,
@@ -46,7 +46,7 @@
       "An HLA identical matched unrelated donor who is blood type O–"
     ],
     "correctAnswer": 2,
-    "explanation": "• An HLA-identical sibling is the preferred donor over identical twins or unrelated donors to achieve a beneficial graft-versus-leukemia (GvL) effect while reducing GvHD.\n• Identical twins lack a GvL effect, leading to higher relapse rates.\n• Minor ABO mismatches (Rh mismatch) do not impact survival, GvHD, or hemolysis."
+    "explanation": "• Allogeneic hematopoietic stem cell transplantation relies on the graft-versus-leukemia (GvL) effect to eliminate residual malignant cells.\n• An HLA-identical sibling is the preferred donor choice due to better matching of minor histocompatibility antigens, reducing graft-versus-host disease (GvHD).\n• Identical twins lack a robust GvL effect, leading to unacceptably high rates of leukemia relapse.\n• Minor ABO/Rh mismatches (such as an O+ donor for an O- recipient) do not adversely impact engraftment, hemolysis, or survival outcomes."
   },
   {
     "id": 5,
@@ -58,8 +58,8 @@
       "Pneumocystis jirovecii pneumonia"
     ],
     "correctAnswer": 3,
-    "explanation": "• The presentation of fever, dry cough, progressive dyspnea, and bilateral perihilar interstitial infiltrates in an HIV patient points towards Pneumocystis jirovecii pneumonia (PCP).\n• A classic feature of PCP is sharp retrosternal chest pain worsening on inspiration.\n• CD4+ counts are typically <200/µL, though it can occur at higher counts.",
-    "image": "/images/pyqs/ch216_fig2.png"
+    "explanation": "• The combination of fever, dry cough, weight loss, and diffuse interstitial infiltrates with symmetric perihilar involvement in an HIV-positive patient is characteristic of Pneumocystis jirovecii pneumonia (PCP).\n• Retrosternal chest pain that worsens on inspiration is a well-recognized clinical feature of PCP.\n• Staphylococcal and pneumococcal pneumonias typically present with productive cough and lobar consolidations or cavitations.\n• Tuberculosis in advanced HIV frequently presents with atypical findings, but the classic presentation here heavily points to PCP.",
+    "image": "/images/pyqs/ch216_q5.png"
   },
   {
     "id": 6,
@@ -71,7 +71,7 @@
       "Demyelinating disorder"
     ],
     "correctAnswer": 1,
-    "explanation": "• Guillain-Barre syndrome (GBS) is characterized by ascending (not descending) symmetrical paralysis.\n• It is an acute, autoimmune, inflammatory demyelinating polyneuropathy.\n• Treatment includes plasmapheresis or intravenous immunoglobulins (IVIG)."
+    "explanation": "• Guillain-Barre syndrome (GBS) classically presents with symmetrical ascending paralysis, not descending paralysis.\n• GBS is an acute, autoimmune, inflammatory polyradiculoneuropathy primarily affecting myelin.\n• Plasmapheresis and intravenous immunoglobulins (IVIG) are the primary evidence-based therapeutic interventions.\n• Deep tendon reflexes are characteristically diminished or absent early in the disease course."
   },
   {
     "id": 7,
@@ -83,7 +83,7 @@
       "Blood transfusion"
     ],
     "correctAnswer": 2,
-    "explanation": "• Splenectomy is the treatment of choice for immune thrombocytopenic purpura (ITP) that relapses after first-line corticosteroid therapy.\n• Vaccinations against encapsulated organisms (pneumococcus, meningococcus, H. influenzae) are required prior to splenectomy.\n• Thrombopoietin receptor agonists are reserved for refractory cases."
+    "explanation": "• Splenectomy is the standard second-line treatment of choice for immune thrombocytopenic purpura (ITP) that relapses after initial glucocorticoid therapy.\n• Removal of the spleen eliminates the primary site of antibody-coated platelet destruction and antibody production.\n• Patients must receive vaccinations against encapsulated organisms (pneumococcus, meningococcus, H. influenzae) prior to surgery.\n• Thrombopoietin receptor agonists are reserved for cases refractory to splenectomy."
   },
   {
     "id": 8,
@@ -95,7 +95,7 @@
       "Right ventricle"
     ],
     "correctAnswer": 0,
-    "explanation": "• Left atrium (LA) is the first cardiac chamber to enlarge in mitral stenosis due to direct pressure overload.\n• Radiographic signs include straightening of the upper left border, posterior displacement of the esophagus, and Kerley B lines.\n• Advanced disease leads to pulmonary hypertension, right ventricular, and right atrial enlargement."
+    "explanation": "• The left atrium is the very first cardiac chamber to undergo enlargement in mitral stenosis due to chronic pressure overload.\n• Radiographic signs include straightening of the left heart border and posterior displacement of the esophagus on lateral views.\n• The left ventricle remains entirely unaffected in isolated mitral stenosis.\n• Right-sided chambers enlarge only later in the disease process once secondary pulmonary hypertension develops."
   },
   {
     "id": 9,
@@ -107,7 +107,7 @@
       "MELD score is used to assess and prioritize patients awaiting liver transplantation"
     ],
     "correctAnswer": 2,
-    "explanation": "• The Child-Turcotte-Pugh (CTP) score does not include creatinine.\n• CTP components include albumin, bilirubin, INR, ascites, and encephalopathy.\n• The MELD score includes bilirubin, INR, creatinine, and serum sodium."
+    "explanation": "• The Child-Turcotte-Pugh (CTP) score does not include serum creatinine as a component parameter.\n• The correct parameters for the CTP score are albumin, bilirubin, INR, ascites, and encephalopathy.\n• The Model for End-stage Liver Disease (MELD) score incorporates creatinine, bilirubin, INR, and serum sodium to prioritize liver transplant candidates.\n• Statement C is therefore false."
   },
   {
     "id": 10,
@@ -115,11 +115,11 @@
     "options": [
       "It is faster than AV nodal pathway",
       "It is slower than AV nodal pathway",
-      "Leads to short PR interval",
-      "Leads to prolonged QRS duration"
+      "It leads to short PR interval",
+      "It leads to prolonged QRS duration"
     ],
     "correctAnswer": 1,
-    "explanation": "• The bundle of Kent is an accessory pathway in Wolff-Parkinson-White syndrome.\n• It conducts impulses faster than the normal AV nodal pathway, bypassing AV nodal delay.\n• This results in a shortened PR interval and a widened QRS complex (delta wave)."
+    "explanation": "• The bundle of Kent is an accessory atrioventricular pathway found in Wolff-Parkinson-White syndrome.\n• It conducts electrical impulses significantly faster than the normal AV nodal pathway.\n• By bypassing the normal AV node delay, it produces a shortened PR interval.\n• Ventricular pre-excitation results in a widened QRS complex containing a characteristic delta wave."
   },
   {
     "id": 11,
@@ -131,8 +131,8 @@
       "Hypercalcemia"
     ],
     "correctAnswer": 0,
-    "explanation": "• Symptoms of muscle weakness, paresthesia, and characteristic ECG changes (ST depression, T wave flattening/inversion, and prominent U waves) indicate hypokalemia.\n• Hypokalemia is defined as a plasma potassium concentration <3.5 mEq/L.\n• Severe hypokalemia can lead to dangerous arrhythmias like ventricular tachycardia or fibrillation.",
-    "image": "/images/pyqs/ch216_fig3.png"
+    "explanation": "• Hypokalemia classically manifests with muscle weakness, paresthesias, and respiratory muscle weakness leading to breathing difficulty.\n• ECG findings of hypokalemia include ST-segment depression, T-wave flattening or inversion, and prominent U waves.\n• Hyperkalemia causes tall, peaked T waves and widened QRS complexes.\n• Calcium abnormalities primarily affect the QT interval duration rather than producing U waves.",
+    "image": "/images/pyqs/ch216_q11.png"
   },
   {
     "id": 12,
@@ -144,7 +144,7 @@
       "Hypokalemia"
     ],
     "correctAnswer": 1,
-    "explanation": "• Osborn waves (J waves) are classically seen in severe hypothermia due to delayed repolarization.\n• They appear as an abrupt deflection at the junction between the QRS complex and the ST segment.\n• Although seen in severe hypothyroidism, hypothermia remains the primary and more direct cause."
+    "explanation": "• Osborn waves (J waves) are a classic ECG finding seen in moderate to severe hypothermia.\n• They appear as a distinct positive deflection at the junction between the QRS complex and the ST segment (J point).\n• Hypothermia delays myocardial repolarization, producing this characteristic waveform.\n• While severe hypothyroidism can also present with Osborn waves, the underlying mechanism is systemic hypothermia."
   },
   {
     "id": 13,
@@ -156,7 +156,7 @@
       "Adiponectin"
     ],
     "correctAnswer": 0,
-    "explanation": "• Hyperinsulinemia and insulin resistance are consistent findings in obesity, increasing insulin synthesis.\n• Insulin promotes fatty acid and TAG synthesis while inhibiting lipolysis.\n• Thyroxine, growth hormone, and adiponectin levels are generally reduced in obesity states."
+    "explanation": "• Hyperinsulinemia and insulin resistance are consistent metabolic hallmarks of obesity.\n• Insulin secretion increases to compensate for peripheral insulin resistance.\n• In contrast, growth hormone, thyroxine, and adiponectin levels are typically decreased in obese states.\n• Adiponectin is an anti-inflammatory adipokine whose circulating levels fall as fat mass expands."
   },
   {
     "id": 14,
@@ -168,8 +168,8 @@
       "Misplaced leads"
     ],
     "correctAnswer": 2,
-    "explanation": "• The ECG shows a wide QRS complex tachycardia with a rapid ventricular rate (>100 BPM) and abnormal morphology, indicative of ventricular tachycardia.\n• There is an absence of normal P waves.\n• Ventricular fibrillation would show chaotic, undiscernible baseline deflections without discrete QRS complexes.",
-    "image": "/images/pyqs/ch216_fig4.png"
+    "explanation": "• The ECG demonstrates a rapid heart rate exceeding 100 BPM with wide QRS complexes (≥ 0.12 seconds).\n• The presence of abnormal QRS morphology and absence of P waves confirms a diagnosis of ventricular tachycardia.\n• Ventricular fibrillation lacks organized, discrete QRS complexes entirely.\n• Sustained wide-complex tachycardias require urgent clinical intervention.",
+    "image": "/images/pyqs/ch216_q14.png"
   },
   {
     "id": 15,
@@ -181,11 +181,11 @@
       "No objective signs of sensory loss"
     ],
     "correctAnswer": 2,
-    "explanation": "• Trigeminal neuralgia is characterized by superficial, sharp, lancinating pain, not deep-seated pain.\n• It is more common in females over 50 and typically involves the V2 and V3 divisions.\n• Physical exams typically show no objective neurological or sensory loss."
+    "explanation": "• Trigeminal neuralgia is characterized by superficial, sharp, lancinating facial pain, not deep-seated pain.\n• It occurs more frequently in females over the age of 50.\n• The pain is typically distributed along the maxillary (V2) and/or mandibular (V3) divisions of the trigeminal nerve.\n• Neurological examinations reveal no objective signs of sensory loss, distinguishing it from other neuropathies."
   },
   {
     "id": 16,
-    "question": "All of the following are features of Crohn's disease except:",
+    "question": "All of the following are features of Crohn’s disease except:",
     "options": [
       "Transmural involvement",
       "Lead pipe appearance",
@@ -193,11 +193,11 @@
       "Perianal fistula"
     ],
     "correctAnswer": 1,
-    "explanation": "• Lead pipe appearance on barium enema is a classic radiological sign of ulcerative colitis, caused by the loss of haustra.\n• Crohn's disease features transmural inflammation, skip lesions, rectal sparing, and perianal fistulas."
+    "explanation": "• The 'lead pipe appearance' on barium enema is a classic radiological sign of ulcerative colitis, caused by the complete loss of colonic haustra.\n• Crohn's disease features transmural inflammation affecting any part of the GI tract.\n• Crohn's disease characteristically exhibits rectal sparing and frequent perianal disease complications like fistulas.\n• Skip lesions are another hallmark feature unique to Crohn's disease."
   },
   {
     "id": 17,
-    "question": "Which of the following is the most common type of Guillain-Barre syndrome?",
+    "question": "Which of the following is the most common type of Guillian-Barre syndrome?",
     "options": [
       "Acute motor axonal neuropathy",
       "Acute inflammatory demyelinating polyneuropathy",
@@ -205,11 +205,11 @@
       "Miller Fisher syndrome"
     ],
     "correctAnswer": 1,
-    "explanation": "• Acute inflammatory demyelinating polyneuropathy (AIDP) represents the most frequent subtype of Guillain-Barre syndrome.\n• Other variants include axonal variants (AMAN, AMSAN) and regional forms like Miller Fisher syndrome."
+    "explanation": "• Acute inflammatory demyelinating polyneuropathy (AIDP) represents the most common variant of Guillain-Barre syndrome globally.\n• AIDP is characterized primarily by immune-mediated demyelination of peripheral nerve roots and motor fibers.\n• Axonal variants such as AMAN and AMSAN occur less frequently and tend to have a more protracted recovery course.\n• Miller Fisher syndrome is a distinct regional variant presenting with ophthalmoplegia, ataxia, and areflexia."
   },
   {
     "id": 18,
-    "question": "Cushing's ulcers are seen in",
+    "question": "Cushing’s ulcers are seen in",
     "options": [
       "Burns",
       "Stress",
@@ -217,7 +217,7 @@
       "Cell necrosis"
     ],
     "correctAnswer": 2,
-    "explanation": "• Cushing's ulcers are acute gastric or duodenal ulcers specifically associated with increased intracranial pressure or head injury.\n• Curling's ulcers are stress ulcers associated with severe thermal burns.\n• Both are forms of stress-related mucosal disease leading to GI bleeding."
+    "explanation": "• Cushing’s ulcers are acute stress-related gastric mucosal ulcers that occur specifically in patients with intracranial pathology or head injury.\n• They result from vagal stimulation leading to excessive gastric acid hypersecretion.\n• Stress ulcers associated with severe thermal burns are termed Curling's ulcers.\n• Both represent forms of stress-induced mucosal disease of the gastrointestinal tract."
   },
   {
     "id": 19,
@@ -229,7 +229,7 @@
       "Microcytic anaemia"
     ],
     "correctAnswer": 2,
-    "explanation": "• Paroxysmal nocturnal hemoglobinuria (PNH) is caused by an acquired mutation in the PIG-A gene, leading to a deficiency of GPI-anchored proteins CD55 and CD59.\n• This deficiency renders red blood cells susceptible to complement-mediated intravascular hemolysis.\n• Anemia is typically normocytic or macrocytic, not microcytic."
+    "explanation": "• Paroxysmal nocturnal hemoglobinuria (PNH) is characterized by a deficiency of complement-regulatory surface proteins CD55 and CD59.\n• The underlying genetic alteration is an acquired (not inherited) somatic mutation in the PIG-A gene.\n• PNH primarily features complement-mediated intravascular hemolysis rather than extravascular hemolysis.\n• The associated hemolytic anemia is typically normocytic or macrocytic due to reticulocytosis, not microcytic."
   },
   {
     "id": 20,
@@ -241,7 +241,7 @@
       "Start only anti-TNF alpha agents"
     ],
     "correctAnswer": 1,
-    "explanation": "• When rheumatoid arthritis progresses despite adequate initial methotrexate monotherapy, the standard step-up approach is to combine DMARDs (triple therapy with methotrexate, sulfasalazine, and hydroxychloroquine).\n• Alternatively, biologics are added to methotrexate rather than used as isolated monotherapy."
+    "explanation": "• When rheumatoid arthritis progresses despite methotrexate monotherapy, the recommended step-up approach is to add other conventional synthetic DMARDs.\n• Oral triple therapy combining methotrexate, sulfasalazine, and hydroxychloroquine is standard clinical practice.\n• Changing methotrexate to the parenteral route is not the standard stepwise escalation for inadequate disease control.\n• Biologic agents like anti-TNF drugs are reserved for cases that fail combination DMARD therapy."
   },
   {
     "id": 21,
@@ -253,8 +253,8 @@
       "Melasma"
     ],
     "correctAnswer": 1,
-    "explanation": "• The clinical combination of photosensitivity, oral ulcers, and a classic malar butterfly rash sparing the nasolabial folds points to Systemic Lupus Erythematosus (SLE).\n• Diagnosis relies on meeting criteria including clinical manifestations and specific autoantibodies like anti-dsDNA and anti-Smith.",
-    "image": "/images/pyqs/ch216_fig5.png"
+    "explanation": "• The clinical constellation of fever, oral ulcers, photosensitivity, and a classic butterfly-shaped malar rash sparing the nasolabial folds points to systemic lupus erythematosus (SLE).\n• Diagnosis of SLE requires meeting established clinical and immunological criteria, including positive antinuclear antibodies.\n• Malar rashes in SLE are triggered or exacerbated by ultraviolet light exposure.\n• Other findings may include serositis, arthritis, and cytopenias.",
+    "image": "/images/pyqs/ch216_q21.png"
   },
   {
     "id": 22,
@@ -266,7 +266,7 @@
       "VSD"
     ],
     "correctAnswer": 0,
-    "explanation": "• The murmur of hypertrophic cardiomyopathy (HOCM) increases in intensity with standing or Valsalva maneuvers.\n• Standing reduces venous return (preload), decreasing left ventricular volume, which narrows the outflow tract and accentuates the obstruction murmur.\n• Most other murmurs decrease with reduced preload, except HOCM and mitral valve prolapse."
+    "explanation": "• The systolic murmur of hypertrophic obstructive cardiomyopathy (HOCM) increases in intensity when standing.\n• Standing reduces venous return (preload), decreasing left ventricular end-diastolic volume and narrowing the outflow tract, which accentuates the obstruction.\n• Mitral valve prolapse is the other condition whose murmur intensifies with decreased preload.\n• Most other murmurs decrease in intensity with diminished venous return."
   },
   {
     "id": 23,
@@ -278,7 +278,7 @@
       "Interstitial lung disease"
     ],
     "correctAnswer": 1,
-    "explanation": "• A reduced FEV1/FVC ratio (<0.70) is the hallmark diagnostic feature of obstructive lung disease.\n• Obstruction reduces airflow speed, significantly lowering FEV1 relative to total vital capacity.\n• Restrictive diseases typically maintain a normal or increased FEV1/FVC ratio."
+    "explanation": "• A reduced FEV1/FVC ratio (typically below 0.70) is the hallmark spirometric finding of obstructive lung disease.\n• Obstruction causes disproportionately slowed airflow during expiration, lowering FEV1 relative to total vital capacity.\n• Restrictive diseases show normal or elevated FEV1/FVC ratios with reduced absolute lung volumes.\n• Asthma and COPD are primary examples of conditions demonstrating obstructive patterns."
   },
   {
     "id": 24,
@@ -290,7 +290,7 @@
       "Cushing's syndrome"
     ],
     "correctAnswer": 2,
-    "explanation": "• Calcitonin levels increase in hyperparathyroidism as a physiological regulatory response to counter high plasma calcium levels driven by PTH-induced osteoclast activity.\n• Calcitonin is secreted by parafollicular C-cells of the thyroid gland to lower serum calcium and inhibit bone resorption."
+    "explanation": "• Calcitonin levels rise in response to hypercalcemia, which occurs in conditions like hyperparathyroidism due to excessive parathyroid hormone-driven bone resorption.\n• Calcitonin is secreted by thyroid parafollicular C-cells to lower blood calcium levels by inhibiting osteoclasts.\n• Hypoparathyroidism features hypocalcemia, leading to suppressed calcitonin secretion.\n• Medullary thyroid carcinoma is another classic pathological cause of markedly elevated calcitonin."
   },
   {
     "id": 25,
@@ -302,6 +302,6 @@
       "Transfusion-related lung injury"
     ],
     "correctAnswer": 0,
-    "explanation": "• Pneumonia causes ARDS via direct lung injury acting at the air-lung interface, not the blood-lung interface.\n• Indirect causes of ARDS acting via the blood-lung capillary interface include sepsis, pancreatitis, fat embolism, and transfusion-related acute lung injury (TRALI)."
+    "explanation": "• Pneumonia causes direct lung injury at the air-lung interface, not the blood-lung interface.\n• ARDS etiologies are categorized into direct pulmonary insults and indirect systemic insults.\n• Sepsis, transfusion-related acute lung injury (TRALI), and fat embolism syndrome represent indirect injuries occurring via the blood-lung interface.\n• Both direct and indirect mechanisms result in diffuse alveolar damage and non-cardiogenic pulmonary edema."
   }
 ]

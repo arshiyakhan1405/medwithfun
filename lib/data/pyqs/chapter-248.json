@@ -9,7 +9,7 @@
       "Increased calcium and increased ALP"
     ],
     "correctAnswer": 1,
-    "explanation": "• Osteoporosis is characterized by a diffuse reduction in bone mass with normal serum calcium, phosphorus, and alkaline phosphatase (ALP) levels.\n• Diagnosis is typically confirmed via DEXA scan showing a T-score of -2.5 or lower in the lumbar spine, femoral neck, or total hip.\n• First-line management includes bisphosphonates (e.g., zoledronate, alendronate) to inhibit osteoclastic bone resorption."
+    "explanation": "• Osteoporosis is associated with normal calcium, normal ALP levels and phosphorous.\n• Osteoporosis is a common metabolic bone disease characterised by a diffuse reduction in bone density due to a decrease in bone mass.\n• Risk factors include increasing age, female sex, alcohol, smoking, previous history of fragility fractures, and low BMI.\n• DEXA is the investigation of choice for diagnosis, with a T-score less than -2.5 indicating osteoporosis.\n• Treatment relies on bisphosphonates as first-line medication, denosumab, parathyroid hormone analogues, and SERMs."
   },
   {
     "id": 2,
@@ -21,8 +21,8 @@
       "Open reduction and reconstruction of posterior pillar of acetabulum"
     ],
     "correctAnswer": 0,
-    "explanation": "• The clinical scenario and radiographic findings (upward and lateral femoral head dislocation with an obscured lesser trochanter) indicate a posterior hip dislocation.\n• Management requires urgent closed reduction under sedation or general anesthesia to minimize the risk of osteonecrosis and post-traumatic osteoarthritis.\n• Following reduction, hip stability is assessed clinically and under image intensification.",
-    "image": "/images/pyqs/ch248_fig1.png"
+    "explanation": "• The radiograph shows upward and lateral dislocation of the left femoral head with an obscured lesser trochanter which is suggestive of posterior dislocation of the left hip.\n• The next step in management is closed reduction and assessment of hip stability.\n• Early reduction is necessary to reduce the risk of osteonecrosis and subsequent osteoarthritis.\n• Closed reduction is done under sedation or general anaesthesia unless there is an associated femoral neck fracture.\n• After reduction, hip stability is tested by flexing the hip to 90 degrees and applying a longitudinal and posteriorly directed force.",
+    "image": "/images/pyqs/ch248_q2.png"
   },
   {
     "id": 3,
@@ -34,11 +34,11 @@
       "Pain on passive strech"
     ],
     "correctAnswer": 2,
-    "explanation": "• The classic features of acute compartment syndrome follow the 5 Ps: Pain, Paresthesia, Pallor, Paralysis, and Pulselessness.\n• Pain on passive stretch and severe disproportionate pain are early and sensitive symptoms.\n• Pulselessness is an extremely late sign, as arterial flow and distal pulses generally remain intact until advanced ischemia occurs."
+    "explanation": "• Pulselessness is an extremely late sign in compartment syndrome.\n• The classic 5 P's of acute compartment syndrome include Pain (first symptom), Paresthesia (first sign of ischemia), Pallor (late sign), Paralysis (late sign), and Pulselessness (extremely late sign).\n• Treatment involves prompt decompression of the affected compartment and fasciotomy if the differential pressure is less than 30 mm Hg."
   },
   {
     "id": 4,
-    "question": "Which of the following statements are true about open fractures?",
+    "question": "Which of the following statements are true about open fractures? \n1. Commonly involve tibia and phalanges\n2. Do not have a risk of developing compartment syndrome\n3. Antibiotics should be delayed till culture reports are available\n4. Necessitate early wound debridement",
     "options": [
       "1 and 2",
       "1 and 4",
@@ -46,7 +46,7 @@
       "2 and 3"
     ],
     "correctAnswer": 1,
-    "explanation": "• Open fractures are characterized by a break in the overlying skin and soft tissues exposing the bone to the external environment.\n• They commonly involve the tibia and phalanges (Statement 1).\n• Management mandates prompt administration of antibiotic prophylaxis, urgent surgical debridement, appropriate wound cover, and fracture stabilization (Statement 4)."
+    "explanation": "• Open fractures commonly involve the tibia and phalanges (statement 1) and necessitate early wound debridement (statement 4).\n• Open fractures are characterized by a break in the overlying skin and soft tissues exposing the fracture fragment.\n• The presence of an open fracture does not exclude the possibility of developing compartment syndrome.\n• Antibiotic prophylaxis should be given as early as possible without waiting for culture reports."
   },
   {
     "id": 5,
@@ -58,11 +58,11 @@
       "Palmar flexion, ulnar deviation, traction, POP"
     ],
     "correctAnswer": 1,
-    "explanation": "• Colles' fracture is an extra-articular distal radius fracture with dorsal angulation and displacement.\n• The closed reduction sequence begins with longitudinal traction (dis-impaction) against counter-traction.\n• This is followed by pressing the distal fragment into palmar flexion, then ulnar deviation, and finally immobilization with a POP (Plaster of Paris) cast."
+    "explanation": "• The correct order of reduction of Colles' fracture is traction, palmar flexion, ulnar deviation, POP.\n• Dis-impaction of fracture fragments is achieved by longitudinal traction against counter traction.\n• The distal fragment is pressed into palmar flexion followed by ulnar deviation.\n• A Colles' cast is then applied extending from below the elbow to the metacarpal heads."
   },
   {
     "id": 6,
-    "question": "Match the following fractures with their sites",
+    "question": "Match the following fractures with their sites\nA. Jones fracture 1. 5th metatarsal\nB. Bennett's fracture 2. 2nd metatarsal\nC. March fracture 3. 1st metacarpal\nD. Boxer fracture 4. 5th metacarpal",
     "options": [
       "A-1,B-3,C-2,D-4",
       "A-2,B-3,C-1,D-4",
@@ -70,11 +70,11 @@
       "A-2,B-4,C-1,D-3"
     ],
     "correctAnswer": 0,
-    "explanation": "• Specific eponymous fractures correspond to distinct skeletal sites: Jones fracture involves the 5th metatarsal.\n• Bennett's fracture involves the base of the 1st metacarpal.\n• March fracture is a stress fracture commonly affecting the 2nd metatarsal.\n• Boxer's fracture involves the neck of the 5th metacarpal."
+    "explanation": "• Jones fracture matches with 5th metatarsal (A-1).\n• Bennett's fracture matches with 1st metacarpal (B-3).\n• March fracture matches with 2nd metatarsal (C-2).\n• Boxer fracture matches with 5th metacarpal (D-4)."
   },
   {
     "id": 7,
-    "question": "Arrange the following in the correct sequence for the Thomas test:",
+    "question": "Arrange the following in the correct sequence for the Thomas test:\n1. Observe lumbar lordosis\n2. Gradual flexion of normal hip\n3. Patient lies supine on a hard surface with legs fully extended\n4. Measure the angle formed between the affected thigh and the bed\n5. Affected hip automatically assumes flexed position\n6. Monitor for overcorrection ensuring ischial tuberosities remain in contact",
     "options": [
       "1,2,3,4,5",
       "3,2,1,4,6",
@@ -82,11 +82,11 @@
       "3,6,2,5,4"
     ],
     "correctAnswer": 2,
-    "explanation": "• The Thomas test is used to detect fixed flexion deformity of the hip.\n• The correct sequence involves positioning the patient supine, observing lumbar lordosis, gradually flexing the normal hip, monitoring for overcorrection/pelvic movement, automatically positioning the affected hip, and measuring the resulting flexion angle."
+    "explanation": "• The correct sequence for the Thomas test is 3, 2, 6, 5, 4.\n• Step 3: Patient lies supine with legs fully extended.\n• Step 2: Gradual flexion of the normal hip.\n• Step 6: Monitor for overcorrection ensuring ischial tuberosities remain in contact with the surface.\n• Step 5: Affected hip automatically assumes the flexed position.\n• Step 4: Measure the angle formed between the affected thigh and the bed representing the flexion deformity."
   },
   {
     "id": 8,
-    "question": "Following a femoral shaft fracture, your consultant asks you to provide tibial traction. Which of the following will you request from the nurse?",
+    "question": "Following a femoral shaft fracture, your consultant asks you to provide tibial traction. Which of the following will you request from the nurse?\n1. Denham pin\n2. Kirschner wire\n3. Steinmann pin\n4. Thomas splint\n5. Bohler's stirrup\n6. Bohler Braun splint",
     "options": [
       "1, 2, 4",
       "3, 5, 6",
@@ -94,7 +94,7 @@
       "1, 2, 3, 4, 5, 6"
     ],
     "correctAnswer": 1,
-    "explanation": "• Skeletal tibial traction for femoral shaft fractures utilizes instruments such as a Steinmann pin, Bohler's stirrup, and a Bohler Braun splint.\n• A Steinmann pin provides skeletal traction, a Bohler's stirrup holds the pin to apply directional traction, and a Bohler Braun splint immobilizes the limb safely."
+    "explanation": "• Steinmann pin (3), Bohler's stirrup (5), and Bohler Braun splint (6) are used for tibial traction in femoral shaft fractures.\n• Steinmann pin is a stout, straight steel rod used to provide skeletal traction.\n• Bohler's stirrup holds the Steinmann pin to apply traction.\n• Bohler Braun splint consists of a heavy metal frame with four pulleys used for fracture shaft and supracondylar fractures of the femur."
   },
   {
     "id": 9,
@@ -106,8 +106,8 @@
       "Posterior interosseous nerve"
     ],
     "correctAnswer": 0,
-    "explanation": "• The image displays a claw hand deformity, characterized by hyperextension at the metacarpophalangeal (MCP) joints and flexion at the interphalangeal (IP) joints of the ring and little fingers.\n• This imbalance is caused by paralysis of the lumbricals and interossei due to an ulnar nerve injury, leaving the long extensor and flexor tendons unopposed.",
-    "image": "/images/pyqs/ch248_fig2.png"
+    "explanation": "• The image shows extension at the MCP joint and flexion at the IP joints of the ring and little fingers during extension attempts, indicating a claw hand from ulnar nerve injury.\n• The ulnar nerve supplies the medial two lumbricals which normally flex MCP joints and extend IP joints.\n• Egawa's test and Froment's sign test the integrity of the ulnar nerve.",
+    "image": "/images/pyqs/ch248_q9.png"
   },
   {
     "id": 10,
@@ -119,11 +119,11 @@
       "Repeat DEXA scan after 3 months"
     ],
     "correctAnswer": 1,
-    "explanation": "• A T-score of -2.5 or lower in a postmenopausal woman confirms a diagnosis of osteoporosis.\n• First-line pharmacological treatment to reduce the risk of further fractures in postmenopausal osteoporosis is bisphosphonates, such as alendronate.\n• Bisphosphonates act by inhibiting osteoclast-mediated bone resorption."
+    "explanation": "• Postmenopausal osteoporosis is diagnosed with a T score of -2.5 in a patient with a previous fragility fracture.\n• Bisphosphonates like alendronate are the first-line drugs of choice for fracture prevention in postmenopausal osteoporosis.\n• They specifically inhibit osteoclastic bone resorption and induce apoptosis in osteoclasts."
   },
   {
     "id": 11,
-    "question": "Following a road traffic accident, a patient develops type IIIa compound tibial fracture. Arrange the following external fixators in decreasing order of their stability (highest to lowest).",
+    "question": "Following a road traffic accident, a patient develops type IIIa compound tibial fracture. Arrange the following external fixators in decreasing order of their stability (highest to lowest).\n1. Ilizarov fixator\n2. Uniplanar with a single rod\n3. Uniplanar with double rod\n4. Biplanar frame/Ring with cylindrical rod",
     "options": [
       "1>2>3>4",
       "2>4>3>1",
@@ -131,7 +131,7 @@
       "2>3>1>4"
     ],
     "correctAnswer": 2,
-    "explanation": "• The stability of external fixators varies based on configuration and mechanical design.\n• Ilizarov / circular / multiplanar frames provide the highest stability, followed by biplanar frames/rings with cylindrical rods, uniplanar fixators with double rods, and uniplanar fixators with a single rod offering the least stability."
+    "explanation": "• The correct order of stability from highest to lowest is Ilizarov > Biplanar frame/Ring with cylindrical rod > Uniplanar with double rod > Uniplanar with a single rod (1>4>3>2).\n• Circular external fixators and multiplanar fixators confer greater stability compared to uniplanar external fixators."
   },
   {
     "id": 12,
@@ -143,11 +143,11 @@
       "Analgesics"
     ],
     "correctAnswer": 2,
-    "explanation": "• Symptoms of severe disproportionate pain, pain on passive stretch, and sensory loss in the first web space following a tibial fracture and cast immobilization strongly suggest acute compartment syndrome.\n• The definitive next step to confirm the diagnosis before surgical intervention is measuring the intra-compartmental pressure (or differential pressure ∆P)."
+    "explanation": "• The clinical presentation of intense pain, painful passive extension, and loss of sensation after cast removal strongly suggests acute compartment syndrome.\n• The diagnosis can be confirmed by measuring the intra-compartmental pressure (differential pressure < 30 mm Hg indicates immediate decompression).\n• Pulses are typically present in the early stages of compartment syndrome."
   },
   {
     "id": 13,
-    "question": "Match the following with the best mode of management:",
+    "question": "Match the following with the best mode of management:\n1. Osteosarcoma a. Wide excision\n2. Simple bone cyst b. Curettage\n3. Giant cell tumor c. Radiofrequency ablation\n4. Osteoid osteoma d. Intralesional steroid",
     "options": [
       "1-d, 2-c, 3-b, 4-a",
       "1-c, 2-a, 3-d, 4-b",
@@ -155,7 +155,7 @@
       "1-d, 2-a, 3-b, 4-c"
     ],
     "correctAnswer": 2,
-    "explanation": "• Management strategies vary by bone pathology: Osteosarcoma requires wide excision and limb salvage surgery.\n• Simple bone cysts can be treated with intralesional steroid injection.\n• Giant cell tumors are commonly managed with intralesional curettage.\n• Osteoid osteoma is effectively treated with radiofrequency ablation."
+    "explanation": "• Osteosarcoma is best managed by wide excision with limb salvage (1-a).\n• Simple bone cysts are treated with intralesional steroid injections in active cases (2-d).\n• Giant cell tumor is managed via intralesional curettage (3-b).\n• Osteoid osteoma is treated with CT-guided radiofrequency ablation (4-c)."
   },
   {
     "id": 14,
@@ -167,6 +167,6 @@
       "Neurotmesis"
     ],
     "correctAnswer": 2,
-    "explanation": "• According to Seddon's classification, peripheral nerve injuries are divided into neurapraxia, axonotmesis, and neurotmesis.\n• Axonotmesis involves the disruption of axons and myelin while the surrounding connective tissue sheaths (endoneurium and perineurium) remain intact.\n• This leads to Wallerian degeneration distally, with potential recovery over subsequent months."
+    "explanation": "• Axonotmesis involves the disruption of axons and myelin while the surrounding connective tissue (endoneurium and perineurium) remains intact.\n• Neurapraxia is a temporary failure of nerve function without physical axon disruption.\n• Neurotmesis refers to the complete disruption of axons and endoneurial tubes."
   }
 ]

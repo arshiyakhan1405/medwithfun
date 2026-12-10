@@ -9,7 +9,7 @@
       "Single dose of meningococcal vaccine"
     ],
     "correctAnswer": 1,
-    "explanation": "• Antibiotic prophylaxis (using rifampicin, ciprofloxacin, ceftriaxone, or azithromycin) is recommended for close contacts of individuals with confirmed meningococcal disease to eradicate carriage.\n• Prophylaxis should be initiated within 24 hours of identifying the index case.\n• Close contacts are also recommended to receive meningococcal conjugate vaccination to reduce further risk."
+    "explanation": "• Antibiotic prophylaxis is provided to the close contacts of persons with confirmed meningococcal disease.\n• Close contacts of individuals with confirmed meningococcal disease are at an increased risk of developing the illness and should receive treatment within 24 hours of identification of the index case.\n• The antibiotics effective include rifampicin, ciprofloxacin, ceftriaxone, and azithromycin.\n• Conjugate vaccines are preferred over polysaccharide vaccines, especially in children under 2 years of age, but antibiotic prophylaxis is the immediate measure for close contacts."
   },
   {
     "id": 2,
@@ -21,7 +21,7 @@
       "Kawasaki disease"
     ],
     "correctAnswer": 0,
-    "explanation": "• The clinical presentation of a child with a swollen belly, dull face, hypoalbuminemia, and a poor diet consisting predominantly of carbohydrates (rice water) points toward Kwashiorkor.\n• Kwashiorkor is a form of severe acute malnutrition characterized by edema, apathy, and flaky paint dermatosis.\n• Hepatomegaly with fatty infiltration is also commonly seen."
+    "explanation": "• The given clinical scenario of a child with a swollen belly, dull face with hypoproteinemia along with poor diet history suggests the diagnosis of kwashiorkor.\n• Kwashiorkor is a form of severe acute malnutrition (SAM) characterized by edema, apathy, and hypoproteinemia.\n• Option B: Marasmus is a severe form of wasting characterized by significant loss of fat and muscle tissue without prominent edema.\n• Option C: Indian childhood cirrhosis is a chronic liver disease affecting infants presenting with jaundice and hepatosplenomegaly.\n• Option D: Kawasaki disease presents with fever, rash, conjunctivitis, and cervical lymph node enlargement."
   },
   {
     "id": 3,
@@ -33,8 +33,8 @@
       "Kawasaki disease"
     ],
     "correctAnswer": 0,
-    "explanation": "• The presence of small red lesions with bluish-white centers on the inner cheek opposite the lower premolars indicates Koplik spots, which are characteristic of measles.\n• Koplik spots typically appear 1-4 days prior to a maculopapular rash that starts on the forehead/hairline and spreads downwards.\n• Measles is caused by a single-stranded RNA paramyxovirus.",
-    "image": "/images/pyqs/ch262_fig1.png"
+    "explanation": "• The buccal mucosa finding indicates the presence of Koplik spots, which are pathognomonic for measles.\n• Measles infection presents with an incubation period, prodromal illness with Koplik spots, and a maculopapular rash starting on the face/forehead and spreading downward.\n• Option B: Leukoplakia appears as a white patch in the oral cavity that cannot be wiped off.\n• Option C: Scarlet fever is Group A Streptococcus pharyngitis characterized by a distinctive sandpaper rash.\n• Option D: Kawasaki disease is a systemic inflammatory disorder presenting with fever, rash, conjunctivitis, and lymphadenopathy.",
+    "image": "/images/pyqs/ch262_q3.png"
   },
   {
     "id": 4,
@@ -46,11 +46,12 @@
       "Ebstein's anomaly"
     ],
     "correctAnswer": 0,
-    "explanation": "• The chest X-ray showing a boot-shaped cardiac silhouette (coeur en sabot) is suggestive of Tetralogy of Fallot (TOF).\n• This shape is caused by right ventricular hypertrophy and an upward shift of the cardiac apex.\n• Lungs and hilar areas appear clear due to reduced pulmonary blood flow."
+    "explanation": "• The given chest X-ray shows a boot-shaped cardiac silhouette which is suggestive of the Tetralogy of Fallot.\n• The boot-shaped (coeur en sabot) cardiac silhouette is seen due to right ventricular hypertrophy and upward shift of the cardiac apex.\n• The hilar areas and lung fields appear relatively clear due to reduced pulmonary blood flow.\n• In Ebstein's anomaly (Option D), a box-shaped heart is seen instead.",
+    "image": "/images/pyqs/ch262_q4.png"
   },
   {
     "id": 5,
-    "question": "The greenish-black color of the first stool in the newborn is due to:",
+    "question": "The greenish-black color of the first stool in the newborn is due to :",
     "options": [
       "Bilirubin",
       "Biliverdin",
@@ -58,7 +59,7 @@
       "Gut flora of neonate"
     ],
     "correctAnswer": 1,
-    "explanation": "• The first stool of a newborn is meconium, which is normally passed within the first 48 hours of life.\n• Its characteristic greenish-black color is primarily due to bile pigments excreted by the biliary tract, specifically biliverdin (an oxidation product of bilirubin).\n• Meconium consists of desquamated fetal cells, lanugo, vernix, and swallowed amniotic fluid products."
+    "explanation": "• The greenish-black color of the first stool (meconium) in the newborn is due to biliverdin.\n• Meconium is composed of desquamated fetal cells, glycerophospholipids, lanugo, scalp hair, vernix, and swallowed amniotic fluid.\n• The greenish-black color specifically arises from bile pigments excreted by the biliary tract, especially biliverdin (pigment from the oxidation of bilirubin).\n• Option A: Bilirubin is responsible for the yellow color of normal stools, not the dark meconium."
   },
   {
     "id": 6,
@@ -70,7 +71,7 @@
       "Measles"
     ],
     "correctAnswer": 1,
-    "explanation": "• Maternal antibodies do not provide significant long-term protection against polio infection in a neonate, which is why the oral polio vaccine (OPV) is administered at birth to induce early mucosal protection.\n• Maternal antibodies adequately protect neonates against tetanus, diphtheria, and measles in the initial months of life."
+    "explanation": "• Maternal antibodies do not provide significant immunity to polio infection in a neonate.\n• Administering an oral polio vaccine (OPV) dose at birth provides early mucosal protection against enteric pathogens.\n• Maternal antibodies effectively provide passive immunity against tetanus and diphtheria (via maternal Tdap vaccination) and measles in the first few months of life."
   },
   {
     "id": 7,
@@ -82,19 +83,19 @@
       "Erythromycin only"
     ],
     "correctAnswer": 3,
-    "explanation": "• A 3-year-old child typically receives their 4th dose (1st booster) around 16-24 months of age, meaning Ajay received a booster dose within the last 5 years.\n• For close contacts of diphtheria patients who are fully immunized and received a booster within 5 years, only antibiotic prophylaxis (erythromycin or benzathine penicillin G) is indicated.\n• Additional booster vaccine is not required if the last dose was given less than 5 years ago."
+    "explanation": "• A 3-year-old child who received a booster dose within the last 5 years is considered adequately protected against diphtheria.\n• All household contacts of diphtheria patients must receive antibiotic prophylaxis (benzathine penicillin G or erythromycin) regardless of immunization status.\n• Since Ajay received his booster dose approximately 16 months ago (well within the 5-year window), no booster dose of toxoid is needed at this time, only erythromycin prophylaxis."
   },
   {
     "id": 8,
-    "question": "According to current recommended dietary guidelines for children, energy from saturated fats should be ________ of total energy intake.",
+    "question": "According to current recommended dietary guidelines for children, energy from saturated fats should be __________ of total energy intake.",
     "options": [
-      "<10%",
-      "<5%",
-      "<15%",
-      "<30%"
+      "< 10%",
+      "< 5%",
+      "< 15%",
+      "< 30%"
     ],
     "correctAnswer": 0,
-    "explanation": "• Current pediatric dietary guidelines recommend that energy derived from saturated fats should be less than 10% of the total energy intake.\n• Diets low in saturated fat and cholesterol (<300 mg/day) without trans fats are preferred for cardiovascular health in children."
+    "explanation": "• According to current dietary guidelines for children, energy from saturated fats should be <10% of total energy intake.\n• Diets that are low in saturated fat and cholesterol (<300mg/day) without trans fat are preferred.\n• Acceptable macronutrient distribution ranges for fats in children aged 4 to 18 years are 25% to 35% of total energy intake."
   },
   {
     "id": 9,
@@ -106,7 +107,7 @@
       "2, 3 lyase deficiency"
     ],
     "correctAnswer": 0,
-    "explanation": "• A 46,XX female presenting with virilization (enlarged clitoris) and salt-wasting symptoms typically has congenital adrenal hyperplasia (CAH).\n• The vast majority of CAH cases are caused by 21-hydroxylase deficiency.\n• This deficiency shunts steroid precursors like 17-hydroxyprogesterone into the androgen synthesis pathway, leading to elevated androstenedione and testosterone."
+    "explanation": "• A girl (46XX) with an enlarged clitoris and signs of virilization is highly suggestive of congenital adrenal hyperplasia due to 21-hydroxylase deficiency.\n• 21-hydroxylase deficiency leads to a lack of synthesis of cortisol and aldosterone, shunting steroid precursors into androgen synthesis.\n• Elevated levels of androgens result in abnormal genital development, including clitoromegaly in affected female fetuses.\n• Diagnosis is confirmed by elevated 17-hydroxyprogesterone levels."
   },
   {
     "id": 10,
@@ -118,6 +119,6 @@
       "Ectopia vesicae"
     ],
     "correctAnswer": 2,
-    "explanation": "• Evisceration of bowel loops through an abdominal wall defect located typically to the right of an intact umbilicus is characteristic of gastroschisis.\n• Unlike omphalocele, the bowel loops in gastroschisis are not covered by a peritoneal sac/amnion and are exposed directly to amniotic fluid.\n• Immediate post-natal management involves wrapping the bowel in a protective plastic wrap and placing a nasogastric tube."
+    "explanation": "• The most probable diagnosis for the evisceration of bowel loops coming out of a defect in the abdominal wall to the right of the umbilicus is gastroschisis.\n• Gastroschisis is an abdominal wall defect located typically to the right of the umbilicus where bowel loops herniate directly into the amniotic cavity without an amnion covering.\n• Option A: Omphalocele involves herniation covered by an amniotic sac.\n• Option B: Umbilical hernia is covered by skin and subcutaneous tissue at the umbilical ring.\n• Option D: Ectopia vesicae refers to bladder exstrophy with exposed bladder mucosa."
   }
 ]

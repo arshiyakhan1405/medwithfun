@@ -9,8 +9,8 @@
       "Accidental extubation"
     ],
     "correctAnswer": 1,
-    "explanation": "• The capnographic waveform shows a 'shark fin' appearance.\n• Features include prolonged phase II, increased alpha angle, and a steeper phase III.\n• These changes are characteristic of bronchospasm or airway obstruction.",
-    "image": "/images/pyqs/ch163_fig1.png"
+    "explanation": "• The above capnographic waveform depicts bronchospasm.\n• Shark fin appearance - Prolonged phase II, increased α angle, and steeper phase III suggest bronchospasm or airway obstruction.",
+    "image": "/images/pyqs/ch163_q1.png"
   },
   {
     "id": 2,
@@ -22,7 +22,7 @@
       "60,000"
     ],
     "correctAnswer": 2,
-    "explanation": "• In an otherwise healthy patient, surgery can be safely performed if platelet counts are above 50,000/mm3.\n• The risk of bleeding increases significantly if platelets drop below this level.\n• Each unit of transfused platelets typically raises the count by 10,000/mm3."
+    "explanation": "• In an otherwise healthy patient, surgery can safely be performed in patients with platelet counts higher than 50,000/mm3.\n• The risk of bleeding increases significantly if the platelet count is below this level.\n• When platelet transfusions are used to treat thrombocytopenia, the platelet count rises by 10,000/mm3 for every unit transfused."
   },
   {
     "id": 3,
@@ -34,7 +34,7 @@
       "1 only"
     ],
     "correctAnswer": 1,
-    "explanation": "• High-quality CPR is characterized by chest compressions at a rate of 100-120/minute and a depth of 5-6 cm in adults.\n• It also requires allowing complete chest recoil and minimizing interruptions in chest compressions."
+    "explanation": "• Chest compressions at a rate of 100-120/minute, depth of compression 5-6 cm, and allowing complete chest recoil indicate high-quality CPR.\n• The compression-to-ventilation ratio in the absence of an advanced airway should be 30:2.\n• If an advanced airway is present, 10 breaths/minute should be given."
   },
   {
     "id": 4,
@@ -46,7 +46,7 @@
       "Reduce FiO2"
     ],
     "correctAnswer": 3,
-    "explanation": "• The patient's PaO2 and SpO2 (100%) are significantly higher than recommended targets in ARDS, risking oxygen toxicity.\n• The immediate management step is to reduce FiO2 to keep SpO2 between 88-95% and FiO2 ≤ 60%.\n• Low tidal volume ventilation (6 mL/kg) should be maintained to prevent barotrauma."
+    "explanation": "• In this patient, the PaO2 and SpO2 are significantly higher than the target recommended in patients with ARDS.\n• The next step would be to reduce the FiO2 to prevent any further lung injury and oxygen toxicity.\n• In the initial phase, FiO2 should be kept ≤ 60% and SpO2 maintained between 88-95%."
   },
   {
     "id": 5,
@@ -58,7 +58,7 @@
       "Severe systemic disease with threat to life"
     ],
     "correctAnswer": 2,
-    "explanation": "• ASA Class I: Normal healthy patient.\n• ASA Class II: Patient with mild systemic disease.\n• ASA Class III: Patient with severe systemic disease that results in some functional limitations.\n• ASA Class IV: Severe systemic disease that is a constant threat to life."
+    "explanation": "• Severe systemic disease best fits into grade 3 of the ASA classification.\n• Class 3 is defined as a patient with severe systemic disease with some functional limitations."
   },
   {
     "id": 6,
@@ -70,6 +70,6 @@
       "60"
     ],
     "correctAnswer": 1,
-    "explanation": "• The formula for estimating FiO2 via a nasal cannula in pediatric patients is: FiO2 = 21% + (nasal cannula flow in L/min × 4).\n• For 3 L/min: 21 + (3 × 4) = 33%, approximately 30%."
+    "explanation": "• The appropriate FiO2 for this child would be 30.\n• The formula for calculating FiO2 for a child on oxygen supplementation through nasal cannula is FiO2 = 21% + (nasal cannula flow in L/min) × 4."
   }
 ]

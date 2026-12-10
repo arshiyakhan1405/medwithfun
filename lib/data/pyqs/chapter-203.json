@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "question": "What is the structure marked in the CT scan?",
+    "question": "What is the structure marked in the CT scan ?",
     "options": [
       "Anterior ethmoidal canal",
       "Posterior ethmoidal canal",
@@ -9,8 +9,8 @@
       "Cribriform plate"
     ],
     "correctAnswer": 3,
-    "explanation": "• The coronal section of paranasal sinuses at the level of anterior ethmoidal cells demonstrates the cribriform plate.\n• The cribriform plate is a bony structure separating the nasal cavity from the anterior cranial fossa, pierced by olfactory nerve fibers.\n• Crista galli projects superiorly from the cribriform plate for falx cerebri attachment.\n• The anterior ethmoidal canal is located below the ethmoidal air cell roof for the anterior ethmoidal artery.",
-    "image": "/images/pyqs/ch203_fig1.png"
+    "explanation": "• The structure marked in the image is the cribriform plate of the ethmoid bone.\n• The cribriform plate separates the nasal cavity from the anterior cranial fossa and is pierced by olfactory nerve fibers.\n• Crista galli projects superiorly from the cribriform plate and provides attachment for the falx cerebri.\n• The anterior ethmoidal canal is identified below the roof of ethmoidal air cells for the passage of the anterior ethmoidal artery.\n• The optic nerve is identified as an oval intraorbital structure in coronal sections.",
+    "image": "/images/pyqs/ch203_q1.png"
   },
   {
     "id": 2,
@@ -22,8 +22,8 @@
       "Inversion recovery image"
     ],
     "correctAnswer": 1,
-    "explanation": "• The image shown is a susceptibility-weighted image (SWI) which clearly demonstrates microhemorrhages as hypointense foci.\n• SWI is sensitive to substances that distort the local magnetic field.\n• Deoxyhemoglobin, hemosiderin, and ferritin are paramagnetic, causing signal loss.\n• Main clinical use is identifying microhemorrhages, blood products, or calcium not seen on other sequences.",
-    "image": "/images/pyqs/ch203_fig2.png"
+    "explanation": "• The image shown is a susceptibility-weighted image (SWI) as it clearly demonstrates microhemorrhages as hypointense foci.\n• SWI is sensitive to substances that distort the local magnetic field, causing a loss of signal in these areas.\n• Deoxyhemoglobin, hemosiderin, and ferritin are paramagnetic, while bone minerals and dystrophic calcifications are diamagnetic.\n• The main clinical use is the identification of microhemorrhages/blood products or calcium not detected in other sequences.",
+    "image": "/images/pyqs/ch203_q2.png"
   },
   {
     "id": 3,
@@ -35,7 +35,8 @@
       "Angiography"
     ],
     "correctAnswer": 1,
-    "explanation": "• The image shows a CT scan as it depicts the bone as a high-intensity white structure.\n• CT scans apply X-rays in a circular motion to mathematically recreate body slices.\n• Air and water display as low intensities while high density appears bright.\n• Contrast studies, standard X-rays, and angiography represent different imaging modalities."
+    "explanation": "• The image in the question is a CT scan as it shows the bone as a high-intensity structure (white appearance).\n• In CT studies, X-rays are applied in a circular motion and tissues are seen with different intensities based on attenuation.\n• Air and water are displayed as low intensities (dark appearance), whereas bone is displayed as a high-intensity structure (bright appearance).",
+    "image": "/images/pyqs/ch203_q3.png"
   },
   {
     "id": 4,
@@ -47,7 +48,7 @@
       "Herniation of brain"
     ],
     "correctAnswer": 0,
-    "explanation": "• Diffuse axonal injury (DAI) typically presents after an RTA with normal or minimally changed NCCT despite severe clinical manifestations.\n• It is caused by stretching of axons in subcortical white matter due to sudden deceleration.\n• Characterized on T2 MRI by multiple lesions showing microbleeds or linear hypointensities.\n• Extra-dural hemorrhage and hydrocephalus are well-visualized on CT, unlike DAI."
+    "explanation": "• The clinical scenario of an RTA with no imaging abnormality and disproportionate clinical manifestation suggests diffuse axonal injury.\n• It is caused due to stretching of axons in subcortical white matter due to sudden deceleration injuries.\n• It is usually associated with mild nonspecific changes in NCCT and visualized on T2 MRI showing microbleeds or linear hypointensities."
   },
   {
     "id": 5,
@@ -59,7 +60,8 @@
       "Renal cyst"
     ],
     "correctAnswer": 2,
-    "explanation": "• The CT image showing renal lesions with hypoattenuating components consistent with macroscopic fat is highly suggestive of renal angiomyolipoma.\n• Demonstration of macroscopic fat (less than -20 HU) is diagnostic.\n• USG may show hyperechoic lesions in the cortex with posterior acoustic shadowing.\n• Angiomyolipomas are benign tumors occurring sporadically or with tuberous sclerosis."
+    "explanation": "• The CT image showing renal lesions with hypoattenuating components consistent with macroscopic fat is highly suggestive of renal angiomyolipoma.\n• Cortical lesions demonstrate macroscopic fat (less than -20 HU) with an absence of ossification or calcification.\n• Digital subtraction angiography shows a 'sunburst appearance' in the arterial phase and 'onion peel appearance' in the venous phase.\n• Angiomyolipomas are benign tumors occurring sporadically or in association with tuberous sclerosis.",
+    "image": "/images/pyqs/ch203_q5.png"
   },
   {
     "id": 6,
@@ -71,7 +73,8 @@
       "Eventration of diaphragm"
     ],
     "correctAnswer": 1,
-    "explanation": "• The clinical features and chest X-ray showing an opacity in the right cardiophrenic angle are suggestive of Morgagni hernia.\n• Congenital diaphragmatic hernia (CDH) of anteromedial location with anterior and retrosternal defect is Morgagni hernia.\n• About 90% of the cases occur on the right side and diagnosis is often delayed until childhood.\n• Radiographic findings include a rounded opacity in the right cardiophrenic angle due to herniation of omentum or solid organs."
+    "explanation": "• The clinical features and chest X-ray showing an opacity in the right cardiophrenic angle are suggestive of Morgagni hernia.\n• It is a congenital diaphragmatic hernia of anteromedial location where the defect is anterior and retrosternal, accounting for 2-5% of CDH.\n• About 90% of the cases occur on the right side and diagnosis is often delayed until childhood.\n• A rounded opacity in the right cardiophrenic angle is seen if there is herniation of omentum or solid organs.",
+    "image": "/images/pyqs/ch203_q6.png"
   },
   {
     "id": 7,
@@ -83,7 +86,7 @@
       "Sestamibi scan"
     ],
     "correctAnswer": 3,
-    "explanation": "• Sestamibi scan is the imaging of choice to delineate parathyroid abnormalities.\n• Sestamibi is a monovalent lipophilic cation that accumulates in mitochondria depending on mitochondrial density.\n• Parathyroid adenomas have a high concentration of oxyphilic cells with high mitochondrial content.\n• Protocols include single-isotope dual-phase scan, dual-isotope subtraction imaging, and SPECT."
+    "explanation": "• Sestamibi scan is the imaging of choice to delineate parathyroid abnormalities.\n• Sestamibi accumulates in mitochondria, and washout rate depends on mitochondrial content in each tissue.\n• Parathyroid adenomas contain a high concentration of oxyphilic cells with high mitochondrial content.\n• Single-photon emission computed tomography (SPECT) combined with CT is commonly used to detect smaller parathyroid tissues."
   },
   {
     "id": 8,
@@ -95,19 +98,20 @@
       "MRI"
     ],
     "correctAnswer": 0,
-    "explanation": "• The image shown in the question is the USG of the neck.\n• Sonographic examination shows the thyroid gland as homogeneously echogenic with uniform echotexture.\n• Lateral to the thyroid, hypoechoic areas are suggestive of the lumen of vessels such as the common carotid artery and internal jugular vein.\n• Neck ultrasonography is the preferred modality for routine radiographic evaluation of the thyroid gland and nodular disease."
+    "explanation": "• The image shown in the question is the USG of the neck.\n• The thyroid of a healthy patient appears homogeneously echogenic with a uniform echotexture on USG.\n• Hypoechoic areas are suggestive of the lumen of vessels seen in the neck, i.e., common carotid artery and internal jugular vein.\n• Neck ultrasonography offers the most accurate visualization of thyroid nodular disease and allows percutaneous fine-needle aspiration biopsy.",
+    "image": "/images/pyqs/ch203_q8.png"
   },
   {
     "id": 9,
     "question": "Which of the following is true regarding CORADS?",
     "options": [
-      "CORADS- o indicates normal lung",
+      "CORADS- 0 indicates normal lung",
       "CORADS-5 is typical of COVID-19",
       "Pleural thickening is typical of COVID-19",
       "Lobar consolidation is typical of COVID-19"
     ],
     "correctAnswer": 1,
-    "explanation": "• CORADS-5 stands for typical features of COVID-19 on chest CT.\n• CO-RADS is a categorical assessment scheme for pulmonary involvement of COVID-19.\n• CO-RADS 0 indicates scans are incomplete or of inferior quality, not normal lung.\n• Typical CT features of COVID-19 include ground glass opacities with or without consolidation near the visceral pleura."
+    "explanation": "• CORADS-5 is typical for COVID-19 based on typical CT findings and requires at least one confirmatory pattern.\n• CO-RADS 0 indicates scans are incomplete or of inferior quality (not interpretable).\n• Typical CT features of COVID-19 include ground-glass opacities, with or without consolidation near the visceral pleural surface."
   },
   {
     "id": 10,
@@ -119,7 +123,8 @@
       "Heterotopic pregnancy"
     ],
     "correctAnswer": 2,
-    "explanation": "• The double bleb sign is due to the yolk sac and amniotic sac.\n• On ultrasonographic examination, a gestational sac may contain the yolk sac and amniotic sac, appearing like two small bubbles.\n• The embryonic disc is located between the yolk sac and the amniotic sac.\n• It is an important feature confirming an intrauterine pregnancy."
+    "explanation": "• The double bleb sign is due to the yolk sac and amniotic sac.\n• On ultrasound, a gestational sac containing the yolk sac and amniotic sac appears like two small bubbles.\n• The embryonic disc is located between the yolk sac and the amniotic sac, serving as an important feature of intrauterine pregnancy.",
+    "image": "/images/pyqs/ch203_q10.png"
   },
   {
     "id": 11,
@@ -131,6 +136,6 @@
       "G2 phase"
     ],
     "correctAnswer": 0,
-    "explanation": "• S phase is the most radioresistant phase of the cell cycle, particularly late S phase.\n• DNA genome replication occurs during the synthetic or S phase.\n• The most radiosensitive phase of the cell cycle is the G2-M phase.\n• Cells in G2 or M do not have time to repair DNA damage before division, leading to catastrophic failure."
+    "explanation": "• S phase is the most radioresistant phase of the cell cycle.\n• The most radiosensitive phase of the cell cycle is the G2-M phase because cells lack time to repair DNA damage before dividing.\n• Cells become gradually less sensitive to radiation from the G1 phase to the early S phase and are least sensitive in the late S phase."
   }
 ]

@@ -9,7 +9,7 @@
       "1,2,3,4"
     ],
     "correctAnswer": 1,
-    "explanation": "• Cardiac muscles exhibit all-or-none phenomenon, length-tension relationship, and a long refractory period.\n• They cannot be tetanized due to their long refractory period.\n• Phase 0 represents rapid depolarization due to Na+ influx, phase 1 represents initial rapid repolarization, and phase 2 is the plateau phase mediated by slow Ca2+ channels."
+    "explanation": "• All or none phenomenon, length tension relationship and long refractory period applies to cardiac muscles. Cardiac muscle cannot be tetanized due to long refractory period.\n• In cardiac myocytes, depolarization proceeds rapidly and an overshoot of the zero potential is present. This is followed by a plateau before the membrane potential reaches the RMP (-90mV).\n• Phases 3 and 4 are due closure of Ca2+ channels and a slow, delayed increase of K+ efflux through K+ channels.\n• During phases 0 to 2 and about half of phase 3 of cardiac action potential, cardiac muscle cannot be excited again, that is, it is in its absolute refractory period."
   },
   {
     "id": 2,
@@ -21,7 +21,7 @@
       "Decrease in bowman capsule oncotic pressure"
     ],
     "correctAnswer": 3,
-    "explanation": "• GFR is determined by the net filtration pressure across the glomerular membrane: GFR = Kf [PG + pi_B - PB - pi_G].\n• Forces opposing filtration include Bowman's capsule hydrostatic pressure and glomerular capillary oncotic pressure.\n• Bowman's capsule oncotic pressure is normally negligible; a decrease in this pressure would actually favor filtration, but the question context aligns with standard opposing factors where a decrease in Bowman's capsule oncotic pressure opposes GFR reduction (or referring to the specific key matching option d)."
+    "explanation": "• A decrease in bowman's capsule oncotic pressure would lead to a decrease in GFR.\n• Glomerular filtration rate (GFR) is the volume of fluid filtered from the renal glomerular capillaries into the Bowman's capsule per unit time.\n• GFR= Kf [PG + πB -PB- πG]\n• Decrease in Bowman's capsule hydrostatic pressure: Conditions with urinary tract obstruction can lead to an increase in this pressure and a fall in GFR.\n• Decrease in glomerular colloid osmotic pressure: Accumulation of plasma proteins that are not filtered from the blood contributes to this pressure and an increase reduces the further filtration and GFR."
   },
   {
     "id": 3,
@@ -33,7 +33,7 @@
       "Conjugated Estrogen"
     ],
     "correctAnswer": 0,
-    "explanation": "• Estradiol (beta-estradiol) is the principal estrogen secreted by the ovaries and is the most potent naturally occurring estrogen.\n• It is approximately 12 times more potent than estrone and 80 times more potent than estriol."
+    "explanation": "• Estradiol is the most potent naturally occurring estrogen.\n• Classic estrogens are C18 steroid compounds containing a phenolic ring. Only three estrogens are present in significant quantities in the plasma of the human female—β-estradiol, estrone, and estriol.\n• The principal estrogen secreted by the ovaries is β-estradiol.\n• The estrogenic potency of β-estradiol is 12 times that of estrone and 80 times that of estriol.\n• Hence, estradiol is the most potent natural form of estrogen."
   },
   {
     "id": 4,
@@ -45,8 +45,8 @@
       "A-aldosterone, B-cortisol, C-androgens, D-epinephrine"
     ],
     "correctAnswer": 3,
-    "explanation": "• The adrenal cortex and medulla are zoned into specific regions producing distinct hormones.\n• Zona glomerulosa (A) produces mineralocorticoids like aldosterone.\n• Zona fasciculata (B) produces glucocorticoids like cortisol.\n• Zona reticularis (C) produces androgens.\n• Adrenal medulla (D) produces catecholamines including epinephrine, norepinephrine, and dopamine.",
-    "image": "/images/pyqs/ch29_fig1.png"
+    "explanation": "• Option D is the correct option. This is a section through an adrenal gland showing both the medulla and the zones of the cortex.\n• A – Zona Glomerulosa – secretes mineralocorticoids (aldosterone)\n• B – Zona Fasciculata – secretes glucocorticoids (cortisol, corticosterone)\n• C – Zona Reticularis – secretes androgens (dehydroepiandrosterone)\n• D – Adrenal Medulla – Produces Catecholamines: Norepinephrine, Epinephrine, and Dopamine",
+    "image": "/images/pyqs/ch29_q4.png"
   },
   {
     "id": 5,
@@ -54,11 +54,11 @@
     "options": [
       "1 only",
       "2 only",
-      "1, 2",
+      "1,2",
       "1,2,3,4"
     ],
     "correctAnswer": 2,
-    "explanation": "• In adults, approximately 85% of erythropoietin is produced by the interstitial cells in the peritubular capillary bed of the kidneys.\n• The remaining 15% is synthesized by perivenous hepatocytes in the liver."
+    "explanation": "• Erythropoietin is produced mainly by kidney and liver.\n• In adults, approximately 85% of erythropoietin is produced by the kidneys, while 15% is synthesized by the liver. Both of these organs possess the mRNA necessary for erythropoietin production.\n• Erythropoietin is secreted by interstitial cells in the peri-tubular capillary bed of the kidneys and by perivenous hepatocytes in the liver."
   },
   {
     "id": 6,
@@ -70,8 +70,8 @@
       "NREM III sleep"
     ],
     "correctAnswer": 2,
-    "explanation": "• REM sleep is characterized by positive activity on EOG, mixed waves on EEG, and minimal/atonia activity on EMG.",
-    "image": "/images/pyqs/ch29_fig2.png"
+    "explanation": "• REM sleep is represented by the marked area in the given polysomnography.\n• The three zones in the given image represent EOG, EEG, and EMG, respectively.\n• EOG shows Positive activity\n• EEG shows Mixed waves\n• EMG shows Minimal activity",
+    "image": "/images/pyqs/ch29_q6.png"
   },
   {
     "id": 7,
@@ -83,7 +83,7 @@
       "Antibodies are present only if antigens are absent"
     ],
     "correctAnswer": 0,
-    "explanation": "• Antibodies (agglutinins) are not present at birth; they begin to develop in an infant's plasma at 2 to 8 months after birth.\n• Antigens are complex oligosaccharides, and corresponding natural antibodies are predominantly IgM and IgG."
+    "explanation": "• Antibodies are not present since birth. At 2 to 8 months after birth, an infant begins to produce agglutinins (antibodies).\n• Type A blood carries type A agglutinogens and anti-B agglutinins, while type B blood contains type B agglutinogens and anti-A agglutinins.\n• The A and B antigens are complex oligosaccharides that differ in their terminal sugar.\n• Most of them are IgM and IgG immunoglobulin molecules."
   },
   {
     "id": 8,
@@ -95,8 +95,8 @@
       "A-GH, B-GHRH, C-IGF-1, D-Somatostatin"
     ],
     "correctAnswer": 0,
-    "explanation": "• Hypothalamic hormones control anterior pituitary hormone release in a feedback loop.\n• A represents Somatostatin (inhibitory), B represents GHRH (stimulatory), C represents GH, and D represents IGF-1.",
-    "image": "/images/pyqs/ch29_fig3.png"
+    "explanation": "• In the given image, A: Somatostatin, B: GHRH, C: GH, D: IGF-1\n• Growth hormone-releasing hormone (GHRH) secreted from the hypothalamus acts on the anterior pituitary to release growth hormone.\n• Growth hormone (GH) increases the circulating levels of IGF-1 which exerts its effect on the tissues.\n• Somatostatin secreted from the hypothalamus has an inhibitory effect on the GH secretion from the anterior pituitary.",
+    "image": "/images/pyqs/ch29_q8.png"
   },
   {
     "id": 9,
@@ -108,7 +108,7 @@
       "Protein kinase A » cAMP » Adenylyl cyclase"
     ],
     "correctAnswer": 2,
-    "explanation": "• In Gs protein-coupled receptor signaling pathways, hormone binding activates adenylyl cyclase.\n• Adenylyl cyclase converts ATP into cAMP, which subsequently activates cAMP-dependent protein kinase A."
+    "explanation": "• The correct sequence in Gs is adenylyl cyclase » cAMP » Protein kinase A.\n• G protein-coupled receptors (GPCRs) are cell membrane receptors that span across the membrane 7 times.\n• The Gs protein stimulates adenylyl cyclase, an enzyme located in the cell membrane, which then converts a small amount of cytoplasmic adenosine triphosphate into cAMP.\n• This cAMP activates cAMP-dependent protein kinase, which phosphorylates specific proteins within the cell."
   },
   {
     "id": 10,
@@ -120,7 +120,8 @@
       "D"
     ],
     "correctAnswer": 3,
-    "explanation": "• Sahli's method utilizes a comparator with brown glass standard, a graduated hemoglobin tube, Sahli's pipette, and a stirrer.\n• An RBC pipette is used for erythrocyte counting, not hemoglobin estimation via Sahli's method."
+    "explanation": "• Option D is RBC pipette, it is not used in Sahli's method of hemoglobin estimation. The instruments used are comparator with brown glass standard, graduated hemoglobin tube, Sahli's pipette and stirrer.\n• Sahli's method of estimation of hemoglobin is based on colorimetric measurement of the intensity of color developed on the addition of dilute hydrochloric acid (N/10 HCl) reagent to the blood.\n• In Sahli's method, hemoglobin is converted to acid hematin with the action of dilute hydrochloric acid (N/10 HCl).",
+    "image": "/images/pyqs/ch29_q10.png"
   },
   {
     "id": 11,
@@ -132,7 +133,7 @@
       "Dopamine"
     ],
     "correctAnswer": 0,
-    "explanation": "• An increase in blood pressure stimulates baroreceptors, triggering parasympathetic activation via the vagus nerve.\n• Acetylcholine is released at the SA node to slow down heart rate and impulse generation."
+    "explanation": "• Acetylcholine is released in response to increased blood pressure.\n• In response to raised BP, there is inhibition of sympathetic system and activation of parasympathetic system. Acetylcholine is the universal neurotransmitter of PNS.\n• Baroreceptors are stretch receptors located in the heart and the adventitia of the blood vessels.\n• An increase in blood pressure stimulates the baroreceptors. The stimulation of the vagus results in a slowing of impulse generation in the SA node and a slowing of conduction velocity in the AV node."
   },
   {
     "id": 12,
@@ -144,7 +145,7 @@
       "A-4, B-2, C-3, D-1"
     ],
     "correctAnswer": 2,
-    "explanation": "• Insulin binds to a receptor with intrinsic Tyrosine Kinase activity (A-3).\n• Acetylcholine acts on nicotinic receptors which are ligand-gated ion channels (B-4).\n• Growth hormone binds to receptors that recruit JAK/STAT pathway (C-1).\n• Thyroxine (T3) binds to intracellular nuclear receptors (D-2)."
+    "explanation": "• The correct answer is A-3, B-4, C-1, D-2.\n• Insulin binds to a receptor that has intrinsic tyrosine kinase activity (A-3).\n• Acetylcholine acts on nicotinic receptors, which are ligand-gated ion channels (B-4).\n• Growth hormone binds to its receptor, which lacks intrinsic kinase activity but recruits Janus Kinase (JAK) to phosphorylate downstream proteins and activate the STAT pathway (C-1).\n• Thyroxine binds to intracellular nuclear receptors acting as transcription factors (D-2)."
   },
   {
     "id": 13,
@@ -156,8 +157,8 @@
       "1"
     ],
     "correctAnswer": 0,
-    "explanation": "• Stored RBCs undergo a depletion of 2,3-BPG over time.\n• Lower 2,3-BPG levels increase hemoglobin's affinity for oxygen, shifting the oxygen-hemoglobin dissociation curve to the left (represented by curve 2).",
-    "image": "/images/pyqs/ch29_fig4.png"
+    "explanation": "• When stored RBCs are transfused, the oxygen-hemoglobin dissociation curve typically shifts to the left but still retains its sigmoid shape as represented by the curve marked as 2.\n• This is due to reduced levels of 2,3-bisphosphoglycerate (2,3-BPG) in stored red blood cells.\n• 2,3-BPG is a metabolite in RBCs that binds to hemoglobin and reduces its affinity for oxygen.\n• Storage of blood causes depletion of 2,3-BPG, hence leading to left shift instead of right.",
+    "image": "/images/pyqs/ch29_q13.png"
   },
   {
     "id": 14,
@@ -169,7 +170,7 @@
       "Coagulopathy"
     ],
     "correctAnswer": 2,
-    "explanation": "• Decompression sickness occurs due to rapid ascent causing nitrogen gas bubbles to form in blood and tissues.\n• Features include vision loss, hearing loss, and coagulopathy; hemoconcentration is typically seen, not hemodilution."
+    "explanation": "• Hemodilution is not seen in decompression sickness. Instead, hemoconcentration is seen in decompression sickness.\n• Hemodilution refers to the dilution of blood, usually due to excessive fluid intake or other medical conditions, but it is not a feature of decompression sickness.\n• Decompression sickness (DCS) is a condition that occurs when a person ascends too quickly after being exposed to high-pressure environments, causing nitrogen bubbles to form in the bloodstream and tissues."
   },
   {
     "id": 15,
@@ -181,8 +182,8 @@
       "Corpus luteum"
     ],
     "correctAnswer": 3,
-    "explanation": "• The histological image demonstrates corkscrew-shaped glands indicative of the secretory phase of the endometrium.\n• This phase is stimulated by progesterone, which is secreted by the corpus luteum.",
-    "image": "/images/pyqs/ch29_fig5.png"
+    "explanation": "• The ovarian structure responsible for the following finding is the corpus luteum.\n• The histological image shows a corkscrew appearance of the glands, and this is characteristic of the secretory phase of the endometrium in the menstrual cycle. This phase is stimulated by progesterone, which is secreted by the corpus luteum.\n• Early secretory phase shows Subnuclear Vacuolation in the epithelial cells of the endometrial glands, caused by the accumulation of glycogen at the base of the cells.",
+    "image": "/images/pyqs/ch29_q15.png"
   },
   {
     "id": 16,
@@ -194,7 +195,7 @@
       "Endoplasmic reticulum"
     ],
     "correctAnswer": 1,
-    "explanation": "• Photoreceptors consist of an outer segment containing membranous discs with photopigments.\n• The inner segment contains cellular organelles such as mitochondria, Golgi apparatus, and endoplasmic reticulum."
+    "explanation": "• Among the given options, the membranous disc does not form the inner component of photoreceptors but instead forms the outer component.\n• Outer segment: Contains membranous discs that have photopigments essential for light detection.\n• Inner segment: Contains cellular organelles responsible for metabolism and protein synthesis, such as mitochondria, Golgi apparatus, and endoplasmic reticulum."
   },
   {
     "id": 17,
@@ -206,7 +207,7 @@
       "Exercise"
     ],
     "correctAnswer": 0,
-    "explanation": "• Catecholamine synthesis and release are typically stimulated by physiological stressors and hypoglycemia, whereas hyperglycemia does not stimulate their synthesis."
+    "explanation": "• Hyperglycemia does not stimulate catecholamine synthesis. Instead, hypoglycemia stimulates catecholamine synthesis.\n• Catecholamine synthesis is primarily stimulated by various physiological stressors and factors that activate the sympathetic nervous system, such as physical exertion, changes in posture, or smoking.\n• Smoking and exercise stimulate catecholamine release and production through the activation of the sympathetic nervous system."
   },
   {
     "id": 18,
@@ -218,7 +219,7 @@
       "Not collecting samples from patients immobilized for long periods of time"
     ],
     "correctAnswer": 1,
-    "explanation": "• Blood collection should not be performed immediately after exercise or with prolonged venous stasis to avoid hemoconcentration and falsely elevated serum calcium levels."
+    "explanation": "• Blood collection after exercise should be prevented to measure serum calcium accurately.\n• A prolonged tourniquet is usually avoided while drawing blood for calcium measurements since hemoconcentration also leads to an increase in serum calcium levels.\n• Fist-clenching or forearm exercise can lead to falsely elevated ionized calcium levels.\n• Immobilization for long periods of time increases bone resorption and increases calcium levels."
   },
   {
     "id": 19,
@@ -230,7 +231,7 @@
       "All of them"
     ],
     "correctAnswer": 0,
-    "explanation": "• Merkel cells are slowly adapting mechanoreceptors located in the epidermis that specialize in spatial resolution and static two-point discrimination."
+    "explanation": "• Merkel cell contributes to static 2 point discrimination.\n• Merkel cells are responsible for static two-point discrimination. These cells are specialized for detecting pressure and texture and are involved in the detection of fine touch.\n• They are slowly adapting receptors.\n• Meissner corpuscles mediate dynamic two-point discrimination and respond to tap and flutter as rapidly adapting receptors."
   },
   {
     "id": 20,
@@ -242,7 +243,7 @@
       "Connecting piece"
     ],
     "correctAnswer": 1,
-    "explanation": "• The middle piece of the sperm contains a spiral arrangement of mitochondria forming a mitochondrial sheath around the axoneme, generating ATP for motility."
+    "explanation": "• Mitochondrial sheaths are found in the middle piece of the sperm.\n• The middle piece is the segment of the sperm located just behind the head and neck.\n• It contains a spiral arrangement of mitochondria, forming the mitochondrial sheath around the central axoneme.\n• These mitochondria generate ATP, which provides the energy required for the flagellar movement of the sperm, enabling motility."
   },
   {
     "id": 21,
@@ -254,8 +255,8 @@
       "1-T tubule, 2- A band, 3-I band, 4-H zone"
     ],
     "correctAnswer": 0,
-    "explanation": "• Structural markers of skeletal muscle sarcomeres: 1 points to the Z line, 2 to the A band, 3 to the H zone, and 4 to the I band.",
-    "image": "/images/pyqs/ch29_fig6.png"
+    "explanation": "• The correct marking is 1-Z line, 2-A band, 3-H zone, 4-I band.\n• H zone or H band denotes the less refractile region in the centre of A band.\n• A band – Anisotropic / Dark band: Formed by thick filaments - Myosin\n• I band – Isotropic / Light band: Formed by thin filaments – Actin, Troponin, Tropomyosin\n• Z line – Seen in the centre of each I band: Narrow line with high refractile material appearing dark.",
+    "image": "/images/pyqs/ch29_q21.png"
   },
   {
     "id": 22,
@@ -267,7 +268,8 @@
       "1,2,5"
     ],
     "correctAnswer": 0,
-    "explanation": "• Passive transport mechanisms such as simple diffusion, paracellular transport, and facilitated diffusion proceed along electrochemical gradients and do not require ATP."
+    "explanation": "• Paracellular transport, Simple Diffusion and Facilitated diffusion do not require ATP as they are all passive transport mechanisms.\n• Simple diffusion is a passive transport mechanism where molecules move from an area of high concentration to low concentration and is not carrier mediated.\n• Paracellular transport involves movement of molecules through tight junctions between cells without the need for energy.\n• Facilitated diffusion occurs along a concentration gradient using carrier proteins without ATP.",
+    "image": "/images/pyqs/ch29_q22.png"
   },
   {
     "id": 23,
@@ -279,7 +281,7 @@
       "2"
     ],
     "correctAnswer": 3,
-    "explanation": "• The enteric nervous system can function independently of the brain and spinal cord, earning it the designation of the 'second brain'."
+    "explanation": "• The enteric nervous system functions independently of the brain and spinal cord. (Statement 2)\n• The enteric nervous system is often referred to as the \"second brain\" because it can function independently of the central nervous system (CNS).\n• It has its own reflex circuits and can control gut motility, secretion, and blood flow without input from the brain or spinal cord.\n• The enteric nervous system consists of submucosal and myenteric plexi."
   },
   {
     "id": 24,
@@ -291,7 +293,7 @@
       "Decrease of Bowman's hydrostatic pressure"
     ],
     "correctAnswer": 0,
-    "explanation": "• GFR is directly proportional to the glomerular filtration coefficient (Kf).\n• A decrease in Kf (due to reduced filtration surface area or permeability) leads to a reduction in GFR."
+    "explanation": "• Decrease in glomerular coefficient causes decrease in GFR.\n• The glomerular filtration coefficient (Kf) is a measure of how efficiently the glomerulus filters blood into the kidney tubules, depending on surface area and permeability.\n• GFR= Kf [PG + πB -PB- πG]\n• A low Kf indicates low GFR, occurring when the surface area is reduced due to glomerular damage or the membrane becomes less permeable."
   },
   {
     "id": 25,
@@ -303,7 +305,7 @@
       "Increased myocardial contractility"
     ],
     "correctAnswer": 0,
-    "explanation": "• Pulse pressure increases with age and arteriosclerosis due to decreased arterial wall compliance and increased arterial stiffness."
+    "explanation": "• Pulse pressure increases with age due to decreased arterial wall compliance.\n• Diastolic blood pressure falls after 60 years of age due to increased arterial stiffness and decreased compliance, often associated with arteriosclerosis.\n• As the left ventricle contracts against stiffer, less compliant arteries, systolic blood pressure also increases, causing widened pulse pressure."
   },
   {
     "id": 26,
@@ -315,7 +317,7 @@
       "Represents inadequately perfused alveoli"
     ],
     "correctAnswer": 3,
-    "explanation": "• Physiological dead space represents the sum of anatomical dead space and alveolar dead space.\n• Alveolar dead space refers to alveoli that are ventilated but inadequately perfused with blood."
+    "explanation": "• Physiological dead space represents inadequately perfused alveoli.\n• Physiological dead space is the part of the respiratory system where no gas exchange occurs, including anatomic dead space and alveolar dead space.\n• Alveolar Dead space represents inadequately perfused alveoli (wasted ventilation).\n• Dead space cannot be measured using spirometry."
   },
   {
     "id": 27,
@@ -327,7 +329,7 @@
       "2,3"
     ],
     "correctAnswer": 0,
-    "explanation": "• The latent period of a muscle twitch is the delay between stimulus application and contraction onset.\n• Contributing factors include neuromuscular transmission, excitation-contraction coupling, and impulse propagation from the nerve."
+    "explanation": "• Neuromuscular transmission, Excitation contraction coupling and transmission impulse from nerve coupling contribute to latent period of muscle twitch.\n• The latent period of a muscle twitch is the brief delay between the application of a stimulus and the onset of muscle contraction.\n• Neuromuscular transmission and excitation-contraction coupling primarily contribute to this delay.\n• Reuptake of calcium back into the sarcoplasmic reticulum occurs during the relaxation phase, not the latent period."
   },
   {
     "id": 28,
@@ -339,7 +341,8 @@
       "Sharp pain sensation is carried by C fibres"
     ],
     "correctAnswer": 0,
-    "explanation": "• Mechanical nociceptors require noxious stimuli to activate.\n• A blunt object such as blunt forceps fails to provide a strong enough mechanical stimulus to activate nociceptors, resulting in no response."
+    "explanation": "• There are no responses from the nociceptors when stimulated by blunt forceps.\n• Mechanical nociceptors typically respond to noxious mechanical stimuli, such as sharp pressure or intense stretch.\n• A blunt object, such as blunt forceps, may not provide a strong enough stimulus to activate these nociceptors, leading to no response.\n• Fast pain is carried by myelinated Aδ fibers, while slow pain is carried by unmyelinated C fibers.",
+    "image": "/images/pyqs/ch29_q28.png"
   },
   {
     "id": 29,
@@ -351,7 +354,7 @@
       "Alkalosis"
     ],
     "correctAnswer": 1,
-    "explanation": "• Peripheral chemoreceptors located in carotid and aortic bodies respond to changes in PO2, PCO2, and pH, but they are most acutely and strongly sensitive to hypoxia."
+    "explanation": "• Peripheral chemoreceptors are most sensitive to hypoxia.\n• Peripheral Chemoreceptors are located in the carotid bodies and aortic bodies, sending impulses to medullary respiratory centers in response to changes in pO2, pCO2, and pH.\n• Peripheral chemoreceptors are most sensitive to a drop in partial pressure of oxygen (PaO2) in arterial blood.\n• Type I glomus cells have O2-sensitive K+ channels that inactivate during hypoxia, causing cell depolarization."
   },
   {
     "id": 30,
@@ -363,8 +366,8 @@
       "Nerve fibre"
     ],
     "correctAnswer": 0,
-    "explanation": "• Intercalated discs are specialized dark-staining transverse junctions unique to cardiac muscle cells that coordinate mechanical and electrical contraction.",
-    "image": "/images/pyqs/ch29_fig7.png"
+    "explanation": "• The given section shows cardiac muscle and the marked structure is an intercalated disc.\n• Intercalated discs are specialized structures unique to cardiac muscle tissue found at the junctions between adjacent cardiac muscle cells.\n• They appear as dark, zigzagging lines under a microscope and facilitate the rhythmic and coordinated contraction of the heart.\n• Cardiac muscle can be identified by the presence of striations, a central nucleus, and intercalated discs.",
+    "image": "/images/pyqs/ch29_q30.png"
   },
   {
     "id": 31,
@@ -376,6 +379,6 @@
       "Albumin"
     ],
     "correctAnswer": 3,
-    "explanation": "• RBCs, platelets, and plasma components are separated by centrifugation in blood banks.\n• Albumin is extracted from plasma via a chemical fractionation process rather than simple centrifugation."
+    "explanation": "• Albumin is not separated by centrifugation in the blood bank.\n• In blood banks, centrifugation is used to separate the main components of blood into distinct layers for storage and transfusion purposes (Red Blood Cells, Platelets, Cryoprecipitate).\n• Albumin is a plasma protein that is extracted through a process called fractionation, not simple centrifugation.\n• This fractionation involves the use of chemical, temperature, and pH adjustments to isolate albumin from plasma."
   }
 ]

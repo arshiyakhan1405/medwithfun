@@ -9,8 +9,8 @@
       "8"
     ],
     "correctAnswer": 2,
-    "explanation": "• Therapeutic index (TI) is calculated as the ratio of median lethal dose (LD50) to median effective dose (ED50).\n• From the graph, LD50 = 400 and ED50 = 100.\n• TI = LD50 / ED50 = 400 / 100 = 4.",
-    "image": "/images/pyqs/ch51_fig1.png"
+    "explanation": "â€¢ The therapeutic index is 4.\nâ€¢ In the above graph, Median lethal dose (LD50) = 400 and Median effective dose (ED50) = 100.\nâ€¢ Therapeutic index (TI) = LD50/ED50 = 400/100 = 4.\nâ€¢ Clinically, the therapeutic range bound by the dose that produces the minimal therapeutic effect and the dose that produces the maximal acceptable adverse effect is more relevant.",
+    "image": "/images/pyqs/ch51_q1.png"
   },
   {
     "id": 2,
@@ -22,8 +22,8 @@
       "B is competitive antagonist"
     ],
     "correctAnswer": 3,
-    "explanation": "• Drug B is a competitive antagonist as it shifts the dose-response curve (DRC) to the right without flattening it.\n• Potency is higher when the curve is shifted further to the left (A > C > B).\n• Efficacy is maximum effect produced by the drug (A = B > C).",
-    "image": "/images/pyqs/ch51_fig2.png"
+    "explanation": "â€¢ In the above image, drug B is a competitive antagonist.\nâ€¢ In competitive antagonism, the DRC is shifted to the right whereas in non-competitive antagonism the DRC is flattened.\nâ€¢ Thus in the above image Drug B is the Competitive antagonist while drug C is the non-competitive antagonist.\nâ€¢ Potency: It is defined as the amount of drug needed to produce a given response. A highly potent drug evokes a given response at low concentrations and vice-versa. The more the curve is on the left in a dose-response curve (DRC), the greater is its potency. Thus, in the above image, the potency is drug A > drug C > drug B.\nâ€¢ Efficacy: It is defined as the maximum effect produced by the drug. It expresses the effect produced by the receptors when bound by a certain drug. In the log dose-response curve, the perpendicular height represents the drug efficacy. Thus, in the above image, the efficacy is drug A = drug B > drug C.",
+    "image": "/images/pyqs/ch51_q2.png"
   },
   {
     "id": 3,
@@ -35,7 +35,7 @@
       "Dorzolamide"
     ],
     "correctAnswer": 1,
-    "explanation": "• Brimonidine is an alpha-2 adrenergic agonist that readily crosses the blood-brain barrier in neonates and infants.\n• It can cause severe central nervous system depression and apnea.\n• Therefore, it is contraindicated in children less than 2 years of age."
+    "explanation": "â€¢ The use of brimonidine is unsafe in infants. It is an alpha-2 agonist that can cross the blood-brain barrier.\nâ€¢ This may result in CNS depression and apnoea in neonates. Therefore it is contraindicated in children less than 2 years.\nâ€¢ Î±2 agonists, through the activation of G-protein coupled receptor activation, inhibit the activity of adenylate cyclase. This reduces cAMP and hence reduces aqueous humor production by ciliary action."
   },
   {
     "id": 4,
@@ -47,7 +47,7 @@
       "Both A and B"
     ],
     "correctAnswer": 2,
-    "explanation": "• A volume of distribution (Vd) of 6 L/kg (approx. 420 L in a 70 kg adult) significantly exceeds total body water, indicating extensive tissue sequestration and accumulation.\n• Low Vd values typically reflect high plasma protein binding or restriction to the vascular compartment."
+    "explanation": "â€¢ In the present case, the volume of distribution of the drug is 6L/kg (420 L in a normal adult with reference weight 70kg) which is very high when compared to the total body water of 42L.\nâ€¢ Therefore, it can be implied that the drug is having high sequestration in tissues.\nâ€¢ The apparent volume of distribution (Vd) is an imaginary volume throughout which the drug is distributed if the plasma concentration remains constant throughout.\nâ€¢ Vd = Dose administered IV / plasma concentration.\nâ€¢ Low Vd: Restricted to intravascular compartment, seen in drugs with high molecular weight or high protein binding.\nâ€¢ Medium Vd: Lipid insoluble drugs or small water-soluble molecules distributed in total body water.\nâ€¢ High Vd: Sequestered and accumulated in tissues, small lipophilic molecules."
   },
   {
     "id": 5,
@@ -59,7 +59,7 @@
       "Phase 4"
     ],
     "correctAnswer": 1,
-    "explanation": "• Phase 2 clinical trials evaluate the therapeutic efficacy and appropriate dose range on a small group of patients with the target disease.\n• Phase 3 trials are large-scale pivotal studies that establish definitive clinical treatment benefits."
+    "explanation": "â€¢ Efficacy and appropriate dose range is the main aim of phase 2 of clinical trials. It is evaluated on a small group of patients with the target disease.\nâ€¢ Phase II of clinical trials involve a small group of patients (50-500) to obtain proof of concept and dose-ranging study.\nâ€¢ Phase 3 studies are also known as pivotal studies as they establish treatment benefits."
   },
   {
     "id": 6,
@@ -71,7 +71,7 @@
       "Enoxaparin"
     ],
     "correctAnswer": 2,
-    "explanation": "• Rivaroxaban is a direct oral factor Xa inhibitor that acts on the final common pathway of clotting without routine monitoring requirements.\n• Dabigatran is an oral direct thrombin inhibitor, whereas bivalirudin and enoxaparin are parenteral anticoagulants."
+    "explanation": "â€¢ Rivaroxaban is an oral direct factor Xa inhibitor. They represent a new class of oral anticoagulant drugs that do not require monitoring.\nâ€¢ This group of drugs inhibit factor Xa in the final common pathway of clotting [conversion of Prothrombin (Factor II) to thrombin (Factor IIa)]. They are given as fixed doses and have a rapid onset of action.\nâ€¢ Oral direct factor Xa inhibitors are indicated in prevention of embolic stroke, venous thromboembolic disease, and postoperative thromboprophylaxis."
   },
   {
     "id": 7,
@@ -83,7 +83,7 @@
       "Tetracycline"
     ],
     "correctAnswer": 1,
-    "explanation": "• Erythromycin administered for 7 days is the established drug of choice for eradicating the diphtheria carrier state and acute infections."
+    "explanation": "â€¢ The drug of choice for diphtheria carrier state is erythromycin.\nâ€¢ Erythromycin for 7 days is very effective for eradicating the diphtheria carrier state or acute infections."
   },
   {
     "id": 8,
@@ -95,7 +95,7 @@
       "Neuraminidase inhibition"
     ],
     "correctAnswer": 3,
-    "explanation": "• Oseltamivir and zanamivir act by competitively and reversibly inhibiting viral neuraminidase.\n• This prevents the release of progeny virions from infected host cells and restricts viral spread."
+    "explanation": "â€¢ Oseltamivir and zanamivir are neuraminidase inhibitors.\nâ€¢ They competitively and reversibly interact with the enzyme sites to inhibit viral neuraminidase activity. This interferes with the release of the progeny from infected host cells, halting the spread of infection.\nâ€¢ Early administration hastens the resolution of symptoms if given within 48 h of infection."
   },
   {
     "id": 9,
@@ -107,7 +107,7 @@
       "Carboprost"
     ],
     "correctAnswer": 3,
-    "explanation": "• Carboprost is a 15-methyl synthetic derivative of PGF2 alpha used clinically as an abortifacient and for refractory postpartum hemorrhage.\n• Dinoprost is natural PGF2 alpha, dinoprostone is natural PGE2, and misoprostol is a synthetic PGE1 analogue."
+    "explanation": "â€¢ Carboprost is a 15-methyl synthetic derivative of PGF2 alpha. It is used as an abortifacient and in refractory PPH.\nâ€¢ Dinoprost is a natural PGF2 alpha preparation.\nâ€¢ Dinoprostone is natural PGE2 preparation.\nâ€¢ Misoprostol is a synthetic PGE1 analog."
   },
   {
     "id": 10,
@@ -119,11 +119,11 @@
       "Nitroglycerin"
     ],
     "correctAnswer": 0,
-    "explanation": "• Nicorandil opens K+-ATP channels, leading to membrane hyperpolarization and smooth muscle relaxation (vasodilation).\n• It also possesses a cGMP-dependent nitrate-like action, reducing both preload and afterload."
+    "explanation": "â€¢ Nicorandil causes activation of K+-ATP channels. This leads to the hyperpolarization of the smooth muscle cells leading to vasodilatation.\nâ€¢ It also has nitrate like cGMP dependent action. Nicorandil dilates both arteries and veins leading to a decrease in afterload and preload of the heart.\nâ€¢ Molsidomine, isosorbide dinitrate, and nitroglycerin are nitrates and do not act on K-ATP channels."
   },
   {
     "id": 11,
-    "question": "Most effective antiemetic for chemotherapy-induced vomiting is__________.",
+    "question": "Most effective antiemetic for chemotherapy-induced vomiting is________.",
     "options": [
       "Domperidone",
       "Tegaserod",
@@ -131,19 +131,19 @@
       "Doxylamine"
     ],
     "correctAnswer": 2,
-    "explanation": "• 5-HT3 receptor antagonists such as granisetron and ondansetron are the most potent and effective antiemetics for chemotherapy-induced and post-operative nausea and vomiting."
+    "explanation": "â€¢ Among the given options, the most effective antiemetic for chemotherapy-induced vomiting is granisetron.\nâ€¢ Granisetron is a 5HT3 receptor antagonist. They are the most effective drugs for the treatment of chemotherapy-induced and post-operative nausea and vomiting.\nâ€¢ Palonosetron is a second-generation 5HT3 antagonist with the highest affinity, maximum potency, and longest duration of action."
   },
   {
     "id": 12,
     "question": "True statement about teduglutide is :",
     "options": [
-      "It is a GLP-2 analogue",
-      "It's half life is 6 - 8 hours",
+      "It is a GLP- 2 analogue",
+      "It’s half life is 6 - 8 hours",
       "It is administered orally",
       "It is recommended for patients with colorectal cancer"
     ],
     "correctAnswer": 0,
-    "explanation": "• Teduglutide is a GLP-2 analogue used for short bowel syndrome, enhancing mucosal growth and fluid absorption.\n• It has a short half-life of 1-2 hours, is administered subcutaneously, and is contraindicated in active malignancies."
+    "explanation": "â€¢ Teduglutide is a GLP-2 analogue.\nâ€¢ It has been recently approved for the treatment of short bowel syndrome. Teduglutide binds to enteric neurons and endocrine cells, stimulating mucosal epithelial growth and fluid absorption.\nâ€¢ The drug has a t1/2 of 1â€“2 hours and is administered subcutaneously once daily.\nâ€¢ It can potentially cause bowel cancer, therefore it is not recommended for patients with active malignancies."
   },
   {
     "id": 13,
@@ -155,7 +155,7 @@
       "It causes less release of histamine"
     ],
     "correctAnswer": 3,
-    "explanation": "• Cisatracurium is an isomer of atracurium that undergoes organ-independent Hofmann elimination and causes significantly less histamine release compared to atracurium."
+    "explanation": "â€¢ Cisatracurium is preferred over atracurium because it causes less release of histamine.\nâ€¢ Cisatracurium has a slower onset of action compared to some agents, and both atracurium and cisatracurium have similar duration of action and cardiac action."
   },
   {
     "id": 14,
@@ -167,7 +167,7 @@
       "Febuxostat"
     ],
     "correctAnswer": 2,
-    "explanation": "• Colchicine binds to tubulin, inhibits microtubule polymerization, and suppresses neutrophil recruitment and chemotactic factor release in inflammatory disorders like gout."
+    "explanation": "â€¢ Colchicine inhibits neutrophil (granulocyte) recruitment.\nâ€¢ Colchicine acts by preventing the polymerisation of microtubules by binding to tubulin, reducing neutrophil recruitment and chemotactic factor secretion.\nâ€¢ Colchicine is used in gout and Mediterranean fever."
   },
   {
     "id": 15,
@@ -179,7 +179,7 @@
       "Norfloxacin"
     ],
     "correctAnswer": 1,
-    "explanation": "• Levofloxacin and ofloxacin exhibit exceptionally high oral bioavailability (near 90-100%), allowing oral and intravenous doses to be equivalent."
+    "explanation": "â€¢ Levofloxacin and ofloxacin have the maximum bioavailability among fluoroquinolones.\nâ€¢ Hence, intravenous and oral doses are the same for these drugs."
   },
   {
     "id": 16,
@@ -191,7 +191,7 @@
       "Inhibits epoxidation of squalene in fungi"
     ],
     "correctAnswer": 1,
-    "explanation": "• Triazoles inhibit fungal cytochrome P450 14-alpha-sterol demethylase, blocking the conversion of lanosterol to ergosterol and depleting fungal cell membranes."
+    "explanation": "â€¢ Triazoles act by inhibition of ergosterol synthesis.\nâ€¢ The azole group inhibits the fungal cytochrome P450 enzyme called 14-Î±-sterol demethylase and results in an impairment of conversion of lanosterol to ergosterol."
   },
   {
     "id": 17,
@@ -203,7 +203,7 @@
       "Acitretin has a half life of about 50 hours"
     ],
     "correctAnswer": 2,
-    "explanation": "• Female patients must avoid conception for 3 years after stopping acitretin (due to risk of conversion to etretinate and prolonged tissue persistence) rather than 6 months."
+    "explanation": "â€¢ Female patients should avoid conception for 3 years (not 6 months) after discontinuing acitretin treatment to prevent retinoid-induced embryopathy.\nâ€¢ Acitretin is approved for use in cutaneous manifestations of psoriasis.\nâ€¢ Absolute contraindications include pregnancy, planning to get pregnant, and breastfeeding."
   },
   {
     "id": 18,
@@ -215,7 +215,7 @@
       "Piperacillin"
     ],
     "correctAnswer": 1,
-    "explanation": "• Imipenem is rapidly inactivated by renal brush-border dehydropeptidase-I. Cilastatin is a specific dehydropeptidase inhibitor co-administered to protect and prolong its duration of action."
+    "explanation": "â€¢ Cilastatin is administered to prolong the action of imipenem.\nâ€¢ Imipenem is rapidly hydrolyzed by renal dehydropeptidase. Cilastatin is a reversible inhibitor of dehydropeptidase to inhibit breakdown and prolong its action.\nâ€¢ Meropenem is not hydrolyzed by renal dehydropeptidase."
   },
   {
     "id": 19,
@@ -227,7 +227,7 @@
       "Atropine"
     ],
     "correctAnswer": 1,
-    "explanation": "• Edrophonium is a short-acting acetylcholinesterase inhibitor used in the edrophonium test; transient improvement in muscle strength confirms myasthenia gravis, whereas weakness worsens in cholinergic crisis."
+    "explanation": "â€¢ The drug used to differentiate myasthenia gravis from a cholinergic crisis is edrophonium (edrophonium test).\nâ€¢ Intravenous injection of edrophonium improves muscular weakness in myasthenia gravis and not in a cholinergic crisis."
   },
   {
     "id": 20,
@@ -239,7 +239,7 @@
       "It is not effective in the treatment of severe neutropenia"
     ],
     "correctAnswer": 2,
-    "explanation": "• Pegfilgrastim is a long-acting recombinant G-CSF administered subcutaneously, but it is strictly contraindicated in sickle cell disease because it can provoke life-threatening sickle cell crises."
+    "explanation": "â€¢ Patients with sickle cell anemia should not receive pegylated filgrastim as it can trigger a sickle cell crisis.\nâ€¢ Filgrastim is a recombinant human G-CSF. Pegylated forms (pegfilgrastim, lipefilgrastim) are longer-acting and administered subcutaneously or via slow IV infusion."
   },
   {
     "id": 21,
@@ -251,7 +251,7 @@
       "Fludrocortisone"
     ],
     "correctAnswer": 0,
-    "explanation": "• Tolvaptan is an oral selective V2 vasopressin receptor antagonist that effectively increases electrolyte-free water clearance and corrects hyponatremia in chronic SIADH without burdensome fluid restriction."
+    "explanation": "â€¢ The best approach in the treatment of chronic SIADH is the oral administration of a vaptan like tolvaptan, a selective V2 receptor antagonist, which increases urinary water excretion.\nâ€¢ Other options include fluid restriction < 500 ml/day, demeclocycline, and fludrocortisone, though fluid restriction is often burdensome and leads to non-compliance."
   },
   {
     "id": 22,
@@ -263,7 +263,7 @@
       "Glaucoma"
     ],
     "correctAnswer": 3,
-    "explanation": "• Intravenous mannitol is an osmotic diuretic used to reduce intraocular pressure in acute glaucoma attacks and to reduce cerebral edema."
+    "explanation": "â€¢ Intravenous mannitol is used for the treatment of acute attacks of glaucoma, reducing cerebral edema and intracranial pressure, and enhancing urinary excretion of certain toxins."
   },
   {
     "id": 23,
@@ -271,22 +271,22 @@
     "options": [
       "Meropenem",
       "Imipenem",
-      "Ertapenem",
+      "Etrapenem",
       "Doripenem"
     ],
     "correctAnswer": 1,
-    "explanation": "• Imipenem carries a significantly higher risk of inducing neurotoxicity and seizures, especially at high doses or in patients with underlying central nervous system lesions or renal impairment."
+    "explanation": "â€¢ Imipenem is the carbapenem associated with an increased risk of causing seizures, especially at high doses in patients with CNS lesions.\nâ€¢ Renal excretion requires dosage modification in renal failure patients."
   },
   {
     "id": 24,
     "question": "Which of the following helps in maintaining the patency of ductus arteriosus?",
     "options": [
-      "PGF2alpha",
+      "PGF2Î±",
       "PGE1",
       "PGH2",
       "PGI2"
     ],
     "correctAnswer": 1,
-    "explanation": "• Prostaglandin E1 (PGE1) maintains the physiological patency of the ductus arteriosus, which is clinically utilized in ductal-dependent cyanotic congenital heart defects in neonates."
+    "explanation": "â€¢ Prostaglandin E1 (PGE1) maintains the patency of ductus arteriosus (PDA).\nâ€¢ It is used in term neonates with underlying cyanotic congenital heart disease awaiting surgical intervention.\nâ€¢ Indomethacin and Ibuprofen are NSAIDs indicated for closing the ductus arteriosus."
   }
 ]

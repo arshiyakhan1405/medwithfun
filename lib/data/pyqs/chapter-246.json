@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "question": "A 40-year-old patient presents to the emergency department following a road traffic accident. The radiograph of his pelvis is shown below. What is the most likely diagnosis?",
+    "question": "A 40-year-old patient presents to the emergency department following a road traffic accident.\nThe radiograph of his pelvis is shown below. What is the most likely diagnosis?",
     "options": [
       "Central dislocation of the hip",
       "Fracture shaft of femur",
@@ -9,12 +9,12 @@
       "Anterior dislocation of the hip"
     ],
     "correctAnswer": 2,
-    "explanation": "• Radiograph shows upward and lateral displacement of the femoral head with an obscured lesser trochanter, indicating posterior hip dislocation.\n• Typically caused by dashboard injuries with the limb presenting in flexion, adduction, and internal rotation deformity.\n• Associated with a break in Shenton's line and carries a high risk of avascular necrosis if reduction is delayed.",
-    "image": "/images/pyqs/ch246_fig1.png"
+    "explanation": "• The radiograph of the patient's pelvis following a road traffic accident reveals upward and lateral dislocation of the left femoral head, accompanied by an obscured lesser trochanter, indicating a posterior dislocation of the left hip.\n• Posterior hip dislocation is commonly seen following dashboard injuries and the patient presents with flexion, adduction, and internal rotation deformity of the lower limb.\n• Loss of continuity of acetabulum with the femoral head (break in Shenton's line)\n• Upward and lateral displacement of the femoral head\n• The femoral head appears smaller than normal\n• The lesser trochanter is not visualized as the thigh is internally rotated\n• Femoral head and posterior acetabular wall fractures may also be seen",
+    "image": "/images/pyqs/ch246_q1.png"
   },
   {
     "id": 2,
-    "question": "A 12-year-old boy presents with swelling and pain for 6 months over the upper tibia. His radiographic image is shown below. The most likely diagnosis is:",
+    "question": "A 12-year-old boy presents with swelling and pain for 6 months over the upper tibia. His\nradiographic image is shown below. The most likely diagnosis is:",
     "options": [
       "Osteosarcoma",
       "Osteoclastoma",
@@ -22,8 +22,8 @@
       "Ewing's sarcoma"
     ],
     "correctAnswer": 2,
-    "explanation": "• The presentation of prolonged pain and swelling in a child with a lytic lesion surrounded by a dense sclerotic rim and minimal periosteal reaction points to Brodie's abscess.\n• It is a localized form of subacute osteomyelitis most commonly affecting the metaphysis of the proximal tibia and distal femur.\n• Managed primarily with antibiotics and immobilization, with curettage reserved for non-healing cases.",
-    "image": "/images/pyqs/ch246_fig2.png"
+    "explanation": "• The given clinical scenario of a child with prolonged swelling and pain over the upper tibia, along with a radiograph showing a lytic lesion with a dense sclerotic rim and minimal periosteal reaction, suggests the diagnosis of Brodie's abscess.\n• Brodie's abscess is a localized form of subacute osteomyelitis that occurs when organisms of low virulence infect an immunocompetent host.\n• The typical radiographic finding is a circumscribed, round or oval radiolucent cavity measuring 1-2 cm in diameter, surrounded by a halo of sclerosis, with minimal or no periosteal reaction.",
+    "image": "/images/pyqs/ch246_q2.png"
   },
   {
     "id": 3,
@@ -35,7 +35,7 @@
       "Olecranon fracture"
     ],
     "correctAnswer": 0,
-    "explanation": "• Proximal scaphoid fractures have a very high risk of non-union and avascular necrosis.\n• This is due to the nutrient artery entering the scaphoid near its distal end, making more proximal fractures prone to interrupted blood supply.\n• Other high-risk sites for avascular necrosis include the femoral head and body of the talus."
+    "explanation": "• Among the given fractures, proximal scaphoid fractures are most prone to non-union.\n• Since the nutrient artery enters the scaphoid near its distal end, proximal fractures are associated with avascular necrosis and non-union.\n• Head of the femur: after fracture of the neck or posterior dislocation of the hip.\n• Proximal scaphoid: due to fracture through the waist of the scaphoid.\n• Lunate: following a dislocation.\n• Body of talus: after fracture of its neck."
   },
   {
     "id": 4,
@@ -47,7 +47,7 @@
       "Supraspinatus tendinitis"
     ],
     "correctAnswer": 0,
-    "explanation": "• Painful arc syndrome (impingement syndrome) typically presents with shoulder pain during mid-range abduction (60-120 degrees).\n• It is caused by partial tears of the supraspinatus tendon, tendinitis, calcification, subacromial bursitis, or greater tuberosity fractures.\n• A complete tear of the supraspinatus does not cause a painful arc in the same manner as a partial tear or impingement."
+    "explanation": "• The partial tear of the supraspinatus tendon is responsible for painful arc syndrome rather than a complete tear.\n• Painful arc syndrome, also known as impingement syndrome is a condition where there is pain in the shoulder and upper arm during the mid-range of shoulder abduction (between 60-120 degrees), arising due to repetitive rubbing of the supraspinatus tendon under the coracoacromial arch.\n• Minor tears of the supraspinatus tendon\n• Supraspinatus tendinitis\n• Calcification of supraspinatus tendon\n• Fracture of greater tuberosity\n• Subacromial bursitis"
   },
   {
     "id": 5,
@@ -59,7 +59,7 @@
       "Only skin is stripped off"
     ],
     "correctAnswer": 0,
-    "explanation": "• A de-gloving injury involves the avulsion of skin and subcutaneous fat from the underlying fascia, muscle, or bone.\n• It can be open or closed, with closed injuries frequently producing a Morel-Lavallée lesion due to hemolymphatic accumulation.\n• Management requires serial debridement, reattachment of viable tissue, and skin grafting."
+    "explanation": "• Degloving is the avulsion of skin and subcutaneous fat from the underlying fascia, muscle or bone.\n• Degloving injuries can be open or closed. An example of open degloving injury is finger avulsion injury with loss of skin.\n• Disruption of perforating vascular and lymphatic vessels may result in a characteristic haemolymphatic collection between the fascial planes called a Morel-Lavallée lesion."
   },
   {
     "id": 6,
@@ -71,24 +71,24 @@
       "Steroids only after NSAIDs fail"
     ],
     "correctAnswer": 2,
-    "explanation": "• Methotrexate is the preferred first-line disease-modifying antirheumatic drug (DMARD) for rheumatoid arthritis to slow structural progression.\n• For patients with established deformities showing an inadequate response to methotrexate alone, combination therapy with biological DMARDs such as anti-TNF agents is the most effective next step.\n• Steroids are used short-term as a bridge or for flare-ups rather than long-term definitive management."
+    "explanation": "• Methotrexate with anti-TNF is superior to any other treatment in limiting progression of joint destruction and disability.\n• In rheumatoid arthritis (RA) joint inflammation is the main cause of joint damage and is the most important factor of joint disability and deformities.\n• Combination therapy with methotrexate and an anti-TNF drug is the most commonly used next step for the treatment of patients with deformities, having an inadequate response to methotrexate therapy.\n• Steroids are used when rapid control of the disease is required and can be used as a cover during the initial period."
   },
   {
     "id": 7,
-    "question": "A 60 year old woman presents with low backache and on a lumbar CT the following is seen. What is your diagnosis?",
+    "question": "A 60 year old woman presents with low backache and on a lumbar CT the following is seen.\nWhat is your diagnosis?",
     "options": [
       "Spondylolisthesis",
       "Discitis",
       "Osteoporosis",
-      "Pott's spine"
+      "Pott’s spine"
     ],
     "correctAnswer": 2,
-    "explanation": "• The radiological finding of biconcave vertebral bodies and biconvex intervertebral discs ('codfish appearance') represents severe osteoporosis.\n• Osteoporosis involves a decrease in bone mass and matrix, predisposing to compression fractures and loss of vertical vertebral height.\n• DEXA scan is the gold standard for quantification, with a T-score below -2.5 diagnostic of the condition.",
-    "image": "/images/pyqs/ch246_fig3.png"
+    "explanation": "• The given image depicts the ballooning of the intervertebral disc into the adjacent vertebrae leading to biconcave shape of vertebral body and biconvex shape of the disc which is known as the ‘codfish appearance’. This is classically seen in osteoporosis.\n• Osteoporosis is a metabolic disease of the bone that is caused due to an equivalent decrease in both bone matrix and its mineralization, resulting in a diffuse decrease in both, bone density and bone mass.\n• DEXA scan is the gold standard for quantifying bone mass in osteoporotic patients. A T-score of less than -2.5 is diagnostic of osteoporosis.",
+    "image": "/images/pyqs/ch246_q7.png"
   },
   {
     "id": 8,
-    "question": "An 18-year-old boy presents to the orthopedician with complaints of painful swelling below the knee joint. An X-Ray was obtained which is given below. Which of the following is the preferred treatment modality for this patient?",
+    "question": "An 18-year-old boy presents to the orthopedician with complaints of painful swelling below\nthe knee joint. An X-Ray was obtained which is given below. Which of the following is the\npreferred treatment modality for this patient?",
     "options": [
       "Extended curettage and bone grafting",
       "Simple curettage and bone grafting",
@@ -96,8 +96,8 @@
       "Radical excision"
     ],
     "correctAnswer": 0,
-    "explanation": "• The X-ray demonstrates an expansile, eccentric, multiloculated lytic lesion with a soap-bubble appearance at the end of a long bone, indicative of a Giant Cell Tumor (GCT).\n• GCT is locally aggressive and most commonly treated with extended curettage and bone grafting to minimize recurrence.\n• Adjuvant therapies like cryotherapy or chemical cauterization are often used to reduce local recurrence rates.",
-    "image": "/images/pyqs/ch246_fig4.png"
+    "explanation": "• The given x-ray showing an expansile, eccentric, multiloculated lytic lesion, at the end of a long bone with a soap-bubble appearance suggests a giant cell tumor (GCT) or osteoclastoma.\n• The treatment of choice for giant cell tumor is extended curettage and bone grafting.\n• GCT is a benign but locally aggressive tumor seen involving the metaphysis and /or the epiphysis of long bones in young adults.\n• Additional supportive therapy such as cryotherapy, when used can reduce the recurrence rate.",
+    "image": "/images/pyqs/ch246_q8.png"
   },
   {
     "id": 9,
@@ -109,7 +109,7 @@
       "Jersey finger & baseball finger"
     ],
     "correctAnswer": 3,
-    "explanation": "• Jersey finger represents an avulsion of the flexor digitorum profundus tendon from the base of the distal phalanx (often in the ring finger).\n• Baseball finger (mallet finger) is a disruption of the extensor tendon at the distal interphalangeal (DIP) joint, leading to a flexed posture of the distal phalanx.\n• Both conditions involve specific tendon avulsions/disruptions in the hand digits.",
-    "image": "/images/pyqs/ch246_fig5.png"
+    "explanation": "• Jersey finger - is an avulsion injury of the flexor digitorum profundus at the insertion of the base of the distal phalanx with the ring finger most commonly involved.\n• Baseball finger (also known as mallet finger)- is a disruption to the extensor tendon at the DIP joint due to collision with a hard object forcing it to flex past its normal range of motion.\n• Clinically, the distal phalanx is in slight flexion in mallet finger.",
+    "image": "/images/pyqs/ch246_q9.png"
   }
 ]

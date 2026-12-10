@@ -4,13 +4,13 @@
     "question": "Which condition is inherited according to the given pedigree?",
     "options": [
       "Wilson disease",
-      "Wiskott-Aldrich syndrome",
+      "Wiskott–Aldrich syndrome",
       "Prader Willi syndrome",
       "Achondroplasia"
     ],
     "correctAnswer": 1,
-    "explanation": "• The given pedigree chart shows an X-linked recessive mode of inheritance.\n• Wiskott-Aldrich syndrome is inherited via an X-linked recessive pattern, presenting with the classic triad of micro-thrombocytopenia, eczema, and recurrent infections.\n• Wilson disease is autosomal recessive, Prader-Willi is due to genomic imprinting/paternal deletion on chromosome 15, and Achondroplasia is autosomal dominant.",
-    "image": "/images/pyqs/ch90_fig1.png"
+    "explanation": "• The given pedigree chart points towards an X-linked recessive mode of inheritance and among the options provided Wiskott–Aldrich syndrome is inherited via this mode.\nâ€¢ A Triad of micro-thrombocytopenia, eczema, and recurrent infections points towards Wiskott–Aldrich syndrome.\nâ€¢ Wilson's disease is caused by a defect in the gene ATP7B on chromosome 13, which results in decreased biliary copper excretion and its accumulation in the liver.\nâ€¢ Prader-Willi syndrome belongs to a group of disorders called genomic imprinting due to the deletion of paternally derived Chr 15.\nâ€¢ Achondroplasia is the most common skeletal dysplasia that follows the autosomal dominant inheritance pattern.",
+    "image": "/images/pyqs/ch90_q1.png"
   },
   {
     "id": 2,
@@ -22,7 +22,7 @@
       "VWD type 2 is associated with moderate bleeding tendency"
     ],
     "correctAnswer": 1,
-    "explanation": "• Type 1 von Willebrand disease is the most common and typically has a mild-to-moderate bleeding tendency, not the most severe.\n• Type 3 vWD is the most severe form characterized by complete quantitative deficiency of VWF.\n• Type 1 is a partial quantitative deficiency, and Type 2 is a qualitative defect."
+    "explanation": "• Von Willebrand disease type 1 is not the most severe disease in children. On the other hand, it has been found that it is VWD type 3 is the most severe.\nâ€¢ Most common type of VWD is Type 1.\nâ€¢ Most common inheritance is Autosomal dominant.\nâ€¢ Type 1 has a partial quantitative deficiency of VWF, Type 2 has a qualitative deficiency, and Type 3 has a complete quantitative deficiency."
   },
   {
     "id": 3,
@@ -34,8 +34,8 @@
       "KRAS"
     ],
     "correctAnswer": 0,
-    "explanation": "• The microscopy image shows Orphan Annie eye nuclei and papillary structures, which are characteristic of papillary thyroid carcinoma.\n• The most common mutation associated with papillary thyroid carcinoma is the BRAF V600E gain-of-function mutation.\n• RET/PTC rearrangements and NTRK gene fusions are also seen but are less frequent than BRAF mutations.",
-    "image": "/images/pyqs/ch90_fig2.png"
+    "explanation": "• The most common mutation associated with the microscopy image which shows the Orphan Annie eye nuclei characteristic of papillary carcinoma of the thyroid is the BRAF V600E mutation.\nâ€¢ Papillary thyroid carcinoma is the most common thyroid cancer and is characterized by branching papillae with fibrovascular stalks and Orphan Annie eye nuclei.\nâ€¢ BRAF V600E mutation is also seen in Langerhans cell histiocytosis, Hairy cell leukemia, colon adenocarcinoma, and melanoma.",
+    "image": "/images/pyqs/ch90_q3.png"
   },
   {
     "id": 4,
@@ -47,7 +47,7 @@
       "Del 3q"
     ],
     "correctAnswer": 2,
-    "explanation": "• The clinical scenario of abdominal pain, massive hepatosplenomegaly, and marked leukocytosis points toward Chronic Myeloid Leukemia (CML).\n• CML is characterized by the Philadelphia chromosome resulting from the reciprocal translocation t(9;22), which forms the BCR-ABL fusion gene.\n• t(15;17) is seen in acute promyelocytic leukemia (M3)."
+    "explanation": "• The clinical scenario points toward the diagnosis of chronic myeloid leukemia (CML) which results from reciprocal translocation t(9:22) forming the BCR-ABL fusion gene.\nâ€¢ CML is a hematopoietic stem cell disorder occurring due to translocation between long arms of chromosomes 9 and 22, forming the Philadelphia chromosome.\nâ€¢ It results in the activation of tyrosine kinase, causing abnormal cellular proliferation."
   },
   {
     "id": 5,
@@ -59,7 +59,7 @@
       "Large cell carcinoma"
     ],
     "correctAnswer": 2,
-    "explanation": "• TTF-1 (Thyroid transcription factor-1) is a sensitive and specific marker expressed in lung adenocarcinoma.\n• Adenocarcinoma is the most common type of lung cancer in nonsmokers and women, typically located in the periphery.\n• Squamous cell carcinoma and small cell carcinoma are more strongly associated with smoking, with squamous cell carcinoma positive for p40/p63 and small cell positive for neuroendocrine markers."
+    "explanation": "• The clinical scenario of cough, hemoptysis, weight loss with an image showing immunohistochemical marker thyroid transcription factor-1 (TTF-1) positivity is suggestive of adenocarcinoma of the lung.\nâ€¢ Adenocarcinoma is the most common type of lung cancer seen in women and nonsmokers, usually located in the periphery.\nâ€¢ Frequent molecular genetics mutations include EGFR, ALK, ROS, MET, RET, or KRAS."
   },
   {
     "id": 6,
@@ -71,8 +71,8 @@
       "Papillary cell carcinoma"
     ],
     "correctAnswer": 0,
-    "explanation": "• The provided histology demonstrates pale eosinophilic cells with prominent cell membranes and perinuclear halos, giving a plant-cell-like appearance typical of chromophobe renal cell carcinoma.\n• Chromophobe RCC originates from intercalated cells of the collecting ducts and has a very favorable prognosis.\n• Clear cell RCC shows clear cytoplasm due to glycogen and lipid accumulation.",
-    "image": "/images/pyqs/ch90_fig3.png"
+    "explanation": "• The given histological image is of chromophobe renal cell carcinoma, identified by the presence of pale eosinophilic cells arranged in solid sheets with a perinuclear halo.\nâ€¢ Chromophobe carcinoma is thought to arise from intercalated cells of the collecting ducts and has an excellent prognosis compared to clear cell and papillary cancers.\nâ€¢ It shows large cells having a plant-cell-like appearance with extreme hypodiploidy.",
+    "image": "/images/pyqs/ch90_q6.png"
   },
   {
     "id": 7,
@@ -84,7 +84,8 @@
       "Anti-parietal Antibody"
     ],
     "correctAnswer": 2,
-    "explanation": "• The presentation of diarrhea, vomiting, pruritic skin eruptions (dermatitis herpetiformis), and response to a gluten-free diet is characteristic of celiac disease.\n• Anti-tissue transglutaminase (tTG) antibody is a primary serological marker used in diagnosing celiac disease.\n• ASCA is associated with Crohn's disease, and anti-parietal cell antibodies are seen in pernicious anemia."
+    "explanation": "• The given scenario of vomiting, diarrhoea, skin eruptions, and resolving symptoms with a gluten-free diet is suggestive of celiac disease.\nâ€¢ Anti-tissue transglutaminase antibody is useful in diagnosing celiac disease along with anti-gliadin and anti-endomysial antibodies.\nâ€¢ Dermatitis herpetiformis occurs in about 10% of patients with celiac disease.",
+    "image": "/images/pyqs/ch90_q7.png"
   },
   {
     "id": 8,
@@ -96,8 +97,8 @@
       "Layer 1 and 4"
     ],
     "correctAnswer": 1,
-    "explanation": "• Bilious vomiting and congenital megacolon in a neonate suggest Hirschsprung's disease (congenital aganglionic megacolon).\n• Hirschsprung's disease is characterized by the absence of ganglion cells in the submucosal (Meissner) plexus (Layer 2) and myenteric (Auerbach) plexus (Layer 3) of the distal bowel.\n• Rectal suction biopsy is the gold standard investigation, showing absent ganglia and hypertrophied nerve trunks.",
-    "image": "/images/pyqs/ch90_fig4.png"
+    "explanation": "• The clinical presentation points to Hirschsprung’s disease, where layers 2 and 3 representing the submucosa and muscularis, respectively, are affected.\nâ€¢ It is characterized by the absence of ganglion cells in the submucosal (Meissner) plexus and myenteric (Auerbach) plexus of the distal intestinal segment.\nâ€¢ Rectal suction biopsy is the gold standard investigation.",
+    "image": "/images/pyqs/ch90_q8.png"
   },
   {
     "id": 9,
@@ -109,7 +110,7 @@
       "Type 2 surfactant"
     ],
     "correctAnswer": 0,
-    "explanation": "• Panacinar (panlobular) emphysema is classically associated with alpha-1 antitrypsin (α1AT) deficiency, which is exacerbated by smoking.\n• Deficiency of α1AT leads to an uninhibited excess of neutrophil elastase that destroys alveolar walls.\n• α1AT deficiency is an autosomal recessive protein-misfolding disorder characterized by PAS-positive, diastase-resistant globules in hepatocytes."
+    "explanation": "• Panacinar or panlobular emphysema is associated with alpha-1 antitrypsin (alpha-1AT) deficiency and is exacerbated by smoking.\nâ€¢ Deficiency of alpha-1AT results in excessive degradation of alveoli by neutrophil elastase.\nâ€¢ It is an autosomal-recessive disorder of protein misfolding characterized by round-to-oval cytoplasmic globular inclusions in hepatocytes."
   },
   {
     "id": 10,
@@ -121,7 +122,8 @@
       "PML RARA"
     ],
     "correctAnswer": 3,
-    "explanation": "• The clinical presentation of severe thrombocytopenia, consumptive coagulopathy (DIC), and peripheral smear with numerous Auer rods/faggot cells points toward Acute Promyelocytic Leukemia (APL / AML-M3).\n• APL is characterized by the t(15;17) translocation, which creates the PML-RARA fusion gene.\n• Treatment includes all-trans retinoic acid (ATRA)."
+    "explanation": "• The image showing numerous Auer rods and lab findings pointing towards DIC are suggestive of acute promyelocytic leukemia (AML-M3).\nâ€¢ The pathogenesis behind this is the PML-RARA fusion gene or translocation t(15;17).\nâ€¢ Bone marrow aspirate reveals numerous Auer rods and faggot cells, associated with a high incidence of disseminated intravascular coagulation.",
+    "image": "/images/pyqs/ch90_q10.png"
   },
   {
     "id": 11,
@@ -133,7 +135,8 @@
       "Burkitt lymphoma"
     ],
     "correctAnswer": 3,
-    "explanation": "• The immunophenotype CD10+, CD19+, CD20+, CD5-, CD23-, and TdT- combined with a high proliferation index and 'starry-sky' histology points to Burkitt lymphoma.\n• Burkitt lymphoma is an aggressive B-cell non-Hodgkin lymphoma associated with c-MYC translocation on chromosome 8, most commonly t(8;14).\n• Histology typically reveals a monotonous population of medium-sized lymphoid cells with lipid vacuoles and interspersed macrophages."
+    "explanation": "• The clinical scenario and histopathology showing a diffuse monotonous pattern with lipid vacuoles point to a diagnosis of Burkitt's lymphoma.\nâ€¢ Burkitt lymphoma is characterized by translocation of the c-Myc gene on chromosome 8, most commonly t(8;14).\nâ€¢ Histopathology shows a characteristic 'starry sky' pattern created by macrophages with abundant clear cytoplasm.",
+    "image": "/images/pyqs/ch90_q11.png"
   },
   {
     "id": 12,
@@ -145,7 +148,8 @@
       "Rett syndrome"
     ],
     "correctAnswer": 1,
-    "explanation": "• The provided diagram illustrates a paternal microdeletion at band 15q12, which is characteristic of Prader-Willi syndrome.\n• Prader-Willi syndrome is a genomic imprinting disorder characterized by hypotonia, hyperphagia, obesity, and intellectual disability.\n• Angelman syndrome involves maternal deletion at the same 15q12 locus."
+    "explanation": "• Paternal deletion of 15q12 is seen in Prader-Willi syndrome.\nâ€¢ Prader-Willi syndrome is a genomic imprinting disorder characterized by mental retardation, obesity, hyperphagia, hypogonadism, and short stature.\nâ€¢ Angelman syndrome is characterized by maternal deletion of 15q12.",
+    "image": "/images/pyqs/ch90_q12.png"
   },
   {
     "id": 13,
@@ -157,7 +161,7 @@
       "Neurofibromatosis"
     ],
     "correctAnswer": 2,
-    "explanation": "• The combination of cerebellar hemangioblastomas, clear cell renal cell carcinomas, pancreatic cysts, and visceral tumors is diagnostic of Von Hippel-Lindau (VHL) syndrome.\n• VHL is an autosomal dominant condition caused by germline mutations in the VHL tumor suppressor gene on chromosome 3p.\n• Li-Fraumeni syndrome is associated with TP53 mutations and sarcomas/brain tumors."
+    "explanation": "• The clinical history of left flank pain, hematuria, and family history of brain and kidney tumors is suggestive of Von Hippel-Lindau (VHL) syndrome.\nâ€¢ VHL syndrome is inherited as an autosomal dominant trait with a germline mutation of the VHL gene on chromosome 3p.\nâ€¢ It is characterized by hemangioblastomas of the cerebellum and retina, and clear cell renal cell carcinomas."
   },
   {
     "id": 14,
@@ -169,7 +173,7 @@
       "Promote surfactant production"
     ],
     "correctAnswer": 1,
-    "explanation": "• Interleukin-8 (IL-8 / CXCL8) is a major chemotactic factor (chemokine) secreted by activated macrophages and endothelial cells.\n• Its primary role in acute inflammation is the recruitment and activation of neutrophils at the site of inflammation.\n• Exogenous and endogenous chemoattractants direct leukocyte migration via chemotaxis."
+    "explanation": "• IL-8 (CXCL8) is secreted by activated macrophages and endothelial cells which causes activation and recruitment of neutrophils.\nâ€¢ Chemotaxis is mediated by exogenous and endogenous chemoattractants including chemokines like IL-8.\nâ€¢ Neutrophils move towards the inciting stimulus during the inflammatory process."
   },
   {
     "id": 15,
@@ -181,7 +185,7 @@
       "Iron is transported by binding with apoferritin"
     ],
     "correctAnswer": 3,
-    "explanation": "• Iron is transported in the circulation by transferrin, not apoferritin.\n• Apoferritin is an intracellular protein that binds with iron to form ferritin for safe intracellular iron storage.\n• Free iron generates toxic free radicals via Fenton reactions, causing cellular injury."
+    "explanation": "• Iron is transported by transferrin in the circulation, not by apoferritin. Apoferritin is a storage form when combined with iron to form ferritin.\nâ€¢ Free serum iron is toxic to cells and gathers in mitochondria producing free radicals.\nâ€¢ Hepcidin regulates iron absorption by downregulating ferroportin."
   },
   {
     "id": 16,
@@ -193,7 +197,8 @@
       "3-4 days"
     ],
     "correctAnswer": 1,
-    "explanation": "• A cardiac biopsy showing dense neutrophilic infiltration of the necrotic myocardium indicates an infarct age of approximately 1 day (24 hours).\n• Early myocardial infarction (12-24 hours) is characterized by coagulative necrosis and prominent neutrophilic margination.\n• Macrophages predominate at 3-7 days, while collagen deposition and scar formation occur at weeks to months."
+    "explanation": "• The biopsy of the cardiac tissue showing neutrophilic infiltration is suggestive that the injury is 1 day old.\nâ€¢ At 1-3 days post-infarction, the heart shows coagulative necrosis with loss of nuclei, and rapid neutrophil infiltration of the interstitial space.\nâ€¢ Myocardial infarctions transition through distinct histopathological phases over weeks.",
+    "image": "/images/pyqs/ch90_q16.png"
   },
   {
     "id": 17,
@@ -205,11 +210,12 @@
       "Phyllodes tumor"
     ],
     "correctAnswer": 3,
-    "explanation": "• The clinical presentation of a rapidly growing, multinodular breast mass along with the characteristic 'leaf-like' (foliaceous) architectural pattern on histology confirms a phyllodes tumor.\n• Phyllodes tumors arise from the intralobular stroma of the breast and exhibit stromal hypercellularity around epithelial clefts.\n• Unlike fibroadenomas, phyllodes tumors have higher stromal cellularity and potential for recurrence or malignancy based on mitotic activity and atypia."
+    "explanation": "• The clinical scenario and image showing leaf-like architecture, stromal cellularity, and mitotic figures are suggestive of a phyllodes tumor.\nâ€¢ Phyllodes tumor is a fibroepithelial breast tumor arising from intralobular stroma.\nâ€¢ Prognosis depends on histological grade, and regardless of grade, lymphatic spread is rare, making axillary lymph node dissection contraindicated.",
+    "image": "/images/pyqs/ch90_q17.png"
   },
   {
     "id": 18,
-    "question": "A 72-year-old man came with generalised anasarca and icterus. He had hepatosplenomegaly. Kidney function tests were found to be deranged and his urine gammaglobulins were more than 3gm/dl. Electrophoresis of the urine protein is shown below. Which is the most likely diagnosis?",
+    "question": "A 72-year-old man came with generalised anascarca and icterus. He had hepatosplenomegaly. Kidney function tests were found to be deranged and his urine gammaglobulins were more than 3gm/dl. Electrophoresis of the urine protein is shown below. Which is the most likely diagnosis?",
     "options": [
       "Multiple Myeloma - IgM",
       "Multiple Myeloma - IgA",
@@ -217,7 +223,8 @@
       "Monoclonal gammopathy of undifferentiated Proteins"
     ],
     "correctAnswer": 0,
-    "explanation": "• The combination of high urinary monoclonal gammaglobulin levels (>3 g/dL), renal failure, and characteristic urine protein electrophoresis demonstrating an M-spike points to Multiple Myeloma.\n• Multiple myeloma is a plasma cell neoplasm commonly associated with IgG or IgA paraproteins, though IgM myeloma can also occur.\n• Radiographs typically show punched-out lytic bone lesions, and bone marrow biopsy reveals >10% clonal plasma cells."
+    "explanation": "• The clinical scenario along with deranged RFT, urine gammaglobulins >3gm/dl, and urine electrophoresis showing IgM kappa paraprotein is suggestive of multiple myeloma.\nâ€¢ Multiple myeloma is a plasma cell neoplasm commonly associated with lytic bone lesions, hypercalcemia, and renal failure.\nâ€¢ Serum beta-2-microglobulin is a powerful predictor for multiple myeloma prognosis.",
+    "image": "/images/pyqs/ch90_q18.png"
   },
   {
     "id": 19,
@@ -229,7 +236,8 @@
       "Myxomatous degeneration of the bone marrow"
     ],
     "correctAnswer": 2,
-    "explanation": "• Bone marrow findings showing increased plasma cells combined with acellular, amorphous, eosinophilic deposits that are periodic acid-Schiff (PAS) positive are diagnostic of amyloidosis.\n• AL amyloidosis is frequently associated with plasma cell dyscrasias like multiple myeloma.\n• Amyloid deposits extracellularly as fibrillar proteins, frequently causing nephrotic syndrome and renal impairment."
+    "explanation": "• The clinical scenario along with bone marrow biopsy showing increased plasma cells and PAS-positive eosinophilic substance is suggestive of amyloidosis.\nâ€¢ Amyloidosis refers to extracellular deposits of fibrillar proteins produced by aggregation of misfolded proteins.\nâ€¢ Kidneys and heart are the most frequently involved organs in systemic amyloidosis.",
+    "image": "/images/pyqs/ch90_q19.png"
   },
   {
     "id": 20,
@@ -241,7 +249,8 @@
       "Immune complex vasculitis"
     ],
     "correctAnswer": 0,
-    "explanation": "• The presentation of tearing chest pain with normal cardiac enzymes and histological separation of the aortic media layers points to aortic dissection secondary to cystic medial degeneration and connective tissue damage.\n• Aortic dissection occurs when blood enters the media through an intimal tear, often linked to hypertension or connective tissue disorders like Marfan syndrome.\n• Fibrinoid necrosis is typically seen in malignant hypertension and vasculitis, not aortic dissections."
+    "explanation": "• Tearing chest pain with negative troponins and biopsy showing separation of tunica intima and media points to aortic dissection secondary to connective tissue damage.\nâ€¢ Dissection occurs when blood enters into the media to form a blood-filled channel, usually due to an intimal tear.\nâ€¢ Associated risk factors include hypertension and connective tissue defects like Marfan syndrome.",
+    "image": "/images/pyqs/ch90_q20.png"
   },
   {
     "id": 21,
@@ -253,7 +262,8 @@
       "t11:22 (q24,q12)"
     ],
     "correctAnswer": 2,
-    "explanation": "• The clinical presentation of a diaphyseal bone lesion in a child with small round blue cells arranged in Homer-Wright rosettes points to Ewing sarcoma.\n• Ewing sarcoma is characterized by the EWSR1 gene rearrangement (most commonly the EWSR1-FLI1 fusion gene resulting from t(11;22)).\n• FISH or RT-PCR is the most accurate diagnostic test to detect this specific gene translocation."
+    "explanation": "• The clinical presentation of a diaphysis lesion with uniform round blue cells arranged in Homer-Wright rosettes points to Ewing's sarcoma.\nâ€¢ The most accurate test to confirm this is detection of the EWSR1 (FUS-ETS fusion gene).\nâ€¢ Radiologically, it shows an onion-peel periosteal reaction and tumor cells are glycogen and PAS positive.",
+    "image": "/images/pyqs/ch90_q21.png"
   },
   {
     "id": 22,
@@ -265,7 +275,7 @@
       "All of males and females will be affected"
     ],
     "correctAnswer": 1,
-    "explanation": "• Hemophilia is an X-linked recessive disorder where the mother is an unaffected carrier.\n• For a carrier mother and a normal father, each male offspring has a 50% chance of being affected, and each female offspring has a 50% chance of being a carrier.\n• Since the mother's family has a history of hemophilia and their son is affected, the mother is confirmed to be a carrier."
+    "explanation": "• Hemophilia is an X-linked recessive disorder where female carriers have a 25% risk of having an affected son and a 25% risk for a carrier daughter.\nâ€¢ Since the mother is a carrier and the father is normal, half of the males can be affected and half of the females can be carriers.\nâ€¢ Affected males inherit their mutated X chromosome exclusively from their carrier mothers."
   },
   {
     "id": 23,
@@ -277,7 +287,8 @@
       "Pituitary adenoma"
     ],
     "correctAnswer": 1,
-    "explanation": "• The clinical findings of a suprasellar tumor in a child with bitemporal hemianopsia and cysts containing cholesterol-rich brown fluid resembling 'black motor oil' are characteristic of craniopharyngioma.\n• Craniopharyngiomas arise from remnants of Rathke's pouch and often display radiologically demonstrable calcifications.\n• Histology typically shows squamous epithelium with wet keratin and calcified areas."
+    "explanation": "• The clinical scenario and MRI showing intracranial mass with calcification at the sella turcica containing thick brownish-yellow 'motor oil' fluid points to craniopharyngioma.\nâ€¢ Craniopharyngiomas are tumors arising from remnants of Rathke’s pouch.\nâ€¢ They present in children with headaches, short stature, bitemporal hemianopsia, and polyuria.",
+    "image": "/images/pyqs/ch90_q23.png"
   },
   {
     "id": 24,
@@ -289,7 +300,7 @@
       "Albumin"
     ],
     "correctAnswer": 1,
-    "explanation": "• Alzheimer's disease is characterized by the accumulation and extracellular deposition of Aβ (beta-amyloid) protein forming cerebral senile plaques.\n• Aβ is derived from the proteolytic cleavage of amyloid precursor protein (APP) by secretases.\n• Alpha-synuclein accumulates in Lewy body dementia, whereas GFAP is an astrocyte marker."
+    "explanation": "• Aβ amyloid deposition forms the core of cerebral plaques found in Alzheimer's disease.\nâ€¢ Aβ protein is derived via proteolysis from amyloid precursor protein (APP).\nâ€¢ Alpha-synuclein aggregates in Lewy Body Dementia."
   },
   {
     "id": 25,
@@ -301,7 +312,7 @@
       "CBC"
     ],
     "correctAnswer": 1,
-    "explanation": "• Activated partial thromboplastin time (APTT) is the standard screening test used to assess the integrity of the intrinsic coagulation pathway (factors XII, XI, IX, VIII, X, V, II, and fibrinogen).\n• Measuring individual clotting factors is often cumbersome and expensive compared to global assays like APTT.\n• Prothrombin time (PT) evaluates the extrinsic pathway."
+    "explanation": "• Activated partial thromboplastin time (APTT) is more effective than measuring individual clotting factors for assessing the intrinsic pathway.\nâ€¢ APTT evaluates factors XII, XI, IX, VIII, X, V, II, and fibrinogen.\nâ€¢ Prothrombin time (PT) evaluates the extrinsic pathway."
   },
   {
     "id": 26,
@@ -313,7 +324,8 @@
       "EDTA changes"
     ],
     "correctAnswer": 1,
-    "explanation": "• The presentation of fat malabsorption, neurological symptoms (spinocerebellar degeneration due to Vitamin E deficiency), and acanthocytes on the peripheral smear indicates abetalipoproteinemia.\n• Abetalipoproteinemia is an autosomal recessive disorder caused by mutations in the microsomal triglyceride transfer protein (MTTP) gene.\n• It is characterized by the absence of chylomicrons, VLDL, and LDL, leading to malabsorption and characteristic spikey red cells (acanthocytes)."
+    "explanation": "• The clinical scenario along with peripheral smear showing acanthocytosis is suggestive of abetalipoproteinemia.\nâ€¢ Abetalipoproteinemia is a rare autosomal recessive disease caused by mutations in the MTTP gene.\nâ€¢ It leads to fat malabsorption, vitamin E deficiency, and neurological manifestations.",
+    "image": "/images/pyqs/ch90_q26.png"
   },
   {
     "id": 27,
@@ -325,7 +337,7 @@
       "Flow cytometry is the gold standard for diagnosis"
     ],
     "correctAnswer": 3,
-    "explanation": "• Paroxysmal nocturnal hemoglobinuria (PNH) is diagnosed definitively using flow cytometry to detect the absence of GPI-anchored proteins (such as CD59 and CD55) on blood cells.\n• PNH is an acquired clonal hematopoietic stem cell disorder caused by PIGA gene mutations.\n• Thrombosis is the most common cause of mortality in PNH patients, not heart failure."
+    "explanation": "• Flow cytometry is the gold standard for diagnosis of PNH, providing a sensitive means for detecting red cells deficient in GPI-linked proteins like CD59.\nâ€¢ PNH is an acquired condition caused by somatic mutations in the PIGA gene.\nâ€¢ Thrombosis is the most common cause of death in persons with PNH."
   },
   {
     "id": 28,
@@ -337,11 +349,11 @@
       "Laminin"
     ],
     "correctAnswer": 0,
-    "explanation": "• The clinical triad of arachnodactyly (arm span greater than height), ectopia lentis (subluxated lens), and pectus carinatum points to Marfan syndrome.\n• Marfan syndrome is caused by mutations in the FBN1 gene encoding the extracellular matrix protein fibrillin-1.\n• It is an inherited connective tissue disorder with significant cardiovascular risks like aortic root aneurysm and dissection."
+    "explanation": "• The clinical scenario of tall stature, arm span greater than height, pectus carinatum, and ectopia lentis is suggestive of Marfan syndrome, involving fibrillin-1.\nâ€¢ Marfan syndrome is caused by mutations in the FBN1 gene on chromosome 15.\nâ€¢ Cardiovascular manifestations include aortic root aneurysms and aortic dissection."
   },
   {
     "id": 29,
-    "question": "A 6-month-old child presented with leucocoria (cat's eye reflex) in the right eye. A cranial pathology was detected. The lesion is positive for synaptophysin, NSE, and chromogranin, and shows a palisade in a spoke-and-wheel arrangement, surrounding a central core. Identify the condition.",
+    "question": "A 6-month-old child presented with leucocoria (cat's eye reflex) in the right eye. A cranial pathology was detected. The lesion is positive for synaptophysin, NSE, and chromgranin, and shows a palisade in a spoke-and-wheel arrangement, surrounding a central core. Identify the condition.",
     "options": [
       "Retinoblastoma",
       "Medulloblastoma",
@@ -349,7 +361,7 @@
       "Epidermoid carcinoma"
     ],
     "correctAnswer": 0,
-    "explanation": "• The presentation of leukocoria in an infant with tumor cells demonstrating Flexner-Wintersteiner rosettes (spoke-and-wheel arrangement around a central lumen) and positive neuroendocrine markers is diagnostic of retinoblastoma.\n• Retinoblastoma is the most common intraocular malignancy in children, frequently associated with RB1 gene mutations on chromosome 13q14.\n• It belongs to the category of small round blue cell tumors."
+    "explanation": "• The clinical history of leukocoria and histology showing Flexner-Wintersteiner rosettes is suggestive of retinoblastoma.\nâ€¢ Retinoblastoma is the most common intraocular malignancy in children, associated with mutations in the RB1 gene at chromosome 13q14.\nâ€¢ Tumor cells are small round blue cells with large nuclei."
   },
   {
     "id": 30,
@@ -361,19 +373,21 @@
       "Beryllium"
     ],
     "correctAnswer": 0,
-    "explanation": "• The histological demonstration of golden-brown, beaded fusiform rods (asbestos bodies) in a patient with diffuse interstitial fibrosis indicates asbestosis.\n• Asbestosis results from chronic occupational exposure to asbestos fibers, commonly seen in construction, shipbuilding, or insulation industries.\n• Asbestos exposure significantly increases the risk of lung carcinoma and malignant mesothelioma."
+    "explanation": "• The clinical scenario and image showing typical asbestos bodies are suggestive of asbestos exposure.\nâ€¢ Asbestosis is marked by diffuse pulmonary interstitial fibrosis and asbestos bodies which are golden brown rods coated with iron-containing protein.\nâ€¢ Asbestos exposure increases the risk of lung carcinoma and mesothelioma.",
+    "image": "/images/pyqs/ch90_q30.png"
   },
   {
     "id": 31,
     "question": "A 45 year old woman came with complaints of fever, night sweats, generalised itching and unintentional weight loss of 10% in the last 3 months. On examination, she has enlarged cervical and axillary lymph nodes. The lymph node examination and biopsy showed the following picture. What would the likely diagnosis and treatment option be?",
     "options": [
       "Non Hodgkins Lymphoma - Rituximab monotherapy",
-      "Non Hodgkins Lymphoma - Poor prognosis due to advanced stage - treated with radiotherapy",
+      "Non Hogkins Lymphoma - Poor prognosis due to advanced stage - treated with radiotherapy",
       "Hodgkins Lymphoma - ABVD regimen",
-      "Sarcoidosis - Started on Prednisolone 40 mg/day"
+      "Sarcoidiosis - Started on Prednisolone 40 mg/day"
     ],
     "correctAnswer": 2,
-    "explanation": "• The clinical presentation of B symptoms (fever, night sweats, weight loss) along with lymph node biopsy revealing classic Reed-Sternberg cells is diagnostic of Hodgkin's lymphoma.\n• Hodgkin's lymphoma is typically treated with combination chemotherapy using the ABVD regimen (Doxorubicin, Bleomycin, Vinblastine, Dacarbazine).\n• Reed-Sternberg cells are large B-cell-derived cells characterized by binucleated 'owl-eye' morphology with prominent nucleoli."
+    "explanation": "â€¢ The clinical vignette with the lymph node biopsy showing a classical Reed-Sternberg cell is suggestive of a diagnosis of Hodgkin's lymphoma and an ABVD regimen (Doxorubicin (Adriamycin), Bleomycin, Vinblastine, and Dacarbazine) is used for the treatment.\nâ€¢ The Reed Sternberg cell is a giant cell with a classic owl-eyed appearance due to the presence of a symmetric or mirror-image bilobed nucleus with prominent nucleoli surrounded by a clear space.\nâ€¢ Hodgkin's lymphoma is of B-cell origin and presents with a bimodal age distribution and B symptoms (fever, night sweats, and weight loss).\nâ€¢ Epstein-Barr virus (EBV) is implicated in the pathogenesis and is detected in almost all cases of HIV-associated Hodgkin's lymphoma.",
+    "image": "/images/pyqs/ch90_q31.png"
   },
   {
     "id": 32,
@@ -385,7 +399,7 @@
       "Increased"
     ],
     "correctAnswer": 0,
-    "explanation": "• Low serum iron, low ferritin, high TIBC, and high RDW in the setting of microcytic hypochromic anemia are diagnostic of iron-deficiency anemia (IDA).\n• Transferrin saturation is markedly reduced (typically below 15%) in iron-deficiency anemia due to decreased serum iron combined with elevated transferrin levels.\n• Clinical manifestations of advanced IDA include koilonychia, angular cheilitis, and atrophic glossitis."
+    "explanation": "â€¢ The clinical scenario along with lab investigations showing microcytic hypochromic anemia is suggestive of iron deficiency anemia.\nâ€¢ In iron deficiency anemia, serum iron and ferritin levels are low, while the total plasma iron-binding capacity (TIBC) reflecting elevated transferrin levels is high.\nâ€¢ Low serum iron combined with increased iron-binding capacity results in a reduction of transferrin saturation to below 15%.\nâ€¢ Clinical presentation includes fatigue, pallor, reduced exercise capacity, cheilosis, and koilonychia."
   },
   {
     "id": 33,
@@ -397,6 +411,6 @@
       "Hypoplastic anemia"
     ],
     "correctAnswer": 1,
-    "explanation": "• The clinical profile of chronic blood loss (heavy menstrual bleeding) leading to microcytic hypochromic red cells, low iron, low ferritin, and elevated TIBC confirms iron-deficiency anemia.\n• Peripheral blood smears typically reveal microcytosis, hypochromia (enlarged zone of central pallor), and poikilocytosis such as pencil cells.\n• Iron deficiency results from inadequate intake, impaired absorption, or chronic blood loss."
+    "explanation": "â€¢ The given clinical profile of a woman with low hemoglobin, MCV, MCH, transferrin saturation, and high TIBC suggests a diagnosis of iron-deficiency anemia (IDA).\nâ€¢ IDA is an example of microcytic hypochromic anemia caused by inadequate diet, impaired reabsorption, increased requirement, or increased blood loss.\nâ€¢ Peripheral smears show small, pale red cells described as microcytic and hypochromic, with poikilocytosis and pencil cells.\nâ€¢ Lab findings include low serum iron and ferritin, increased TIBC, and low hepcidin."
   }
 ]

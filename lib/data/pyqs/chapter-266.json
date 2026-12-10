@@ -3,13 +3,13 @@
     "id": 1,
     "question": "A 1-day-old neonate has not passed urine since birth. What is the next step in management?",
     "options": [
-      "Continue breastfeeding and observe",
+      "Continue breast feeding and observe",
       "Admit to NICU",
       "Start artificial feeding",
       "Start intravenous fluids"
     ],
     "correctAnswer": 0,
-    "explanation": "• Most healthy neonates void within 24 hours of life.\n• A delay beyond the first 24 hours is typically benign but can cause parental anxiety.\n• Continuing breastfeeding and observing is the appropriate next step."
+    "explanation": "• A 1-day-old neonate has not passed urine since birth, but healthy neonates typically void within 24 hours of life.\n• Delay beyond 24 hours is generally benign and continuing breastfeeding with observation is the best next step.\n• First urination should occur by 12-24 hours and meconium passage by 48 hours.\n• Delayed urination may indicate outflow obstruction or spinal cord defects like posterior urethral valves or spina bifida."
   },
   {
     "id": 2,
@@ -21,7 +21,7 @@
       "Rasburicase"
     ],
     "correctAnswer": 0,
-    "explanation": "• The clinical scenario and laboratory findings indicate tumor lysis syndrome (TLS).\n• Aggressive hydration is the crucial first and next best step in management to prevent renal failure."
+    "explanation": "• The clinical scenario and laboratory findings of hyperuricemia, raised creatinine, and hyperkalemia after chemotherapy indicate tumor lysis syndrome (TLS).\n• Before starting therapy, baseline electrolytes should be measured and aggressive hydration must be initiated.\n• Allopurinol and rasburicase help manage uric acid, but aggressive hydration is the critical initial management step.\n• Probenecid is contraindicated in TLS as it increases the risk of uric acid stones."
   },
   {
     "id": 3,
@@ -33,8 +33,8 @@
       "Intestinal obstruction"
     ],
     "correctAnswer": 0,
-    "explanation": "• A palpable right lumbar mass and a barium enema showing a claw sign are characteristic of intussusception.\n• Target/bull's-eye sign on ultrasound and coiled spring appearance are also diagnostic hallmarks.",
-    "image": "/images/pyqs/ch266_fig1.png"
+    "explanation": "• Abdominal pain, a palpable mass in the right lumbar region, and a barium enema showing a claw sign indicate intussusception.\n• Intussusception occurs when a portion of the bowel telescopes into an adjacent segment, most commonly at the ileocolic region.\n• Patients present with cramping pain, a sausage-shaped mass, vomiting, and red currant jelly stools.\n• Diagnosis is confirmed by ultrasound showing target or pseudokidney signs and barium enema showing the classic claw sign.",
+    "image": "/images/pyqs/ch266_q3.png"
   },
   {
     "id": 4,
@@ -46,7 +46,7 @@
       "Perchlorate secretion test"
     ],
     "correctAnswer": 2,
-    "explanation": "• High TSH levels in a newborn are suggestive of congenital hypothyroidism.\n• Radiotracer uptake with technetium or radioactive iodine combined with an ultrasound is the next best step to confirm the presence of the thyroid gland."
+    "explanation": "• High thyroid-stimulating hormone (TSH) levels in a newborn suggest congenital hypothyroidism, the most common preventable cause of mental retardation.\n• Initial investigations include a radiotracer uptake study with radioactive iodine or technetium, and an ultrasound of the thyroid to confirm the presence of the gland.\n• Treatment with levothyroxine should be started immediately after diagnosis.\n• Urinary iodine excretion is used for epidemiological studies, and serum thyroid receptor antibodies diagnose transient cases."
   },
   {
     "id": 5,
@@ -58,7 +58,7 @@
       "Phenobarbitone"
     ],
     "correctAnswer": 1,
-    "explanation": "• The clinical presentation of infantile spasms, developmental regression, and hypsarrhythmia on EEG defines West syndrome.\n• Adrenocorticotropic hormone (ACTH) or corticosteroids are the drugs of choice."
+    "explanation": "• The combination of infantile spasms, developmental regression, and hypsarrhythmia on EEG defines West syndrome.\n• The treatment of choice for West syndrome is either adrenocorticotropic hormone (ACTH) or corticosteroids.\n• Vigabatrin is used when West syndrome is associated with tuberous sclerosis.\n• Phenytoin, levetiracetam, and phenobarbitone are indicated for other seizure types such as focal seizures or neonatal status."
   },
   {
     "id": 6,
@@ -70,7 +70,7 @@
       "Aerobic culture"
     ],
     "correctAnswer": 1,
-    "explanation": "• HIV status must be confirmed or ruled out first before investigating secondary infections in infants born to HIV-positive mothers.\n• A dried blood spot sample for HIV total nucleic acid (RNA + proviral DNA) PCR is the test of choice."
+    "explanation": "• In an infant born to an HIV-positive mother presenting with recurrent diarrhea, the diagnosis of HIV infection must be established first.\n• Dried blood spot samples for HIV nucleic acid (RNA + proviral DNA) PCR are used for early infant diagnosis.\n• Antibody tests are not useful in infants under 18 months due to maternal antibody transfer.\n• Secondary infections should only be evaluated and treated after confirming the infant's HIV status."
   },
   {
     "id": 7,
@@ -82,8 +82,8 @@
       "Early treatment has excellent prognosis"
     ],
     "correctAnswer": 0,
-    "explanation": "• Muscle biopsy showing fatty replacement and clinical features of proximal weakness and Gower's sign indicate Duchenne muscular dystrophy (DMD).\n• DMD is an X-linked recessive disorder where death usually occurs by the late teens or 20s (3rd decade) due to respiratory failure.",
-    "image": "/images/pyqs/ch266_fig2.png"
+    "explanation": "• Difficulty walking, getting up via Gower's sign, and muscle biopsy showing fatty replacement indicate Duchenne muscular dystrophy (DMD).\n• DMD is an X-linked recessive disorder caused by mutations in the dystrophin gene on chromosome Xp21.\n• Patients lose the ability to walk by age 12, and death typically occurs by the late teens or 20s (3rd decade) due to respiratory failure.\n• Management includes glucocorticoids and multidisciplinary support.",
+    "image": "/images/pyqs/ch266_q7.png"
   },
   {
     "id": 8,
@@ -95,7 +95,7 @@
       "Moderate dehydration"
     ],
     "correctAnswer": 2,
-    "explanation": "• Lethargy or unconsciousness/floppy state, inability to drink or feed, very sunken eyes, and skin pinch going back very slowly (>2 seconds) classify the patient as having severe dehydration according to IMNCI guidelines."
+    "explanation": "• Clinical features of lethargy or unconsciousness, inability to drink or drinking poorly, very sunken eyes, and a skin pinch going back very slowly signify severe dehydration under IMNCI guidelines.\n• Diarrhea with increased stool frequency for 4 days requires immediate assessment of hydration status.\n• Children with severe dehydration require urgent treatment via Plan C with intravenous fluid resuscitation.\n• Estimated fluid loss in severe dehydration exceeds 100 mL/kg."
   },
   {
     "id": 9,
@@ -107,7 +107,7 @@
       "1,4"
     ],
     "correctAnswer": 0,
-    "explanation": "• At-risk infants include those with birth weight <2.5 kg, twins, birth order >=5, artificial feeding, severe malnutrition, failure to gain weight, and working/single mothers."
+    "explanation": "• At-risk infants include those with birth weight under 2.5 kg, twins, birth order of 5 or more, artificial feeding, and severe malnutrition.\n• Children with working mothers, single parents, or failure to gain weight for 3 successive months are also categorized as at-risk.\n• Identifying at-risk children is crucial for providing intensive monitoring and reducing infant mortality.\n• Specific combinations depend on the listed clinical risk criteria."
   },
   {
     "id": 10,
@@ -119,8 +119,8 @@
       "Gastroschisis"
     ],
     "correctAnswer": 0,
-    "explanation": "• The image demonstrates classic findings of bladder exstrophy (ectopia vesicae), characterized by an open and exposed bladder with lower abdominal wall defect and separated pubic bones.",
-    "image": "/images/pyqs/ch266_fig3.png"
+    "explanation": "• The image demonstrates bladder exstrophy (ectopia vesicae), a congenital anomaly where the lower abdominal wall fails to form properly, exposing the bladder.\n• Features include separated pubic bones, epispadias, and lower urinary tract exposure.\n• Management requires staged surgical reconstruction including bladder and abdominal wall closure.\n• Omphalocele and gastroschisis are distinct anterior abdominal wall defects involving visceral herniation.",
+    "image": "/images/pyqs/ch266_q10.png"
   },
   {
     "id": 11,
@@ -132,11 +132,11 @@
       "The child has developed acute laryngotracheobronchitis"
     ],
     "correctAnswer": 0,
-    "explanation": "• Unilateral hyperinflation with acute-onset dyspnea in a child suggests an airway foreign body causing a partial or incomplete obstruction (ball-valve mechanism).\n• Auscultation reveals a focal area of decreased air entry."
+    "explanation": "• Acute-onset dyspnea and unilateral hyperinflation on chest X-ray in a child suggest an airway foreign body.\n• On auscultation, a focal area of decreased air entry points to foreign body lodgment.\n• Incomplete obstruction creates a ball-and-valve mechanism leading to obstructive emphysema/hyperinflation, whereas complete obstruction causes atelectasis.\n• Removal is performed using a rigid bronchoscope, not a flexible one."
   },
   {
     "id": 12,
-    "question": "A male child presented with arthralgia and abdominal pain. On examination, there was palpable purpura over the lower limbs. There is past history of upper respiratory tract infection prior to the onset of presenting symptoms. Which of the following is the treatment for this condition?",
+    "question": "A male child presented with arthralgia and abdominal pain. On examination, there was palpable purpura over the lower limbs. There is past history of upper respiratory tract infection prior to the onset of presenting symptoms. Finding of palpable purpura combined with these features points to which treatment?",
     "options": [
       "Azathioprine",
       "Methotrexate",
@@ -144,7 +144,7 @@
       "Glucocorticoids"
     ],
     "correctAnswer": 3,
-    "explanation": "• The triad of palpable purpura, arthralgia, and abdominal pain following an upper respiratory infection indicates Henoch-Schönlein purpura (HSP).\n• Glucocorticoids are used for managing severe abdominal or gastrointestinal symptoms in HSP."
+    "explanation": "• Palpable purpura on the lower limbs, arthralgia, abdominal pain following an upper respiratory infection characterize Henoch-Schönlein purpura (HSP) or IgA vasculitis.\n• HSP is a type III hypersensitivity reaction mediated by IgA immune complex deposition in small vessels.\n• Glucocorticoids such as prednisolone are used for managing severe gastrointestinal symptoms or renal involvement.\n• Skin biopsy confirms leukocytoclastic vasculitis with IgA and C3 deposition."
   },
   {
     "id": 13,
@@ -156,7 +156,7 @@
       "Non-selective proteinuria"
     ],
     "correctAnswer": 1,
-    "explanation": "• Minimal change disease (MCD) is the most common cause of nephrotic syndrome in children and shows an excellent response to steroid therapy.\n• Light microscopy is normal, while electron microscopy reveals podocyte foot process effacement."
+    "explanation": "• Minimal change disease (MCD) is the leading cause of nephrotic syndrome in children and shows an excellent response to corticosteroids.\n• Light microscopy of MCD shows normal glomeruli, while electron microscopy reveals diffuse effacement of podocyte foot processes.\n• Proteinuria in MCD is highly selective, consisting predominantly of albumin.\n• Most children achieve complete remission with corticosteroid therapy."
   },
   {
     "id": 14,
@@ -168,6 +168,6 @@
       "Gluten-free diet"
     ],
     "correctAnswer": 3,
-    "explanation": "• Chronic diarrhea, weight loss, growth retardation, and positive HLA-DQ2 are diagnostic of celiac disease.\n• Management requires a lifelong gluten-free diet avoiding wheat, rye, and barley."
+    "explanation": "• Chronic diarrhea, weight loss, growth failure, and positive HLA-DQ2 strongly indicate celiac disease (gluten-sensitive enteropathy).\n• Celiac disease is an immune-mediated enteropathy triggered by gluten-containing grains (wheat, barley, rye).\n• Diagnosis is supported by anti-tissue transglutaminase antibodies and confirmed via small bowel biopsy showing villous atrophy.\n• Patients must be advised a lifelong strict gluten-free diet."
   }
 ]

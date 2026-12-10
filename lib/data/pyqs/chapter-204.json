@@ -9,8 +9,8 @@
       "4"
     ],
     "correctAnswer": 1,
-    "explanation": "• The clinical presentation of low-grade fever, back pain, and fixed flexion of the hip in a patient with spinal TB suggests a psoas abscess.\n• The CT scan shows a mass in the psoas muscle lateral to the vertebral column (marked as 2 in the image).\n• Psoas abscess is a collection of pus in the iliopsoas compartment, often resulting from hematogenous or contiguous spread of spinal infections like tuberculosis.",
-    "image": "/images/pyqs/ch204_fig1.png"
+    "explanation": "• The clinical vignette of a patient with low-grade fever, dull backache, and persistent flexion of the hip joint with a history of spinal tuberculosis is suggestive of psoas abscess involving the psoas muscle, marked 2 in the given image.\n• CT scan shows a mass in the psoas muscle lateral to the vertebral column which is diagnostic of the same.\n• Psoas abscess occurs due to a collection of pus in the iliopsoas compartment. The compartment is retroperitoneal and hence, the abscess is also called a retroperitoneal abscess.\n• Clinical presentation is with back pain, fever, and lassitude. The hip may be in fixed flexion or there may be pain on passive extension.\n• CT is performed for diagnosis. Treatment is with percutaneous CT-guided drainage and antibiotic therapy.",
+    "image": "/images/pyqs/ch204_q1.png"
   },
   {
     "id": 2,
@@ -22,8 +22,8 @@
       "Pericardial effusion"
     ],
     "correctAnswer": 0,
-    "explanation": "• The chest X-ray shows the classic figure-of-8 or 'snowman' appearance characteristic of the supracraviac variant of total anomalous pulmonary venous connection (TAPVC).\n• TAPVC is a cyanotic congenital heart disease where pulmonary veins drain into systemic venous circulation instead of the left atrium.\n• The snowman appearance is formed by the dilated vertical vein on the left, brachiocephalic vein on top, superior vena cava on the right (head), and enlarged right atrium (body).",
-    "image": "/images/pyqs/ch204_fig2.png"
+    "explanation": "• The given X-ray shows figure of 8 or snowman appearance characteristic of total anomalous pulmonary venous circulation (TAPVC).\n• TAPVC refers to a condition in which pulmonary veins instead of draining into the left atrium drain into the right atrium directly or indirectly.\n• It is a cyanotic heart disease with features of congestive heart failure. The patients are irritable and have failure to thrive.\n• Snowman appearance is classically seen in supracardiac variant of TAPVC. The dilated vertical vein on the left, brachiocephalic vein on top, and the superior vena cava on the right form the head of the snowman; the body of the snowman is formed by the enlarged right atrium.",
+    "image": "/images/pyqs/ch204_q2.png"
   },
   {
     "id": 3,
@@ -35,7 +35,7 @@
       "CT scan"
     ],
     "correctAnswer": 0,
-    "explanation": "• FAST (Focused Assessment with Sonography for Trauma) is the best initial investigation for a patient presenting with blunt abdominal trauma and borderline/low blood pressure in the ER.\n• It is a rapid, non-invasive bedside procedure to detect abnormal fluid or blood collection in key areas like the pericardial sac, hepatorenal fossa, splenorenal fossa, and Pouch of Douglas.\n• CT scan is too time-consuming for an unstable patient, and diagnostic peritoneal lavage is more invasive."
+    "explanation": "• FAST (Focused Assessment with Sonography for Trauma) is the best investigation that can be performed in the emergency room (ER) for this patient with a blood pressure of 90/50 mm Hg who has sustained blunt abdominal trauma.\n• Focussed assessment with sonography for trauma is a non-invasive investigation that can be performed rapidly in the emergency room. It helps in identifying an abnormal collection of fluid or blood.\n• FAST is indicated in haemodynamically unstable patients who had a blunt abdominal trauma and patients who sustained penetrating abdominal trauma with no other indications for immediate laparotomy.\n• FAST includes an examination of four regions: Pericardial sac, Hepatorenal fossa, Splenorenal fossa, and Pouch of Douglas."
   },
   {
     "id": 4,
@@ -47,12 +47,12 @@
       "Transverse colon"
     ],
     "correctAnswer": 0,
-    "explanation": "• The clinical scenario and X-ray showing centrally located dilated bowel loops with valvulae conniventes crossing the entire diameter suggest small bowel obstruction involving the jejunum.\n• Gas bubbles trapped between the valvulae conniventes create a characteristic string of beads or ladder appearance.\n• Ileum is typically featureless on imaging, whereas large bowel obstruction shows peripheral haustrations.",
-    "image": "/images/pyqs/ch204_fig3.png"
+    "explanation": "• The given clinical scenario and X-ray suggest intestinal obstruction where the involved segment is the jejunum.\n• The obstructed bowel loops are central in location and show valvulae connivente (mucosal folds that cross the entire diameter of the bowel) which is characteristic of jejunal involvement.\n• The gas bubbles trapped between the valvulae connivente give a string of beads appearance.\n• Jejunum is characterized by the presence of valvulae connivente with gas bubbles trapped between them, giving a string of beads/ ladder effect.",
+    "image": "/images/pyqs/ch204_q4.png"
   },
   {
     "id": 5,
-    "question": "A child with acute lymphoblastic leukemia undergoes prophylactic irradiation prior to autologous hematopoietic stem cell transplantation. Which of the following will be the least affected?",
+    "question": "A child with acute lymphoblastic leukemia undergoes prophylactic irradiation prior to autologous haematopoietic stem cell transplantation. Which of the following will be the least affected?",
     "options": [
       "Spermatogonia",
       "Intestinal epithelial cells",
@@ -60,6 +60,6 @@
       "Bone marrow/ erythroid precursor cells"
     ],
     "correctAnswer": 2,
-    "explanation": "• According to the Law of Bergonie and Tribondeau, the radiosensitivity of biological tissue is directly proportional to its mitotic activity and inversely proportional to its degree of differentiation.\n• Neurons are highly specialized, non-dividing, well-differentiated cells, making them the least susceptible to radiation.\n• Conversely, hematopoietic cells, spermatogonia, and intestinal crypt epithelial cells have high mitotic rates and are very radiosensitive."
+    "explanation": "• Neurons are least susceptible to radiation.\n• The radiosensitivity of biological tissue is directly proportional to its mitotic activity and inversely proportional to its degree of differentiation. This is known as the law of Bergonie and Tribondeau.\n• Hence, hematopoietic cells are the most radiosensitive, and the central nervous system is the least sensitive to radiation.\n• Cardiovascular and central nervous system syndromes lead to permanent damage or death as recovery cannot be expected."
   }
 ]

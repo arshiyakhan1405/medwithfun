@@ -9,7 +9,7 @@
       "Uncompetitive inhibition"
     ],
     "correctAnswer": 1,
-    "explanation": "• Dicoumarol and warfarin structurally resemble vitamin K.\n• They competitively inhibit the gamma-carboxylation system and epoxide reductase.\n• This prevents the activation of vitamin K-dependent clotting factors, acting as anticoagulants."
+    "explanation": "• Dicoumarol inhibits the action of vitamin K by competitive inhibition.\n• Dicoumarol and warfarin competitively inhibit the gamma-carboxylation system due to structural similarity with vitamin K.\n• Vitamin K epoxide is reduced to the quinone form by epoxide reductase, which is sensitive to inhibition by warfarin and dicoumarol."
   },
   {
     "id": 2,
@@ -21,7 +21,7 @@
       "680 KCal"
     ],
     "correctAnswer": 1,
-    "explanation": "• Caloric values: Carbohydrate = 4 KCal/g, Proteins = 4 KCal/g, Lipids = 9 KCal/g.\n• Glucose (100g) = 400 KCal.\n• Amino acids (30g) = 120 KCal.\n• Lipids (40g) = 360 KCal.\n• Total = 400 + 120 + 360 = 880 KCal."
+    "explanation": "• The amount of calories delivered by the given TPN bag is 880 KCal.\n• Caloric values: Carbohydrate = 4 KCal/g, Proteins = 4.2 KCal/g, Fat = 9 KCal/g.\n• Calculation: 100g glucose × 4 = 400 KCal; 30g amino acids × 4 = 120 KCal; 40g lipids × 9 = 360 KCal.\n• Total calories = 400 + 120 + 360 = 880 KCal."
   },
   {
     "id": 3,
@@ -30,10 +30,10 @@
       "Human cells can divide a finite number of times only",
       "Free radical oxidation level is unrestricted",
       "Telomerase activity is unrestricted",
-      "RNA polymerase can function for a finite number of times only"
+      "RNA polymerase can function for. a finite number of times only"
     ],
     "correctAnswer": 0,
-    "explanation": "• The Hayflick limit defines the number of times a normal human cell population can divide before division stops and senescence begins.\n• Except for stem cells and cancer cells, most human somatic cells have a finite division capacity."
+    "explanation": "• The Hayflick limit states that human cells can divide for a finite number of times.\n• It represents the number of divisions a cell population can go through before stopping and entering senescence.\n• Except for stem cells and cancer cells, normal human cells have a limited capacity for cell division."
   },
   {
     "id": 4,
@@ -45,7 +45,7 @@
       "Alanine"
     ],
     "correctAnswer": 1,
-    "explanation": "• Glutamine synthetase combines ammonia with glutamate to form glutamine in an ATP-dependent reaction.\n• Glutamine serves as the primary transport form of ammonia from the brain and intestine to the liver."
+    "explanation": "• Ammonia in the brain is detoxified to form glutamine via glutamine synthetase.\n• The reaction combines ammonia with glutamate and requires ATP hydrolysis.\n• Glutamine is the transport form of ammonia from the brain and intestine to the liver."
   },
   {
     "id": 5,
@@ -57,7 +57,7 @@
       "Liver- Kidney- Skin"
     ],
     "correctAnswer": 1,
-    "explanation": "• Step 1 (Skin): 7-dehydrocholesterol is converted to cholecalciferol via UV light exposure.\n• Step 2 (Liver): Cholecalciferol is hydroxylated to 25-hydroxycholecalciferol.\n• Step 3 (Kidney): Converted to active 1,25-dihydroxycholecalciferol by 1-alpha-hydroxylase."
+    "explanation": "• The sequence of vitamin D synthesis is skin, liver, then kidney.\n• Step 1 (Skin): 7-Dehydrocholesterol is converted to cholecalciferol by UV light.\n• Step 2 (Liver): Cholecalciferol is hydroxylated to 25-hydroxycholecalciferol.\n• Step 3 (Kidney): 25-hydroxycholecalciferol is converted to active calcitriol by 1α-hydroxylase."
   },
   {
     "id": 6,
@@ -69,7 +69,7 @@
       "It can provide glucose for about 1 week when needed"
     ],
     "correctAnswer": 0,
-    "explanation": "• Glycogen is a highly branched polymer of alpha-D-glucose, making it very compact and osmotically inactive compared to free glucose.\n• It features multiple non-reducing ends for rapid mobilization."
+    "explanation": "• Glucose is stored as glycogen because it is a compact polymer.\n• Glycogen is a branched polymer of α-D-glucose acting as the major storage carbohydrate in animals.\n• Glycogen features multiple non-reducing ends, not multiple reducing ends."
   },
   {
     "id": 7,
@@ -81,7 +81,7 @@
       "Gene silencing"
     ],
     "correctAnswer": 2,
-    "explanation": "• DNA methylation is stable during DNA replication and cell division, hence it is not directly related to DNA replication itself.\n• It is closely involved in chromatin remodeling, gene silencing, and directing mismatch repair in certain bacteria."
+    "explanation": "• DNA methylation is stable during replication and cell cycle arrest, hence not related to DNA replication.\n• Methylation plays a critical role in chromatin remodeling and gene silencing (e.g., tumor suppressor gene silencing).\n• Mismatch repair relies on DNA methylation signals, especially in E. coli."
   },
   {
     "id": 8,
@@ -93,7 +93,7 @@
       "HMG CoA lyase"
     ],
     "correctAnswer": 3,
-    "explanation": "• HMG CoA lyase is a mitochondrial enzyme involved in ketogenesis and the breakdown of certain amino acids/fats, not cholesterol synthesis.\n• HMG CoA synthase and reductase are cytosolic/ER enzymes integral to cholesterol synthesis."
+    "explanation": "• HMG CoA lyase is a mitochondrial enzyme involved in the breakdown of proteins and fats (ketogenesis), not cholesterol synthesis.\n• HMG CoA reductase, HMG CoA synthase, and thiolase are key enzymes involved in the cholesterol synthesis pathway."
   },
   {
     "id": 9,
@@ -105,7 +105,7 @@
       "Phosphoglycerate kinase"
     ],
     "correctAnswer": 3,
-    "explanation": "• Phosphoglycerate kinase catalyzes the reversible conversion between 1,3-bisphosphoglycerate and 3-phosphoglycerate.\n• It operates in both the glycolytic and gluconeogenic pathways."
+    "explanation": "• Phosphoglycerate kinase catalyzes a reversible step common to both glycolysis and gluconeogenesis.\n• It catalyzes the conversion of 1,3-bisphosphoglycerate to 3-phosphoglycerate.\n• Enzymes like hexokinase, phosphofructokinase, and pyruvate kinase catalyze irreversible steps specific to glycolysis."
   },
   {
     "id": 10,
@@ -117,8 +117,8 @@
       "Dermatan sulfate"
     ],
     "correctAnswer": 1,
-    "explanation": "• The depicted chemical structure corresponds to chondroitin sulfate, composed of repeating units of N-acetylgalactosamine and glucuronic acid.\n• It is the most abundant glycosaminoglycan (GAG) in cartilage and bone.",
-    "image": "/images/pyqs/ch34_fig1.png"
+    "explanation": "• The chemical structure corresponds to chondroitin sulfate.\n• Chondroitin sulfate is composed of repeating units of N-acetylgalactosamine with sulfate and glucuronic acid.\n• It is the most abundant glycosaminoglycan (GAG) in the body and is a major component of cartilage and bone.",
+    "image": "/images/pyqs/ch34_q10.png"
   },
   {
     "id": 11,
@@ -130,7 +130,7 @@
       "Annealing, Extension, Denaturation"
     ],
     "correctAnswer": 2,
-    "explanation": "• The classic PCR thermal cycling steps are: 1) Denaturation of double-stranded DNA via high heat, 2) Annealing of primers at lower temperatures, and 3) Extension/Elongation by DNA polymerase."
+    "explanation": "• The correct sequence of steps in PCR is denaturation, annealing, and extension.\n• Denaturation occurs at >90°C to separate DNA strands.\n• Annealing allows primers to bind at lower temperatures, followed by elongation/extension by DNA polymerase."
   },
   {
     "id": 12,
@@ -142,7 +142,7 @@
       "Involved in DNA repair"
     ],
     "correctAnswer": 3,
-    "explanation": "• Telomerase is a ribonucleoprotein containing reverse transcriptase activity that maintains chromosome ends in eukaryotes.\n• It is not involved in general DNA repair pathways."
+    "explanation": "• Telomerase is not involved in DNA repair; its primary role is maintaining chromosome length.\n• Telomerase possesses reverse transcriptase activity (RNA-dependent DNA polymerase).\n• It is present exclusively in eukaryotes and adds telomeric repeats to chromosome ends."
   },
   {
     "id": 13,
@@ -154,8 +154,8 @@
       "W, Y"
     ],
     "correctAnswer": 3,
-    "explanation": "• Product A requires the transcription of segments 1, 3, 4, and 5 while bypassing segment 2.\n• Promoter W initiates transcription at segment 1, and promoter Y allows precise inclusion of segment 3 onwards.",
-    "image": "/images/pyqs/ch34_fig2.png"
+    "explanation": "• Promoters W and Y are used to obtain product A.\n• Product A requires segments 1, 3, 4, and 5 (excluding segment 2).\n• Promoter W initiates transcription at segment 1, while promoter Y ensures segment 3 is transcribed while bypassing segment 2.",
+    "image": "/images/pyqs/ch34_q13.png"
   },
   {
     "id": 14,
@@ -167,8 +167,8 @@
       "D"
     ],
     "correctAnswer": 1,
-    "explanation": "• Graph A properly demonstrates the standard Gibbs free energy profile of an enzyme-catalyzed reaction featuring a reduced activation energy barrier without intermediate states lower than the product.",
-    "image": "/images/pyqs/ch34_fig3.png"
+    "explanation": "• The correct curve for an enzyme-catalyzed reaction without a stable intermediate is represented by graph A (Option B).\n• An intermediate energy state cannot be lower than the product, as seen in incorrect curves.\n• Enzymes reduce activation energy without changing the overall Gibbs free energy change of the reaction.",
+    "image": "/images/pyqs/ch34_q14.png"
   },
   {
     "id": 15,
@@ -180,7 +180,7 @@
       "Mixed meal having all 3 in equal amount"
     ],
     "correctAnswer": 0,
-    "explanation": "• Specific dynamic action (thermic effect of food) is highest for proteins (approximately 30%).\n• Lipids have a thermic effect of around 14%, and carbohydrates have about 5%."
+    "explanation": "• The maximum thermic effect of food (specific dynamic action) is seen with proteins.\n• Specific dynamic allowance values are: 30% for proteins, 15% for lipids, and 5% for carbohydrates.\n• Protein consumption results in the highest diet-induced heat production and metabolic rate increase."
   },
   {
     "id": 16,
@@ -192,7 +192,7 @@
       "2 and 4"
     ],
     "correctAnswer": 3,
-    "explanation": "• DNA methylation is an epigenetic modification primarily used for gene silencing and chromatin remodeling.\n• It is not involved in RNA splicing (2) or base pair excision repair mechanisms (4)."
+    "explanation": "• DNA methylation is not involved in RNA splicing (statement 2) and base pair excision repair (statement 4).\n• DNA methylation is an epigenetic modification responsible for gene silencing and chromatin remodeling.\n• It does not take part in DNA repair mechanisms or RNA splicing pathways."
   },
   {
     "id": 17,
@@ -204,19 +204,19 @@
       "Km of an enzyme = 4 micromole and Kcat = 200 per sec"
     ],
     "correctAnswer": 2,
-    "explanation": "• Catalytic efficiency is measured by the specificity constant (Kcat / Km).\n• Converting units: Km = 2 micromoles (2 x 10^-6 M) and Kcat = 200 s^-1 yields the highest ratio of 10^8 M^-1 s^-1."
+    "explanation": "• Catalytic efficiency is calculated as the ratio of Kcat/Km.\n• Higher Kcat and lower Km values yield greater catalytic efficiency.\n• For Km = 2 micromole and Kcat = 200 per sec, the catalytic efficiency is highest among the choices."
   },
   {
     "id": 18,
     "question": "Which of the following are vitamin-B12 dependent enzymes?",
     "options": [
-      "1, 2, 3 and 4",
+      "1, 2 , 3 and 4",
       "1 and 4 only",
       "1 and 3 only",
       "1, 2, and 3"
     ],
     "correctAnswer": 1,
-    "explanation": "• The primary mammalian vitamin B12-dependent enzymes are methionine synthase and methylmalonyl-CoA mutase."
+    "explanation": "• Methionine synthase and methylmalonyl-CoA mutase are well-known vitamin B12-dependent enzymes.\n• Methionine synthase catalyzes the conversion of homocysteine to methionine.\n• Methylmalonyl-CoA mutase converts methylmalonyl-CoA to succinyl-CoA during amino acid and fatty acid catabolism."
   },
   {
     "id": 19,
@@ -228,7 +228,7 @@
       "A, B and C only"
     ],
     "correctAnswer": 2,
-    "explanation": "• Gluconeogenesis bypasses irreversible steps of glycolysis using specific enzymes: Pyruvate carboxylase and Glucose-6-phosphatase (options A and E).\n• Hexokinase and Pyruvate kinase are instead key glycolytic enzymes."
+    "explanation": "• Pyruvate carboxylase (A) and Glucose-6-phosphatase (E) are key regulatory enzymes specific to gluconeogenesis.\n• Hexokinase and pyruvate kinase catalyze irreversible steps of glycolysis.\n• Phosphoenolpyruvate carboxykinase is used instead of pyruvate kinase, while PEP kinase is not a standard gluconeogenic enzyme in this context."
   },
   {
     "id": 20,
@@ -240,6 +240,6 @@
       "1 and 2 only"
     ],
     "correctAnswer": 0,
-    "explanation": "• Type 1 Diabetes Mellitus causes insulin deficiency, increasing peripheral fat mobilization and free fatty acid delivery to the liver.\n• This leads to elevated beta-oxidation, decreased oxaloacetate levels, and upregulated ketone body synthesis."
+    "explanation": "• Ketosis in Type 1 Diabetes Mellitus results from insulin deficiency leading to unrestricted lipolysis and increased free fatty acids.\n• Adipose tissue mobilizes fats, producing excess acetyl-CoA which is diverted toward ketogenesis.\n• Decreased oxaloacetate availability and altered mitochondrial NADH/NAD+ ratios further impair the citric acid cycle, favoring ketone body synthesis."
   }
 ]

@@ -9,7 +9,7 @@
       "Porokeratosis"
     ],
     "correctAnswer": 2,
-    "explanation": "• Urticaria is characterized by pruritic wheals, which are transient edematous papules or plaques rather than annular lesions.\n• Tinea corporis typically presents with annular lesions featuring central clearing and raised, scaly borders.\n• Pityriasis rosea features oval, annular plaques with a collarette of scales, often distributed in a Christmas tree pattern.\n• Porokeratosis presents with annular lesions bordered by a distinctive thin, raised cornoid lamella."
+    "explanation": "• Urticaria is not associated with annular lesions and is characterized by itchy wheals due to evanescent edema of the dermis.\n• Tinea corporis results in circular, sharply marginated lesions with a raised edge and central resolution.\n• Pityriasis rosea features oval, annular, erythematous plaques with a collarette of scales along cleavage lines.\n• Porokeratosis presents with papules or plaques developing into annular lesions with a thin raised border."
   },
   {
     "id": 2,
@@ -21,7 +21,7 @@
       "a-2, b-4, c-3, d-1"
     ],
     "correctAnswer": 0,
-    "explanation": "• Patch test corresponds to Contact dermatitis (type IV hypersensitivity evaluation).\n• KOH mount is used to diagnose fungal infections such as Tinea corporis.\n• Biopsy helps confirm conditions like Lupus vulgaris.\n• Slit skin smear is a key investigation for diagnosing Leprosy."
+    "explanation": "• Lupus vulgaris (c) is matched with caseating granulomas and reddish-brown plaques (2).\n• Tinea corporis (b) is diagnosed using a KOH mount showing branching hyphae (4).\n• Leprosy (d) cardinal signs include hypopigmented lesions and nerve thickening, detected via slit-skin smear (1).\n• Allergic contact dermatitis (a) is evaluated using a patch test (3).\n• The correct matching is a-3, b-4, c-2, d-1."
   },
   {
     "id": 3,
@@ -33,7 +33,7 @@
       "Acrofacial"
     ],
     "correctAnswer": 1,
-    "explanation": "• Segmental vitiligo typically shows initial progression for 6 to 12 months followed by stabilization and remaining static.\n• It presents as unilateral macules or patches distributed in a band-shaped or dermatomal pattern.\n• Acrofacial vitiligo generally follows a non-segmental pattern involving the face and distal extremities.\n• Focal vitiligo consists of one or more isolated macules without segmental distribution."
+    "explanation": "• In segmental vitiligo, lesions increase initially for 6-12 months and then remain static or stop progressing.\n• Segmental vitiligo appears as unilateral maculae in a segmented or band-shaped pattern.\n• Non-segmental vitiligo appears as bilateral maculae distributed in acrofacial patterns or scattered symmetrically.\n• Mixed vitiligo involves the coexistence of non-segmental and segmental vitiligo in one patient."
   },
   {
     "id": 4,
@@ -45,8 +45,8 @@
       "Holocrine"
     ],
     "correctAnswer": 3,
-    "explanation": "• The provided image depicts a sebaceous gland, which is a classic example of a holocrine gland.\n• Holocrine secretion involves the disintegration and rupture of the entire mature glandular cell to release its lipid-rich sebum.\n• Apocrine secretion involves the partial loss of the apical portion of the cell cytoplasm.\n• Merocrine and eccrine mechanisms utilize exocytosis without destroying the secreting cell.",
-    "image": "/images/pyqs/ch179_fig1.png"
+    "explanation": "• The gland depicted is a sebaceous gland, which features a lobular structure with foamy cytoplasm and uses the holocrine mechanism.\n• Holocrine secretions are produced in the cytoplasm and released by the rupture and destruction of the plasma membrane.\n• Apocrine secretion involves partial loss of the apical portion of the cell.\n• Merocrine and eccrine mechanisms involve secretion via exocytosis without cellular destruction.",
+    "image": "/images/pyqs/ch179_q4.png"
   },
   {
     "id": 5,
@@ -58,7 +58,7 @@
       "Myxoid neurofibroma"
     ],
     "correctAnswer": 2,
-    "explanation": "• NAME syndrome stands for Nevi, Atrial myxomas, and Myxoid neurofibromas (along with Ephelides).\n• Ebstein anomaly is a congenital heart defect involving the tricuspid valve and is not part of Carney complex subsets.\n• Carney complex is an autosomal dominant condition characterized by endocrine overactivity, myxomas, and pigmented skin lesions.\n• LAMB syndrome is an alternative acronym representing Lentigines, Atrial Myxomas, and Blue nevi."
+    "explanation": "• Ebstein anomaly is not a part of NAME syndrome.\n• Carney Complex is an autosomal dominant disorder caused by mutations in the PRKAR1A gene.\n• NAME acronym stands for Nevi, Atrial myxomas, Myxoid neurofibromas, and Ephelides.\n• NAME and LAMB syndromes are synonymous subsets of Carney's complex."
   },
   {
     "id": 6,
@@ -70,7 +70,7 @@
       "Tavaborole"
     ],
     "correctAnswer": 3,
-    "explanation": "• Tavaborole is a topical oxaborole antifungal approved for topical treatment of toenail onychomycosis.\n• It acts by inhibiting fungal protein synthesis through selective targeting of leucyl-tRNA synthetase.\n• Oral terbinafine or itraconazole are typically used as systemic treatments of choice for severe or extensive onychomycosis.\n• Caspofungin is an echinocandin used intravenously for severe systemic fungal infections."
+    "explanation": "• Tavaborole is an oxaborole topical antifungal that inhibits fungal protein synthesis by targeting leucyl-tRNA synthetase.\n• Onychomycosis is a fungal infection of the nail plate most commonly caused by Trichophyton rubrum.\n• Oral terbinafine is typically the treatment of choice for systemic management, while topical tavaborole is approved for topical therapy.\n• Caspofungin is an echinocandin used intravenously for systemic fungal infections."
   },
   {
     "id": 7,
@@ -82,6 +82,6 @@
       "Mycoplasma"
     ],
     "correctAnswer": 1,
-    "explanation": "• Gardnerella vaginalis is commonly associated with bacterial vaginosis in females and does not cause urethritis in males.\n• Neisseria gonorrhoeae is a frequent cause of gonococcal urethritis in males.\n• Trichomonas vaginalis can rarely cause nongonococcal urethritis in men.\n• Mycoplasma genitalium is a well-established pathogen responsible for nongonococcal urethritis."
+    "explanation": "• Gardnerella vaginalis does not cause urethritis in male patients.\n• Urethritis is classified into gonococcal (caused by Neisseria gonorrhoeae) and non-gonococcal types.\n• Non-gonococcal urethritis can be caused by Chlamydia trachomatis, Ureaplasma urealyticum, Trichomonas vaginalis, and Mycoplasma genitalium.\n• Neisseria gonorrhoeae is the most likely causative organism for acute urethritis in males."
   }
 ]

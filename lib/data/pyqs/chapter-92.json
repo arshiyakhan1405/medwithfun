@@ -9,19 +9,19 @@
       "Mefloquine"
     ],
     "correctAnswer": 0,
-    "explanation": "• For P. falciparum infections in North-Eastern states of India, the recommended first-line treatment is an artemisinin-based combination therapy (ACT), specifically artemether plus lumefantrine.\n• Sulfadoxine-pyrimethamine combined with artesunate is used in other parts of the country.\n• Chloroquine is no longer effective for P. falciparum in these regions due to widespread resistance."
+    "explanation": "â€¢ The most appropriate treatment for Plasmodium falciparum infection in North-Eastern states is artemether (20 mg) plus lumefantrine (120 mg).\nâ€¢ As per National Vector Borne Disease Control Program (NVBDCP): Plasmodium malariae is treated as Plasmodium falciparum, and Plasmodium ovale is treated as Plasmodium vivax.\nâ€¢ For severe and complicated malaria, initial parenteral treatment for 24-48 hours includes quinine, artemether, artesunate, or arteether.\nâ€¢ Oral treatment after parenteral artemisinin derivatives in North-Eastern states consists of ACT-AL for 3 days plus primaquine on day 2."
   },
   {
     "id": 2,
     "question": "Choose the correct order of steps of disaster management.",
     "options": [
-      "Disaster impact - Mitigation - Rehabilitation - Response",
-      "Disaster impact - Response- Rehabilitation - Mitigation",
-      "Rehabilitation - Response - Disaster Impact - Mitigation",
-      "Response - Disaster impact - Mitigation - Rehabilitation"
+      "Disaster impact – Mitigation – Rehabilitation – Response",
+      "Disaster impact – Response– Rehabilitation – Mitigation",
+      "Rehabilitation – Response – Disaster Impact – Mitigation",
+      "Response – Disaster impact – Mitigation – Rehabilitation"
     ],
     "correctAnswer": 1,
-    "explanation": "• The chronological sequence of the disaster management cycle begins with the actual disaster impact.\n• Immediately following the impact, emergency response is deployed.\n• Once immediate danger has passed, rehabilitation of the affected population and infrastructure takes place.\n• Finally, mitigation strategies and preparedness measures are reviewed or implemented to reduce future vulnerability."
+    "explanation": "â€¢ The correct sequence of steps in disaster management is disaster impact followed by response, rehabilitation, and mitigation."
   },
   {
     "id": 3,
@@ -33,20 +33,20 @@
       "Weight of a patient before and after a treatment"
     ],
     "correctAnswer": 2,
-    "explanation": "• The Chi-square test is a non-parametric test used to assess the association between two qualitative (categorical) variables.\n• Sex and type of cancer are both categorical variables, making the Chi-square test appropriate.\n• Age, serum cholesterol, heart rate, BMI, and weight are continuous quantitative variables which typically require t-tests, ANOVA, or correlation analyses."
+    "explanation": "â€¢ Chi square test is a nonparametric test that assesses the significance of association between two qualitative variables.\nâ€¢ Among the given options, sex and type of cancer is the only pair consisting entirely of qualitative variables."
   },
   {
     "id": 4,
     "question": "Sample sizes of samples 1, 2 and 3 are 1000, 800, 600 respectively. The order of margin of error will be ____________.",
     "options": [
-      "3>2>1",
+      "3 >2>1",
       "3>1>2",
       "1>2>3",
       "1=2=3"
     ],
     "correctAnswer": 0,
-    "explanation": "• The margin of error is inversely proportional to the square root of the sample size.\n• As sample size decreases, the margin of error and the width of the confidence interval increase.\n• Sample 3 has the smallest sample size (600), followed by Sample 2 (800) and Sample 1 (1000), yielding the order of margin of error 3 > 2 > 1.",
-    "image": "/images/pyqs/ch92_fig1.png"
+    "explanation": "â€¢ Curve 1 has the least margin of error, followed by curve 2, and then curve 3, giving the order 3 > 2 > 1.\nâ€¢ As sample size decreases, the peak decreases and the curve becomes flatter, implying a wider confidence interval for the given mean.\nâ€¢ The width of the base of the curve is directly proportional to the margin of error.",
+    "image": "/images/pyqs/ch92_q4.png"
   },
   {
     "id": 5,
@@ -58,7 +58,7 @@
       "Fridge indicator"
     ],
     "correctAnswer": 2,
-    "explanation": "• Vaccine Vial Monitors (VVMs) are heat-sensitive labels attached to vaccine vials that indicate cumulative heat exposure over time.\n• As the vaccine is exposed to heat, the inner square darkens progressively relative to the outer ring.\n• If the inner square is equal to or darker than the outer ring, the vaccine has been exposed to excessive heat and must be discarded."
+    "explanation": "â€¢ Vaccine vial monitors (VVM) are the only heat-sensitive indicators of vaccine viability routinely used throughout the supply chain.\nâ€¢ VVM records cumulative heat exposure through a gradual change in color.\nâ€¢ If the inner square is the same color or darker than the outer circle, the vaccine has been exposed to excessive temperature and should be discarded."
   },
   {
     "id": 6,
@@ -70,7 +70,7 @@
       "Village Health Sanitation and Nutrition Committee"
     ],
     "correctAnswer": 3,
-    "explanation": "• The Village Health Sanitation and Nutrition Committee (VHSNC) functions at the revenue village level as a sub-committee of the Gram Panchayat.\n• It is established to plan and implement local actions addressing health and its social determinants.\n• It typically consists of a minimum of 15 members, with the local ASHA serving as the member secretary and convener."
+    "explanation": "â€¢ Village Health Sanitation and Nutrition Committee (VHSNC) is formed to take collective actions on health and social determinants at the village level.\nâ€¢ It is formed at the revenue village level as a sub-committee of the gram panchayat, with a minimum of 15 members where the ASHA acts as the member secretary and convener."
   },
   {
     "id": 7,
@@ -82,7 +82,7 @@
       "200"
     ],
     "correctAnswer": 2,
-    "explanation": "• A standard subcenter in India serves a population of approximately 5,000 in plain areas.\n• Assuming a standard crude birth rate or infant population proportion of roughly 3% per year, the annual infant population is calculated as 5,000 * (3 / 100) = 150.\n• Therefore, approximately 150 infants should be registered annually per subcenter."
+    "explanation": "â€¢ 150 infants should be registered in a subcenter per year.\nâ€¢ Annual infant population is calculated as total population multiplied by the percentage of infants or expected birth rate.\nâ€¢ Assuming a standard subcenter population of 5000 and an estimated 3 percent infant population, the annual infant population is 5000 Ã— 3/100 = 150."
   },
   {
     "id": 8,
@@ -94,7 +94,7 @@
       "OPV 1st dose, DPT 1st dose, Measles 1st dose"
     ],
     "correctAnswer": 3,
-    "explanation": "• Under the National Immunization Schedule in India, BCG is only administered up to 1 year of age and is thus omitted for a 13-month-old child.\n• Appropriate catch-up or delayed primary doses for a 13-month-old include OPV 1st dose, DPT 1st dose, and Measles 1st dose.\n• Pentavalent vaccine contains DPT and Hep B/Hib, but standard catch-up options specify DPT along with OPV and Measles."
+    "explanation": "â€¢ DPT-1, OPV-1, and Measles 1st dose are administered to this child.\nâ€¢ BCG is not given because it can only be given up to 1 year of age under the National Immunisation Schedule."
   },
   {
     "id": 9,
@@ -106,12 +106,12 @@
       "Peaked symmetrical distribution"
     ],
     "correctAnswer": 0,
-    "explanation": "• A box-whisker plot exhibiting a longer right tail and extended upper quartile represents a positively (right) skewed distribution.\n• In a positively skewed distribution, the relationship among measures of central tendency follows the order: Mean > Median > Mode.\n• Conversely, in a negatively skewed distribution, the order is reversed (Mode > Median > Mean).",
-    "image": "/images/pyqs/ch92_fig2.png"
+    "explanation": "â€¢ The given box-whisker plot represents a positively or right-skewed distribution.\nâ€¢ In a positively skewed distribution, the relationship between measures of central tendency is Mean > Median > Mode.",
+    "image": "/images/pyqs/ch92_q9.png"
   },
   {
     "id": 10,
-    "question": "A randomised control trial is being conducted in patients with direct inguinal hernia, to compare the outcomes of new surgery 'A' and the gold standard surgery 'B'. The p value of this trial is found to be 0.04. What can we conclude from this?",
+    "question": "A randomised control trial is being conducted in patients with direct inguinal hernia, to compare the outcomes of a new surgery 'A' and the gold standard surgery 'B'. The p value of this trial is found to be 0.04. What can we conclude from this?",
     "options": [
       "Type II error is small and we can accept the findings of the study",
       "The probability of false negative conclusion that operation A is better than B is 4%",
@@ -119,7 +119,7 @@
       "The probability of a false positive conclusion that operation A is better than B is 4%"
     ],
     "correctAnswer": 3,
-    "explanation": "• A p-value of 0.04 indicates that there is a 4% probability of obtaining the observed results (or more extreme) purely by chance under the null hypothesis (Type I error).\n• This represents a statistically significant finding at the standard alpha level of 0.05, allowing rejection of the null hypothesis.\n• It denotes that the probability of falsely concluding operation A is superior to B when no true difference exists is 4%."
+    "explanation": "â€¢ Since the p-value is 0.04, it is statistically significant by convention.\nâ€¢ This indicates a 4 percent probability of a false positive conclusion (Type I error) that operation A is better than B."
   },
   {
     "id": 11,
@@ -131,7 +131,7 @@
       "Sensitivity will increase, specificity will decrease"
     ],
     "correctAnswer": 1,
-    "explanation": "• When screening or diagnostic tests are performed in series, an individual must test positive on all tests to be considered finally positive.\n• This stringent requirement decreases overall test sensitivity while significantly increasing overall specificity and Positive Predictive Value (PPV).\n• Conversely, tests performed in parallel increase overall sensitivity and decrease overall specificity."
+    "explanation": "â€¢ When screening tests are performed in series, the net sensitivity decreases while the net specificity increases.\nâ€¢ Tests in series are used when the result of the first test determines whether to run the second test."
   },
   {
     "id": 12,
@@ -143,7 +143,7 @@
       "Black bin"
     ],
     "correctAnswer": 1,
-    "explanation": "• According to biomedical waste management guidelines, anatomical waste, soiled waste, and items contaminated with blood or body fluids must be discarded in yellow bags or bins.\n• Blood bags contain human blood components and are categorized under infectious biomedical waste.\n• Therefore, they require incineration or autoclaving via yellow container disposal."
+    "explanation": "â€¢ Blood bags must be disposed of in the yellow bin."
   },
   {
     "id": 13,
@@ -155,7 +155,7 @@
       "Pharmacoeconomics"
     ],
     "correctAnswer": 0,
-    "explanation": "• Phase I clinical trials are primarily designed to evaluate the safety, toxicity, and pharmacokinetic profile of a new drug in a small group of healthy human volunteers.\n• Phase II trials evaluate preliminary efficacy and optimal dosing ranges.\n• Phase III trials confirm therapeutic efficacy in large patient populations compared to standard treatments."
+    "explanation": "â€¢ Phase I clinical trials are primarily conducted to test the safety of an intervention."
   },
   {
     "id": 14,
@@ -167,7 +167,7 @@
       "From catarrhal stage to 5 days after rash"
     ],
     "correctAnswer": 3,
-    "explanation": "• The recommended period of isolation for measles spans from the catarrhal (prodromal) stage until 5 days after the appearance of the rash.\n• Measles is highly communicable from 4 days before the rash appears through 4 to 5 days after the rash onset.\n• Isolating the patient during this timeframe adequately covers the period of communicability and prevents community spread."
+    "explanation": "â€¢ The isolation period for measles extends from the catarrhal stage to 5 days after the onset of the rash.\nâ€¢ This period adequately covers the communicability window, which spans roughly 4 days before and 5 days after rash appearance."
   },
   {
     "id": 15,
@@ -179,7 +179,7 @@
       "Pulmonary and skeletal TB"
     ],
     "correctAnswer": 1,
-    "explanation": "• The Bacillus Calmette-Guérin (BCG) vaccine provides significant protection against severe forms of childhood tuberculosis, specifically central nervous system involvement (tuberculous meningitis) and disseminated (miliary) TB.\n• It has limited efficacy in preventing primary pulmonary infection or reactivation of latent pulmonary tuberculosis in adults.\n• Consequently, its primary public health impact is reducing severe pediatric morbidity."
+    "explanation": "â€¢ BCG vaccine provides reliable protection against severe forms of childhood tuberculosis such as CNS and disseminated TB.\nâ€¢ It does not reliably prevent primary infection or reactivation of latent pulmonary tuberculosis."
   },
   {
     "id": 16,
@@ -191,7 +191,7 @@
       "Outbreak"
     ],
     "correctAnswer": 1,
-    "explanation": "• Endemic refers to the constant presence and/or usual expected frequency of a disease within a given geographic area or population.\n• Since 48 reported cases fall squarely within the usual baseline range of 40-50 cases per week, it represents endemic disease status.\n• An epidemic or outbreak would require a sudden, significant surge well above the normally expected baseline."
+    "explanation": "â€¢ The scenario describes an endemic condition, characterized by a constant presence or usual prevalence of a disease within a population in a geographic area."
   },
   {
     "id": 17,
@@ -203,7 +203,7 @@
       "Rotavirus"
     ],
     "correctAnswer": 1,
-    "explanation": "• The seasonal viral influenza (flu shot) vaccine is not part of the Universal Immunization Programme (UIP) in India.\n• Japanese encephalitis, Measles-Rubella (MR), and Rotavirus vaccines have all been progressively integrated into India's national immunization schedules.\n• Bacterial Hib vaccine is included as part of the pentavalent vaccine, distinct from viral influenza."
+    "explanation": "â€¢ The viral influenza vaccine has not been introduced into the National Immunization Programme in India."
   },
   {
     "id": 18,
@@ -215,8 +215,8 @@
       "Nipah virus"
     ],
     "correctAnswer": 3,
-    "explanation": "• The provided diagram illustrates the life cycle and zoonotic transmission of the Nipah virus.\n• Nipah virus is a zoonotic paramyxovirus whose natural reservoir hosts are fruit bats of the Pteropodidae family.\n• It transmits from bats and pigs to humans, as well as via human-to-human contact, causing severe encephalitis and respiratory illness.",
-    "image": "/images/pyqs/ch92_fig3.png"
+    "explanation": "â€¢ The life cycle of the Nipah virus involves fruit bats as natural hosts and demonstrates both animal-to-human and human-to-human transmission.",
+    "image": "/images/pyqs/ch92_q18.png"
   },
   {
     "id": 19,
@@ -228,7 +228,7 @@
       "Clean with absorbable material"
     ],
     "correctAnswer": 3,
-    "explanation": "• When biological fluids like blood spill on a floor, the immediate first step is to cover and clean the spill using absorbable material to soak up the fluid.\n• The contaminated absorbable material is then safely discarded into a biohazard bin.\n• Following absorption, the surface is decontaminated using an appropriate dilution of sodium hypochlorite solution."
+    "explanation": "â€¢ The immediate next step for a blood spill is to clean it up using absorbable material.\nâ€¢ The absorbable material is discarded into the yellow bin, followed by surface decontamination with sodium hypochlorite solution."
   },
   {
     "id": 20,
@@ -240,8 +240,8 @@
       "Gonorrhea"
     ],
     "correctAnswer": 1,
-    "explanation": "• The visual drug packet depicted is an adult blister pack (MDT blister calendar pack) utilized for multidrug therapy in leprosy.\n• Leprosy treatment packs contain combinations of rifampicin, clofazimine, and dapsone structured for monthly administration.\n• TB regimens use separate intensive and continuation phase blister packs under NTEP guidelines.",
-    "image": "/images/pyqs/ch92_fig4.png"
+    "explanation": "â€¢ Blister drug packets of this type are utilized in the multi-drug therapy treatment regimens for leprosy.",
+    "image": "/images/pyqs/ch92_q20.png"
   },
   {
     "id": 21,
@@ -253,8 +253,8 @@
       "Biohazard"
     ],
     "correctAnswer": 2,
-    "explanation": "• The trefoil symbol featuring black propellers on a yellow background universally denotes a radiation hazard.\n• It warns individuals of the presence of radioactive sources and the necessity of radiation safety precautions.\n• Standard biohazard and cytotoxic waste symbols feature distinct interlocking circles or specific cytotoxic warning borders.",
-    "image": "/images/pyqs/ch92_fig5.png"
+    "explanation": "â€¢ The black propellers on a yellow background represent the international warning symbol for a radiation hazard.",
+    "image": "/images/pyqs/ch92_q21.png"
   },
   {
     "id": 22,
@@ -266,7 +266,7 @@
       "1/3 protein and 1/2 calorie requirements"
     ],
     "correctAnswer": 0,
-    "explanation": "• The Mid-Day Meal Programme (now PM POSHAN) aims to provide supplementary nutrition in schools meeting specific dietary standards.\n• It must provide at least 1/2 (50%) of the total daily protein requirement and 1/3 (33%) of the total daily calorie requirement of school children.\n• Meals serve as dietary supplementation rather than total nutritional replacement."
+    "explanation": "â€¢ Under the Mid-Day Meal scheme, supplementary nutrition must cover at least 1/2 of the daily protein requirement and 1/3 of the daily energy requirement."
   },
   {
     "id": 23,
@@ -278,7 +278,7 @@
       "Tine test"
     ],
     "correctAnswer": 0,
-    "explanation": "• The shake test is performed to determine whether freeze-sensitive vaccines (such as DPT, TT, Hepatitis B, or Pentavalent) have been damaged by accidental freezing.\n• A known frozen control vial and the test vial are shaken simultaneously after thawing and compared for sedimentation rates.\n• If the test vial sediments slower than the control vial, it indicates the vaccine remains stable and unfrozen."
+    "explanation": "â€¢ The shake test is utilized to detect freeze damage in freeze-sensitive vaccines by comparing the rate of sedimentation between a frozen control vial and a test vial."
   },
   {
     "id": 24,
@@ -290,8 +290,8 @@
       "Mode = median, not equal to mean"
     ],
     "correctAnswer": 1,
-    "explanation": "• Study A represents a unimodal symmetrical distribution where mean, median, and mode are all equal.\n• Study B represents a bimodal distribution, which possesses two distinct peaks (two modes).\n• In a bimodal distribution that is otherwise symmetric, the mean and median remain equal to each other, but they do not coincide with the multiple modes.",
-    "image": "/images/pyqs/ch92_fig6.png"
+    "explanation": "â€¢ Study A represents a unimodal symmetrical distribution where mean = median = mode.\nâ€¢ Study B represents a bimodal distribution where mean equals median, but the curve features two modes.",
+    "image": "/images/pyqs/ch92_q24.png"
   },
   {
     "id": 25,
@@ -303,11 +303,11 @@
       "Chi-square test"
     ],
     "correctAnswer": 1,
-    "explanation": "• When comparing two independent groups to evaluate a continuous outcome such as blood pressure post-treatment, an unpaired t-test (independent samples t-test) is appropriate.\n• A paired t-test is used when a single group is measured twice (before and after an intervention).\n• ANOVA is used when comparing three or more independent groups."
+    "explanation": "â€¢ When comparing two independent groups, an unpaired t test is the appropriate statistical test to use."
   },
   {
     "id": 26,
-    "question": "Maternal mortality ratio (MR) for a country is best given as ____________",
+    "question": "Maternal mortality ratio (MMR) for a country is best given as __________",
     "options": [
       "Maternal deaths per 100 live births",
       "Maternal deaths per 10,000 live births",
@@ -315,7 +315,7 @@
       "Maternal deaths per 1,000 live births"
     ],
     "correctAnswer": 2,
-    "explanation": "• The Maternal Mortality Ratio (MMR) measures the risk of maternal death relative to the number of live births in a population.\n• It is officially expressed as the number of maternal deaths per 100,000 live births during a specified time period.\n• This standard unit allows for reliable international comparisons and trend tracking."
+    "explanation": "â€¢ Maternal mortality ratio is expressed as the number of maternal deaths per 100,000 live births during a given period."
   },
   {
     "id": 27,
@@ -327,7 +327,7 @@
       "Breaking bad news"
     ],
     "correctAnswer": 3,
-    "explanation": "• The SPIKES protocol is a standardized six-step strategy used by healthcare professionals for breaking bad news to patients.\n• The steps include Setting, Perception, Invitation, Knowledge, Empathy, and Summarizing/Strategizing.\n• It facilitates compassionate, structured clinical communication during sensitive patient interactions."
+    "explanation": "â€¢ The SPIKES protocol is a six-step clinical framework utilized for breaking bad news to patients."
   },
   {
     "id": 28,
@@ -339,7 +339,7 @@
       "Interpersonal therapy"
     ],
     "correctAnswer": 0,
-    "explanation": "• The Mental Healthcare Act of 2017 outlines patient rights, advance directives, access to care, and therapeutic modalities such as behavioral and interpersonal therapy.\n• Resource mobilization and social support are integral components facilitating comprehensive mental healthcare delivery.\n• Routine mandatory screening of family members is not an inclusion or mandate under the Act."
+    "explanation": "â€¢ Screening of family members is not part of the provisions outlined under the Mental Healthcare Act of 2017."
   },
   {
     "id": 29,
@@ -350,8 +350,8 @@
       "4 drugs for 4 months followed by 6 drugs for 10-12 months",
       "5 drugs for 6 months followed by 4 drugs for 12 months"
     ],
-    "correctAnswer": 3,
-    "explanation": "• According to updated national guidelines for managing Multi-Drug Resistant Tuberculosis (MDR-TB), the standard longer regimen consists of an intensive phase involving 5 drugs for 6 months.\n• This is followed by a continuation phase involving 4 drugs administered for 12 months.\n• Shorter oral bedaquiline-containing regimens are also implemented based on specific patient eligibility criteria."
+    "correctAnswer": 1,
+    "explanation": "â€¢ The standard schedule for treating multi-drug resistant tuberculosis involves an intensive phase of 7 drugs for 4-6 months followed by a continuation phase of 4 drugs for 5 months."
   },
   {
     "id": 30,
@@ -363,19 +363,19 @@
       "Child sexual abuse"
     ],
     "correctAnswer": 3,
-    "explanation": "• The Protection of Children from Sexual Offences (POCSO) Act is specifically enacted to protect minors from sexual assault, harassment, and pornography.\n• It defines a child as any person under the age of 18 years.\n• The Act establishes stringent legal definitions, aggravated offenses, and severe punishments for perpetrators."
+    "explanation": "â€¢ The Protection of Children from Sexual Offences (POCSO) Act is specifically enacted to address and punish child sexual abuse."
   },
   {
     "id": 31,
     "question": "Droplet precaution and isolation is to be done for all of the following conditions except:",
     "options": [
       "Pertussis",
-      "Diphtheria",
+      "Diptheria",
       "Localized varicella zoster",
       "Mycoplasma pneumonia"
     ],
     "correctAnswer": 2,
-    "explanation": "• Localized varicella zoster in an immunocompetent patient with covered lesions is transmitted primarily via direct contact, requiring standard and contact precautions rather than droplet isolation.\n• Disseminated varicella zoster requires both airborne and contact precautions.\n• Pertussis, diphtheria, and Mycoplasma pneumoniae are transmitted via respiratory droplets and require strict droplet precautions."
+    "explanation": "â€¢ Droplet precaution and isolation is not done for localized varicella zoster, as it is only transmitted through direct contact.\nâ€¢ Varicella-zoster localized in the patient with an intact immune system with a lesion that can be contained/covered do not require droplet precaution.\nâ€¢ Disseminated varicella in any patient requires airborne and contact precautions.\nâ€¢ Diphtheria, pertussis, and mycoplasma are transmitted by droplets and hence require droplet precaution and isolation."
   },
   {
     "id": 32,
@@ -387,6 +387,6 @@
       "Bedaquiline"
     ],
     "correctAnswer": 0,
-    "explanation": "• The clinical presentation of prolonged fever, hepatosplenomegaly, and a positive rk39 rapid diagnostic test is diagnostic for visceral leishmaniasis (Kala-azar).\n• The drug of choice for visceral leishmaniasis in India and Mediterranean countries is Liposomal Amphotericin B.\n• Fluconazole is an antifungal, Linezolid targets MRSA, and Bedaquiline is an anti-TB drug."
+    "explanation": "â€¢ This clinical scenario is suggestive of visceral leishmaniasis. This patient should be managed with liposomal amphotericin B.\nâ€¢ This condition causes fever with rigor and chills associated with splenomegaly and hepatomegaly.\nâ€¢ It is diagnosed by ELISA, indirect immunofluorescent antibody test (IFAT), and rk39 which detects antibodies to Leishmania donovani.\nâ€¢ In India and Mediterranean countries, the drug of choice is liposomal Amphotericin B.\nâ€¢ Fluconazole is an antifungal and is not useful in visceral leishmaniasis, Linezolid is used in the treatment of MRSA and related infections, and Bedaquiline is a newer anti-TB drug used in MDR-TB."
   }
 ]

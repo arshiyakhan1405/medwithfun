@@ -9,7 +9,7 @@
       "Corneal epithelium"
     ],
     "correctAnswer": 1,
-    "explanation": "• Endothelial cells maintain corneal hydration and transparency.\n• The endothelium contains Na+/K+ ATPase pumps that keep the stroma in a relatively dehydrated state.\n• Loss of endothelial cells with age or disease leads to overhydration and light scattering, resulting in loss of transparency."
+    "explanation": "â€¢ The hydration level and transparency of the cornea is maintained mainly by the endothelial cells of the cornea.\nâ€¢ The endothelium possesses Na+/K+ ATPase, which keeps the corneal stroma in a relatively dehydrated state.\nâ€¢ Other factors include regular arrangement of corneal lamellae, the peculiar refractive index, avascularity, and a balance between IOP and swelling pressure."
   },
   {
     "id": 2,
@@ -21,7 +21,7 @@
       "Satellite lesion"
     ],
     "correctAnswer": 3,
-    "explanation": "• Satellite lesions are a classic feature of fungal corneal ulcers.\n• Other features include irregular margins, dry/feathery borders with a yellow line of demarcation, and thick immobile hypopyon."
+    "explanation": "â€¢ Satellite lesions are characteristic of fungal ulcers.\nâ€¢ Other signs include irregular margins, an immune ring (Wesseley), dry slough with feathery borders, and a thick, immobile hypopyon."
   },
   {
     "id": 3,
@@ -33,7 +33,7 @@
       "Madarosis"
     ],
     "correctAnswer": 1,
-    "explanation": "• Distichiasis is defined as an extra row of eyelashes arising behind the grey line.\n• Trichiasis is inward misdirection of cilia with a normal lid margin position.\n• Tylosis is thickening of the tarsal plate.\n• Madarosis is the loss of eyelashes or eyebrows."
+    "explanation": "â€¢ The extra row of eyelashes behind the grey line is called distichiasis.\nâ€¢ Trichiasis is inward misdirection of cilia.\nâ€¢ Tylosis is the thickening of the tarsal plate.\nâ€¢ Madarosis is the loss of eyelashes or eyebrows."
   },
   {
     "id": 4,
@@ -45,7 +45,7 @@
       "Orbital cellulitis"
     ],
     "correctAnswer": 1,
-    "explanation": "• Thyroid eye disease (TED) is the most common cause of bilateral and unilateral proptosis in adults, even in the euthyroid state.\n• Key features include lid retraction, proptosis, periorbital edema, chemosis, and restrictive myopathy."
+    "explanation": "â€¢ Thyroid eye disease (TED) is the most common cause of both bilateral and unilateral proptosis in an adult in the euthyroid state.\nâ€¢ Main features include lid retraction, proptosis, periorbital edema, chemosis, and restrictive myopathy.\nâ€¢ Thyroid eye disease can occur in euthyroid patients."
   },
   {
     "id": 5,
@@ -57,7 +57,7 @@
       "Carbonic anhydrase inhibitor"
     ],
     "correctAnswer": 1,
-    "explanation": "• Latanoprost is a prostaglandin analog that lowers intraocular pressure by increasing uveoscleral outflow.\n• It acts via prostanoid receptors on ciliary muscles to release matrix metalloproteinases."
+    "explanation": "â€¢ Latanoprost is a prostaglandin drug that acts by increasing the uveoscleral outflow to lower intraocular pressure.\nâ€¢ It acts by stimulating prostanoid receptors on ciliary muscles, releasing matrix metalloproteinases."
   },
   {
     "id": 6,
@@ -69,7 +69,7 @@
       "Retina and vitreal pathologies"
     ],
     "correctAnswer": 0,
-    "explanation": "• The photostress test differentiates macular disease from optic nerve disease.\n• Recovery time is prolonged in macular disorders (e.g., central serous retinopathy) due to damaged photoreceptors and delayed visual pigment regeneration, while it remains normal in optic nerve disease."
+    "explanation": "â€¢ Photostress test is used to differentiate between diseases involving the macula and optic nerve.\nâ€¢ In normal people and patients with optic nerve disease, recovery time is unaffected, whereas in macular disease, recovery time is prolonged (>1/3 of normal)."
   },
   {
     "id": 7,
@@ -81,7 +81,7 @@
       "Retinal dialysis"
     ],
     "correctAnswer": 0,
-    "explanation": "• Shifting fluid is a hallmark of serous or exudative retinal detachment.\n• Subretinal serous fluid accumulates due to blood-retinal barrier breakdown and shifts to dependent portions upon head position changes, showing a smooth convex configuration without breaks."
+    "explanation": "â€¢ The presence of shifting fluid is a hallmark feature of serous or exudative retinal detachment.\nâ€¢ Serous RD has a smooth convex configuration without retinal tears or preretinal traction."
   },
   {
     "id": 8,
@@ -93,7 +93,7 @@
       "Pseudosquint"
     ],
     "correctAnswer": 2,
-    "explanation": "• Paralytic squint is characterized by secondary deviation greater than primary deviation and a negative forced duction test (indicating no mechanical restriction).\n• Restrictive squint typically presents with a positive forced duction test."
+    "explanation": "â€¢ Paralytic squint is characterized by secondary deviation more than primary deviation and a negative forced duction test.\nâ€¢ Forced duction test is negative in paralytic squint (no resistance to movement) and positive in restrictive squint."
   },
   {
     "id": 9,
@@ -105,7 +105,8 @@
       "Emmetropia"
     ],
     "correctAnswer": 2,
-    "explanation": "• Convergent squint or esotropia is commonly seen in children with hyperopia (hypermetropia) due to increased accommodative effort associated with uncorrected hyperopia."
+    "explanation": "â€¢ Convergent squint or esotropia is commonly seen in children with hyperopia (hypermetropia).\nâ€¢ Esotropia results due to increased accommodative effort in cases of uncorrected hypermetropia.",
+    "image": "/images/pyqs/ch127_q9.png"
   },
   {
     "id": 10,
@@ -117,11 +118,11 @@
       "Urinary tract infection"
     ],
     "correctAnswer": 0,
-    "explanation": "• Sympathetic ophthalmia is a bilateral granulomatous panuveitis that occurs following penetrating ocular trauma or intraocular surgery."
+    "explanation": "â€¢ Sympathetic ophthalmia is a bilateral granulomatous panuveitis seen after a penetrating trauma or intraocular surgery.\nâ€¢ Patients present between 2 weeks and 3 months after initial injury with blurred near vision in the uninjured eye."
   },
   {
     "id": 11,
-    "question": "A patient presented with unilateral proptosis and bilateral abducent palsy. What is the most probable cause?",
+    "question": "A patient presented with unilateral proptosis and bilateral abducent palsy. What is the most probable cause ?",
     "options": [
       "Retinoblastoma",
       "Orbital pseudotumor",
@@ -129,6 +130,6 @@
       "Cavernous sinus thrombosis"
     ],
     "correctAnswer": 3,
-    "explanation": "• Cavernous sinus thrombosis commonly presents with early lateral rectus palsy (abducent nerve involvement) because the abducens nerve runs directly through the center of the cavernous sinus.\n• Unilateral proptosis and signs of congestion also accompany it due to impaired venous drainage."
+    "explanation": "â€¢ Features of cavernous sinus thrombosis include early involvement of lateral rectus palsy (abducent nerve) since it runs through the cavernous sinus.\nâ€¢ Other signs include proptosis, severe supraorbital pain, edema in the mastoid region, and absence of corneal sensation."
   }
 ]

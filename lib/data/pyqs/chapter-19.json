@@ -9,7 +9,7 @@
       "Cardiac output"
     ],
     "correctAnswer": 2,
-    "explanation": "• Pulse pressure increases with age due to decreased arterial wall compliance.\n• Systolic blood pressure increases with age while diastolic blood pressure may decrease or remain stable, widening the pulse pressure.\n• PP = SBP - DBP."
+    "explanation": "â€¢ Pulse pressure increases with age due to decreased arterial wall compliance.\nâ€¢ With advancing age, there is an increase in systolic blood pressure. Whilst diastolic blood pressure falls after 60 years of age due to increased arterial stiffness (decreased compliance). As a result of these two changes, pulse pressure increases (â†‘PP = â†‘SBP - â†“DBP)."
   },
   {
     "id": 2,
@@ -21,8 +21,8 @@
       "Orange curve"
     ],
     "correctAnswer": 3,
-    "explanation": "• Gamma-globin chain production is prominent during the fetal period (forming HbF with alpha chains) and drops to undetectable levels by 6 months postpartum.\n• This specific developmental pattern is represented by the orange curve.\n• Alpha is red, beta is green, epsilon is black, and delta is blue.",
-    "image": "/images/pyqs/ch19_fig1.png"
+    "explanation": "â€¢ In the given image, the Orange curve represents the gamma-globin chain production. Gamma globin chain is produced in the fetal period and drops to undetectable levels 6 months postpartum which is the pattern represented by the Orange curve.\nâ€¢ Hemoglobin in blood has different variants throughout life, in different proportions. The type of hemoglobin essentially depends on the combination of globin chains. Adult hemoglobin is made of 2 alpha and 2 beta chains, whereas fetal hemoglobin is made of 2 alpha and 2 gamma-globin chains. Other combinations of chains can be found in embryonic hemoglobin.\nâ€¢ Here, Gamma chain - Orange curve, Alpha chain - Red curve, Beta chain - Green curve, Epsilon chain - Black curve, Delta chain - Blue curve.",
+    "image": "/images/pyqs/ch19_q2.png"
   },
   {
     "id": 3,
@@ -34,7 +34,7 @@
       "Descending inhibition"
     ],
     "correctAnswer": 2,
-    "explanation": "• TENS for pain relief operates via the gate control theory of pain.\n• It activates large-diameter A-alpha and A-beta fibers which inhibit pain transmission pathways in the dorsal horn (substantia gelatinosa) of the spinal cord."
+    "explanation": "â€¢ Transcutaneous electrical nerve stimulation (TENS) used for pain relief is based on the gate theory of pain. This method uses electrodes to activate AÎ± and AÎ² fibers near the injury to relieve pain.\nâ€¢ Gate control theory is based on the inhibition of pain pathway in the spinal cord. Various sensory inputs from a particular dermatome reach the dorsal horn of the spinal cord. The pain is transmitted via A-delta and C fibers, whereas, A-beta fibers carry tactile sensations (touch, pressure) and A-alpha fibers carry proprioception.\nâ€¢ When these large-diameter A-beta/A-alpha fibers are stimulated, they inhibit the pain pathway in the spinal cord. This inhibition is thought to result from the local lateral inhibition of interneurons in the spinal cord.\nâ€¢ Gate control theory operates at the substantia gelatinosa of the dorsal horn of the spinal cord."
   },
   {
     "id": 4,
@@ -46,7 +46,7 @@
       "Volume of serum passing through kidney in 24 hours"
     ],
     "correctAnswer": 3,
-    "explanation": "• Creatinine clearance (CCr) requires urine creatinine, serum creatinine, and 24-hour urine output.\n• The formula is CCr = (Urine Creatinine * Volume) / Serum Creatinine.\n• The total volume of serum passing through the kidney in 24 hours is not directly measured or required for this formula."
+    "explanation": "â€¢ The volume of plasma passing through the kidney in 24 hours is not used in the calculation of creatinine clearance.\nâ€¢ The parameters used to calculate creatinine clearance (CCr) are: Urine creatinine, Serum creatinine, 24hr urine output.\nâ€¢ The formula used to calculate creatinine clearance (CCr) is: UCr Ã— V â„ PCr where UCr - Urine creatinine(mg/dl), PCr - Serum creatinine(mg/dl), V - Urine volume(ml/24 hrs).\nâ€¢ Creatinine is a metabolite of muscle metabolism and is cleared from the body mostly by glomerular filtration. Therefore, the clearance of creatinine is used to assess GFR."
   },
   {
     "id": 5,
@@ -58,7 +58,7 @@
       "Feedforward excitation"
     ],
     "correctAnswer": 1,
-    "explanation": "• Convergence occurs when multiple inputs unite to excite a single neuron.\n• This allows spatial summation of signals to reach the threshold required for neuronal discharge."
+    "explanation": "â€¢ A single neuron receiving 400 inputs from 150 sensory neurons is an example of convergence.\nâ€¢ Convergence means signals from multiple inputs uniting to excite a single neuron. It can be of 2 types: Convergence from a single source, Convergence from multiple sources.\nâ€¢ The importance of convergence is that neurons are almost never excited by an action potential from a single input terminal. However, action potentials converging on the neuron from multiple terminals provide enough spatial summation to bring the neuron to the threshold required for discharge."
   },
   {
     "id": 6,
@@ -70,7 +70,7 @@
       "20L"
     ],
     "correctAnswer": 0,
-    "explanation": "• Amount injected = 10 g; Amount excreted = 10% of 10 g = 1 g.\n• Amount remaining in body = 10 g - 1 g = 9 g.\n• Plasma concentration = 65 mg/100 mL = 0.65 g/L.\n• ECF Volume = Amount remaining / Plasma concentration = 9 / 0.65 = 13.8 L, which is approximately 14 L."
+    "explanation": "â€¢ ECF volume of the above volunteer is calculated to be 14 L.\nâ€¢ The ECF volume can be calculated using the formula where V = ECF volume, Amount injected = 10 gm, Amount of mannitol excreted = 10% of 10 gm = 1gm, Plasma concentration of mannitol = 65 mg/100mL = 0.65 gm/L.\nâ€¢ Calculation: ECF Volume = (10-1)/0.65 = 13.8 L = approximately 14 L.\nâ€¢ Mannitol cannot cross cell membranes, hence, it will be distributed in ECF but not in ICF. Thus mannitol is a marker for ECF volume and therefore calculating the volume of distribution of mannitol gives the value of ECF volume."
   },
   {
     "id": 7,
@@ -82,7 +82,7 @@
       "Intracellular proteins"
     ],
     "correctAnswer": 3,
-    "explanation": "• The Gibbs-Donnan effect is primarily caused by large, negatively charged intracellular proteins that cannot diffuse across the cell membrane.\n• This non-diffusible anion influences the distribution of other permeant ions across the membrane at equilibrium."
+    "explanation": "â€¢ Gibbs-Donnan equilibrium is mainly due to intracellular proteins.\nâ€¢ Donnan and Gibbs showed that \"When an ion on one side of a membrane cannot diffuse through the membrane, the distribution of other ions to which the membrane is permeable is affected in a predictable way\".\nâ€¢ According to this, in the presence of intracellular proteins, which are negatively charged non-diffusable ions, the distribution of other ions to which the membrane is permeable is affected in a predictable way (Donnan Effect) so that at equilibrium their concentration ratios are equal."
   },
   {
     "id": 8,
@@ -94,7 +94,7 @@
       "Parathormone"
     ],
     "correctAnswer": 0,
-    "explanation": "• Thyroxine (thyroid hormone) acts via intracellular nuclear receptors.\n• Epinephrine, glucagon, and parathormone bind to cell-surface membrane receptors."
+    "explanation": "â€¢ Thyroxine hormone act by binding to intracellular nuclear receptors.\nâ€¢ All other hormones mentioned in the options bind to receptors on the cell membrane."
   },
   {
     "id": 9,
@@ -106,7 +106,7 @@
       "Genome"
     ],
     "correctAnswer": 2,
-    "explanation": "• Extracellular vesicles such as exosomes play a crucial and widely recognized role in intercellular communication among eukaryotic cells.\n• They transport proteins, lipids, and nucleic acids between cells."
+    "explanation": "â€¢ Intercellular communication in eukaryotes is by Exosome.\nâ€¢ In the last decade, a class of small, heterogeneous, secreted vesicles, broadly termed as extracellular vesicles have been identified.\nâ€¢ These extracellular vesicles have been implicated as a new and important mediator of cell-cell communication that likely contributes importantly to both normal and pathologic physiology. These vesicles are enclosed by a lipid bilayer.\nâ€¢ They are heterogeneous in size (30-2000 nm diameter), and are generated by at least two distinct mechanisms: Microvesicles are generated by budding from the plasma membrane of a source cell, and Exosomes are generated from the multivesicular body (MVB)."
   },
   {
     "id": 10,
@@ -118,7 +118,7 @@
       "Mechanically"
     ],
     "correctAnswer": 3,
-    "explanation": "• In skeletal muscle excitation-contraction coupling, L-type calcium channels (dihydropyridine receptors, DHPRs) in the T-tubule are mechanically coupled to ryanodine receptors (RyR1) in the sarcoplasmic reticulum membrane.\n• This interaction involves direct protein-protein structural contact."
+    "explanation": "â€¢ In skeletal muscle, dihydropyridine and ryanodine receptors show mechanical coupling involving structural interaction between the two.\nâ€¢ Dihydropyridine receptors (DHPRs) are voltage-gated Ca2+ channels in the T tubule membrane. The ryanodine receptor (RyR) is a ligand-gated Ca2+ channel with Ca2+ as its natural ligand.\nâ€¢ Skeletal muscle excitation-contraction (E-C) coupling is thought to occur by a \"mechanical coupling\" mechanism involving protein-protein interactions that lead to activation of the sarcoplasmic reticulum ryanodine receptor by the voltage-sensing transverse (T-) tubule dihydropyridine receptor."
   },
   {
     "id": 11,
@@ -126,11 +126,11 @@
     "options": [
       "Blood volume control by kidney",
       "Temperature control in hypothalamus",
-      "BP control by baroreceptors",
+      "BP control by barorecptors",
       "Infinite gain is not possible"
     ],
     "correctAnswer": 0,
-    "explanation": "• The renal-body fluid mechanism controls blood volume with extreme precision, achieving zero error upon returning to the equilibrium point, which translates to a feedback gain of infinity (∞).\n• Gain equals correction divided by error."
+    "explanation": "â€¢ In negative feedback, feedback gain of infinity could be seen in blood volume control by the kidney.\nâ€¢ When the blood volume falls below the equilibrium, the renalâ€“body fluid mechanism causes the blood volume returns back to the equilibrium point resulting in zero error and hence the gain of kidney in its ability to regulate blood volume is infinity (âˆž).\nâ€¢ The degree of effectiveness with which a regulatory system maintains constant conditions is determined by the gain of the negative feedback system. Gain = Correction/Error."
   },
   {
     "id": 12,
@@ -142,8 +142,8 @@
       "20 per second"
     ],
     "correctAnswer": 3,
-    "explanation": "• Each wave in a 100Hz time tracer lasts 0.01 seconds.\n• Between the start of contraction and maximum force, there are about 5 waves, giving a contraction duration of 0.05 seconds.\n• Tetanizing frequency = 1 / contraction duration = 1 / 0.05 = 20 per second.",
-    "image": "/images/pyqs/ch19_fig2.png"
+    "explanation": "â€¢ The tetanizing frequency of the muscle, based on the given diagram, is 20 per second.\nâ€¢ Tetanizing frequency = 1/contraction period. It is the frequency at which individual muscle fibres twitch that fuse and cause sustained muscle contraction, where the contraction period is the time taken from latent period to maximum force of contraction.\nâ€¢ In this case, the time tracer was taken using a 100Hz tuning fork. Which means the tracer recorded 100 waves per second. Therefore, the duration of each wave in time tracer = 0.01 seconds.\nâ€¢ In the image given in the question, between the point B (end of latent period) to point C (maximum force of contraction), there are about 5 waves. Hence, the duration of contraction = 5 x 0.01 = 0.05 seconds.\nâ€¢ Substituting the value in the formula, we get: Tetanizing frequency = 1/0.05 sec = 100/5 = 20/sec.",
+    "image": "/images/pyqs/ch19_q12.png"
   },
   {
     "id": 13,
@@ -155,7 +155,7 @@
       "Stomach"
     ],
     "correctAnswer": 3,
-    "explanation": "• The basal electrical rhythm (BER) frequency varies across the gastrointestinal tract.\n• Stomach has the lowest frequency at 4/min, followed by duodenum at 12/min, distal ileum at 8/min, and sigmoid colon at 6/min."
+    "explanation": "â€¢ Among the given options, the least frequency of slow waves is seen in the stomach (4/min).\nâ€¢ The Basal electrical rhythm (BER) also called slow-wave, is a rhythmic fluctuation of membrane potential in the gastrointestinal smooth muscle. It is initiated by the interstitial cells of Cajal. The membrane potential fluctuates between -65mV and -45mV.\nâ€¢ The rate of BER in various sites is as follows: Stomach: 4/min, Duodenum: 12/min, Distal ileum: 8/min, Cecum: 2/min, Sigmoid colon: 6/min.\nâ€¢ The BER does not cause contraction of the smooth muscle by itself, but controls the rate and organization sites of the muscle contractions."
   },
   {
     "id": 14,
@@ -167,7 +167,7 @@
       "Bowman's capsule"
     ],
     "correctAnswer": 1,
-    "explanation": "• The macula densa is formed by specialized columnar epithelial cells of the distal convoluted tubule (or terminal thick ascending limb) where it contacts the glomerulus."
+    "explanation": "â€¢ Macula densa is formed by specialized tubular epithelial cells of the distal convoluted tubule.\nâ€¢ The juxtaglomerular apparatus consists of the following parts: Macula densa (chemoreceptor detecting sodium concentration), Lacis cells (extraglomerular mesangial cells), and Granular cells/JG cells (modified smooth muscle cells secreting renin).\nâ€¢ In response to elevated sodium, the macula densa cells trigger the contraction of the afferent arteriole, reducing the flow of blood to the glomerulus and the glomerular filtration rate."
   },
   {
     "id": 15,
@@ -179,7 +179,7 @@
       "Bicarbonate"
     ],
     "correctAnswer": 2,
-    "explanation": "• As filtrate moves through the proximal convoluted tubule (PCT), substances like glucose, amino acids, and bicarbonate are actively reabsorbed along with water, lowering their concentration.\n• Chloride concentration increases because sodium is reabsorbed preferentially with other solutes, leaving chloride behind in a smaller volume."
+    "explanation": "â€¢ As the filtrate flows through the proximal convoluted tubule, the concentration of the chloride increases.\nâ€¢ The concentration of chloride in the early part of the PCT is â‰ˆ105 mEq/L.\nâ€¢ As the sodium is reabsorbed, it preferentially carries glucose, amino acids, and bicarbonate.\nâ€¢ This leaves behind the solute, that has a higher concentration of the chloride, which as it reaches the second half of the PCT is â‰ˆ140 mEq/L."
   },
   {
     "id": 16,
@@ -191,8 +191,8 @@
       "Polyanionic, Polycationic, Neutral"
     ],
     "correctAnswer": 0,
-    "explanation": "• The glomerular filtration barrier is negatively charged, causing electrostatic repulsion of polyanionic substances and preferential filtration of polycationic substances.\n• Therefore, filterability order is Polycationic > Neutral > Polyanionic.",
-    "image": "/images/pyqs/ch19_fig3.png"
+    "explanation": "â€¢ In the given graph, the order of filterability is A>B>C, which likely indicates that the substances are Polycationic, Neutral, Polyanionic.\nâ€¢ The glomerular filtration barrier is negatively charged, which will repel most of the negative charged (anionic substances). Whereas, the cationic substances are easily filtered.\nâ€¢ Hence, the order of filterability would be: Polycationic > Neutral > Polyanionic, represented by A, B, and C in the graph shown.",
+    "image": "/images/pyqs/ch19_q16.png"
   },
   {
     "id": 17,
@@ -204,7 +204,7 @@
       "1.5"
     ],
     "correctAnswer": 0,
-    "explanation": "• Respiratory Quotient (RQ) = CO2 produced / O2 consumed.\n• RQ = 200 ml/min / 250 ml/min = 0.8."
+    "explanation": "â€¢ The respiratory quotient is 0.8.\nâ€¢ The respiratory quotient is the ratio of carbon dioxide production to oxygen utilization.\nâ€¢ In the given question, the CO2 production is 200mL/min, while the O2 consumption is 250mL/min. Therefore, Respiratory quotient = 200/250 = 0.8.\nâ€¢ The respiratory quotient (RQ) is used for determining the metabolic utilization of various foods (Carbohydrates = 1, Fats = 0.70, Proteins = 0.80)."
   },
   {
     "id": 18,
@@ -216,7 +216,7 @@
       "None of the above"
     ],
     "correctAnswer": 1,
-    "explanation": "• The membrane-spanning (transmembranous) segments of integral proteins and receptors consist predominantly of hydrophobic amino acids.\n• This provides thermodynamic stability within the hydrophobic core of the lipid bilayer."
+    "explanation": "â€¢ The transmembranous part of the membrane receptor consists of hydrophobic amino acids.\nâ€¢ A membrane protein can be either integral protein (spans the thickness of the cell membrane) or peripheral protein. The membrane-spanning segment of integral proteins are usually hydrophobic alpha-helices.\nâ€¢ The central core of the cell membrane is hydrophobic. The presence of these hydrophobic amino acids in the interior allows the protein to remain stable in the hydrophobic milieu of the cell membrane."
   },
   {
     "id": 19,
@@ -228,7 +228,7 @@
       "Chronic kidney disease"
     ],
     "correctAnswer": 0,
-    "explanation": "• Parathyroid adenoma is a benign tumor causing primary hyperparathyroidism.\n• Chronic kidney disease, vitamin D deficiency, and lithium intake lead to hypocalcemia and compensatory secondary hyperparathyroidism."
+    "explanation": "â€¢ Parathyroid adenoma is a benign tumor of the parathyroid gland, which causes primary hyperparathyroidism (not secondary).\nâ€¢ Secondary hyperparathyroidism is characterized by high levels of parathyroid hormone, to compensate for the low levels of serum calcium, due to some other underlying condition.\nâ€¢ Causes of secondary hyperparathyroidism include Chronic kidney disease, Vitamin D deficiency, and Lithium intake."
   },
   {
     "id": 20,
@@ -240,7 +240,7 @@
       "Increase cardiac contractility"
     ],
     "correctAnswer": 0,
-    "explanation": "• Moving from supine to standing causes blood pooling in the lower extremities, lowering venous return and cardiac output.\n• This results in a drop in arterial pressure, which immediately decreases the firing rate of the carotid and aortic baroreceptors."
+    "explanation": "â€¢ There is a decreased firing from the baroreceptors.\nâ€¢ When a person stands up from a lying down position, it causes pooling of the blood in the legs due to gravity, which reduces venous return and cardiac output.\nâ€¢ Reduced cardiac output leads to a fall in blood pressure, which in turn causes reduced firing from baroreceptors.\nâ€¢ As a result, the vagal tone is suppressed leading to increased heart rate."
   },
   {
     "id": 21,
@@ -252,7 +252,7 @@
       "1, 3, 4"
     ],
     "correctAnswer": 1,
-    "explanation": "• During skeletal muscle contraction, calcium is released from the sarcoplasmic reticulum to bind to troponin C.\n• Extracellular calcium levels primarily affect membrane excitability rather than direct intracellular release, and calcium is stored in the sarcoplasmic reticulum, not mitochondria."
+    "explanation": "â€¢ During the contraction of the skeletal muscle, the Ca2+ is released from the sarcoplasmic reticulum. Only statement 3 is correct.\nâ€¢ Excitation contraction coupling refers to the process by which the membrane depolarization of the muscle fibre leads to contraction.\nâ€¢ Depolarization of the muscle fibre causes the release of Ca2+ from terminal cisterns of sarcoplasmic reticulum, which binds to troponin C, uncovering myosin-binding sites on actin for cross-bridge formation."
   },
   {
     "id": 22,
@@ -264,7 +264,7 @@
       "2, 4, and 5 are correct"
     ],
     "correctAnswer": 1,
-    "explanation": "• Depolarization is caused by sodium influx through voltage-gated sodium channels.\n• Repolarization occurs via potassium efflux through voltage-gated potassium channels.\n• Slow closure of potassium channels leads to transient after-hyperpolarization."
+    "explanation": "â€¢ Statements 1, 3, and 5 are correct regarding skeletal muscle action potential.\nâ€¢ Depolarization of the muscle fibre is caused by the activation of voltage-gated sodium channels causing sodium influx.\nâ€¢ During repolarization, sodium channels close and voltage-gated potassium channels open, causing potassium efflux.\nâ€¢ Voltage-gated potassium channels close slowly, leading to continued potassium efflux and hyperpolarization of the membrane."
   },
   {
     "id": 23,
@@ -276,7 +276,7 @@
       "1-3-2-4"
     ],
     "correctAnswer": 1,
-    "explanation": "• The P wave denotes atrial depolarization, leading to atrial contraction represented by the 'a' wave in JVP.\n• Atrial contraction is followed by the first heart sound (mitral/tricuspid valve closure).\n• Next is the R wave on ECG (ventricular depolarization/contraction), followed by rapid ventricular filling."
+    "explanation": "â€¢ The correct sequence of events that occur after the p-wave is 1-2-4-3: a wave in JVP â†’ First heart sound â†’ T wave in ECG â†’ Rapid filling of ventricles.\nâ€¢ The p wave in ECG represents atrial depolarization leading to atrial contraction ('a' wave in JVP).\nâ€¢ Atrial contraction is followed by mitral valve closure causing the first heart sound.\nâ€¢ The T wave of ECG occurs during ventricular repolarization, followed by the opening of the mitral valve and rapid filling phase of the ventricle."
   },
   {
     "id": 24,
@@ -288,6 +288,6 @@
       "1 and 2"
     ],
     "correctAnswer": 3,
-    "explanation": "• In Chronic Obstructive Pulmonary Disease (COPD), functional residual capacity (FRC) and total lung capacity (TLC) are typically increased due to air trapping and hyperinflation.\n• FEV1 and FVC are decreased."
+    "explanation": "â€¢ In COPD, the functional residual capacity increases. Total lung capacity may be increased or normal. Hence, both 1 and 2 are correct.\nâ€¢ In obstructive lung diseases, both FEV1 and FVC reduce, where the decrease in FEV1 is more than FVC, decreasing the FEV1/FVC ratio.\nâ€¢ Functional Residual Capacity (FRC) represents the volume of air present in the lungs at the end of passive expiration, which is increased in COPD."
   }
 ]

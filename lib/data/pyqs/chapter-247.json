@@ -9,8 +9,8 @@
       "Bohler's angle"
     ],
     "correctAnswer": 0,
-    "explanation": "• The given image shows Cobb's angle used to measure the spinal curvature in scoliosis.\n• Cobb's angle is measured by drawing perpendiculars from the superior end-vertebra and inferior end-vertebra of the curve.\n• A Cobb's angle greater than 10 degrees is diagnostic of scoliosis.",
-    "image": "/images/pyqs/ch247_fig1.png"
+    "explanation": "• The given image depicts the measurement of the curvature of scoliosis using the Cobb's angle.\n• Scoliosis is characterized by the lateral curvature of the spine in the coronal plane when the patient is upright.\n• A Cobb's angle greater than 10% on the radiograph is diagnostic of scoliosis.\n• Option B: Baumann's angle is the angle formed between a line drawn through the lateral epiphysis and the long axis of the humerus.\n• Option C: Ferguson's angle is measured between the upper endplate of the S1 vertebra and a horizontal line.\n• Option D: Bohler's angle is the angle formed by two lines tangent to the highest points of the anterior and posterior facets of the calcaneus.",
+    "image": "/images/pyqs/ch247_q1.png"
   },
   {
     "id": 2,
@@ -22,8 +22,8 @@
       "Osteoblastoma"
     ],
     "correctAnswer": 2,
-    "explanation": "• The biopsy image demonstrates multinucleated osteoclast-like giant cells with scattered mononuclear cells.\n• This histology is characteristic of a giant cell tumor (GCT) or osteoclastoma.\n• GCT typically affects young adults between 20 to 40 years, predominantly at the epiphysis of long bone ends like the distal femur and proximal tibia.",
-    "image": "/images/pyqs/ch247_fig2.png"
+    "explanation": "• The biopsy image shows multinucleated osteoclast-like giant cells with scattered mononuclear cells, indicating a diagnosis of giant cell tumor (GCT)/osteoclastoma.\n• GCT usually affects young adults of age 20 to 40 years, with slight female predominance, affecting the epiphysis of long bones (distal femur followed by proximal tibia).\n• Histologically, GCTs show uniform oval mononuclear tumor cells alongside numerous osteoclast-type giant cells containing 100 or more nuclei.\n• Option A: Histologically, osteosarcoma shows pleomorphic tumor cells producing unmineralized osteoid or mineralized lace-like bone.\n• Option B: Histologically, Ewing's sarcoma shows sheets of uniform, small, round cells with scant cytoplasm rich in glycogen.\n• Option D: Histologically, osteoblastoma shows randomly interconnecting trabeculae of woven bone rimmed by a single layer of osteoblasts.",
+    "image": "/images/pyqs/ch247_q2.png"
   },
   {
     "id": 3,
@@ -35,7 +35,7 @@
       "Pseudogout"
     ],
     "correctAnswer": 0,
-    "explanation": "• Involvement of the DIP, PIP, and first carpometacarpal joints with sparing of the MCP and wrist joints is classic for osteoarthritis of the hand.\n• Nodules at the DIP joints are known as Heberden's nodes, while those at the PIP joints are Bouchard's nodes."
+    "explanation": "• The most likely diagnosis is osteoarthritis (OA) of the hand.\n• In OA of the hand, the joints involved are the distal and proximal interphalangeal joints (DIP & PIP), and the first carpometacarpal joint, while the MCP joint and wrist are usually spared.\n• Nodules palpable in the DIP are called Heberden’s nodes, while those in the PIP are called Bouchard’s nodes.\n• Option B: There is relative sparing of the DIP joint in rheumatoid arthritis.\n• Option C: Psoriatic arthritis of the hands commonly involves the PIP, DIP, and metacarpophalangeal joints.\n• Option D: In pseudogout, the knee joint is most commonly affected, followed by the wrist."
   },
   {
     "id": 4,
@@ -47,8 +47,8 @@
       "Renal osteodystrophy"
     ],
     "correctAnswer": 0,
-    "explanation": "• The lumbosacral spine radiograph shows ballooning of disc spaces and a biconcave 'codfish' appearance of the vertebral bodies.\n• These are classic radiological findings of osteoporosis due to decreased bone mass and vertebral collapse.\n• DEXA scan is the investigation of choice for diagnosis, with a T-score of -2.5 or less indicating osteoporosis.",
-    "image": "/images/pyqs/ch247_fig3.png"
+    "explanation": "• The radiographic image shows ballooning of disc spaces, resulting in the biconcave appearance of vertebral bodies known as the 'codfish' appearance, typically seen in osteoporosis.\n• Osteoporosis is a metabolic bone disease characterized by a diffuse reduction in bone density due to decreased bone mass.\n• Radiological findings include decreased vertical height of the vertebra, ground glass appearance, and codfish appearance due to bulging of the disc into adjacent vertebral bodies.\n• DEXA is the investigation of choice, with a T-score less than -2.5 indicating osteoporosis.",
+    "image": "/images/pyqs/ch247_q4.png"
   },
   {
     "id": 5,
@@ -60,11 +60,11 @@
       "Elbow dislocation"
     ],
     "correctAnswer": 0,
-    "explanation": "• The clinical history of axial traction on a pronated arm while swinging a child is characteristic of a pulled elbow (nursemaid's elbow).\n• It involves the subluxation or dislocation of the radial head over the annular ligament.\n• Treatment involves reduction via prompt supination and flexion or hyperpronation maneuver."
+    "explanation": "• The scenario of spinning the child by holding his hands followed by pain and inability to use the arm points to a pulled elbow.\n• Pulled elbow or nursemaid's elbow refers to the dislocation of the radial head over the annular ligament, commonly seen in children under 6 years.\n• The mechanism of injury is axial traction on the extended and pronated forearm.\n• The child holds the arm relatively immobile with the elbow extended and forearm pronated, and resists supination.\n• Treatment involves extending and pronating the elbow to relocate the radial head with a snap."
   },
   {
     "id": 6,
-    "question": "A patient was admitted to ICU 48 hours after the fracture of the femur. The saturation of oxygen in the rebreathing unit was 100% but his SpO2 remained 60%. The patient was in a state of confusion. Chest radiograph showed lung fields to be clear. What is the most likely diagnosis?",
+    "question": "A patient was admitted to ICU 48 hours after the fracture of the femur. The saturation of oxygen in the rebreathing unit was 100% but his Spo2 remained 60%. The patient was in a state of confusion. Chest radiograph showed lung fields to be clear. What is the most likely diagnosis?",
     "options": [
       "Pulmonary embolism",
       "Fat embolism",
@@ -72,6 +72,6 @@
       "Occult pneumothorax"
     ],
     "correctAnswer": 1,
-    "explanation": "• The presentation of reduced SpO2, confusion, and petechiae within 72 hours following a long bone fracture suggests fat embolism syndrome.\n• Fat globules from the bone marrow cause microvascular occlusion leading to hypoxemia and neurological symptoms despite clear lung fields initially.\n• Management is primarily supportive with oxygen therapy and early stabilization of the fracture."
+    "explanation": "• The presence of reduced SpO2 and altered mental status within 72 hours following a long bone fracture suggests fat embolism.\n• Fat embolism is caused by fat globules originating from the bone marrow following long bone fractures.\n• Clinical features include tachycardia, fever, breathlessness, petechiae, confusion, and restlessness, typically seen within 72 hours.\n• Management primarily involves supportive care, including oxygen therapy and prompt stabilization of long-bone fractures.\n• Option A: Pulmonary embolism most commonly occurs as a result of thrombi from deep vein thrombosis of the leg.\n• Option C: Acute respiratory distress syndrome presents with bilateral opacities on chest radiograph and impaired oxygenation."
   }
 ]

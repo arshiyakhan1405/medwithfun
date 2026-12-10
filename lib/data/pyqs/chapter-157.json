@@ -9,7 +9,7 @@
       "Coronary angiography"
     ],
     "correctAnswer": 1,
-    "explanation": "• Dobutamine stress echocardiography provides the most accurate prognostic information among the given options for predicting perioperative cardiac complications due to its high positive likelihood ratio.\n• While coronary angiography is the gold standard for coronary anatomy, it may not risk-stratify patients as effectively for perioperative events related to noncritical lesions."
+    "explanation": "• Dobutamine stress echocardiography provides the most accurate prognostic information with respect to predicting risks of perioperative cardiac complications.\n• Preoperative cardiac stress testing helps identify preexisting coronary artery disease.\n• Among the given options, dobutamine stress echocardiography has the maximum positive likelihood ratio.\n• Coronary angiography, while the gold standard, may not risk-stratify patients as effectively because many perioperative events relate to noncritical lesions."
   },
   {
     "id": 2,
@@ -21,8 +21,8 @@
       "Spontaneous respiratory effort"
     ],
     "correctAnswer": 3,
-    "explanation": "• The curare notch or cleft in the plateau phase of the capnograph indicates that the patient is making spontaneous respiratory efforts during controlled mechanical ventilation.\n• The patient's inspiratory effort suctions some fresh gas into the capnometer, resulting in a sudden drop in carbon dioxide concentration and the characteristic notch.",
-    "image": "/images/pyqs/ch157_fig1.png"
+    "explanation": "• The curare notch in the plateau phase of the capnograph indicates that the patient is trying to breathe spontaneously.\n• The patient's inspiratory effort causes fresh gas to be sucked into the capnometer, causing a lower carbon dioxide concentration and a notch.\n• Also known as a curare notch or cleft, it signifies returning spontaneous breathing efforts during controlled mechanical ventilation.",
+    "image": "/images/pyqs/ch157_q2.png"
   },
   {
     "id": 3,
@@ -34,7 +34,8 @@
       "Ibutilide"
     ],
     "correctAnswer": 2,
-    "explanation": "• The clinical presentation indicates supraventricular tachycardia with hemodynamic instability (hypotension and feeble pulse).\n• The immediate management of hemodynamically unstable tachyarrhythmias is synchronized DC cardioversion (50-100J)."
+    "explanation": "• The clinical scenario suggests supraventricular tachycardia with hemodynamic instability.\n• The next step of management for unstable patients is immediate DC cardioversion (50-100J).\n• For hemodynamically stable patients, initial treatment involves vagal maneuvers.\n• If vagal maneuvers fail, IV adenosine (6 mg, followed by 12 mg if necessary) is administered.",
+    "image": "/images/pyqs/ch157_q3.png"
   },
   {
     "id": 4,
@@ -46,6 +47,6 @@
       "Succinylcholine"
     ],
     "correctAnswer": 1,
-    "explanation": "• Non-depolarizing muscle relaxants are nicotinic receptor (Nm) antagonists causing muscle paralysis.\n• Neostigmine is an acetylcholinesterase inhibitor that increases synaptic acetylcholine concentration, which competes with and displaces the non-depolarizing relaxants to reverse neuromuscular blockade."
+    "explanation": "• Neostigmine is given postoperatively to reverse the effects of non-depolarizing muscle relaxants and recover muscle weakness.\n• Non-depolarizing muscle relaxants act via competitive antagonism of nicotinic (Nm) receptors.\n• Neostigmine inhibits acetylcholinesterase, preventing the degradation of acetylcholine.\n• Increased acetylcholine accumulation competes with and displaces non-depolarizing relaxants from receptor sites."
   }
 ]

@@ -9,7 +9,7 @@
       "Chest rise"
     ],
     "correctAnswer": 1,
-    "explanation": "• An increase in heart rate is the primary and most reliable clinical indicator of successful ventilation and response during neonatal resuscitation.\n• Initial steps include warming, positioning, clearing secretions, and tactile stimulation.\n• If the heart rate remains below 100 bpm despite effective ventilation, corrective steps (MR. SOPA) or intubation should be considered."
+    "explanation": "• An increase in the heart rate is the most effective indicator of successful ventilatory effort.\n• The response to neonatal resuscitation at various steps is assessed based on the heart rate.\n• If the heart rate is < 100 beats per minute (bpm), positive pressure ventilation is provided along with SPO2 monitoring to ensure adequate ventilation."
   },
   {
     "id": 2,
@@ -21,7 +21,7 @@
       "Human donor milk"
     ],
     "correctAnswer": 3,
-    "explanation": "• Human donor milk is the best alternative to mother's milk for low birth weight (LBW) babies, reducing the risk of necrotizing enterocolitis (NEC) compared to preterm formula.\n• Term formula is suitable for infants weighing over 1500 grams, while preterm formula is for very low birth weight infants.\n• Cow's milk is not preferred due to inadequate nutrients and high renal solute load."
+    "explanation": "• Human donor milk is the best alternative to mother's milk for low birth weight (LBW) babies.\n• It is recommended that all LBW babies are exclusively fed breast milk regardless of the feeding method, which can be achieved through expressed breast milk or human donor milk.\n• Donor milk offers advantages over preterm formula, such as reduced risk of necrotizing enterocolitis (NEC) and feeding intolerance."
   },
   {
     "id": 3,
@@ -33,7 +33,7 @@
       "80 ml/min/1.73 m2 BSA"
     ],
     "correctAnswer": 1,
-    "explanation": "• The modified Schwartz formula is used to estimate eGFR in children: eGFR = (k × height in cm) / serum creatinine (mg/dL).\n• The empirical constant k is 0.413 for children aged 1-17 years.\n• Calculating with height = 100 cm and serum creatinine = 1 mg/dL: 0.413 × 100 / 1 = 41.3 ml/min/1.73 m2 BSA, which is closest to 40 ml/min/1.73 m2 BSA."
+    "explanation": "• eGFR in the 4-year-old child calculated by the modified Schwartz formula is 40 ml/min/1.73 m2 body surface area (BSA).\n• The modified Schwartz formula is: eGFR = 0.413 x height (cm) / serum creatinine (mg/dL).\n• Substituting the given values, height = 100 cm and serum creatinine = 1 mg/dL, giving 41.3, which rounds to the closest option of 40 mL/min/1.73 m2 BSA."
   },
   {
     "id": 4,
@@ -45,11 +45,11 @@
       "Lennox Gastaut syndrome"
     ],
     "correctAnswer": 2,
-    "explanation": "• Adrenocorticotropic hormone (ACTH) is the drug of choice for the treatment of West syndrome (infantile spasms).\n• West syndrome is characterized by the triad of infantile spasms in clusters, developmental regression, and hypsarrhythmia on EEG.\n• Hormonal therapy like ACTH injections or oral steroids is the preferred treatment."
+    "explanation": "• Adrenocorticotropic hormone (ACTH) is the drug of choice in West syndrome.\n• West syndrome is characterized by a triad of infantile spasms that occur in clusters, developmental regression, and hypsarrhythmia on electroencephalogram (EEG).\n• Hormonal therapy, such as ACTH injections or oral steroids, is the preferred treatment for West syndrome."
   },
   {
     "id": 5,
-    "question": "Regarding urinary tract infection (UTI) in children, which of the following is true?",
+    "question": "Regarding urinary tract infection (UTI ) in children, which of the following is true?",
     "options": [
       "1,3,4",
       "2,4",
@@ -57,11 +57,11 @@
       "1,4"
     ],
     "correctAnswer": 1,
-    "explanation": "• Bowel and bladder dysfunction increases the risk of recurrence for urinary tract infections in children.\n• Micturating cystourethrogram (MCU) is indicated in children with a recurrence of UTI to evaluate for structural abnormalities such as vesicoureteral reflux."
+    "explanation": "• The true statements regarding UTI in children are bowel and bladder dysfunction increases the risk of recurrence, and micturating cystourethrogram (MCU) is done in children with recurrence of UTI.\n• Risk factors for recurrent UTI include age <6 months, obstructive uropathy, female sex, vesicoureteric reflux (VUR), bladder dysfunction, and constipation.\n• Third-generation cephalosporins or aminoglycosides are preferred empirical antibiotics."
   },
   {
     "id": 6,
-    "question": "At what age is definite handedness typically established in a child?",
+    "question": "Handedness is seen at the age of ______.",
     "options": [
       "1 year",
       "2 years",
@@ -69,11 +69,11 @@
       "4 years"
     ],
     "correctAnswer": 2,
-    "explanation": "• Handedness usually becomes apparent and is consistently seen by the age of 3 years.\n• Forcing a child to switch hand preference before this or causing frustration can lead to developmental stress."
+    "explanation": "• Handedness is seen at the age of 3 years.\n• The child may become frustrated if attempts are made in changing the hand preference."
   },
   {
     "id": 7,
-    "question": "Which of the following cyanotic congenital heart diseases are associated with increased pulmonary blood flow?",
+    "question": "Which of the following cyanotic heart diseases causes increased pulmonary blood flow?",
     "options": [
       "1,4",
       "1,2",
@@ -81,11 +81,11 @@
       "2,4"
     ],
     "correctAnswer": 2,
-    "explanation": "• Cyanotic congenital heart defects with increased pulmonary blood flow include Transposition of the Great Arteries (TGA) and Total Anomalous Pulmonary Venous Connection (TAPVC).\n• Tetralogy of Fallot and pulmonary atresia characteristically present with decreased pulmonary blood flow."
+    "explanation": "• The cyanotic congenital heart diseases with increased pulmonary blood flow are transposition of the great arteries (TGA) and total anomalous pulmonary venous communication (TAPVC).\n• Other conditions with increased pulmonary blood flow like atrial and ventricular septal defects are acyanotic."
   },
   {
     "id": 8,
-    "question": "An 11-year-old boy presents with intentional tremors, poor scholastic performance, and hepatomegaly, with similar complaints noted in his sister. Which specific physical finding or diagnosis is most characteristic of this condition?",
+    "question": "An 11-year-old boy was brought to the outpatient clinic with intentional tremors, and poor scholastic performance. His sister has similar complaints. On examination, hepatomegaly is seen. The eye finding is shown in the image. What is the probable diagnosis?",
     "options": [
       "Wilson's disease",
       "Huntington's chorea",
@@ -93,12 +93,12 @@
       "Hepatitis A"
     ],
     "correctAnswer": 0,
-    "explanation": "• The clinical picture of young-onset extrapyramidal symptoms, cognitive decline, sibling involvement, and Kayser-Fleischer rings (icterus/copper deposition in the eye) points directly to Wilson's disease.\n• Wilson's disease is an autosomal recessive disorder caused by ATP7B mutations leading to impaired copper excretion.",
-    "image": "/images/pyqs/ch265_fig1.png"
+    "explanation": "• The probable diagnosis based on the clinical scenario and the image showing icterus/Kayser-Fleischer ring in the eyes is Wilson's disease.\n• Wilson's disease is an autosomal-recessive condition caused by mutations in the ATP7B gene.\n• Clinical features include jaundice, ascites, hepatomegaly, dysarthria, dystonia, wing-beating tremor, and Kayser-Fleischer (KF) ring in the cornea.",
+    "image": "/images/pyqs/ch265_q8.png"
   },
   {
     "id": 9,
-    "question": "Which alternative anthropometric parameter can be used to estimate height when standard measurement is not feasible?",
+    "question": "Which alternative method can be used for the procedure shown in the image below?",
     "options": [
       "Head circumference",
       "Arm span",
@@ -106,11 +106,12 @@
       "Knee height"
     ],
     "correctAnswer": 1,
-    "explanation": "• Arm span changes proportionally with age and strongly correlates with standing height, making it a reliable alternative measurement.\n• Stadiometers are standard for standing height in children over 2 years, while arm span assesses overall skeletal proportionality."
+    "explanation": "• The procedure shown in the image is the measurement of the height of a child using a stadiometer.\n• The alternative method that can be used for the procedure is arm span.\n• Arm span provides an assessment of proportionality and closely matches height.",
+    "image": "/images/pyqs/ch265_q9.png"
   },
   {
     "id": 10,
-    "question": "Which initial management steps are indicated for a child presenting with an acute, severe exacerbation of asthma?",
+    "question": "A child presents with acute exacerbation of asthma. Which of the following would you do?",
     "options": [
       "3,4",
       "1,4",
@@ -118,35 +119,35 @@
       "2,3,4"
     ],
     "correctAnswer": 3,
-    "explanation": "• Management of severe acute asthma exacerbations includes supplemental oxygen, repeated short-acting beta-2 agonist nebulization, and systemic corticosteroids.\n• Life-threatening signs include cyanosis, silent chest, altered sensorium, and oxygen saturation <90%."
+    "explanation": "• A child coming with acute exacerbation of asthma will be administered oxygen, salbutamol nebulization three times in 60 minutes, and oral corticosteroids.\n• Severe symptoms require oxygen inhalation, short-acting beta-2-agonists such as salbutamol, and oral prednisolone (1-2 mg/kg).\n• Assessment includes monitoring respiratory rate, accessory muscle use, and oxygen saturation."
   },
   {
     "id": 11,
-    "question": "A young man presents with high-grade fever, altered consciousness, and neck rigidity. A lumbar puncture reveals neutrophilic pleocytosis, elevated protein, and a significantly low CSF-to-blood glucose ratio. What is the appropriate empirical antimicrobial regimen?",
+    "question": "A young man is brought to the hospital with high-grade fever and altered consciousness. On examination, the patient had neck rigidity and pain when bending the neck. A lumbar puncture was performed and it showed a WBC count of 1500 cells/µL, majority being neutrophils, elevated pressure with protein of 120 mg/dL, and a glucose level of 70 mg/dL (blood glucose level - 300 mg/dL). How will you manage the index case?",
     "options": [
-      "Piperacillin + tazobactam",
+      "Piperacillin+ tazobactum",
       "Amphotericin + flucytosine",
-      "Vancomycin + ceftriaxone",
+      "Vancomycin+ ceftriaxone",
       "Antitubercular therapy"
     ],
     "correctAnswer": 2,
-    "explanation": "• The clinical presentation and CSF findings are classic for acute bacterial meningitis.\n• Empirical coverage for suspected bacterial meningitis requires a 3rd-generation cephalosporin (such as ceftriaxone) combined with vancomycin to cover resistant Streptococcus pneumoniae and MRSA."
+    "explanation": "• The clinical scenario points toward a diagnosis of bacterial meningitis based on neutrophilic pleocytosis and low relative CSF/blood glucose ratio.\n• The initial treatment involves the administration of a 3rd-generation cephalosporin like ceftriaxone along with vancomycin for 10-14 days.\n• A CSF/blood glucose ratio <0.4 is highly significant for bacterial meningitis, even if absolute CSF glucose appears masked by systemic hyperglycemia."
   },
   {
     "id": 12,
     "question": "Which of the following increase the risk of recurrence of febrile seizures?",
     "options": [
-      "Age <1 year, temperature of 38-39°C, and fever duration of <24 hours",
-      "Age <1 year, and fever duration of >24 hours",
-      "Age >2 years, temperature >39°C, and fever duration of <24 hours",
-      "Age >2 years, and fever duration of >24 hours"
+      "1,2,4",
+      "1,4",
+      "1,2,3",
+      "1,3,4"
     ],
     "correctAnswer": 2,
-    "explanation": "• Major risk factors for recurrence of febrile seizures include age under 1 year, temperature of 38–39°C (100.4-102.2°F), and a fever duration of <24 hours.\n• Minor risk factors include a family history of epilepsy, male gender, daycare, complex febrile seizure, family history of febrile seizures, and lower serum sodium at presentation.\n• Antipyretics do not decrease the risk of recurrence."
+    "explanation": "• Age <1 year, temperature of 38-39°C, and fever duration of <24 h are the major risk factors for the recurrence of febrile seizures.\n• Minor risk factors include a family history of epilepsy, male gender, daycare, and complex febrile seizure.\n• Febrile seizures typically occur in children aged 6-60 months with a temperature of 38ºC or higher."
   },
   {
     "id": 13,
-    "question": "Choose the most appropriate answer regarding phenylketonuria (PKU).",
+    "question": "Choose the most appropriate answer.",
     "options": [
       "Both assertion and reason are independently false statements.",
       "The assertion is independently a true statement, but the reason is independently a false statement.",
@@ -154,7 +155,7 @@
       "Both assertion and reason are independently true statements, and the reason is the correct explanation for the assertion."
     ],
     "correctAnswer": 2,
-    "explanation": "• The musty or mousy odor of urine in phenylketonuria (PKU) is due to the accumulation of phenylalanine metabolites like phenylpyruvate, phenylacetate, and phenyllactate.\n• PKU causes low levels of tyrosine, leading to deficiencies in catecholamines, but this is not the reason for the musty odor."
+    "explanation": "• Both assertion and reason regarding phenylketonuria (PKU) are independently true statements, but the reason is not the correct explanation for the assertion.\n• The mousy or musty odor of urine in PKU is due to the accumulation of phenylalanine metabolites including phenylpyruvate, phenylacetate, and phenyl lactate.\n• Low levels of tyrosine leading to a deficiency of catecholamines is a separate metabolic finding in PKU and does not cause the urinary odor."
   },
   {
     "id": 14,
@@ -166,19 +167,19 @@
       "1 and 4"
     ],
     "correctAnswer": 3,
-    "explanation": "• A history of choking and reduced breath sounds over the left lung in a child are suggestive of a foreign body in the left bronchus.\n• Management includes obtaining a chest X-ray followed by bronchoscopic removal of the foreign body."
+    "explanation": "• A history of choking and reduced breath sounds over the left lung are suggestive of a foreign body lodged in the left bronchus.\n• The next steps in management are to obtain a chest x-ray, followed by endoscopic removal of the foreign body.\n• Bronchoscopy must be performed even if imaging is inconclusive when there is high clinical suspicion."
   },
   {
     "id": 15,
     "question": "A 9-month-old boy presents with progressive pallor and abdominal distension. The Mentzer index was found to be less than 13. What are the investigations to be done in this patient?",
     "options": [
-      "1 and 2",
+      "1, and 2",
       "1, 3, and 4",
       "1 and 4",
       "1, 2, 3, and 4"
     ],
     "correctAnswer": 2,
-    "explanation": "• Pallor, abdominal distension (hepatosplenomegaly), and a Mentzer index <13 suggest thalassemia.\n• Diagnosis is confirmed using a peripheral smear (showing hypochromic microcytic anemia) and HPLC (showing decreased HbA and increased HbA2/HbF)."
+    "explanation": "• The investigations to be done in this patient are HPLC (high-performance liquid chromatography) and peripheral smear.\n• A child with pallor, Mentzer's index <13, and abdominal distention suggests thalassemia.\n• Peripheral smear shows hypochromic microcytic anemia, target cells, and nucleated RBCs, while HPLC shows decreased HbA and increased HbA2/HbF levels."
   },
   {
     "id": 16,
@@ -190,7 +191,7 @@
       "Meropenem"
     ],
     "correctAnswer": 1,
-    "explanation": "• A child presenting with fever, rash, sore throat, and a history of wound/thorn prick injury may have scarlet fever or localized infection caused by Group A Streptococcus (GAS).\n• First-line empirical treatment is amoxicillin with clavulanate to cover beta-lactamase producers."
+    "explanation": "• A child with fever, rash, and sore throat following a thorn prick injury could have scarlet fever caused by group A Streptococcus (GAS).\n• The clinical presentation includes sandpaper rash and strawberry tongue caused by pyrogenic exotoxins.\n• First-line treatment is penicillin or amoxicillin, and clavulanate can be added to combat beta-lactamase production."
   },
   {
     "id": 17,
@@ -202,7 +203,7 @@
       "NTBI"
     ],
     "correctAnswer": 0,
-    "explanation": "• The best non-invasive method to assess iron overload is quantitative liver iron concentration using T2* MRI.\n• Serum ferritin is useful as a screening tool but may not accurately reflect total quantitative iron stores.\n• Cardiac iron measurement using T2* MRI is initiated at age 10."
+    "explanation": "• The best method to assess iron overload is quantitative liver iron concentration using T2 MRI.\n• It eliminates the need for invasive procedures like liver biopsy.\n• While serum ferritin serves as a screening tool, it does not accurately reflect quantitative tissue iron stores on its own."
   },
   {
     "id": 18,
@@ -214,7 +215,7 @@
       "1, 2, 4, 3"
     ],
     "correctAnswer": 3,
-    "explanation": "• The correct sequence of management for status epilepticus is: Airway and breathing -> IV Lorazepam -> IV Fosphenytoin -> Midazolam, Propofol, or Thiopentone.\n• Status epilepticus is defined as continuous convulsive activity or recurrent seizures without regaining consciousness."
+    "explanation": "• The correct order of management of a child with status epilepticus is airway and breathing -> IV lorazepam -> IV Fosphenytoin -> Midazolam, Propofol, Thiopentone (1, 2, 4, 3).\n• Status epilepticus is defined as continuous convulsive activity or recurrent generalized convulsive seizures without regaining consciousness.\n• Treatment must follow precise timeline protocols (t1 and t2 limits) to prevent long-term neuronal injury."
   },
   {
     "id": 19,
@@ -226,7 +227,7 @@
       "Collaterals develop to supply upper limb."
     ],
     "correctAnswer": 1,
-    "explanation": "• Clinical features of cold feet, diminished lower limb pulses, and radiofemoral delay indicate coarctation of the aorta.\n• It is typically caused by coarctation distal to the origin of the left subclavian artery at the origin of the ductus arteriosus."
+    "explanation": "• The clinical scenario of a child with cold feet, diminished lower limb pulses, and radio femoral delay suggests coarctation of the aorta.\n• It is typically caused by coarctation of the descending aorta distal to the origin of the left subclavian artery.\n• Associated findings include blood pressure discrepancies between upper and lower extremities and the figure of 3 sign on chest radiography."
   },
   {
     "id": 20,
@@ -238,7 +239,7 @@
       "1-2-4-3-5"
     ],
     "correctAnswer": 2,
-    "explanation": "• Basic life support sequence: ensure scene safety, check responsiveness and activate emergency response, check breathing and pulse within 10 seconds, start bag-mask ventilation, and commence CPR if needed."
+    "explanation": "• The correct sequence to provide basic life support involves scene safety, checking responsiveness, activating emergency response, checking breathing and pulse, and commencing CPR / bag-mask ventilation.\n• In an unresponsive patient, evaluate breathing and pulse within 10 seconds.\n• If pulseless and not breathing, start CPR immediately with cycles of compressions and ventilations."
   },
   {
     "id": 21,
@@ -250,7 +251,7 @@
       "1, 3"
     ],
     "correctAnswer": 3,
-    "explanation": "• Congenital CMV transmission risk is high in the third trimester, but most severe anomalies occur if infected in the first trimester.\n• Only about 10% of infected babies are symptomatic at birth; symptomatic neonates have higher chances of late sequelae.\n• Primary maternal infection has about a 30% transmission rate to the fetus.\n• Diagnostic choice is PCR or viral culture within the first 3 weeks of life."
+    "explanation": "• The true statements regarding CMV infection are that asymptomatic neonates have lesser chances of having late sequelae, and the rate of transmission in primary maternal infection is about 30%.\n• Congenital CMV infection clinical manifestations include hepatosplenomegaly, petechial rashes, and periventricular intracranial calcifications.\n• The investigation of choice is PCR or viral culture performed within the first three weeks of life."
   },
   {
     "id": 22,
@@ -262,7 +263,7 @@
       "Glucocorticoids"
     ],
     "correctAnswer": 1,
-    "explanation": "• Growth hormone, despite being present at higher levels in the fetus, does not play a significant role in fetal growth.\n• Thyroxine, insulin, and IGF-1/IGF-2 are important regulators of fetal growth and tissue differentiation.\n• Glucocorticoids play a role in late gestation organ maturation."
+    "explanation": "• Growth hormone, despite being present at higher levels in the fetus, does not play a significant role in fetal growth.\n• Thyroxine and insulin have important roles in regulating tissue growth and differentiation.\n• Glucocorticoids play an important role towards the end of gestation in the prepartum maturation of organs."
   },
   {
     "id": 23,
@@ -274,6 +275,7 @@
       "1, 4"
     ],
     "correctAnswer": 1,
-    "explanation": "• The tape shown is Shakir's tape, used for measuring mid-upper arm circumference (MUAC) to screen for severe acute malnutrition (SAM) in children aged 6–59 months.\n• Red color indicates <11.5 cm (severe acute malnutrition), yellow indicates 11.5–12.5 cm (moderate acute malnutrition), and green indicates >12.5 cm."
+    "explanation": "• The tape shown in the image is Shakir's tape, used to assess severe acute malnutrition (SAM) via mid-upper arm circumference (MUAC).\n• Red indicates less than 11.5 cm (severe acute malnutrition), yellow indicates 11.5 to 12.5 cm (moderate acute malnutrition), and green indicates >12.5 cm (no acute malnutrition).\n• It is utilized by frontline field workers for nutritional screening of children aged 6-59 months.",
+    "image": "/images/pyqs/ch265_q23.png"
   }
 ]

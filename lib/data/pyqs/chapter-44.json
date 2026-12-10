@@ -9,8 +9,8 @@
       "1- Competitive inhibition 2- Noncompetitive inhibition"
     ],
     "correctAnswer": 1,
-    "explanation": "• Image 1 depicts noncompetitive inhibition where Vmax decreases and Km remains unchanged.\n• Image 2 depicts competitive inhibition where Km increases and Vmax remains unchanged.",
-    "image": "/images/pyqs/ch44_fig1.png"
+    "explanation": "â€¢ The Lineweaver-Burk plot in image 1 depicts non-competitive inhibition, and that in image 2 depicts competitive inhibition.\nâ€¢ Competitive inhibition involves the inhibitor binding reversibly to the substrate-binding site; Vmax is unaltered, whereas Km is increased.\nâ€¢ Noncompetitive inhibition involves binding of inhibitors to locations remote from the active site; Vmax is decreased, whereas Km remains unchanged.\nâ€¢ Uncompetitive inhibition involves binding with the enzyme-substrate intermediate complex, leading to a decrease in both Vmax and Km.",
+    "image": "/images/pyqs/ch44_q1.png"
   },
   {
     "id": 2,
@@ -22,7 +22,7 @@
       "Translocation"
     ],
     "correctAnswer": 2,
-    "explanation": "• Fluorescent in situ hybridization (FISH) is used to detect large deletions, duplications, complex translocations, and gene amplifications.\n• Point mutations are not detected by FISH and require sequencing studies or restriction fragment length polymorphism."
+    "explanation": "â€¢ Fluorescent in situ hybridization (FISH) is not useful in identifying point mutations, which are identified by means like sequencing studies and restriction fragment length polymorphism.\nâ€¢ FISH uses DNA probes that recognize sequences specific to particular chromosomal regions to analyze genetic lesions involving large deletions, duplications, or complex rearrangements.\nâ€¢ It is used to detect numeric abnormalities of chromosomes (aneuploidy), subtle microdeletions, complex translocations, and gene amplification."
   },
   {
     "id": 3,
@@ -34,7 +34,7 @@
       "Iron"
     ],
     "correctAnswer": 0,
-    "explanation": "• Zinc is essential for gene transcription, nucleic acid metabolism, and cell growth.\n• Zinc deficiency in adolescents is classically associated with delayed sexual maturation, hypogonadism, poor growth, alopecia, and impaired immunity."
+    "explanation": "â€¢ Zinc deficiency is associated with delayed sexual maturation, hypogonadism, poor physical growth, anemia, anorexia, and impaired immune function.\nâ€¢ Copper deficiency results in microcytic hypochromic anemia, depigmentation of hair, neutropenia, and neurological problems.\nâ€¢ Selenium deficiency causes Keshan disease and myxedematous endemic cretinism when combined with iodine deficiency.\nâ€¢ Iron deficiency causes anemia, irritability, anorexia, pica, and angular stomatitis."
   },
   {
     "id": 4,
@@ -46,7 +46,7 @@
       "Biliverdin"
     ],
     "correctAnswer": 2,
-    "explanation": "• Aminolevulinic acid (ALA) is an intermediate in the biosynthesis of heme, not a breakdown product.\n• Heme degradation produces carbon monoxide, ferric iron (Fe3+), and biliverdin."
+    "explanation": "â€¢ Aminolevulinic acid (ALA) is not a product of heme breakdown; rather, it is an intermediate in the synthesis of heme molecules.\nâ€¢ Heme breakdown by microsomal heme oxygenase yields carbon monoxide, liberated from the alpha methenyl bridge.\nâ€¢ Released iron is oxidized to Fe3+ and taken up by transferrin, while the linear tetrapyrrole formed is biliverdin."
   },
   {
     "id": 5,
@@ -58,7 +58,7 @@
       "Mutations in tRNA"
     ],
     "correctAnswer": 3,
-    "explanation": "• Suppressor mutations are secondary mutations that alter the phenotype caused by an existing mutation.\n• Mutations in tRNA can act as suppressor mutations by recognizing altered codons (like stop codons) and inserting the correct amino acid to restore the wild-type phenotype."
+    "explanation": "â€¢ Mutations in tRNA can suppress a mutant gene and cause a reversal to the wild-type phenotype, known as suppressor mutations.\nâ€¢ Suppressor mutations are secondary mutations that alter phenotypes caused by an existing mutation, returning the phenotype toward wild-type despite the original mutation's presence.\nâ€¢ Abnormal tRNA molecules with alterations in their anticodon regions can recognize and decode altered codons, suppressing missense, nonsense, and frameshift mutations."
   },
   {
     "id": 6,
@@ -70,19 +70,19 @@
       "Endonuclease cleavage"
     ],
     "correctAnswer": 2,
-    "explanation": "• Glycosylation is a post-translational modification, not a post-transcriptional modification.\n• Post-transcriptional modifications include 5' capping, 3' polyadenylation, and splicing (endonuclease cleavage)."
+    "explanation": "â€¢ Glycosylation is not a post-transcriptional modification; it is a post-translational modification.\nâ€¢ Pre-mRNA modifications include the addition of a 5 prime cap via 7-methylguanosine attachment and subsequent methylation.\nâ€¢ Other modifications include the addition of a 3 prime poly-A tail and splicing through endonuclease cleavage to remove introns."
   },
   {
     "id": 7,
     "question": "Match the following conditions :",
     "options": [
       "1 - b, 2 -a, 3 -d, 4 -c",
-      "1 - c, 2 -d, 3 -b, 4 -a",
+      "1 -c, 2 -d, 3 -b, 4 -a",
       "1 -b, 2 -d, 3 -a, 4 -c",
-      "1 -c, 2 -b, 3 -a, 4 -d"
+      "1 -c, 2 - b, 3 -a, 4 -d"
     ],
     "correctAnswer": 1,
-    "explanation": "• Von Gierke disease (Type I) involves glucose-6-phosphatase deficiency leading to glycogen accumulation in the liver and kidneys with lactic acidemia and hypoglycemia (1 - c).\n• Pompe disease (Type II) is caused by lysosomal alpha-1,4-glucosidase deficiency leading to glycogen accumulation in lysosomes (2 - d).\n• McArdle disease (Type V) involves muscle glycogen phosphorylase deficiency leading to exercise intolerance and muscle cramps (3 - b).\n• Cori disease (Type III) involves glycogen debranching enzyme deficiency leading to accumulation of branched limit-dextrins (4 - a)."
+    "explanation": "â€¢ Von Gierke disease (type I GSD) is characterized by glycogen accumulation in liver and renal cells, lactic acidemia, and hypoglycemia (1 - c).\nâ€¢ Pompe disease (type II GSD) involves glycogen accumulation in lysosomes due to acid maltase deficiency (2 - d).\nâ€¢ McArdle disease (type V GSD) presents with exercise intolerance due to muscle glycogen phosphorylase deficiency (3 - b).\nâ€¢ Cori disease (type III GSD) shows accumulation of branched structures due to debranching enzyme deficiency (4 - a)."
   },
   {
     "id": 8,
@@ -94,7 +94,7 @@
       "Folate deficiency is commonly seen in children with hemolytic anemia"
     ],
     "correctAnswer": 3,
-    "explanation": "• Folate deficiency is seen in children and individuals with megaloblastic anemia, not hemolytic anemia.\n• Folate deficiency causes elevated homocysteine with normal methylmalonic acid (unlike B12 deficiency where both are elevated)."
+    "explanation": "â€¢ Folate deficiency is seen in children with macrocytic anemia, not hemolytic anemia (though children with hemolytic anemia have high folate requirements due to increased erythropoiesis).\nâ€¢ Folate deficiency results in increased levels of homocysteine and normal methylmalonic acid levels.\nâ€¢ Periconceptional folate supplementation helps prevent neural tube defects.\nâ€¢ Vitamin B12 deficiency must be treated before folate therapy to prevent irreversible neurological progression."
   },
   {
     "id": 9,
@@ -106,7 +106,7 @@
       "Isocitrate dehydrogenase"
     ],
     "correctAnswer": 0,
-    "explanation": "• Congenital lactic acidosis is most commonly caused by a deficiency in the E1 component of the pyruvate dehydrogenase complex.\n• This impairs the conversion of pyruvate to acetyl CoA, shunting pyruvate toward lactate."
+    "explanation": "â€¢ Deficiency of the E1 component of the pyruvate dehydrogenase complex (PDHC) is the most common biochemical cause of congenital lactic acidosis.\nâ€¢ This defect decreases the conversion of pyruvate to acetyl CoA, shunting pyruvate to lactate via lactate dehydrogenase.\nâ€¢ Branched-chain ketoacid dehydrogenase deficiency results in maple syrup urine disease."
   },
   {
     "id": 10,
@@ -118,11 +118,11 @@
       "Patient presents with hemolysis"
     ],
     "correctAnswer": 0,
-    "explanation": "• G6PD deficiency is an X-linked recessive disorder; therefore, males are affected more frequently than females, and incidence is not equal.\n• G6PD deficiency impairs NADPH production, lowering reduced glutathione levels, predisposing RBCs to oxidative stress and acute hemolytic anemia."
+    "explanation": "â€¢ G6PD deficiency is an X-linked recessive disorder, meaning males are more frequently affected than females, so it does not have an equal incidence.\nâ€¢ G6PD deficiency leads to reduced NADPH synthesis in the hexose monophosphate pathway.\nâ€¢ Reduced NADPH lowers reduced glutathione levels, predisposing RBCs to oxidative stress and hemolysis."
   },
   {
     "id": 11,
-    "question": "Which of the following is not a neurotransmitter derived from amino acids ?",
+    "question": "Which of the following is not a neurotransmitter derived from aminoacids ?",
     "options": [
       "Gamma amino butyric acid",
       "Dopamine",
@@ -130,7 +130,7 @@
       "Creatine"
     ],
     "correctAnswer": 3,
-    "explanation": "• Creatine is an intermediate and energy storage molecule formed from arginine, glycine, and methionine, but it is not a neurotransmitter.\n• GABA, dopamine, and 5-hydroxytryptamine are well-known amino acid-derived neurotransmitters."
+    "explanation": "â€¢ Creatine is an intermediate product in the formation of creatinine and serves as an immediate store of energy in muscle as creatine phosphate, not an amino acid-derived neurotransmitter.\nâ€¢ Gamma-aminobutyric acid (GABA) is an inhibitory neurotransmitter derived from glutamate.\nâ€¢ Dopamine is a catecholamine neurotransmitter derived from tyrosine.\nâ€¢ 5-Hydroxytryptamine (serotonin) is a neurotransmitter derived from tryptophan."
   },
   {
     "id": 12,
@@ -142,7 +142,7 @@
       "ELISA"
     ],
     "correctAnswer": 1,
-    "explanation": "• Tandem mass spectrometry (MS/MS) is the standard high-throughput screening tool used on neonatal blood spots to detect amino acidopathies, fatty acid oxidation disorders, and other inborn errors of metabolism."
+    "explanation": "â€¢ Tandem mass spectrometry is a sensitive analytical technique used to screen blood samples from newborns for amino acids, fatty acids, and other metabolic disease markers.\nâ€¢ It identifies and quantifies molecules and daughter ions based on mass spectra.\nâ€¢ It serves as a diagnostic indicator for genetic disorders like phenylketonuria."
   },
   {
     "id": 13,
@@ -154,7 +154,7 @@
       "Apo B48"
     ],
     "correctAnswer": 0,
-    "explanation": "• Familial hypercholesterolemia is an autosomal dominant condition caused by mutations in the LDL receptor gene, preventing proper endocytosis of circulating LDL particles."
+    "explanation": "â€¢ Familial hypercholesterolemia (Type IIa hyperlipidemia) occurs due to a defect in functional LDL receptors that recognize apo B-100.\nâ€¢ Defects in apo-E lead to type III hyperlipoproteinemia with defective clearance of remnants.\nâ€¢ Defective apo-C II results in type I hyperlipoproteinemia due to inactive lipoprotein lipase."
   },
   {
     "id": 14,
@@ -166,7 +166,7 @@
       "Increased action of LPL with decreased action of HSL"
     ],
     "correctAnswer": 0,
-    "explanation": "• In diabetes mellitus, insulin deficiency or resistance leads to increased hormone-sensitive lipase (HSL) activity (promoting lipolysis and FFA release) and decreased lipoprotein lipase (LPL) activity (impairing peripheral clearance of VLDL/chylomicrons).\n• This results in hepatic overproduction of triglycerides and VLDL."
+    "explanation": "â€¢ In diabetes, low insulin levels lead to decreased lipoprotein lipase (LPL) activity and increased hormone-sensitive lipase (HSL) activity.\nâ€¢ Increased HSL promotes lipid breakdown and free fatty acid release from adipose tissue.\nâ€¢ Decreased LPL reduces triglyceride hydrolysis and clearance of VLDL and chylomicrons, increasing hepatic triglyceride and VLDL production."
   },
   {
     "id": 15,
@@ -178,7 +178,7 @@
       "Scoliosis"
     ],
     "correctAnswer": 0,
-    "explanation": "• Menkes disease is an X-linked recessive copper deficiency disorder caused by mutations in ATP7A, leading to impaired copper absorption and low activity of copper-dependent enzymes like lysyl oxidase.\n• Defective lysyl oxidase impairs covalent cross-linking in collagen and elastin synthesis."
+    "explanation": "â€¢ Menke's disease is an X-linked recessive condition caused by ATP7A gene mutations, leading to impaired dietary copper transport and subsequent deficiency of copper-containing enzymes like lysyl oxidase.\nâ€¢ Lysyl oxidase requires copper for the final covalent cross-linking step in collagen synthesis.\nâ€¢ Scurvy is caused by vitamin C deficiency affecting proline and lysine hydroxylation."
   },
   {
     "id": 16,
@@ -190,7 +190,7 @@
       "i- b, ii-a, iii-d, iv-c"
     ],
     "correctAnswer": 0,
-    "explanation": "• Melatonin is derived from tryptophan (i-b).\n• Histamine is derived from histidine (ii-d).\n• Norepinephrine is derived from tyrosine (iii-a).\n• Glutathione is derived from cysteine, glutamate, and glycine (iv-c)."
+    "explanation": "â€¢ Melatonin is derived from tryptophan (i - b).\nâ€¢ Histamine is derived from histidine via histidine decarboxylase (ii - d).\nâ€¢ Norepinephrine is synthesized from tyrosine (iii - a).\nâ€¢ Glutathione is a tripeptide containing cystine, glutamate, and glycine, with cystine providing the active thiol group (iv - c)."
   },
   {
     "id": 17,
@@ -202,7 +202,7 @@
       "Glycine"
     ],
     "correctAnswer": 1,
-    "explanation": "• Phenylbutyrate acts as a prodrug converted to phenylacetate, which then conjugates with glutamine (derived from glutamate via amidation) to form phenylacetylglutamine, facilitating waste nitrogen excretion."
+    "explanation": "â€¢ Phenylbutyrate is a prodrug metabolized to phenylacetate, which combines with the nitrogen-rich amino acid glutamate (glutamine) to form phenylacetylglutamine.\nâ€¢ Phenylacetylglutamine is water-soluble and excreted in urine, trapping excess nitrogen and bypassing the urea cycle.\nâ€¢ Benzoate acts similarly by combining with glycine to form hippuric acid for nitrogen excretion."
   },
   {
     "id": 18,
@@ -214,7 +214,7 @@
       "iii,iv"
     ],
     "correctAnswer": 0,
-    "explanation": "• Aneuploidy can be detected using multiple techniques including in situ hybridization (FISH), conventional cytogenetics (karyotyping), Sanger sequencing (with massive parallel processing), and polymerase chain reaction (such as QF-PCR)."
+    "explanation": "â€¢ In situ hybridization (such as FISH) detects chromosomal aneuploidy using fluorescent probes.\nâ€¢ Conventional cytogenetics (karyotyping) identifies large chromosomal abnormalities and aneuploidy under a microscope.\nâ€¢ Sanger sequencing and Polymerase Chain Reaction (such as quantitative fluorescence PCR) can also be used for rapid aneuploidy detection."
   },
   {
     "id": 19,
@@ -226,6 +226,6 @@
       "1,3,4"
     ],
     "correctAnswer": 2,
-    "explanation": "• Enzymes used in recombinant DNA technology include phosphatases, terminal transferases, and CRISPR-Cas9 nucleases.\n• Isomerases are metabolic enzymes and are not directly classified as standard tools for recombinant DNA technology."
+    "explanation": "â€¢ Phosphatase dephosphorylates 5 prime ends of RNA and DNA to prevent self-ligation and prepare for kinase labeling.\nâ€¢ Terminal transferase catalyzes nucleotide addition to the 3 prime terminus for homopolymer tailing.\nâ€¢ CRISPR-Cas9 acts as an RNA-directed nuclease for targeted DNA editing and double-stranded breaks.\nâ€¢ Isomerases are metabolic catalysts and are not typically classified as core enzymes specifically used for recombinant DNA manipulation."
   }
 ]

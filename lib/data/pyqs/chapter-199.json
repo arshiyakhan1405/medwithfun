@@ -9,7 +9,7 @@
       "GI manifestations occur at a lower radiation dose than neurovascular effects"
     ],
     "correctAnswer": 0,
-    "explanation": "• Gastrointestinal (GI) manifestations do not occur at a lower radiation dose than bone marrow depression.\n• Hematopoietic sub-syndrome occurs at ~1-2 Gy presenting with bone marrow suppression.\n• GI sub-syndrome occurs at ~6-10 Gy presenting with nausea, vomiting, and GI bleeding.\n• Neurovascular sub-syndrome occurs at ~20 Gy presenting with irritability and seizures."
+    "explanation": "• GI manifestations do not occur at a lower radiation dose than bone marrow depression.\n• Stages of Acute Radiation Syndrome (ARS) include the prodromal phase, latent phase, manifest illness phase, and recovery phase or death.\n• Hematopoietic syndrome occurs at ~1-2 Gy presenting with bone marrow suppression.\n• Gastrointestinal syndrome occurs at ~6-10 Gy presenting with nausea, vomiting, and gastrointestinal bleeding.\n• Neurovascular syndrome occurs at ~20 Gy presenting with irritability, altered mental status, seizures, and coma."
   },
   {
     "id": 2,
@@ -21,8 +21,8 @@
       "Sprengel deformity"
     ],
     "correctAnswer": 1,
-    "explanation": "• The radiograph shows flowing or dripping-like candle wax ossification of the anterior longitudinal ligament in front of the C2 to C7 vertebral bodies, characteristic of Diffuse Idiopathic Skeletal Hyperostosis (DISH).\n• DISH is common in middle-aged or elderly individuals and affects ligamentous insertions.\n• Unlike ankylosing spondylitis, sacroiliac joints are typically spared in DISH.",
-    "image": "/images/pyqs/ch199_fig1.png"
+    "explanation": "• The given clinical scenario and the radiograph showing ossification of the anterior longitudinal ligament, in front of the C2 to C7 cervical vertebral bodies, point towards a diagnosis of Diffuse Idiopathic Skeletal Hyperostosis (DISH), also referred to as Forestier disease.\n• DISH is characterized by bone and calcium formation at the sites of ligamentous insertions in middle-aged or elderly individuals.\n• Radiographs show calcification of anterior and sometimes posterior longitudinal ligaments appearing as flowing or dripping-like candle wax.\n• Unlike ankylosing spondylitis, the sacroiliac joints are usually spared in DISH.",
+    "image": "/images/pyqs/ch199_q2.png"
   },
   {
     "id": 3,
@@ -34,8 +34,8 @@
       "Multiple tuberculomas"
     ],
     "correctAnswer": 1,
-    "explanation": "• The radiological image shows multilobulated cystic lesions with scolex in the subarachnoid space and parenchymal brain calcifications.\n• Cyst with a dot sign is characteristic of neurocysticercosis (dot represents the scolex).\n• MR spectroscopy reveals elevated lactate, alanine, succinate, and choline, and reduced N-acetyl aspartate and creatine.",
-    "image": "/images/pyqs/ch199_fig2.png"
+    "explanation": "• The given radiological image and history of seizures suggests a diagnosis of neurocysticercosis caused by T. solium.\n• The image shows multilobulated cystic lesions with scolex in the subarachnoid space and typical parenchymal brain calcifications.\n• Cyst with a dot sign is seen in both MRI and CT, where the dot represents the eccentrically placed scolex of the parasite.\n• MR Spectroscopy features include elevated lactate, alanine, succinate, and choline levels and reduced levels of N-acetyl aspartate and creatine.",
+    "image": "/images/pyqs/ch199_q3.png"
   },
   {
     "id": 4,
@@ -47,7 +47,7 @@
       "Central dilated bowel loops"
     ],
     "correctAnswer": 1,
-    "explanation": "• Dilated bowel loops with haustrations is a feature of large bowel obstruction.\n• The colon is considered dilated if it exceeds 6 cm in diameter, while the caecum cut-off is 9 cm.\n• Plica circularis, central loops, and the string of pearls sign are features of small bowel obstruction."
+    "explanation": "• Dilated bowel loops with haustrations is a feature of large bowel obstruction where the colon is distended proximally.\n• The colon is considered dilated if it is greater than 6 cm in diameter while the cutoff for the cecum is 9 cm.\n• Dilated loops of the intestine with plica circularis and predominantly central loops are features of small bowel obstruction.\n• The string of pearls sign is also a feature of small bowel obstruction representing a row of gas bubbles trapped between the valvulae conniventes."
   },
   {
     "id": 5,
@@ -59,8 +59,8 @@
       "Fibrosis"
     ],
     "correctAnswer": 0,
-    "explanation": "• The chest X-ray demonstrates tracheal deviation and displacement of the heart away from the affected side, along with partial collapse of the left lung.\n• These features point to a left-sided tension/spontaneous pneumothorax.\n• Marfan's syndrome is a recognized cause of secondary spontaneous pneumothorax in adults.",
-    "image": "/images/pyqs/ch199_fig3.png"
+    "explanation": "• The chest X-ray demonstrating tracheal deviation and displacement of the heart away from the affected side along with the partial collapse of the left lung points to a diagnosis of left-sided pneumothorax.\n• Marfan's syndrome is one of the causes for secondary spontaneous pneumothorax in adults.\n• Chest radiograph demonstrates a thin, sharp white line demarcating the visceral pleural edge, absence of lung markings peripheral to this line, and a radiolucent peripheral space.\n• The deep sulcus sign on a supine chest radiograph indicates pneumothorax where air collects anteriorly and basally, abnormally deepening the costophrenic angle.",
+    "image": "/images/pyqs/ch199_q5.png"
   },
   {
     "id": 6,
@@ -72,6 +72,6 @@
       "Herniation of brain"
     ],
     "correctAnswer": 0,
-    "explanation": "• A clinical scenario of an RTA with normal or near-normal NCCT despite a disproportionately severe clinical presentation (low GCS) strongly suggests diffuse axonal injury (DAI).\n• DAI is caused by shearing/stretching of axons in subcortical white matter due to sudden deceleration.\n• It is best visualized on T2-weighted or GRE MRI showing microbleeds or linear hypointensities."
+    "explanation": "• The given clinical scenario of a road traffic accident with no imaging abnormality on NCCT along with a disproportionate clinical manifestation suggests diffuse axonal injury.\n• It is caused due to stretching of axons in subcortical white matter due to sudden deceleration injuries.\n• It is usually associated with mild nonspecific changes in NCCT and is better visualized on T2 MRI showing multiple lesions with microbleeds or linear hypointensities."
   }
 ]

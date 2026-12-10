@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "question": "A pregnant lady with 34 weeks of amenorrhea has the following findings: LDH - 700 IU/L, platelets - 75,000/mm3, serum bilirubin - 1.5 mg/dL, SGOT - 200 U/L, SGPT - 150 U/L, and BP - 140/96 mm Hg. Her coagulation profile and renal function tests are normal. What is the diagnosis?",
+    "question": "A pregnant lady with 34 weeks of amenorrhea has the following findings: LDH - 700 IU/L,\nplatelets - 75,000/mm3, serum bilirubin - 1.5 mg/dL, SGOT - 200 U/L, SGPT - 150 U/L, and\nBP - 140/96 mm Hg. Her coagulation profile and renal function tests are normal. What is the\ndiagnosis?",
     "options": [
       "HELLP syndrome",
       "Acute fatty liver of pregnancy",
@@ -9,11 +9,11 @@
       "Intrahepatic cholestasis"
     ],
     "correctAnswer": 0,
-    "explanation": "• The clinical scenario featuring elevated liver enzymes, elevated bilirubin, low platelets, and hypertension in pregnancy indicates HELLP syndrome.\n• HELLP stands for Hemolysis (LDH >600 IU/L), Elevated Liver enzymes (AST >70 IU/L), and Low Platelets (<1 lakh/mm3).\n• Prompt delivery is indicated for gestational age >=34 weeks.\n• Vaginal delivery is preferred if the cervix is favorable, while platelet transfusion is reserved for counts <50,000/mm3."
+    "explanation": "• The given clinical scenario with elevated liver enzymes and bilirubin, low platelet count, and hypertension indicates the diagnosis of HELLP syndrome.\n• HELLP is an acronym for hemolysis (H), elevated liver enzymes (EL), and low platelet count (LP).\n• It usually occurs in patients with severe preeclampsia.\n• Tennessee criteria used to diagnose HELLP syndrome include Platelet count < 1 lakh/mm3, AST > 70 IU/L, LDH > 600 IU/L, and hemolysis.\n• Prompt delivery is indicated for >= 34 weeks gestational age."
   },
   {
     "id": 2,
-    "question": "A woman at 26 weeks of gestation presents for routine evaluation. On examination, fundal height corresponds to 24 weeks. Ultrasonography revealed decreased amniotic fluid. Which of the following conditions would have led to this presentation?",
+    "question": "A woman at 26 weeks of gestation presents for routine evaluation. On examination, fundal\nheight corresponds to 24 weeks. Ultrasonography revealed decreased amniotic fluid. Which of\nthe following conditions would have led to this presentation?",
     "options": [
       "Renal agenesis",
       "Tracheoesophageal fistula",
@@ -21,11 +21,11 @@
       "Ureteral stricture"
     ],
     "correctAnswer": 0,
-    "explanation": "• Decreased amniotic fluid in the second trimester (oligohydramnios) is most commonly caused by renal agenesis.\n• In the second trimester, fetal urine is the major source of amniotic fluid production.\n• Renal agenesis leads to absent urine production, resulting in severe oligohydramnios, pulmonary hypoplasia, and limb deformities."
+    "explanation": "• The given clinical scenario and decreased amniotic fluid on ultrasonography are suggestive of oligohydramnios.\n• Among the given conditions, renal agenesis is the most likely cause because the major source of amniotic fluid in the second trimester is fetal urine.\n• Oligohydramnios is diagnosed with the help of ultrasonography when the deepest vertical pocket (DVP) of liquor is < 2 cm or when the amniotic fluid index (AFI) is < 5 cm at gestational age from 28 to 40 weeks."
   },
   {
     "id": 3,
-    "question": "A type 1 diabetic mother is on magnesium sulfate infusion post-cesarean section for preeclampsia. She develops delirium and is drowsy. She has a respiratory rate of 10/min, random blood glucose level of 240 mg/dL, oliguria, and bilaterally absent knee reflex. What is the cause of her condition?",
+    "question": "A type 1 diabetic mother is on magnesium sulfate infusion post-cesarean section for\npreeclampsia. She develops delirium and is drowsy. She has a respiratory rate of 10/min,\nrandom blood glucose level of 240 mg/dL, oliguria, and bilaterally absent knee reflex. What is\nthe cause of her condition?",
     "options": [
       "Magnesium sulfate toxicity",
       "Diabetic ketoacidosis",
@@ -33,7 +33,7 @@
       "Diabetes insipidus"
     ],
     "correctAnswer": 0,
-    "explanation": "• The clinical findings of absent deep tendon reflexes, respiratory depression (<12/min), and drowsiness in a patient receiving magnesium sulfate point to magnesium toxicity.\n• Therapeutic level of magnesium is 4-7 mEq/L.\n• Management includes stopping the infusion and administering intravenous calcium gluconate as an antidote."
+    "explanation": "• The given clinical scenario and examination finding of bilaterally absent knee reflex following magnesium sulfate (MgSO4) administration for preeclampsia suggest magnesium sulfate toxicity.\n• Patients must be monitored for toxicity signs including loss of deep tendon reflexes, decreased respiratory rate < 12/min, and urine output < 30 mL/h.\n• Management includes stopping magnesium therapy and intravenous injection of calcium gluconate 10 mL (10% solution)."
   },
   {
     "id": 4,
@@ -45,12 +45,12 @@
       "Annular hymen"
     ],
     "correctAnswer": 2,
-    "explanation": "• A septate hymen features two lateral openings partitioned by a bridge of hymenal tissue.\n• Patients commonly complain of difficulty with tampon placement, menstrual irregularities, or dyspareunia.\n• Treatment involves surgical resection of the septal tissue.",
-    "image": "/images/pyqs/ch281_fig1.png"
+    "explanation": "• The given image is suggestive of the septate hymen.\n• Septate hymen presents with two lateral openings partitioned by a bridge of hymenal tissue.\n• Patients with septate hymen typically complain of menstrual irregularities or difficulty with tampon placement or intercourse.",
+    "image": "/images/pyqs/ch281_q4.png"
   },
   {
     "id": 5,
-    "question": "While discharging a patient who underwent a vesicovaginal fistula repair, which of the following would you recommend?",
+    "question": "While discharging a patient who underwent a vesicovaginal fistula repair, which of the\nfollowing would you recommend?",
     "options": [
       "Sexual abstinence for 3 months and avoid pregnancy for a year",
       "Sexual abstinence for 3 weeks and avoid pregnancy for 6 months",
@@ -58,11 +58,11 @@
       "Sexual abstinence for 6 months and avoid pregnancy for 6 years"
     ],
     "correctAnswer": 0,
-    "explanation": "• Following vesicovaginal fistula repair, sexual abstinence is advised for 3 months to allow complete healing.\n• Pregnancy should be avoided for a full year post-repair, and future deliveries are typically managed via elective cesarean section."
+    "explanation": "• While discharging a patient who underwent vesicovaginal fistula repair, sexual abstinence for 3 months and avoiding pregnancy for a year would be recommended.\n• Post-operatively, continuous bladder drainage for 14 days along with antibiotics is recommended.\n• A cesarean section is usually done for future pregnancies."
   },
   {
     "id": 6,
-    "question": "Which of the following is an absolute contraindication for the insertion of the device shown in the image below?",
+    "question": "Which of the following is an absolute contraindication for the insertion of the device shown in\nthe image below?",
     "options": [
       "Menstruation",
       "Trophoblastic disease",
@@ -70,12 +70,12 @@
       "Ruptured condom during intercourse"
     ],
     "correctAnswer": 1,
-    "explanation": "• The image displays a copper-containing intrauterine contraceptive device (IUCD).\n• Gestational trophoblastic disease is an absolute contraindication due to the high risk of uterine perforation, bleeding, and device displacement.",
-    "image": "/images/pyqs/ch281_fig2.png"
+    "explanation": "• The given image shows a copper-containing IUCD.\n• Trophoblastic disease is an absolute contraindication for the insertion of this device because of an increased likelihood of complications such as perforation, misplaced device, and bleeding.\n• Other contraindications include distorted uterine cavity, ongoing pelvic infection, undiagnosed genital tract bleeding, and suspected pregnancy.",
+    "image": "/images/pyqs/ch281_q6.png"
   },
   {
     "id": 7,
-    "question": "A 20-year-old woman is evaluated for primary infertility. Hysterosalpingography was done and reveals the finding shown below. What is the anomaly seen in the image?",
+    "question": "A 20-year-old woman is evaluated for primary infertility. Hysterosalpingography was done\nand reveals the finding shown below. What is the anomaly seen in the image?",
     "options": [
       "Septate uterus",
       "Uterine didelphys",
@@ -83,11 +83,12 @@
       "Unicornuate uterus"
     ],
     "correctAnswer": 0,
-    "explanation": "• Hysterosalpingography (HSG) showing widely diverging horns with an intercornual angle <75 degrees and a smooth fundal contour is characteristic of a septate uterus.\n• It results from the failure of resorption of the medial segments of the Müllerian ducts.\n• Hysteroscopic septoplasty is the treatment of choice."
+    "explanation": "• The anomaly seen in the given hysterosalpingogram is suggestive of a septate uterus.\n• A septate uterus is characterized by the presence of a septum in the endometrial cavity due to failure of medial segments of Müllerian ducts to regress.\n• On HSG, a septate uterus is seen as widely diverging horns with an intercornual angle < 75 degrees.\n• Hysteroscopic septoplasty is a preferred treatment option.",
+    "image": "/images/pyqs/ch281_q7.png"
   },
   {
     "id": 8,
-    "question": "A pregnant woman with no other comorbid conditions develops preeclampsia. She enquires about the cause of her condition. The doctor explains that it is due to the failure of the invasion of:",
+    "question": "A pregnant woman with no other comorbid conditions develops preeclampsia. She enquires\nabout the cause of her condition. The doctor explains that it is due to the failure of the\ninvasion of:",
     "options": [
       "Spiral artery by villous trophoblasts",
       "Radial artery by cytotrophoblasts",
@@ -95,11 +96,11 @@
       "Arcuate artery by extravillous trophoblasts"
     ],
     "correctAnswer": 2,
-    "explanation": "• Preeclampsia is primarily caused by the failure of the second wave of invasion of extravillous trophoblasts (endovascular trophoblasts) into the spiral arteries.\n• This failure prevents proper vascular remodeling, resulting in decreased placental perfusion, hypoxia, and endothelial dysfunction."
+    "explanation": "• Preeclampsia occurs due to the failure of the invasion of extravillous trophoblasts into the spiral artery.\n• In normal pregnancy, endovascular trophoblasts invade the walls of spiral arteries in two waves to transform them into low resistance, high flow systems.\n• In preeclampsia, failure of this second wave of endovascular trophoblastic invasion leads to decreased placental perfusion."
   },
   {
     "id": 9,
-    "question": "A woman with an obstetric score of G2P1 comes to the clinic at 14 weeks of gestation for her antenatal checkup. A uterine artery doppler was suggested by the doctor. What would it detect?",
+    "question": "A woman with an obstetric score of G2P1 comes to the clinic at 14 weeks of gestation for her\nantenatal checkup. A uterine artery doppler was suggested by the doctor. What would it\ndetect?",
     "options": [
       "Early-onset preeclampsia",
       "Late-onset preeclampsia",
@@ -107,11 +108,11 @@
       "Placenta accreta"
     ],
     "correctAnswer": 0,
-    "explanation": "• Uterine artery Doppler screening in the first or early second trimester can detect abnormal resistance and diastolic notches, which predict early-onset preeclampsia and fetal growth restriction."
+    "explanation": "• A uterine artery doppler would detect early-onset preeclampsia.\n• The development of a diastolic notch and resistance to flow in the uterine artery doppler suggests the development of gestational hypertension, pre-eclampsia, and fetal growth restriction later in pregnancy.\n• A high resistance index in the second trimester is associated with a sixfold increase in the incidence of preeclampsia."
   },
   {
     "id": 10,
-    "question": "While conducting a delivery, you perform the maneuver shown below. Following this, there is incomplete separation of the placenta and massive hemorrhage. What is your next step in management?",
+    "question": "While conducting a delivery, you perform the maneuver shown below. Following this, there is\nincomplete separation of the placenta and massive hemorrhage. What is your next step in\nmanagement?",
     "options": [
       "Start oxytocin infusion and wait for spontaneous delivery of placenta",
       "Uterine massage",
@@ -119,11 +120,12 @@
       "Manual removal of placenta"
     ],
     "correctAnswer": 3,
-    "explanation": "• The maneuver shown is controlled cord traction using the Brandt-Andrews maneuver.\n• Incomplete separation of the placenta accompanied by brisk hemorrhage (retained placenta) requires prompt manual removal under anesthesia to prevent shock and sepsis."
+    "explanation": "• The maneuver shown is the Brandt-Andrews maneuver used in controlled cord traction.\n• In the presence of brisk bleeding and partial or total attachment of the placenta (incomplete separation), manual removal is indicated.\n• Unseparated retained placenta is manually removed under general anesthesia to prevent severe hemorrhage and shock.",
+    "image": "/images/pyqs/ch281_q10.png"
   },
   {
     "id": 11,
-    "question": "A female patient collapses soon after delivery. There is profuse bleeding and features of disseminated intravascular coagulation. Which of the following is the most likely etiology?",
+    "question": "A female patient collapses soon after delivery. There is profuse bleeding and features of\ndisseminated intravascular coagulation. Which of the following is the most likely etiology?",
     "options": [
       "Amniotic fluid embolism",
       "Postpartum hemorrhage",
@@ -131,11 +133,11 @@
       "Rupture of the uterus"
     ],
     "correctAnswer": 0,
-    "explanation": "• The classic triad of hemodynamic collapse, respiratory distress, and rapid onset of disseminated intravascular coagulation (DIC) peripartum points strongly to amniotic fluid embolism.\n• Fetal tissue enters maternal circulation, triggering an overwhelming inflammatory and procoagulant cascade."
+    "explanation": "• The given clinical scenario with disseminated intravascular coagulation (DIC) points to amniotic fluid embolism as the most likely etiology.\n• Amniotic fluid embolism presents with a classic triad of hemodynamic and respiratory compromise, along with DIC.\n• Diagnostic criteria include sudden onset cardiorespiratory arrest or hypotension/respiratory compromise, overt DIC, and onset during labor or within 30 minutes of delivery."
   },
   {
     "id": 12,
-    "question": "You are examining a multigravida in the second stage of labor for the past two hours. On examination, contractions are adequate, the cervix is dilated with the head at station 0 with molding 2+ and caput 2+. The sagittal suture is in the right occipitotransverse position. The fetal heart rate is 140 beats/minute. Which of the following is carried out for the management of this patient?",
+    "question": "You are examining a multigravida in the second stage of labor for the past two hours. On\nexamination, contractions are adequate, the cervix is dilated with the head at station 0 with\nmolding 2+ and caput 2+. The sagittal suture is in the right occipitotransverse position. The\nfetal heart rate is 140 beats/minute. Which of the following is carried out for the management\nof this patient?",
     "options": [
       "Midpelvic forceps",
       "Vacuum-assisted delivery",
@@ -143,11 +145,11 @@
       "Lower segment cesarean section"
     ],
     "correctAnswer": 3,
-    "explanation": "• Deep transverse arrest is diagnosed when the head is arrested at station 0 with the sagittal suture in the transverse bispinous diameter for at least 1-2 hours after full dilation.\n• Grade 2+ molding and prominent caput indicate cephalopelvic disproportion, requiring a lower segment cesarean section."
+    "explanation": "• The clinical scenario points to a diagnosis of deep transverse arrest with caput and molding of grade 2+ indicating cephalopelvic disproportion.\n• In such cases where there is no descent of the head for a prolonged duration with signs of cephalopelvic disproportion, a lower segment cesarean section has to be performed."
   },
   {
     "id": 13,
-    "question": "A primigravida presents to the labor room at 40 weeks of gestation with lower abdominal pain. She has been in labor for 3 hours. Which of the following will determine if she is in active labor?",
+    "question": "A primigravida presents to the labor room at 40 weeks of gestation with lower abdominal\npain. She has been in labor for 3 hours. Which of the following will determine if she is in\nactive labor?",
     "options": [
       "Fetal head 5/5 palpable on abdominal examination",
       "Two contractions lasting for 10 seconds in 10 minutes",
@@ -155,7 +157,7 @@
       "Rupture of membranes"
     ],
     "correctAnswer": 2,
-    "explanation": "• Active labor is defined by regular painful uterine contractions accompanied by cervical dilation of >5 cm with complete effacement.\n• Latent labor involves gradual dilation up to 5 cm."
+    "explanation": "• This patient will have presented in active labor if she had more than 5 cm cervical dilatation with complete effacement.\n• The onset of latent labor is marked by regular contractions, but cervical dilatation of >= 5 cm in the presence of uterine contractions reliably represents the threshold for active labor."
   },
   {
     "id": 14,
@@ -167,7 +169,8 @@
       "Midpelvis"
     ],
     "correctAnswer": 3,
-    "explanation": "• The blue-colored area in the pelvis diagram represents the midpelvis.\n• The midpelvis extends from the lower margin of the symphysis pubis to the tips of the ischial spines and represents the plane of least pelvic dimensions."
+    "explanation": "• The blue colored area in the given image shows midpelvis.\n• Midpelvis is bounded by the plane of greatest pelvic dimensions above and the midpelvic plane below.\n• The midpelvic plane extends from the lower margin of the symphysis pubis to the tip of the sacrum at the level of ischial spines.",
+    "image": "/images/pyqs/ch281_q14.png"
   },
   {
     "id": 15,
@@ -179,11 +182,11 @@
       "Four finger breadths below umbilicus"
     ],
     "correctAnswer": 0,
-    "explanation": "• Uterine involution proceeds steadily after delivery.\n• On day 1, the fundus is roughly 1 finger breadth below the umbilicus, and by postpartum day 2, it is typically located at two finger breadths below the umbilicus."
+    "explanation": "• On the second day post-delivery, the level of the uterus lies at two finger breadths below the umbilicus.\n• Day 0 (24 hours post delivery) is just below the umbilicus, Day 1 is 1 finger breadth below, and Day 2 is 2 fingers breadth below the umbilicus."
   },
   {
     "id": 16,
-    "question": "A primigravida woman at 12 weeks of gestation comes to the antenatal clinic for nutritional advice. Which of the following will you recommend?",
+    "question": "A primigravida woman at 12 weeks of gestation comes to the antenatal clinic for nutritional\nadvice. Which of the following will you recommend?",
     "options": [
       "Additional 300kcal in 2nd trimester",
       "Additional 300kcal in 1st trimester",
@@ -191,11 +194,11 @@
       "Additional 300kcal throughout the pregnancy"
     ],
     "correctAnswer": 0,
-    "explanation": "• According to ICMR guidelines, energy requirements remain unchanged in the first trimester but require an additional 300 kcal per day during both the second and third trimesters."
+    "explanation": "• For a pregnant woman, an additional 300kcal in the 2nd trimester is recommended based on Indian Council of Medical Research (ICMR) guidelines.\n• Energy requirements remain similar to non-pregnant women in the first trimester, while increasing during the second and third trimesters."
   },
   {
     "id": 17,
-    "question": "A 40-year-old G2P1 woman with 18 weeks of amenorrhea comes with a dilated cervix. The cervical length is 15 mm. In spite of explaining the risks, she insisted on cerclage. Which of the following is a contraindication for cervical cerclage?",
+    "question": "A 40-year-old G2P1 woman with 18 weeks of amenorrhea comes with a dilated cervix. The\ncervical length is 15 mm. In spite of explaining the risks, she insisted on cerclage. Which of\nthe following is a contraindication for cervical cerclage?",
     "options": [
       "Ruptured membranes",
       "Prolapse of membranes into the vagina",
@@ -203,11 +206,11 @@
       "Advanced maternal age"
     ],
     "correctAnswer": 0,
-    "explanation": "• Absolute contraindications for cervical cerclage include ruptured membranes, active intrauterine infection, active vaginal bleeding, and active uterine contractions.\n• Prolapse of membranes into the vagina may allow emergency (rescue) cerclage if membranes are intact."
+    "explanation": "• The clinical scenario suggests cervical incompetence.\n• Contraindications for cervical cerclage include ruptured membranes, intrauterine infection, uterine contractions, vaginal bleeding, cervical dilatation > 4 cm, and fetal death or defect."
   },
   {
     "id": 18,
-    "question": "A primigravida presents to the emergency room in the early stage of labor with adequate uterine contractions. On per vaginal examination, a gynecoid pelvis is felt, the membranes are ruptured, and the vertex is felt in the right occipito-posterior position. How will you manage this patient?",
+    "question": "A primigravida presents to the emergency room in the early stage of labor with adequate\nuterine contractions. On per vaginal examination, a gynecoid pelvis is felt, the membranes are\nruptured, and the vertex is felt in the right occipito-posterior position. How will you manage\nthis patient?",
     "options": [
       "Vacuum-assisted delivery",
       "Cesarean section",
@@ -215,11 +218,11 @@
       "Forceps delivery"
     ],
     "correctAnswer": 2,
-    "explanation": "• In the presence of a favorable (gynecoid) pelvis, strong contractions, and an occipito-posterior position in early labor, most fetals will spontaneously rotate and deliver vaginally.\n• Expectant management (wait and watch) is appropriate."
+    "explanation": "• Right occipito-posterior position (ROP) with a favorable pelvis (gynecoid) and adequate uterine contractions without complications can be managed with normal vaginal delivery.\n• In 90% of circumstances under these conditions, it undergoes normal mechanisms of labor, so we can wait and watch for progress."
   },
   {
     "id": 19,
-    "question": "A pregnant patient, with a history of classical cesarean section in view of fetal growth retardation in the previous pregnancy, presents to you. She is currently at 35 weeks of gestation with breech presentation. What is the next step in management?",
+    "question": "A pregnant patient, with a history of classical cesarean section in view of fetal growth\nretardation in the previous pregnancy, presents to you. She is currently at 35 weeks of\ngestation with breech presentation. What is the next step in management?",
     "options": [
       "Cesarean section at 37 weeks",
       "Advice USG and visit after 2 weeks",
@@ -227,11 +230,11 @@
       "External cephalic version at 36 weeks"
     ],
     "correctAnswer": 0,
-    "explanation": "• A prior classical cesarean section carries a high risk of uterine rupture (2-9%), making trial of labor (VBAC) and external cephalic version strictly contraindicated.\n• Elective repeat cesarean delivery should be scheduled at 37 weeks of gestation."
+    "explanation": "• The next step in management of this pregnancy with breech presentation and a history of previous classical cesarean delivery is a cesarean section at 37 weeks.\n• A previous classical cesarean section is a high-risk factor for failure of VBAC due to an increased risk of uterine rupture (2-9%)."
   },
   {
     "id": 20,
-    "question": "A primigravida at 22 weeks of gestation presents to you with profuse vaginal bleeding. Her blood pressure and glucose levels are within normal limits. Placental implantation at which of the following sites can cause this?",
+    "question": "A primigravida at 22 weeks of gestation presents to you with profuse vaginal bleeding. Her\nblood pressure and glucose levels are within normal limits. Placental implantation at which of\nthe following sites can cause this?",
     "options": [
       "Internal os",
       "Fallopian tube",
@@ -239,11 +242,11 @@
       "Abdominal"
     ],
     "correctAnswer": 0,
-    "explanation": "• Painless vaginal bleeding in the second half of pregnancy is classic for placenta previa, which occurs due to placental implantation over or near the internal os."
+    "explanation": "• The given clinical scenario points to placenta previa which is caused due to placental implantation at the internal os.\n• Placenta previa is characterized by painless bleeding towards the end of the second trimester or later."
   },
   {
     "id": 21,
-    "question": "A female patient presents to you with six weeks of amenorrhea, associated with abdominal pain and vaginal bleeding with normal blood pressure. Investigations revealed beta-hCG to be 1400 mIU/mL. An ultrasound scan was done which showed a trilaminar endometrium with normal adnexa. What is the next best step in the management of this patient?",
+    "question": "A female patient presents to you with six weeks of amenorrhea, associated with abdominal\npain and vaginal bleeding with normal blood pressure. Investigations revealed beta-hCG to be\n1400 mIU/mL. An ultrasound scan was done which showed a trilaminar endometrium with\nnormal adnexa. What is the next best step in the management of this patient?",
     "options": [
       "Repeat beta-hCG after 48 hours",
       "Repeat ultrasound after 3 days",
@@ -251,11 +254,11 @@
       "Laparoscopy"
     ],
     "correctAnswer": 0,
-    "explanation": "• When a patient presents with symptoms of early pregnancy bleeding, a beta-hCG below the discriminatory zone (1500-2000 mIU/mL) with an empty uterus requires serial tracking.\n• Repeating beta-hCG after 48 hours helps evaluate for an abnormal rise suggestive of ectopic pregnancy or spontaneous abortion."
+    "explanation": "• The clinical vignette points to a diagnosis of either an abortion or ectopic pregnancy, termed pregnancy of unknown location.\n• The next best step is to repeat beta-hCG after 48 hours to assess the doubling pattern since initial levels are below the discriminatory cutoff of >= 1500 mIU/mL."
   },
   {
     "id": 22,
-    "question": "A 24-year-old lactating female with an 18-month-old child comes with a history of irregular, heavy bleeding seeking contraceptive advice. Which is the contraceptive of choice?",
+    "question": "A 24-year-old lactating female with an 18-month-old child comes with a history of irregular,\nheavy bleeding seeking contraceptive advice. Which is the contraceptive of choice?",
     "options": [
       "Progestasert",
       "Copper-T 380A",
@@ -263,11 +266,11 @@
       "Norethisterone enanthate - depot injection"
     ],
     "correctAnswer": 2,
-    "explanation": "• Mala N is a combined oral contraceptive (COC) containing ethinylestradiol and levonorgestrel.\n• Since the child is 18 months old and no longer exclusively breastfed, COCs can be safely used to regulate cycles and treat menorrhagia."
+    "explanation": "• Among the given options, the contraceptive of choice in this lactating mother with heavy irregular bleeding is MALA N.\n• MALA N is a combined oral contraceptive that helps in controlling polymenorrhea, dysmenorrhea, and menorrhagia.\n• Since the child is 18 months old and past the puerperal period where thromboembolism risks are high, it can be safely administered."
   },
   {
     "id": 23,
-    "question": "A 25-year-old male patient is evaluated for primary infertility. Semen analysis shows azoospermia. A testicular biopsy is done and the image is shown below. The shown finding is consistent with",
+    "question": "A 25-year-old male patient is evaluated for primary infertility. Semen analysis shows\nazoospermia. A testicular biopsy is done and the image is shown below. The shown finding is\nconsistent with",
     "options": [
       "Sertoli cell only syndrome",
       "Testicular atrophy",
@@ -275,11 +278,12 @@
       "Orchitis"
     ],
     "correctAnswer": 0,
-    "explanation": "• Sertoli cell-only syndrome is characterized by seminiferous tubules lined exclusively by Sertoli cells with a complete absence of germ cells and preserved Leydig cells.\n• It presents as non-obstructive azoospermia with normal testosterone and elevated FSH."
+    "explanation": "• The biopsy findings show seminiferous tubules populated by only Sertoli cells with a thickening of the tubular basement membrane and absence of germ cells, consistent with Sertoli cell-only syndrome.\n• Patients present with primary infertility, normal physical examination, very low or absent spermatogenesis, and increased FSH levels with normal testosterone and LH levels.",
+    "image": "/images/pyqs/ch281_q23.png"
   },
   {
     "id": 24,
-    "question": "A 20-year-old woman presented at 7 weeks of gestation, unwilling to continue the pregnancy. What are the drugs used for medical termination of pregnancy in this patient?",
+    "question": "A 20-year-old woman presented at 7 weeks of gestation, unwilling to continue the pregnancy.\nWhat are the drugs used for medical termination of pregnancy in this patient?",
     "options": [
       "Misoprostol and Medroxyprogesterone",
       "Misoprostol and Mifepristone",
@@ -287,11 +291,11 @@
       "Mifepristone and Medroxyprogesterone"
     ],
     "correctAnswer": 1,
-    "explanation": "• Medical termination of pregnancy up to 9 weeks is successfully achieved using a combination of oral mifepristone followed 24-48 hours later by misoprostol."
+    "explanation": "• The drugs used for medical termination of pregnancy at 7 weeks of gestation are misoprostol and mifepristone.\n• Mifepristone 200mg is administered orally on day 1, followed by misoprostol 800 mcg administered 24-48 hours later by vaginal, sublingual, or buccal route."
   },
   {
     "id": 25,
-    "question": "Testosterone helps in the development of various organs in the fetus. Which of the following stimulates its production?",
+    "question": "Testosterone helps in the development of various organs in the fetus. Which of the following\nstimulates its production?",
     "options": [
       "LH from maternal pituitary",
       "hCG from placenta",
@@ -299,6 +303,6 @@
       "GnRH from fetal hypothalamus"
     ],
     "correctAnswer": 1,
-    "explanation": "• Human chorionic gonadotropin (hCG) produced by the placenta acts as the initial stimulus that drives fetal testicular Leydig cells to produce testosterone during early male sexual differentiation."
+    "explanation": "• hCG (human chorionic gonadotropin) from the placenta stimulates the initial production of testosterone in the male fetus.\n• Later, by the eighth week of gestation, fetal pituitary LH stimulates the Leydig cells of the testes to produce testosterone."
   }
 ]

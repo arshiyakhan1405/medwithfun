@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "question": "Which is the correct sequence of steps in the isolation of desirable protein using recombinant DNA technology?",
+    "question": "Which is the correct sequence of steps in the isolation of desirable protein using recombinant\nDNA technology?",
     "options": [
       "2, 1, 3, 5, 4",
       "1, 2, 4, 3, 5",
@@ -9,7 +9,7 @@
       "2, 4, 5, 3, 1"
     ],
     "correctAnswer": 0,
-    "explanation": "• Step 1: Incorporation of genes into bacteria using cloning vectors to form recombinant DNA.\n• Step 2: Expression of protein and lysis of the bacterial cell to release products.\n• Step 3: SDS-PAGE to determine purity and separate proteins by molecular weight.\n• Step 4: Hybridization and blotting using western blotting to confirm identity.\n• Step 5: Protein elution for extraction of the produced protein."
+    "explanation": "• The correct sequence of isolation of desirable protein in recombinant DNA technology is 2, 1, 3, 5, 4.\n• Incorporation of genes into bacteria: The gene needed to produce the desired proteins is to be incorporated into the bacteria using cloning vectors.\n• Expression of protein and lysis of bacterial cell: After incorporation of recombinant DNA, bacteria express the inserted gene and produce the desired protein along with other indigenous bacterial proteins.\n• SDS-PAGE: It is the most widely used method for determining the purity of a protein by separating based on molecular weight.\n• Hybridization and blotting: It is done using western blotting techniques on nitrocellulose paper to confirm the isolated protein.\n• Protein elution: Extraction of the produced protein."
   },
   {
     "id": 2,
@@ -21,11 +21,11 @@
       "Northern blotting"
     ],
     "correctAnswer": 0,
-    "explanation": "• DNA footprinting identifies the specific binding site of a protein on a DNA sequence.\n• Protein-bound DNA regions are resistant to nuclease digestion, producing missing bands on PAGE.\n• DNA fingerprinting uses RFLPs for unique pattern identification.\n• Northern blotting detects specific RNA molecules."
+    "explanation": "• The technique used to detect DNA-protein interaction is DNA footprinting.\n• Parts of DNA that are protein-bound are resistant to digestion by nuclease enzymes, creating missing bands on polyacrylamide gel electrophoresis.\n• DNA fingerprinting uses RFLPs or repeat sequence DNA to identify a person's unique pattern of DNA.\n• ELISA uses antibodies linked to enzymes to detect specific antigens present in a sample.\n• Northern blotting technique is used to detect RNA molecules."
   },
   {
     "id": 3,
-    "question": "A patient was diagnosed with Ewing sarcoma with EWSR1 gene mutation. The technique shown in the image was performed to confirm the diagnosis. Identify the technique shown in the image.",
+    "question": "A patient was diagnosed with Ewing sarcoma with EWSR1 gene mutation. The technique\nshown in the image was performed to confirm the diagnosis. Identify the technique shown in\nthe image.\n845",
     "options": [
       "Fluorescent in situ hybridisation",
       "Karyotyping",
@@ -33,12 +33,12 @@
       "Sanger's technique"
     ],
     "correctAnswer": 0,
-    "explanation": "• The image demonstrates Fluorescence In Situ Hybridisation (FISH) showing EWSR1 gene rearrangement.\n• FISH detects specific genetic abnormalities, gene amplifications, and translocations on morphologically intact cells.\n• A split signal pattern indicates gene rearrangement characteristic of Ewing sarcoma.",
-    "image": "/images/pyqs/ch40_fig1.png"
+    "explanation": "• The technique shown in the image is FISH demonstrating a positive EWSR1 gene rearrangement, characteristic of Ewing sarcoma.\n• Fluorescent In Situ Hybridisation (FISH) is a simple technique for the detection of specific genetic information on morphologically intact tissue using fluorescent probes.\n• Karyotyping is the process by which chromosomes are isolated, stained, and examined to find chromosomal anomalies.\n• Immunohistochemistry (IHC) is a staining method for histopathological specimens to diagnose and classify tumors based on protein expression.\n• Sanger's technique was the first technique used to determine the sequence of proteins.",
+    "image": "/images/pyqs/ch40_q3.png"
   },
   {
     "id": 4,
-    "question": "In a patient with maple syrup urine disease, all of the following amino acids should be restricted in diet except?",
+    "question": "In a patient with maple syrup urine disease, all of the following amino acids should be\nrestricted in diet except?",
     "options": [
       "Methionine",
       "Valine",
@@ -46,11 +46,11 @@
       "Isoleucine"
     ],
     "correctAnswer": 0,
-    "explanation": "• Maple Syrup Urine Disease (MSUD) involves a defect in branched-chain alpha-keto acid dehydrogenase.\n• Only branched-chain amino acids (leucine, isoleucine, and valine) must be restricted.\n• Methionine does not require dietary restriction for MSUD."
+    "explanation": "• In maple syrup urine disease (MSUD), only branched-chain amino acids are restricted, hence, methionine does not need any restriction in diet.\n• Branched-chain amino acids are Leucine, Isoleucine, and Valine.\n• MSUD is an autosomal recessive disorder caused by a deficiency of branched-chain ketoacid dehydrogenase complex (BCKD).\n• Features include feeding problems, vomiting, ketosis, and a characteristic burnt sugar odor in urine."
   },
   {
     "id": 5,
-    "question": "Which of the following statements about the human genome project is false?",
+    "question": "Which of the following statements about the human genome project is false?\n846",
     "options": [
       "Total 20,500 genes were identified",
       "The project spanned over 13 years",
@@ -58,7 +58,7 @@
       "Next generation sequencing was used"
     ],
     "correctAnswer": 3,
-    "explanation": "• The Human Genome Project utilized first-generation sequencing technologies such as Sanger sequencing.\n• It ran actively from 1990 to 2003 (spanning ~13 years).\n• Approximately 20,500 genes were identified and mapped through international collaboration."
+    "explanation": "• The human genome project did not use next-generation sequencing; it used first-generation sequencing technologies including Sanger's technique.\n• The Human Genome Project was an international, collaborative research program active from 1990 to 2003.\n• A total of 20,500 genes were identified and mapped during the project."
   },
   {
     "id": 6,
@@ -70,7 +70,7 @@
       "R banding"
     ],
     "correctAnswer": 1,
-    "explanation": "• C banding specifically stains constitutive heterochromatin containing non-coding DNA like centromeric regions using silver salts.\n• A dicentric chromosome has two centromeres and is thus identified using C banding.\n• G banding utilizes Giemsa stain for general karyotyping analysis."
+    "explanation": "• The banding technique used for dicentric chromosomes is C banding.\n• C-banding involves staining constitutive heterochromatin, such as centromeric regions, using silver salt staining.\n• A dicentric chromosome having two centromeres can hence be identified by C banding.\n• G banding is the most common technique used in cytogenetics using Giemsa staining after partial denaturation."
   },
   {
     "id": 7,
@@ -82,11 +82,11 @@
       "Gene rearrangements"
     ],
     "correctAnswer": 0,
-    "explanation": "• Affinity maturation is the process by which antibodies gain increased affinity and avidity through somatic hypermutation.\n• It occurs in germinal centers of B cells with subsequent clonal selection for high-affinity antigen binding.\n• Somatic hypermutation introduces random nucleotide substitutions in variable immunoglobulin gene regions."
+    "explanation": "• Affinity maturation of antibodies is because of somatic hypermutation.\n• Affinity maturation is the process by which antibodies gain increased affinity, avidity, and anti-pathogen activity.\n• It is a result of somatic hypermutation of immunoglobulin genes in B cells, coupled with selection for antigen binding."
   },
   {
     "id": 8,
-    "question": "Best method for detection of mutations with low allele frequency is",
+    "question": "Best method for detection of mutations with low allele frequency is\n859",
     "options": [
       "Droplet digital PCR",
       "FISH",
@@ -94,11 +94,11 @@
       "Sanger Sequencing"
     ],
     "correctAnswer": 0,
-    "explanation": "• Droplet digital PCR (ddPCR) is an advanced quantitative PCR that can detect mutations with low allele frequency down to 0.25%.\n• It offers extremely high precision and consistency by partitioning samples into thousands of nanoliter-sized droplets."
+    "explanation": "• Best method for detection of mutation with low allele frequency is Droplet digital PCR (ddPCR).\n• ddPCR is an advanced and more precise type of quantitative PCR useful for determining somatic mutation with low allele frequency (as low as 0.25%).\n• Nested PCR involves sequential use of two primer sets to reduce non-specific binding.\n• Sanger sequencing is based on controlled termination of DNA synthesis using dideoxynucleotides."
   },
   {
     "id": 9,
-    "question": "In Sanger sequencing, ddNTP is used because:",
+    "question": "In Sanger sequencing, ddNTP is used because:\n860",
     "options": [
       "It is used to increase DNA polymerase activity",
       "It can be made fluorescent",
@@ -106,7 +106,7 @@
       "It doesn't allow further elongation of DNA"
     ],
     "correctAnswer": 3,
-    "explanation": "• Dideoxynucleotides (ddNTPs) lack the essential 3'-hydroxyl group needed for forming subsequent phosphodiester bonds.\n• Their incorporation into the growing DNA strand halts further elongation, allowing sequence determination by fragment length."
+    "explanation": "• In Sanger sequencing, dideoxynucleotide triphosphates (ddNTP) are used because it doesn't allow further elongation of DNA.\n• ddNTPs can bind to the template strand but lack the 3'-hydroxyl group required to add the next nucleotide, thereby halting DNA synthesis.\n• The products of this reaction are a mixture of DNA strands of varying lengths."
   },
   {
     "id": 10,
@@ -118,7 +118,7 @@
       "Vitamin E"
     ],
     "correctAnswer": 1,
-    "explanation": "• Folate deficiency causes reduced conversion of dUMP to dTMP via thymidylate synthase due to insufficient tetrahydrofolate (THFA).\n• This nucleotide imbalance leads to aberrant misincorporation of uracil into DNA during replication and repair."
+    "explanation": "• Misincorporation of uracil into DNA is seen in the deficiency of folate.\n• Folate deficiency leads to decreased thymidylate synthesis due to deficient methylation of dUMP to TMP, requiring tetrahydrofolate.\n• This decreased TMP synthesis results in an imbalance of deoxyribonucleotides and excessive uracil misincorporation into DNA."
   },
   {
     "id": 11,
@@ -130,11 +130,11 @@
       "Thymine"
     ],
     "correctAnswer": 3,
-    "explanation": "• Deamination is the enzymatic removal of an amino group from a molecule.\n• Deamination of 5-methylcytosine yields thymine.\n• Deamination of unmethylated cytosine yields uracil."
+    "explanation": "• Deamination of methylated cytosine forms thymine.\n• Deamination is the removal of an amino group from a chemical compound catalyzed by deaminases.\n• Deamination of cytosine leads to uracil formation, while deamination of adenosine forms inosine."
   },
   {
     "id": 12,
-    "question": "Which of the following types of inhibition is depicted in the given Lineweaver-Burk plot?",
+    "question": "Which of the following types of inhibition is depicted in the given Lineweaver-Burk plot?\n848",
     "options": [
       "Competitive inhibition",
       "Non-competitive inhibition",
@@ -142,8 +142,8 @@
       "Suicidal inhibition"
     ],
     "correctAnswer": 0,
-    "explanation": "• Competitive inhibition increases the Km value while keeping Vmax constant on a Lineweaver-Burk plot.\n• The inhibitor reversibly binds to the active site and competes with the substrate.\n• High substrate concentrations can overcome competitive inhibition.",
-    "image": "/images/pyqs/ch40_fig2.png"
+    "explanation": "• The given graph shows competitive inhibition, in which the value of Vmax remains constant and the Km value increases.\n• In competitive inhibition, the inhibitor binds reversibly to the substrate-binding site and competes with the substrate.\n• This effect can be overcome by increasing the substrate concentration.",
+    "image": "/images/pyqs/ch40_q12.png"
   },
   {
     "id": 13,
@@ -155,7 +155,7 @@
       "Protein phosphatase"
     ],
     "correctAnswer": 0,
-    "explanation": "• Glycogen phosphorylase is activated by calcium ions in skeletal muscle, coordinating glycogenolysis with muscle contraction.\n• Calcium binds to the delta subunit (calmodulin) of phosphorylase kinase, promoting its active state.\n• Glucose-6-phosphate and insulin act as inhibitors or suppressors."
+    "explanation": "• Glycogen phosphorylase is activated by calcium in the muscle.\n• Glycogen phosphorylase is the rate-limiting enzyme of glycogenolysis and is decreased in the fed state.\n• Calcium coordinates the activation of Glycogen Phosphorylase with the contraction of the muscle via the calmodulin subunit."
   },
   {
     "id": 14,
@@ -167,11 +167,11 @@
       "Tryptophan at 508 position, calcium channel"
     ],
     "correctAnswer": 2,
-    "explanation": "• Cystic fibrosis is caused by a mutation in the CFTR gene characterized by the deletion of phenylalanine at position 508 (F508del).\n• This impairs the chloride channel function, leading to viscid, hyper-adherent secretions."
+    "explanation": "• The mutant gene of cystic fibrosis produces a mutant CFTR protein with the deletion of a phenylalanine residue at 508 (F508del), characterised by impaired chloride secretion.\n• Cystic fibrosis is an autosomal recessive condition due to a defective mutation in the gene encoding for cystic fibrosis transmembrane conductance regulator (CFTR).\n• The defect results in the production of hyper-viscous secretions which can obstruct airways and pancreatic ducts."
   },
   {
     "id": 15,
-    "question": "A baby is brought to the OPD with complaints of lethargy and poor feeding. On examination, it is noted that the urine had a smell of burnt sugar. A defect in which of the following enzymes causes this disease?",
+    "question": "A baby is brought to the OPD with complaints of lethargy and poor feeding. On examination,\nit is noted that the urine had a smell of burnt sugar. A defect in which of the following\nenzymes causes this disease?",
     "options": [
       "Branched-chain ketoacid dehydrogenase",
       "Branched-chain amino acid dehydrogenase",
@@ -179,11 +179,11 @@
       "Branched-chain amino acid oxidase"
     ],
     "correctAnswer": 0,
-    "explanation": "• Maple Syrup Urine Disease is caused by a deficiency of the branched-chain alpha-keto acid dehydrogenase complex.\n• This blocks the degradation of leucine, isoleucine, and valine, accumulating neurotoxic intermediates.\n• It presents with lethargy, poor feeding, and a characteristic sweet burnt-sugar or maple syrup urine odor."
+    "explanation": "• The diagnosis in this case is maple syrup urine disease, which occurs due to a defect of the enzyme branched-chain keto acid dehydrogenase.\n• MSUD is an autosomal recessive disorder that impairs the metabolism of branched-chain amino acids (valine, leucine, isoleucine).\n• The urine, sweat, and cerumen of the baby have a sweetish maple syrup-like or burnt sugar odor."
   },
   {
     "id": 16,
-    "question": "All are true about the hexose monophosphate shunt, except:",
+    "question": "All are true about the hexose monophosphate shunt, except:\n849",
     "options": [
       "Source of ribose-5-phosphate",
       "Source of Acetyl CoA",
@@ -191,7 +191,7 @@
       "Utilises ribose"
     ],
     "correctAnswer": 3,
-    "explanation": "• The HMP shunt (pentose phosphate pathway) produces ribose-5-phosphate rather than utilizing it.\n• It also yields NADPH for reductive biosynthesis and maintains reduced glutathione.\n• It occurs entirely within the cytosol."
+    "explanation": "• The hexose monophosphate (HMP) shunt produces ribose and does not utilize it.\n• The pentose phosphate pathway contributes via the formation of NADPH for fatty acid synthesis and reduced glutathione maintenance, and formation of ribose for nucleic acids.\n• The pathway consists of an irreversible oxidative phase and a reversible non-oxidative phase."
   },
   {
     "id": 17,
@@ -203,24 +203,24 @@
       "1, 2, 4"
     ],
     "correctAnswer": 0,
-    "explanation": "• Selenocysteine is the 21st amino acid encoded by the UGA stop codon via a specific SECIS element.\n• Enzymes utilizing selenocysteine include glutathione peroxidase, deiodinase, and thioredoxin reductase."
+    "explanation": "• The enzymes that use selenocysteine are glutathione peroxidase, deiodinase, and thioredoxin reductase.\n• Selenocysteine is the 21st amino acid coded by the UGA codon by co-translational modification.\n• The protein synthetic apparatus identifies the selenocysteine-encoding UGA by the presence of the selenocysteine insertion sequence (SECIS) in mRNA."
   },
   {
     "id": 18,
-    "question": "A patient presented with reduced levels of high-density lipoprotein, and ABCA1 mutation. On examination, tonsils appeared as shown in the image. What is the diagnosis?",
+    "question": "A patient presented with reduced levels of high-density lipoprotein, and ABCA1 mutation. On\nexamination, tonsils appeared as shown in the image. What is the diagnosis?\n850",
     "options": [
       "Tangier's disease",
-      "Abetalipoproteinemia",
+      "Abetalipoprotenemia",
       "Hyperlipoproteinemia",
       "Wolman's disease"
     ],
     "correctAnswer": 0,
-    "explanation": "• Tangier's disease is caused by a mutation in the ABCA1 transporter gene, leading to defective cholesterol efflux.\n• It results in severely reduced HDL levels and pathognomonic large, orange-yellow tonsils.\n• Cholesteryl esters accumulate abnormally in peripheral tissues.",
-    "image": "/images/pyqs/ch40_fig3.png"
+    "explanation": "• The diagnosis in this case with reduced levels of high-density lipoprotein (HDL), ABCA1 mutation, and orange tonsils is Tangier's disease.\n• ABCA1 plays a role in the efflux of cholesterol from peripheral cells to HDL.\n• Defective ABCA1 leads to low levels of HDL in the blood and accumulation of cholesterol.",
+    "image": "/images/pyqs/ch40_q18.png"
   },
   {
     "id": 19,
-    "question": "A baby is being evaluated for delayed developmental milestones. On examination, the child has hepatosplenomegaly. A microscopic image of the bone marrow evaluation is shown below. What is the diagnosis?",
+    "question": "A baby is being evaluated for delayed developmental milestones. On examination, the child\nhas hepatosplenomegaly. A microscopic image of the bone marrow evaluation is shown\nbelow. What is the diagnosis?",
     "options": [
       "Gaucher disease",
       "Niemann-Pick disease",
@@ -228,8 +228,8 @@
       "Hurler disease"
     ],
     "correctAnswer": 0,
-    "explanation": "• Gaucher disease is a lysosomal storage disorder caused by beta-glucosidase deficiency.\n• Bone marrow shows characteristic Gaucher cells with wrinkled-paper cytoplasm and strong PAS positivity.\n• It features hepatosplenomegaly, cytopenias, and skeletal lesions due to glucosylceramide accumulation.",
-    "image": "/images/pyqs/ch40_fig4.png"
+    "explanation": "• The microscopic image of the bone marrow biopsy shows Gaucher cells and the diagnosis is Gaucher disease.\n• Gaucher disease is a lysosomal storage disease resulting from a deficiency of acid β-glucosidase.\n• It leads to the accumulation of glucosylceramide in reticuloendothelial cells, showing a wrinkled-paper appearance and strong PAS positivity.",
+    "image": "/images/pyqs/ch40_q19.png"
   },
   {
     "id": 20,
@@ -241,11 +241,11 @@
       "Absence of beta oxidation in lysosomes"
     ],
     "correctAnswer": 0,
-    "explanation": "• Refsum disease is caused by a deficiency of phytanoyl-CoA hydroxylase within peroxisomes.\n• This impairs alpha-oxidation of branched-chain fatty acids, leading to phytanic acid accumulation in tissues.\n• Manifestations include peripheral neuropathy, retinitis pigmentosa, and cerebellar ataxia."
+    "explanation": "• Refsum disease is due to the absence of alpha oxidation in peroxisomes.\n• The defective enzyme is phytanoyl CoA hydroxylase, which causes alpha oxidation of fatty acids and leads to elevated levels of phytanic acid.\n• Clinical features include severe neurological symptoms, polyneuropathy, retinitis pigmentosa, and ataxia."
   },
   {
     "id": 21,
-    "question": "Choose the right sequence of steps in the conversion of cholesterol to testosterone.",
+    "question": "Choose the right sequence of steps in the conversion of cholesterol to testosterone.\n851",
     "options": [
       "b, d, a, c",
       "a, c, d, b",
@@ -253,11 +253,11 @@
       "d, a, b. c"
     ],
     "correctAnswer": 0,
-    "explanation": "• The steroidogenic pathway from cholesterol to testosterone follows specific enzymatic conversions.\n• Step 1 (b): 20,22-desmolase cleaves the side chain.\n• Step 2 (d): 3 beta-hydroxy steroid dehydrogenase.\n• Step 3 (a): 17 alpha-hydroxylase.\n• Step 4 (c): 17,20-lyase."
+    "explanation": "• The correct sequence of steps in the conversion of cholesterol to testosterone is:\n• b. 20, 22 desmolase\n• d. 3 beta-hydroxy steroid dehydrogenase\n• a. 17 alpha-hydroxylase\n• c. 17, 20 lyase"
   },
   {
     "id": 22,
-    "question": "Which of the following describes the relationship between the melting temperature (Tm) of DNA and the concentration of G-C and A-T?",
+    "question": "Which of the following describes the relationship between the melting temperature (Tm) of\nDNA and the concentration of G-C and A-T?",
     "options": [
       "No relation of GC with Tm",
       "Tm increases with more A-T",
@@ -265,11 +265,11 @@
       "Tm increases with more G-C"
     ],
     "correctAnswer": 3,
-    "explanation": "• The melting temperature (Tm) of DNA increases as the G-C content increases.\n• G-C base pairs form three hydrogen bonds, whereas A-T base pairs form only two.\n• Higher G-C concentrations require more thermal energy to denature the double helix."
+    "explanation": "• The melting temperature of DNA (Tm) increases with more G-C concentration.\n• Since G-C pairing has 3 hydrogen bonds and A-T pairing has 2 hydrogen bonds, DNA rich in G-C base pairs requires higher temperatures to denature."
   },
   {
     "id": 23,
-    "question": "An elderly patient on a vegetarian diet presenting with easy fatigability and pallor was investigated. Peripheral smear showed findings of macrocytic anemia. What is the probable cause of anemia in this patient? Other lab findings are as follows:",
+    "question": "An elderly patient on a vegetarian diet presenting with easy fatigability and pallor was\ninvestigated. Peripheral smear showed findings of macrocytic anemia. What is the probable\ncause of anemia in this patient? Other lab findings are as follows:",
     "options": [
       "Folate deficiency",
       "Alcohol-induced macrocytosis",
@@ -277,7 +277,7 @@
       "Thiamine deficiency"
     ],
     "correctAnswer": 0,
-    "explanation": "• Macrocytic anemia in a vegetarian with normal methylmalonic acid (MMA) points specifically to folate deficiency.\n• Vitamin B12 deficiency typically presents with elevated MMA levels in addition to hyperhomocysteinemia.\n• Folate deficiency results in megaloblastic changes, elevated RDW, and normal or high homocysteine."
+    "explanation": "• The probable cause of anemia in this patient is folate deficiency.\n• The clinical scenario of macrocytic anemia with elevated homocysteine levels and normal methylmalonic acid (MMA) points to folic acid deficiency.\n• Vitamin B12 deficiency is associated with raised serum MMA levels, which are normal in this patient."
   },
   {
     "id": 24,
@@ -289,11 +289,11 @@
       "Nucleus"
     ],
     "correctAnswer": 0,
-    "explanation": "• Zellweger syndrome (cerebrohepatorenal syndrome) arises from mutations in PEX genes required for peroxisomal biogenesis.\n• This leads to defective beta-oxidation of very-long-chain fatty acids and abnormal plasmalogen synthesis.\n• Infants present with profound hypotonia, seizures, and characteristic craniofacial dysmorphism."
+    "explanation": "• Zellweger syndrome is due to a defect in the biogenesis of peroxisomes.\n• It is caused by mutations in the PEX family of genes, resulting in defective beta-oxidation of very long-chain fatty acids.\n• Clinical features include dysmorphic facial features, hypotonia, and neonatal seizures."
   },
   {
     "id": 25,
-    "question": "True statement about the action of enhancers of gene expression?",
+    "question": "True statement about the action of enhancers of gene expression?\n852",
     "options": [
       "Work only when in close conjugation with promoter region",
       "Work only when in upstream of promoter region",
@@ -301,7 +301,7 @@
       "Recruit chromatin and modify regulatory mechanisms"
     ],
     "correctAnswer": 3,
-    "explanation": "• Enhancers regulate transcription by recruiting chromatin-modifying proteins to render DNA accessible to RNA polymerase.\n• They can function independently of orientation and at variable distances upstream or downstream from promoters.\n• They are generally not strictly gene-specific."
+    "explanation": "• The correct statement about the action of enhancers is that they recruit chromatin and modify regulatory mechanisms.\n• Enhancers or repressors regulate gene expression by recruiting chromatin and making DNA more or less accessible to transcription by RNA polymerase.\n• They may be located upstream or downstream and at any distance from the promoter region."
   },
   {
     "id": 26,
@@ -313,7 +313,7 @@
       "Water retention in inner mitochondrial space"
     ],
     "correctAnswer": 0,
-    "explanation": "• Protons are pumped into the intermembrane space by the electron transport chain during substrate oxidation.\n• Inhibition or decrease of oxidative phosphorylation (e.g., via oligomycin blocking ATP synthase) traps protons in the intermembrane space.\n• This prevents proton re-entry through the Fo channel for chemiosmotic ATP synthesis."
+    "explanation": "• Increased H+ ions in the intermembrane space of mitochondria are due to decreased oxidative phosphorylation.\n• Oxidation of substrates produces reducing equivalents that transfer protons into the intermembrane space via the electron transport chain.\n• Inhibitors of oxidative phosphorylation inhibit the flow of protons through Fo, causing an accumulation of H+ ions in the intermembrane space."
   },
   {
     "id": 27,
@@ -325,6 +325,6 @@
       "Glycosaminoglycans"
     ],
     "correctAnswer": 1,
-    "explanation": "• Fructosamine measures non-enzymatic glycation of circulating serum proteins, predominantly albumin.\n• It serves as a short-term glycemic control marker reflecting average glucose levels over the preceding 2 to 3 weeks.\n• Useful as an alternative when HbA1c measurements are unreliable."
+    "explanation": "• Fructosamine is obtained by the glycation of albumin.\n• Fructosamine is a measure of non-enzymatic glycation of circulating proteins, predominantly albumin since it is the most abundant serum protein.\n• It is used as a short-term marker of glucose control reflecting average glycemia over the preceding 2 to 3 weeks."
   }
 ]

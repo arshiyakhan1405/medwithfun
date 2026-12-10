@@ -9,7 +9,7 @@
       "Teenagers"
     ],
     "correctAnswer": 2,
-    "explanation": "• Screening for cervical cancer is recommended for women aged 21 to 65 years.\n• Cytology testing (Pap smear) is performed every 3 years for women aged 21-29.\n• Co-testing (Pap and HPV) every 5 years or cytology every 3 years is preferred for ages 30-65.\n• Screening is discontinued after age 65 if prior adequate negative screening is documented."
+    "explanation": "• Screening for cervical cancer is recommended for females aged 21 to 65 years.\n• Ages 21-29 years: Cytologic testing (Pap smear) every 3 years.\n• Ages 30-65 years: Preferred co-testing (Cytology and HPV) every 5 years or cytology every 3 years.\n• >65 years: Discontinue screening if sufficient negative results are present without a history of HSIL or cancer."
   },
   {
     "id": 2,
@@ -21,7 +21,7 @@
       "Increase GnRH release"
     ],
     "correctAnswer": 3,
-    "explanation": "• Combined oral contraceptive pills inhibit the release of GnRH from the hypothalamus, leading to suppressed LH and FSH surges to prevent ovulation.\n• Estrogen and progestin also cause endometrial hypoplasia and atrophy, making implantation unfavorable.\n• Progestins thicken cervical mucus to prevent sperm penetration."
+    "explanation": "• Oral contraceptive pills (OCPs) do not increase GnRH; instead, they inhibit the release of GnRH via estrogen and progesterone actions on the hypothalamic-pituitary axis.\n• Inhibiting ovulation: Estrogen and progesterone suppress LH and FSH release.\n• Preventing implantation: Endometrial stroma undergoes hypoplasia and glandular atrophy, making it unfavorable for embryo implantation.\n• Cervical mucus thickening: Progesterone makes cervical mucus thick and scanty, hindering sperm entry."
   },
   {
     "id": 3,
@@ -33,7 +33,7 @@
       "Follow-up after 6 months"
     ],
     "correctAnswer": 2,
-    "explanation": "• A high-grade squamous intraepithelial lesion (HSIL) identified on screening mandates further evaluation with colposcopy and directed biopsy.\n• Visual inspection with acetic acid (VIA) helps identify aceto-white areas for targeted tissue sampling."
+    "explanation": "• In a woman diagnosed with a high-grade squamous intraepithelial lesion (HSIL), the next step in management is to perform a colposcopy and biopsy.\n• Colposcopic study involves visual inspection using acetic acid (VIA) to identify aceto-white areas and take targeted biopsies of abnormal regions."
   },
   {
     "id": 4,
@@ -45,7 +45,7 @@
       "Follow-up with beta-HCG"
     ],
     "correctAnswer": 3,
-    "explanation": "• When an intrauterine gestational sac is not visible on transvaginal ultrasound in a pregnancy of unknown location with beta-HCG below the discriminatory threshold, serial beta-HCG monitoring is required.\n• Falling HCG levels suggest a completed or failing abortion, while rising (non-doubling) levels raise suspicion of an ectopic pregnancy."
+    "explanation": "• Absence of a gestational sac with a positive pregnancy test and symptoms suggests either ectopic pregnancy or abortion, requiring follow-up with serial beta-HCG levels.\n• Beta-HCG discriminatory value is typically 1500 to 2000 mIU/mL, above which a gestational sac should be visible on transvaginal ultrasound.\n• Decreasing HCG levels suggest a possible abortion, while a rise that does not double indicates a likely ectopic pregnancy."
   },
   {
     "id": 5,
@@ -57,7 +57,7 @@
       "Preterm labour"
     ],
     "correctAnswer": 0,
-    "explanation": "• Hypertension in pregnancy is a major risk factor for placental abruption.\n• Classic presentation includes sudden-onset abdominal pain, vaginal bleeding, uterine tenderness, hypertonus, and signs of fetal compromise or demise."
+    "explanation": "• The clinical picture of abdominal pain, bleeding per vaginum, and loss of fetal movements in a hypertensive pregnant woman points to placental abruption.\n• Hypertension in pregnancy is the most important risk factor for abruptio placenta.\n• Bleeding may be revealed or concealed, leading to uterine tenderness, frequent contractions, and compromise of fetal circulation."
   },
   {
     "id": 6,
@@ -69,7 +69,7 @@
       "Serum LH on day 21"
     ],
     "correctAnswer": 1,
-    "explanation": "• Mid-luteal phase serum progesterone levels evaluate for ovulation in women presenting with infertility.\n• In a regular 28-day cycle, ovulation occurs around day 14, and peak progesterone is achieved during the mid-luteal phase (day 21).\n• A serum progesterone level greater than 6 ng/mL confirms recent ovulation."
+    "explanation": "• Serum progesterone on day 21 should be evaluated to check for anovulatory cycles, a major cause of female infertility.\n• Progesterone levels reach their peak during the mid-luteal phase; a value greater than 6 ng/mL on day 21 of a 28-day cycle indicates successful ovulation.\n• Persistently low mid-luteal progesterone suggests a corpus luteal phase defect."
   },
   {
     "id": 7,
@@ -81,19 +81,19 @@
       "Endometrial sampling"
     ],
     "correctAnswer": 3,
-    "explanation": "• Endometrial sampling is indicated for any female aged 45 years or older presenting with abnormal uterine bleeding to rule out endometrial hyperplasia or malignancy.\n• Transvaginal ultrasound can serve as an initial non-invasive tool, but direct tissue sampling remains essential in this age group."
+    "explanation": "• Endometrial sampling is the next line of management in a woman over 45 years with abnormal uterine bleeding to rule out malignancy.\n• Indications include any female >45 years with AUB, younger patients exposed to excess estrogen, failed medical management, or thick endometrial stripe on ultrasound (>12 mm premenopausal, >4 mm postmenopausal).\n• Sampling can be done via curettage or pipelle aspiration biopsy."
   },
   {
     "id": 8,
     "question": "A patient with 12 weeks amenorrhea presents with vaginal bleeding. On examination, the cervical os is open and the uterus is of 14 weeks size. USG shows a snowstorm appearance. The next best step in the management is?",
     "options": [
       "Medical management",
-      "Follow up with beta-HCG",
+      "Follow up with beta-hCG",
       "Suction and evacuation",
       "Hysterectomy"
     ],
     "correctAnswer": 2,
-    "explanation": "• The combination of bleeding, uterine size larger than gestational age, and a snowstorm appearance on ultrasound is diagnostic of a complete hydatidiform mole.\n• Suction and evacuation is the definitive treatment of choice to clear the uterine contents safely."
+    "explanation": "• Vaginal bleeding, a uterus larger than gestational age, and a snowstorm appearance on USG strongly indicate a hydatidiform mole.\n• Suction and evacuation is the treatment of choice.\n• Hysterectomy is reserved for uncontrolled hemorrhage, uterine perforation, or patients >35 years who have completed their family.\n• Post-procedure serum hCG levels are followed weekly until normalization."
   },
   {
     "id": 9,
@@ -105,11 +105,11 @@
       "Medical management"
     ],
     "correctAnswer": 2,
-    "explanation": "• Asymptomatic uterine fibroids, regardless of size, are managed conservatively with periodic observation and annual clinical follow-up.\n• Surgical intervention is reserved for symptomatic cases involving abnormal bleeding, rapid growth, or bulk symptoms."
+    "explanation": "• Asymptomatic fibroids, regardless of their size, are managed conservatively with observation and annual checkups.\n• Indications for treatment include abnormal uterine bleeding, rapid growth, infertility, or chronic pelvic pain and bulk symptoms.\n• Hysterectomy is the definitive treatment for those who have completed their family, while myomectomy preserves the uterus for fertility."
   },
   {
     "id": 10,
-    "question": "All of the following structures are cut in mediolateral episiotomy except:",
+    "question": "All of the following structures are cut in mediolateral episiotomy except?",
     "options": [
       "Transverse perineal muscles",
       "Obturator muscle",
@@ -117,7 +117,7 @@
       "Transverse perineal branches of pudendal nerves"
     ],
     "correctAnswer": 1,
-    "explanation": "• Mediolateral episiotomy transects the posterior vaginal wall, superficial and deep transverse perineal muscles, bulbospongiosus, part of the levator ani, and associated fascial and neural branches.\n• The obturator muscle is located deep within the pelvic sidewall and is not involved in an episiotomy incision."
+    "explanation": "• Structures cut in a mediolateral episiotomy include the posterior vaginal wall, superficial and deep transverse perineal muscles, bulbospongiosus, part of the levator ani, fascia, and transverse perineal branches of pudendal vessels and nerves.\n• The obturator muscle is an internal pelvic wall muscle and is not cut during an episiotomy."
   },
   {
     "id": 11,
@@ -129,7 +129,7 @@
       "Anti-thrombin antibody"
     ],
     "correctAnswer": 2,
-    "explanation": "• Pregnancy is a hypercoagulable state characterized by a marked increase in plasma fibrinogen and globulin levels.\n• This elevation in acute-phase reactants, combined with relative hemodilution, increases erythrocyte aggregation and leads to a significantly elevated ESR."
+    "explanation": "• Pregnancy is a hypercoagulable state characterized by a 50% increase in fibrinogen levels.\n• A rise in fibrinogen and globulin levels combined with hemodilution leads to diminished blood viscosity and a marked fourfold increase in the erythrocyte sedimentation rate (ESR) during pregnancy."
   },
   {
     "id": 12,
@@ -141,7 +141,7 @@
       "Godin's criteria"
     ],
     "correctAnswer": 2,
-    "explanation": "• Studdiford's criteria are used to diagnose primary abdominal pregnancy, ensuring normal tubes and ovaries without fistulae and an exclusively peritoneal implantation.\n• Spiegelberg's criteria apply to ovarian pregnancy, Rubin's criteria to cervical pregnancy, and Godin's criteria to cesarean scar pregnancy."
+    "explanation": "• Studdiford's criteria is used for the diagnosis of primary abdominal pregnancy.\n• Spiegelberg's criteria is used for ovarian pregnancy.\n• Rubin's criteria is used for cervical pregnancy.\n• Godin's sonographic criteria is used for cesarean scar pregnancy."
   },
   {
     "id": 13,
@@ -153,11 +153,11 @@
       "Contraction stress test"
     ],
     "correctAnswer": 3,
-    "explanation": "• The biophysical profile (BPP) consists of five parameters: non-stress test (NST), fetal breathing movements, gross body movements, fetal muscle tone, and amniotic fluid volume.\n• The contraction stress test is a separate diagnostic evaluation and is not part of the standard BPP scoring system."
+    "explanation": "• The fetal biophysical profile (BPP) consists of five parameters evaluated over 30 minutes: Non-stress test (NST), fetal breathing movements, gross body movements, fetal muscle tone, and amniotic fluid volume.\n• The contraction stress test is an invasive method for assessing fetal well-being and is not a component of the BPP score."
   },
   {
     "id": 14,
-    "question": "All of the following can be used for the treatment of PCOD except:",
+    "question": "All of the following can be used for the treatment of PCOD except?",
     "options": [
       "Clomiphine citrate",
       "Letrozole",
@@ -165,7 +165,7 @@
       "Laparoscopic ovarian drilling"
     ],
     "correctAnswer": 2,
-    "explanation": "• Ulipristal is a selective progesterone receptor modulator used for emergency contraception and uterine fibroids, not for polycystic ovary disease (PCOD).\n• Clomiphene citrate, letrozole, and laparoscopic ovarian drilling are established modalities used to induce ovulation in PCOD management."
+    "explanation": "• Ulipristal is a selective progesterone receptor modulator used as an emergency contraceptive and for fibroids, not for polycystic ovarian disease (PCOD).\n• Treatment for PCOD includes lifestyle modification, clomiphene citrate and letrozole for ovulation induction, and laparoscopic ovarian drilling for resistant cases."
   },
   {
     "id": 15,
@@ -177,7 +177,7 @@
       "Dilatation of cervix"
     ],
     "correctAnswer": 1,
-    "explanation": "• The Bishop score evaluates cervical readiness for induction based on dilatation, effacement (or length), consistency, position, and fetal station.\n• The anatomical type of the maternal pelvis is not a component of the scoring system."
+    "explanation": "• The Bishop score assesses labor induction readiness using cervical dilation, effacement (or length), station, consistency, and position.\n• The type of maternal pelvis is an anatomical pelvic evaluation and is not part of the Bishop score."
   },
   {
     "id": 16,
@@ -189,7 +189,7 @@
       "6cm"
     ],
     "correctAnswer": 1,
-    "explanation": "• According to the updated WHO Labour Care Guide, active labor monitoring and documentation begin at 5 cm of cervical dilatation."
+    "explanation": "• According to the latest WHO Labour Care Guide, documentation of active labour progression begins at 5 cm of cervical dilatation.\n• This update replaces the older modified WHO partograph threshold of 4 cm."
   },
   {
     "id": 17,
@@ -201,8 +201,8 @@
       "Fundal grip"
     ],
     "correctAnswer": 1,
-    "explanation": "• The lateral (second Leopold) maneuver involves placing palms on either side of the maternal abdomen to determine fetal orientation, back position, and small parts.",
-    "image": "/images/pyqs/ch274_fig1.png"
+    "explanation": "• The second Leopold maneuver is the lateral grip, which assesses fetal orientation and back/extremity position.\n• Fundal grip assesses the uterine fundus and fetal lie.\n• Pawlik's grip assesses the presenting part above the symphysis pubis.\n• Deep pelvic grip assesses engagement and attitude.",
+    "image": "/images/pyqs/ch274_q17.png"
   },
   {
     "id": 18,
@@ -214,8 +214,8 @@
       "Right occipito-anterior"
     ],
     "correctAnswer": 3,
-    "explanation": "• Fetal position is determined by locating the occiput in relation to the maternal pelvis quadrants, identifying a right occipito-anterior position.",
-    "image": "/images/pyqs/ch274_fig2.png"
+    "explanation": "• Fetal position is determined by the relation of the denominator (occiput in vertex presentation) to the maternal pelvis quadrants.\n• In the given vertex presentation image, the occiput is facing anteriorly and to the maternal right side, denoting a right occipito-anterior position.",
+    "image": "/images/pyqs/ch274_q18.png"
   },
   {
     "id": 19,
@@ -223,11 +223,11 @@
     "options": [
       "Gently replace the cord inside the vagina",
       "Inform the doctor and shift to OT",
-      "Put her in Trendelenburg position",
+      "Put her in Trendelenberg position",
       "Do vaginal examination and find the fetal presentation"
     ],
     "correctAnswer": 2,
-    "explanation": "• Immediate measures for cord prolapse aim to relieve pressure off the umbilical cord, including placing the patient in a steep Trendelenburg or knee-chest position and manual elevation of the presenting part.\n• Attempting to manually push or replace the prolapsed cord back inside is strictly contraindicated."
+    "explanation": "• Immediate measures for cord prolapse include relieving cord compression by placing the patient in steep Trendelenburg, exaggerated Sims', or knee-chest position, or manually elevating the presenting part.\n• Never attempt to manually replace a prolapsed umbilical cord back into the uterus as it causes rupture of membranes and worsens cord compression."
   },
   {
     "id": 20,
@@ -239,7 +239,7 @@
       "It helps to diagnose other associated genital infections in her"
     ],
     "correctAnswer": 0,
-    "explanation": "• A Pap smear is primarily a cytologic screening test designed to detect premalignant and malignant changes of the cervix, not a diagnostic test for infections."
+    "explanation": "• A Pap smear is primarily a screening test for cervical cancer and precancerous lesions, not a definitive diagnostic test for infections.\n• Trichomonas infections detected incidentally on cytology require confirmatory saline microscopic preparation."
   },
   {
     "id": 21,
@@ -251,7 +251,7 @@
       "Multiparous without previous CS, induced/CS before labour"
     ],
     "correctAnswer": 1,
-    "explanation": "• Class 1 of the modified Robson classification system includes nulliparous women with a single cephalic fetus at term (greater than or equal to 37 weeks) in spontaneous labor."
+    "explanation": "• Class 1 of the modified Robson's classification includes nulliparous women, at or beyond 37 weeks gestation, with a single cephalic fetus in spontaneous labor.\n• Class 2 covers nullipara with induced labor or pre-labor Cesarean delivery.\n• Class 3 and 4 cover multiparous women without previous Cesarean delivery."
   },
   {
     "id": 22,
@@ -263,7 +263,7 @@
       "Flex knee and plantar flex foot"
     ],
     "correctAnswer": 0,
-    "explanation": "• Extension at the knee joint combined with dorsiflexion at the ankle stretches the calf muscles effectively to relieve pregnancy-associated painful leg cramps."
+    "explanation": "• Extension at the knee joint combined with dorsiflexion at the ankle joint stretches the calf muscles and relieves pregnancy-related leg cramps.\n• Leg cramps are minor ailments often managed with stretching exercises, local heat, massage, and calcium or vitamin B1 supplementation."
   },
   {
     "id": 23,
@@ -275,6 +275,6 @@
       "Should be done by a skilled obstetrician"
     ],
     "correctAnswer": 0,
-    "explanation": "• Identifying a breech presentation for the first time during active delivery is not an absolute contraindication for a trial of vaginal delivery, provided normal delivery criteria and continuous monitoring are met."
+    "explanation": "• Breech presentation identified for the first time during active labor is not an absolute contraindication for normal vaginal delivery provided all safety criteria are met.\n• Requisites for vaginal breech delivery include fetal weight between 1.5 and 3.5 kg, adequate pelvis, frank breech presentation, flexed head, continuous fetal heart rate monitoring, and a skilled obstetrician with immediate backup for emergency Cesarean section."
   }
 ]

@@ -9,7 +9,7 @@
       "Ventricular tachycardia"
     ],
     "correctAnswer": 1,
-    "explanation": "• The patient has hypokalemia with serum K+ of 2.8 mEq/L.\n• Hypokalemia causes cardiac arrhythmias like ventricular tachycardia, skeletal muscle weakness leading to quadriparesis, and nephrogenic diabetes insipidus-like renal concentrating defects.\n• Cerebral edema is associated with hyponatremia, not hypokalemia."
+    "explanation": "• Cerebral edema is not a complication associated with hypokalemia; rather, it is seen with hyponatremia.\n• Hypokalemia causes ventricular arrhythmias such as ventricular tachycardia.\n• Skeletal muscle weakness and paralysis occur due to hyperpolarization and impaired contractility.\n• Hypokalemic polyuria mimics nephrogenic diabetes insipidus due to an AVP-resistant renal concentrating defect."
   },
   {
     "id": 2,
@@ -21,7 +21,7 @@
       "Amiodarone bolus followed by saline infusion"
     ],
     "correctAnswer": 0,
-    "explanation": "• The patient presents with narrow complex tachycardia and is hemodynamically unstable (unconscious, hypotensive).\n• In hemodynamically unstable patients with tachycardia, the immediate treatment of choice is synchronized direct current cardioversion."
+    "explanation": "• The patient presents with paroxysmal supraventricular tachycardia (PSVT) and is hemodynamically unstable (unconscious and hypotensive).\n• When a patient with tachycardia is hemodynamically unstable, QRS-synchronous direct current cardioversion is the immediate next step.\n• Carotid sinus massage, Valsalva maneuver, and IV adenosine are used when the patient is hemodynamically stable."
   },
   {
     "id": 3,
@@ -33,8 +33,8 @@
       "ECHO showing diastolic collapse of RA and RV wall during expiration requires immediate intervention"
     ],
     "correctAnswer": 0,
-    "explanation": "• The clinical presentation and chest X-ray showing a water bottle sign are indicative of pericardial effusion or cardiac tamponade.\n• In significant pericardial effusion, heart sounds including S1 are typically muffled due to fluid insulation, not loud.\n• Pulsus paradoxus, diastolic collapse of the RA/RV on ECHO, and the need for pericardiocentesis are true features.",
-    "image": "/images/pyqs/ch224_fig1.png"
+    "explanation": "• The chest X-ray shows a 'water bottle' sign indicative of pericardial effusion or cardiac tamponade.\n• Due to the insulating effect of accumulated fluid, heart sounds including S1 are typically muffled, so a loud S1 is not present.\n• Pulsus paradoxus is commonly seen in massive pericardial effusions.\n• Diastolic collapse of the right atrium (RA) and right ventricle (RV) on echocardiography is a sign of cardiac tamponade requiring immediate pericardiocentesis.",
+    "image": "/images/pyqs/ch224_q3.png"
   },
   {
     "id": 4,
@@ -46,19 +46,19 @@
       "Ceftriaxone"
     ],
     "correctAnswer": 1,
-    "explanation": "• Enterococcal infective endocarditis in a patient with a penicillin allergy is treated using vancomycin.\n• Enterococci are intrinsically resistant to cephalosporins, and penicillin derivatives like piperacillin are contraindicated due to cross-reactivity."
+    "explanation": "• Enterococci are intrinsically resistant to cephalosporins.\n• For penicillin-allergic patients with enterococcal infective endocarditis, vancomycin is the antibiotic of choice for empiric and definitive therapy.\n• Piperacillin is contraindicated due to cross-reactivity in penicillin allergy."
   },
   {
     "id": 5,
     "question": "Which is not used as a diagnostic criterion for diabetic ketoacidosis?",
     "options": [
       "Serum glucose>250mg/dl",
-      "Serum potassium<3.5mEq/L",
-      "Serum bicarbonate<15mEq/L",
-      "ph<7.3"
+      "Serum potassium <3.5mEq/L",
+      "Serum bicarbonate <15mEq/L",
+      "ph <7.3"
     ],
     "correctAnswer": 1,
-    "explanation": "• Diagnostic criteria for DKA include hyperglycemia (>250 mg/dL), ketosis/ketonuria, metabolic acidosis with pH <7.3, and low bicarbonate (<15-18 mEq/L).\n• Low serum potassium is a common electrolyte abnormality and often a complication during management, but it is not a diagnostic criterion."
+    "explanation": "• Diagnostic criteria for DKA include hyperglycemia (>250 mg/dL), ketosis/ketonuria, metabolic acidosis with pH <7.3, and low serum bicarbonate (<15-18 mEq/L).\n• Serum potassium level <3.5 mEq/L is not a diagnostic criterion, though total body potassium is depleted due to intracellular shifts and renal losses."
   },
   {
     "id": 6,
@@ -70,7 +70,7 @@
       "Adrenal gland - Pheochromocytoma"
     ],
     "correctAnswer": 0,
-    "explanation": "• The combination of recurrent kidney stones, abdominal pain, altered mentation, decreased serum calcium, and elevated PTH is characteristic of renal osteodystrophy (a metabolic bone disorder secondary to chronic kidney disease).\n• In CKD, the kidneys fail to activate vitamin D, leading to hypocalcemia and secondary hyperparathyroidism."
+    "explanation": "• The combination of decreased serum calcium and elevated parathyroid hormone (PTH) with renal stones and bone pain indicates secondary hyperparathyroidism due to chronic kidney disease (renal osteodystrophy).\n• Primary hyperparathyroidism typically presents with hypercalcemia, whereas this patient has hypocalcemia.\n• CKD-associated metabolic bone disorders lead to impaired active vitamin D synthesis, secondary hyperparathyroidism, and systemic complications."
   },
   {
     "id": 7,
@@ -82,7 +82,7 @@
       "Metabolic alkalosis"
     ],
     "correctAnswer": 3,
-    "explanation": "• Evaluation of the ABG shows an elevated pH, high bicarbonate level, and elevated pCO2 reflecting secondary respiratory compensation, diagnostic of metabolic alkalosis."
+    "explanation": "• The ABG shows an elevated pH (7.51), significantly increased bicarbonate (HCO3- 44 mEq/L), and elevated pCO2 (50 mmHg).\n• These findings are characteristic of a partially compensated metabolic alkalosis."
   },
   {
     "id": 8,
@@ -94,8 +94,8 @@
       "Acute Myocarditis"
     ],
     "correctAnswer": 2,
-    "explanation": "• ST depressions in leads V2 and V3 accompanied by acute chest pain typically indicate reciprocal changes of a posterior wall myocardial infarction.",
-    "image": "/images/pyqs/ch224_fig2.png"
+    "explanation": "• ST depressions in leads V2 and V3 indicate reciprocal changes of a posterior wall myocardial infarction.\n• Posterior wall MI is typically caused by occlusion of the circumflex artery or posterior descending artery.\n• Standard ECG leads do not directly view the posterior wall, making reciprocal anterior lead changes crucial for diagnosis.",
+    "image": "/images/pyqs/ch224_q8.png"
   },
   {
     "id": 9,
@@ -107,7 +107,7 @@
       "Heart failure"
     ],
     "correctAnswer": 0,
-    "explanation": "• Chronic venous insufficiency typically presents as unilateral or asymmetric lower extremity edema rather than symmetric bipedal edema.\n• Systemic conditions like heart failure, chronic liver disease, and lupus nephritis commonly cause generalized bipedal edema."
+    "explanation": "• Chronic venous insufficiency typically presents with unilateral or asymmetric lower extremity edema depending on the severely affected limb.\n• Lupus nephritis, chronic liver disease, and heart failure are systemic conditions that universally cause bilateral bipedal edema due to fluid retention or hypoalbuminemia."
   },
   {
     "id": 10,
@@ -119,7 +119,7 @@
       "Facial nerve decompression"
     ],
     "correctAnswer": 1,
-    "explanation": "• The presentation is classic for Bell's palsy (idiopathic LMN facial nerve paralysis).\n• Management includes corticosteroids, acyclovir when viral etiology is suspected, and protective eye care (patching and ointment) to prevent corneal desiccation."
+    "explanation": "• The clinical presentation of acute LMN facial paralysis without radiological deficits is diagnosed as Bell's palsy.\n• Management includes corticosteroids (prednisone), acyclovir if herpes exposure is suspected, and protective eye care (eye patching and lubricating eye ointment) to prevent corneal desiccation."
   },
   {
     "id": 11,
@@ -131,7 +131,7 @@
       "Pramlintide"
     ],
     "correctAnswer": 0,
-    "explanation": "• The patient has diabetes mellitus along with heart failure with reduced ejection fraction (HFrEF).\n• SGLT-2 inhibitors like dapagliflozin are specifically indicated and preferred in patients with T2DM and heart failure as they reduce cardiovascular mortality and hospitalization."
+    "explanation": "• Dapagliflozin is an SGLT-2 inhibitor approved for managing type 2 diabetes mellitus as well as heart failure with reduced ejection fraction (HFrEF).\n• It provides cardioprotective and renoprotective benefits, aids in weight loss, and lowers blood pressure.\n• Other listed anti-diabetic agents do not provide proven mortality benefits in heart failure with reduced ejection fraction."
   },
   {
     "id": 12,
@@ -143,7 +143,7 @@
       "a,b,d"
     ],
     "correctAnswer": 3,
-    "explanation": "• Korsakoff's psychosis features include amnesia, polyneuropathy, and confabulation.\n• Ophthalmoplegia is a classic feature of Wernicke's encephalopathy rather than Korsakoff's psychosis."
+    "explanation": "• Korsakoff's psychosis is a chronic amnestic syndrome secondary to thiamine deficiency.\n• Key features include severe anterograde amnesia, impaired mental syndrome, and confabulation.\n• Ophthalmoplegia is a classic sign of acute Wernicke's encephalopathy rather than Korsakoff's psychosis."
   },
   {
     "id": 13,
@@ -155,7 +155,7 @@
       "Severe skin rash"
     ],
     "correctAnswer": 0,
-    "explanation": "• Corticosteroids in IgA vasculitis (Henoch-Schönlein purpura) are specifically indicated for severe complications such as gastrointestinal bleeds, severe abdominal pain, or rapidly progressive glomerulonephritis."
+    "explanation": "• Corticosteroids in IgA vasculitis (Henoch-Schönlein purpura) are strictly reserved for severe complications such as gastrointestinal bleeding, severe intractable abdominal pain, or crescentic glomerulonephritis.\n• Mild skin rashes, arthralgia, and mild abdominal pain are managed supportively."
   },
   {
     "id": 14,
@@ -167,8 +167,8 @@
       "Difference in PR and HR can be used to diagnose"
     ],
     "correctAnswer": 2,
-    "explanation": "• The ECG indicates atrial fibrillation.\n• Cardioversion is not universally indicated in all cases of atrial fibrillation; rate control, rhythm control, and anticoagulation strategies depend on clinical stability and duration.",
-    "image": "/images/pyqs/ch224_fig3.png"
+    "explanation": "• The ECG findings indicate atrial fibrillation, which is rare in a morphologically normal heart.\n• Cardioversion is not mandatory in all cases of atrial fibrillation; rate control and anticoagulation strategies are often prioritized based on duration and stroke risk.\n• Pulse deficit (difference between pulse rate and heart rate) is a classic diagnostic clue.",
+    "image": "/images/pyqs/ch224_q14.png"
   },
   {
     "id": 15,
@@ -180,7 +180,7 @@
       "A loading dose should be given"
     ],
     "correctAnswer": 2,
-    "explanation": "• Voriconazole and pyrazinamide are both hepatotoxic and should not be combined due to the high risk of fulminant liver failure."
+    "explanation": "• Voriconazole should not be combined with pyrazinamide because both agents are hepatotoxic and can precipitate fulminant hepatic failure.\n• Voriconazole requires a loading dose, therapeutic drug monitoring, and should be taken on an empty stomach to ensure optimal absorption."
   },
   {
     "id": 16,
@@ -192,7 +192,7 @@
       "Post streptococcal glomerulonephritis"
     ],
     "correctAnswer": 0,
-    "explanation": "• The combination of recent antibiotic exposure, facial swelling, urinary WBC casts, and eosinophilia points toward drug-induced acute interstitial nephritis (AIN)."
+    "explanation": "• Acute interstitial nephritis (AIN) is commonly triggered as an hypersensitivity reaction to beta-lactam antibiotics.\n• Urinary findings of white blood cell casts and peripheral/urinary eosinophilia strongly support AIN over post-streptococcal glomerulonephritis or pyelonephritis."
   },
   {
     "id": 17,
@@ -204,7 +204,7 @@
       "3,4"
     ],
     "correctAnswer": 0,
-    "explanation": "• Red flag features of headache requiring further investigation include temporal tenderness (suspicious for temporal arteritis), subacute progressive onset, and onset in patients over 50 years of age."
+    "explanation": "• Worrisome headache red flags include temporal area tenderness (suggesting giant cell arteritis), subacute onset worsening over 2 weeks (suggesting mass lesions or subdural hematoma), and age of 50 years or older.\n• A history of cocaine abuse warrants general cardiovascular evaluation but is not classified as a primary diagnostic red-flag feature for secondary intracranial headaches."
   },
   {
     "id": 18,
@@ -216,7 +216,7 @@
       "Rett syndrome"
     ],
     "correctAnswer": 3,
-    "explanation": "• Cannabidiol (cannabinoid oil) is FDA-approved for seizures associated with Lennox-Gastaut syndrome, Dravet syndrome, and tuberous sclerosis complex, but not for Rett syndrome."
+    "explanation": "• Cannabidiol oral solution is FDA-approved for treating seizures associated with Lennox-Gastaut syndrome, Dravet syndrome, and tuberous sclerosis complex.\n• It is not indicated for the management of Rett syndrome."
   },
   {
     "id": 19,
@@ -228,7 +228,7 @@
       "Normal anion gap respiratory acidosis"
     ],
     "correctAnswer": 2,
-    "explanation": "• Calculating the anion gap: 135 - (92 + 20) = 23 mEq/L (elevated).\n• The low pH and low bicarbonate with hyperglycemia confirm high anion gap metabolic acidosis, typical of DKA."
+    "explanation": "• Calculated Anion Gap = Na+ - (Cl- + HCO3-) = 135 - (92 + 20) = 23.\n• An anion gap of 23 combined with a low pH (7.31) and low bicarbonate (20) indicates high anion gap metabolic acidosis (HAGMA).\n• The elevated blood glucose (450 mg/dL) and symptoms indicate DKA as the underlying etiology."
   },
   {
     "id": 20,
@@ -237,10 +237,10 @@
       "RTPCR for viral detection",
       "NS1 antigen",
       "IgM ELISA",
-      "Viral isolation of Aedes albopictus (C6/36) culture"
+      "Viral isolation of Aedes albopictus I(C6/36) culture"
     ],
     "correctAnswer": 2,
-    "explanation": "• Since the patient has presented 5 days after symptom onset, serological testing using IgM ELISA is the test of choice (whereas NS1 antigen is preferred for presentation within the first 5 days)."
+    "explanation": "• For patients presenting after 5 days of symptom onset, viremia decreases and specific antibodies rise, making IgM ELISA the appropriate diagnostic test.\n• NS1 antigen testing is preferred for early diagnosis within the first 5 days of illness."
   },
   {
     "id": 21,
@@ -252,7 +252,7 @@
       "2, 5"
     ],
     "correctAnswer": 3,
-    "explanation": "• Upper motor neuron lesions are characterized by hyperactive muscle stretch reflexes, spasticity, and the presence of the Babinski sign."
+    "explanation": "• Upper motor neuron lesions feature spasticity, hyperactive deep tendon reflexes, and the presence of the Babinski sign.\n• Fasciculations and severe muscle atrophy are characteristic hallmarks of lower motor neuron lesions."
   },
   {
     "id": 22,
@@ -264,7 +264,7 @@
       "HLA DQ6 and HLA DQ11"
     ],
     "correctAnswer": 3,
-    "explanation": "• Celiac disease is strongly associated with HLA-DQ2 and HLA-DQ8, not HLA DQ6 and DQ11."
+    "explanation": "• Celiac disease is strongly associated with HLA-DQ2 and HLA-DQ8, not HLA-DQ6 and HLA-DQ11.\n• Tissue transglutaminase IgA antibodies, anti-gliadin antibodies, and the modified Marsh histological classification are standard diagnostic markers."
   },
   {
     "id": 23,
@@ -276,7 +276,7 @@
       "Vaccine"
     ],
     "correctAnswer": 2,
-    "explanation": "• Cough etiquette, masks, and vaccination are proven preventive measures against COVID-19 transmission.\n• Ivermectin is not recognized as an effective prophylactic or preventive agent."
+    "explanation": "• Standard preventive measures for COVID-19 include cough etiquette, masks, social distancing, and vaccination.\n• Ivermectin has no proven efficacy in preventing or treating COVID-19 spread."
   },
   {
     "id": 24,
@@ -288,7 +288,7 @@
       "Viral hepatitis D"
     ],
     "correctAnswer": 0,
-    "explanation": "• Hepatitis A and E are transmitted via the fecal-oral route and are primarily water-borne.\n• Hepatitis B, C, and D are parenterally transmitted."
+    "explanation": "• Hepatitis A and E are enterically transmitted viruses primarily spread via the fecal-oral route through contaminated water and food.\n• Hepatitis B, C, and D are parenterally and sexually transmitted blood-borne viruses."
   },
   {
     "id": 25,
@@ -300,7 +300,7 @@
       "In ischemic stroke, BP should be reduced to <140/90 mmHg immediately"
     ],
     "correctAnswer": 3,
-    "explanation": "• In acute ischemic stroke, blood pressure is not aggressively reduced below 140/90 mmHg immediately unless thrombolysis is planned (where target is <185/110 mmHg), as excessive lowering can worsen ischemia."
+    "explanation": "• In acute ischemic stroke, blood pressure should not be aggressively lowered below <140/90 mmHg immediately as it impairs cerebral perfusion, unless thrombolysis is planned (where it must be <185/110 mmHg).\n• In hemorrhagic stroke, aggressive blood pressure lowering is indicated if SBP > 220 mmHg to prevent rebleeding."
   },
   {
     "id": 26,
@@ -312,7 +312,7 @@
       "Renal failure"
     ],
     "correctAnswer": 3,
-    "explanation": "• The pentad of TTP includes thrombocytopenia, microangiopathic hemolytic anemia, neurological symptoms, fever, and renal impairment; however, acute renal failure is not a defining isolated hallmark feature compared to the primary triad of MAHA, thrombocytopenia, and thrombosis."
+    "explanation": "• Thrombotic thrombocytopenic purpura (TTP) is characterized by the classic pentad or tetrad including thrombocytopenia, microangiopathic hemolytic anemia, neurological manifestations, and fever.\n• Prominent renal failure is characteristic of Hemolytic Uremic Syndrome (HUS) rather than TTP."
   },
   {
     "id": 27,
@@ -324,19 +324,19 @@
       "Nail pitting"
     ],
     "correctAnswer": 1,
-    "explanation": "• Diarrhea is non-specific and can be seen in reactive arthritis or inflammatory bowel disease-associated arthropathies, thus failing to specifically differentiate psoriatic arthritis.\n• Dactylitis, enthesitis, and nail pitting are hallmark features of psoriatic arthritis."
+    "explanation": "• Diarrhea is non-specific and occurs across multiple inflammatory or infectious bowel conditions, failing to differentiate psoriatic arthritis.\n• Dactylitis, enthesitis, and nail pitting are characteristic clinical hallmarks strongly supporting a diagnosis of psoriatic arthritis."
   },
   {
     "id": 28,
     "question": "What is the mutation seen in Sickle cell anemia?",
     "options": [
-      "Glu--> Val(6)",
+      "Glu---> Val(6)",
       "Lys---> Arg",
       "Glu--> lysine",
       "Ala--> Gly (9)"
     ],
     "correctAnswer": 0,
-    "explanation": "• Sickle cell anemia is caused by a missense mutation in the beta-globin gene where glutamate is replaced by valine at the 6th position."
+    "explanation": "• Sickle cell anemia is caused by a single missense point mutation in the beta-globin gene.\n• This mutation substitutes polar glutamic acid with non-polar valine at the 6th position of the beta-globin chain."
   },
   {
     "id": 29,
@@ -348,7 +348,7 @@
       "High association with candidiasis"
     ],
     "correctAnswer": 0,
-    "explanation": "• Autoimmune polyendocrinopathy syndrome type 1 (APS-1) presents in infancy/childhood with chronic mucocutaneous candidiasis, ectodermal dystrophy, hypoparathyroidism, and Addison's disease.\n• Type 1 diabetes mellitus has a high association with APS-2, not APS-1."
+    "explanation": "• Autoimmune polyendocrinopathy syndrome type 1 (APS-1) features a high association with chronic mucocutaneous candidiasis, hypoparathyroidism, and Addison's disease.\n• Type 1 diabetes mellitus is classically associated with APS type 2 rather than APS type 1."
   },
   {
     "id": 30,
@@ -360,7 +360,7 @@
       "Inborn error of metabolism"
     ],
     "correctAnswer": 1,
-    "explanation": "• Diarrhea causes normal anion gap metabolic acidosis (NAGMA) due to loss of bicarbonate.\n• DKA, AKI, and inborn errors of metabolism cause high anion gap metabolic acidosis (HAGMA)."
+    "explanation": "• Diarrhea causes loss of bicarbonate from the gastrointestinal tract, leading to a normal anion gap metabolic acidosis (NAGMA).\n• Diabetic ketoacidosis (DKA), acute kidney injury (AKI), and inborn errors of metabolism lead to high anion gap metabolic acidosis (HAGMA)."
   },
   {
     "id": 31,
@@ -372,7 +372,7 @@
       "1,4"
     ],
     "correctAnswer": 3,
-    "explanation": "• Lower motor neuron lesions lead to flaccid paralysis, muscle atrophy, fasciculations, and hyporeflexia."
+    "explanation": "• Lower Motor Neuron lesions result in flaccid paralysis, characterized by decreased muscle tone (hypotonia) and fasciculations.\n• Flaccid paralysis: Decreased muscle tone (hypotonia) and reflexes (hyporeflexia).\n• Muscle atrophy: Due to denervation.\n• Fasciculations: Due to spontaneous activity in motor neurons.\n• Absent Babinski reflex."
   },
   {
     "id": 32,
@@ -384,7 +384,7 @@
       "1, 4, 5"
     ],
     "correctAnswer": 1,
-    "explanation": "• Hemolytic anemia is characterized by an elevated indirect (unconjugated) bilirubin leading to a positive indirect Van den Bergh test, and increased urobilinogen due to hemoglobin breakdown."
+    "explanation": "• Statements 1 and 4 are true regarding hemolytic anemia.\n• Indirect Van den Bergh test is positive (statement 1). This indicates an increase in unconjugated (indirect) bilirubin, which is a hallmark of hemolysis.\n• Urobilinogen is high (statement 4). Increased breakdown of haemoglobin leads to more bilirubin being converted to urobilinogen in the intestines, which is then absorbed and excreted in urine."
   },
   {
     "id": 33,
@@ -396,7 +396,7 @@
       "Rise of creatinine by more than 10% from the baseline is s/o acute renal allograft rejection"
     ],
     "correctAnswer": 3,
-    "explanation": "• Acute renal allograft dysfunction and possible rejection are defined as a rise in serum creatinine by more than 10% from baseline."
+    "explanation": "• A rise in serum creatinine by more than 10% from the baseline is suggestive of acute renal allograft rejection.\n• Acute renal allograft dysfunction is defined as a rise in serum creatinine of >10% from baseline or an absolute rise of ≥20 µmol/L which requires detailed investigations.\n• If graft dysfunction's cause is unclear, a percutaneous needle-core biopsy should be performed to confirm allograft rejection."
   },
   {
     "id": 34,
@@ -408,7 +408,8 @@
       "Homogenous pattern: SLE"
     ],
     "correctAnswer": 1,
-    "explanation": "• The patient's presentation of Raynaud's phenomenon, sclerodactyly, and esophageal dysmotility points to CREST syndrome (limited cutaneous systemic sclerosis).\n• Anti-centromere antibodies with a specific pattern are most characteristic and specific for this condition."
+    "explanation": "• Clinical and immunofluorescence patterns are suggestive of a diagnosis of Systemic sclerosis and Anti-centromere pattern in ANA.\n• The given clinical scenario featuring the recurrent bluing of hands (Raynaud phenomenon), difficulty swallowing (GERD), and tightening of the skin in the hands is suggestive of CREST syndrome/ limited cutaneous systemic sclerosis, and anti-centromere antibodies are most specific for this disease.",
+    "image": "/images/pyqs/ch224_q34.png"
   },
   {
     "id": 35,
@@ -420,7 +421,7 @@
       "Transferrin deficiency"
     ],
     "correctAnswer": 0,
-    "explanation": "• The triad of loss of proprioception, positive Romberg sign, and sensory ataxia due to dorsal column involvement indicates subacute combined degeneration caused by Vitamin B12 deficiency, compounded here by previous gastrectomy (loss of intrinsic factor)."
+    "explanation": "• The given clinical presentations of numbness in the lower limbs, positive Romberg test, broad-based gait, and loss of proprioception are suggestive of dorsal column involvement of the spinal cord due to underlying vitamin B12 deficiency.\n• Vitamin B12 deficiency causes subacute combined degeneration of the spinal cord (SACD).\n• Gastrectomy can lead to vitamin B12 malabsorption because the intrinsic factor is reduced after stomach removal leading to vitamin B12 deficiency."
   },
   {
     "id": 36,
@@ -432,7 +433,7 @@
       "Leflunomide"
     ],
     "correctAnswer": 1,
-    "explanation": "• Tofacitinib is an oral JAK inhibitor approved for moderate-to-severe ulcerative colitis, particularly in patients who fail or do not respond to anti-TNF therapy."
+    "explanation": "• Tofacitinib is the JAK inhibitor that is preferred for moderate to severe ulcerative colitis.\n• Tofacitinib is a novel, oral JAK 1/3 - Inhibitor that will inhibit the JAK-STAT pathway responsible for the production of cytokines and chemokines."
   },
   {
     "id": 37,
@@ -444,7 +445,7 @@
       "Albuminocytological dissociation in CSF is characteristic"
     ],
     "correctAnswer": 1,
-    "explanation": "• In Guillain-Barré Syndrome (GBS), plasmapheresis (plasma exchange) is indeed preferred and utilized in severe or refractory cases."
+    "explanation": "• Plasmapheresis is preferred in refractory cases of GBS, making option B false.\n• Guillain-Barré Syndrome (GBS) is an acute immune-mediated polyneuropathy characterized by weakness, areflexia, and sensory symptoms.\n• Intravenous Immunoglobulin (IVIG) is the first-line therapy."
   },
   {
     "id": 38,
@@ -456,7 +457,7 @@
       "15-29"
     ],
     "correctAnswer": 2,
-    "explanation": "• As per KDIGO staging for CKD, G3a is 45-59 mL/min/1.73m² and G3b corresponds to GFR of 30-44 mL/min/1.73m²."
+    "explanation": "• As per KDIGO, 30-44 ml/min falls under G3b.\n• Stage 3a is 45 to 59 ml/min/1.73 m².\n• Stage 3b is 30 to 44 ml/min/1.73 m²."
   },
   {
     "id": 39,
@@ -468,8 +469,8 @@
       "Aspirational pneumonia is more common in the upper segment of the lower lobe and posterior segment of the upper lobe"
     ],
     "correctAnswer": 0,
-    "explanation": "• Patchy infiltrates are characteristic of atypical pneumonia (like Mycoplasma or viral infections), whereas pyogenic community-acquired pneumonia typically manifests as lobar consolidation.",
-    "image": "/images/pyqs/ch224_fig4.png"
+    "explanation": "• Patchy infiltrates are not commonly seen in pyogenic pneumonia, making option A incorrect.\n• Patchy infiltrates are more characteristic of atypical pneumonia, such as Mycoplasma or viral infections.\n• Pyogenic pneumonia often shows lobar consolidation rather than patchy infiltrates.",
+    "image": "/images/pyqs/ch224_q39.png"
   },
   {
     "id": 40,
@@ -481,7 +482,7 @@
       "HLA-B5"
     ],
     "correctAnswer": 0,
-    "explanation": "• The combination of uveitis, enthesitis, and sacroiliitis strongly points toward ankylosing spondylitis or related seronegative spondyloarthropathies, which are strongly associated with HLA-B27."
+    "explanation": "• The given clinical presentations such as uveitis, enthesitis, and sacroiliitis are suggestive of ankylosing spondylitis. HLA-B27 is most likely associated with this condition.\n• The presence of HLA-B27 is strongly associated with ankylosing spondylitis (AS) and other spondyloarthropathies."
   },
   {
     "id": 41,
@@ -493,7 +494,7 @@
       "1, 2, 4"
     ],
     "correctAnswer": 3,
-    "explanation": "• Glomerular hematuria is characterized by the presence of red blood cells (RBCs) originating from the glomeruli.\n• Key features include dysmorphic RBCs (>40%), acanthocytes (>5%), and RBC casts (>1), which form in the renal tubules due to glomerular injury.\n• The urine is often cola-brown or dark due to oxidized hemoglobin (methemoglobin) passing through the damaged glomerular basement membrane.\n• Dysuria is not a feature, as it is typical of lower urinary tract infections or bladder pathologies.\n• Edema is often present due to sodium retention or hypoalbuminemia associated with nephritic syndrome or glomerulonephritis."
+    "explanation": "• Glomerular hematuria can be identified by dysmorphic RBCs (>40%), acanthocytes (>5%), and RBC casts (>1).\n• Hemoglobin from red blood cells gets oxidized to methemoglobin, giving urine a dark or cola-brown appearance (1).\n• Dysuria is typically not a feature of glomerular hematuria (3 is incorrect).\n• Edema is a feature in nephritic syndrome or glomerulonephritis associated with glomerular hematuria (4 is correct)."
   },
   {
     "id": 42,
@@ -502,10 +503,10 @@
       "Ulcer over the dorsum of the penis",
       "It is similar to Crohn's disease than ulcerative colitis",
       "Bilateral panuveitis",
-      "Pathergy test positive is a criterion of ISG diagnostic criteria for Behcet's"
+      "Pathergy test positive is a criterion of ISG diagnostic criteria for Behcet’s"
     ],
     "correctAnswer": 0,
-    "explanation": "• Behcet's disease is a systemic vasculitis causing recurrent oral ulcers, genital ulcers, skin lesions, and uveitis.\n• Genital ulcers typically occur on the scrotum in men and vulva in women, not specifically on the dorsum of the penis.\n• It shares clinical similarities with Crohn's disease due to gastrointestinal involvement and systemic vasculitis.\n• Bilateral panuveitis is a serious and common manifestation.\n• A positive pathergy test is part of the ISG diagnostic criteria."
+    "explanation": "• Ulcer over the dorsum of the penis is not seen in Behcet’s disease, making option A correct.\n• Genital ulcers in Behcet's disease typically occur on the scrotum in men and on the vulva in women, but not specifically on the dorsum of the penis."
   },
   {
     "id": 43,
@@ -517,8 +518,8 @@
       "Brugada's syndrome"
     ],
     "correctAnswer": 1,
-    "explanation": "• The clinical presentation of post-exercise palpitations and syncope in a young female, combined with epsilon waves and T wave inversions on ECG, points to Arrhythmogenic Right Ventricular Dysplasia (ARVD).\n• ARVD is an autosomal dominant cardiomyopathy characterized by fibrofatty replacement of the right ventricular myocardium.\n• The notched deflection at the end of the QRS complex is known as an epsilon wave, representing delayed ventricular activation.\n• Mutations commonly affect desmosome-associated proteins like plakophilin 2.\n• Morphology shows thinning of the right ventricular wall with extensive fatty infiltration and fibrosis.",
-    "image": "/images/pyqs/ch224_fig5.png"
+    "explanation": "• The ECG provided shows epsilon waves and T wave inversions, which is a hallmark finding suggestive of Arrhythmogenic Right Ventricular Dysplasia (ARVD).\n• ARVD is autosomal dominant cardiomyopathy characterized by fibrofatty replacement in the myocardium of the ventricles.",
+    "image": "/images/pyqs/ch224_q43.png"
   },
   {
     "id": 44,
@@ -530,6 +531,6 @@
       "24-hour urine metanephrines"
     ],
     "correctAnswer": 3,
-    "explanation": "• The preferred first investigation for pheochromocytoma is a 24-hour urine collection for metanephrines due to its high sensitivity and specificity.\n• Elevated levels of metanephrines reflect excessive catecholamine metabolism.\n• Imaging studies such as MRI or MIBG scans are utilized only after biochemical confirmation to localize the tumor.\n• Ultrasound and initial cross-sectional imaging are not sufficiently sensitive or accurate as first-line diagnostic tests."
+    "explanation": "• The preferred first investigation for a patient diagnosed with pheochromocytoma would be 24-hour urine metanephrines.\n• This test is highly sensitive and specific for diagnosing pheochromocytoma.\n• Elevated levels of metanephrines in the urine indicate the condition, after which imaging studies are used to localise the tumour."
   }
 ]

@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "question": "A 25-year-old patient presents with fever, weight loss, right hypochondriac tenderness, and hepatomegaly, with a history of bloody stools and vomiting two weeks ago. Abdominal CT reveals a right hepatic lobe lesion with ragged margins, multiple septations, and heterogeneous densities. What is the most likely diagnosis?",
+    "question": "A 25-year-old patient presents with fever and weight loss. He gives a history of blood in the stools and vomiting 2 weeks ago. On examination, there is right hypochondriac tenderness and hepatomegaly. Abdominal CT a lesion in the right lobe of the liver with ragged edges, multiple septations, and heterogenous densities. What is the most likely diagnosis?",
     "options": [
       "Pyogenic liver abscess",
       "Hydatid cyst",
@@ -9,11 +9,11 @@
       "Hemangioma"
     ],
     "correctAnswer": 2,
-    "explanation": "• The clinical presentation of fever, right upper quadrant pain, hepatomegaly, and a history of dysentery or bloody stools points to an amoebic liver abscess.\n• Amoebic liver abscess is most common in young males with a history of travel to endemic areas, and approximately 80% involve the right lobe of the liver.\n• Serology testing for Entamoeba histolytica is typically positive, and treatment involves metronidazole followed by luminal agents."
+    "explanation": "• Features of fever, hepatomegaly, and hypochondriac tenderness are suggestive of a liver abscess.\n• A liver abscess in a patient with a history of blood in the stools and vomiting points to a diagnosis of amoebic liver abscess.\n• The mainstay of treatment for amebic abscesses is metronidazole, which is curative in more than 90% of patients."
   },
   {
     "id": 2,
-    "question": "Which of the following tests is performed prior to performing an A-V fistula procedure? The test is shown in the image.",
+    "question": "Which of the following tests is done before performing an A-V fistula procedure? The image of the test is given below.",
     "options": [
       "Allen's test",
       "Adson's test",
@@ -21,12 +21,12 @@
       "Nicoladoni's test"
     ],
     "correctAnswer": 0,
-    "explanation": "• The image demonstrates Allen's test, which is performed prior to radial artery cannulation or A-V fistula creation.\n• It assesses the adequacy of ulnar collateral blood flow to the hand by occluding both radial and ulnar arteries and releasing the ulnar artery.\n• Normal color should return to the palm within 5 to 6 seconds.",
-    "image": "/images/pyqs/ch238_fig1.png"
+    "explanation": "• The image is suggestive of Allen's Test.\n• It is usually done prior to radial artery cannulation and performing an A-V fistula procedure to test the adequacy of ulnar collateral blood flow to the hand.\n• Normally, the color will return to the palm within 5 – 6 seconds.",
+    "image": "/images/pyqs/ch238_q2.png"
   },
   {
     "id": 3,
-    "question": "Match the following anatomical positions of the appendix with their approximate frequencies:",
+    "question": "Match the following positions of the appendix:",
     "options": [
       "1-b, 2-a, 3-d, 4-c",
       "1-c, 2-a, 3-b, 4-d",
@@ -34,11 +34,12 @@
       "1-c, 2-b, 3-a, 4-d"
     ],
     "correctAnswer": 2,
-    "explanation": "• Retrocaecal is the most common position of the appendix, seen in approximately 74% of cases.\n• Paracaecal position is seen in about 2% of cases.\n• Subcaecal position is seen in approximately 1.5% of cases.\n• Pelvic position (inside the pelvis) is seen in approximately 21% of cases."
+    "explanation": "• 1 - b: Retrocaecal - most common position, seen in 74%\n• 2 - d: Paracaecal - seen in 2%\n• 3 - a: Subcaecal - seen in 1.5%\n• 4 - c: Inside the pelvis - seen in 21%",
+    "image": "/images/pyqs/ch238_q3.png"
   },
   {
     "id": 4,
-    "question": "A patient presents with dull aching pain in both legs, a history of prolonged standing, and tortuous veins. Which of the following tests are done for saphenofemoral incompetence?",
+    "question": "A patient presents with dull aching pain in both legs. He gives a history of prolonged standing and tortuous veins in the legs. Which of the following tests are done for saphenofemoral incompetence?",
     "options": [
       "1, 2, 3 and 4",
       "1, 2 and 3",
@@ -46,19 +47,19 @@
       "3, 4"
     ],
     "correctAnswer": 2,
-    "explanation": "• Brodie-Trendelenburg test and Morrissey's cough impulse test are performed to assess saphenofemoral valve incompetence.\n• Fegan's method is used to detect perforator incompetence.\n• Modified Perthes test evaluates deep vein thrombosis (DVT)."
+    "explanation": "• Brodie Trendelenburg test and Morrissey's test are performed to test the incompetence of the saphenofemoral valve.\n• Fegan’s method is used to detect perforator incompetence while Modified Perthe’s test is a test for deep vein thrombosis (DVT)."
   },
   {
     "id": 5,
     "question": "Which of the following statements is true about thymoma?",
     "options": [
       "Most common neoplasm of thymus",
-      "Most common posterior mediastinal tumor",
+      "Most common posterior mediastinal tumor .",
       "Usually symptomatic with dyspnoea, dysphagia and SVC syndrome",
-      "Chest X-ray is the investigation of choice"
+      "Chest Xray is the investigation of choice"
     ],
     "correctAnswer": 0,
-    "explanation": "• Thymoma is the most common primary neoplasm of the thymus and the most frequent tumor of the anterior mediastinum in adults.\n• Most patients with thymoma are asymptomatic at presentation, though large tumors may cause local mass effects.\n• Contrast-enhanced CT and MRI are critical imaging modalities for characterization, while biopsy is generally avoided if imaging is highly characteristic."
+    "explanation": "• Thymoma is the most frequently encountered neoplasm of the anterior mediastinum in adults and is rare in children.\n• Most patients with thymoma are asymptomatic.\n• The definitive treatment for thymoma is complete surgical removal."
   },
   {
     "id": 6,
@@ -70,7 +71,7 @@
       "1 ml/kg"
     ],
     "correctAnswer": 2,
-    "explanation": "• The average normal urine output for an adult in the postoperative period is 0.5 to 1.5 ml/kg/hour.\n• A minimum urine output of about 400 mL/day is essential to excrete end products of protein metabolism.\n• Proper monitoring of fluid balance and urine output prevents postoperative renal complications."
+    "explanation": "• The average normal urine output in an adult is 0.5-1.5 ml/kg/hour or approximately 1500 mL/day.\n• A minimum urine output of 400 mL/day is essential to excrete the end products of protein metabolism."
   },
   {
     "id": 7,
@@ -82,7 +83,7 @@
       "Delorme operation"
     ],
     "correctAnswer": 0,
-    "explanation": "• The Ripstein operation is an abdominal approach for managing rectal prolapse.\n• Perineal approaches for rectal prolapse include Thiersch's wiring, Delorme's mucosectomy, and Altemeier's procedure.\n• Abdominal procedures generally have lower recurrence rates but higher complication risks compared to perineal approaches."
+    "explanation": "• The Ripstein operation is the abdominal approach for rectal prolapse.\n• The perineal approach includes Thiersch's wiring, Delorme's mucosectomy, and Altemeier's procedure.\n• The abdominal approach includes Moschcowitz repair, Ripstein and Wells rectopexy, and resection rectopexy."
   },
   {
     "id": 8,
@@ -94,7 +95,7 @@
       "Incarcerated hernia"
     ],
     "correctAnswer": 1,
-    "explanation": "• Reduction en-masse of an inguinal hernia refers to the reduction or migration of the hernial sac along with the incarcerated bowel into the properitoneal space.\n• This condition typically occurs following forcible attempts to reduce a hernia, causing small bowel obstruction despite the hernia no longer being visible externally.\n• Maydl's hernia involves two loops of bowel forming a W-shape within a single sac.\n• Sliding hernia occurs when an internal organ forms part of the wall of the hernial sac."
+    "explanation": "• Reduction en-masse of inguinal hernia refers to the reduction or migration of the hernial sac along with the incarcerated bowel into the properitoneal space.\n• The properitoneal space lies between the parietal peritoneum and the anterior abdominal wall.\n• Early surgical intervention is required."
   },
   {
     "id": 9,
@@ -106,7 +107,7 @@
       "The clinical stem does not reflect the site of peripheral arterial obstruction"
     ],
     "correctAnswer": 1,
-    "explanation": "• Intermittent claudication pain is brought on by walking due to anaerobic metabolism in the muscle and is relieved by rest within 5 minutes.\n• Pain occurring at the very first step of walking is classic for osteoarthritis, not vascular claudication.\n• The most common cause of peripheral arterial occlusion is atherosclerosis or atheroma.\n• Rest pain is exacerbated by lying down at night due to the loss of gravity-dependent perfusion."
+    "explanation": "• Pain in intermittent claudication is brought on by walking and is relieved by rest within 5 minutes.\n• Claudication pain present on taking the first step of walking is classical for osteoarthritis.\n• Peripheral artery occlusion or stenosis is predominantly caused by atherosclerosis or atheroma."
   },
   {
     "id": 10,
@@ -118,7 +119,7 @@
       "1, 2 and 3"
     ],
     "correctAnswer": 3,
-    "explanation": "• Rectal bleeding in an elderly patient requires investigations to rule out lower GI pathologies like colorectal cancer, diverticular disease, hemorrhoids, and angiodysplasia.\n• Colonoscopy with biopsy is the investigation of choice for diagnosing colorectal cancer, inflammatory bowel disease, and identifying angiodysplasia.\n• Computed tomography (CT) colonography is useful for picking up polyps and complicated diverticular disease.\n• Carcinoembryonic antigen (CEA) is a non-specific serum biomarker elevated in colorectal cancer."
+    "explanation": "• Colonoscopy with biopsy has a key role in the diagnosis of lower gastrointestinal pathology and is the investigation of choice if colorectal cancer is suspected.\n• Computed tomography (CT) colonography is sensitive in picking up polyps.\n• Carcinoembryonic antigen (CEA) is a non-specific serum biomarker that is elevated in colorectal cancer."
   },
   {
     "id": 11,
@@ -130,7 +131,7 @@
       "1, 3, 4"
     ],
     "correctAnswer": 3,
-    "explanation": "• Smoking increases the risk of duct ectasia, Mondor's disease, and breast carcinoma.\n• Duct ectasia is a disorder of involution associated with smoking and diabetes, characterized by dilated major milk ducts filled with debris.\n• Mondor's disease is superficial thrombophlebitis of the breast veins, where smoking is a potential predisposing factor.\n• Smoking is an established modifiable risk factor that increases the relative risk for breast cancer."
+    "explanation": "• Smoking increases the risk of duct ectasia, Mondor's disease, and breast carcinoma.\n• Fibroadenoma is the most common cause of a breast lump in women aged 15–25 years, and smoking is not a risk factor for it."
   },
   {
     "id": 12,
@@ -142,8 +143,8 @@
       "Ranula"
     ],
     "correctAnswer": 3,
-    "explanation": "• The image shows a cystic swelling on the floor of the mouth, which is characteristic of a ranula.\n• A ranula is a mucus extravasation cyst arising from the sublingual gland, presenting as a translucent swelling resembling a frog's belly.\n• Treatment typically involves complete surgical removal of the sublingual gland to prevent recurrence.\n• Incision, drainage, and marsupialisation have high recurrence rates.",
-    "image": "/images/pyqs/ch238_fig2.png"
+    "explanation": "• The given scenario and the image of a cystic swelling on the floor of the mouth are suggestive of a ranula.\n• Ranula is a mucus extravasation cyst arising from the sublingual gland.\n• Treatment should include removal of the sublingual gland as this gland has multiple ducts and ranulas can recur.",
+    "image": "/images/pyqs/ch238_q12.png"
   },
   {
     "id": 13,
@@ -155,8 +156,8 @@
       "Aspiration pneumonia"
     ],
     "correctAnswer": 3,
-    "explanation": "• The provided image shows central line placement used for total parenteral nutrition (TPN).\n• Common complications of TPN and central line insertion include pneumothorax, refeeding syndrome, and metabolic bone disease (osteoporosis).\n• Aspiration pneumonia is a complication more commonly associated with enteral feeding tubes rather than total parenteral nutrition via a central line.",
-    "image": "/images/pyqs/ch238_fig3.png"
+    "explanation": "• The image shows a central line used for parenteral nutrition.\n• Pneumothorax, osteoporosis, and refeeding syndrome are complications associated with parenteral nutrition and central lines.\n• Aspiration pneumonia is more common in enteral feeding.",
+    "image": "/images/pyqs/ch238_q13.png"
   },
   {
     "id": 14,
@@ -168,7 +169,8 @@
       "Rampley forceps"
     ],
     "correctAnswer": 2,
-    "explanation": "• The surgical instrument shown is a Mixter's right angle forceps.\n• Mixter forceps are commonly used in surgery to pass ligatures around deep structures and to dissect pedicles.\n• Adson's forceps feature a double grasping tip ideal for grasping cartilage in rhinoplasty.\n• Kocher forceps feature opposing teeth and serrations used for grasping tough tissues."
+    "explanation": "• The given surgical instrument is a Mixter's right angle forceps that can be used to pass ligatures and dissect pedicles.\n• Kocher forceps have an opposing tooth in the tip and serrations in the distal blades.\n• Rampley's sponge-holding forceps have a fenestrated, serrated, and flat end.",
+    "image": "/images/pyqs/ch238_q14.png"
   },
   {
     "id": 15,
@@ -180,7 +182,7 @@
       "Emergency external fixation"
     ],
     "correctAnswer": 2,
-    "explanation": "• In a hemodynamically unstable patient with a suspected pelvic fracture, the earliest and most rapid bedside treatment to control hemorrhage is applying a pelvic binder or bedsheets to compress the true pelvis.\n• This is a potentially life-saving emergency measure designed to reduce pelvic volume and tamponade venous bleeding.\n• Mechanical manipulation or physical stress testing of the pelvis should be avoided.\n• Definitive management includes external fixation, preperitoneal packing, or angioembolization."
+    "explanation": "• The earliest treatment to control hemorrhage in a case of suspected pelvic fracture is to use bedsheets to compress the pelvis similar to a compression binder.\n• Bleeding of venous origin can be controlled by compression either by binding/external fixator or by extraperitoneal pelvic packing.\n• Persistent bleeding after packing or bleeding of arterial origin may require angioembolisation."
   },
   {
     "id": 16,
@@ -188,11 +190,11 @@
     "options": [
       "1, 2, 3",
       "1, 3, 4",
-      "1, 2",
+      "1 , 2",
       "2, 3"
     ],
     "correctAnswer": 0,
-    "explanation": "• Breast Conservation Surgery (BCS) involves wide local excision (lumpectomy), axillary node dissection, and frozen section biopsy during surgery to check for clear margins.\n• All patients undergoing BCS must also receive postoperative radiotherapy to complete Breast Conservation Therapy (BCT)."
+    "explanation": "• Wide local excision, axillary node dissection, and frozen section (biopsy) during surgery are done as a part of Breast Conservation Surgery.\n• All patients with breast conservation surgery must receive radiotherapy and are together known as Breast Conservation Therapy."
   },
   {
     "id": 17,
@@ -204,7 +206,7 @@
       "1-a, 2-b, 3-d, 4-c"
     ],
     "correctAnswer": 1,
-    "explanation": "• Trachea compression leads to dyspnea and stridor (1-c).\n• Esophagus compression causes dysphagia (2-d).\n• Sympathetic chain compression leads to Horner's syndrome (3-b).\n• Recurrent laryngeal nerve compression or palsy causes hoarseness (4-a)."
+    "explanation": "• 1 - c: Trachea - Dyspnea\n• 2 - d: Esophagus - Dysphagia\n• 3 - b: Sympathetic chain - Horner's Syndrome\n• 4 - a: Recurrent Laryngeal Nerve - Hoarseness"
   },
   {
     "id": 18,
@@ -216,7 +218,7 @@
       "Adhesions"
     ],
     "correctAnswer": 0,
-    "explanation": "• A swelling located below and lateral to the pubic tubercle is characteristic of a femoral hernia.\n• Femoral hernias have a high rate of strangulation due to the rigid and narrow femoral ring.\n• Inguinal hernias typically present above and medial to the pubic tubercle."
+    "explanation": "• A tense and tender swelling present lateral and below the pubic tubercle is suggestive of a femoral hernia.\n• The femoral hernia traverses the femoral canal, which lies medial to the femoral vein.\n• The incidence of strangulation in femoral hernias is high because of the narrowness of the neck of the sac and the rigidity of the femoral ring."
   },
   {
     "id": 19,
@@ -228,7 +230,7 @@
       "Due to anomalous pancreaticobiliary junction"
     ],
     "correctAnswer": 1,
-    "explanation": "• Type 1 choledochal cysts require complete surgical excision with Roux-en-Y hepaticojejunostomy, not just cyst opening and drainage, due to the significant risk of malignant transformation (cholangiocarcinoma).\n• They are classified using the Todani classification and are associated with an anomalous pancreaticobiliary junction."
+    "explanation": "• In a Type 1 Choledochal cyst, cyst opening and drainage is not done; the preferred course of action involves complete surgical excision of the cyst.\n• Complete resection is essential due to the high risk of malignant transformation (cholangiocarcinoma).\n• Pathogenesis involves an anomalous pancreaticobiliary junction (APBJ)."
   },
   {
     "id": 20,
@@ -240,7 +242,7 @@
       "Surveillance"
     ],
     "correctAnswer": 2,
-    "explanation": "• T1b gallbladder carcinoma (infiltrating the muscularis layer) or higher requires an extended (radical) cholecystectomy.\n• Extended cholecystectomy involves resection of the gallbladder, liver segments IVB and V, and regional lymphadenectomy."
+    "explanation": "• Gallbladder carcinoma with T1b lesions detected incidentally after cholecystectomy requires extended cholecystectomy.\n• Extended cholecystectomy involves the removal of the gallbladder, segments IVB and V of the liver, and lymph nodes along the hepatoduodenal ligament."
   },
   {
     "id": 21,
@@ -252,7 +254,7 @@
       "Repair with saphenous vein patch"
     ],
     "correctAnswer": 1,
-    "explanation": "• When there is a significant arterial defect (such as a 3.5 cm tear), primary end-to-end anastomosis cannot be performed without excessive tension.\n• An interposition autologous graft using the great saphenous vein is the gold standard and best treatment option."
+    "explanation": "• In a long tear of the brachial artery due to a stab injury, the best treatment option is to repair it with a great saphenous vein interposition graft.\n• A native vein graft is preferable to a prosthetic graft because its elastic properties are comparable to an artery and it is not thrombogenic."
   },
   {
     "id": 22,
@@ -264,7 +266,7 @@
       "Propranolol"
     ],
     "correctAnswer": 1,
-    "explanation": "• Aspirin and other NSAIDs are contraindicated in thyrotoxic crisis because they displace thyroid hormones from transport proteins and can paradoxically worsen the condition.\n• Acetaminophen is used for fever control, while thionamides, Lugol's iodine, and beta-blockers like propranolol are standard components of management."
+    "explanation": "• Aspirin has no role in the management of a thyrotoxic crisis and is to be avoided as it can interfere with protein binding and exacerbate the condition.\n• Acetaminophen is used for fever.\n• Lugol's iodine inhibits thyroid hormone synthesis."
   },
   {
     "id": 23,
@@ -276,7 +278,8 @@
       "Lanz incision"
     ],
     "correctAnswer": 1,
-    "explanation": "• The Gibson incision is an extraperitoneal oblique or curvilinear incision commonly used for renal transplantation, transplant nephrectomy, and access to the distal ureter.\n• It starts 3 cm above and parallel to the inguinal ligament and extends medially and superiorly."
+    "explanation": "• The image shows a Gibson incision, which is used for kidney transplantation or as an extraperitoneal approach to the distal ureter.\n• It is an oblique or curvilinear incision starting 3 cm above and parallel to the inguinal ligament.",
+    "image": "/images/pyqs/ch238_q23.png"
   },
   {
     "id": 24,
@@ -288,19 +291,19 @@
       "MRI"
     ],
     "correctAnswer": 0,
-    "explanation": "• SPECT-sestamibi (Single-Photon Emission Computed Tomography combined with CT) provides superior 3D spatial resolution compared to a standard 2D Tc99 sestamibi scan.\n• It is the most accurate imaging modality for localizing parathyroid adenomas and ectopic glands."
+    "explanation": "• Single-photon emission computed tomography (SPECT) sestamibi is the best method because of its improved spatial resolution and 3D imaging.\n• It has high specificity and sensitivity compared to 2D Tc99 sestamibi scans."
   },
   {
     "id": 25,
     "question": "Which classification of bile duct injury takes into account both vascular as well as the location of the injury?",
     "options": [
-      "Strasberg",
+      "Strassberg",
       "Hannover",
       "Bismuth",
       "McMahon"
     ],
     "correctAnswer": 1,
-    "explanation": "• The Hannover classification of iatrogenic bile duct injuries uniquely categorizes injuries based on both the anatomical location and the presence of associated vascular injuries (Types C and D).\n• Other classifications like Strasberg and Bismuth focus primarily on anatomical location and level of stricture/leak."
+    "explanation": "• Hannover classification of bile duct injury takes into account both vascular as well as the location of the injury.\n• Vascular injuries are included in Type C and Type D of the Hannover classification."
   },
   {
     "id": 26,
@@ -312,7 +315,7 @@
       "Dirty"
     ],
     "correctAnswer": 1,
-    "explanation": "• Open cardiac massage is classified as a Class III contaminated surgical wound.\n• Contaminated wounds include emergent procedures with major breaks in sterile technique or traumatic entries."
+    "explanation": "• Open cardiac massage is classified as a contaminated wound (class III surgical wound).\n• Contaminated wounds include fresh open accidental wounds, surgeries with a major break in sterile technique, or incision through an inflamed nonpurulent tissue."
   },
   {
     "id": 27,
@@ -324,7 +327,7 @@
       "Sodium bicarbonate"
     ],
     "correctAnswer": 1,
-    "explanation": "• The presentation of hypotension, hypoglycemia, hyperkalemia, and a history of sudden cessation of steroid therapy indicates an Addisonian crisis.\n• Immediate administration of IV hydrocortisone is life-saving and should be given promptly."
+    "explanation": "• The clinical scenario is suggestive of an Addisonian crisis caused by sudden cessation of steroid therapy.\n• Treatment must immediately be commenced with intravenous administration of hydrocortisone 100 mg every 6 hours and >2 liters of saline."
   },
   {
     "id": 28,
@@ -336,7 +339,7 @@
       "Parathyroid hyperplasia"
     ],
     "correctAnswer": 1,
-    "explanation": "• Malignancy is the most common cause of hypercalcemia in hospitalized patients, typically driven by humoral mechanisms (PTHrP) or osteolytic bone metastases.\n• Primary hyperparathyroidism remains the most common cause in outpatients."
+    "explanation": "• Cancer is the most common cause of hypercalcemia in hospitalized patients.\n• Hyperparathyroidism is the most common cause of hypercalcemia detected incidentally in outpatients."
   },
   {
     "id": 29,
@@ -348,7 +351,7 @@
       "Gall stone > 3cm"
     ],
     "correctAnswer": 2,
-    "explanation": "• Gallbladder polyps less than 1 cm (10 mm) generally do not carry a high malignant potential and are managed with surveillance.\n• Polyps greater than 10 mm, gallstones > 3 cm, porcelain gallbladder, and primary sclerosing cholangitis are recognized risk factors for gallbladder carcinoma."
+    "explanation": "• A single gallbladder polyp < 1 cm is not a risk factor for gallbladder carcinoma.\n• Gallbladder polyps > 10 mm have malignant potential and are considered a risk factor.\n• Other risk factors include porcelain gallbladder, primary sclerosing cholangitis, and gallstones > 3 cm."
   },
   {
     "id": 30,
@@ -360,6 +363,6 @@
       "Hormonal status"
     ],
     "correctAnswer": 0,
-    "explanation": "• Axillary lymph node status is the single most important prognostic factor in patients with non-metastatic breast cancer, as node-negative disease has a significantly lower recurrence risk.\n• In metastatic breast cancer, hormone receptor status and sites of metastasis become crucial."
+    "explanation": "• Axillary lymph node status is the most important prognostic factor in patients with non-metastatic breast cancer.\n• Women with node-negative disease have less than a 30% risk of recurrence, compared to up to 75% for women with node-positive disease."
   }
 ]

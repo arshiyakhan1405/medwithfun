@@ -9,12 +9,12 @@
       "Noise induced hearing loss"
     ],
     "correctAnswer": 2,
-    "explanation": "• The clinical scenario describes post-pregnancy conductive hearing loss with Carhart's notch on audiometry.\n• These findings are classic for otosclerosis, which can worsen with hormonal changes during pregnancy.\n• Ototoxicity, Meniere disease, and noise-induced hearing loss characteristically present with sensorineural hearing loss (SNHL).",
-    "image": "/images/pyqs/ch136_fig1.png"
+    "explanation": "â€¢ The clinical scenario describes a patient with post-pregnancy hearing loss and Carhart's notch, highly suggestive of otosclerosis.\nâ€¢ Otosclerosis is caused by bony overgrowth involving the enchondral layer of the bony otic capsule, presenting with bilateral progressive conductive hearing loss and tinnitus.\nâ€¢ It worsens with stress and hormonal changes like pregnancy and menopause.\nâ€¢ Schwartze sign (reddish hue on the promontory) suggests an active focus.\nâ€¢ Stapedectomy or stapedotomy with prosthesis is the definitive treatment.",
+    "image": "/images/pyqs/ch136_q1.png"
   },
   {
     "id": 2,
-    "question": "Kraissl's lines are",
+    "question": "Kraissl’s lines are",
     "options": [
       "Point of maximum tension in a fracture",
       "Relaxed Tension lines in skin",
@@ -22,11 +22,11 @@
       "Point of tension in hanging"
     ],
     "correctAnswer": 1,
-    "explanation": "• Kraissl's lines represent relaxed skin tension lines in living individuals.\n• They lie perpendicular to the long axis of the underlying muscle and reflect muscle action.\n• They serve as a guide for elective surgical incisions to achieve better cosmetic outcomes."
+    "explanation": "â€¢ Kraissl's lines are relaxed tension lines in the skin described in living individuals.\nâ€¢ They lie perpendicular to the long axis of the underlying muscle and reflect underlying muscle action.\nâ€¢ They serve as a better guide for elective incisions than Langer's lines to achieve better cosmetic results."
   },
   {
     "id": 3,
-    "question": "Identify the following line shown in the below picture:",
+    "question": "Identify the following line shown in the below picture:\n3188",
     "options": [
       "Frankfort line",
       "Donaldson line",
@@ -34,12 +34,12 @@
       "Ohngren line"
     ],
     "correctAnswer": 3,
-    "explanation": "• Ohngren's line is an imaginary line passing through the medial canthus of the eye and the angle of the mandible.\n• It is used in the classification and prognosis of maxillary carcinoma.\n• Growth situated above the plane (suprastructure) is more aggressive with a poorer prognosis.",
-    "image": "/images/pyqs/ch136_fig2.png"
+    "explanation": "â€¢ Ohngren's line is an imaginary line passing through the medial canthus of the eye and the angle of the mandible.\nâ€¢ It is used for the classification of maxillary carcinoma into suprastructure and infrastructure.\nâ€¢ Frankfort plane bisects the inferior border of the infraorbital rim and superior border of the external auditory canal.\nâ€¢ Donaldson's line passes through the horizontal semicircular canal and bisects the posterior canal.",
+    "image": "/images/pyqs/ch136_q3.png"
   },
   {
     "id": 4,
-    "question": "The given image is of a patient in whom mastoidectomy is done. Identify the lateral semi-circular canal:",
+    "question": "The given image is of a patient in whom mastoidectomy is done. Identify the lateral semi-circular canal:\n3189",
     "options": [
       "A",
       "B",
@@ -47,11 +47,12 @@
       "D"
     ],
     "correctAnswer": 1,
-    "explanation": "• In mastoidectomy anatomy, the structure marked as 'B' represents the lateral (horizontal) semicircular canal.\n• The horizontal segment of the facial nerve lies directly below this canal.\n• 'A' represents the superior semicircular canal, 'C' represents the posterior semicircular canal, and 'D' represents the incus."
+    "explanation": "â€¢ The structure marked as 'B' represents the lateral (horizontal) semi-circular canal.\nâ€¢ The tympanic segment of the facial nerve lies below the lateral horizontal semicircular canal.\nâ€¢ A represents the superior semicircular canal, C represents the posterior semicircular canal, and D represents the incus.",
+    "image": "/images/pyqs/ch136_q4.png"
   },
   {
     "id": 5,
-    "question": "Which of the following is not a branch of the external carotid artery in Kiesselbach's plexus?",
+    "question": "Which of the following is not a branch of the external carotid artery in Kiesselbach’s plexus?",
     "options": [
       "Anterior and posterior ethmoidal",
       "Sphenopalatine artery",
@@ -59,7 +60,7 @@
       "Septal branch of superior labial"
     ],
     "correctAnswer": 0,
-    "explanation": "• Anterior and posterior ethmoidal arteries are branches of the ophthalmic artery, which originates from the internal carotid artery.\n• Kiesselbach's plexus is an arterial anastomosis at the anteroinferior nasal septum (Little's area).\n• It receives contributions from the sphenopalatine, greater palatine, superior labial, and ethmoidal arteries."
+    "explanation": "â€¢ Anterior and posterior ethmoidal arteries are branches of the ophthalmic artery, which is a branch of the internal carotid artery.\nâ€¢ Kiesselbach's plexus (Little's area) receives contributions from anterior ethmoidal, septal branch of superior labial, sphenopalatine, and greater palatine arteries.\nâ€¢ Internal carotid system supplies via anterior and posterior ethmoidal arteries."
   },
   {
     "id": 6,
@@ -71,7 +72,7 @@
       "Outer hair cells"
     ],
     "correctAnswer": 3,
-    "explanation": "• Noise-induced hearing loss (NIHL) primarily damages the outer hair cells of the organ of Corti, starting in the basal turn of the cochlea.\n• Outer hair cells are more susceptible to acoustic trauma than inner hair cells.\n• Audiometry typically reveals an acoustic dip or 'boiler's notch' at 4000 Hz."
+    "explanation": "â€¢ Noise-induced hearing loss (NIHL) damages the outer hair cells, starting in the basal turn of the cochlea.\nâ€¢ Outer hair cells are affected before the inner hair cells.\nâ€¢ Audiogram in NIHL shows a typical acoustic dip or boiler's notch at 4000 Hz."
   },
   {
     "id": 7,
@@ -83,11 +84,11 @@
       "Bacteria"
     ],
     "correctAnswer": 0,
-    "explanation": "• Rhinosporidium seeberi is not a classic fungus, but rather belongs to the DRIPs clade of aquatic protistan parasites (Ichthyosporea).\n• It causes rhinosporidiosis, characterized by painless, friable, vascular polypoid masses (mulberry mass) typically involving the nasal mucosa.\n• Diagnosis is confirmed by demonstrating sporangia in a nasal smear or biopsy."
+    "explanation": "â€¢ Rhinosporidium seeberi is classified as a human pathogen from the DRIPs clade, a novel clade of aquatic protistan parasites (Ichthyosporea).\nâ€¢ It causes a granulomatous disease called rhinosporidiosis, characterized by a red vascular mulberry mass and recurrent epistaxis.\nâ€¢ Treatment consists of surgical excision and postoperative dapsone."
   },
   {
     "id": 8,
-    "question": "Which of the following is not ligated for the control of epistaxis",
+    "question": "Which of the following is not ligated for the control of epistaxis\n3190",
     "options": [
       "Internal carotid artery",
       "Anterior ethmoidal artery",
@@ -95,7 +96,7 @@
       "External carotid artery"
     ],
     "correctAnswer": 0,
-    "explanation": "• The internal carotid artery is never ligated for epistaxis due to unacceptably high rates of cerebral complications and mortality.\n• Treatment steps include conservative measures (Trotter's method), nasal packing, and selective vessel ligation such as sphenopalatine or maxillary artery ligation."
+    "explanation": "â€¢ The internal carotid artery is not ligated in epistaxis control due to high cerebral complications and high mortality.\nâ€¢ Sequential ligation steps for uncontrolled bleeding include transnasal endoscopic sphenopalatine artery ligation, maxillary artery ligation, and external carotid artery ligation.\nâ€¢ Anterior and posterior ethmoidal arteries are ligated if the bleeding site is above the middle turbinate."
   },
   {
     "id": 9,
@@ -107,6 +108,6 @@
       "Acute epiglottitis"
     ],
     "correctAnswer": 1,
-    "explanation": "• Chronic progressive hoarseness followed by respiratory distress in a young child strongly suggests juvenile respiratory papillomatosis.\n• It is caused by human papillomavirus (HPV) types 6 and 11, presenting with multiple wart-like grape-like lesions on the vocal cords.\n• Croup and acute epiglottitis present with acute, rapidly progressive upper airway obstruction rather than a 3-month history of hoarseness."
+    "explanation": "â€¢ Chronic hoarseness for 3 months with progressive respiratory distress points towards respiratory papillomatosis (juvenile papillomatosis).\nâ€¢ It is the most common respiratory tract neoplasm in children, caused by HPV types 6 and 11.\nâ€¢ Direct laryngoscopy shows grape-like projections on the glottic area.\nâ€¢ Croup and acute epiglottitis present with acute upper airway obstruction, while vocal nodules do not typically cause respiratory distress."
   }
 ]

@@ -9,8 +9,8 @@
       "Hyperparathyroidism"
     ],
     "correctAnswer": 3,
-    "explanation": "• The clinical scenario and X-ray showing diffuse calcification of both kidneys are indicative of nephrocalcinosis.\n• Nephrocalcinosis is the deposition of calcium in the kidney parenchyma or tubules seen in conditions causing hypercalcemia, such as hyperparathyroidism.\n• Clinical features of hyperparathyroidism include subperiosteal bone resorption, salt and pepper skull, recurrent renal stones, and nephrocalcinosis.",
-    "image": "/images/pyqs/ch208_fig1.png"
+    "explanation": "• The given clinical scenario and X-ray showing diffuse calcification of both kidneys are suggestive of nephrocalcinosis which is seen in hyperparathyroidism.\n• Nephrocalcinosis is the deposition of calcium in the kidney parenchyma or tubules which is seen in conditions causing hypercalcemia like hyperparathyroidism.",
+    "image": "/images/pyqs/ch208_q1.png"
   },
   {
     "id": 2,
@@ -22,8 +22,8 @@
       "Phrygian cap"
     ],
     "correctAnswer": 3,
-    "explanation": "• The ultrasound examination of the gallbladder shows a Phrygian cap, which is a normal anatomical variant.\n• It occurs when the fundus of the gallbladder folds on itself or is separated by an apparent septum due to wall folding.\n• It is an incidental finding seen on CT, MRI, or ultrasound and causes no symptoms.",
-    "image": "/images/pyqs/ch208_fig2.png"
+    "explanation": "• The ultrasound examination of the gallbladder shows a Phrygian cap. It is a normal anatomical variant.\n• Phrygian cap refers to an anatomical variant of the gallbladder, where, the fundus of the gallbladder folds on itself, or is separated from the body by a partial or complete septum.",
+    "image": "/images/pyqs/ch208_q2.png"
   },
   {
     "id": 3,
@@ -35,7 +35,7 @@
       "Klinefelter syndrome"
     ],
     "correctAnswer": 0,
-    "explanation": "• The banana sign on USG is an abnormal anterior curvature of the cerebellum along with effacement of the cisterna magna.\n• It is characteristically seen in spina bifida and is associated with Arnold-Chiari malformation.\n• Spina bifida is a congenital neural tube defect commonly diagnosed prenatally using signs like the banana sign and lemon sign."
+    "explanation": "• The banana sign on USG is seen in spina bifida.\n• Banana sign is an abnormal anterior curvature of the cerebellum along with effacement of the cisterna magna that produces this appearance. It is seen in spina bifida and is also associated with Arnold-Chiari malformation."
   },
   {
     "id": 4,
@@ -47,8 +47,8 @@
       "6th and 7th rib"
     ],
     "correctAnswer": 3,
-    "explanation": "• The given X-ray demonstrates a fracture of the 6th and 7th ribs.\n• Ribs appear as light grey strips in a chest X-ray; anterior parts are more oblique, while posterior parts are more horizontal and articulate with vertebrae.",
-    "image": "/images/pyqs/ch208_fig3.png"
+    "explanation": "• The given X-ray shows the fracture of the 6th and 7th rib.\n• In the chest X-ray, ribs appear as light grey strips. The anterior part of the rib is more oblique and the medial part cannot be demonstrable as it ends with costal cartilage.",
+    "image": "/images/pyqs/ch208_q4.png"
   },
   {
     "id": 5,
@@ -60,11 +60,11 @@
       "Guided biopsy can be done"
     ],
     "correctAnswer": 0,
-    "explanation": "• Mammography remains the primary screening tool for breast cancer and can detect mammographically undetectable or clinically non-palpable breast masses.\n• Ultrasound cannot be used as the primary screening tool for mammographically occult non-palpable masses.\n• USG advantages include utility in young females with dense breasts, differentiation of solid vs cystic lesions, and guidance during biopsies."
+    "explanation": "• USG cannot be used for screening mammographically undetectable clinically nonpalpable breast mass. Although ultrasound has its advantages in certain scenarios, mammography remains the primary screening tool for breast tumor detection.\n• Advantages of USG over mammography include utility in pregnant/young women with dense breasts, differentiation between solid and cystic lesions, and guidance for breast biopsy procedures."
   },
   {
     "id": 6,
-    "question": "An MRCP image is shown below. Among the following, what is the most likely diagnosis?",
+    "question": "An MRCP image is shown below. Which among the following is the most likely diagnosis?",
     "options": [
       "Choledocholithiasis",
       "Cholecystitis",
@@ -72,8 +72,8 @@
       "Malignancy"
     ],
     "correctAnswer": 0,
-    "explanation": "• The MRCP image shows multiple round filling defects within the common bile duct, which are indicative of choledocholithiasis.\n• Choledocholithiasis refers to common bile duct stones that are mostly clinically silent but can present with biliary colic and obstructive jaundice.\n• Management typically involves ERCP with sphincterotomy followed by laparoscopic cholecystectomy.",
-    "image": "/images/pyqs/ch208_fig4.png"
+    "explanation": "• The given MRCP image shows multiple round filling defects within the common bile duct indicative of choledocholithiasis.\n• Choledocholithiasis or common bile duct stones are classified based on their point of origin and are mostly clinically silent but may present with biliary colic and even obstructive jaundice.",
+    "image": "/images/pyqs/ch208_q6.png"
   },
   {
     "id": 7,
@@ -85,7 +85,8 @@
       "Patellar tendon"
     ],
     "correctAnswer": 1,
-    "explanation": "• The marked structure in the MRI of the knee joint is the posterior cruciate ligament (PCL).\n• The PCL is the primary restraint to posterior translation of the tibia on the femur throughout the entire knee range of motion.\n• It limits hyperflexion of the knee joint and prevents posterior displacement of the femur on the tibia."
+    "explanation": "• In the above given image of an MRI of the knee joint, the arrow shows the posterior cruciate ligament.\n• The posterior cruciate ligament (PCL) is the only primary restraint to posterior translation throughout the entire knee range of motion.",
+    "image": "/images/pyqs/ch208_q7.png"
   },
   {
     "id": 8,
@@ -97,6 +98,7 @@
       "Metal ball"
     ],
     "correctAnswer": 2,
-    "explanation": "• The presence of a halo sign or double ring sign on an X-ray is indicative of an ingested button battery.\n• Peripheral irregularities along the border of the object indicate potential corrosion and alkaline leakage.\n• Button batteries in the esophagus require urgent endoscopic removal because they can cause severe mucosal and full-thickness injury within hours."
+    "explanation": "• The presence of a halo sign or double ring sign is indicative of the foreign body being a button battery.\n• Button batteries are very dangerous foreign bodies that must be expediently removed because they can cause mucosal injury in 1-hour contact time and involve all layers of the oesophagus in 4 hours.",
+    "image": "/images/pyqs/ch208_q8.png"
   }
 ]

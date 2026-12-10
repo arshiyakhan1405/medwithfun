@@ -9,8 +9,8 @@
       "Piptaz plus ciprofloxacin"
     ],
     "correctAnswer": 1,
-    "explanation": "• The chest radiograph is suggestive of pneumonia requiring ICU treatment.\n• Inpatient severe pneumonia management requires a beta-lactam combined with a macrolide (e.g., ceftriaxone plus azithromycin) or a respiratory fluoroquinolone.",
-    "image": "/images/pyqs/ch223_fig1.png"
+    "explanation": "• The chest radiograph is suggestive of pneumonia. Since this patient requires treatment in an ICU setting, the drugs of choice would be ceftriaxone plus azithromycin.\n• Appropriate antibiotics for Pseudomonas aeruginosa or MRSA are to be added if there is a history of prior isolation from respiratory samples.",
+    "image": "/images/pyqs/ch223_q1.png"
   },
   {
     "id": 2,
@@ -22,19 +22,19 @@
       "1, 2, 3"
     ],
     "correctAnswer": 3,
-    "explanation": "• Vomiting and diarrhea lead to extracellular fluid volume contraction, activating the renin-angiotensin-aldosterone system (RAAS).\n• This causes hypokalemia, hypochloremia, and metabolic alkalosis.\n• Compensatory response to metabolic alkalosis involves hypoventilation leading to respiratory acidosis, not respiratory alkalosis."
+    "explanation": "• In the given clinical scenario, the patient is likely to have hypokalemia, hypochloremia and metabolic alkalosis.\n• Elevated aldosterone causes net H+ and K+ excretion from the distal tubule of the kidneys, causing hypokalemia and metabolic alkalosis.\n• Hypochloremia occurs because of loss of HCl during vomiting, and is maintained due to loss of Cl- in the kidney which accompanies increased HCO3- reabsorption.\n• In a patient with metabolic alkalosis, the compensatory mechanism should be respiratory acidosis, not respiratory alkalosis."
   },
   {
     "id": 3,
-    "question": "Order in which the following heart sounds are heard from superior to inferior on the left chest wall?",
+    "question": "Order in which the following heart sounds are heard from superior to inferior on the left side chest wall?",
     "options": [
-      "3 -> 1 -> 2",
-      "3 -> 2 -> 1",
-      "2 -> 1 -> 3",
-      "1 -> 2 -> 3"
+      "3 → 1 → 2",
+      "3 → 2 → 1",
+      "2 → 1 → 3",
+      "1 → 2 → 3"
     ],
     "correctAnswer": 3,
-    "explanation": "• The anatomical order of auscultation areas on the left chest wall from superior to inferior is: pulmonary area (2nd intercostal space), aortic area/Erb's point (3rd intercostal space), and mitral area (5th intercostal space)."
+    "explanation": "• The order of heart sounds as they are heard on the left chest wall from superior to inferior is Pulmonary (second intercostal space) → Aortic (third intercostal space) → Mitral (fifth intercostal space)."
   },
   {
     "id": 4,
@@ -46,19 +46,19 @@
       "Anti-Jo-1 antibody"
     ],
     "correctAnswer": 2,
-    "explanation": "• The clinical features indicate an overlap syndrome involving diffuse systemic sclerosis (skin thickening, Raynaud's, anti-Scl-70) and dermatomyositis/polymyositis (muscle weakness, elevated CK, perifascicular infiltration).\n• Anti-PM-Scl antibodies are characteristic and found in up to 50% of patients with polymyositis-scleroderma overlap syndrome."
+    "explanation": "• The patient has systemic sclerosis and dermatomyositis/polymyositis overlap syndrome.\n• In overlap syndromes involving polymyositis/dermatomyositis and systemic sclerosis, anti-PM-Scl antibodies are found in close to 50% of the patients.\n• Anti-centromere antibodies are seen in limited-cutaneous systemic sclerosis."
   },
   {
     "id": 5,
     "question": "During which phase of the cardiac cycle is an AR murmur likely to be heard?",
     "options": [
-      "Ventricuar ejection",
+      "Ventricular ejection",
       "Throughout cardiac cycle",
       "Isovolumetric contraction",
       "Ventricular diastole"
     ],
     "correctAnswer": 3,
-    "explanation": "• Aortic regurgitation (AR) produces an early high-pitched decrescendo diastolic murmur heard best during ventricular diastole."
+    "explanation": "• Aortic regurgitation (AR) murmur is most likely to be heard during the ventricular diastole as a high-pitched decrescendo diastolic murmur."
   },
   {
     "id": 6,
@@ -70,8 +70,8 @@
       "Monomorphic ventricular tachycardia"
     ],
     "correctAnswer": 0,
-    "explanation": "• The ECG shows broad QRS tachycardia with shifting QRS morphology and axis, characteristic of polymorphic ventricular tachycardia or Torsades de pointes.",
-    "image": "/images/pyqs/ch223_fig2.png"
+    "explanation": "• The given ECG shows broad QRS tachycardia with changing QRS morphology with every beat, which is diagnostic of polymorphic ventricular tachycardia or Torsades de pointes.",
+    "image": "/images/pyqs/ch223_q6.png"
   },
   {
     "id": 7,
@@ -83,7 +83,7 @@
       "TPE removes anti-ADAMTS13 autoantibodies and thereby increases the ADAMTS protease activity"
     ],
     "correctAnswer": 3,
-    "explanation": "• Therapeutic plasma exchange removes circulating autoantibodies against ADAMTS13, restoring its metalloprotease activity to cleave large von Willebrand factor multimers."
+    "explanation": "• Therapeutic plasma exchange (TPE) removes autoantibodies to ADAMTS13.\n• This makes the ADAMTS13 enzyme functional so it can degrade multimers of von Willebrand factor."
   },
   {
     "id": 8,
@@ -95,8 +95,8 @@
       "Normal plantar response"
     ],
     "correctAnswer": 0,
-    "explanation": "• The image demonstrates cutaneous stimulation of the sole of the foot eliciting an extensor plantar response, which corresponds to a positive Babinski sign indicative of an upper motor neuron lesion.",
-    "image": "/images/pyqs/ch223_fig3.png"
+    "explanation": "• The image shows an extensor plantar response, which is a positive Babinski sign indicative of an upper motor neuron lesion.",
+    "image": "/images/pyqs/ch223_q8.png"
   },
   {
     "id": 9,
@@ -105,10 +105,10 @@
       "RR >24/min",
       "MAP 70 mmHg",
       "Lung infiltrates >42% on CT",
-      "SpO2 <85% on room air"
+      "SpO2 < 85% on room air"
     ],
     "correctAnswer": 3,
-    "explanation": "• Severe COVID-19 pneumonia is characterized by an oxygen saturation of less than 90% on room air.\n• A respiratory rate >24/min indicates moderate disease, whereas MAP of 70 mmHg satisfies sepsis criteria."
+    "explanation": "• SpO2 < 90% on room air indicates severe COVID pneumonia.\n• A respiratory rate >24/min constitutes moderate COVID."
   },
   {
     "id": 10,
@@ -120,7 +120,7 @@
       "1, 3, 4"
     ],
     "correctAnswer": 2,
-    "explanation": "• Iron deficiency anemia is characterized by decreased serum iron, decreased transferrin saturation, increased total iron-binding capacity (TIBC), and decreased ferritin levels."
+    "explanation": "• Iron deficiency anemia (IDA) is characterized by reduced serum iron level, reduced transferrin saturation, increased total iron-binding capacity (TIBC), and reduced ferritin level."
   },
   {
     "id": 11,
@@ -132,7 +132,8 @@
       "HBsAg"
     ],
     "correctAnswer": 0,
-    "explanation": "• After clearance of HBsAg and recovery from acute Hepatitis B, anti-HBs appears and persists indefinitely in serum."
+    "explanation": "• Once HBsAg becomes undetectable in resolving hepatitis B, anti-HBs antibody starts rising in serum and remains detectable indefinitely post-recovery.",
+    "image": "/images/pyqs/ch223_q11.png"
   },
   {
     "id": 12,
@@ -144,7 +145,7 @@
       "Hypothyroidism"
     ],
     "correctAnswer": 2,
-    "explanation": "• Lewy body dementia is a progressive neurodegenerative disorder and a cause of irreversible dementia, unlike vitamin B12 deficiency, normal pressure hydrocephalus, and hypothyroidism which are reversible."
+    "explanation": "• Lewy body dementia is an irreversible neurodegenerative cause of dementia.\n• B12 deficiency, normal pressure hydrocephalus, and hypothyroidism are reversible causes of dementia."
   },
   {
     "id": 13,
@@ -156,7 +157,7 @@
       "Narcolepsy"
     ],
     "correctAnswer": 0,
-    "explanation": "• Criteria for obesity hypoventilation syndrome include obesity (BMI ≥ 30 kg/m2), daytime hypercapnia (PaCO2 ≥ 45 mmHg), and sleep-disordered breathing, typically seen alongside OSA."
+    "explanation": "• Obesity hypoventilation syndrome (OHS) requires BMI ≥30 kg/m2 and PaCO2 ≥45 mmHg indicating daytime alveolar hypoventilation."
   },
   {
     "id": 14,
@@ -168,7 +169,7 @@
       "43"
     ],
     "correctAnswer": 2,
-    "explanation": "• Anion Gap = Na+ - (Cl- + HCO3-).\n• Using standard values provided in the patient's context: 145 - (90 + 20) = 35 mEq/L."
+    "explanation": "• The anion gap is calculated as Na+ – [Cl- + HCO3-]. In this patient: 145 – (90 + 20) = 35 mEq/L."
   },
   {
     "id": 15,
@@ -176,10 +177,12 @@
     "options": [
       "Left motor cortex",
       "Left posterior parietal area",
-      "Right posterior parietal area"
+      "Right posterior parietal area",
+      "Right motor cortex"
     ],
     "correctAnswer": 2,
-    "explanation": "• Left hemispatial neglect occurs classically following a lesion in the non-dominant (right) posterior parietal cortex, which is responsible for directing attention to both sides of space."
+    "explanation": "• Left-sided hemispatial neglect is caused by a contralateral right posterior parietal area lesion since the right hemisphere directs attention to both sides while the left hemisphere directs only to the right.",
+    "image": "/images/pyqs/ch223_q15.png"
   },
   {
     "id": 16,
@@ -191,8 +194,8 @@
       "Speckled"
     ],
     "correctAnswer": 0,
-    "explanation": "• The image shows discrete speckles in interphase cells and aligned speckles in mitotic chromosome regions, characteristic of the centromeric ANA staining pattern seen in CREST syndrome.",
-    "image": "/images/pyqs/ch223_fig4.png"
+    "explanation": "• The centromeric pattern shows discrete large speckles in resting cells and alignment in the chromosome region in dividing cells, seen in limited cutaneous systemic sclerosis.",
+    "image": "/images/pyqs/ch223_q16.png"
   },
   {
     "id": 17,
@@ -204,7 +207,7 @@
       "Obstructive disease with bronchodilator reversibility"
     ],
     "correctAnswer": 3,
-    "explanation": "• FEV1/FVC < 0.7 indicates an obstructive defect. An increase in FEV1 by >12% and absolute increase >200 mL post-bronchodilator confirms reversibility."
+    "explanation": "• FEV1/FVC < 0.7 indicates an obstructive pattern, and an increase in FEV1 by ≥12% after bronchodilator confirms reversibility."
   },
   {
     "id": 18,
@@ -216,7 +219,7 @@
       "2, 3, 4, 5"
     ],
     "correctAnswer": 3,
-    "explanation": "• Subclinical acute myocarditis presents without overt cardiac symptoms but has abnormal cardiac biomarkers, ECG abnormalities, regional wall motion abnormalities, and reduced left ventricular ejection fraction."
+    "explanation": "• Subclinical acute myocarditis presents without cardiac symptoms, but features elevated cardiac biomarkers, regional wall motion abnormalities on 2D echo, abnormal ECG, and reduced LV ejection fraction."
   },
   {
     "id": 19,
@@ -228,7 +231,7 @@
       "2, 3, 4"
     ],
     "correctAnswer": 2,
-    "explanation": "• Percutaneous kidney biopsy requires tissue diagnosis, and patients are monitored for 24 hours. Hematuria and hematoma are known potential complications, while systemic amyloidosis diagnosis uses fat pad or gingival biopsies rather than being excluded."
+    "explanation": "• Focal segmental glomerulosclerosis is diagnosed via tissue biopsy, and systemic amyloidosis can be confirmed using abdominal fat pad aspirates or gingival/rectal biopsies rather than standard renal pathology requirements listed."
   },
   {
     "id": 20,
@@ -240,7 +243,7 @@
       "Blood pressure"
     ],
     "correctAnswer": 1,
-    "explanation": "• Waist circumference, not hip circumference, is part of the NCEP-ATP III criteria used to diagnose metabolic syndrome."
+    "explanation": "• Waist circumference, not hip circumference, is used for central obesity criteria in diagnosing metabolic syndrome."
   },
   {
     "id": 21,
@@ -252,7 +255,7 @@
       "Captopril"
     ],
     "correctAnswer": 3,
-    "explanation": "• ACE inhibitors (e.g., Captopril) are first-line disease-modifying agents that prevent cardiac remodeling and delay heart failure progression."
+    "explanation": "• ACE inhibitors like captopril are first-line drugs to prevent further cardiac remodeling and disease progression in heart failure."
   },
   {
     "id": 22,
@@ -264,7 +267,7 @@
       "TSH and free T4"
     ],
     "correctAnswer": 3,
-    "explanation": "• Initial biochemical evaluation of suspected thyrotoxicosis requires measuring serum TSH and free T4 levels."
+    "explanation": "• Serum TSH and free T4 levels are the essential first-line thyroid function tests to evaluate suspected hyperthyroidism."
   },
   {
     "id": 23,
@@ -276,7 +279,7 @@
       "Admit and give IV levofloxacin"
     ],
     "correctAnswer": 3,
-    "explanation": "• The patient has a CURB-65 score of 3 (confusion, tachypnea, age ≥65), indicating severe community-acquired pneumonia requiring ICU admission and intravenous respiratory fluoroquinolone therapy."
+    "explanation": "• The CURB-65 score is at least 3 (confusion, tachypnea, age ≥65), indicating severe pneumonia requiring ICU admission and intravenous respiratory quinolone therapy like levofloxacin."
   },
   {
     "id": 24,
@@ -288,7 +291,7 @@
       "Respiratory acidosis, hypoventilation, adequate metabolic compensation"
     ],
     "correctAnswer": 2,
-    "explanation": "• An elevated pCO2 (60 mmHg) with a decreased pH (7.3) confirms respiratory acidosis due to hypoventilation.\n• The bicarbonate level (28 mEq/L) reflects inadequate metabolic compensation."
+    "explanation": "• pH of 7.3 with elevated PaCO2 of 60 mmHg indicates respiratory acidosis due to hypoventilation, while serum HCO3- remaining near normal indicates inadequate metabolic compensation."
   },
   {
     "id": 25,
@@ -300,7 +303,7 @@
       "1, 2, 3, 4"
     ],
     "correctAnswer": 3,
-    "explanation": "• NSTEMI management includes dual antiplatelet therapy (DAPT), anticoagulants, beta-blockers, nitrates, and statins.\n• Thrombolytics (alteplase) are strictly contraindicated in NSTEMI."
+    "explanation": "• NSTEMI treatment includes antiplatelets, anticoagulants, nitrates, statins, and beta-blockers, but thrombolytics like alteplase are contraindicated."
   },
   {
     "id": 26,
@@ -312,7 +315,7 @@
       "Pioglitazone and lifestyle modifications"
     ],
     "correctAnswer": 0,
-    "explanation": "• The presentation is consistent with non-alcoholic fatty liver disease (NAFLD).\n• First-line management consists of lifestyle modifications and vitamin E."
+    "explanation": "• For non-alcoholic fatty liver disease (NAFLD) with elevated transaminases and steatosis, first-line management consists of lifestyle modifications and vitamin E."
   },
   {
     "id": 27,
@@ -324,7 +327,7 @@
       "Chronic HBV infection - inactive carrier"
     ],
     "correctAnswer": 2,
-    "explanation": "• Non-reactive HBsAg and IgM anti-HBc indicate past resolved HBV infection, with persistence of protective antibodies."
+    "explanation": "• A negative HBsAg combined with specific past-infection marker profiles indicates remote resolved hepatitis B virus infection."
   },
   {
     "id": 28,
@@ -336,8 +339,8 @@
       "Bronchiectasis"
     ],
     "correctAnswer": 3,
-    "explanation": "• The spirometry loop shows reduced FVC and FEV1/FVC < 70%, diagnostic of an obstructive lung disease such as bronchiectasis.",
-    "image": "/images/pyqs/ch223_fig5.png"
+    "explanation": "• The spirometry graph displaying a reduced FEV1/FVC ratio (<70%) indicates an obstructive lung disorder such as bronchiectasis.",
+    "image": "/images/pyqs/ch223_q28.png"
   },
   {
     "id": 29,
@@ -349,7 +352,7 @@
       "Testicular cancer"
     ],
     "correctAnswer": 3,
-    "explanation": "• Testicular cancer carries a low recurrence risk (0-10%) following organ transplantation compared to renal cell carcinoma, breast cancer, and melanoma, making it a relative exception."
+    "explanation": "• Testicular cancer carries a low recurrence risk following organ transplantation, making it a relative non-contraindication compared to renal carcinoma, breast carcinoma, and melanoma."
   },
   {
     "id": 30,
@@ -361,7 +364,7 @@
       "Metabolic alkalosis"
     ],
     "correctAnswer": 0,
-    "explanation": "• Emergency indications of dialysis include severe uremic symptoms, fluid overload, and severe metabolic acidosis with significantly elevated BUN and creatinine."
+    "explanation": "• Severe metabolic acidosis accompanied by elevated BUN and creatinine with uremic symptoms represents a clear emergent indication for hemodialysis (AEIOU criteria)."
   },
   {
     "id": 31,
@@ -369,12 +372,12 @@
     "options": [
       "First degree heart block",
       "Third degree heart block",
-      "Wenckebach heart block",
+      "Wenckeback heart block",
       "Mobitz type 2 block"
     ],
     "correctAnswer": 3,
-    "explanation": "• The ECG reveals regular PR intervals accompanied by intermittent dropped QRS complexes, which is characteristic of Mobitz Type II second-degree AV block.",
-    "image": "/images/pyqs/ch223_fig6.png"
+    "explanation": "• The ECG shown above shows regular PR intervals with a sudden dropped beat. This indicates a second-degree atrioventricular block, Mobitz type 2.\n• Mobitz type 2 occurs in the distal or infra-His conduction system and is often associated with intraventricular conduction delays.\n• It is characterized by an intermittent failure of conduction of the P wave without any change in the preceding impulses. On ECG there is a fixed PR interval and missed QRS.",
+    "image": "/images/pyqs/ch223_q31.png"
   },
   {
     "id": 32,
@@ -386,7 +389,7 @@
       "Diet, Exercise, Lifestyle modification"
     ],
     "correctAnswer": 1,
-    "explanation": "• Management of hypertension in diabetes requires lifestyle modifications combined with antihypertensive medication (such as a calcium channel blocker like amlodipine).\n• Prazosin is contraindicated due to dizziness/orthostatic hypotension."
+    "explanation": "• In this patient with diabetes mellitus with new-onset hypertension, he should be advised conservative measures along with amlodipine for controlling his blood pressure.\n• Patients with co-existing hypertension and diabetes are at increased risk of cardiovascular events, thus blood pressure should be adequately controlled regardless of ASCVD 10-year risk.\n• Prazosin would be contraindicated in this patient due to his history of dizziness as it can cause orthostatic hypotension."
   },
   {
     "id": 33,
@@ -398,7 +401,7 @@
       "i, ii, iv, v"
     ],
     "correctAnswer": 3,
-    "explanation": "• Newly diagnosed diabetes requires comprehensive initial complication screening including HbA1c, urine albumin-creatinine ratio, dilated fundoscopy, and ECG evaluation."
+    "explanation": "• This patient presenting with increased thirst (polydipsia), increased urination (polyuria), and a random blood sugar of 205 makes a diagnosis of type 2 diabetes mellitus likely.\n• For a newly diagnosed case of diabetes, patients need to undergo other investigations to check for systemic progression of disease, including HbA1c, Urine albumin creatinine ratio, Fundoscopy, and ECG.\n• HbA1c estimates glycemic control over the last 3 months, urine albumin creatinine ratio checks for diabetic kidney disease, dilated fundoscopy rules out retinopathy, and ECG rules out LV hypertrophy and checks for electrolyte abnormalities."
   },
   {
     "id": 34,
@@ -410,7 +413,7 @@
       "DCM"
     ],
     "correctAnswer": 2,
-    "explanation": "• Cove-type ST-segment elevation in precordial leads V1-V3 paired with syncope in a young patient is pathognomonic of Brugada syndrome."
+    "explanation": "• A given clinical scenario of nocturnal chest pain and a history of syncope in a young kid along with ECG findings of coved ST-segment elevation of V1-V3 points towards the diagnosis of Brugada syndrome.\n• Brugada syndrome is an inherited sodium channelopathy (SCN5A mutation) and is most commonly seen in Southeast Asian males.\n• This syndrome is characterized by an increased risk for sudden cardiac death due to polymorphic ventricular tachyarrhythmias, with an implantable cardioverter-defibrillator being the treatment of choice."
   },
   {
     "id": 35,
@@ -422,7 +425,7 @@
       "Von Willebrand Disease"
     ],
     "correctAnswer": 3,
-    "explanation": "• Von Willebrand disease is predominantly an autosomal dominant inherited bleeding disorder, whereas hemophilias (Factors VIII and IX deficiencies) are X-linked recessive."
+    "explanation": "• This patient's clinical features are suggestive of von Willebrand disease, which is caused by a deficiency of the von Willebrand factor.\n• Von Willebrand disease is the most common inherited bleeding disorder in humans and is usually transmitted as an autosomal dominant disorder.\n• Factor X, VIII, and IX deficiencies are all causes of hemophilias which are X-linked conditions."
   },
   {
     "id": 36,
@@ -434,7 +437,7 @@
       "Addisons disease"
     ],
     "correctAnswer": 0,
-    "explanation": "• Post-adrenalectomy development of a corticotroph pituitary adenoma causing hyperpigmentation and visual field deficits describes Nelson syndrome."
+    "explanation": "• The clinical scenario of hyperpigmentation, history of adrenalectomy, and visual deficits indicating a probable pituitary adenoma points to the diagnosis of Nelson's syndrome.\n• Nelson's syndrome is a rare complication of total bilateral adrenalectomy (TBA) used to control hypercortisolism in Cushing's disease when resection of the primary tumor is not possible.\n• The loss of feedback inhibition increases CRH and ACTH-secreting corticotroph cells, causing enlargement of the original pituitary tumor or formation of a new one, presenting with hyperpigmentation, excessive ACTH secretion, and corticotroph adenoma."
   },
   {
     "id": 37,
@@ -446,8 +449,8 @@
       "Cushings syndrome"
     ],
     "correctAnswer": 2,
-    "explanation": "• Mandibular enlargement, prognathism, and acral bony overgrowth are clinical hallmarks of acromegaly resulting from growth hormone hypersecretion.",
-    "image": "/images/pyqs/ch223_fig7.png"
+    "explanation": "• The clinical image of a man with mandibular enlargement, prognathism (protrusion of jaw), and jaw malocclusion suggests the diagnosis of acromegaly.\n• Acromegaly is a result of growth hormone hypersecretion due to a pituitary adenoma after the fusion of the growth plates at puberty.\n• Acral bony overgrowth manifests as frontal bossing, increased hand and foot size, mandibular enlargement, prognathism, and widened space between incisors.",
+    "image": "/images/pyqs/ch223_q37.png"
   },
   {
     "id": 38,
@@ -459,6 +462,6 @@
       "Increased fatty acid synthesis"
     ],
     "correctAnswer": 3,
-    "explanation": "• Insulin is an anabolic hormone that promotes lipogenesis and fatty acid synthesis in adipose tissue while suppressing ketogenesis and lipolysis."
+    "explanation": "• Insulin increases fatty acid synthesis in adipose tissue.\n• In adipose tissue, insulin increases glucose entry, increases fatty acid synthesis, increases glycerol phosphate synthesis, increases triglycerides deposition, activates lipoprotein lipase, and increases K+ uptake while inhibiting hormone-sensitive lipase."
   }
 ]

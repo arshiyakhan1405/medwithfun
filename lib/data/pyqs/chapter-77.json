@@ -9,7 +9,7 @@
       "RBC 20-22°C, FFP below -30°C, Platelet 2-6 °C"
     ],
     "correctAnswer": 1,
-    "explanation": "• Whole blood and RBCs are stored at 2-6°C.\n• Platelets are stored at 20-24°C.\n• Fresh frozen plasma (FFP) is stored at -30°C or lower."
+    "explanation": "• The recommended storage temperatures of different blood components are: Whole blood and red blood cells: 2–6°C\n• Fresh frozen plasma: -30°C or lower\n• Cryoprecipitate: Below -30°C\n• Platelet: 20–24°C"
   },
   {
     "id": 2,
@@ -21,7 +21,7 @@
       "PTAH"
     ],
     "correctAnswer": 1,
-    "explanation": "• Alcian blue is a specialized histochemical stain used to identify and stain acid mucins and acidic polysaccharides in tissue sections."
+    "explanation": "• Acid mucin is stained by Alcian blue."
   },
   {
     "id": 3,
@@ -33,7 +33,7 @@
       "Mast Cell"
     ],
     "correctAnswer": 3,
-    "explanation": "• Toluidine blue is a metachromatic stain used to identify mast cells.\n• It stains mast cell granules violet or purple against a blue background."
+    "explanation": "• Toluidine blue is the special stain for mast cells.\n• It stains the mast cells violet in a blue background.\n• Mast cells may be difficult to differentiate from lymphocytes in routine, hematoxylin, and eosin–stained sections, and special metachromatic stains (toluidine blue or Giemsa) are used to visualize their granules."
   },
   {
     "id": 4,
@@ -45,7 +45,7 @@
       "Next generation sequencing"
     ],
     "correctAnswer": 1,
-    "explanation": "• The t(11;22) translocation is characteristic of Ewing's sarcoma family of tumors.\n• Fluorescence in situ hybridization (FISH) is the optimal method for detecting this genetic rearrangement."
+    "explanation": "• t(11,22) can be best detected using fluorescence in situ hybridization (FISH).\n• t(11,22) is a characteristic translocation giving rise to Ewing's Sarcoma by fusing EWSR1 and FLI1 genes."
   },
   {
     "id": 5,
@@ -57,7 +57,7 @@
       "CD3"
     ],
     "correctAnswer": 0,
-    "explanation": "• Gamma delta T cell receptors (γδ TCRs) recognize lipid antigens presented by CD1d in an MHC-independent manner."
+    "explanation": "• A small population of mature T cells expresses another type of TCR composed of γ and δ polypeptide chains.\n• The γδ TCR recognizes lipids, and small molecules, without a requirement for display by MHC proteins."
   },
   {
     "id": 6,
@@ -69,7 +69,7 @@
       "Malignant melanoma"
     ],
     "correctAnswer": 2,
-    "explanation": "• Basal cell carcinoma is a locally aggressive tumor that is primarily locally invasive and rarely spreads via lymphatic or hematogenous routes."
+    "explanation": "• Basal cell carcinoma is a locally aggressive tumor that rarely spreads by the lymphatic route.\n• Basal cell carcinoma does not show lymphatic or hematogenous metastasis. It is primarily locally invasive."
   },
   {
     "id": 7,
@@ -81,7 +81,7 @@
       "It should be completed within 6 hours of receiving from the blood bank."
     ],
     "correctAnswer": 1,
-    "explanation": "• Blood components received from a blood bank must be completely transfused within 4 hours of release to prevent bacterial proliferation at room temperature."
+    "explanation": "• Blood received from blood bank should be completely transfused within 4 hours of receiving.\n• Infusion of a unit for longer than 4 hours is not recommended, as there is a risk of bacterial proliferation because the opened unit is at room temperature."
   },
   {
     "id": 8,
@@ -93,8 +93,8 @@
       "Mesothelioma"
     ],
     "correctAnswer": 0,
-    "explanation": "• Occupational history of lung fibrosis with pleural thickening and the presence of typical golden-brown, beaded asbestos bodies confirms the diagnosis of asbestosis.",
-    "image": "/images/pyqs/ch77_fig1.png"
+    "explanation": "• This clinical scenario and image showing typical asbestos bodies are suggestive of asbestosis.\n• Asbestos bodies are golden brown, fusiform, or beaded rods with a translucent center, consisting of asbestos fibers coated with an iron-containing proteinaceous material.",
+    "image": "/images/pyqs/ch77_q8.png"
   },
   {
     "id": 9,
@@ -106,7 +106,7 @@
       "Splenic B-cell lymphoma/leukemia"
     ],
     "correctAnswer": 1,
-    "explanation": "• B-lymphoblastic leukemia/lymphoma with hypodiploidy is a distinct and definitive entity, whereas others like natural killer cell LBL and AML with RUNX1 mutation were initially categorized as provisional entities."
+    "explanation": "• B-lymphoblastic leukemia/lymphoma is not a provisional entity under the WHO 2016 Classification of Hematopoietic and Lymphoid Tumors.\n• Natural killer cell lymphoblastic leukemia/lymphoma, AML with mutated RUNX1, and Splenic B cell lymphoma/leukemia are included as provisional entities."
   },
   {
     "id": 10,
@@ -118,8 +118,8 @@
       "Tuberculosis"
     ],
     "correctAnswer": 1,
-    "explanation": "• The biopsy shows classic cytomegalic pneumocytes with large intranuclear basophilic inclusions surrounded by a clear halo (owl's eye appearance), diagnostic of CMV pneumonia in an immunocompromised patient.",
-    "image": "/images/pyqs/ch77_fig2.png"
+    "explanation": "• The given image shows a cytomegalic pneumocyte containing characteristic intranuclear basophilic inclusion surrounded by a clear halo known as owl’s eye appearance, suggestive of cytomegalovirus (CMV) pneumonia.",
+    "image": "/images/pyqs/ch77_q10.png"
   },
   {
     "id": 11,
@@ -131,7 +131,7 @@
       "Plasma membrane remains intact"
     ],
     "correctAnswer": 3,
-    "explanation": "• During apoptosis, the plasma membrane remains intact as cells fragment into apoptotic bodies, thereby avoiding adjacent inflammation."
+    "explanation": "• Apoptotic cells break up into fragments called apoptotic bodies which have intact plasma membrane.\n• Hence, they are subjected to phagocytosis without eliciting inflammation.\n• Necrosis involves enzymatic digestion, adjacent inflammation, and karyolysis."
   },
   {
     "id": 12,
@@ -143,7 +143,7 @@
       "Yellow"
     ],
     "correctAnswer": 1,
-    "explanation": "• Sodium fluoride acts as a glycolysis inhibitor and is used in grey-topped collection tubes primarily for blood glucose and alcohol estimations."
+    "explanation": "• Sodium fluoride is present in the grey coloured tube.\n• Sodium fluoride inhibits glycolysis and is used for the estimation of blood glucose and alcohol."
   },
   {
     "id": 13,
@@ -155,8 +155,8 @@
       "Amoebic autophagy"
     ],
     "correctAnswer": 1,
-    "explanation": "• Emperipolesis is the phenomenon where intact cells (such as lymphocytes or neutrophils) are engulfed and reside within the cytoplasm of another host cell without being destroyed.",
-    "image": "/images/pyqs/ch77_fig3.png"
+    "explanation": "• The image shows the phenomenon of emperipolesis, where intact hematopoietic cells are seen within the cytoplasm of the host cell without any damage.",
+    "image": "/images/pyqs/ch77_q13.png"
   },
   {
     "id": 14,
@@ -168,8 +168,8 @@
       "Castleman disease"
     ],
     "correctAnswer": 3,
-    "explanation": "• Histopathology showing atrophic germinal centers with onionskin mantle zones and penetrating blood vessels (lollipop appearance) is characteristic of Castleman disease.",
-    "image": "/images/pyqs/ch77_fig4.png"
+    "explanation": "• The given clinical scenario and histopathological image showing follicular hyperplasia of lymph nodes are suggestive of Castleman disease.\n• Features include atrophic germinal centers with radially penetrating blood vessels (lollipop appearance) and onion skin mantle zones.",
+    "image": "/images/pyqs/ch77_q14.png"
   },
   {
     "id": 15,
@@ -181,7 +181,7 @@
       "Cytokeratin"
     ],
     "correctAnswer": 3,
-    "explanation": "• Cytokeratin is an epithelial marker (useful for carcinomas or thymomas) and is not used as a diagnostic marker for acute lymphoblastic leukemia."
+    "explanation": "• Cytokeratin is not a marker of acute lymphoblastic leukemia (ALL); it is an epithelial cell marker for thymoma.\n• Tdt, CD1a, and CD3 are markers of ALL."
   },
   {
     "id": 16,
@@ -193,7 +193,7 @@
       "Neutrophils and eosinophils only"
     ],
     "correctAnswer": 2,
-    "explanation": "• Antibody-dependent cellular cytotoxicity is mediated by multiple effector cells including Natural Killer (NK) cells, neutrophils, and eosinophils via Fc receptors bound to IgG or IgE."
+    "explanation": "• Antibody-dependent cellular cytotoxicity (ADCC) is mediated by NK cells, neutrophils and eosinophils.\n• Effector cells bind to the target via Fc receptors and cell lysis proceeds without phagocytosis."
   },
   {
     "id": 17,
@@ -205,8 +205,8 @@
       "Lupus nephritis"
     ],
     "correctAnswer": 3,
-    "explanation": "• Granular staining for multiple immunoglobulin classes and complement components (IgG, IgA, IgM, C1q, C3) is known as the 'full-house effect' and is diagnostic of lupus nephritis.",
-    "image": "/images/pyqs/ch77_fig5.png"
+    "explanation": "• The immunofluorescence staining showing positive staining for fibrinogen, IgG, IgA, IgM, C1q, C3, lambda chain, and kappa light chain is known as the full-house effect, seen in lupus nephritis.",
+    "image": "/images/pyqs/ch77_q17.png"
   },
   {
     "id": 18,
@@ -218,7 +218,7 @@
       "Manoreceptor"
     ],
     "correctAnswer": 0,
-    "explanation": "• Inflammasomes play a critical role in sensing cellular stress, mediating pyroptosis, and clearing necrotic or damaged cellular components."
+    "explanation": "• Inflammasomes are involved in pyroptosis and the recognition and clearance of necrotic cells / infected cells."
   },
   {
     "id": 19,
@@ -230,7 +230,7 @@
       "A"
     ],
     "correctAnswer": 1,
-    "explanation": "• AB plasma contains no anti-A or anti-B antibodies, making it the universal plasma donor suitable for emergency transfusion when the recipient's blood group is unknown."
+    "explanation": "• Fresh Frozen Plasma (FFP) from AB blood group can be given to this patient as it is the universal plasma donor (AB plasma does not contain antibodies against antigens on RBCs)."
   },
   {
     "id": 20,
@@ -242,7 +242,7 @@
       "p53"
     ],
     "correctAnswer": 3,
-    "explanation": "• p53 is a well-known tumor suppressor gene, whereas RAS, RET, and BRAF are established proto-oncogenes linked to thyroid carcinomas."
+    "explanation": "• p53 is a tumor-suppressor gene and not an oncogene.\n• RAS, RET, and BRAF are proto-oncogenes implicated in various thyroid carcinomas."
   },
   {
     "id": 21,
@@ -254,7 +254,7 @@
       "Golgi body transport disorder"
     ],
     "correctAnswer": 1,
-    "explanation": "• NARP (Neuropathy, Ataxia, and Retinitis Pigmentosa) syndrome is caused by point mutations in the mitochondrial ATPase-6 gene, classifying it as a mitochondrial function disorder."
+    "explanation": "• NARP syndrome (Neuropathy Ataxia Retinitis Pigmentosa syndrome) is described as a mitochondrial function disorder due to a point mutation of the mitochondrial ATPase-6 gene."
   },
   {
     "id": 22,
@@ -266,6 +266,6 @@
       "Webbing of neck is associated with higher risk of cardiac anomalies"
     ],
     "correctAnswer": 3,
-    "explanation": "• In Turner's syndrome, physical findings such as the webbing of the neck (often secondary to cystic hygroma) are strongly correlated with an increased risk of congenital cardiovascular anomalies."
+    "explanation": "• In Turner's syndrome, webbing of the neck is associated with a higher risk of cardiac anomalies."
   }
 ]

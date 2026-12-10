@@ -3,13 +3,14 @@
     "id": 1,
     "question": "Nucleus pulposus is derived from ____________.",
     "options": [
-      "notochord",
-      "ectoderm",
-      "endoderm",
-      "intraembryonic mesoderm"
+      "1",
+      "2",
+      "3",
+      "4"
     ],
     "correctAnswer": 0,
-    "explanation": "• The nucleus pulposus is derived from the embryonic notochord.\n• Other structures listed correspond to ectoderm (2), endoderm (3), and intraembryonic mesoderm (4)."
+    "explanation": "• Nucleus pulposus is derived from the notochord (marked as 1).\n• The other labelled structures are 2 - Ectoderm, 3 - Endoderm, 4 - Intraembryonic mesoderm.",
+    "image": "/images/pyqs/ch1_q1.png"
   },
   {
     "id": 2,
@@ -21,8 +22,8 @@
       "Amygdala"
     ],
     "correctAnswer": 0,
-    "explanation": "• The arrow indicates the fornix.\n• It arises from the hippocampus and ends in the mamillary body of the hypothalamus.\n• The fornix is an example of an association fiber and is supplied by the anterior cerebral artery.",
-    "image": "/images/pyqs/ch1_fig1.png"
+    "explanation": "• The arrow indicates the fornix.\n• It arises from the hippocampus and ends in the mamillary body of the hypothalamus.\n• Fornix is an example of association fiber and is supplied by the anterior cerebral artery.",
+    "image": "/images/pyqs/ch1_q2.png"
   },
   {
     "id": 3,
@@ -34,8 +35,8 @@
       "Retraction"
     ],
     "correctAnswer": 0,
-    "explanation": "• The marked muscle is the lateral pterygoid, whose primary function is depression of the mandible (opening of the mouth).\n• Bilateral contraction causes jaw opening, whereas protrusion involves both medial and lateral pterygoid muscles.",
-    "image": "/images/pyqs/ch1_fig2.png"
+    "explanation": "• The muscle marked in the image is the lateral pterygoid muscle and its primary function is depression of the mandible (opening of the mouth).\n• Bilateral contraction of the lateral pterygoid alone causes depression of the mandible, whereas protrusion results from bilateral contraction of both medial and lateral pterygoid muscles.",
+    "image": "/images/pyqs/ch1_q3.png"
   },
   {
     "id": 4,
@@ -47,11 +48,12 @@
       "D"
     ],
     "correctAnswer": 0,
-    "explanation": "• The mandibular nerve passes through the foramen ovale (marked as A).\n• Foramen spinosum is marked as B, internal acoustic meatus as C, and jugular foramen as D."
+    "explanation": "• The mandibular nerve passes through the foramen ovale which is marked as A.\n• B represents Foramen spinosum.\n• C represents Internal acoustic meatus.\n• D represents Jugular foramen.",
+    "image": "/images/pyqs/ch1_q4.png"
   },
   {
     "id": 5,
-    "question": "The structure marked with the asterisk in the electron micrograph indicates ____________.",
+    "question": "The structure marked with the asterisk in the electron micrograph indicates _____________.",
     "options": [
       "Mitochondria",
       "Golgi bodies",
@@ -59,7 +61,8 @@
       "Ribosomes"
     ],
     "correctAnswer": 2,
-    "explanation": "• The structure marked with the asterisk represents presynaptic secretory vesicles.\n• The arrowhead indicates postsynaptic density.\n• Secretory vesicles are synthesized by neurons and are involved in electrochemical signaling."
+    "explanation": "• The structure marked with the asterisk in the electron micrograph indicates presynaptic secretory vesicles.\n• The structure marked with the arrowhead is postsynaptic density.\n• Secretory vesicles are synthesized by neurons and are involved in electrochemical signalling.",
+    "image": "/images/pyqs/ch1_q5.png"
   },
   {
     "id": 6,
@@ -71,7 +74,8 @@
       "D"
     ],
     "correctAnswer": 1,
-    "explanation": "• The structure marked B represents the lateral pterygoid muscle, which is responsible for opening the mouth.\n• Structure A is the temporalis, C is the masseter, and D is the medial pterygoid."
+    "explanation": "• The structure marked B represents the lateral pterygoid muscle which is responsible for the opening of the mouth.\n• A represents Temporalis.\n• C represents Masseter.\n• D represents Medial pterygoid.",
+    "image": "/images/pyqs/ch1_q6.png"
   },
   {
     "id": 7,
@@ -83,7 +87,8 @@
       "Middle meningeal artery"
     ],
     "correctAnswer": 0,
-    "explanation": "• The marked foramen is the superior orbital fissure, through which the abducens nerve (CN VI) passes.\n• Spinal accessory nerve passes through the foramen magnum, ophthalmic artery through the optic canal, and middle meningeal artery through the foramen spinosum."
+    "explanation": "• The marked foramen is the superior orbital fissure and the abducens nerve passes through it.\n• The abducens nerve enters the orbit through the superior orbital fissure within the common tendinous ring to supply the lateral rectus.",
+    "image": "/images/pyqs/ch1_q7.png"
   },
   {
     "id": 8,
@@ -95,7 +100,7 @@
       "Ellipsoid"
     ],
     "correctAnswer": 0,
-    "explanation": "• The talocalcaneonavicular joint is classified as a ball-and-socket joint.\n• The ball part is formed by the head of the talus, while the socket is formed by the navicular, calcaneus, and plantar calcaneonavicular (spring) ligament."
+    "explanation": "• The talocalcaneonavicular joint is a ball and socket joint.\n• The ball part is formed by the rounded head of the talus.\n• The socket is formed by the posterior surface of the navicular, anterior articular surface of the calcaneus, and upper surface of the plantar calcaneonavicular ligament."
   },
   {
     "id": 9,
@@ -107,7 +112,8 @@
       "Optic chiasma"
     ],
     "correctAnswer": 2,
-    "explanation": "• The structure marked A is the splenium of the corpus callosum.\n• Fibers from the splenium form the forceps major and arch backward into the occipital lobe (striate cortex)."
+    "explanation": "• The structure marked A is the splenium of the corpus callosum and it is connected to the striate cortex.\n• Fibers from the splenium form the forceps major and arch backward into the occipital lobe.",
+    "image": "/images/pyqs/ch1_q9.png"
   },
   {
     "id": 10,
@@ -119,7 +125,7 @@
       "Sympathetic Chain"
     ],
     "correctAnswer": 2,
-    "explanation": "• The inferior vena cava passes through the central tendon of the diaphragm at the vertebral level T8.\n• The oesophagus and vagus nerves pass through the esophageal hiatus at T10."
+    "explanation": "• The inferior vena cava passes through the central tendon of the diaphragm."
   },
   {
     "id": 11,
@@ -131,7 +137,7 @@
       "Linear"
     ],
     "correctAnswer": 0,
-    "explanation": "• Individually, the left or right trapezius muscle is broad, flat, and triangular in shape.\n• Together, both sides form a diamond shape, hence the name \"trapezius\"."
+    "explanation": "• Trapezius is a broad, flat and triangular muscle when considered on the left or right side.\n• When considered together on both sides, it is diamond-shaped."
   },
   {
     "id": 12,
@@ -143,7 +149,7 @@
       "Present medial to white rami communicantes"
     ],
     "correctAnswer": 2,
-    "explanation": "• Grey rami communicantes contain postganglionic fibers, not preganglionic fibers.\n• They are unmyelinated and return from sympathetic chain ganglia to join spinal nerves."
+    "explanation": "• Grey rami communicantes contain postganglionic fibers, not preganglionic fibers.\n• They are unmyelinated and connected to spinal nerves."
   },
   {
     "id": 13,
@@ -155,7 +161,8 @@
       "D"
     ],
     "correctAnswer": 1,
-    "explanation": "• The histological image marked 'B' represents the sebaceous gland, which is a classic example of a holocrine gland.\n• Holocrine secretion involves the complete rupture and destruction of the secretory cell."
+    "explanation": "• Image B represents the sebaceous gland, which is a type of holocrine gland.\n• Holocrine secretions are produced in the cytoplasm and released by the rupture of the plasma membrane, destroying the cell.",
+    "image": "/images/pyqs/ch1_q13.png"
   },
   {
     "id": 14,
@@ -167,7 +174,8 @@
       "D"
     ],
     "correctAnswer": 1,
-    "explanation": "• The structure marked 'C' in the embryonic image depicts the cardiac bulge/primitive heart tube region."
+    "explanation": "• The structure marked 'C' in the image depicts the heart bulge.",
+    "image": "/images/pyqs/ch1_q14.png"
   },
   {
     "id": 15,
@@ -179,7 +187,7 @@
       "Fundus of gall bladder"
     ],
     "correctAnswer": 2,
-    "explanation": "• The superior border of the epiploic foramen (foramen of Winslow) is formed by the caudate lobe of the liver.\n• Therefore, advancing instruments along its superior border risks injuring the caudate lobe."
+    "explanation": "• The superior border of the epiploic foramen (foramen of Winslow) is formed by the caudate lobe of the liver.\n• It is the structure likely to be injured in this case."
   },
   {
     "id": 16,
@@ -191,7 +199,8 @@
       "Deep nuclei of cerebellum"
     ],
     "correctAnswer": 3,
-    "explanation": "• The cells pointed by the arrow in the cerebellar cortex are Purkinje cells.\n• Purkinje cells provide the sole output of the cerebellar cortex and inhibit the deep cerebellar nuclei."
+    "explanation": "• The cells marked with the arrow are Purkinje cells of the cerebellum.\n• They send inhibitory outputs to the deep nuclei of the cerebellum.",
+    "image": "/images/pyqs/ch1_q16.png"
   },
   {
     "id": 17,
@@ -203,7 +212,8 @@
       "D"
     ],
     "correctAnswer": 2,
-    "explanation": "• The structure marked C in the image represents the conjoint tendon.\n• It is formed by the aponeurosis of the internal oblique and transversus abdominis inserting onto the pubic crest and pectineal line."
+    "explanation": "• The structure marked C is the conjoint tendon.\n• It is formed from the lower fibers of the internal oblique and the lower part of the aponeurosis of transversus abdominis, attached to the pubic crest.",
+    "image": "/images/pyqs/ch1_q17.png"
   },
   {
     "id": 18,
@@ -215,7 +225,8 @@
       "Mantle zone"
     ],
     "correctAnswer": 3,
-    "explanation": "• The marked area surrounding the germinal center is the mantle zone of a lymph node.\n• It is populated mainly by quiescent, resting B lymphocytes with condensed heterochromatin."
+    "explanation": "• The area marked in the image is the mantle zone of a lymph node.\n• It is populated mainly by quiescent B cells with condensed heterochromatic nuclei, causing deeply basophilic staining.",
+    "image": "/images/pyqs/ch1_q18.png"
   },
   {
     "id": 19,
@@ -227,7 +238,8 @@
       "4"
     ],
     "correctAnswer": 2,
-    "explanation": "• The clinical triad points to DiGeorge syndrome, caused by abnormal development of the 3rd and 4th pharyngeal pouches.\n• In the pharyngeal pouch diagram, label \"3\" represents the derivative of the 3rd pharyngeal pouch which forms the thymus."
+    "explanation": "• The clinical scenario describes DiGeorge syndrome due to defective development of the third and fourth pharyngeal pouches.\n• In the pharyngeal pouch image, '3' points to the thymus (derivative of 3rd pouch).",
+    "image": "/images/pyqs/ch1_q19.png"
   },
   {
     "id": 20,
@@ -239,7 +251,8 @@
       "D"
     ],
     "correctAnswer": 2,
-    "explanation": "• The symptoms indicate an ulnar nerve injury, typically at the elbow near the medial epicondyle (marked as C).\n• Loss of interossei action leads to a positive card test and claw hand deformity."
+    "explanation": "• The clinical situation suggests ulnar nerve injury.\n• The most likely site of injury among the options is the medial epicondyle, marked as C.",
+    "image": "/images/pyqs/ch1_q20.png"
   },
   {
     "id": 21,
@@ -251,7 +264,8 @@
       "D"
     ],
     "correctAnswer": 0,
-    "explanation": "• The part of the scapula marked as \"A\" that is palpable in the deltopectoral (infraclavicular) triangle is the coracoid process.\n• Its apex lies approximately 2.5 cm below the clavicle."
+    "explanation": "• The part of the scapula marked as 'A' is the coracoid process.\n• Its apex lies approximately 2.5 cm below the clavicle and can be palpated immediately lateral to the infraclavicular fossa.",
+    "image": "/images/pyqs/ch1_q21.png"
   },
   {
     "id": 22,
@@ -263,7 +277,8 @@
       "D"
     ],
     "correctAnswer": 0,
-    "explanation": "• The structure marked \"A\" represents the levator ani muscle, which forms the main component of the pelvic diaphragm."
+    "explanation": "• The structure marked 'A' is the levator ani muscle, which forms part of the pelvic diaphragm.",
+    "image": "/images/pyqs/ch1_q22.png"
   },
   {
     "id": 23,
@@ -275,214 +290,130 @@
       "T8,T9"
     ],
     "correctAnswer": 0,
-    "explanation": "• The cremasteric reflex has a root value of L1 and L2.\n• Its afferent limb is the femoral branch of the genitofemoral nerve and efferent limb is the genital branch."
+    "explanation": "• Cremasteric reflex is mediated by spinal segments L1 and L2.\n• It involves ipsilateral elevation of the testicle following stroking of the medial thigh."
   },
   {
     "id": 24,
-    "question": "Inferior thyroid artery is the branch of which of the following?",
+    "question": "Which of the following describes the primary action of the tensor veli palatini?",
     "options": [
-      "External carotid artery",
-      "Internal carotid artery",
-      "Thyrocervical trunk",
-      "Lingual artery"
+      "Tensors the soft palate",
+      "Elevates the soft palate",
+      "Depresses the tongue",
+      "Constricts the pharynx"
     ],
-    "correctAnswer": 2,
-    "explanation": "• The inferior thyroid artery is a major branch arising from the thyrocervical trunk of the subclavian artery."
+    "correctAnswer": 0,
+    "explanation": "• Tensor veli palatini tenses the soft palate and opens the auditory tube during swallowing."
   },
   {
     "id": 25,
-    "question": "Neurovascular bundle is absent in which compartment of the leg?",
+    "question": "Which of the following cranial nerves exits from the dorsal aspect of the brainstem?",
     "options": [
-      "Anterior compartment",
-      "Posterior compartment",
-      "Lateral compartment",
-      "None of the compartments"
+      "Trochlear nerve",
+      "Oculomotor nerve",
+      "Abducens nerve",
+      "Hypoglossal nerve"
     ],
-    "correctAnswer": 3,
-    "explanation": "• All compartments of the leg (anterior, lateral, posterior) contain associated neurovascular structures (such as anterior tibial, peroneal, and posterior tibial vessels/nerves respectively)."
+    "correctAnswer": 0,
+    "explanation": "• The trochlear nerve (CN IV) is the only cranial nerve that exits from the dorsal aspect of the brainstem."
   },
   {
     "id": 26,
-    "question": "Which of the following structures is located most anteriorly in the hilum of the lung?",
-    "options": [
-      "Pulmonary artery",
-      "Pulmonary veins",
-      "Principal bronchus",
-      "Bronchial vessels"
-    ],
-    "correctAnswer": 1,
-    "explanation": "• In the root (hilum) of both lungs, the superior pulmonary veins are the most anteriorly placed structures."
-  },
-  {
-    "id": 27,
-    "question": "Which of the following muscles is supplied by the obturator nerve?",
-    "options": [
-      "Pectineus",
-      "Biceps femoris",
-      "Gluteus maximus",
-      "Tensor fasciae latae"
-    ],
-    "correctAnswer": 0,
-    "explanation": "• Pectineus is primarily supplied by the femoral nerve, but often receives an additional branch from the obturator nerve (dual innervation). Among standard adductors, it is the classic transition muscle."
-  },
-  {
-    "id": 28,
-    "question": "The lymphatic drainage of the testes primarily goes to which of the following lymph nodes?",
-    "options": [
-      "Superficial inguinal lymph nodes",
-      "Deep inguinal lymph nodes",
-      "Para-aortic (lumbar) lymph nodes",
-      "Internal iliac lymph nodes"
-    ],
-    "correctAnswer": 2,
-    "explanation": "• Because the testes descend from the posterior abdominal wall during embryogenesis, their lymphatic drainage follows the testicular vessels directly to the para-aortic (lumbar) lymph nodes."
-  },
-  {
-    "id": 29,
-    "question": "Which nerve is most vulnerable to injury during a thyroidectomy?",
-    "options": [
-      "External laryngeal nerve",
-      "Recurrent laryngeal nerve",
-      "Hypoglossal nerve",
-      "Accessory nerve"
-    ],
-    "correctAnswer": 1,
-    "explanation": "• The recurrent laryngeal nerve runs in close proximity to the inferior thyroid artery and the posteromedial aspect of the thyroid gland, making it vulnerable during thyroid surgery."
-  },
-  {
-    "id": 30,
-    "question": "What is the primary action of the lumbricals of the hand?",
-    "options": [
-      "Flexion of metacarpophalangeal (MCP) joints and extension of interphalangeal (IP) joints",
-      "Extension of MCP joints and flexion of IP joints",
-      "Abduction of fingers",
-      "Adduction of fingers"
-    ],
-    "correctAnswer": 0,
-    "explanation": "• Lumbricals flex the fingers at the metacarpophalangeal joints while simultaneously extending the interphalangeal joints due to their insertion into the extensor expansions."
-  },
-  {
-    "id": 31,
-    "question": "Which of the following forms the floor of the anatomical snuffbox?",
-    "options": [
-      "Scaphoid and trapezium",
-      "Lunate and triquetrum",
-      "Capitate and hamate",
-      "Radius and ulna"
-    ],
-    "correctAnswer": 0,
-    "explanation": "• The floor of the anatomical snuffbox is primarily formed by the scaphoid and trapezium carpal bones."
-  },
-  {
-    "id": 32,
-    "question": "The internal jugular vein is a continuation of which venous sinus?",
-    "options": [
-      "Sigmoid sinus",
-      "Transverse sinus",
-      "Cavernous sinus",
-      "Superior sagittal sinus"
-    ],
-    "correctAnswer": 0,
-    "explanation": "• The internal jugular vein begins at the jugular foramen as the direct continuation/drainage of the sigmoid sinus."
-  },
-  {
-    "id": 33,
-    "question": "Which of the following structures passes through the lesser sciatic foramen?",
-    "options": [
-      "Tendon of obturator internus",
-      "Piriformis muscle",
-      "Sciatic nerve",
-      "Superior gluteal nerve"
-    ],
-    "correctAnswer": 0,
-    "explanation": "• The tendon of the obturator internus muscle exits the pelvis through the lesser sciatic foramen."
-  },
-  {
-    "id": 34,
-    "question": "The nerve supply of the anterior compartment of the thigh is:",
-    "options": [
-      "Femoral nerve",
-      "Obturator nerve",
-      "Sciatic nerve",
-      "Tibial nerve"
-    ],
-    "correctAnswer": 0,
-    "explanation": "• The muscles in the anterior compartment of the thigh (such as quadriceps femoris) are supplied by the femoral nerve."
-  },
-  {
-    "id": 35,
-    "question": "Which of the following is a content of the carpal tunnel?",
-    "options": [
-      "Median nerve",
-      "Ulnar nerve",
-      "Radial artery",
-      "Palmar cutaneous nerve"
-    ],
-    "correctAnswer": 0,
-    "explanation": "• The median nerve passes through the carpal tunnel along with the flexor tendons of the digits and flexor pollicis longus."
-  },
-  {
-    "id": 36,
-    "question": "The blood supply to the sinoatrial (SA) node typically comes from:",
+    "question": "The blood supply of the sinoatrial (SA) node is most commonly from:",
     "options": [
       "Right coronary artery",
       "Left anterior descending artery",
       "Left circumflex artery",
-      "Great cardiac vein"
+      "Oblique vein of left atrium"
     ],
     "correctAnswer": 0,
-    "explanation": "• In about 60% of individuals, the sinoatrial nodal artery arises as a branch of the right coronary artery."
+    "explanation": "• The SA node is most commonly supplied by the right coronary artery (in about 60-65% of individuals)."
   },
   {
-    "id": 37,
-    "question": "Which muscle acts as the key unlocker of the knee joint during knee flexion?",
+    "id": 27,
+    "question": "Which of the following structures forms the anterior wall of the inguinal canal?",
     "options": [
-      "Popliteus",
-      "Gastrocnemius",
-      "Soleus",
-      "Plantaris"
+      "Aponeurosis of external oblique",
+      "Transversalis fascia",
+      "Conjoint tendon",
+      "Internal oblique muscle"
     ],
     "correctAnswer": 0,
-    "explanation": "• The popliteus muscle laterally rotates the femur on the tibia (or medially rotates the tibia on the femur) to \"unlock\" the knee joint from full extension."
+    "explanation": "• The anterior wall of the inguinal canal is formed mainly by the aponeurosis of the external oblique muscle."
   },
   {
-    "id": 38,
-    "question": "Which of the following cranial nerves carries parasympathetic fibers to the parotid gland?",
+    "id": 28,
+    "question": "The lymphatic drainage of the testis primarily goes to which of the following lymph nodes?",
     "options": [
-      "Glossopharyngeal nerve (CN IX)",
-      "Facial nerve (CN VII)",
-      "Oculomotor nerve (CN III)",
-      "Vagus nerve (CN X)"
+      "Para-aortic lymph nodes",
+      "Superficial inguinal lymph nodes",
+      "Internal iliac lymph nodes",
+      "External iliac lymph nodes"
     ],
     "correctAnswer": 0,
-    "explanation": "• Parasympathetic preganglionic fibers destined for the parotid gland travel via the glossopharyngeal nerve (CN IX) and synapse in the otic ganglion."
+    "explanation": "• The lymphatic drainage of the testis follows its embryonic descent and primarily ascends to the para-aortic (lumbar) lymph nodes."
   },
   {
-    "id": 39,
-    "question": "What is the segmental innervation of the diaphragm?",
+    "id": 29,
+    "question": "Which muscle is the primary flexor of the elbow joint?",
     "options": [
-      "C3, C4, C5",
-      "T1 to T6",
-      "L1 to L3",
-      "C1, C2"
+      "Brachialis",
+      "Biceps brachii",
+      "Brachioradialis",
+      "Anconeus"
     ],
     "correctAnswer": 0,
-    "explanation": "• The motor and sensory supply to the diaphragm is provided by the phrenic nerve, which arises from spinal segments C3, C4, and C5 (\"C3, 4, 5 keeps the man alive\")."
+    "explanation": "• Brachialis is the primary and most powerful flexor of the elbow joint, working regardless of forearm pronation or supination."
   },
   {
-    "id": 40,
-    "question": "Which of the following arteries is the primary blood supply to the distal third of the transverse colon and descending colon?",
+    "id": 30,
+    "question": "The internal capsule carries corticospinal fibers in which of its following parts?",
     "options": [
-      "Inferior mesenteric artery",
-      "Superior mesenteric artery",
-      "Celiac trunk",
-      "Internal iliac artery"
+      "Posterior limb",
+      "Anterior limb",
+      "Genu",
+      "Retrolenticular part"
     ],
     "correctAnswer": 0,
-    "explanation": "• The hindgut structures, including the distal third of the transverse colon, descending colon, sigmoid colon, and rectum, are supplied by branches of the inferior mesenteric artery."
+    "explanation": "• The posterior limb of the internal capsule carries the corticospinal fibers descending from the motor cortex to the spinal cord."
   },
   {
-    "id": 41,
+    "id": 31,
+    "question": "Which of the following structures of the scapula is palpable in the infraclavicular fossa?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The part of the scapula marked as A in this image is palpable and it is the coracoid process.\n• The apex of the coracoid process lies approximately 2.5cm below the clavicle, immediately lateral to the infraclavicular fossa (deltopectoral triangle).\n• Hence, the coracoid process can be palpated below the clavicle."
+  },
+  {
+    "id": 32,
+    "question": "Identify the pelvic diaphragm in the picture given below.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The structure marked A is the levator ani muscle which is part of the pelvic diaphragm.\n• Other structures marked are: B - External anal sphincter, C - Internal anal sphincter, D - Pudendal canal.\n• Levator ani and ischiococcygeus form the pelvic diaphragm and delineate the lower limit of the true pelvis.\n• Levator ani is formed by Pubococcygeus, Iliococcygeus, and Puborectalis."
+  },
+  {
+    "id": 33,
+    "question": "What is the root value of cremasteric reflex?",
+    "options": [
+      "L1,L2",
+      "L3,L4",
+      "S1,S2",
+      "T8,T9"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• Cremasteric reflex is mediated by L1 and L2.\n• In this reflex, there is ipsilateral elevation of the testicle following stroking of the medial thigh.\n• Afferent pathway: Femoral branch of genitofemoral nerve.\n• Efferent pathway: Genital branch of genitofemoral nerve."
+  },
+  {
+    "id": 34,
     "question": "Nucleus pulposus is derived from ____________.",
     "options": [
       "1",
@@ -491,10 +422,10 @@
       "4"
     ],
     "correctAnswer": 0,
-    "explanation": "• Nucleus pulposus is derived from the notochord (marked as 1).\n• The other labeled structures are: 2 - Ectoderm, 3 - Endoderm, 4 - Intraembryonic mesoderm."
+    "explanation": "• Nucleus pulposus is derived from the notochord (marked as 1).\n• The other labelled structures are: 2 - Ectoderm, 3 - Endoderm, 4 - Intraembryonic mesoderm."
   },
   {
-    "id": 42,
+    "id": 35,
     "question": "What is the origin of the fibers marked by the arrow?",
     "options": [
       "Hippocampus",
@@ -503,10 +434,10 @@
       "Amygdala"
     ],
     "correctAnswer": 0,
-    "explanation": "• The arrow indicates the fornix, which arises from the hippocampus and ends in the mamillary body of the hypothalamus.\n• Fornix is an example of an association fiber and is supplied by the anterior cerebral artery."
+    "explanation": "• The arrow indicates the fornix. It arises from the hippocampus and ends in the mamillary body of the hypothalamus.\n• Fornix is an example of association fiber and is supplied by the anterior cerebral artery."
   },
   {
-    "id": 43,
+    "id": 36,
     "question": "Among the following, what is the function of the marked muscles?",
     "options": [
       "Depression",
@@ -515,10 +446,10 @@
       "Retraction"
     ],
     "correctAnswer": 0,
-    "explanation": "• The marked muscle is the lateral pterygoid muscle.\n• Its primary function is the depression of the mandible, leading to the opening of the mouth via bilateral contraction."
+    "explanation": "• The muscle marked is the lateral pterygoid muscle and its primary function is depression of the mandible (opening of the mouth).\n• Bilateral contraction of the lateral pterygoid alone causes depression of the mandible, whereas protrusion is the result of bilateral contraction of both the medial and lateral pterygoid muscles."
   },
   {
-    "id": 44,
+    "id": 37,
     "question": "Which of the marked foramen does the mandibular division of the trigeminal nerve pass through?",
     "options": [
       "A",
@@ -527,10 +458,10 @@
       "D"
     ],
     "correctAnswer": 0,
-    "explanation": "• The mandibular nerve passes through the foramen ovale, marked as A.\n• Other foramina marked include: B - Foramen spinosum, C - Internal acoustic meatus, D - Jugular foramen."
+    "explanation": "• The mandibular nerve passes through the foramen ovale which is marked as A.\n• Other foramina marked: B - Foramen spinosum, C - Internal acoustic meatus, D - Jugular foramen."
   },
   {
-    "id": 45,
+    "id": 38,
     "question": "The structure marked with the asterisk in the electron micrograph indicates _____________.",
     "options": [
       "Mitochondria",
@@ -539,6 +470,90 @@
       "Ribosomes"
     ],
     "correctAnswer": 2,
-    "explanation": "• The structure marked with an asterisk represents presynaptic secretory vesicles.\n• The structure marked with an arrowhead represents postsynaptic density.\n• Secretory vesicles are synthesized by neurons and are involved in electrochemical signaling in the brain and neuromuscular junctions."
+    "explanation": "• The structure marked with the asterisk indicates presynaptic secretory vesicles, while the structure marked with the arrowhead is postsynaptic density.\n• Secretory vesicles are synthesized by neurons and are involved in electrochemical signalling in the brain and neuromuscular junctions."
+  },
+  {
+    "id": 39,
+    "question": "In the image given below, identify the muscle responsible for the opening of the mouth.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correctAnswer": 1,
+    "explanation": "• The structure marked B represents the lateral pterygoid muscle which is responsible for the opening of the mouth.\n• Other structures marked: A - Temporalis, C - Masseter, D - Medial pterygoid."
+  },
+  {
+    "id": 40,
+    "question": "Identify the structure passing through the foramen marked.",
+    "options": [
+      "Abducens nerve",
+      "Spinal accessory nerve",
+      "Ophthalmic artery",
+      "Middle meningeal artery"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The marked foramen is the superior orbital fissure and the abducens nerve passes through it.\n• The abducens nerve runs through Dorello's canal, enters the cavernous sinus, and enters the orbit through the superior orbital fissure within the common tendinous ring to supply the lateral rectus."
+  },
+  {
+    "id": 41,
+    "question": "The talocalcaneonavicular joint is a ________type of joint.",
+    "options": [
+      "Ball and Socket",
+      "Saddle type",
+      "Plane",
+      "Ellipsoid"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The talocalcaneonavicular joint is a ball and socket joint.\n• The ball part is formed by the rounded head of the talus.\n• The socket is formed by the posterior surface of the navicular, anterior articular surface of the calcaneus, and upper surface of the plantar calcaneonavicular ligament."
+  },
+  {
+    "id": 42,
+    "question": "Which of the following is connected to the structure marked as A in the image below?",
+    "options": [
+      "Orbital cortex",
+      "Hippocampus",
+      "Striate cortex",
+      "Optic chiasma"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The structure marked A is the splenium of the corpus callosum and it is connected to the striate cortex.\n• Fibers from the splenium form the forceps major and arch backward into the occipital lobe."
+  },
+  {
+    "id": 43,
+    "question": "The structure passing through the central tendon of the diaphragm is:",
+    "options": [
+      "Oesophagus",
+      "Aorta",
+      "Inferior vena cava",
+      "Sympathetic Chain"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• The inferior vena cava passes through the central tendon of the diaphragm."
+  },
+  {
+    "id": 44,
+    "question": "Shape of Trapezius muscle is ________________",
+    "options": [
+      "Triangular",
+      "Quadrilateral",
+      "Pentagonal",
+      "Linear"
+    ],
+    "correctAnswer": 0,
+    "explanation": "• The trapezius is a broad, flat and triangular muscle when considered on a single side.\n• Considering both sides together, it is diamond shaped, hence named trapezius."
+  },
+  {
+    "id": 45,
+    "question": "All of the following are true about grey rami communicantes except:",
+    "options": [
+      "Unmyelinated",
+      "Connected to spinal nerve",
+      "Preganglionic",
+      "Present medial to white rami communicantes"
+    ],
+    "correctAnswer": 2,
+    "explanation": "• Grey rami communicantes are not preganglionic fibers; they are postganglionic fibers.\n• Grey rami are unmyelinated, whereas white rami are myelinated.\n• Postganglionic sympathetic axons return to the spinal nerve through the grey rami communicantes."
   }
 ]

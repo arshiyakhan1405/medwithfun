@@ -9,7 +9,7 @@
       "QALY"
     ],
     "correctAnswer": 3,
-    "explanation": "• QALY (Quality-Adjusted Life Year) is a disability rate indicator that measures disease burden combining both quality and quantity of life.\n• It is calculated based on the utility value where 1.0 represents perfect health and 0 represents death.\n• HALE is health-adjusted life expectancy; DALY is disability-adjusted life years; DFLE is disability-free life expectancy."
+    "explanation": "â€¢ QALY (quality-adjusted life year) can be calculated by the utility value.\nâ€¢ QALY is a disability rate indicator based on the number of years added to life due to medical intervention, incorporating both quality and quantity of life (utility value of 1.0 for perfect health, 0 for death).\nâ€¢ Option A: HALE estimates the number of years a newborn is expected to live in full health based on current rates.\nâ€¢ Option B: DALY estimates years lost due to ill-health, disability, or early death (DALY = YLL + YLD).\nâ€¢ Option C: DFLE estimates average years expected to live free of disability."
   },
   {
     "id": 2,
@@ -21,7 +21,7 @@
       "1, 2, 4"
     ],
     "correctAnswer": 2,
-    "explanation": "• Emergency preparedness involves long-term development activities that strengthen the capacity to manage emergencies.\n• Key steps include ensuring financial and resource availability (disaster preparedness), increasing public awareness via campaigns and loudspeakers, conducting simulations, evaluating disaster risks, and coordinating with media.\n• Steps 1, 2, and 3 are standard preparatory measures for health centers in high-risk zones."
+    "explanation": "â€¢ Steps 1, 2, and 3 are done as part of preparedness for an emergency by someone working in a PHC situated in a high seismic zone.\nâ€¢ Emergency preparedness involves long-term development activities such as disaster preparedness (ensuring resources), increasing public awareness via campaigns/loudspeakers, and conducting simulations for disasters to assess responses.\nâ€¢ Response activities include search, rescue, first aid, field care, triage, and tagging.\nâ€¢ Rehabilitation includes restoring pre-disaster conditions like water supply, food safety, and sanitation.\nâ€¢ Mitigation includes measures to prevent disasters or lessen effects like flood mitigation and improved building codes."
   },
   {
     "id": 3,
@@ -33,7 +33,7 @@
       "Increase capacity of healthcare workers for surveillance"
     ],
     "correctAnswer": 1,
-    "explanation": "• Reducing the stray dog population and vaccinating all dogs (Animal Birth Control initiative) is the most cost-effective way to control rabies.\n• Dogs are the major reservoir; immunizing them at 3-4 months of age with boosters is essential.\n• Other methods like strengthening labs and surveillance are also part of national programs, but vector/reservoir control is primary."
+    "explanation": "â€¢ Reducing the stray dog population and vaccinating all dogs is the most cost-effective and logical way to reduce the incidence of rabies, aligned with the Animal Birth Control initiative.\nâ€¢ Rabies is a fatal viral disease caused by Lyssavirus type 1, with dogs acting as the major source of infection.\nâ€¢ Immunization of dogs at 3-4 months with regular boosters is recommended.\nâ€¢ Laboratory tests for rabies include the Fluorescent antibody test and microscopic examination of brain tissue to demonstrate Negri bodies."
   },
   {
     "id": 4,
@@ -45,7 +45,7 @@
       "Behavioral assessment"
     ],
     "correctAnswer": 0,
-    "explanation": "• WHO'S STEP approach is a survey methodology for non-communicable disease (NCD) risk factors.\n• Step 1 involves questionnaires (behavioral risks, including optional mental health/psychological assessment).\n• Step 2 involves physical measurements (blood pressure, height, weight).\n• Step 3 involves biochemical measurements. Therapeutic assessment is not part of this framework."
+    "explanation": "â€¢ Therapeutic assessment is not included in the STEP approach of WHO.\nâ€¢ The STEP approach is a survey methodology to assess risk factors of non-communicable diseases (NCD).\nâ€¢ Step 1: Questionnaires containing behavioral risk factors like tobacco, alcohol, diet, and physical activity (mental health and suicide are optional here, making psychological assessment included).\nâ€¢ Step 2: Physical measurements like blood pressure, height, weight, and waist size.\nâ€¢ Step 3: Biochemical measurements like blood glucose, blood lipids, urinary sodium, and creatinine."
   },
   {
     "id": 5,
@@ -57,7 +57,7 @@
       "Treatment failed"
     ],
     "correctAnswer": 0,
-    "explanation": "• A TB patient whose sputum smear or culture turns negative in the last month of treatment and on at least one previous occasion is classified as 'Cured'.\n• 'Treatment completed' applies when completion occurs without failure but lacking smear records in the final month.\n• 'Treatment failed' refers to sputum remaining positive at 5 months or more."
+    "explanation": "â€¢ A negative sputum examination at the end of treatment implies the patient status is cured.\nâ€¢ Tuberculosis treatment consists of an intensive phase (2 months of isoniazid, rifampicin, pyrazinamide, and ethambutol) and a continuation phase (4 months of isoniazid, rifampicin, and ethambutol).\nâ€¢ Cured: A TB patient whose smear or culture turned negative in the last month of treatment and on at least one previous occasion.\nâ€¢ Treatment completed: Completed treatment without failure but lacks negative smear/culture record in the last month.\nâ€¢ Treatment failed: Sputum smear or culture still positive after 5 months or more."
   },
   {
     "id": 6,
@@ -69,19 +69,19 @@
       "The value (0.85) tends to be close to 1, hence there is no effect"
     ],
     "correctAnswer": 0,
-    "explanation": "• Relative risk (RR) or risk ratio compares the incidence of disease among exposed versus non-exposed groups.\n• An RR of less than 1 indicates a protective effect (inverse association).\n• Since the risk ratio is 0.84 (< 1), it signifies that green tea reduces the risk of developing diabetes mellitus."
+    "explanation": "â€¢ Green tea reduces the risk of diabetes mellitus is the correct statement since the risk ratio is 0.84.\nâ€¢ Relative risk (RR) or risk ratio is the ratio of disease incidence among exposed to non-exposed, serving as a direct measure of association strength.\nâ€¢ RR < 1 indicates inverse association (protective effect).\nâ€¢ RR = 1 indicates no association.\nâ€¢ RR > 1 indicates a positive association."
   },
   {
     "id": 7,
     "question": "Which statement refers best to the criteria for starting an urban community health center?",
     "options": [
       "Caters to a population of 1-1.5 lakh",
-      "Referral centre for 2-3 primary health centers",
+      "Referral centre for 2- 3 primary health centers",
       "No sub-district and district hospitals present in the area",
       "Should have a 100-bed facility in metro cities"
     ],
     "correctAnswer": 3,
-    "explanation": "• An urban community health center (U-CHC) typically caters to 2,50,000 population with 30-50 beds, acting as a referral center for 4-5 urban PHCs.\n• In metro cities, however, a U-CHC is designed as a 100-bed facility catering to a population of 5,00,000.\n• It provides essential obstetric, surgical, pediatric, and medical care."
+    "explanation": "â€¢ An urban community health center (U-CHC) should have a 100-bed facility in metro cities.\nâ€¢ U-CHC acts as a referral center for 4-5 urban primary health centers (U-PHC).\nâ€¢ It is usually a 30-50 bedded facility catering to a population of 2,50,000.\nâ€¢ In metro cities, it caters to a population of 5,00,000 with a 100-bed facility and includes specialists like surgeons, gynecologists, physicians, and pediatricians."
   },
   {
     "id": 8,
@@ -93,7 +93,7 @@
       "Red container"
     ],
     "correctAnswer": 0,
-    "explanation": "• According to Biomedical Waste (BMW) Management rules, broken or discarded glass materials such as ampoules and vials are disposed of in puncture-proof blue boxes/bins.\n• The glass is subsequently disinfected via washing, autoclaving, or microwaving before recycling."
+    "explanation": "â€¢ A broken vaccine vial is disposed of in a puncture-proof blue bin, according to biomedical waste management (BMW).\nâ€¢ Broken or discarded contaminated glass materials such as vials and ampoules are disposed of in boxes marked with blue color.\nâ€¢ They are then disinfected by washing with detergent, autoclaving, or microwaving and sent for recycling."
   },
   {
     "id": 9,
@@ -105,7 +105,7 @@
       "400 for mother and 600 for ASHA"
     ],
     "correctAnswer": 0,
-    "explanation": "• Under the Janani Suraksha Yojana (JSY), states are classified into Low-Performing States (LPS) and High-Performing States (HPS).\n• Madhya Pradesh is classified as a Low-Performing State.\n• For urban areas in LPS, the mother receives Rs. 1000 and the ASHA worker receives Rs. 400 for an institutional delivery."
+    "explanation": "â€¢ According to Janani Suraksha Yojana (JSY), the mother will receive 1000 rupees and the ASHA worker will receive 400 rupees.\nâ€¢ JSY is a program under the National Rural Health Mission (NRHM) to reduce maternal mortality by encouraging institutional deliveries.\nâ€¢ Madhya Pradesh is classified as a low-performing state (LPS).\nâ€¢ For LPS urban areas, the financial package is Mother: 1000/-, ASHA: 400/-, Total: 1400/-."
   },
   {
     "id": 10,
@@ -117,7 +117,7 @@
       "WHO"
     ],
     "correctAnswer": 2,
-    "explanation": "• UNICEF assists the Applied Nutrition Program by providing implements, seeds, manure, and water supply equipment.\n• These resources are utilized to establish school gardens that support school feeding programs and nutrition education.\n• CARE focuses on food distribution and broader health projects."
+    "explanation": "â€¢ UNICEF provides seed and manure in applied nutrition programs in schools.\nâ€¢ Applied Nutrition Program aims at producing productive food by the community for itself, with UNICEF assisting by providing implements, seeds, manure, and water supply equipment.\nâ€¢ Option A: CARE provides food for children aged 6-11 years and helps in nutrition/health projects.\nâ€¢ Option B: UNDP provides funds for technical assistance to help poorer nations develop human and natural resources.\nâ€¢ Option D: WHO aims at the attainment of the highest level of health by all people."
   },
   {
     "id": 11,
@@ -129,7 +129,7 @@
       "All children with ALL irrespective of exposure status"
     ],
     "correctAnswer": 2,
-    "explanation": "• Controls in a case-control study must be free from the disease under study while sharing similar baseline characteristics with the cases.\n• Children coming to the outpatient department (OPD) who do not have ALL serve as an appropriate control group.\n• Case-control studies proceed retrospectively from effect to cause."
+    "explanation": "â€¢ Children coming to your OPD, who do not have the disease will be taken as the control.\nâ€¢ A prerequisite for selecting a control group in a case-control study is that they must be free from the disease under study while being as similar as possible to the cases.\nâ€¢ Case-control studies are retrospective studies that proceed from effect to cause and are useful for investigating conditions that have already developed."
   },
   {
     "id": 12,
@@ -141,6 +141,6 @@
       "Discard both"
     ],
     "correctAnswer": 1,
-    "explanation": "• Under the Universal Immunization Program's Open Vial Policy, certain partially used multidose vials can be reused for up to 28 days.\n• Pentavalent vaccine is eligible for the open vial policy and can be reused.\n• Measles and MR (Measles-Rubella) vaccines are excluded from the open vial policy and must be discarded at the end of the session/if opened."
+    "explanation": "â€¢ She can use the pentavalent vaccine and discard the MR vaccine according to the open vial policy.\nâ€¢ Open vial policy allows the reuse of partially used multidose vials under the Universal Immunization Program (UIP) for up to 28 days to reduce wastage.\nâ€¢ It applies to DPT, TT, hepatitis B, OPV, liquid pentavalent, PCV, injectable IPV, JE, and rotavirus vaccines.\nâ€¢ It does NOT apply to Measles/MR and BCG vaccines, which must be discarded."
   }
 ]

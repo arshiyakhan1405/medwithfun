@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "question": "A 5-year-old boy presents with painful mouth sores, a rash on the hands, and fever. What is the causative agent?",
+    "question": "A 5-year-old boy had painful sores in the mouth with a rash over the hands along with fever.\nWhich of these is the causative agent?",
     "options": [
       "Pox virus",
       "Coxsackievirus",
@@ -9,11 +9,12 @@
       "Parvovirus"
     ],
     "correctAnswer": 1,
-    "explanation": "• The combination of fever, oral aphtoid lesions, and vesicular lesions on the palms and soles in a child indicates hand-foot-mouth disease.\n• The most common global cause is Coxsackievirus A16.\n• Spread occurs via droplets or fecal contamination with an incubation period of about 7 days.\n• Management is supportive, and lesions typically resolve within 7-10 days."
+    "explanation": "• The presence of fever, along with painful sores in the mouth and small, tense vescicles with surrounding erythema on the palms and soles in a child point towards the diagnosis of hand-foot-mouth disease.\n• The most common cause of which worldwide is coxackievirus A16.\n• Spread is by droplets or faecal contamination and the incubation period is 7 days.\n• The fever is generally mild, and is followed by the appearance of lesions.\n• The characteristic lesions are slightly oval, with a grey blister roof and a narrow rim of erythema.\n• The oral lesions are aphthoid and are less painful than aphthous ulcers.\n• Only symptomatic treatment is given. The lesions generally disappear in 7 - 10 days.",
+    "image": "/images/pyqs/ch168_q1.png"
   },
   {
     "id": 2,
-    "question": "A 25-year-old man presents 5 days after unprotected sexual intercourse with painful genital ulcers and unilateral painful suppurative inguinal lymphadenopathy on the right side. He has no known drug allergies. Which syndromic management kit is appropriate for this sexually transmitted disease?",
+    "question": "The following lesion is seen in a 25-year-old man who came to a primary health centre 5 days\nafter he had unprotected sexual intercourse. On palpation the ulcers were painful.\nSuppurative inguinal lymphadenopathy was present on the right side. The patient has no\nprevious history of drug allergy. Which kit will be used for the management of this particular\nsexually transmitted disease?",
     "options": [
       "Kit 6/Yellow",
       "Kit 2/green",
@@ -21,11 +22,12 @@
       "Kit 1/grey"
     ],
     "correctAnswer": 2,
-    "explanation": "• Painful genital ulcers with unilateral suppurative inguinal lymphadenopathy appearing 5 days post-exposure are characteristic of chancroid (Haemophilus ducreyi).\n• In penicillin-allergic patients or for non-herpetic painful genital ulcer syndromes, Kit 3 (white kit) is indicated.\n• Treatment includes azithromycin or ceftriaxone regimens under syndromic STI management guidelines."
+    "explanation": "• The appearance of painful genital ulcers, along with unilateral suppurative inguinal lymphadenopathy, 5 days after unprotected sexual intercourse best fits the symptom cluster of a non - herpetic genital ulcer.\n• The treatment of which is kit 3 / white kit in case of no penicillin allergy.\n• The above-shown clinical image and the findings are consistent with a diagnosis of chancroid.\n• Soft Chancre/Chancroid:\n• The causative organism is Haemophilus ducreyi.\n• The incubation period is 3 to 10 days.\n• It presents with multiple painful ulcers on genitals.\n• It may be accompanied by unilateral painful, suppurative inguinal lymphadenopathy.\n• Treatment: Inj. Benzathine penicillin 2.4 million units + tab. Azithromycin 1 gm single dose\n• Note: In the syndromic approach to sexually transmitted infections, kit assignment based on the identification of a cluster of symptoms rather than making an actual diagnosis is given emphasis.",
+    "image": "/images/pyqs/ch168_q2.png"
   },
   {
     "id": 3,
-    "question": "A patient with a history of fever and joint pain develops hyperpigmented macules on the nose following the intake of NSAIDs. What is the most probable diagnosis?",
+    "question": "A patient with fever and joint pain developed pigmentation on the nose after a few days of\ntaking NSAIDs as shown below. What is the diagnosis?",
     "options": [
       "Melasma",
       "Fixed drug eruption",
@@ -33,11 +35,12 @@
       "Chikungunya"
     ],
     "correctAnswer": 3,
-    "explanation": "• The presentation of fever, joint pain, and characteristic hyperpigmentation over the nose (chik sign) following acute illness points to Chikungunya.\n• Post-chikungunya pigmentation (PCP) frequently affects the nose and cheeks as the acute febrile illness subsides and can persist for months.\n• PCP clinically mimics melasma, making a thorough clinical history essential to avoid misdiagnosis."
+    "explanation": "• The given clinical history of fever and joint pain and the image showing hyperpigmented macules on nose (chik sign) is suggestive of Chikungunya.\n• Post-chikungunya pigmentation (PCP) most commonly affects the nose and cheeks.\n• It often appears as the fever subsides and may persist for about 3-6 months.\n• PCP mimics melasma and may be misdiagnosed if proper history is not taken.\n• Another close differential is fixed drug eruptions (FDE).\n• FDE is a type of delayed hypersensitivity reaction.\n• It is characterized by well-defined brown, hyperpigmented plaques that may follow vesiculobullous lesions.\n• They occur on lips, hands, legs, face, genitalia, and oral mucosa, and can cause a burning sensation.\n• They usually present 30 min to 8 h after drug exposure and recur at the same location on re-exposure.\n• NSAIDs, Paracetamol and Cotrimoxazole are the most common drugs causing FDE.",
+    "image": "/images/pyqs/ch168_q3.png"
   },
   {
     "id": 4,
-    "question": "Which cell type is normally absent from the epidermal layer designated as stratum basale (layer D)?",
+    "question": "Which cell is not present in the layer marked D?",
     "options": [
       "Keratinocyte",
       "Merkel cell",
@@ -45,11 +48,12 @@
       "Langerhans cells"
     ],
     "correctAnswer": 3,
-    "explanation": "• The stratum basale layer contains basal keratinocytes, melanocytes, and Merkel cells.\n• Langerhans cells are primarily resident dendritic antigen-presenting cells located predominantly within the stratum spinosum layer of the epidermis."
+    "explanation": "• The layer marked as D is stratum basale. Langerhan's cells are not present in stratum basale.\n• Langerhan's cells are predominantly present in stratum spinosum.\n• Keratinocytes, melanocytes, and Merkel discs are all seen in stratum basale:\n• (Option A) Keratinocytes are predominant cells of the epidermis and constitute the majority of the stratum basale.\n• (Option B) Merkel discs are type 1 slow-adapting touch receptors.\n• (Option C) Melanocytes are dendritic cells which are derived from the neural crest cells. The melanosomes synthesized by the melanocytes migrate to the adjacent keratocytes through the dendritic processes",
+    "image": "/images/pyqs/ch168_q4.png"
   },
   {
     "id": 5,
-    "question": "Topical corticosteroids are most effective in the management of which of the following conditions?",
+    "question": "Topical steroids are most effective in:",
     "options": [
       "Dermal atrophy",
       "Eczematous dermatitis",
@@ -57,11 +61,11 @@
       "Rosacea"
     ],
     "correctAnswer": 1,
-    "explanation": "• Topical corticosteroids are the gold standard and drug of choice for eczematous dermatitis.\n• They are contraindicated in dermal atrophy because they exacerbate skin thinning.\n• They are not useful in active HSV infections due to local immunosuppression risks and can worsen rosacea."
+    "explanation": "• Topical steroids are the drug of choice in the treatment of eczematous dermatitis.\n• Other options:\n• Steroids cause atrophy and hence is contraindicated in patients with dermal atrophy.\n• Herpes infection is associated with immunosuppression so steroids are not useful.\n• Routine steroid use not recommended in rosea as it can worsen the condition."
   },
   {
     "id": 6,
-    "question": "You have ordered a patch test for an 8-year-old boy with a history of allergic contact dermatitis. After the application of the patch, when should you ask him to return for removal?",
+    "question": "You have ordered a patch test for an 8-year-old boy with a history of allergic contact\ndermatitis. After the application of the patch, when should you ask him to return for\nremoval?",
     "options": [
       "24 hours",
       "72 hours",
@@ -69,11 +73,11 @@
       "96 hours"
     ],
     "correctAnswer": 2,
-    "explanation": "• Patch testing involves applying a battery of suspected allergens under occlusive patches on the back.\n• The patches are removed after 48 hours to examine the initial site of reaction and detect delayed hypersensitivity.\n• Final readings and confirmations are typically done at 72-96 hours."
+    "explanation": "• In patch testing, the patch is removed after 48 hours to examine the site of reaction.\n• Patch testing is a test to detect sensitivity to a specific allergen. A battery of suspected allergens is applied to the patient’s back under occlusive dressings or patches.\n• It is allowed to remain in contact with the skin for 48 hours.\n• 48 hours: Patch removal for initial reading to detect delayed hypersensitivity reaction.\n• 72-96 hours: Final reading done for confirmation.\n• Note: Since the question is regarding the timing of patch removal and not regarding the final diagnosis, 48 hours is the answer."
   },
   {
     "id": 7,
-    "question": "A patient was treated with steroids for psoriasis. On stopping the treatment, he develops fever, malaise, and lesion as seen in the image below. What is the most probable diagnosis?",
+    "question": "A patient was treated with steroids for psoriasis. On stopping the treatment, he develops\nfever, malaise, and lesion as seen in the image below. What is the most probable diagnosis?",
     "options": [
       "Pustular psoriasis",
       "Staphylococcal infection",
@@ -81,8 +85,8 @@
       "Subcorneal pustulosis"
     ],
     "correctAnswer": 0,
-    "explanation": "• Sudden withdrawal of systemic steroids in a patient with psoriasis frequently triggers acute pustular psoriasis (Von Zumbusch variant).\n• It is characterized by fever, malaise, and sterile tiny pus-filled lesions (pustules) coalescing into lakes of pus.\n• Acitretin is the drug of choice for pustular psoriasis, whereas systemic steroids are generally contraindicated for treating psoriasis except in pregnancy (impetigo herpetiformis).",
-    "image": "/images/pyqs/ch168_fig1.png"
+    "explanation": "• The given clinical scenario points towards the diagnosis of pustular psoriasis.\n• Pustular psoriasis is a type of psoriasis characterized by tiny pus-filled lesions (pustules) having a characteristic lakes or sheets of pus appearance.\n• The patient presents with a history of fever and malaise along with the presence of pustules on a circumscribed, fiery red, edematous or scaling plaque. The pus is usually sterile.\n• Sudden withdrawal of systemic steroids is usually the trigger for this condition.\n• Pustular psoriasis can be divided into:\n• Localized pustular psoriasis\n• Generalized pustular psoriasis:\n• Acute generalized pustular psoriasis (Von Zumbusch)\n• Subacute annular and circinate pustular psoriasis\n• Acute generalized pustular psoriasis of pregnancy (Impetigo herpetiformis)\n• Treatment: Acitretin (oral retinoid) is the drug of choice for pustular psoriasis. However, it is contraindicated in pregnancy. Systemic steroids are used instead. Cyclosporine is the second-line drug.",
+    "image": "/images/pyqs/ch168_q7.png"
   },
   {
     "id": 8,
@@ -94,11 +98,11 @@
       "Measles"
     ],
     "correctAnswer": 0,
-    "explanation": "• Herpes zoster (shingles) presents with clustered vesicular lesions distributed along a dermatome, not a maculopapular rash.\n• Maculopapular rashes are characteristic of viral infections such as rubella, measles, dengue (febrile phase), and chikungunya."
+    "explanation": "• A maculopapular rash is not seen in zoster (shingles).\n• Shingles cause vesicular lesions that are grouped together and specific to a dermatome.\n• Maculopapular rashes are seen in:\n• Rubella\n• Dengue (febrile phase)\n• Measles\n• Chikungunya (acute infectious phase)\n• Erythema infectiosum\n• Zika virus\n• West Nile virus\n• Infectious mononucleosis"
   },
   {
     "id": 9,
-    "question": "A patient presents with flaccid bullous lesions involving the oral cavity and the skin. He has lesions as shown below. Acantholytic cells are seen on Tzanck smear. What is the most probable diagnosis?",
+    "question": "A patient presents with flaccid bullous lesions involving the oral cavity and the skin. He has\nlesions as shown below. Acantholytic cells are seen on Tzanck smear. What is the most\nprobable diagnosis?",
     "options": [
       "Pemphigus foliaceus",
       "Pemphigus vulgaris",
@@ -106,12 +110,12 @@
       "Bullous pemphigoid"
     ],
     "correctAnswer": 1,
-    "explanation": "• Pemphigus vulgaris characteristically presents with flaccid bullae, mucosal involvement, and intraepidermal acantholysis demonstrated on a Tzanck smear.\n• Pemphigus foliaceus typically lacks mucosal involvement.\n• Bullous pemphigoid and dermatitis herpetiformis present with tense bullae or small vesicles without acantholysis.",
-    "image": "/images/pyqs/ch168_fig2.png"
+    "explanation": "• Flaccid lesions, mucosal involvement, and the presence of acantholytic cells are suggestive of pemphigus vulgaris.\n• Option A: There is no mucosal involvement in pemphigus foliaceus.\n• Option C: Dermatitis herpetiformis presents with multiple small vesicles and no acantholysis.\n• Option D: Bullous pemphigoid presents with tense bullae and no acantholysis.",
+    "image": "/images/pyqs/ch168_q9.png"
   },
   {
     "id": 10,
-    "question": "A 10-year-old child presents with hair loss. The hair loss is patchy as shown in the image below. Black dots are noted in areas of hair loss. Which of the following types of tinea is this child suffering from?",
+    "question": "A 10-year-old child presents with hair loss. The hair loss is patchy as shown in the image\nbelow. Black dots are noted in areas of hair loss. Which of the following types of tinea is this\nchild suffering from?",
     "options": [
       "Ectothrix",
       "Endothrix",
@@ -119,6 +123,7 @@
       "Favus"
     ],
     "correctAnswer": 1,
-    "explanation": "• Endothrix tinea capitis is a non-inflammatory fungal infection of the hair shaft predominantly caused by Trichophyton tonsurans.\n• It typically presents with patchy hair loss and characteristic 'black dots' within areas of alopecia due to hair shafts breaking off at the scalp surface.\n• Ectothrix features scaly patches, Kerion presents with a severe inflammatory boggy mass, and Favus presents with yellowish cup-shaped crusts (scutula)."
+    "explanation": "• The given clinical scenario depicting a young child with patchy hair loss and the image showing black dots is suggestive of endothrix type of tinea capitis.\n• Tinea capitis is a dermatophyte infection primarily occurring in children.\n• Clinical features of tinea capitis are patchy hair loss, scaling, tender lymphadenopathy, and in severe cases, there might be pustules and crusting of the affected area along with sinus formation.\n• The clinical variants of tinea capitis are:\n• Endothrix - a non-inflammatory type in which multiple black dots are present within the areas of alopecia. It is most commonly caused by T. tonsurans and T. violaceum.\n• Ectothrix -a mild inflammatory type in which single or multiple scaly patches with hair loss are seen. Microsporum audouinii, M.canis, M.equinnum, and M.ferrugineum cause ectothrix infection.\n• Kerion -a severe inflammatory type that presents with an inflammatory mass with thick crusting and matting of hair with pus and sinus formation. It is commonly caused by T. verrucosum and T. mentagrophytes.\n• Favus - is characterized by the presence of yellowish, cup-shaped crusts known as scutula that develop around hair follicles. It is caused by T. schoenleinii\n• Treatment:\n• Terbinafine: <10 Kg- 62.5 mg; 10-20 kg - 125 mg; >20 kg- 250 mg, all given daily for 4 weeks.\n• Itraconazole: 2-4 mg/kg/day for 4-6 weeks.",
+    "image": "/images/pyqs/ch168_q10.png"
   }
 ]

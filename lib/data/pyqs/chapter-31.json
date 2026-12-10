@@ -9,7 +9,7 @@
       "Conversion of pyruvate to Lactic acid"
     ],
     "correctAnswer": 1,
-    "explanation": "The conversion of pyruvate to oxaloacetate is an anaplerotic reaction catalyzed by pyruvate carboxylase.\n• It forms intermediates of metabolic pathways and maintains adequate oxaloacetate concentration for condensation with Acetyl-CoA."
+    "explanation": "• The conversion of pyruvate to oxaloacetate is an anaplerotic reaction.\n• It is catalyzed by pyruvate carboxylase.\n• Anaplerotic reactions are chemical reactions that form intermediates of a metabolic pathway.\n• The above reaction is important in maintaining an adequate concentration of oxaloacetate for the condensation reaction with acetyl-CoA."
   },
   {
     "id": 2,
@@ -21,7 +21,7 @@
       "It has 3 X 10^9 base pairs"
     ],
     "correctAnswer": 1,
-    "explanation": "Mitochondrial DNA is circular, double-stranded, and has a mutation rate 5-10 times higher than nuclear DNA.\n• It has 16,569 base pairs and codes for about 20% of oxidative phosphorylation proteins."
+    "explanation": "• The true statement is that mitochondrial DNA has a high mutation rate.\n• Mitochondrial DNA is circular and double-stranded.\n• It has 16,569 bp (that makes up approximately 1% of total cellular DNA) while nuclear DNA has 3.3 billion bp.\n• It mutates at a rate 5-10 times that of nuclear DNA and is transmitted by maternal non-mendelian inheritance."
   },
   {
     "id": 3,
@@ -33,18 +33,19 @@
       "High carbohydrate diet"
     ],
     "correctAnswer": 2,
-    "explanation": "A high protein diet leads to a higher rate of protein turnover, which is ATP expensive and increases diet-induced thermogenesis."
+    "explanation": "• A high intake of protein results in a higher rate of protein turnover, which explains the increased diet-induced thermogenesis seen in people consuming a high protein diet.\n• High protein intake increases both protein synthesis and catabolism, which are ATP expensive processes.\n• This leads to increased diet-induced thermogenesis while nitrogen equilibrium is maintained."
   },
   {
     "id": 4,
     "question": "Klenow fragment lacks the activity of",
     "options": [
-      "3'->5' Exonuclease",
-      "5'->3' Exonuclease",
-      "5'->3' DNA polymerase"
+      "3'→5' Exonuclease",
+      "5'→3' Exonuclease",
+      "5'→3' DNA polymerase",
+      "3'→5' DNA polymerase"
     ],
     "correctAnswer": 1,
-    "explanation": "DNA polymerase I has polymerase activity along with both 3'->5' and 5'->3' exonuclease activities.\n• When the 5'->3' exonuclease domain is removed, the remaining fragment is called the Klenow fragment, which lacks 5'->3' exonuclease activity."
+    "explanation": "• Klenow fragment lacks 5' → 3' exonuclease activity.\n• DNA polymerase I has polymerase activity along with both 3' → 5' and 5' → 3' exonuclease activity.\n• When the 5' → 3' exonuclease domain is removed, the remaining fragment is called the Klenow fragment, which retains polymerization and proofreading activities."
   },
   {
     "id": 5,
@@ -56,19 +57,19 @@
       "Non-homologous end joining repair"
     ],
     "correctAnswer": 3,
-    "explanation": "Severe combined immunodeficiency (SCID) is caused by a defect in non-homologous end joining repair."
+    "explanation": "• SCID is due to defective non-homologous end joining repair.\n• Non-homologous end joining repair defects lead to Severe combined immunodeficiency disease (SCID).\n• Other repair defects include Xeroderma pigmentosum for nucleotide excision repair and HNPCC for mismatch repair."
   },
   {
     "id": 6,
     "question": "A 10-year-old boy rapidly develops hypoglycemia after moderate activity. Blood examination reveals raised levels of ketone bodies, lactic acid, and triglycerides. On examination, the liver and kidneys are found to be enlarged. Histopathology of the liver shows deposits of glycogen in an excess amount. What is the diagnosis?",
     "options": [
-      "von Gierke's disease",
-      "Pompe's disease",
-      "McArdle's disease",
-      "Cori's disease"
+      "von Gierke’s disease",
+      "Pompe’s disease",
+      "McArdle’s disease",
+      "Cori’s disease"
     ],
     "correctAnswer": 0,
-    "explanation": "Von Gierke's disease (Type I glycogen storage disease) is caused by a deficiency of glucose-6-phosphatase.\n• It presents with hypoglycemia, lactic acidosis, hyperuricemia, hyperlipidemia, and hepatorenomegaly."
+    "explanation": "• The given features are consistent with von Gierke's disease (type I glycogen storage disorder).\n• It occurs due to the deficiency of glucose-6-phosphatase enzyme in the liver, kidney, and intestinal mucosa.\n• Patients present with hypoglycemia, lactic acidosis, hyperlipidemia, and hepatomegaly."
   },
   {
     "id": 7,
@@ -80,7 +81,7 @@
       "Transferrin"
     ],
     "correctAnswer": 2,
-    "explanation": "Transthyretin transports thyroxine and retinol-binding protein and has no role in iron metabolism.\n• Hepcidin, ceruloplasmin, and transferrin are all involved in iron homeostasis and transport."
+    "explanation": "• Transthyretin transports thyroxine and retinol-binding protein and has no role in iron metabolism.\n• Hepcidin is the chief regulator of systemic iron homeostasis.\n• Transferrin is involved in iron transport, and ceruloplasmin is a copper-containing enzyme with ferroxidase activity."
   },
   {
     "id": 8,
@@ -92,7 +93,7 @@
       "Hydroxylysine"
     ],
     "correctAnswer": 0,
-    "explanation": "Selenocysteine is formed by co-translational modification, being coded by the UGA stop codon via a SECIS element.\n• Hydroxyproline, hydroxylysine, and triiodothyronine are formed by true post-translational modifications."
+    "explanation": "• Selenocysteine, the 21st amino acid, is formed by co-translational modification, not post-translational modification.\n• It is coded by the UGA codon normally acting as a stop codon, directed by a SECIS element.\n• Hydroxyproline, hydroxylysine, and modified amino acids like triiodothyronine are formed post-translationally."
   },
   {
     "id": 9,
@@ -104,7 +105,7 @@
       "Heat coagulation test and Rothera's test"
     ],
     "correctAnswer": 2,
-    "explanation": "Starvation leads to increased ketogenesis, resulting in ketonuria which is detected in urine using Rothera's test."
+    "explanation": "• Detectable levels of ketone bodies in urine are seen in conditions characterized by increased ketogenesis such as starvation.\n• The urine test done for ketone bodies is the Rothera's test, in which the formation of a purple ring indicates the presence of ketone bodies."
   },
   {
     "id": 10,
@@ -116,8 +117,8 @@
       "Phosphodiester Bond"
     ],
     "correctAnswer": 2,
-    "explanation": "The complementary nitrogenous bases in a DNA double helix are linked by hydrogen bonds (e.g., A=T and C≡G).",
-    "image": "/images/pyqs/ch31_fig1.png"
+    "explanation": "• The marked bond represents a hydrogen bond between thymine and adenine.\n• Adenine and thymine are linked by two hydrogen bonds (A=T), whereas three hydrogen bonds are present between cytidine and guanine (C≡G).",
+    "image": "/images/pyqs/ch31_q10.png"
   },
   {
     "id": 11,
@@ -129,7 +130,7 @@
       "Biotin"
     ],
     "correctAnswer": 2,
-    "explanation": "Pyridoxal phosphate (PLP) serves as a catalytically important cofactor for glycogen phosphorylase."
+    "explanation": "• Pyridoxal phosphate (PLP) is a cofactor of glycogen phosphorylase, where the phosphate group is catalytically important.\n• PLP also acts as the coenzyme for many enzymes involved in amino acid metabolism, especially transamination and decarboxylation."
   },
   {
     "id": 12,
@@ -137,11 +138,11 @@
     "options": [
       "Arthritis",
       "Niemann Pick disease",
-      "Alzheimer's disease",
+      "Alzheimer’s disease",
       "Cancer"
     ],
     "correctAnswer": 0,
-    "explanation": "Glucosamines are amino sugars that form a major component of glycosaminoglycans and proteoglycans like aggrecan in cartilage, making them protective against arthritis."
+    "explanation": "• Glucosamines are amino sugars which form the major component of glycosaminoglycans (GAGs).\n• GAGs combine with proteins to form proteoglycans like aggrecan, which is the major proteoglycan in cartilage.\n• Hence, glucosamines are protective and used in arthritic conditions of the joints."
   },
   {
     "id": 13,
@@ -153,7 +154,7 @@
       "AATATA-TATAAT"
     ],
     "correctAnswer": 1,
-    "explanation": "Restriction endonucleases act at specific palindromic sequences.\n• GATATC-CTATAG is a palindromic sequence and serves as the restriction site."
+    "explanation": "• Restriction endonuclease enzymes act at specific palindromic sequences.\n• Option B (GATATC - CTATAG) represents a palindromic sequence, which is recognized by restriction enzymes for RFLP analysis."
   },
   {
     "id": 14,
@@ -165,7 +166,7 @@
       "Interferes with energy production from amino acids"
     ],
     "correctAnswer": 2,
-    "explanation": "Thiamine pyrophosphate (TPP) is an essential coenzyme for pyruvate dehydrogenase and alpha-ketoglutarate dehydrogenase, which generate NADH for ATP production."
+    "explanation": "• Thiamine deficiency results in decreased energy production because thiamine pyrophosphate (TPP) is a coenzyme for pyruvate and α-ketoglutarate dehydrogenase.\n• These enzymes are multienzyme complexes catalyzing oxidative decarboxylation linked to NADH production for the electron transport chain."
   },
   {
     "id": 15,
@@ -177,7 +178,7 @@
       "Coproporphyrinogen oxidase"
     ],
     "correctAnswer": 1,
-    "explanation": "Eating paint from newly built houses suggests lead poisoning, which potently inhibits ALA dehydratase and ferrochelatase, most severely affecting ALA dehydratase."
+    "explanation": "• A child presenting with abdominal pain and a history of eating paint likely has lead poisoning.\n• Lead is a potent inhibitor of ALA dehydratase and ferrochelatase, with the greatest inhibitory action on ALA dehydratase."
   },
   {
     "id": 16,
@@ -189,7 +190,7 @@
       "Galactose"
     ],
     "correctAnswer": 0,
-    "explanation": "Glycogen breakdown yields glucose-6-phosphate directly, bypassing the hexokinase step and saving one ATP.\n• Anaerobic glycolysis of glycogen thus yields a net of 3 ATPs compared to 2 ATPs from free glucose."
+    "explanation": "• Breakdown of glycogen under anaerobic conditions yields 3 ATPs.\n• Glycogen breakdown yields glucose-6-phosphate which enters glycolysis directly, bypassing the first hexokinase-catalyzed step and saving 1 ATP."
   },
   {
     "id": 17,
@@ -201,7 +202,7 @@
       "It activates enzymes"
     ],
     "correctAnswer": 1,
-    "explanation": "Phenylbutyrate acts as a nitrogen scavenger by combining with glutamine to form phenylacetylglutamine, which is easily excreted by the kidneys."
+    "explanation": "• Phenylbutyrate scavenges nitrogen by combining with amino acids to form a more water-soluble product that can be easily excreted by the kidneys.\n• It combines with glutamine/glutamate to form nitrogen-rich compounds for waste removal."
   },
   {
     "id": 18,
@@ -213,7 +214,7 @@
       "Inversion"
     ],
     "correctAnswer": 1,
-    "explanation": "Epigenetics refers to heritable changes in gene expression that regulate transcription without altering the underlying DNA sequence."
+    "explanation": "• Epigenetics is defined as heritable changes in gene expression that are not caused by an alteration in the gene sequence.\n• It involves mechanisms such as DNA methylation and histone acetylation/methylation to regulate transcriptional states."
   },
   {
     "id": 19,
@@ -225,6 +226,6 @@
       "Gluconeogenesis"
     ],
     "correctAnswer": 2,
-    "explanation": "A low insulin/glucagon ratio is characteristic of the fasting state, where glycogen breakdown, gluconeogenesis, and ketogenesis are increased, while glycogen storage is decreased."
+    "explanation": "• A low insulin/glucagon ratio indicates low insulin and high glucagon levels, which are observed in the fasting state.\n• In the fasting state, glycogen breakdown, ketogenesis, and gluconeogenesis are increased, whereas glycogen storage is decreased."
   }
 ]

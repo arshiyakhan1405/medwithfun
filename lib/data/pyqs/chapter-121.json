@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "question": "A 62-year-old presented with diminished vision 1 year after cataract surgery. The findings are shown below. What is most likely diagnosis?",
+    "question": "A 62-year-old presented with diminished vision 1 year after cataract surgery. The findings are shown below. What is the most likely diagnosis?",
     "options": [
       "After cataract",
       "Irvine-Gass syndrome",
@@ -9,8 +9,8 @@
       "Uveitis-glaucoma-hyphema syndrome"
     ],
     "correctAnswer": 0,
-    "explanation": "• Diminished vision 1 year post-cataract surgery with vacuolated clusters behind the IOL indicates Elschnig's pearls, which is a type of after-cataract (posterior capsular opacification).\n• It is the most common late postoperative complication following extracapsular lens extraction, caused by residual opaque lens matter or proliferation of remaining anterior epithelial cells.\n• Treatment involves Nd-YAG laser capsulotomy of the posterior capsule based on the principle of photodisruption.",
-    "image": "/images/pyqs/ch121_fig1.png"
+    "explanation": "â€¢ Diminished vision 1 year after cataract surgery, supported with the image of vacoulated clusters seen behind IOL is suggestive of Elschnig’s pearls. It is a type of after cataract.\nâ€¢ After cataract, or secondary cataract or posterior capsular opacification, is a late postoperative complication that follows extracapsular extraction of the lens.\nâ€¢ Treatment of after cataract is by Nd-YAG laser capsulotomy of the posterior capsule.",
+    "image": "/images/pyqs/ch121_q1.png"
   },
   {
     "id": 2,
@@ -22,7 +22,7 @@
       "Bitemporal hemianopia"
     ],
     "correctAnswer": 3,
-    "explanation": "• Lesions at the level of the optic chiasma cause bitemporal hemianopia because nasal fibers of each retina decussate here, affecting the temporal quadrants of both eyes.\n• The optic chiasma lies directly above the tuberculum and diaphragma sellae and is commonly affected by pituitary adenomas, craniopharyngiomas, meningiomas, and gliomas.\n• Central scotoma is seen in lesions affecting the optic disc, whereas binasal hemianopia is seen in lesions affecting bilateral lateral chiasma."
+    "explanation": "â€¢ Lesions at the level of the optic chiasma cause bitemporal hemianopia.\nâ€¢ The Nasal fibers of each retina decussate at the optic chiasma. Hence, a lesion at this level affects the temporal quadrants of both eyes.\nâ€¢ The optic chiasma is affected in pituitary adenoma, craniopharyngioma, meningioma, gliomas, multiple sclerosis, and sarcoidosis."
   },
   {
     "id": 3,
@@ -34,8 +34,8 @@
       "Proliferative diabetic retinopathy"
     ],
     "correctAnswer": 3,
-    "explanation": "• The clinical vignette and fluorescein angiography demonstrating neovascularization are hallmarks of Proliferative Diabetic Retinopathy (PDR).\n• PDR typically occurs in patients with Type 1 or Type 2 diabetes after 15-20 years and is characterized by new vessel formation at the optic disc (NVD) or elsewhere (NVE).\n• Complications include recurrent vitreous hemorrhage, tractional retinal detachment, and pre-retinal hemorrhage, treated with anti-VEGF agents followed by panretinal photocoagulation.",
-    "image": "/images/pyqs/ch121_fig2.png"
+    "explanation": "â€¢ The given clinical vignette and Fluorescein angiography findings of neovascularization are suggestive of proliferative diabetic retinopathy (PDR).\nâ€¢ Neovascularization is a hallmark of PDR, ruling out non-proliferative diabetic retinopathy (NPDR).\nâ€¢ Complications of PDR include recurrent vitreous hemorrhage, tractional retinal detachment, and pre-retinal hemorrhages.",
+    "image": "/images/pyqs/ch121_q3.png"
   },
   {
     "id": 4,
@@ -47,7 +47,8 @@
       "Horner's syndrome"
     ],
     "correctAnswer": 1,
-    "explanation": "• The image shows restricted lateral movement of the left eye in left lateral gaze, which is characteristic of left lateral rectus muscle paralysis due to an isolated 6th cranial (abducens) nerve palsy.\n• It typically presents with esotropia or convergent squint in primary position with limitation of abduction due to unopposed action of the medial rectus muscle.\n• Causes include raised intracranial pressure, nasopharyngeal tumors, Gradenigo syndrome, and basal skull fractures."
+    "explanation": "â€¢ The given image depicts restricted lateral movement of the left eye when the person is in left lateral gaze, suggestive of left lateral rectus muscle paralysis due to isolated 6th cranial nerve palsy.\nâ€¢ Isolated abducens (6th cranial) nerve palsy presents with esotropia/convergent squint in primary position with limitation of abduction on the side of the lesion.\nâ€¢ Adduction is normal in 6th nerve palsy.",
+    "image": "/images/pyqs/ch121_q4.png"
   },
   {
     "id": 5,
@@ -59,7 +60,7 @@
       "Topical antibiotics"
     ],
     "correctAnswer": 1,
-    "explanation": "• Intravenous steroids are not used for the treatment of endophthalmitis; instead, steroids are administered via intravitreal injections, topical drops, or oral routes to reduce tissue inflammation.\n• The mainstay of treatment is intravitreal injection of antibiotics, with Vancomycin plus Ceftazidime or Amikacin serving as first-choice empiric therapy.\n• Pars plana vitrectomy is indicated if the patient does not improve with initial therapy within 48-72 hours or if visual acuity drops to hand movements."
+    "explanation": "â€¢ Intravenous steroids are not used for the treatment of endophthalmitis.\nâ€¢ The preferred route for steroid administration is either by intravitreal injections, topical concentrations, or oral route.\nâ€¢ The mainstay of treatment includes intravitreal injections of antibiotics (Vancomycin plus ceftazidime or amikacin) and topical antibiotic solutions."
   },
   {
     "id": 6,
@@ -71,7 +72,8 @@
       "Astigmatism"
     ],
     "correctAnswer": 0,
-    "explanation": "• The diagram shows parallel rays of light focused in front of the retina, which defines myopia (nearsightedness).\n• In myopia, with accommodation at rest, incident parallel rays come to a focus anterior to the light-sensitive retinal layer, causing distant objects to appear blurry.\n• Myopia is graded according to the AOA: low (≤ -3D), moderate (-3D to -6D), and high (≥ -6D)."
+    "explanation": "â€¢ In the above image, parallel rays are focused in front of the retina and hence the refractive error shown is Myopia.\nâ€¢ Myopia, also known as short sightedness, is that dioptric condition of the eye in which incident parallel rays come to a focus anterior to the light-sensitive layer of the retina.\nâ€¢ Low myopia is when error is <= -3D, moderate between -3D to -6D, and high myopia is >= -6D.",
+    "image": "/images/pyqs/ch121_q6.png"
   },
   {
     "id": 7,
@@ -83,7 +85,8 @@
       "Thermal burn"
     ],
     "correctAnswer": 1,
-    "explanation": "• The image depicts a wing-shaped fibrovascular encroachment of the conjunctiva onto the cornea, which is characteristic of a Pterygium.\n• It results from elastotic degeneration of subconjunctival tissue, with its apex pointing towards the cornea, usually located on the nasal side within the palpebral aperture.\n• Symptoms include foreign body sensation, diplopia, and astigmatism, and it can be treated surgically with free conjunctival limbal autografts or amniotic membrane grafts if vision is impaired."
+    "explanation": "â€¢ The image depicting a wing shaped encroachment of conjunctiva onto the cornea is suggestive of Pterygium.\nâ€¢ Pterygium is a triangular fibrovascular ingrowth seen following elastotic degeneration of subconjunctival tissue with the apex lying towards the cornea.\nâ€¢ Treatment for impaired vision involves surgical excision with free conjunctival limbal graft and amniotic membrane graft.",
+    "image": "/images/pyqs/ch121_q7.png"
   },
   {
     "id": 8,
@@ -95,7 +98,7 @@
       "Granular dystrophy"
     ],
     "correctAnswer": 2,
-    "explanation": "• High intraocular pressure in glaucoma leads to thinning of the outer tunics of the eyeball (cornea and sclera), resulting in ectasia or bulging known as a staphyloma.\n• A staphyloma is an abnormal protrusion of uveal tissue through a weak, thinned portion of the cornea or sclera.\n• Ciliary and equatorial staphylomas are most commonly associated with secondary angle closure glaucoma and chronic uncontrolled glaucoma."
+    "explanation": "â€¢ High intraocular pressure leads to the thinning of the outer tunics of the eyeball such as cornea and sclera, resulting in their ectasia known as staphyloma.\nâ€¢ Staphyloma is an abnormal protrusion of uveal tissue through a weak and thin portion of the cornea or sclera.\nâ€¢ Ciliary and equatorial staphylomas are most commonly associated with glaucoma."
   },
   {
     "id": 9,
@@ -107,7 +110,7 @@
       "Horner syndrome"
     ],
     "correctAnswer": 0,
-    "explanation": "• Myasthenia gravis is characterized by generalized muscle weakness and rapidly progressing fatigue that improves after rest or administration of an IV anti-cholinesterase inhibitor like edrophonium (Tensilon test).\n• Ocular myasthenia gravis causes external ophthalmoplegia affecting extraocular muscles, frequently presenting with early progressive or myogenic ptosis and diplopia.\n• The single most sensitive test for Myasthenia Gravis is single-fiber electromyography, while the most specific test is AChR antibody assay."
+    "explanation": "â€¢ Myasthenia gravis shows dramatic improvement after administration of an IV injection like Anti-Cholinesterase (edrophonium).\nâ€¢ Ocular myasthenia gravis causes progressive external ophthalmoplegia affecting extraocular muscles, with early manifestations like failure of convergence and ptosis.\nâ€¢ Single most specific test for Myasthenia Gravis is AChR antibodies."
   },
   {
     "id": 10,
@@ -119,7 +122,7 @@
       "Malignant mixed tumor"
     ],
     "correctAnswer": 1,
-    "explanation": "• Pleomorphic adenoma (also known as benign mixed tumor) is the most common lacrimal gland tumor and the most common epithelial tumor of the lacrimal gland.\n• It typically presents in middle-aged adults as a slowly progressive, painless swelling in the upper outer quadrant of the eyelid without bone invasion.\n• Management consists of complete surgical removal along with its intact pseudo-capsule to prevent recurrence or malignant transformation."
+    "explanation": "â€¢ Pleomorphic adenoma is the most common lacrimal gland tumor and the most common epithelial tumor of the gland.\nâ€¢ It presents commonly in middle age as a slowly progressive painless swelling in the upper outer quadrant of the eyelid.\nâ€¢ Adenoid cystic carcinoma is the most common malignant epithelial tumor of the lacrimal gland."
   },
   {
     "id": 11,
@@ -131,7 +134,8 @@
       "A Scan"
     ],
     "correctAnswer": 1,
-    "explanation": "• The test pictured is a dynamic contour tonometer (such as the Pascal tonometer), which measures intraocular pressure along with ocular pulse amplitude.\n• Dynamic contour tonometry is independent of corneal thickness, making it the tonometer of choice for accurate IOP measurement in post-LASIK patients.\n• Other modalities like Goldmann applanation tonometry can yield inaccurate readings due to altered corneal biomechanics and thickness after refractive surgery."
+    "explanation": "â€¢ The image shows a dynamic contour tonometer such as the Pascal tonometer.\nâ€¢ The dynamic contour tonometer offers a non-invasive and direct method of intraocular pressure measurement unaffected by corneal thickness.\nâ€¢ It is the tonometer of choice in post-LASIK patients.",
+    "image": "/images/pyqs/ch121_q11.png"
   },
   {
     "id": 12,
@@ -143,7 +147,7 @@
       "Filtration site leak"
     ],
     "correctAnswer": 0,
-    "explanation": "• Suprachoroidal hemorrhage causes an increase in intraocular pressure (or expulsive hemorrhage), and therefore will not cause hypotonic maculopathy.\n• Hypotonic maculopathy is defined by persistent hypotony (IOP < 6 mmHg), commonly caused by excessive drainage from glaucoma filtration surgery, cyclodialysis, trauma, or wound leaks.\n• Clinical manifestations of hypotony include decreased vision, choroidal folds, and vascular tortuosity at the macula."
+    "explanation": "â€¢ Suprachoroidal hemorrhage will not cause hypotonic maculopathy; it usually causes a progressive increase in intraocular pressure.\nâ€¢ Maculopathy is common in eyes developing hypotony (IOP < 6 mmHg) caused by excessive filtration surgery drainage, cyclodialysis of the uvea, corneal perforation, or trauma.\nâ€¢ Suprachoroidal hemorrhage is a bleed into the suprachoroidal space resulting from rupture of the posterior ciliary artery."
   },
   {
     "id": 13,
@@ -155,7 +159,8 @@
       "Facial colliculus"
     ],
     "correctAnswer": 2,
-    "explanation": "• The muscle marked by the arrow is the medial rectus, which is supplied by the oculomotor (3rd cranial) nerve.\n• The oculomotor nerve nucleus is situated in the posterior midbrain at the level of the superior colliculus.\n• The oculomotor nuclear complex consists of subnuclei for the levator palpebrae superioris, superior rectus, inferior rectus, inferior oblique, medial rectus, and the Edinger-Westphal nucleus."
+    "explanation": "â€¢ The muscle marked is the medial rectus, which is supplied by the oculomotor nerve.\nâ€¢ The oculomotor (3rd cranial) nerve nucleus is situated at the level of the superior colliculus in the posterior midbrain.\nâ€¢ Superior olivary nucleus is a relay station in the auditory pathway.",
+    "image": "/images/pyqs/ch121_q13.png"
   },
   {
     "id": 14,
@@ -167,7 +172,7 @@
       "Cystoid macular edema"
     ],
     "correctAnswer": 0,
-    "explanation": "• A 'silent' or 'dark' choroid on fundus fluorescein angiography (FFA) is a classic diagnostic feature of Stargardt's disease.\n• This appearance is caused by the masking of background choroidal fluorescence due to extensive lipofuscin pigment accumulation within the retinal pigment epithelium and subretinal space.\n• Stargardt disease is the most common form of inherited juvenile macular dystrophy, typically linked to mutations in the ABCA4 gene."
+    "explanation": "â€¢ Silent/Dark choroid on FFA is a classic feature of Stargardt's disease due to the masking of background choroidal fluorescence by lipofuscin deposits in the subretinal space.\nâ€¢ Stargardt disease constitutes the most common type of macular dystrophy with mutations in the ABCR gene.\nâ€¢ Features include a beaten bronze appearance of the macula and central vision loss."
   },
   {
     "id": 15,
@@ -179,6 +184,7 @@
       "Exophthalmos of left eye"
     ],
     "correctAnswer": 2,
-    "explanation": "• The image demonstrates ptosis of the right eye, which is defined as abnormal drooping of the upper eyelid covering more than 2 mm of the superior cornea.\n• Ptosis most commonly occurs due to paralysis, dystrophic changes, or congenital maldevelopment of the levator palpebrae superioris muscle.\n• It is classified clinically into congenital, neurogenic, myogenic, aponeurotic, and mechanical types based on the underlying etiology."
+    "explanation": "â€¢ The image shows ptosis of the right eye, which is abnormal drooping of the upper eyelid covering more than 2mm of the superior cornea.\nâ€¢ Ptosis occurs due to paralysis or defective development of the levator palpebrae superioris (LPS).\nâ€¢ Causes include congenital, neurogenic, myogenic (Myasthenia gravis), aponeurotic, and mechanical etiologies.",
+    "image": "/images/pyqs/ch121_q15.png"
   }
 ]

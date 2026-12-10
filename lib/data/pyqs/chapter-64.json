@@ -9,7 +9,7 @@
       "No treatment required as he already has Hep B antibody titres from vaccination"
     ],
     "correctAnswer": 3,
-    "explanation": "• The given clinical scenario of needle-stick injury shows that HBsAg is negative and the anti-HBs is >105 mIU/ml.\n• This indicates that the resident has previously been vaccinated against Hep B and has adequate protective antibody titers (>10 mIU/ml).\n• Therefore, no further treatment or post-exposure prophylaxis is required."
+    "explanation": "â€¢ The given clinical scenario of needle-stick injury shows that HBsAg is negative and the anti-HBs is >105 mIU/ml.\nâ€¢ This suggests that the resident has had routine vaccination for Hep B infection.\nâ€¢ Since the antibody titers are more than 10 mIU/ml, no treatment is required."
   },
   {
     "id": 2,
@@ -21,21 +21,21 @@
       "Louse"
     ],
     "correctAnswer": 2,
-    "explanation": "• The provided life cycle represents the trombiculid mite (chiggers), which is the vector for scrub typhus caused by Orientia tsutsugamushi.\n• Humans become infected when bitten by the mite larvae (chiggers).",
-    "image": "/images/pyqs/ch64_fig1.png"
+    "explanation": "â€¢ The given life cycle is of trombiculid mite which acts as a vector for scrub typhus.\nâ€¢ Humans are seen to be infected when they are bitten by the mite larvae (chiggers).",
+    "image": "/images/pyqs/ch64_q2.png"
   },
   {
     "id": 3,
     "question": "What is the causative organism for the condition shown in the image below?",
     "options": [
       "Echinococcus granulosus",
-      "Schistosoma japonicum",
+      "Schistoma japonicum",
       "Trypanosoma cruzi",
       "Schistosoma mansoni"
     ],
     "correctAnswer": 0,
-    "explanation": "• The image shows a hydatid cyst in the liver, which is characteristic of infection by Echinococcus granulosus.\n• Dogs are the definitive hosts, sheep are the usual intermediate hosts, and humans serve as accidental intermediate hosts.",
-    "image": "/images/pyqs/ch64_fig2.png"
+    "explanation": "â€¢ The given image shows a hydatid cyst in the liver.\nâ€¢ It is caused by Echinococcus granulosus.\nâ€¢ Echinococcus granulosus is the most common causative agent in hydatid cysts.\nâ€¢ Dogs are the definitive hosts and sheep are the usual intermediate hosts, while humans are accidental intermediate hosts.",
+    "image": "/images/pyqs/ch64_q3.png"
   },
   {
     "id": 4,
@@ -47,7 +47,7 @@
       "That the patient is in window period"
     ],
     "correctAnswer": 0,
-    "explanation": "• The presence of antibodies against SARS-CoV-2 indicates a past or previous infection, even if the patient remained completely asymptomatic.\n• Antibodies typically become detectable 1-3 weeks following symptom onset, suggesting decreasing infectiousness and some level of acquired immunity."
+    "explanation": "â€¢ The presence of antibodies against SARS CoV 2 in the blood likely indicates a previous infection even if the patient has been asymptomatic.\nâ€¢ Antibodies most commonly become detectable 1-3 weeks after symptom onset.\nâ€¢ Evidence suggests that infectiousness is greatly decreased and some degree of immunity from future infection has developed by this time."
   },
   {
     "id": 5,
@@ -59,12 +59,12 @@
       "D"
     ],
     "correctAnswer": 1,
-    "explanation": "• In standard ELISA schematic representations, 'B' corresponds to the conjugate antibody which is labeled with an enzyme that cleaves a substrate to form a colored product.\n• 'A' represents the substrate, 'C' represents the detection antibody, and 'D' represents the capture antibody.",
-    "image": "/images/pyqs/ch64_fig3.png"
+    "explanation": "â€¢ The enzyme conjugate in the given ELISA technique is 'B'.\nâ€¢ A - Substrate - cleaved by the enzyme present on the conjugate antibody.\nâ€¢ B - Conjugate - antibody that binds to the detection antibody, labeled with an enzyme that cleaves the substrate.\nâ€¢ C - Detection antibody - binds the antigen.\nâ€¢ D - Capture Antibody - forms the base on which the antigen binds.",
+    "image": "/images/pyqs/ch64_q5.png"
   },
   {
     "id": 6,
-    "question": "A patient who underwent a renal transplant 3 months ago comes with complaints of diarrhea for the last 9 days. The stool sample was subject to Kinyoun stain revealing 4-6μm structures shown below. Which of the following is true about the organism?",
+    "question": "A patient who underwent a renal transplant 3 months ago comes with complaints of diarrhea for the last 9 days. The stool sample was subject to Kinyoun stain revealing 4-6µm structures shown below. Which of the following is true about the organism?",
     "options": [
       "Pathogen does not shows autoinfection",
       "Cryptosporidium parvum is the most common organism implicated worldwide",
@@ -72,7 +72,8 @@
       "It is an obligate intracellular organism"
     ],
     "correctAnswer": 2,
-    "explanation": "• The organism is Cryptosporidium, which produces oocysts that are immediately infective upon excretion in the stool (unlike Isospora).\n• It causes watery diarrhea in immunocompromised hosts such as transplant recipients.\n• Diagnosis is confirmed using Kinyoun or acid-fast staining to visualize the small 4-6 µm oocysts."
+    "explanation": "â€¢ Oocysts are immediately infective after being excreted in the stool.\nâ€¢ Cryptosporidium is a coccidian parasite and implicated in causing traveler's diarrhea in immunocompromised patients.\nâ€¢ The infective form is oocysts, which are immediately infectious, unlike Isospora oocysts which require maturation.\nâ€¢ Because of its small size (4-5 micron), it is subjected to acid-fast/Kinyoun's stain.",
+    "image": "/images/pyqs/ch64_q6.png"
   },
   {
     "id": 7,
@@ -84,7 +85,7 @@
       "pncA"
     ],
     "correctAnswer": 1,
-    "explanation": "• GeneXpert is a rapid molecular assay that detects mutations in the rpoB gene to identify rifampicin resistance in Mycobacterium tuberculosis.\n• Mutations in inhA and KatG confer resistance to isoniazid, while pncA mutations confer resistance to pyrazinamide."
+    "explanation": "â€¢ Gene Xpert identifies mutations in the rpoB gene to detect rifampicin resistance (RR).\nâ€¢ inhA and KatG are involved in resistance against isoniazid.\nâ€¢ pncA is involved in resistance against pyrazinamide."
   },
   {
     "id": 8,
@@ -96,7 +97,8 @@
       "D"
     ],
     "correctAnswer": 3,
-    "explanation": "• The diagram illustrates the formalin-ether concentration sedimentation technique, where heavy parasitic ova and cysts concentrate at the very bottom of the tube (level D).\n• Ether binds and floats fecal debris, while formalin fixes the sediment."
+    "explanation": "â€¢ The parasitic ova will be seen in a specimen taken from level D.\nâ€¢ The method shown is formol-ether sedimentation technique to concentrate the ova in the bottom (D) part of the tube.\nâ€¢ It is useful for all helminth eggs and protozoan cysts.",
+    "image": "/images/pyqs/ch64_q8.png"
   },
   {
     "id": 9,
@@ -108,7 +110,7 @@
       "Innate response"
     ],
     "correctAnswer": 0,
-    "explanation": "• Type IV hypersensitivity is a cell-mediated immune response induced by sensitized T lymphocytes.\n• Upon antigen contact, these T cells release cytokines that recruit and activate macrophages, monocytes, and other tissue cells."
+    "explanation": "â€¢ Type IV hypersensitivity is due to the cell-mediated response.\nâ€¢ These reactions are induced by sensitized T cells which on contact with the specific antigen release cytokines that produce biological effects on leucocytes, macrophages, and tissue cells."
   },
   {
     "id": 10,
@@ -120,7 +122,7 @@
       "Rotavirus"
     ],
     "correctAnswer": 1,
-    "explanation": "• The clinical presentation of reactive arthritis following an episode of bloody diarrhea points toward Shigella infection (or other enteric pathogens like Salmonella, Yersinia, or Campylobacter).\n• Shigellosis classically presents with fever, watery diarrhea progressing to bloody dysentery, and can lead to reactive arthritis as a post-infectious complication."
+    "explanation": "â€¢ The given clinical scenario points towards a diagnosis of reactive arthritis after shigella infection.\nâ€¢ Shigellosis causes dysentery with bloody mucopurulent stools and can lead to post-infectious complications like reactive arthritis.\nâ€¢ E. coli, Giardia, and Rotavirus do not classically present with reactive arthritis as a sequela of bloody diarrhea."
   },
   {
     "id": 11,
@@ -132,7 +134,7 @@
       "BSL4"
     ],
     "correctAnswer": 1,
-    "explanation": "• Standard diagnostic and molecular testing (such as RT-PCR) on clinical specimens for SARS-CoV-2 requires Biosafety Level 2 (BSL-2) containment facilities.\n• Attempting viral culture requires higher-level BSL-3 facilities."
+    "explanation": "â€¢ Specimen handling for molecular testing of SARS CoV 2 would require BSL-2 or equivalent facilities.\nâ€¢ Attempts to culture the virus require minimum BSL-3 facilities.\nâ€¢ Laboratories performing diagnostic tests on stool or respiratory specimens should handle potential SARS-CoV specimens using standard biosafety level (BSL)-2."
   },
   {
     "id": 12,
@@ -144,7 +146,7 @@
       "Immunoelectrophoresis"
     ],
     "correctAnswer": 2,
-    "explanation": "• Real-time PCR (quantitative PCR) is the standard method employed to measure and quantify viral load for viruses such as HIV, Hepatitis B, Hepatitis C, and CMV.\n• Western blotting detects proteins, and ELISA detects antigens or antibodies."
+    "explanation": "â€¢ Viral load can be measured by the real time-PCR technique.\nâ€¢ Real time-PCR assays are commonly used for viral load quantification of HIV, hepatitis C virus, hepatitis B virus, and CMV.\nâ€¢ Western blotting detects proteins, ELISA detects antigens, and immunoelectrophoresis involves electrophoretic separation followed by antigen-antibody reaction."
   },
   {
     "id": 13,
@@ -156,7 +158,7 @@
       "Man is an accidental host"
     ],
     "correctAnswer": 2,
-    "explanation": "• Scrub typhus is caused by Orientia tsutsugamushi, which is an obligate intracellular bacterium and is non-cultivable on cell-free media like MacConkey agar.\n• It is transmitted by trombiculid mite larvae (chiggers), presents with eschar, lymphadenopathy, and rash, with humans acting as accidental hosts."
+    "explanation": "â€¢ The organism causing scrub typhus i.e Orientia tsutsugamushi is non-cultivable on cell-free media like MacConkey agar.\nâ€¢ Scrub typhus is transmitted by trombiculid mite larvae known as chiggers.\nâ€¢ Patients typically develop a characteristic eschar, regional lymphadenopathy, and maculopapular rash."
   },
   {
     "id": 14,
@@ -168,7 +170,7 @@
       "Nosocomial transmission seen"
     ],
     "correctAnswer": 1,
-    "explanation": "• Ebola virus is a member of the Filoviridae family and is not transmitted by mosquitoes.\n• Fruit bats serve as the natural reservoir, and transmission to humans occurs via contact with infected animal fluids or human-to-human contact through body fluids, including nosocomial spread."
+    "explanation": "â€¢ Ebola virus is not transmitted by mosquito.\nâ€¢ It belongs to the Filoviridae family.\nâ€¢ Fruit bats act as reservoir hosts of the virus.\nâ€¢ Human to human transmission is through direct contact with blood or body fluids, and nosocomial transmission is seen."
   },
   {
     "id": 15,
@@ -180,7 +182,8 @@
       "D"
     ],
     "correctAnswer": 2,
-    "explanation": "• In standard microscope diagrams, the condenser lens is labeled as 'B', serving to focus light onto the specimen.\n• 'A' is the coarse adjustment, 'C' is the objective lens, and 'D' is the illuminator."
+    "explanation": "â€¢ Condenser lens of microscope is marked as B in the image.\nâ€¢ The purpose of the condenser lens is to focus the light onto the specimen.\nâ€¢ A is the coarse focusing knob, C is the objective lens, and D is the illuminator.",
+    "image": "/images/pyqs/ch64_q15.png"
   },
   {
     "id": 16,
@@ -192,7 +195,8 @@
       "Guarnieri bodies"
     ],
     "correctAnswer": 0,
-    "explanation": "• The image shows grouped vesicular lesions on an erythematous base characteristic of genital herpes, diagnosed microscopically using a Tzanck smear.\n• Tzanck smear reveals multinucleated giant cells with faceted nuclei and ground-glass chromatin (Tzanck cells)."
+    "explanation": "â€¢ Clusters of vesicles on an erythematous base suggest a diagnosis of genital herpes.\nâ€¢ Tzanck cells or multinucleated giant cells are present on microscopy.\nâ€¢ Tzanck smear is a rapid, sensitive, and inexpensive diagnostic method stained with 1% aqueous solution of O-toluidine blue.",
+    "image": "/images/pyqs/ch64_q16.png"
   },
   {
     "id": 17,
@@ -204,7 +208,7 @@
       "Toluidine and methylene blue"
     ],
     "correctAnswer": 0,
-    "explanation": "• Albert's stain consists of toluidine blue 'O' and malachite green, both basic dyes with an affinity for acidic cytoplasm and metachromatic granules.\n• It is used to demonstrate Babes-Ernst (metachromatic) granules in Corynebacterium diphtheriae."
+    "explanation": "â€¢ Albert's stain contains toluidine blue 'O' and malachite green which have an affinity for acidic cytoplasm, both being basic dyes.\nâ€¢ Albert's stain is used to demonstrate metachromatic granules (Volutin / Babes Ernst Granules) of Corynebacterium diphtheriae."
   },
   {
     "id": 18,
@@ -216,7 +220,7 @@
       "Actinomyces"
     ],
     "correctAnswer": 2,
-    "explanation": "• Haemophilus influenzae is a Gram-negative, pleomorphic coccobacillus that requires chocolate agar for growth (providing X and V factors).\n• It is characteristically catalase and oxidase positive."
+    "explanation": "â€¢ Pneumonia due to a gram-negative pleomorphic bacillus growing on chocolate agar which is catalase and oxidase-positive is most likely Haemophilus influenzae.\nâ€¢ The bacillus has fastidious growth requirements, needing accessory growth factors X and V present in blood.\nâ€¢ Chocolate agar releases V factor by heating blood agar to 80-90Â°C."
   },
   {
     "id": 19,
@@ -228,7 +232,7 @@
       "Lymphogranuloma venereum"
     ],
     "correctAnswer": 2,
-    "explanation": "• Chancroid, caused by Haemophilus ducreyi, characteristically presents with painful genital ulcers and painful inguinal lymphadenopathy.\n• Syphilis typically presents with a painless chancre, whereas LGV presents with a painless papule followed by painful buboes."
+    "explanation": "â€¢ Painful genital ulcers are caused by Haemophilus ducreyi, and are known as chancroid.\nâ€¢ Regional lymph nodes are enlarged and painful.\nâ€¢ Microscopic appearance of H. ducreyi is called school of fish or railroad appearance."
   },
   {
     "id": 20,
@@ -240,7 +244,7 @@
       "L2"
     ],
     "correctAnswer": 1,
-    "explanation": "• Human Papillomavirus (HPV) vaccines utilize virus-like particles (VLPs) composed of the major capsid protein L1.\n• L1 self-assembles into VLPs when expressed in eukaryotic cells, conferring robust conformational neutralizing antibody responses without containing viral DNA."
+    "explanation": "â€¢ The HPV vaccines use virus-like particles (VLPs) that consist of the HPV L1 major capsid protein.\nâ€¢ The L1 protein self-assembles into VLPs when expressed in eukaryotic cells.\nâ€¢ These VLPs contain the same epitopes as the HPV virion but do not contain genetic material."
   },
   {
     "id": 21,
@@ -252,7 +256,7 @@
       "Entero virus"
     ],
     "correctAnswer": 3,
-    "explanation": "• Aseptic meningitis characterized by normal CSF glucose, increased protein, and lymphocytic pleocytosis, accompanied by a rash, is most commonly caused by Enteroviruses (such as Coxsackieviruses).\n• Bacterial meningitis presents with low glucose and a neutrophilic predominance."
+    "explanation": "â€¢ Meningitis with normal glucose, increased protein, and mild lymphocytosis is suggestive of viral meningitis, most probably by an Enterovirus.\nâ€¢ Coxsackieviruses are typical enteroviruses capable of causing aseptic meningitis and maculopapular rashes."
   },
   {
     "id": 22,
@@ -264,7 +268,7 @@
       "Continue antiepileptics"
     ],
     "correctAnswer": 0,
-    "explanation": "• The clinical and neuroimaging findings are characteristic of neurocysticercosis (Taenia solium infection).\n• Management involves initiating corticosteroids prior to antiparasitic therapy (albendazole) to minimize acute inflammatory side effects caused by dying cysticerci."
+    "explanation": "â€¢ The clinical scenario is suggestive of neurocysticercosis caused by larvae of T. solium.\nâ€¢ Glucocorticoid therapy is usually begun before initiating albendazole (antiparasitic drug).\nâ€¢ This reduces side effects from inflammatory reactions to dead and dying cysticerci."
   },
   {
     "id": 23,
@@ -276,7 +280,8 @@
       "Rubella"
     ],
     "correctAnswer": 1,
-    "explanation": "• Zika virus is a mosquito-borne Flavivirus transmitted by Aedes mosquitoes capable of transplacental transmission.\n• Maternal infection during pregnancy can lead to congenital Zika syndrome, characterized notably by microcephaly."
+    "explanation": "â€¢ The image shows transplacental transmission of a virus, leading to microcephaly, with the Aedes mosquito as its vector, which points to Zika virus.\nâ€¢ Zika virus is a mosquito-borne Flavivirus mainly transmitted through Aedes aegypti.\nâ€¢ Maternal infection during pregnancy leads to congenital Zika syndrome or microcephaly.",
+    "image": "/images/pyqs/ch64_q23.png"
   },
   {
     "id": 24,
@@ -288,7 +293,7 @@
       "Hemidesmosomes"
     ],
     "correctAnswer": 2,
-    "explanation": "• Zonula occludens toxin (Zot) elaborated by Vibrio cholerae disrupts intercellular tight junctions (zonula occludens), thereby increasing intestinal epithelial permeability and contributing to watery diarrhea."
+    "explanation": "â€¢ The disruption of zonula occludens is responsible for watery diarrhea in cholera caused by Vibrio cholerae.\nâ€¢ Zonula occludens toxin (Zot) is an enterotoxin that increases intestinal permeability by interacting with a mammalian cell receptor, leading to disassembly of intercellular tight junctions."
   },
   {
     "id": 25,
@@ -300,7 +305,7 @@
       "VDJ rearrangement"
     ],
     "correctAnswer": 1,
-    "explanation": "• Affinity maturation is the process by which B cells produce antibodies with increased affinity for antigen, driven by somatic hypermutation (SHM) of immunoglobulin genes within germinal centers.\n• Isotype switching changes the heavy chain constant region, while VDJ rearrangement generates initial primary repertoire diversity."
+    "explanation": "â€¢ Affinity maturation is due to somatic hypermutation.\nâ€¢ It is the process by which antibodies gain increased affinity, avidity, and anti-pathogen activity as a result of somatic hypermutation (SHM) of immunoglobulin genes in B cells."
   },
   {
     "id": 26,
@@ -312,7 +317,8 @@
       "Sporotrichosis"
     ],
     "correctAnswer": 0,
-    "explanation": "• The classic triad of tumefaction, deformities, and multiple draining sinuses discharging characteristic grains in a farmer's foot points to Mycetoma (Madura foot).\n• It can be caused by fungi (eumycetoma) or bacteria (actinomycetoma)."
+    "explanation": "â€¢ The most likely diagnosis here is Mycetoma (Maduramycosis or Madura foot).\nâ€¢ Mycetoma is a chronic, granulomatous infection of skin, subcutaneous tissues, fascia, and bone, characterized by a triad of tumefactions, deformities, and draining sinuses discharging grains.",
+    "image": "/images/pyqs/ch64_q26.png"
   },
   {
     "id": 27,
@@ -324,7 +330,8 @@
       "Salmonella typhi"
     ],
     "correctAnswer": 0,
-    "explanation": "• The depicted zoonotic cycle with rodent reservoirs shedding organisms into water/soil via urine is characteristic of Leptospirosis.\n• Human infection occurs via contact of broken skin or mucous membranes with contaminated water or animal urine."
+    "explanation": "â€¢ The life cycle shown in the image is suggestive of leptospirosis.\nâ€¢ It is a zoonotic disease caused by contact with urine or blood of an infected organism, with rats as well-known reservoirs.\nâ€¢ Illness is classically biphasic with an acute leptospiremic phase and a resolving immune phase.",
+    "image": "/images/pyqs/ch64_q27.png"
   },
   {
     "id": 28,
@@ -336,7 +343,8 @@
       "Ascaris lumbricoides"
     ],
     "correctAnswer": 3,
-    "explanation": "• The image depicts large cylindrical worms with tapering ends, which are characteristic of adult Ascaris lumbricoides (the largest human intestinal nematode).\n• Humans acquire infection by ingesting food or water contaminated with eggs containing rhabditiform larvae."
+    "explanation": "â€¢ The given image shows large cylindrical worms with tapering ends, representing Ascaris lumbricoides (roundworm).\nâ€¢ It is the largest nematode parasite in the human intestine.\nâ€¢ Humans acquire infection by consuming food or water contaminated with eggs containing the infective rhabditiform larva.",
+    "image": "/images/pyqs/ch64_q28.png"
   },
   {
     "id": 29,
@@ -344,11 +352,12 @@
     "options": [
       "Trichomonas",
       "Chlamydia trachomatis",
-      "Neisseria gonorrhoeae",
+      "Neisseria gonorrheae",
       "Gardenella"
     ],
     "correctAnswer": 2,
-    "explanation": "• The microscopic image showing gram-negative intracellular diplococci within polymorphonuclear leukocytes from urethral discharge is diagnostic of Neisseria gonorrhoeae infection.\n• The first-line treatment recommended is a single intramuscular dose of ceftriaxone."
+    "explanation": "â€¢ The image shows gram-negative intracellular diplococci within phagocytes in a smear from urethral discharge.\nâ€¢ This microscopic finding is characteristic of infection with Neisseria gonorrhoeae.\nâ€¢ First-line treatment in uncomplicated gonococcal infections is a single dose of ceftriaxone.",
+    "image": "/images/pyqs/ch64_q29.png"
   },
   {
     "id": 30,
@@ -360,7 +369,7 @@
       "Zika"
     ],
     "correctAnswer": 1,
-    "explanation": "• Once clinical symptoms of rabies develop, the disease is virtually 100% fatal, making it the infection with the highest mortality among the choices.\n• Prompt post-exposure prophylaxis is therefore essential following animal bites."
+    "explanation": "â€¢ Rabies has the highest mortality once clinically presented (virtually 100% fatal).\nâ€¢ Rabies is a vaccine-preventable, zoonotic, viral disease of the central nervous system caused by a bullet-shaped rhabdovirus.\nâ€¢ Once clinical symptoms appear, the disease progresses through prodromal, acute neurologic, and coma phases."
   },
   {
     "id": 31,
@@ -372,7 +381,8 @@
       "Surgical drainage"
     ],
     "correctAnswer": 2,
-    "explanation": "• The clinical presentation and molar tooth colonies of gram-positive branching anaerobic rods indicate actinomycosis (cervicofacial actinomycosis).\n• Penicillin is the drug of choice, administered in prolonged courses for 6 to 12 months."
+    "explanation": "â€¢ The given clinical scenario of a mobile, warm to touch nodule in the neck describes cervicofacial actinomycosis also known as lumpy jaw syndrome.\nâ€¢ Actinomyces are Gram-positive anaerobic bacilli that produce molar tooth colonies on incubation for 72 hours on brain-heart infusion agar.\nâ€¢ Penicillin is the drug of choice for actinomyces infection, requiring prolonged administration for 6-12 months.",
+    "image": "/images/pyqs/ch64_q31.png"
   },
   {
     "id": 32,
@@ -384,7 +394,7 @@
       "C & D only"
     ],
     "correctAnswer": 0,
-    "explanation": "• Hand sanitizers are appropriately used for hand hygiene before and after examining patients and after touching patient surroundings, provided hands are not visibly soiled.\n• Handwashing with soap and water is mandatory when hands are visibly dirty or soiled."
+    "explanation": "â€¢ You should use a sanitizer before and after examining the patient and after touching the patients surroundings.\nâ€¢ The hands should be washed with soap and water thoroughly in case they are visibly soiled.\nâ€¢ Sanitization is the process through which pathogenic organisms are reduced to safe levels on inanimate objects to reduce cross-infections."
   },
   {
     "id": 33,
@@ -396,7 +406,7 @@
       "A & B only"
     ],
     "correctAnswer": 2,
-    "explanation": "• Chancroid is a painful genital ulcer caused by Haemophilus ducreyi, characterized by a soft, bleeding base and painful regional lymphadenopathy.\n• Microscopic examination reveals short gram-negative bacilli arranged in parallel chains (\"school of fish\" or \"railroad track\" appearance)."
+    "explanation": "â€¢ Chancroid is a painful genital ulcer caused by Haemophilus ducreyi, which is a gram-negative coccobacillus.\nâ€¢ Microscopic appearance of H. ducreyi is called the school of fish appearance or railroad appearance.\nâ€¢ Chancroid ulcers have a soft base that bleeds easily to touch and cause painful lymphadenopathy."
   },
   {
     "id": 34,
@@ -408,7 +418,7 @@
       "A-4,B-2,C-3.D-1"
     ],
     "correctAnswer": 2,
-    "explanation": "• Enterotoxigenic E. coli (ETEC, A-1) produces heat-labile (LT) and heat-stable (ST) toxins.\n• Enteroinvasive E. coli (EIEC, B-2) invades intestinal mucosal cells.\n• Enterohemorrhagic E. coli (EHEC, C-3) produces verocytotoxin targeting vascular endothelium.\n• Enteropathogenic E. coli (EPEC, D-4) adheres and causes microvillar effacement."
+    "explanation": "â€¢ ETEC (1) produces heat-stable toxin and causes activation of guanylyl cyclase (A).\nâ€¢ EIEC (2) invades intestinal mucosal cells (B).\nâ€¢ EHEC (3) produces a toxin against vascular endothelium cells (C).\nâ€¢ EPEC (4) adheres to the mucosal surface and causes effacement of microvilli (D)."
   },
   {
     "id": 35,
@@ -420,7 +430,7 @@
       "A-1, B-2, C-4, D-3"
     ],
     "correctAnswer": 1,
-    "explanation": "• Balantidium coli utilizes cilia for locomotion.\n• Trichomonas vaginalis moves via flagella.\n• Toxoplasma gondii has no particular locomotory organelle."
+    "explanation": "â€¢ Balamuthia mandrillaris (A) organ of locomotion is pseudopodia (3).\nâ€¢ Balantidium coli (B) organ of locomotion is cilia (2).\nâ€¢ Trichomonas vaginalis (C) organ of locomotion is flagella (1).\nâ€¢ Toxoplasma gondii (D) has no particular organ of locomotion (4)."
   },
   {
     "id": 36,
@@ -432,7 +442,7 @@
       "1, 2 & 3 only"
     ],
     "correctAnswer": 2,
-    "explanation": "• Galactomannan is a cell wall polysaccharide component of Aspergillus species and its detection in serum or bronchoalveolar lavage is diagnostic for invasive aspergillosis.\n• It is especially valuable in immunocompromised patients such as hematopoietic stem cell transplant recipients."
+    "explanation": "â€¢ The galactomannan assay is used for the diagnosis of invasive aspergillosis caused by Aspergillus species.\nâ€¢ Galactomannan is a cell wall component of Aspergillus and can be detected in serum or bronchoalveolar lavage by ELISA.\nâ€¢ It is especially useful in hematopoietic stem cell transplant recipients and patients with hematologic malignancies."
   },
   {
     "id": 37,
@@ -444,6 +454,6 @@
       "A-4, B-3, C-1, D-2"
     ],
     "correctAnswer": 0,
-    "explanation": "• Diphyllobothrium latum utilizes cyclops as its first intermediate host (A-3).\n• Paragonimus westermani utilizes freshwater crabs or crayfish as its second intermediate host (B-2).\n• Brugia malayi is transmitted by Mansonia mosquitoes (C-4).\n• Fasciola hepatica uses sheep as its definitive host (D-1)."
+    "explanation": "â€¢ Diphyllobothrium (A) first intermediate host is Cyclops (3).\nâ€¢ Paragonimus (B) second intermediate host is Crayfish (2).\nâ€¢ Brugia (C) first intermediate host is Mansonia (4).\nâ€¢ Fasciola (D) definitive host includes Sheep (1)."
   }
 ]

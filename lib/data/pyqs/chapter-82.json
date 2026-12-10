@@ -9,7 +9,7 @@
       "Abnormality is seen due to mutation in chromosome 6"
     ],
     "correctAnswer": 0,
-    "explanation": "• Huntington's chorea is an autosomal dominant trinucleotide repeat disorder caused by CAG expansion (>40 repeats) in the huntingtin gene on chromosome 4p.\n• It exhibits a gain-of-function mutation and genetic anticipation.\n• Pathologically, it features atrophy of the caudate and putamen with ex-vacuo ventriculomegaly."
+    "explanation": "â€¢ Huntington's chorea is a trinucleotide repeat disorder.\nâ€¢ It is an autosomal dominant neurodegenerative disorder. It is caused by CAG trinucleotide repeats (>40). It occurs due to a gain-of-function (expansion) mutation in the huntingtin gene on chromosome 4p.\nâ€¢ The disease shows genetic anticipation and has an early-onset (2-3 decades) if inherited from the father.\nâ€¢ Cognitive impairment is an early feature. Pathologically, atrophy of caudate and putamen with ex vacuo ventriculomegaly is seen. Decreased acetylcholine leads to dementia and decreased GABA and increased dopamine lead to chorea."
   },
   {
     "id": 2,
@@ -21,7 +21,7 @@
       "Decreased tone of the lower esophageal sphincter"
     ],
     "correctAnswer": 2,
-    "explanation": "• Achalasia cardia is characterized by the degeneration of inhibitory neurons in Auerbach's plexus.\n• This leads to decreased release of nitric oxide (NO) and vasoactive intestinal polypeptide (VIP).\n• The triad of achalasia includes incomplete relaxation of the lower esophageal sphincter (LES), increased LES tone, and absent peristalsis (aperistalsis)."
+    "explanation": "â€¢ Achalasia cardia is characterized by decreased release of NO(nitric oxide) and VIP(vasoactive intestinal polypeptide) in the distal part of esophagus.\nâ€¢ Normally, NO and VIP are secreted by the inhibitory neurons of the Auerbach's plexus in the distal esophagus. This leads to relaxation of the lower esophageal sphincter (LES). In achalasia cardia, these inhibitory neurons degenerate leading to decreased release of NO and VIP. This causes increased LES tone.\nâ€¢ The triad of achalasia cardia includes incomplete relaxation of LES, increased tone of LES, and absent peristalsis (aperistalisis)."
   },
   {
     "id": 3,
@@ -33,8 +33,8 @@
       "Medullary carcinoma"
     ],
     "correctAnswer": 1,
-    "explanation": "• The presence of empty-appearing nuclei, termed 'Orphan Annie eye nuclei', is diagnostic for papillary carcinoma of the thyroid.\n• Other key microscopic features include branching papillae with fibrovascular stalks, overlapping ground-glass nuclei, and psammoma bodies.",
-    "image": "/images/pyqs/ch82_fig1.png"
+    "explanation": "â€¢ The presence of empty appearing nuclei, also called Orphan Annie eye nuclei, is diagnostic of papillary carcinoma of the thyroid.\nâ€¢ Microscopic features include branching papillae with fibrovascular stalk, simple or stratified cuboidal covering epithelium, Orphan Annie eye nuclei due to dispersed chromatin, and psammoma bodies (concentric calcified structures).",
+    "image": "/images/pyqs/ch82_q3.png"
   },
   {
     "id": 4,
@@ -46,8 +46,8 @@
       "Urine immunoelectrophoresis"
     ],
     "correctAnswer": 1,
-    "explanation": "• Clinical history and renal biopsy showing crescents indicate rapidly progressive glomerulonephritis (RPGN).\n• Type 1 RPGN includes Goodpasture's disease, where antibodies are directed against the non-collagenous domain of the alpha-3 chain of type IV collagen in the glomerular basement membrane (GBM).\n• Therefore, anti-GBM antibody testing is essential for confirmation.",
-    "image": "/images/pyqs/ch82_fig2.png"
+    "explanation": "â€¢ Based on the clinical history and microscopy showing crescents, rapidly progressive glomerulonephritis (RPGN) is suspected, and anti-GBM antibody testing should be done.\nâ€¢ Type 1 RPGN includes renal limited disease and Goodpasture's disease, where antibodies are produced against the non-collagenous domain of the ́̆3 chain of collagen IV of the GBM.\nâ€¢ Microscopy shows linear deposits of Ig and complement along the glomerular basement membrane on immunofluorescence.",
+    "image": "/images/pyqs/ch82_q4.png"
   },
   {
     "id": 5,
@@ -59,8 +59,8 @@
       "Polymorphic lipoma"
     ],
     "correctAnswer": 0,
-    "explanation": "• The clinical presentation, abundant basophilic extracellular matrix, branching capillaries, and t(12;16) translocation are pathognomonic for myxoid liposarcoma.\n• Liposarcomas are the most common sarcomas in adults, frequently occurring in the deep soft tissues of the proximal extremities and retroperitoneum.",
-    "image": "/images/pyqs/ch82_fig3.png"
+    "explanation": "â€¢ The clinical scenario is suggestive of myxoid liposarcoma, which contains abundant basophilic extracellular matrix with branching capillaries and scattered immature adipocytes.\nâ€¢ It is associated with t(12;16).\nâ€¢ Liposarcomas are divided into well-differentiated, myxoid, and pleomorphic subtypes, with myxoid having intermediate malignant behavior.",
+    "image": "/images/pyqs/ch82_q5.png"
   },
   {
     "id": 6,
@@ -72,11 +72,11 @@
       "Non-bacterial thrombotic carditis"
     ],
     "correctAnswer": 0,
-    "explanation": "• Infective endocarditis is classically characterized by the presence of large, friable, and irregular vegetations on heart valves.\n• Aortic and mitral valves are the most commonly involved."
+    "explanation": "â€¢ Infective endocarditis is characterized by the presence of large, friable, irregular vegetations on heart valves.\nâ€¢ Aortic and mitral valves are the most commonly affected.\nâ€¢ Embolization often occurs and may lead to septic infarcts or mycotic aneurysms."
   },
   {
     "id": 7,
-    "question": "A 23-year-old male patient presented with a history of fatigue and tiredness. On investigation, he was found to have Hb = 9 gm% and MCV = 101 FL. Peripheral smear examination showed macrocytic RBC and hypersegmented neutrophils. Which of the following is the most likely etiology?",
+    "question": "A 23-year-old male patient presented with a history of fatigue and tiredness. On investigation, he was found to have Hb = 9 gm% and MCV =101 FL. Peripheral smear examination showed macrocytic RBC and hypersegmented neutrophils. Which of the following is the most likely etiology?",
     "options": [
       "Lead poisoning",
       "Iron deficiency anemia",
@@ -84,7 +84,7 @@
       "Chronic alcoholism"
     ],
     "correctAnswer": 3,
-    "explanation": "• Macrocytic RBCs and hypersegmented neutrophils indicate megaloblastic anemia.\n• Chronic alcoholics frequently develop this due to associated folate deficiency caused by poor dietary intake, hepatic folate trapping, and disordered metabolism."
+    "explanation": "â€¢ Macrocytic RBCs and hypersegmented neutrophils are important characteristic features of megaloblastic anemia.\nâ€¢ Chronic alcoholics frequently have deficiency of folic acid due to trapping of folate within the liver, excessive urinary loss, disordered folate metabolism, and inadequate dietary intake."
   },
   {
     "id": 8,
@@ -96,8 +96,8 @@
       "Tubular adenoma"
     ],
     "correctAnswer": 2,
-    "explanation": "• Children presenting with painless rectal bleeding and a prolapsing mass with cystic spaces and dilated glands on biopsy typically have a juvenile polyp.\n• Microscopically, they feature cystically dilated glands filled with mucin and inflammatory debris within the lamina propria.",
-    "image": "/images/pyqs/ch82_fig4.png"
+    "explanation": "â€¢ Juvenile polyps are malformations of epithelium and lamina propria commonly located in the rectum, seen in children <5 years of age with typical presentation of painless rectal bleeding.\nâ€¢ Microscopic appearance reveals cysts appearing as dilated glands filled with mucin and inflammatory debris.",
+    "image": "/images/pyqs/ch82_q8.png"
   },
   {
     "id": 9,
@@ -109,7 +109,7 @@
       "Chronic pancreatitis"
     ],
     "correctAnswer": 1,
-    "explanation": "• Celiac disease is an autoimmune gluten-induced enteropathy characterized by villous atrophy, crypt hyperplasia, and increased intraepithelial lymphocytes (CD8+ T cells).\n• Serology typically reveals anti-tTG and anti-endomysial antibodies."
+    "explanation": "â€¢ Celiac disease is an autoimmune gluten-induced enteropathy where HLA DQ2 and DQ8 are expressed.\nâ€¢ Serological studies reveal antiendomysial and anti-tTG antibodies.\nâ€¢ Microscopic findings show villi atrophy, villi flattening, crypt hyperplasia, and increased intraepithelial T lymphocytes."
   },
   {
     "id": 10,
@@ -121,7 +121,7 @@
       "Henoch Schonlein Purpura"
     ],
     "correctAnswer": 0,
-    "explanation": "• The constellation of fever, conjunctival and oral erythema, extremity edema, desquamative rash, and cervical lymphadenopathy characterizes Kawasaki disease.\n• It is an acute febrile medium-vessel vasculitis in young children carrying a risk of coronary artery aneurysms."
+    "explanation": "â€¢ Kawasaki disease is an acute febrile illness associated with arteritis of medium to large-sized vessels, commonly seen in infants and children <4 years of age.\nâ€¢ Clinical features include fever, conjunctival and oral erythema, edema of hands and feet, erythema of palms and soles, desquamative rash, and cervical lymphadenopathy.\nâ€¢ In some cases, it may involve coronary arteries leading to thrombosis and acute myocardial infarction."
   },
   {
     "id": 11,
@@ -133,7 +133,7 @@
       "Chronic glomerulonephritis"
     ],
     "correctAnswer": 1,
-    "explanation": "• Effacement of podocyte foot processes is the hallmark finding of minimal change disease (MCD), also known as lipoid nephrosis.\n• This structural change can only be observed using electron microscopy."
+    "explanation": "â€¢ Effacement of the podocyte foot processes is characteristically seen in minimal change disease (MCD), also called lipoid nephrosis.\nâ€¢ It is also seen in other podocytopathies such as membranous nephropathy and focal segmental glomerulosclerosis.\nâ€¢ The effacement can only be observed on electron microscopy."
   },
   {
     "id": 12,
@@ -145,11 +145,11 @@
       "Vasoconstriction of vessels"
     ],
     "correctAnswer": 1,
-    "explanation": "• According to Virchow's triad, endothelial injury is considered the most critical initiating factor for thrombosis.\n• Other components include stasis/turbulent flow and hypercoagulability."
+    "explanation": "â€¢ Thrombosis is the formation of a blood clot inside a blood vessel, obstructing blood flow.\nâ€¢ Virchow triad lists three primary abnormalities: endothelial injury (most important factor), stasis or turbulent blood flow, and hypercoagulability of the blood."
   },
   {
     "id": 13,
-    "question": "A middle-aged woman presents with thyroid swelling. Blood tests show elevated TSH levels and the presence of thyroid peroxidase antibodies. Histopathological examination revealed the presence of Hurthle cells. What is the most likely diagnosis?",
+    "question": "A middle-aged woman presents with thyroid swelling. Blood tests show elevated TSH levels and the presence of thyroid peroxidase antibodies. Histopathological examination revealed the presence of Hurthle Icells. What is the most likely diagnosis?",
     "options": [
       "Hashimoto thyroiditis",
       "Graves' disease",
@@ -157,7 +157,7 @@
       "Medullary carcinoma of thyroid"
     ],
     "correctAnswer": 0,
-    "explanation": "• Hashimoto's thyroiditis is an autoimmune condition featuring anti-TPO antibodies, elevated TSH, intense lymphocytic infiltration, and Hurthle cells (oncocytic metaplasia).\n• It represents the most common cause of hypothyroidism in iodine-sufficient regions."
+    "explanation": "â€¢ Hashimoto's thyroiditis is an autoimmune disease characterized by gradual destruction of the thyroid gland due to autoantibodies against thyroglobulin and thyroid peroxidase.\nâ€¢ Microscopic features include intense lymphocytic infiltrate with germinal centers, atrophied follicles, and epithelial cells with eosinophilic granular cytoplasm called Hurthle cells (oncocytic metaplasia)."
   },
   {
     "id": 14,
@@ -169,7 +169,7 @@
       "Niacin deficiency"
     ],
     "correctAnswer": 0,
-    "explanation": "• Findings of macrocytic anemia and hypersegmented neutrophils point towards megaloblastic anemia.\n• Pernicious anemia and atrophic gastritis lead to vitamin B12 deficiency due to a lack of intrinsic factor.\n• Atrophic gastritis damages parietal cells, impairing intrinsic factor production."
+    "explanation": "â€¢ Pernicious anemia is an autoimmune disease associated with vitamin B12 deficiency and atrophic gastritis.\nâ€¢ Autoantibodies impair the production or activity of the intrinsic factor (IF), which is required for vitamin B12 uptake.\nâ€¢ Patients develop chronic atrophic gastritis with loss of parietal cells and lymphocytic infiltration."
   },
   {
     "id": 15,
@@ -181,7 +181,7 @@
       "Lobular carcinoma"
     ],
     "correctAnswer": 0,
-    "explanation": "• Colloid (mucinous) carcinoma of the breast is characterized by clusters of tumor cells floating in lakes or pools of extracellular mucin.\n• It typically presents as a slow-growing soft, gelatinous mass in older women.\n• Faint nuclei and abundant extracellular mucin are histological hallmarks."
+    "explanation": "â€¢ Colloid or mucinous carcinoma of the breast is an invasive breast carcinoma showing intracellular and extracellular mucin deposition.\nâ€¢ Histopathologically, tumor cells have faint nuclei and are arranged in clusters floating in lakes or pools of mucin."
   },
   {
     "id": 16,
@@ -193,7 +193,7 @@
       "Obstruction by inflammatory stricture"
     ],
     "correctAnswer": 0,
-    "explanation": "• Hirschsprung disease is caused by the failure of neural crest cells to migrate properly into the bowel wall during embryogenesis.\n• This results in an aganglionic distal segment (lacking Meissner and Auerbach plexuses).\n• The lack of peristalsis and coordinated relaxation leads to functional obstruction and congenital megacolon."
+    "explanation": "â€¢ Hirschsprung disease occurs due to the failure of migration of neural crest cells from the cecum to the rectum during normal embryogenesis.\nâ€¢ This leads to a distal aganglionic intestinal segment devoid of Meissner and Auerbach plexuses, resulting in functional obstruction and congenital megacolon."
   },
   {
     "id": 17,
@@ -205,7 +205,7 @@
       "None of the above"
     ],
     "correctAnswer": 1,
-    "explanation": "• Werner syndrome is an autosomal recessive disorder characterized by premature aging.\n• It is caused by mutations in the WRN gene which encodes a DNA helicase.\n• Defective DNA helicase impairs DNA replication and repair, causing rapid chromosomal damage accumulation mimicking cellular aging."
+    "explanation": "â€¢ Premature aging in Werner syndrome is due to a defect in DNA helicase.\nâ€¢ DNA helicase is involved in DNA replication, repair, and unwinding, and its defect causes rapid accumulation of damaged chromosomes mimicking cellular aging."
   },
   {
     "id": 18,
@@ -217,7 +217,7 @@
       "Glioma"
     ],
     "correctAnswer": 0,
-    "explanation": "• Schwannomas are well-circumscribed, encapsulated benign nerve sheath tumors.\n• Histology characteristically shows alternating hypercellular Antoni A areas with nuclear palisading forming Verocay bodies, and hypocellular Antoni B areas.\n• They frequently involve peripheral nerves or cranial nerves (e.g., vestibular schwannoma)."
+    "explanation": "â€¢ Schwannomas are well-circumscribed, encapsulated masses associated with NF2 gene mutations on chromosome 22q12.\nâ€¢ Microscopically, they consist of dense Antoni A areas (with spindle cells in intersecting fascicles and Verocay bodies formed by nuclear palisading) and loose Antoni B areas."
   },
   {
     "id": 19,
@@ -229,11 +229,11 @@
       "IL-6"
     ],
     "correctAnswer": 1,
-    "explanation": "• Interleukin-4 (IL-4) is a key cytokine produced by Th2 cells.\n• It stimulates B-cells to undergo isotype class switching to produce IgE antibodies.\n• IL-4 also plays an important role in allergic inflammation and differentiation of naive T cells into Th2 cells."
+    "explanation": "â€¢ IL-4 stimulates B-cells to differentiate into IgE secreting plasma cells."
   },
   {
     "id": 20,
-    "question": "A middle-aged male chronic smoker presents with respiratory tract symptoms, and histopathology of the bronchial lining reveals a transformation from ciliated columnar to stratified squamous epithelium. What is this cellular adaptation called?",
+    "question": "The lining epithelium of the respiratory tract of a middle-aged man who is a chronic smoker shows a change from columnar to stratified squamous epithelium, as depicted in the image below. The change is called:",
     "options": [
       "Dysplasia",
       "Hypertrophy",
@@ -241,12 +241,12 @@
       "Metaplasia"
     ],
     "correctAnswer": 3,
-    "explanation": "• Metaplasia is a reversible change where one differentiated cell type is replaced by another cell type.\n• Squamous metaplasia in the airways is typically caused by chronic irritation such as smoking or vitamin A deficiency.",
-    "image": "/images/pyqs/ch82_fig5.png"
+    "explanation": "â€¢ Metaplasia is defined as a reversible change in which one type of differentiated cell is replaced by another type.\nâ€¢ In the respiratory tract of chronic smokers, normal pseudostratified columnar epithelium is replaced by stratified squamous epithelium due to chronic irritation.",
+    "image": "/images/pyqs/ch82_q20.png"
   },
   {
     "id": 21,
-    "question": "What is a tissue or organ graft transplanted between genetically identical twins termed?",
+    "question": "Graft from identical twin is called:",
     "options": [
       "Allograft",
       "Autograft",
@@ -254,23 +254,23 @@
       "Xenograft"
     ],
     "correctAnswer": 2,
-    "explanation": "• An isograft (syngeneic graft) is transplanted between genetically identical individuals, such as monozygotic twins.\n• Because donors and recipients share the same genetic makeup, these grafts are generally not rejected."
+    "explanation": "â€¢ An isograft is defined as an organ or tissue taken from a donor and transplanted to a recipient who has the same genetic constitution as the donor, such as a graft between identical twins."
   },
   {
     "id": 22,
-    "question": "Which of the following is a characteristic light microscopy finding in reperfused myocardium 12 to 24 hours after a myocardial infarction?",
+    "question": "Histology of reperfused myocardium:",
     "options": [
       "Wavy fibres",
       "Neutrophils in cardiac muscle",
       "Swelling of cells",
-      "Eosinophilic contraction band"
+      "Eosinophilc contraction band"
     ],
     "correctAnswer": 3,
-    "explanation": "• Reperfused myocardium characteristically shows dense eosinophilic contraction bands composed of closely packed hypercontracted sarcomeres.\n• These occur due to massive calcium influx and hypercontraction when blood supply is restored to reversibly injured myocytes."
+    "explanation": "â€¢ Reperfused myocardium shows eosinophilic contraction bands on light microscopy, occurring in irreversibly injured myocytes when blood supply is restored 12-24 hours after MI.\nâ€¢ Intracellular calcium levels increase during ischemia, leading to augmented and uncontrolled contraction of myofibrils upon reperfusion, resulting in closely packed sarcomeres forming intensely eosinophilic stripes."
   },
   {
     "id": 23,
-    "question": "All-trans retinoic acid (ATRA) is used in the treatment of a specific acute leukemia associated with which underlying genetic aberration?",
+    "question": "All-trans retinoic acid is used in the treatment of tumor that is associated with which of the following genetic aberrations?",
     "options": [
       "PML-RARA",
       "BCR ABL",
@@ -278,11 +278,11 @@
       "RUNX1 ETO"
     ],
     "correctAnswer": 0,
-    "explanation": "• ATRA is the primary targeted treatment for acute promyelocytic leukemia (APML).\n• APML is classically characterized by the t(15;17) translocation, which creates the PML-RARA fusion gene and blocks myeloid differentiation."
+    "explanation": "â€¢ All-trans retinoic acid (ATRA) is used in the treatment of acute promyelocytic leukemia (APML), which is associated with the PML-RARA fusion gene formed by a reciprocal translocation between chromosomes 15 and 17.\nâ€¢ The chimeric protein blocks cellular differentiation, which is reversed when ATRA binds and restores normal transcriptional activation."
   },
   {
     "id": 24,
-    "question": "A 12-year-old child presents with a 15-day history of cough and cervical lymphadenopathy. Lymph node biopsy reveals caseating granulomas with central eosinophilic necrotic debris, epithelioid macrophages, and Langhans giant cells. What is the most likely diagnosis?",
+    "question": "A 12-year-old child presented with 15 days of cough. On examination, cervical lymphadenopathy was noted and the lymph node biopsy showed the following features. What is the most probable diagnosis?",
     "options": [
       "Tuberculosis",
       "Leprosy",
@@ -290,11 +290,12 @@
       "Syphilis"
     ],
     "correctAnswer": 0,
-    "explanation": "• Caseating granulomas bordered by epithelioid histiocytes, lymphocytes, and multinucleated Langhans giant cells are hallmark histological features of tuberculosis.\n• Chronic cough, fever, and lymphadenopathy further support the clinical presentation."
+    "explanation": "â€¢ The histopathological picture showing caseating granuloma, eosinophilic necrotic debris (caseation) bordered by epithelioid cells, Langhans giant cells (horseshoe shape), and lymphocytes is suggestive of tuberculosis.\nâ€¢ Clinically presents with chronic cough, fever, weight loss, and swollen lymph nodes.",
+    "image": "/images/pyqs/ch82_q24.png"
   },
   {
     "id": 25,
-    "question": "A 30-year-old non-smoking woman with a chronic history of dyspnea, wheezing, and cough dies of respiratory failure following lobar pneumonia. Autopsy examination of the lung reveals uniform emphysematous damage involving the entire acinus from respiratory bronchioles to terminal alveoli, most prominent in the lower zones. What is the underlying cause?",
+    "question": "A 30-year-old woman with a long history of dyspnea, chronic cough with sputum, and wheezing died of respiratory failure following a bout of lobar pneumonia. She was not a smoker or an alcoholic. The lung at autopsy is shown in the image below. Which of the following is most likely to cause the pathological changes shown?",
     "options": [
       "Alpha-1-antitrypsin deficiency",
       "Cystic fibrosis",
@@ -302,20 +303,20 @@
       "Antibodies against type-IV collagen"
     ],
     "correctAnswer": 0,
-    "explanation": "• The findings describe panacinar (panlobular) emphysema, which is classically caused by alpha-1-antitrypsin deficiency.\n• This deficiency leads to uninhibited neutrophil elastase activity, destroying alveolar walls uniformly throughout the lower lung zones.",
-    "image": "/images/pyqs/ch82_fig6.png"
+    "explanation": "â€¢ The gross specimen showing emphysematous damage involving enlargement of the entire acinus is suggestive of panacinar emphysema, caused by alpha-1-antitrypsin deficiency.\nâ€¢ Acini are uniformly enlarged from the respiratory bronchiole to the terminal blind alveoli, commonly affecting the lower zones and bases of the lungs.",
+    "image": "/images/pyqs/ch82_q25.png"
   },
   {
     "id": 26,
-    "question": "A tall 6-foot-5-inch man undergoing routine examination is found to have an early diastolic murmur. His family pedigree analysis confirms autosomal dominant inheritance. What is the most likely underlying condition?",
+    "question": "A 6-foot-5-inch man undergoing a routine physical examination was found to have an early diastolic murmur. His family pedigree chart is given below. Identify the mode of inheritance of this condition.",
     "options": [
-      "Marfan syndrome",
+      "Autosomal dominant",
       "Autosomal recessive",
       "X-linked",
       "Mitochondrial"
     ],
     "correctAnswer": 0,
-    "explanation": "• The clinical picture of extreme height, aortic root dilation with early diastolic murmur (aortic regurgitation), and autosomal dominant family history indicates Marfan syndrome.\n• It is caused by mutations in the fibrillin-1 (FBN1) gene.",
-    "image": "/images/pyqs/ch82_fig7.png"
+    "explanation": "â€¢ The clinical features of tall stature and early diastolic murmur (due to aortic regurgitation) point toward Marfan syndrome, which is inherited in an autosomal dominant pattern.\nâ€¢ Patients exhibit pleiotropic skeletal, cardiovascular (mitral valve prolapse, aortic root dilation/dissection), and ocular manifestations.",
+    "image": "/images/pyqs/ch82_q26.png"
   }
 ]

@@ -9,19 +9,19 @@
       "20mSV for NCCT head"
     ],
     "correctAnswer": 0,
-    "explanation": "• CT numbers are expressed in Hounsfield units (HU).\n• Water is assigned a standard CT number of 0 HU.\n• Air is assigned −1000 HU, and dense cortical bone is +1000 HU.\n• Ultrasound is the investigation of choice for gallstones."
+    "explanation": "• The correct statement is that the CT score of water is 0.\n• On CT, each image consists of a matrix of data points (pixels) assigned a number representing X-ray attenuation (µ) normalised to water (µW), resulting in Hounsfield units (HU).\n• Water = 0 HU, air = -1000 HU, dense cortical bone = +1000 HU, acute blood clot = 60-90 HU, and fat = -100 HU.\n• Option B: CT imaging uses filters to reduce scatter, enhance image contrast, and lower radiation dose.\n• Option C: The investigation of choice for gallstones is abdominal ultrasound, not a CT scan.\n• Option D: Non-contrast computed tomography (NCCT) of the head typically involves a low radiation dose of around 1 to 2 mSv."
   },
   {
     "id": 2,
-    "question": "'Mount Fuji sign' is seen in _______________",
+    "question": "'Mount Fuji sign' is seen in _____________",
     "options": [
       "Tension pneumomediastinum",
       "Tension pneumothorax",
-      "Tension pneumoperitoneum",
+      "Tension pneumoperitonium",
       "Tension pneumocephalus"
     ],
     "correctAnswer": 3,
-    "explanation": "• Mount Fuji sign refers to the presence of air (tension pneumocephalus) between the tips of the frontal lobes.\n• It is caused by subdural air exerting a mass effect, resembling the shape of Mount Fuji.\n• This finding often warrants immediate surgical intervention."
+    "explanation": "• Mount Fuji sign is seen in tension pneumocephalus.\n• It refers to the presence of subdural air between the tips of the frontal lobes giving the appearance of Mount Fuji.\n• Tension pneumocephalus occurs with subdural air causing mass effect over the underlying brain parenchyma, often due to a ball-valve mechanism allowing one-way entry of air.\n• The appearance of this sign warrants immediate surgery to prevent permanent damage."
   },
   {
     "id": 3,
@@ -33,8 +33,8 @@
       "Right diaphragmatic rupture"
     ],
     "correctAnswer": 2,
-    "explanation": "• The history of stab injury to the right chest combined with X-ray opacity of the right hemithorax and slight tracheal deviation points to right hemothorax.\n• Hemothorax presents with increased opacity, blunting of the costophrenic angle, and possible mediastinal shift.",
-    "image": "/images/pyqs/ch209_fig1.png"
+    "explanation": "• The history of stab injury to the right chest and X-ray showing opacity of the right hemithorax with a slight tracheal deviation indicates a diagnosis of right hemothorax.\n• Blunting of Costophrenic Angle: Hemothorax results in blood accumulation in the pleural cavity causing partial lung collapse and blunting of the angle.\n• Increased Opacity: Presence of blood leads to increased opacity or homogenous shadowing in the affected hemithorax.\n• Mediastinal Shift: May occur towards the opposite side depending on the blood volume.\n• Air-Fluid Level: May be visible if there is a concurrent pneumothorax.\n• Unilateral Findings: Abnormalities are typically limited to the side of the hemothorax.",
+    "image": "/images/pyqs/ch209_q3.png"
   },
   {
     "id": 4,
@@ -46,7 +46,7 @@
       "Ultrasound contrast agent"
     ],
     "correctAnswer": 3,
-    "explanation": "• Ultrasound contrast agents are gas-filled microbubbles administered intravenously and are considered low risk in renal impairment.\n• Gadolinium can cause nephrogenic systemic fibrosis in renal failure.\n• Iodinated contrast media increase the risk of contrast-induced nephropathy."
+    "explanation": "• Ultrasound contrast agents consist of gas-filled microbubbles encapsulated in a shell, administered intravenously, and are considered low risk in patients with renal impairment.\n• They resonate with ultrasound waves to produce strong echoes (e.g., Perflutren/Optison, Levovist, and sulfur hexafluoride).\n• Option A: Gadolinium is predominantly excreted through the kidneys and can accumulate in renal failure, causing nephrogenic systemic fibrosis.\n• Option B: Iodinated ionic contrast agents increase the risk of contrast-induced nephropathy (CIN).\n• Option C: Non-ionic agents are better tolerated than ionic agents, but ultrasound contrast agents remain among the safest in renal failure."
   },
   {
     "id": 5,
@@ -58,8 +58,8 @@
       "Right pulmonary artery"
     ],
     "correctAnswer": 2,
-    "explanation": "• On a chest X-ray PA view, the posterior end of the rib appears more horizontal, hyperdense, and easily traceable to its articulation with the vertebra.\n• The anterior part is more oblique and terminates with costal cartilage.",
-    "image": "/images/pyqs/ch209_fig2.png"
+    "explanation": "• The structure pointed by the arrow in the chest X-ray PA view is the posterior end of the rib.\n• In a chest X-ray PA view, ribs appear as light grey strips where the anterior part is more oblique and ends in costal cartilage.\n• The posterior part of the rib is more horizontal, hyperdense, and clearly shows its attachment with the vertebra.",
+    "image": "/images/pyqs/ch209_q5.png"
   },
   {
     "id": 6,
@@ -71,6 +71,6 @@
       "Clipping"
     ],
     "correctAnswer": 0,
-    "explanation": "• Endovascular coiling involves packing platinum coils within the aneurysm via a catheter to promote thrombosis and wall it off from circulation.\n• Surgical clipping requires a craniotomy."
+    "explanation": "• Coiling is the endovascular radiological intervention used in the management of cerebral aneurysm.\n• Cerebral aneurysms occur at bifurcations of large to medium-sized intracranial arteries, commonly in the anterior circulation on the circle of Willis.\n• Treatment involves early repair to prevent re-rupture; aneurysms can be surgically 'clipped' or endovascularly 'coiled'.\n• Endovascular coiling involves placing platinum coils within the aneurysm via a catheter passed from the femoral artery to pack it tightly and promote thrombosis.\n• Option B: Sclerotherapy is used for venous insufficiency.\n• Option C: Stenting is employed mainly for stenotic vascular lesions.\n• Option D: Clipping is a surgical procedure requiring craniotomy, not an endovascular radiological intervention."
   }
 ]

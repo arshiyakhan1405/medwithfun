@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "question": "An alcoholic patient presented with itchy lesions as shown in the image, He also has a red-colored beefy tongue. Which of the following histories would you like to additionally ask/elicit in this patient?",
+    "question": "An alcoholic patient presented with itchy lesions as shown in the image, He also has a red-colored beefy tongue. Which of the following histories would you like to additionally ask/ elicit in this patient?",
     "options": [
       "Ask for diarrhea and history of memory loss",
       "Ask for diarrhea, thiamine deficiency features, and detailed dietary history",
@@ -9,8 +9,8 @@
       "Ask for diarrhea and conjunctivitis"
     ],
     "correctAnswer": 0,
-    "explanation": "• The presentation of itchy lesions, a red beefy tongue, and a history of alcoholism is suggestive of pellagra (niacin/vitamin B3 deficiency).\n• Pellagra presents with 4 Ds: Diarrhea, Dermatitis, Dementia, and Death.\n• Eliciting a history of diarrhea and memory loss helps support the diagnosis alongside dietary history and alcoholism.",
-    "image": "/images/pyqs/ch39_fig1.png"
+    "explanation": "â€¢ Pellagra is caused by niacin/vitamin B3 deficiency, characterized by 4 Ds: Diarrhea, Dermatitis, Dementia, and Death.\nâ€¢ Early symptoms include loss of appetite, weakness, irritability, abdominal pain, and vomiting, followed by photosensitive dermatitis (Casal's necklace) over sun-exposed areas and bright red glossitis (beefy tongue).\nâ€¢ Corn, maize, or jowar-based diets lack niacin and tryptophan, and excess leucine disrupts the tryptophan-to-niacin conversion, leading to deficiency.\nâ€¢ Additional histories of diarrhea and memory loss support the diagnosis of pellagra in an alcoholic patient.",
+    "image": "/images/pyqs/ch39_q1.png"
   },
   {
     "id": 2,
@@ -22,7 +22,7 @@
       "Pantothenic acid"
     ],
     "correctAnswer": 0,
-    "explanation": "• Impaired dark adaptation (night blindness/nyctalopia), dry eyes (xerophthalmia), Bitot's spots, and corneal softening (keratomalacia) are classic signs of Vitamin A deficiency.\n• Retinoic acid is the active form of vitamin A involved in gene expression and tissue differentiation, while retinal is needed for vision."
+    "explanation": "â€¢ Clinical signs of delayed dark adaptation, dry eyes, and corneal softening (keratomalacia) indicate Vitamin A deficiency, where retinoic acid is the active form.\nâ€¢ Retinal is essential for normal vision (rhodopsin), retinol supports reproduction, and retinoic acid regulates gene expression and tissue differentiation.\nâ€¢ Ocular manifestations include night blindness (nyctalopia) and xerophthalmia (conjunctival dryness, Bitot's spots, corneal ulcers, and keratomalacia).\nâ€¢ WHO schedules treatment with massive oral doses of vitamin A immediately on diagnosis, repeated the following day and 14 days later."
   },
   {
     "id": 3,
@@ -34,7 +34,7 @@
       "2,4-dinitrophenol"
     ],
     "correctAnswer": 2,
-    "explanation": "• Normal respiration with both Complex I substrates (pyruvate/malate) and Complex II substrates (succinate) means the entire electron transport chain and ATP synthesis are fully functioning.\n• Oligomycin is an ATP synthase (Complex V) inhibitor that blocks both oxidation and phosphorylation by preventing proton flow, thereby stopping respiration completely."
+    "explanation": "â€¢ Oligomycin inhibits oxidative phosphorylation by acting as a competitive inhibitor of the Fo complex of ATP synthase (Complex V).\nâ€¢ Malate and pyruvate donate electrons at Complex I, and succinate donates at Complex II, both supporting normal respiration when added individually.\nâ€¢ Oligomycin blocks both electron transport and ATP synthesis by stopping the flow of protons through the ATP synthase complex.\nâ€¢ Other options like Rotenone inhibit Complex I, Antimycin A inhibits Complex III, and 2,4-dinitrophenol acts as an uncoupler allowing respiration without ATP synthesis."
   },
   {
     "id": 4,
@@ -46,7 +46,7 @@
       "Familial hyperchylomicronemia"
     ],
     "correctAnswer": 0,
-    "explanation": "• The clinical presentation of tendon xanthomas combined with significantly elevated serum cholesterol (>240 mg/dL) and elevated LDL (>190 mg/dL) is characteristic of familial hypercholesterolemia.\n• Familial hypercholesterolemia is an inherited disorder caused by defects in LDL receptors, leading to decreased clearance of LDL and cholesterol."
+    "explanation": "â€¢ Tendon xanthomas, high serum cholesterol (283 mg/dL), and elevated serum LDL (202 mg/dL) point to familial hypercholesterolemia (FH).\nâ€¢ FH is an autosomal dominant disorder caused by defects in LDL receptors, reducing cellular uptake of LDL and cholesterol, which increases the risk of premature atherosclerosis and coronary artery disease.\nâ€¢ Physical findings include corneal arcus and tendon xanthomas over the Achilles tendon and dorsum of hands due to lipid-laden macrophage clusters (foamy cells).\nâ€¢ Diagnosis is clinically supported by LDL > 190 mg/dL, family history, and statin therapy as part of management."
   },
   {
     "id": 5,
@@ -58,7 +58,7 @@
       "Hyaluronic acid"
     ],
     "correctAnswer": 0,
-    "explanation": "• Keratan sulfate is a glycosaminoglycan found between collagen fibrils in the cornea and plays a major role in maintaining corneal transparency.\n• It is a mucopolysaccharide composed of repeating disaccharide units of N-acetylglucosamine and galactose without uronic acid."
+    "explanation": "â€¢ Keratan sulfate is a glycosaminoglycan that lacks uronic acid and consists of repeating disaccharide units of N-acetylglucosamine and galactose.\nâ€¢ Keratan sulfate I is located in the cornea between collagen fibrils and plays a vital role in maintaining corneal transparency.\nâ€¢ Keratan sulfate II is predominantly found in cartilage and linked to core proteins differently than type I.\nâ€¢ Other GAGs like chondroitin sulfate, heparan sulfate, and hyaluronic acid serve structural, signaling, and gel-like roles in cartilage, basement membranes, and synovial fluid."
   },
   {
     "id": 6,
@@ -70,7 +70,7 @@
       "Dietary glucose"
     ],
     "correctAnswer": 0,
-    "explanation": "• Following an overnight fast of roughly 11 hours (from 8 pm to 7 am), blood glucose levels are primarily maintained by hepatic glycogenolysis.\n• Liver glycogen stores typically provide blood glucose for up to 18 hours after a meal before becoming depleted, after which gluconeogenesis becomes the major source."
+    "explanation": "â€¢ An 11-hour overnight fast (from 8 pm to 7 am) falls into the early fasting state (4 to 18 hours after a meal).\nâ€¢ During early fasting, blood glucose levels are primarily maintained via hepatic glycogenolysis as liver glycogen stores are actively mobilized.\nâ€¢ Hepatic glycogen stores typically deplete after approximately 18 hours, following which gluconeogenesis becomes the predominant source.\nâ€¢ Muscle glycogen cannot directly contribute to blood glucose because skeletal muscle lacks the enzyme glucose-6-phosphatase."
   },
   {
     "id": 7,
@@ -82,7 +82,7 @@
       "Point mutation"
     ],
     "correctAnswer": 0,
-    "explanation": "• Hereditary non-polyposis colon cancer (HNPCC or Lynch syndrome) is caused by mutations in DNA mismatch repair genes such as MLH1 and MSH2.\n• Mismatch repair corrects single-nucleotide mismatches, insertions, and deletions introduced during DNA replication."
+    "explanation": "â€¢ Hereditary non-polyposis colon carcinoma (HNPCC or Lynch syndrome) is caused by genetic defects in DNA mismatch repair genes such as MLH1 and MSH2.\nâ€¢ Mismatch repair corrects single-nucleotide mismatches, insertions, and deletions introduced during DNA replication.\nâ€¢ Genomes of patients with HNPCC typically exhibit microsatellite instability and carry a markedly elevated risk for colorectal and associated extra-intestinal cancers.\nâ€¢ Diagnosis is guided by the Amsterdam criteria (3-2-1-0 rule) evaluating family history, successive generations, and age of onset."
   },
   {
     "id": 8,
@@ -94,8 +94,8 @@
       "Pyruvate carboxylase and dihydrolipoyl dehydrogenase"
     ],
     "correctAnswer": 0,
-    "explanation": "• The pyruvate dehydrogenase complex consists of three main enzyme components: E1 (pyruvate dehydrogenase), E2 (dihydrolipoyl transacetylase), and E3 (dihydrolipoyl dehydrogenase).\n• E1 catalyzes the decarboxylation of pyruvate, and E2 catalyzes the transfer of the acetyl group to coenzyme A via lipoamide.",
-    "image": "/images/pyqs/ch39_fig2.png"
+    "explanation": "â€¢ The pyruvate dehydrogenase (PDH) complex catalyzes the oxidative decarboxylation of pyruvate to acetyl-CoA and comprises three major enzyme components: E1, E2, and E3.\nâ€¢ E1 is pyruvate dehydrogenase, which utilizes thiamine pyrophosphate (TPP) to decarboxylate pyruvate into hydroxyethyl TPP.\nâ€¢ E2 is dihydrolipoyl transacetylase, which transfers the acetyl group to lipoamide and then to coenzyme A to yield acetyl-CoA.\nâ€¢ E3 is dihydrolipoyl dehydrogenase, which reoxidizes the reduced lipoamide using FAD and NAD+.",
+    "image": "/images/pyqs/ch39_q8.png"
   },
   {
     "id": 9,
@@ -107,7 +107,7 @@
       "Tyrosine"
     ],
     "correctAnswer": 0,
-    "explanation": "• The clinical features of tall stature, arachnodactyly, dislocated lenses (ectopia lentis), and cystathionine beta-synthase deficiency point to classic homocystinuria.\n• Since cystathionine beta-synthase deficiency prevents the conversion of homocysteine into cystathionine and cysteine, cysteine becomes an essential amino acid that must be supplemented."
+    "explanation": "â€¢ Cystathionine beta-synthase deficiency causes classic homocystinuria, an autosomal recessive disorder of methionine metabolism.\nâ€¢ Cystathionine beta-synthase is a pyridoxal phosphate-dependent enzyme that converts homocysteine and serine into cystathionine, making cysteine an essential dietary supplement in this condition.\nâ€¢ Clinical manifestations include ectopia lentis (dislocated lenses), thromboembolic events, intellectual disability, and Marfanoid skeletal features like tall stature and arachnodactyly (slender fingers).\nâ€¢ Treatment includes methionine restriction alongside cysteine, betaine, and vitamin B6, B12, and folate supplementation."
   },
   {
     "id": 10,
@@ -119,7 +119,7 @@
       "4-hydroxy-phenyl pyruvate dioxygenase"
     ],
     "correctAnswer": 0,
-    "explanation": "• Dark or black discoloration of urine upon standing combined with arthropathy is characteristic of alkaptonuria.\n• Alkaptonuria is caused by a deficiency in homogentisic acid 1,2-dioxygenase, leading to the accumulation and excretion of homogentisic acid."
+    "explanation": "â€¢ Alkaptonuria is an autosomal recessive disorder caused by a deficiency of homogentisate oxidase / homogentisic acid 1,2-dioxygenase in tyrosine metabolism.\nâ€¢ Defective oxidation of homogentisate leads to its systemic accumulation and urinary excretion, where it oxidizes upon prolonged standing to turn the urine black.\nâ€¢ Ochronosis results from the accumulation of benzoquinone acetate polymers in connective tissues, causing bluish-black pigmentation in cartilage, sclera, and skin, alongside painful arthropathy.\nâ€¢ Management includes dietary protein restriction, ascorbic acid, analgesics, and nitisinone to reduce homogentisic acid production."
   },
   {
     "id": 11,
@@ -131,8 +131,8 @@
       "N-acetylglucosaminidase"
     ],
     "correctAnswer": 1,
-    "explanation": "• The clinical presentation and bone marrow findings demonstrating lipid-laden macrophages with a crumpled tissue paper appearance (Gaucher cells) are diagnostic of Gaucher's disease.\n• Gaucher's disease is caused by a deficiency of beta-glucocerebrosidase (glucosylceramidase).",
-    "image": "/images/pyqs/ch39_fig3.png"
+    "explanation": "â€¢ Gaucher's disease is an autosomal recessive lysosomal storage disorder caused by a deficiency of beta-glucocerebrosidase (glucosylceramidase).\nâ€¢ Defective enzyme activity leads to the massive accumulation of glucocerebrosides within phagocytes, forming characteristic Gaucher cells with fibrillar cytoplasm and a crumpled tissue paper appearance.\nâ€¢ Clinical features include anemia, thrombocytopenia, hepatosplenomegaly, and varying degrees of neurological involvement depending on the subtype.\nâ€¢ Other deficiencies such as hexosaminidase A, sphingomyelinase, and N-acetylglucosaminidase cause distinct lysosomal storage disorders like Tay-Sachs, Niemann-Pick, and Sanfilippo syndrome.",
+    "image": "/images/pyqs/ch39_q11.png"
   },
   {
     "id": 12,
@@ -144,6 +144,6 @@
       "Biotin"
     ],
     "correctAnswer": 0,
-    "explanation": "• A maize-rich diet is deficient in niacin and tryptophan, and high levels of leucine further inhibit the conversion of tryptophan to niacin, resulting in pellagra.\n• Clinical findings of pellagra classically include dermatitis over sun-exposed areas (Casal's necklace), diarrhea, glossitis, and dementia."
+    "explanation": "â€¢ A diet predominantly composed of corn or maize naturally lacks sufficient niacin and tryptophan, and contains excess leucine that interferes with tryptophan-to-niacin conversion.\nâ€¢ Niacin deficiency manifests as pellagra, characterized by the 4 Ds: diarrhea, dermatitis (scaly rashes over sun-exposed regions including Casal's necklace), dementia, and death.\nâ€¢ Initial symptoms involve generalized weakness, glossitis (beefy red tongue), and gastrointestinal disturbances.\nâ€¢ Treatment is effectively achieved via oral supplementation of nicotinamide or nicotinic acid."
   }
 ]

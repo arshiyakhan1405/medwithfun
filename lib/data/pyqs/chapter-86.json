@@ -9,11 +9,11 @@
       "Increased telomere length is associated with aging"
     ],
     "correctAnswer": 2,
-    "explanation": "• Telomeres are short TG-rich repeated DNA sequences at chromosome ends.\n• With each cell division, telomeres shorten until critical limits trigger cell-cycle arrest or apoptosis (replicative senescence).\n• Somatic cells lack telomerase, leading to progressive shortening with aging.\n• Telomerase is normally active in germ and stem cells, stabilizing telomere length."
+    "explanation": "â€¢ A decreased telomere length is associated with aging.\nâ€¢ Telomeres are short TG-rich repeated sequences of DNA present at the ends of linear eukaryotic chromosomes that do not code for proteins and protect ends from fusion and degradation.\nâ€¢ With every cell division, telomeres shorten until they reach a point causing cell-cycle arrest or apoptosis (replicative senescence).\nâ€¢ Telomerase prevents telomere shortening; it is present in germ cells and absent in most somatic cells, but abnormal reactivation in somatic cells allows cancer cells to proliferate indefinitely."
   },
   {
     "id": 2,
-    "question": "A child presents with recurrent chest infections and abdominal pain. There is a history of 1 blood transfusion in the past. On examination, he had icterus and mild splenomegaly. Electrophoresis shows increased HbA2, HbF, and S spike. What is the likely diagnosis?",
+    "question": "A child presents with recurrent chest infections and abdominal pain. There is a history of blood transfusion in the past. On examination, he had icterus and mild splenomegaly. Electrophoresis shows increased HbA2, HbF, and S spike. What is the likely diagnosis?",
     "options": [
       "Beta thalassemia",
       "HbC disease",
@@ -21,7 +21,7 @@
       "Acute coronary disease"
     ],
     "correctAnswer": 2,
-    "explanation": "• Electrophoresis showing increased HbA2, HbF, and an S spike is characteristic of sickle cell disease.\n• Sickle cell disease is caused by a point mutation in the beta-globin gene replacing glutamate with valine.\n• Clinical features include hemolytic anemia, painful bone crises, acute chest syndrome, and increased susceptibility to infections."
+    "explanation": "â€¢ The given scenario with electrophoresis showing increased HbA2, HbF, and S spike is suggestive of sickle cell disease.\nâ€¢ Sickle cell anemia is an autosomal recessive disorder caused by a point mutation in the Î²-globin gene replacing glutamate with valine, producing HbS.\nâ€¢ Clinical features include moderately severe hemolytic anemia with jaundice, painful bone crises, acute chest syndrome, hyposthenuria, and splenic manifestations."
   },
   {
     "id": 3,
@@ -33,7 +33,7 @@
       "It prevents apoptosis and makes the cancer cells immortal"
     ],
     "correctAnswer": 1,
-    "explanation": "• The Warburg effect describes increased glucose uptake and lactate production even in the presence of oxygen (aerobic glycolysis).\n• Although it yields less ATP than oxidative phosphorylation, it provides essential metabolic intermediates required for cellular growth, multiplication, and biosynthesis."
+    "explanation": "â€¢ Neoplastic cells utilize Warburg metabolism for the generation of metabolic intermediates, which are needed for cell growth and multiplication.\nâ€¢ The Warburg Effect is the increased rate of glucose uptake and conversion into lactate even in the presence of oxygen (glycolysis over oxidative phosphorylation).\nâ€¢ While pure oxidative phosphorylation produces more ATP, glycolysis yields carbon moieties that serve as essential building blocks for lipids and proteins in rapidly dividing cells."
   },
   {
     "id": 4,
@@ -45,8 +45,8 @@
       "Goitre"
     ],
     "correctAnswer": 2,
-    "explanation": "• The clinical picture of anemia, hemoglobinuria, elevated LDH, and schistocytes on peripheral smear indicates microangiopathic hemolytic anemia (MAHA).\n• Mechanical heart valves can cause shear stress leading to RBC destruction.\n• A mechanical second heart sound supports the presence of a prosthetic valve.",
-    "image": "/images/pyqs/ch86_fig1.png"
+    "explanation": "â€¢ Macroangiopathic hemolytic anemia (MAHA) presents with anemia, increased LDH, hemoglobinuria, and schistocytes; a mechanical second heart sound can support the diagnosis.\nâ€¢ MAHA results from trauma to red cells by artificial mechanical cardiac valves producing turbulent blood flow and shear forces, leading to intravascular hemolysis and schistocytes.\nâ€¢ Laboratory findings include decreased hemoglobin, increased reticulocytes, increased unconjugated bilirubin, increased LDH, and decreased haptoglobin.",
+    "image": "/images/pyqs/ch86_q4.png"
   },
   {
     "id": 5,
@@ -58,7 +58,7 @@
       "It is chromatin with antibacterial enzymes."
     ],
     "correctAnswer": 2,
-    "explanation": "• NETs are composed of nuclear chromatin and antimicrobial peptides/enzymes, not mitochondrial DNA.\n• They are released by neutrophils in response to infections (bacteria, fungi) and inflammatory mediators.\n• They help trap and neutralize pathogens effectively."
+    "explanation": "â€¢ Mitochondrial DNA is not seen in neutrophil extracellular traps (NET).\nâ€¢ Neutrophilic extracellular traps are networks of extracellular fibers composed of nuclear chromatin that concentrate antimicrobial substances to trap and fight microbes.\nâ€¢ They are produced by neutrophils in response to infectious pathogens (bacteria, fungi) and inflammatory mediators, and are detected in blood during sepsis."
   },
   {
     "id": 6,
@@ -70,8 +70,8 @@
       "Acute cystitis"
     ],
     "correctAnswer": 1,
-    "explanation": "• Cystoscopy revealing yellow-white mucosal plaques combined with Michaelis-Gutmann bodies on histology is diagnostic of malakoplakia.\n• Malakoplakia is a rare chronic inflammatory condition often associated with E. coli infections and macrophage phagolysosome defects.",
-    "image": "/images/pyqs/ch86_fig2.png"
+    "explanation": "â€¢ Cystoscopy findings of multiple yellow-white plaques in the trigone and histopathology showing Michaelisâ€“Gutmann bodies are consistent with malakoplakia.\nâ€¢ Malakoplakia is a rare inflammatory reaction in chronic cystitis caused by acquired phagocyte defects, chronic bacterial infection (E. coli, Proteus), and immunosuppression.\nâ€¢ Microscopically, it features large foamy macrophages with laminated basophilic concretions known as Michaelisâ€“Gutmann bodies containing calcium and iron.",
+    "image": "/images/pyqs/ch86_q6.png"
   },
   {
     "id": 7,
@@ -83,7 +83,7 @@
       "Pharmacological intervention with proton pump inhibitors"
     ],
     "correctAnswer": 2,
-    "explanation": "• Caloric restriction reduces oxidative damage and downregulates the insulin-like growth factor (IGF-1) pathway.\n• It increases sirtuins, leading to enhanced DNA repair and delayed onset of age-related diseases.\n• Studies consistently show that a 30% reduction in caloric intake extends lifespan across species."
+    "explanation": "â€¢ Decreasing calorie intake by 30 percent will increase lifespan.\nâ€¢ Caloric restriction reduces oxidative damage, decreases mitochondrial superoxide and hydrogen peroxide production, and increases antioxidants.\nâ€¢ It increases longevity by reducing IGF-1 signaling intensity and increasing sirtuins (NAD-dependent protein deacetylases), delaying age-associated diseases."
   },
   {
     "id": 8,
@@ -95,7 +95,7 @@
       "Pulmonary artery hypertrophy with increased resistance"
     ],
     "correctAnswer": 0,
-    "explanation": "• Severe COVID-19 pneumonia often complicates into Acute Respiratory Distress Syndrome (ARDS).\n• Pathologically, ARDS is characterized by diffuse alveolar damage with hyaline membranes composed of thick layers of fibrin lining the alveolar walls."
+    "explanation": "â€¢ A thick layer of fibrin or waxy hyaline membranes lining the alveolar walls are characteristic of ARDS seen in severe COVID-19 pneumonia.\nâ€¢ ARDS is characterized by acute respiratory failure due to endothelial and alveolar epithelial cell damage with inflammation.\nâ€¢ The exudative phase (first 7 days) involves alveolar-capillary damage, proinflammatory cytokine release, neutrophil recruitment, and hyaline membrane development in the alveoli."
   },
   {
     "id": 9,
@@ -107,7 +107,7 @@
       "Serum homocysteine levels"
     ],
     "correctAnswer": 1,
-    "explanation": "• The patient has microcytic hypochromic anemia with a high RBC count relative to the low MCV, yielding a Mentzer index < 13, which points towards thalassemia.\n• The next best test to confirm beta-thalassemia trait is hemoglobin electrophoresis to measure HbA2 levels."
+    "explanation": "â€¢ The next best investigation for this patient is determining HbA2 levels, as reduced hemoglobin, reduced MCV, and normal to high RBC count (Mentzer index < 13) suggest thalassemia.\nâ€¢ Alpha- and beta-thalassemia are inherited disorders with reduced production of globin chains leading to impaired RBC production and microcytic hypochromic anemia.\nâ€¢ Serum ferritin level diagnoses iron-deficiency anemia, serum folate diagnoses folate deficiency, and homocysteine levels evaluate vitamin B12 deficiency."
   },
   {
     "id": 10,
@@ -119,6 +119,6 @@
       "t(8;14)"
     ],
     "correctAnswer": 0,
-    "explanation": "• The presentation of massive splenomegaly and leukocytosis with left-shifted myeloid precursors points towards chronic myeloid leukemia (CML).\n• CML is characterized by the Philadelphia chromosome resulting from the t(9;22) translocation, creating the BCR-ABL fusion gene."
+    "explanation": "â€¢ Massive splenomegaly and leukocytosis with increased myelocytes, metamyelocytes, and basophils are suggestive of chronic myeloid leukemia (CML), which features the t(9;22) translocation.\nâ€¢ CML is a myeloproliferative neoplasm caused by BCR (chromosome 22) and ABL (chromosome 9) fusion, forming the Philadelphia chromosome.\nâ€¢ The resulting BCR-ABL translocation activates tyrosine kinase signaling pathways (RAS, JAK/STAT), causing proliferation of hematopoietic stem cells."
   }
 ]

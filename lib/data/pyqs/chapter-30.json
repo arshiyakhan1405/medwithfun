@@ -9,19 +9,19 @@
       "Visual functions"
     ],
     "correctAnswer": 1,
-    "explanation": "• Brodmann's area 22 corresponds to Wernicke's area, located in the superior temporal gyrus.\n• Lesions here lead to receptive (sensory) aphasia, characterized by fluent speech with impaired comprehension, paraphasias, and neologisms.\n• Auditory function is mediated by area 41, expressive speech by areas 44 and 45 (Broca's area), and visual functions by areas 17, 18, and 19."
+    "explanation": "• A posterior lesion in Brodmann's area 22 in the superior temporal gyrus affects receptive speech function (Wernicke's area / Wernicke's aphasia).\n• Auditory function is mediated by Brodmann area 41.\n• Expressive speech function is associated with Brodmann areas 44 and 45 (Broca's area).\n• Visual function is associated with Brodmann areas 17, 18, and 19."
   },
   {
     "id": 2,
     "question": "A 30-year-old female went on vacation and fell asleep while sitting on a beach. After some time she woke with sunburn. Later when she went back home, she experienced pain while taking a warm bath (40°C). Which of the following receptors is responsible for the pain?",
     "options": [
       "Innocuos thermal receptor - allodynia",
-      "Innocues thermal receptor - hyperalgesia",
+      "Innocuos thermal receptor - hyperalgesia",
       "Thermal receptor - allodynia",
       "Thermal receptor - hyperalgesia"
     ],
     "correctAnswer": 0,
-    "explanation": "• Sunburn sensitizes the skin, causing normally non-painful thermal stimuli (like a warm bath) to trigger pain signals, a phenomenon known as allodynia.\n• This is mediated by innocuous thermal receptors (such as TRPV3 and TRPM8) responding to ordinarily non-noxious stimuli.\n• Thermal hyperalgesia, in contrast, refers to an increased response to inherently noxious/painful stimulation mediated by NMDA receptors."
+    "explanation": "• Innocuous thermal receptors perceive ordinarily non-noxious stimuli like a warm bath as severe pain, which is known as allodynia.\n• Sunburn sensitizes the skin, causing innocuous thermoreceptors (TRPV1 and TRPM8) to trigger pain signals to non-painful thermal stimuli.\n• Thermal hyperalgesia is mediated by activation of NMDA receptors after injury."
   },
   {
     "id": 3,
@@ -33,7 +33,7 @@
       "Decreased membrane potential of the oocyte"
     ],
     "correctAnswer": 2,
-    "explanation": "• The cortical reaction prevents polyspermy by releasing lysosomal enzymes from cortical granules in response to a calcium wave.\n• These enzymes hydrolyze ZP3 receptors and alter the zona pellucida (zona reaction), preventing further sperm binding.\n• Acrosomal reaction helps the sperm penetrate the zona pellucida, whereas changes in membrane potential provide the fast block to polyspermy."
+    "explanation": "• The cortical reaction occurs in the zona pellucida of the oocyte after fertilization to prevent polyspermy.\n• The calcium wave triggers lysosomal enzymes from cortical granules to hydrolyse the ZP3 receptor and alter the zona pellucida (zona reaction).\n• Acrosomal reaction enables the sperm to digest and penetrate the zona pellucida."
   },
   {
     "id": 4,
@@ -45,7 +45,7 @@
       "lung volume decreases, thoracic volume decreases"
     ],
     "correctAnswer": 1,
-    "explanation": "• In a pneumothorax, air enters the pleural space, raising intrapleural pressure to atmospheric levels.\n• The natural elastic recoil of the chest wall causes it to spring outward, increasing thoracic volume.\n• Simultaneously, the loss of negative intrapleural pressure causes the lung to collapse, thereby decreasing lung volume."
+    "explanation": "• In pneumothorax, lung volume is decreased and thoracic volume is increased.\n• Air introduced into the pleural space makes pleural pressure equal to atmospheric pressure.\n• The chest wall springs outward (increasing thoracic volume) while the lungs collapse (decreasing lung volume)."
   },
   {
     "id": 5,
@@ -57,7 +57,7 @@
       "Metabolic receptor"
     ],
     "correctAnswer": 1,
-    "explanation": "• Sour taste is mediated by the TRPV3 channel (also known as TRPML3 or specific acid-sensing ion channels like oTOP1/TRPV1 variants detecting food acidity via proton influx).\n• Ionotropic receptors mediate salt and sour tastes through epithelial channels, whereas sweet, bitter, and umami tastes are mediated by GPCRs (T1R and T2R families)."
+    "explanation": "• Sour taste is mediated by the TRPV1 channel and ionotropic epithelial sodium channels (ENaC) via H+ movement.\n• Salt and sour tastes are mediated by ionotropic channels, whereas sweet, bitter, and umami are sensed via GPCRs."
   },
   {
     "id": 6,
@@ -69,11 +69,11 @@
       "Expansion of right somatosensory cortex"
     ],
     "correctAnswer": 2,
-    "explanation": "• Phantom limb pain is driven by cortical plasticity where the cortical representation of adjacent body regions invades the area formerly representing the amputated limb.\n• Because the right limb projects to the left somatosensory cortex, fibers from adjacent areas expand to overlap the left somatosensory cortex."
+    "explanation": "• In phantom limb pain following right limb amputation, reorganization involves projection of adjacent fibers to overlap the left somatosensory cortex due to cortical plasticity.\n• The sensory cortical area representing the amputated right limb is the left somatosensory cortex."
   },
   {
     "id": 7,
-    "question": "In a type 2 diabetes mellitus patient, serum insulin levels are found to be raised. He is advised to exercise to improve insulin resistance. Which of the following GLUT will help to improve insulin resistance after exercise?",
+    "question": "In a type 2 diabetes mellitus patient, serum insulin levels are found to be raised. He is advised to exercise to improve insulin resistance. Which of the following GLUT will help to improve insulin resistance after exercise ?",
     "options": [
       "GLUT 1",
       "GLUT 2",
@@ -81,7 +81,7 @@
       "GLUT 4"
     ],
     "correctAnswer": 3,
-    "explanation": "• GLUT-4 is the insulin-dependent glucose transporter found in skeletal muscle and adipose tissue.\n• Exercise increases the recruitment and expression of GLUT-4 receptors on the cell membrane independently of insulin, thereby improving cellular glucose uptake and reducing insulin resistance.\n• GLUT-1, GLUT-2, and GLUT-5 are non-insulin-sensitive transporters."
+    "explanation": "• GLUT 4 is an insulin-dependent glucose transporter whose number increases in response to exercise, improving insulin resistance.\n• GLUT 1 is found in RBC, brain, and kidney; GLUT 2 in liver and pancreas; GLUT 5 in small intestine for fructose."
   },
   {
     "id": 8,
@@ -93,7 +93,7 @@
       "Body cannot compensate if more than 10 RBC/HPF per day is lost in urine"
     ],
     "correctAnswer": 0,
-    "explanation": "• Ferrireductase actually converts dietary Fe3+ (ferric iron) into Fe2+ (ferrous iron), which is the form readily absorbed by enterocytes.\n• Most iron absorption occurs in the duodenum.\n• The body lacks an active regulated excretory pathway for iron, relying almost entirely on control of absorption."
+    "explanation": "• Ferrireductase converts Fe3+ (ferric) to Fe2+ (ferrous), making option A incorrect as it states the reverse.\n• Almost all iron absorption occurs in the duodenum via DMT1.\n• Body iron stores are tightly regulated because there is no active exit pathway for iron."
   },
   {
     "id": 9,
@@ -105,7 +105,7 @@
       "Ruffini corpuscles-sustained pressure"
     ],
     "correctAnswer": 2,
-    "explanation": "• Pacinian corpuscles are rapidly adapting mechanoreceptors that detect high-frequency (30–500 Hz) fast vibration and deep pressure.\n• Merkel cells detect sustained pressure and touch, Meissner's corpuscles detect tap and flutter, and Ruffini corpuscles respond to skin stretch."
+    "explanation": "• Pacinian corpuscles are correctly matched with fast high-frequency vibration (30-500 Hz).\n• Merkel cells respond to sustained pressure and touch.\n• Meissner's corpuscles sense tap and flutter.\n• Ruffini's corpuscles respond to stretch and fluttering vibrations."
   },
   {
     "id": 10,
@@ -117,7 +117,7 @@
       "Interposed nucleus"
     ],
     "correctAnswer": 0,
-    "explanation": "• The flocculonodular lobe (vestibulocerebellum) consists of the nodウス and flocculus and is responsible for equilibrium, balance, and coordinating eye movements like tracking.\n• Lesions here result in truncal ataxia, wide-based alcoholic gait, and nystagmus."
+    "explanation": "• The flocculonodular lobe (vestibulocerebellum) is concerned with equilibrium, gait, and balance.\n• Lesions here cause equilibrium and postural deficits along with nystagmus.\n• Spinocerebellum coordinates ongoing movements, while cerebrocerebellum plans motor programs."
   },
   {
     "id": 11,
@@ -129,7 +129,7 @@
       "Other ions in the tubule interfere with buffer action"
     ],
     "correctAnswer": 2,
-    "explanation": "• Renal compensation is the slowest line of defense against acid-base disturbances, taking hours to days.\n• This delay occurs because the kidneys must synthesize new transport proteins and metabolic enzymes required for enhanced renal ammoniagenesis and net acid excretion."
+    "explanation": "• Renal compensation takes hours to days because it requires time for the kidney to synthesize enzymes that produce NH4+ (ammonium ions).\n• Buffers act in seconds, lungs in minutes, and kidneys take hours to days."
   },
   {
     "id": 12,
@@ -141,7 +141,7 @@
       "Pendrin"
     ],
     "correctAnswer": 3,
-    "explanation": "• Pendrin is a chloride-iodide exchanger located on the apical membrane of thyroid follicular cells that transports iodide from the cell into the follicular lumen (colloid).\n• The sodium-iodide symporter (NIS) handles basolateral uptake from the bloodstream into the cell."
+    "explanation": "• Pendrin (chloride-iodide transporter) transports iodide from the follicular cell into the colloid.\n• Sodium-iodide symporter (NIS) takes up iodide from circulation into the follicular cells at the basolateral membrane."
   },
   {
     "id": 13,
@@ -153,7 +153,7 @@
       "Chloride"
     ],
     "correctAnswer": 2,
-    "explanation": "• The resting membrane potential of a nerve is primarily determined by the high resting permeability and conductance of potassium ions (K+) due to open leak channels.\n• Because K+ diffuses down its concentration gradient out of the cell, it drives the membrane potential close to the potassium equilibrium potential."
+    "explanation": "• Increased permeability of potassium ions (K+) is responsible for the resting membrane potential because more K+ channels are open at rest.\n• The RMP remains close to the equilibrium potential of potassium."
   },
   {
     "id": 14,
@@ -165,6 +165,6 @@
       "Na+ entry - Acetylcholine release - Calcium entry"
     ],
     "correctAnswer": 1,
-    "explanation": "• The sequence begins with the arrival of an action potential at the axon terminal, causing voltage-gated calcium channels to open and Calcium entry.\n• Increased intracellular calcium triggers exocytosis and Acetylcholine release into the synaptic cleft.\n• Acetylcholine binds to nicotinic receptors on the motor end plate, causing Na+ entry and generating an end-plate potential."
+    "explanation": "• The correct sequence at the neuromuscular junction is Calcium entry into the motor neuron ending, followed by Acetylcholine release, and then Na+ entry into the muscle endplate.\n• Calcium entry triggers exocytosis of ACh vesicles, binding to nicotinic receptors increases Na+ conductance to produce an endplate potential."
   }
 ]

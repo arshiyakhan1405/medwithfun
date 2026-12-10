@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "question": "Nude mice are not resistant to xenograft due to the absence of",
+    "question": "Nude mice are not resistant to xenograft due to the absence of _______",
     "options": [
       "B cell",
       "T cell",
@@ -9,7 +9,7 @@
       "NK cell"
     ],
     "correctAnswer": 1,
-    "explanation": "• Nude mice lack a thymus and fail to produce mature T lymphocytes.\n• The absence of T cells prevents adaptive immune responses like helper T cell and cytotoxic T cell activation.\n• This immunodeficiency allows them to accept both allografts and xenografts without rejection."
+    "explanation": "â€¢ A xenograft is a tissue graft or organ transplant from a donor of a different species.\nâ€¢ Nude mice lack body hair and a thymus, thus cannot generate mature T lymphocytes.\nâ€¢ The absence of T-lymphocytes makes them unable to mount adaptive immune responses requiring helper T cells and cytotoxic T cells.\nâ€¢ The absence of functioning T cells also prevents the rejection of allografts & xenografts."
   },
   {
     "id": 2,
@@ -21,7 +21,7 @@
       "Cefotetan"
     ],
     "correctAnswer": 3,
-    "explanation": "• Burkholderia cepacia complex strains are intrinsically resistant to aminoglycosides, polymyxin, first and second-generation cephalosporins (e.g., cefotetan), and carboxypenicillins.\n• Resistance is mediated by efflux pumps, antimicrobial degradation, modifying enzymes, and altered membrane functions.\n• Active agents against B. cepacia include meropenem, ceftazidime, trimethoprim-sulfamethoxazole, piperacillin, and temocillin."
+    "explanation": "â€¢ B. cepacia complex strains are intrinsically resistant to aminoglycosides, polymixin, first and second-generation cephalosporins (e.g. cefotetan) and carboxypenicillins.\nâ€¢ This antimicrobial resistance is mediated by efflux pumps, antimicrobial degradation, modifying enzymes or altered membrane functions.\nâ€¢ B. cepacia is a Gram-negative bacillus which can cause severe necrotizing pneumonia in patients with chronic granulomatous disease.\nâ€¢ Antimicrobial agents that are effective against B. cepacia complex include meropenem, ceftazidime, trimethoprim-sulfamethoxazole, piperacillin and temocillin."
   },
   {
     "id": 3,
@@ -33,7 +33,7 @@
       "Peptostreptococcus"
     ],
     "correctAnswer": 2,
-    "explanation": "• Scombroid poisoning follows the consumption of improperly refrigerated scombroid and non-scombroid fish.\n• Decomposition of fish muscle by bacteria such as Morganella morganii, Escherichia coli, Proteus, Klebsiella, and Pseudomonas aeruginosa leads to decarboxylation of L-histidine into histamine.\n• Symptoms include a rash, flushing, headache, and abdominal cramps occurring shortly after ingestion."
+    "explanation": "â€¢ Scombroid fish poisoning follows the consumption of both scombroid and nonscombroid fish that have not been refrigerated properly.\nâ€¢ The musculature undergoes decomposition by Morganella morganii, Escherichia coli, Proteus species, Klebsiella species, and Pseudomonas aeruginosa.\nâ€¢ There is consequent decarboxylation of the amino acid L-histidine to form histamine.\nâ€¢ The toxin or toxins involved are heat stable and are not destroyed by cooking or freezing."
   },
   {
     "id": 4,
@@ -45,7 +45,7 @@
       "Epstein-Barr virus"
     ],
     "correctAnswer": 0,
-    "explanation": "• Cytomegalovirus (CMV) is the most common viral infection in solid organ transplant recipients.\n• The maximal risk period occurs between 1 and 4 months following transplantation in the absence of prophylaxis.\n• Common manifestations include fever, leukopenia, hepatosplenomegaly, myalgia, and arthralgia."
+    "explanation": "â€¢ CMV is the most common virus to affect recipients after organ transplantation (kidney, heart, lung etc).\nâ€¢ The maximal risk occurs between 1 and 4 months after transplantation (in the absence of prophylaxis).\nâ€¢ The most common CMV presentation in kidney transplant patients includes fever, leukopenia, hepatosplenomegaly, myalgia, and arthralgia.\nâ€¢ Antiviral prophylaxis with ganciclovir or valganciclovir is used in renal transplant recipients whenever indicated to prevent CMV disease."
   },
   {
     "id": 5,
@@ -57,7 +57,7 @@
       "Cryptococcus"
     ],
     "correctAnswer": 2,
-    "explanation": "• The Sabin-Feldman dye test is a serological test specific for the diagnosis of toxoplasmosis.\n• It is based on the principle that anti-toxoplasma antibodies in patient serum prevent the staining of live Toxoplasma trophozoites by alkaline methylene blue dye.\n• Positive results show unstained, lysed parasites, whereas negative results show blue-stained trophozoites."
+    "explanation": "â€¢ It is based on the principle that the presence of anti-toxoplasma antibodies in the patient's serum inhibits the staining of trophozoites by alkaline methylene blue dye.\nâ€¢ If anti-toxoplasma antibodies are present, they are activated by complement and the parasite membrane is lysed, so trophozoites are not stained (positive result).\nâ€¢ If there are no antibodies, trophozoites will take up the stain and appear blue under the microscope (negative result).\nâ€¢ The test cannot differentiate between recent or past infections as it detects only IgG antibodies."
   },
   {
     "id": 6,
@@ -69,7 +69,7 @@
       "HBV-DNA"
     ],
     "correctAnswer": 0,
-    "explanation": "• HBsAg (Hepatitis B surface antigen) is also known as the Australia antigen.\n• It was originally discovered in the serum of an Australian aborigine.\n• It is found abundantly in spherical and tubular (filamentous) subviral particles seen under electron microscopy in HBV patients."
+    "explanation": "â€¢ HBsAg (Hepatitis B surface antigen) is also known as the Australia antigen because it was first isolated from the serum of an Australian person.\nâ€¢ Sera from hepatitis B patients when observed under an electron microscope show three types of particles.\nâ€¢ Spherical and filamentous/tubular particles contain only HBsAg.\nâ€¢ A double-walled 42nm structure is the complete Hepatitis B virus, described by Dane and called Dane particle."
   },
   {
     "id": 7,
@@ -81,11 +81,11 @@
       "Uptake of genetic material by other bacteria."
     ],
     "correctAnswer": 2,
-    "explanation": "• Transduction is the process by which bacterial DNA is transferred from one bacterium to another by a bacteriophage (virus).\n• Transformation involves the uptake of free environmental DNA.\n• Conjugation involves the direct transfer of plasmid DNA through a sex pilus."
+    "explanation": "â€¢ Transduction is a process of acquiring bacterial DNA from a bacteriophage (virus) that has incorporated bacterial DNA from previous host bacteria.\nâ€¢ Transformation involves the uptake of genetic material from the environment, which is released by other bacteria.\nâ€¢ Conjugation is the direct transfer of DNA from one bacterial cell to another through a sex pilus or bridge.\nâ€¢ The transferred DNA during conjugation is a plasmid."
   },
   {
     "id": 8,
-    "question": "Which fungus is most commonly associated with orbital cellulitis in patients with diabetic ketoacidosis?",
+    "question": "Which fungus is most commonly associated with orbital cellulitis in patients with diabetic ketoacidosis ?",
     "options": [
       "Candida",
       "Rhizopus",
@@ -93,7 +93,7 @@
       "Trichophyton"
     ],
     "correctAnswer": 1,
-    "explanation": "• Patients with diabetic ketoacidosis are prone to mucormycosis, most commonly caused by Rhizopus species.\n• Rhino-orbital-cerebral mucormycosis begins in the nasal mucosa and paranasal sinuses, subsequently spreading to the orbit to cause orbital cellulitis and proptosis.\n• Rhizopus is angioinvasive, leading to tissue infarction and characteristic black necrotic eschars."
+    "explanation": "â€¢ Diabetic patients are immunocompromised and prone to develop opportunistic infections like mucormycosis - caused by Rhizopus and Mucor spp.\nâ€¢ Rhino-orbital-cerebral disease is the most common form of mucormycosis and mostly occurs in diabetics.\nâ€¢ Infection spreads from the ethmoid sinus to the orbit, leading to proptosis and orbital cellulitis.\nâ€¢ Rhizopus is angioinvasive, and the sinus tissue in such patients often develops into a black necrotic eschar."
   },
   {
     "id": 9,
@@ -105,7 +105,7 @@
       "Sheep"
     ],
     "correctAnswer": 0,
-    "explanation": "• The definitive hosts for Echinococcus species (adult worms) are canids, most notably dogs and wolves.\n• Intermediate hosts include sheep, cattle, swine, and humans (who act as accidental intermediate hosts via egg ingestion).\n• The adult tapeworm resides in the small intestine of the definitive host."
+    "explanation": "â€¢ The adult form of echinococcus is seen in dogs and other canids, which are its definitive hosts.\nâ€¢ The larval stage is passed in intermediate hosts such as sheep, cattle, goat, swine, horses, camels, and man.\nâ€¢ Man acts as an accidental intermediate host (dead end).\nâ€¢ Human infection follows the ingestion of eggs due to the intimate handling of dogs or by eating contaminated food."
   },
   {
     "id": 10,
@@ -117,7 +117,7 @@
       "Shigella"
     ],
     "correctAnswer": 1,
-    "explanation": "• Lactobacilli are Gram-positive, facultatively anaerobic bacteria that naturally ferment glucose into lactic acid.\n• This metabolic activity creates and thrives within an acidic pH environment, commonly colonizing the human vagina as part of normal flora."
+    "explanation": "â€¢ Lactobacilli is a gram-positive, facultatively anaerobic, non-motile, non-spore-forming bacterium.\nâ€¢ Lactobacillus derives lactic acid from glucose, creating an acidic environment, and can grow in an acidic medium.\nâ€¢ It is found in the vagina as part of its normal microbiota."
   },
   {
     "id": 11,
@@ -129,12 +129,12 @@
       "Tsetse fly"
     ],
     "correctAnswer": 2,
-    "explanation": "• The clinical condition associated with Leishman-Donovan bodies in macrophages is Kala-Azar (visceral leishmaniasis).\n• The vector responsible for transmitting Leishmania species is the female phlebotomine sandfly.",
-    "image": "/images/pyqs/ch65_fig1.png"
+    "explanation": "â€¢ The image shown is of the Leishman-Donovan bodies whose presence is diagnostic of Kala Azar.\nâ€¢ The vector of Kala Azar is a sandfly.\nâ€¢ Leishman-Donovan bodies are amastigotes with a double dot appearance containing a nucleus and small rod-like kinetoplast.\nâ€¢ They are present inside the macrophage.",
+    "image": "/images/pyqs/ch65_q11.png"
   },
   {
     "id": 12,
-    "question": "TB test done only on whole blood sample is",
+    "question": "TB test done only on whole blood sample is ___________.",
     "options": [
       "TrueNat TB",
       "Gene xpert",
@@ -142,7 +142,7 @@
       "All the above"
     ],
     "correctAnswer": 2,
-    "explanation": "• Interferon-gamma release assays (IGRAs), such as QuantiFERON-TB Gold, are performed exclusively on whole blood samples.\n• They measure cell-mediated immune reactivity to Mycobacterium tuberculosis antigens.\n• TrueNat and GeneXpert are molecular amplification assays typically performed on sputum samples."
+    "explanation": "â€¢ TB test done on a whole blood sample is the interferon-gamma release assay, used for latent TB diagnosis in HIV patients.\nâ€¢ Interferon-gamma release assays include QuantiFERON-TB Gold and T-SPOT.TB.\nâ€¢ The TrueNat TB test and Gene Xpert are molecular tests using sputum samples, not whole blood."
   },
   {
     "id": 13,
@@ -154,7 +154,7 @@
       "Tularemia"
     ],
     "correctAnswer": 0,
-    "explanation": "• Actinomycosis is characterized by chronic granulomatous lesions forming multiple abscesses and draining sinuses.\n• The pus characteristically contains microscopic, yellowish 'sulfur granules' composed of bacterial colonies.\n• The primary causative organism is Actinomyces israelii, an anaerobic Gram-positive bacterium."
+    "explanation": "â€¢ Actinomycosis is a chronic granulomatous infection characterized by indurated swellings in the connective tissue with suppuration and discharge of sulfur granules.\nâ€¢ The most common causative agent is Actinomyces israelli.\nâ€¢ Various clinical forms include cervicofacial, thoracic, abdominal, and pelvic actinomycosis.\nâ€¢ Oral-cervicofacial actinomycosis is most common, presenting as a soft tissue swelling or mass lesion involving the angle of the jaw."
   },
   {
     "id": 14,
@@ -166,7 +166,7 @@
       "Necator americanus"
     ],
     "correctAnswer": 2,
-    "explanation": "• Cutaneous larva migrans (serpiginous creeping eruption) is caused by the skin penetration of animal hookworm larvae.\n• The most common causative agent is Ancylostoma braziliense, primarily found in dogs and cats.\n• Human infection occurs via contact with soil contaminated with animal feces."
+    "explanation": "â€¢ Cutaneous larva migrans or ground itch or creeping eruption is caused by nematode larvae that infect by skin penetration.\nâ€¢ The most common cause is non-human species of Hookworm Ancylostoma braziliense and A. caninum.\nâ€¢ Necator americanus and Strongyloides sp also cause cutaneous larva migrans.\nâ€¢ Toxocara canis usually causes visceral and ocular larva migrans."
   },
   {
     "id": 15,
@@ -178,7 +178,7 @@
       "Type I"
     ],
     "correctAnswer": 2,
-    "explanation": "• Hyperacute graft rejection occurs within minutes to hours following transplantation.\n• It is classified as a Type II hypersensitivity reaction mediated by preformed anti-donor antibodies present in the recipient's circulation.\n• This leads to immediate complement activation, thrombosis, and graft ischemia."
+    "explanation": "â€¢ Hyperacute graft rejection is an example of type II hypersensitivity reaction.\nâ€¢ It is mediated by preformed antibodies.\nâ€¢ It is a rare event that occurs minutes to hours after kidney transplantation."
   },
   {
     "id": 16,
@@ -190,7 +190,7 @@
       "Shigella"
     ],
     "correctAnswer": 0,
-    "explanation": "• Helicobacter pylori produces high levels of urease enzyme, which hydrolyzes urea into carbon dioxide and ammonia to neutralize gastric acid.\n• Other urease-positive pathogens can be remembered via the mnemonic PUNCH (Proteus, Ureaplasma, Nocardia, Cryptococcus/Corynebacterium, H. pylori)."
+    "explanation": "â€¢ Helicobacter pylori produces urease.\nâ€¢ Urease-producing organisms can be remembered with the mnemonic PUNCH: Proteus, Ureaplasma urealyticum, Nocardia, Cryptococcus / Corynebacterium urealyticum, H. pylori."
   },
   {
     "id": 17,
@@ -202,11 +202,11 @@
       "Flouroquinolones"
     ],
     "correctAnswer": 0,
-    "explanation": "• Mycoplasma species completely lack a rigid peptidoglycan cell wall.\n• Consequently, they are inherently and naturally resistant to all beta-lactam antibiotics (such as penicillins and cephalosporins) that target cell wall synthesis."
+    "explanation": "â€¢ Mycoplasma lack a cell wall.\nâ€¢ They are therefore inherently resistant to antibiotics acting on the bacterial cell wall e.g., beta-lactams (penicillins, cephalosporins)."
   },
   {
     "id": 18,
-    "question": "Pasteurization is done at",
+    "question": "Pasteurization is done at ______.",
     "options": [
       "73 degree Celsius for 20 minutes",
       "63 degree Celsius for 30 minutes",
@@ -214,6 +214,6 @@
       "63 degree Celsius for 30 seconds"
     ],
     "correctAnswer": 1,
-    "explanation": "• Pasteurization of milk is traditionally performed using the Holder method at 63°C for 30 minutes.\n• Alternatively, the flash method (HTST) utilizes 72°C for 15–20 seconds.\n• These heat treatments eliminate non-sporing vegetative pathogens."
+    "explanation": "â€¢ Pasteurization of milk is done at either 63Â°C for 30 minutes (the Holder method) or 72Â°C for 15â€“20 seconds (the flash process), followed by cooling quickly.\nâ€¢ All the non-sporing pathogens are killed except Coxiella burnetii, which may survive in the Holder method."
   }
 ]

@@ -9,7 +9,7 @@
       "Lifestyle modification is the only possible approach"
     ],
     "correctAnswer": 2,
-    "explanation": "• Scleroderma-associated pulmonary hypertension presents with elevated right ventricular pressure and pulmonary capillary wedge pressure.\n• Endothelin receptor antagonists are used to improve symptoms and hemodynamics in pulmonary hypertension.\n• Right heart catheterization is the gold standard for diagnosis when mean pulmonary arterial pressure exceeds 20 mmHg."
+    "explanation": "• Scleroderma-associated pulmonary hypertension involves intimal thickening and narrowing of pulmonary arteries.\n• Right heart catheterization confirms the condition when mPAP exceeds 20 mmHg, with elevated right ventricular and pulmonary capillary wedge pressures.\n• Endothelin receptor antagonists improve symptoms in affected patients.\n• Early identification allows effective medical therapy, making lung transplant a later option rather than initial treatment."
   },
   {
     "id": 2,
@@ -21,7 +21,7 @@
       "Change to salbutamol MDI twice daily"
     ],
     "correctAnswer": 2,
-    "explanation": "• The patient has mild persistent asthma based on symptom frequency and FEV1 response.\n• According to GINA guidelines, patients with mild persistent asthma should be prescribed a daily low-dose inhaled corticosteroid (ICS) like fluticasone propionate to reduce the risk of exacerbations.\n• Short-acting beta-2 agonists (SABA) alone are no longer recommended as monotherapy."
+    "explanation": "• In mild persistent asthma with symptoms two times in the daytime and once at night per week, daily low-dose inhaled corticosteroids are indicated.\n• Fluticasone propionate 40 mg BD represents the appropriate step-up therapy from as-needed short-acting beta agonists.\n• GINA guidelines recommend symptom-driven or daily ICS-containing treatment to reduce exacerbation risks."
   },
   {
     "id": 3,
@@ -33,7 +33,7 @@
       "Bicuspid aortic valve with Aortic regurgitation"
     ],
     "correctAnswer": 0,
-    "explanation": "• A prominent y-descent and a high-pitched diastolic sound (pericardial knock) in the setting of right heart failure signs are characteristic of chronic constrictive pericarditis.\n• Constrictive pericarditis causes impaired ventricular filling during diastole due to a rigid, thickened pericardium.\n• Kussmaul's sign and square root sign on catheterization are also classic features."
+    "explanation": "• Chronic constrictive pericarditis is characterized by inability of ventricles to fill due to a rigid, thickened pericardium.\n• Prominent y-descent on JVP curve reflects rapid early ventricular filling against the restricted pericardial limit.\n• Square root sign is classically seen in the JVP curve.\n• Cardiac tamponade typically exhibits a prominent x-descent and absent y-descent."
   },
   {
     "id": 4,
@@ -45,7 +45,7 @@
       "Condition will improve simultaneously with improvement in thyrotoxic state"
     ],
     "correctAnswer": 3,
-    "explanation": "• Graves' ophthalmopathy (thyroid eye disease) does not improve simultaneously with the improvement in the thyrotoxic state; they follow independent clinical courses.\n• Graves' disease presents with thyrotoxicosis, goiter, and ophthalmopathy caused by TSH receptor antibodies.\n• Severe thyroid eye disease can lead to corneal ulceration and optic nerve compression causing vision loss."
+    "explanation": "• Thyroid eye disease (Graves ophthalmopathy) does not improve simultaneously with the improvement in the thyrotoxic state.\n• Severe disease can cause vision loss due to optic nerve compression at the orbital apex.\n• The NO SPECS scoring system is utilized to evaluate ophthalmopathy severity.\n• About 10% of isolated thyroid eye disease cases present without hyperthyroidism."
   },
   {
     "id": 5,
@@ -57,8 +57,8 @@
       "Silicosis"
     ],
     "correctAnswer": 1,
-    "explanation": "• The clinical presentation of acute fever, productive cough, chills, hypoxemia, and chest X-ray findings of lobar consolidation is diagnostic of Community-Acquired Pneumonia (CAP).\n• Plain chest radiography is the gold standard for identifying pulmonary infiltrates in pneumonia.\n• Antibiotic management should be guided by sputum and blood cultures.",
-    "image": "/images/pyqs/ch225_fig1.png"
+    "explanation": "• Clinical features of acute onset fever, cough with sputum, tachypnea, and hypoxemia point toward pneumonia.\n• Chest X-ray demonstrating lobar consolidations is considered the gold standard for diagnosing community-acquired pneumonia.\n• Tubercular pleural effusion presents with dullness on percussion and diminished breath sounds at the base.\n• Occupational lung diseases like silicosis show upper lobe rounded opacities and eggshell calcification.",
+    "image": "/images/pyqs/ch225_q5.png"
   },
   {
     "id": 6,
@@ -67,10 +67,10 @@
       "Churg-Strauss syndrome",
       "Microscopic polyangiitis",
       "SLE",
-      "Henoch-Schonlein purpura"
+      "Henoch–Schonlein purpura"
     ],
     "correctAnswer": 1,
-    "explanation": "• The combination of ANCA-positive rapidly progressive glomerulonephritis, pauci-immune renal biopsy, and absence of granulomas strongly points toward microscopic polyangiitis (MPA).\n• Churg-Strauss syndrome typically presents with asthma and eosinophilia.\n• Granulomatosis with polyangiitis features granulomatous inflammation."
+    "explanation": "• Microscopic polyangiitis (MPA) is an ANCA-associated vasculitis characterized by necrotizing vasculitis without granulomatous inflammation.\n• Kidney biopsy typically demonstrates crescentic glomerulonephritis with little to no immune complex deposition, termed pauci-immune vasculitis.\n• Churg-Strauss syndrome involves necrotizing granulomatous vasculitis with asthma and peripheral eosinophilia.\n• SLE involves immune complex deposition affecting multiple organs."
   },
   {
     "id": 7,
@@ -82,7 +82,8 @@
       "Increased vocal fremitus"
     ],
     "correctAnswer": 0,
-    "explanation": "• A drop in oxygen saturation and absent breath sounds on one side during mechanical ventilation in a COPD patient strongly suggest a tension or simple pneumothorax.\n• Air entering the pleural space prevents normal lung expansion, resulting in absent or diminished breath sounds over the affected hemithorax.\n• Mechanical ventilation increases the risk of bullous rupture and subsequent pneumothorax in COPD."
+    "explanation": "• Pneumothorax occurs when air enters the pleural space, causing lung collapse and preventing normal lung expansion.\n• In mechanically ventilated COPD patients, weakened hyperinflated lung tissue can rupture, leading to pneumothorax.\n• Physical examination of the affected side reveals absent or diminished breath sounds due to air insulation in the pleural space.",
+    "image": "/images/pyqs/ch225_q7.png"
   },
   {
     "id": 8,
@@ -94,24 +95,24 @@
       "Respiratory acidosis with metabolic alkalosis"
     ],
     "correctAnswer": 0,
-    "explanation": "• The pH of 7.3 indicates acidemia (metabolic acidosis driven by low HCO3- of 6.3 mmol/L).\n• Calculation of the anion gap yields 15, indicating a high anion gap metabolic acidosis.\n• Winter's formula shows an expected pCO2 significantly lower than measured, revealing a superimposed, partially compensated respiratory alkalosis."
+    "explanation": "• A pH of 7.3 indicates acidemia with a reduced bicarbonate level of 6.3 mmol/L confirming metabolic acidosis.\n• Anion gap calculation yields 15, indicating a high anion gap metabolic acidosis.\n• Winter's formula predicts an expected pCO2 between 15.45 and 19.45 mmHg, but the measured pCO2 of 16 mmHg reflects overcompensation by respiratory alkalosis.\n• This represents a mixed disorder of metabolic acidosis and respiratory alkalosis."
   },
   {
     "id": 9,
     "question": "Match the following ECG waves with condition: atrial flutter, atrial fibrillation, SVT, ventricular tachycardia",
     "options": [
-      "1-■, 2-■, 3-■, 4-■",
-      "1-■, 2-■, 3-■, 4-■",
-      "1-■, 2-■, 3-■, 4-■",
-      "1-■, 2-■, 3-■, 4-■"
+      "1-I, 2-I, 3-I, 4-I",
+      "1-I, 2-I, 3-I, 4-I",
+      "1-I, 2-I, 3-I, 4-I",
+      "1-I, 2-I, 3-I, 4-I"
     ],
     "correctAnswer": 0,
-    "explanation": "• Atrial flutter is characterized by regular saw-tooth-shaped flutter waves at 250-300 bpm.\n• Atrial fibrillation shows irregularly irregular rhythm with absence of P waves and presence of fine fibrillation waves.\n• Ventricular tachycardia exhibits wide QRS complexes and atrioventricular dissociation.",
-    "image": "/images/pyqs/ch225_fig2.png"
+    "explanation": "• Atrial flutter exhibits a regular rhythm with saw-tooth-shaped flutter waves at 250-300 bpm.\n• Atrial fibrillation shows an irregularly irregular rhythm with absent P waves and fibrillatory waves.\n• Paroxysmal supraventricular tachycardia shows a narrow QRS complex tachycardia with absent P waves.\n• Ventricular tachycardia features wide QRS complexes, absent P waves, and ventriculoatrial dissociation.",
+    "image": "/images/pyqs/ch225_q9.png"
   },
   {
     "id": 10,
-    "question": "A 34-year-old patient presents with lethargy and tiredness. On examination, he has perioral hyperpigmentation. His blood pressure is 90/60 mmgHg and his heart rate is 110 beats/minute. Laboratory investigations revealed Na+ of 125mEq/L and K+ of 5.5mEq/L. What is the most appropriate treatment given to this patient?",
+    "question": "A 34-year-old patient presents with lethargy and tiredness. On examination, he has perioral hyperpigmentation. His blood pressure is 90/60 mmHg and his heart rate is 110 beats/minute. Laboratory investigations revealed Na+ of 125mEq/L and K+ of 5.5mEq/L. What is the most appropriate treatment given to this patient?",
     "options": [
       "ACTH",
       "Hydrocortisone + Fludrocortisone",
@@ -119,7 +120,7 @@
       "Saline infusion"
     ],
     "correctAnswer": 1,
-    "explanation": "• The clinical presentation of hypotension, hyponatremia, hyperkalemia, and hyperpigmentation indicates primary adrenal insufficiency (Addisonian crisis).\n• Acute management requires immediate volume resuscitation with saline and glucocorticoid/mineralocorticoid replacement (hydrocortisone + fludrocortisone).\n• Hydrocortisone provides necessary glucocorticoid and partial mineralocorticoid coverage."
+    "explanation": "• Clinical presentation of hypotension, hyponatremia, hyperkalemia, and hyperpigmentation suggests primary adrenal insufficiency (Addisonian crisis).\n• Acute adrenal insufficiency requires immediate rehydration with saline infusion and glucocorticoid replacement using IV hydrocortisone.\n• Mineralocorticoid replacement with fludrocortisone is added once the daily hydrocortisone dose is reduced below 50 mg."
   },
   {
     "id": 11,
@@ -131,7 +132,7 @@
       "Alzheimer's disease"
     ],
     "correctAnswer": 2,
-    "explanation": "• The classic triad of thyrotoxic symptoms (weight loss, tachycardia, heat intolerance, tremors) combined with exophthalmos establishes the diagnosis of Graves' disease.\n• Graves' disease is an autoimmune condition caused by thyroid-stimulating immunoglobulins (TSI).\n• Ocular involvement manifests as Graves' ophthalmopathy due to retroorbital fibroblast proliferation and mucopolysaccharide accumulation."
+    "explanation": "• Graves' disease is caused by thyroid-stimulating immunoglobulins (TSI) that stimulate the thyroid gland.\n• Clinical features include heat intolerance, palpitations, weight loss with increased appetite, tremors, and tachycardia.\n• Graves ophthalmopathy presents with proptosis, lid retraction, and extraocular restriction due to retroorbital tissue infiltration.\n• Histology shows follicular hyperplasia with scalloped margins."
   },
   {
     "id": 12,
@@ -143,7 +144,7 @@
       "Extrapulmonary TB like tubercular meningitis"
     ],
     "correctAnswer": 0,
-    "explanation": "• A shorter BPaLM/bedaquiline-containing regimen is indicated for multi-drug resistant TB (MDR-TB) showing resistance to rifampicin and sensitivity to fluoroquinolones.\n• This regimen significantly shortens treatment duration to 6 months.\n• Presence of XDR-TB or resistance to regimen components necessitates longer individualized therapy."
+    "explanation": "• A shorter MDR-TB regimen incorporating bedaquiline is indicated for multidrug-resistant tuberculosis with preserved susceptibility to fluoroquinolones.\n• The 6-month BPaLM regimen is the treatment of choice for eligible MDR/RR TB patients.\n• Longer regimens are required for suspected XDR-TB, pregnancy, pediatric cases under 14 years, or drug resistance components."
   },
   {
     "id": 13,
@@ -155,7 +156,7 @@
       "Autoimmune negative with dysglycemia"
     ],
     "correctAnswer": 0,
-    "explanation": "• Stage 3 of type 1 diabetes mellitus is defined by the onset of frank hyperglycemia (dysglycemia) exceeding diagnostic criteria, along with circulating islet autoantibodies.\n• This stage represents clinical diabetes accompanied by significant beta-cell destruction and insulin deficiency.\n• Stage 1 features autoantibodies with normoglycemia, while Stage 2 shows autoantibodies with impaired glucose tolerance."
+    "explanation": "• Stage 3 of type 1 diabetes mellitus is defined by the development of hyperglycemia exceeding diagnostic criteria and symptomatic diabetes.\n• This advanced stage is characterized by significant beta cell destruction, insulin deficiency, and autoimmune positivity along with dysglycemia.\n• Stage 1 is marked by multiple islet autoantibodies with normal glucose levels.\n• Stage 2 involves ongoing autoimmunity with impaired glucose regulation without meeting full diabetes criteria."
   },
   {
     "id": 14,
@@ -167,7 +168,7 @@
       "NS infusion"
     ],
     "correctAnswer": 0,
-    "explanation": "• In chronic alcoholics presenting with hypoglycemia and altered mental status, IV thiamine must always be administered before giving dextrose.\n• This protocol prevents the acute precipitation of Wernicke's encephalopathy.\n• Following thiamine administration, dextrose is given to correct the hypoglycemia."
+    "explanation": "• Clinical presentation of chronic alcohol use with altered sensorium and hypoglycemia points toward Wernicke's encephalopathy risk.\n• Standard management requires administration of IV thiamine 100 mg prior to infusing glucose-containing IV fluids.\n• Giving glucose without thiamine can precipitate or worsen Wernicke's encephalopathy.\n• Classic features include global confusion, truncal ataxia, ophthalmoplegia, and nystagmus."
   },
   {
     "id": 15,
@@ -179,8 +180,8 @@
       "Hypercalcemia"
     ],
     "correctAnswer": 0,
-    "explanation": "• Tall, peaked T waves and widened QRS complexes on an ECG in a patient with chronic kidney disease are classic indicators of hyperkalemia.\n• Impaired renal excretion is the primary mechanism leading to hyperkalemia in CKD.\n• Severe hyperkalemia is a medical emergency requiring immediate cardiac membrane stabilization with calcium.",
-    "image": "/images/pyqs/ch225_fig3.png"
+    "explanation": "• Tall tented T waves on ECG are classic indicators of hyperkalemia, frequently seen in chronic kidney disease.\n• Advanced renal insufficiency impairs potassium excretion, leading to dangerous extracellular accumulation.\n• Immediate management requires intravenous calcium gluconate to stabilize cardiac membrane excitability.\n• Redistribution into cells is achieved via insulin with glucose and inhaled beta-2 agonists.",
+    "image": "/images/pyqs/ch225_q15.png"
   },
   {
     "id": 16,
@@ -192,7 +193,7 @@
       "Increase in myocardial O2 consumption is seen with increased pressure work than volume"
     ],
     "correctAnswer": 3,
-    "explanation": "• Aortic stenosis (AS) imposes a pressure overload on the left ventricle, leading to concentric hypertrophy.\n• Myocardial oxygen consumption increases significantly with increased pressure work compared to volume work.\n• This explains why angina is a prominent symptom of AS even in the absence of coronary artery disease."
+    "explanation": "• In aortic stenosis, increased myocardial oxygen consumption is driven predominantly by increased pressure work rather than volume load.\n• Aortic stenosis creates a systolic pressure gradient across the valve, leading to left ventricular concentric hypertrophy.\n• Angina occurs due to a combination of increased myocardial oxygen demand from hypertrophy and reduced subendocardial delivery.\n• Aortic regurgitation is characterized primarily by volume overload."
   },
   {
     "id": 17,
@@ -204,7 +205,8 @@
       "Megaloblastic anemia"
     ],
     "correctAnswer": 1,
-    "explanation": "• The combination of fatigue, hypercalcemia symptoms (polyuria, weight loss), and bone marrow plasma cells points to multiple myeloma.\n• Multiple myeloma is characterized by monoclonal plasma cell proliferation, lytic bone lesions, and renal impairment.\n• Peripheral smear characteristically demonstrates Rouleaux formation."
+    "explanation": "• Bone marrow biopsy revealing abnormal plasma cells points toward multiple myeloma.\n• Clinical features like fatigue, weight loss, and polyuria are attributable to hypercalcemia and lytic bone lesions.\n• Investigations reveal punched-out lytic bone lesions, monoclonal M protein spikes, Bence Jones proteinuria, and rouleaux formation on peripheral smear.\n• Plasma cell neoplasms characteristically stain positive for CD138.",
+    "image": "/images/pyqs/ch225_q17.png"
   },
   {
     "id": 18,
@@ -216,7 +218,7 @@
       "Tuberculosis"
     ],
     "correctAnswer": 3,
-    "explanation": "• Pleural fluid analysis meeting Light's criteria (protein ratio >0.5, LDH ratio >0.6) classifies the effusion as an exudate.\n• Among the choices, tuberculosis is a common cause of exudative pleural effusion.\n• CHF, cirrhosis, and CKD typically result in transudative pleural effusions."
+    "explanation": "• Light's criteria classifies a pleural effusion as an exudate if pleural-to-serum protein ratio exceeds 0.5 or LDH ratio exceeds 0.6.\n• Tuberculosis is a classic cause of exudative pleural effusion with elevated adenosine deaminase (ADA) levels.\n• Congestive heart failure and liver cirrhosis typically produce transudative pleural effusions.\n• Thoracocentesis is performed via a posterior approach above the superior border of the rib to avoid intercostal neurovascular bundles."
   },
   {
     "id": 19,
@@ -228,7 +230,7 @@
       "Seronegative arthropathy"
     ],
     "correctAnswer": 0,
-    "explanation": "• The clinical picture of fever, migratory polyarthritis, purpura, and new diastolic murmurs (carditis) following a streptococcal infection indicates acute rheumatic fever (ARF).\n• ARF commonly affects joints, heart valves (mitral regurgitation or stenosis), and skin.\n• Patients are seronegative for rheumatoid factor."
+    "explanation": "• Acute rheumatic fever (ARF) is an inflammatory condition following group A streptococcal infection affecting the heart, joints, and skin.\n• Manifestations include fever, migratory polyarthritis affecting large joints like knees and ankles, and carditis.\n• Valvular involvement is evidenced by abnormal murmurs such as apical diastolic murmurs.\n• Cutaneous features like erythema marginatum or subcutaneous nodules may accompany the presentation."
   },
   {
     "id": 20,
@@ -240,7 +242,7 @@
       "Cushing syndrome"
     ],
     "correctAnswer": 1,
-    "explanation": "• Hypotension, hyponatremia, fatigue, and generalized hyperpigmentation (especially over pressure points and creases) characterize primary adrenal insufficiency (Addison's disease).\n• Elevated ACTH levels stimulate melanocytes, causing the characteristic hyperpigmentation.\n• Mineralocorticoid deficiency leads to salt wasting, hyponatremia, and hypotension."
+    "explanation": "• Primary adrenal insufficiency (Addison's disease) presents with fatigue, hypotension, hyponatremia, and skin hyperpigmentation.\n• Hyperpigmentation results from excessive pro-opiomelanocortin cleavage yielding high circulating ACTH levels that stimulate melanocytes.\n• Diagnosis is established using the ACTH stimulation test demonstrating inadequate cortisol response.\n• Management requires daily oral glucocorticoid and mineralocorticoid replacement."
   },
   {
     "id": 21,
@@ -252,8 +254,8 @@
       "Blood copper levels"
     ],
     "correctAnswer": 1,
-    "explanation": "• The clinical presentation and Kayser-Fleischer ring indicate Wilson's disease.\n• Measurement of hepatic copper content via liver biopsy is the most sensitive and accurate confirmatory test.\n• 24-hour urinary copper excretion is the most specific screening test.",
-    "image": "/images/pyqs/ch225_fig4.png"
+    "explanation": "• Wilson's disease is an autosomal recessive disorder caused by ATP7B gene mutations impairing biliary copper excretion.\n• Elevated hepatic copper content on liver biopsy serves as the most sensitive and accurate confirmatory test.\n• Increased 24-hour urinary copper excretion is the most specific screening test.\n• Slit-lamp examination characteristically reveals Kayser-Fleischer rings due to corneal copper deposition.",
+    "image": "/images/pyqs/ch225_q21.png"
   },
   {
     "id": 22,
@@ -265,7 +267,8 @@
       "Takotsubo cardiomyopathy"
     ],
     "correctAnswer": 2,
-    "explanation": "• Hypertrophic cardiomyopathy (HCM) is the leading cause of sudden cardiac death in young athletes.\n• Histology typically demonstrates massive myocyte hypertrophy and myofiber disarray.\n• Gross examination reveals asymmetric septal hypertrophy and a banana-shaped left ventricular cavity."
+    "explanation": "• Hypertrophic cardiomyopathy (HCM) is the leading cause of sudden cardiac death in young athletes.\n• Gross examination reveals massive left ventricular hypertrophy without dilation, often featuring asymmetric septal thickening and a banana-shaped left ventricle.\n• Histological hallmark features include massive myocyte hypertrophy and haphazard myofibrillar disarray.\n• Patients suffer primarily from diastolic dysfunction and dynamic left ventricular outflow tract obstruction.",
+    "image": "/images/pyqs/ch225_q22.png"
   },
   {
     "id": 23,
@@ -277,7 +280,7 @@
       "Fasciculations in right foot"
     ],
     "correctAnswer": 0,
-    "explanation": "• Exaggerated deep tendon reflexes and an extensor plantar response (Babinski sign) indicate an upper motor neuron (UMN) lesion.\n• Ankle clonus is another characteristic sign of UMN involvement and spasticity.\n• Traumatic spinal cord or brain injury from a road traffic accident can produce these findings."
+    "explanation": "• Exaggerated deep tendon reflexes and an extensor plantar response (Babinski sign) indicate an upper motor neuron lesion.\n• Spasticity and hypertonia are hallmark characteristics of corticospinal tract disruption.\n• Ankle clonus is a rhythmic oscillatory series of muscle contractions elicited by sudden tendon stretch in upper motor neuron lesions.\n• Sensory modalities and fasciculations follow distinct anatomical pathways depending on nerve root or lower motor neuron involvement."
   },
   {
     "id": 24,
@@ -289,7 +292,7 @@
       "Subacute combined degeneration"
     ],
     "correctAnswer": 1,
-    "explanation": "• Ileal resection impairs vitamin B12 absorption, leading to megaloblastic (macrocytic) anemia, not microcytic hypochromic anemia.\n• Vitamin B12 deficiency can also lead to subacute combined degeneration of the spinal cord (positive Romberg's sign).\n• Cyto-nuclear dyssynchrony is a hallmark of megaloblastic erythropoiesis."
+    "explanation": "• Vitamin B12 is absorbed in the terminal ileum bound to intrinsic factor; ileal resection leads to cobalamin malabsorption.\n• Cobalamin deficiency causes megaloblastic anemia characterized by macrocytosis and cyto-nuclear dys-synchrony rather than microcytic hypochromic anemia.\n• Spinal cord involvement leads to subacute combined degeneration affecting dorsal columns and corticospinal tracts.\n• Dorsal column impairment produces sensory ataxia and a positive Romberg's sign."
   },
   {
     "id": 25,
@@ -301,8 +304,8 @@
       "This is characteristic of mediastinal Hydatid cyst"
     ],
     "correctAnswer": 2,
-    "explanation": "• CT attenuation values corresponding to negative Hounsfield units (-62 HU) indicate the presence of fat within a mediastinal mass.\n• Associated areas of calcification help narrow down the differential diagnosis for mediastinal tumors such as teratomas.\n• Thymic and germ cell tumors can present with heterogeneous tissue components.",
-    "image": "/images/pyqs/ch225_fig5.png"
+    "explanation": "• Cross-sectional imaging demonstrating negative Hounsfield units confirms macroscopic fat attenuation within a mediastinal mass.\n• Associated areas of calcification help narrow the differential diagnosis for anterior or middle mediastinal tumors.\n• Thymic neoplasms and teratoid tumors often present with heterogeneous tissue characteristics.\n• Radiographic attenuation values aid in differentiating fat from fluid or soft tissue densities.",
+    "image": "/images/pyqs/ch225_q25.png"
   },
   {
     "id": 26,
@@ -314,7 +317,7 @@
       "High Anion Gap Metabolic Acidosis"
     ],
     "correctAnswer": 0,
-    "explanation": "• Low pH, low bicarbonate, low potassium, and a urine pH > 5.5 characterize Type 1 (distal) renal tubular acidosis (RTA).\n• Type 1 RTA features an inability to secrete H+ ions in the distal tubule, leading to a normal anion gap metabolic acidosis.\n• Patients frequently develop nephrolithiasis and nephrocalcinosis due to hypercalciuria."
+    "explanation": "• Type 1 renal tubular acidosis (distal RTA) features normal anion gap metabolic acidosis with impaired urinary acidification.\n• Patients present with hypokalemia and a persistently alkaline urine pH greater than 5.5.\n• Impaired distal hydrogen ion secretion leads to hypercalciuria and increased susceptibility to calcium nephrolithiasis.\n• Urine anion gap is characteristically positive in distal RTA."
   },
   {
     "id": 27,
@@ -326,8 +329,8 @@
       "More common in males"
     ],
     "correctAnswer": 2,
-    "explanation": "• Graves' ophthalmopathy involves orbital fibroblasts that share common antigens (like the TSH receptor) with thyroid follicular cells.\n• Orbital fibroblast proliferation, mucopolysaccharide accumulation, and lymphocytic infiltration drive the disease.\n• Inferior rectus is typically the most frequently involved extraocular muscle initially.",
-    "image": "/images/pyqs/ch225_fig6.png"
+    "explanation": "• Graves ophthalmopathy is an autoimmune disorder where orbital fibroblasts and extraocular muscles share common antigens with thyroid follicular cells.\n• TSH receptors expressed on orbital connective tissue fibroblasts stimulate local inflammatory cytokine and glycosaminoglycan synthesis.\n• Inferior rectus is most commonly involved leading to restrictive elevator palsy, followed by medial rectus involvement.\n• The condition is 4 to 6 times more common in females and linked to HLA-DR3.",
+    "image": "/images/pyqs/ch225_q27.png"
   },
   {
     "id": 28,
@@ -339,7 +342,7 @@
       "Steroids"
     ],
     "correctAnswer": 1,
-    "explanation": "• Diastolic collapse of the right atrium on echocardiography is a classic diagnostic sign of cardiac tamponade.\n• Pericardiocentesis is the emergent therapeutic procedure of choice to relieve intrapericardial pressure and restore cardiac output.\n• Tamponade physiology involves equalization of diastolic pressures across heart chambers."
+    "explanation": "• Echocardiographic findings of right atrial diastolic collapse alongside a swinging heart sign confirm cardiac tamponade.\n• Urgent decompression via pericardiocentesis is life-saving to relieve intrapericardial pressure and restore cardiac output.\n• Subxiphoid approach under echocardiographic guidance is the most common technique utilized.\n• IV saline administration serves as a temporary supportive measure while preparing for drainage."
   },
   {
     "id": 29,
@@ -351,7 +354,8 @@
       "Bilateral pulmonary embolism"
     ],
     "correctAnswer": 1,
-    "explanation": "• Severe acute pancreatitis can trigger systemic inflammatory responses leading to non-cardiogenic pulmonary edema or ARDS.\n• Elevated pancreatic enzymes and a history of alcohol abuse establish the diagnosis of acute pancreatitis.\n• Chest X-ray demonstrates diffuse bilateral pulmonary opacities characteristic of ARDS."
+    "explanation": "• Acute pancreatitis triggers systemic inflammatory responses and endothelial injury resulting in non-cardiogenic pulmonary edema or ARDS.\n• Chest X-ray demonstrates diffuse bilateral interstitial and alveolar opacities persisting despite fluid restriction or diuresis.\n• Systemic complications of acute pancreatitis extend beyond local pancreatic necrosis to pulmonary and renal systems.\n• Direct and indirect lung injury pathways mediate the alveolar-capillary membrane disruption.",
+    "image": "/images/pyqs/ch225_q29.png"
   },
   {
     "id": 30,
@@ -363,7 +367,7 @@
       "Lung carcinoma"
     ],
     "correctAnswer": 2,
-    "explanation": "• Progressive respiratory failure is the most common cause of death in patients with idiopathic pulmonary fibrosis (IPF).\n• IPF is characterized by progressive interstitial fibrosis, restrictive ventilatory defect, and worsening gas exchange.\n• Acute exacerbations can accelerate the decline leading to terminal respiratory failure."
+    "explanation": "• Idiopathic pulmonary fibrosis (IPF) follows a progressive, relentless decline culminating ultimately in respiratory failure.\n• Patients present with progressive exertional dyspnea, dry cough, and velcro crackles on auscultation.\n• High-resolution CT shows subpleural reticulation, traction bronchiectasis, and honeycombing.\n• Antifibrotic agents like pirfenidone and nintedanib slow disease progression but mortality remains high."
   },
   {
     "id": 31,
@@ -375,7 +379,8 @@
       "Brain abscess"
     ],
     "correctAnswer": 3,
-    "explanation": "• A ring-enhancing brain lesion demonstrating restricted diffusion on diffusion-weighted MRI is classically characteristic of a brain abscess.\n• Brain abscesses present with fever and focal neurological signs depending on location.\n• Contrast MRI clearly outlines the enhancing capsule surrounding the necrotic center."
+    "explanation": "• The combination of ring-enhancing lesion along with diffusion restriction is suggestive of Brain abscess.\n• Ring-enhancing brain lesions can be caused by neurocysticercosis, tuberculoma, cerebral abscess, metastasis, toxoplasmosis, glioblastoma, and subacute infarct/hemorrhage/contusion.\n• Diffusion restriction is typically seen in brain abscess, acute infarcts, epidermoid cysts, subacute bleeds/diffuse axonal injury, and lymphoma.",
+    "image": "/images/pyqs/ch225_q31.png"
   },
   {
     "id": 32,
@@ -387,7 +392,8 @@
       "Lung abscess"
     ],
     "correctAnswer": 3,
-    "explanation": "• Fever, foul-smelling (putrid) sputum, digital clubbing, and an air-fluid level within a thick-walled cavity on chest X-ray point to a lung abscess.\n• Aspiration of oropharyngeal contents is the most frequent predisposing factor.\n• Cavities typically form secondary to necrosis and microbial infection of the lung parenchyma."
+    "explanation": "• A lung abscess is caused by microbial infection, leading to necrosis and cavitation of the lung, often following aspiration or bronchial obstruction.\n• Patients present with fever, cough with sputum, chest pain, and foul-smelling discolored sputum if the abscess is putrid.\n• Examination findings include clubbing, absent gag reflex, and cavernous breath sounds.\n• Radiological features show a thick and irregular lung cavity with an air-fluid level and an acute angle to the chest wall.",
+    "image": "/images/pyqs/ch225_q32.png"
   },
   {
     "id": 33,
@@ -399,7 +405,7 @@
       "Valsalva"
     ],
     "correctAnswer": 3,
-    "explanation": "• The ejection systolic murmur of hypertrophic cardiomyopathy (HCM) increases in intensity during maneuvers that decrease left ventricular volume, such as the Valsalva maneuver or standing.\n• Conversely, squatting or handgrip increases preload or afterload, reducing the murmur intensity.\n• HCM is an important cause of sudden cardiac death in young athletes."
+    "explanation": "• The murmur of Hypertrophic Cardiomyopathy (HCM) is an ejection systolic murmur best heard at the lower left sternal border.\n• The intensity of the mid-systolic murmur is increased by Valsalva strain phase, standing posture, and exercise.\n• The intensity is decreased by squatting, passive leg raising, and handgrip.\n• Valsalva maneuver decreases the intensity of all murmurs except mitral valve prolapse (MVP) and HCM."
   },
   {
     "id": 34,
@@ -411,7 +417,7 @@
       "Locked in syndrome"
     ],
     "correctAnswer": 2,
-    "explanation": "• Foville syndrome (dorsal pontine syndrome) involves a lesion in the abducens nucleus, presenting with ipsilateral facial palsy, horizontal gaze palsy, and contralateral hemiplegia.\n• Millard-Gubler syndrome involves the ventral pons, sparing gaze function.\n• Brainstem strokes cause crossed deficits affecting cranial nerves and long tracts."
+    "explanation": "• Brainstem syndromes cause crossed hemiplegia with ipsilateral cranial nerve palsies and contralateral hemiplegia.\n• In Foville's syndrome (dorsal pontine syndrome), there is a lesion in the abducens nucleus causing lateral/horizontal gaze palsy, ipsilateral facial nerve palsy, and contralateral hemiparesis.\n• In Millard-Gubler syndrome (ventral pontine syndrome), there is ipsilateral abducens nerve weakness/lateral rectus weakness and ipsilateral facial nerve palsy with contralateral hemiplegia."
   },
   {
     "id": 35,
@@ -423,7 +429,7 @@
       "GH levels are used to assess the severity of the condition."
     ],
     "correctAnswer": 2,
-    "explanation": "• Age-adjusted serum IGF-1 levels are the most sensitive and useful screening test for suspected acromegaly.\n• Diagnosis is confirmed by failure of growth hormone suppression below 0.4 mcg/L following an oral glucose tolerance test.\n• Acromegaly results from GH hypersecretion by a pituitary adenoma after growth plate closure."
+    "explanation": "• The clinical scenario describes acromegaly, characterized by acral bony overgrowth, frontal bossing, and visceromegaly due to growth hormone hypersecretion.\n• Since growth hormone is released in a pulsatile manner, single early morning fasting GH levels are not used; instead, age-specific IGF-1 levels are useful for screening.\n• Confirmation is done by a failure of GH suppression to <0.4 ug/L after 1 hour of a 75 gm oral glucose tolerance test."
   },
   {
     "id": 36,
@@ -435,7 +441,7 @@
       "Complete heart block"
     ],
     "correctAnswer": 0,
-    "explanation": "• A PR interval exceeding 0.20 seconds (0.21 seconds in this case) defines a first-degree atrioventricular (AV) block.\n• It is characterized by a fixed, prolonged PR interval without any dropped beats.\n• First-degree AV block is typically asymptomatic and carries a benign prognosis."
+    "explanation": "• Normal PR interval ranges between 0.12 and 0.20 seconds.\n• A PR interval of 0.21 seconds is prolonged, indicating a first-degree heart block.\n• First-degree heart block is characterized by a fixed, prolonged PR interval without any dropped beats, indicating a delay in conduction through the AV node."
   },
   {
     "id": 37,
@@ -447,7 +453,7 @@
       "Rapid y descent"
     ],
     "correctAnswer": 1,
-    "explanation": "• Atrioventricular dyssynchrony and ineffective atrial contraction in atrial fibrillation result in the absence of the 'a' wave on JVP tracing.\n• The rhythm is classically irregularly irregular with a fast ventricular rate.\n• Pulse deficit is frequently present due to inadequate stroke volume on premature beats."
+    "explanation": "• The clinical scenario and findings point to a diagnosis of atrial fibrillation with rapid ventricular response.\n• In atrial fibrillation, there is rapid and irregular atrial activation without coordinated atrial contraction, leading to an absent a wave in the jugular venous pulse (JVP).\n• Rapid x-descent is seen in cardiac tamponade, cannon a-waves in AV dissociation, and rapid y-descent in constrictive pericarditis."
   },
   {
     "id": 38,
@@ -459,7 +465,8 @@
       "Acute HepB"
     ],
     "correctAnswer": 2,
-    "explanation": "• Persistence of HBsAg beyond 6 months combined with positive HBeAg indicates chronic hepatitis B with active viral replication.\n• HBeAg positivity correlates with high viral load and increased infectivity.\n• Normal liver enzymes can be seen during the immune-tolerant phase of chronic hepatitis B infection."
+    "explanation": "• Persistence of Hepatitis B surface antigen (HBsAg) beyond 6 months indicates a chronic infection rather than a resolved infection or acute HepB.\n• Chronic hepatitis B with active viral replication is serologically characterized by HBsAg positive, Anti-HBc IgG positive, and HBeAg positive.\n• HBeAg presence correlates with high levels of active viral replication and infectivity.",
+    "image": "/images/pyqs/ch225_q38.png"
   },
   {
     "id": 39,
@@ -471,7 +478,7 @@
       "Adenocarcinoma lung"
     ],
     "correctAnswer": 2,
-    "explanation": "• A serum calcium level of 13.5 mg/dL indicates marked hypercalcemia, most commonly caused by a parathyroid adenoma (primary hyperparathyroidism).\n• Primary hyperparathyroidism leads to excessive PTH secretion, enhancing bone resorption and renal calcium reabsorption.\n• Symptoms include bone pain, renal stones, abdominal discomfort, and neuropsychiatric manifestations."
+    "explanation": "• A serum calcium level of 13.5 g/dL indicates significant hypercalcemia.\n• Parathyroid adenomas are the most common cause of primary hyperparathyroidism, where elevated parathyroid hormone increases blood calcium via bone resorption, intestinal absorption, and renal reabsorption.\n• Neither mycophenolate mofetil nor pyridostigmine causes hypercalcemia, and small cell lung cancer or lung adenocarcinoma are not the primary causes here."
   },
   {
     "id": 40,
@@ -483,11 +490,12 @@
       "IV digoxin for ventricular rate control"
     ],
     "correctAnswer": 2,
-    "explanation": "• Beta-blockers are negative inotropes and should be avoided or used with extreme caution in patients presenting with acute decompensated heart failure (indicated by bilateral basal crackles).\n• Acute heart failure exacerbation requires cautious rate control or diuresis rather than initiating negative inotropic agents that worsen output.\n• The ECG findings and presentation reflect rapid atrial fibrillation complicating acute heart failure."
+    "explanation": "• The patient presents with acute decompensated heart failure and atrial fibrillation.\n• Beta-blockers and non-dihydropyridine calcium channel blockers are negative inotropic drugs that decrease cardiac output and increase left ventricular filling pressure, thereby worsening acute heart failure.\n• Therefore, beta-blockers should not be employed for rate control in the setting of acute decompensated heart failure.\n• Synchronized cardioversion, direct oral anticoagulants, and IV digoxin or other rate control agents are appropriate depending on stability.",
+    "image": "/images/pyqs/ch225_q40.png"
   },
   {
     "id": 41,
-    "question": "A 25-year-old male presents with hyperthermia, autonomic instability, confusion, hyperreflexia, muscle rigidity, and dilated pupils. The patient takes sertraline and was recently prescribed amitriptyline and sumatriptan for depression and migraines, respectively. Which medication is most likely to be effective in treating this patient's current condition?",
+    "question": "A 25-year-old male presents with hyperthermia, autonomic instability, confusion, hyperreflexia, muscle rigidity, and dilated pupils. The patient takes sertraline and was recently prescribed amitryptiline and sumatriptan for depression and migraines, respectively. Which medication is most likely to be effective in treating this patient's current condition?",
     "options": [
       "Cyproheptadine",
       "Propranolol",
@@ -495,6 +503,6 @@
       "Nitroprusside"
     ],
     "correctAnswer": 0,
-    "explanation": "• The patient's clinical presentation of hyperthermia, autonomic instability, altered mental status, and neuromuscular hyperactivity (hyperreflexia, rigidity) after taking multiple serotonergic agents (sertraline, amitriptyline, sumatriptan) is classic for serotonin syndrome.\n• Serotonin syndrome is caused by excessive central and peripheral serotonergic activity due to drug interactions.\n• Cyproheptadine is a potent 5-HT2 receptor antagonist and is the primary specific antidote used to treat serotonin syndrome by blocking the effects of excess serotonin.\n• Other treatment involves immediate discontinuation of all serotonergic agents, supportive care, and management of autonomic instability."
+    "explanation": "• The clinical presentation of hyperthermia, autonomic instability, altered mental status, and neuromuscular hyperactivity (hyperreflexia, muscle rigidity) constitutes serotonin syndrome.\n• Serotonin syndrome is caused by the combined effects of serotonergic drugs (such as sertraline, amitriptyline, and sumatriptan).\n• Cyproheptadine, a 5-HT2 receptor antagonist, is the most effective medication to treat serotonin syndrome by blocking the effects of excess serotonin."
   }
 ]

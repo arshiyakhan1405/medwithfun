@@ -9,7 +9,7 @@
       "Hyperthyroidism due to disease in the hypothalamus"
     ],
     "correctAnswer": 2,
-    "explanation": "• Lethargy, increased sleep, and weight gain indicate hypothyroidism.\n• Low TSH with a responsive increase upon TRH administration suggests a lack of hypothalamic stimulus, localizing the disease to the hypothalamus.\n• Pituitary disease would show no rise in TSH following TRH administration."
+    "explanation": "• The presenting symptoms of lethargy, increased sleep, and weight gain are suggestive of hypothyroidism.\n• An increase in TSH on administration of TRH confirms the lack of stimulus for TSH secretion from the hypothalamus.\n• If the disease was in the pituitary, there would be no increase in TSH secretion on administration of TRH.\n• Normally, the thyrotropin releasing hormone (TRH) is released by the hypothalamus and stimulates the pituitary gland to release TSH, which in turn stimulates the thyroid gland to produce T3 and T4."
   },
   {
     "id": 2,
@@ -21,7 +21,7 @@
       "Class D"
     ],
     "correctAnswer": 1,
-    "explanation": "• Serum bilirubin of 2.5 mg/dl scores 2 points.\n• Serum albumin of 3 g/dl scores 2 points.\n• Prothrombin time increased by 5 seconds (INR = 2) scores 2 points.\n• Absence of encephalopathy scores 1 point.\n• Mild ascites scores 2 points.\n• Total score is 2 + 2 + 2 + 1 + 2 = 9, which falls into Child-Turcotte-Pugh Class B."
+    "explanation": "• The given patient belongs to Child-Turcotte-Pugh class B.\n• Serum bilirubin 2.5 mg/dl scores 2 points.\n• Serum albumin 3 g/dl scores 2 points.\n• Prothrombin time increased by 5 seconds or INR = 2 scores 2 points.\n• No encephalopathy scores 1 point.\n• Mild ascites scores 2 points.\n• Total score is 9, which falls into Class B."
   },
   {
     "id": 3,
@@ -33,7 +33,7 @@
       "Creutzfeldt-Jakob disease"
     ],
     "correctAnswer": 0,
-    "explanation": "• The classic triad of normal pressure hydrocephalus (NPH) consists of gait abnormality (leading to falls), urinary incontinence, and dementia.\n• While other dementias share cognitive decline and falls, urinary incontinence is a hallmark feature of the NPH triad."
+    "explanation": "• The scenario describes an elderly woman with urinary incontinence, dementia, and a history of multiple falls (gait abnormality).\n• These form the classical triad of normal pressure hydrocephalus (NPH).\n• NPH refers to disproportionate enlargement of ventricles compared to cortical atrophy and is a communicating hydrocephalus caused by delayed resorption of CSF."
   },
   {
     "id": 4,
@@ -45,7 +45,7 @@
       "Permissive hypercapnia is allowed"
     ],
     "correctAnswer": 0,
-    "explanation": "• Non-invasive positive pressure ventilation (NIPPV) is the initial ventilation mode of choice for acute COPD exacerbations with acute respiratory failure in the absence of absolute contraindications.\n• Invasive PPV is reserved for NIPPV failure or severe instability."
+    "explanation": "• Non-invasive positive pressure ventilation (NIPPV) should be the first mode of ventilation used in COPD patients with acute respiratory failure without absolute contraindications.\n• It improves gas exchange, reduces work of breathing and intubation needs, and enhances survival.\n• Invasive PPV is reserved for NIPPV failure or severe life-threatening distress.\n• Corticosteroids reduce inflammation over time but do not provide immediate work-of-breathing relief like NIPPV."
   },
   {
     "id": 5,
@@ -57,7 +57,7 @@
       "Hermansky-Pudlak syndrome"
     ],
     "correctAnswer": 0,
-    "explanation": "• Wiskott-Aldrich syndrome is an X-linked recessive disorder characterized by the classic triad of eczema, thrombocytopenia (with small platelets), and recurrent infections due to immunodeficiency."
+    "explanation": "• Wiskott-Aldrich syndrome is an X-linked recessive disorder due to mutations in the WASP gene.\n• Characterized by the triad of eczema, thrombocytopenia (with small platelets), and immunodeficiency (recurrent infections, low IgM, elevated IgA/IgE).\n• Chediak-Higashi syndrome features albinism, pyogenic infections, and large azurophilic granules.\n• TAR syndrome features thrombocytopenia and absent radii with normal thumbs."
   },
   {
     "id": 6,
@@ -69,7 +69,7 @@
       "Scleroderma renal crisis"
     ],
     "correctAnswer": 0,
-    "explanation": "• Limited cutaneous systemic sclerosis (lcSSc) is classically associated with CREST syndrome, where esophageal dysmotility is a frequent prominent feature.\n• Interstitial lung disease, myopathy, and renal crisis are more typical of diffuse cutaneous systemic sclerosis."
+    "explanation": "• Esophageal dysmotility is a cardinal feature of the CREST syndrome variant seen in limited cutaneous systemic sclerosis (lcSSc).\n• Diffuse cutaneous systemic sclerosis (dcSSc) is more frequently associated with severe skin involvement, myopathy, interstitial lung disease, and scleroderma renal crisis."
   },
   {
     "id": 7,
@@ -81,11 +81,11 @@
       "Mitral regurgitation"
     ],
     "correctAnswer": 1,
-    "explanation": "• Water hammer pulse (or Corrigan's pulse) is characterized by a sharp rise and rapid fall-off caused by a widened pulse pressure in aortic regurgitation."
+    "explanation": "• Water hammer pulse (Corrigan's pulse) features a sharp rise and rapid fall-off in arterial pressure.\n• It is seen in aortic regurgitation due to the rapid fall in arterial pressure in late systole and early diastole.\n• Aortic stenosis shows pulsus parvus et tardus."
   },
   {
     "id": 8,
-    "question": "The arterial blood gas analysis findings of a patient are as follows: pH= 7.30, HCO3= 10 mEq/L, pCO2= 30 mmHg, which is suggestive of a partially compensated metabolic acidosis. What is the mechanism for the secondary disorder?",
+    "question": "The arterial blood gas analysis findings of a patient are as follows: pH= 7.30, HCO3= 10 mEq/L, paCO2= 30 mmHg, which is suggestive of a partially compensated metabolic acidosis. What is the mechanism for the secondary disorder?",
     "options": [
       "Hypoventilation causing decreased CO2 washout",
       "Hyperventilation causing increased CO2 washout",
@@ -93,7 +93,7 @@
       "Increased excretion of H+"
     ],
     "correctAnswer": 0,
-    "explanation": "• Winter's formula calculates expected pCO2 for metabolic acidosis as (1.5 x HCO3) + 8 ± 2, yielding 21-25 mmHg for this HCO3 of 10.\n• The actual pCO2 is 30 mmHg, which is higher than expected, indicating a secondary respiratory acidosis caused by hypoventilation and decreased CO2 washout."
+    "explanation": "• Using Winter's formula, the expected PaCO2 for an HCO3 of 10 mEq/L is 21 to 25 mmHg.\n• The actual PaCO2 is 30 mmHg, which is higher than expected, indicating a secondary respiratory acidosis.\n• The mechanism for this secondary disorder is hypoventilation causing decreased CO2 washout."
   },
   {
     "id": 9,
@@ -105,7 +105,7 @@
       "Fatigue"
     ],
     "correctAnswer": 1,
-    "explanation": "• Pituitary apoplexy is an endocrine emergency caused by acute hemorrhage or infarction of the pituitary gland, leading to acute adrenal insufficiency and shock."
+    "explanation": "• Pituitary apoplexy is an acute hemorrhagic infarction of the pituitary gland leading to acute adrenal insufficiency.\n• It can result in severe hypoglycemia, hypotension, shock, and cardiovascular collapse.\n• Unconsciousness can occur secondary to shock and adrenal crisis, making shock the core physiological event."
   },
   {
     "id": 10,
@@ -117,7 +117,7 @@
       "Start positive pressure ventilation"
     ],
     "correctAnswer": 1,
-    "explanation": "• Clinical presentation indicates a life-threatening tension pneumothorax.\n• The immediate treatment is emergency needle decompression at the 5th intercostal space anterior to the midaxillary line (or 2nd intercostal space in midclavicular line for children), followed by tube thoracostomy."
+    "explanation": "• The presentation of respiratory distress, hypotension, subcutaneous emphysema, and absent breath sounds suggests tension pneumothorax.\n• The immediate treatment is needle decompression.\n• In adults, this is performed in the fifth intercostal space anterior to the midaxillary line."
   },
   {
     "id": 11,
@@ -129,7 +129,7 @@
       "30% is associated with Hepatitis B"
     ],
     "correctAnswer": 3,
-    "explanation": "• Polyarteritis nodosa (PAN) is a systemic necrotizing vasculitis affecting small- and medium-sized muscular arteries.\n• Approximately 30% of PAN cases are associated with Hepatitis B infection."
+    "explanation": "• Polyarteritis nodosa (PAN) is a necrotizing vasculitis affecting small and medium-sized muscular arteries.\n• Approximately 30% of PAN cases are associated with Hepatitis B infection.\n• Patients present with hypergammaglobulinemia and are characteristically ANCA-negative."
   },
   {
     "id": 12,
@@ -141,7 +141,7 @@
       "Conduction"
     ],
     "correctAnswer": 0,
-    "explanation": "• Lesions in the posterior part of the superior temporal gyrus involve Wernicke's area, resulting in Wernicke's or fluent aphasia characterized by meaningless jargon-filled speech."
+    "explanation": "• Lesions of the posterior part of the superior temporal gyrus (Wernicke's area) cause Wernicke's or fluent aphasia.\n• Speech contains jargon and neologisms with impaired comprehension.\n• Broca's aphasia is non-fluent and involves the inferior frontal gyrus."
   },
   {
     "id": 13,
@@ -153,7 +153,7 @@
       "Portal hypertension"
     ],
     "correctAnswer": 0,
-    "explanation": "• The combination of elevated JVP, positive hepatojugular reflux, pulmonary crackles, hepatomegaly, ascites, and pedal edema points to biventricular heart failure."
+    "explanation": "• The combination of elevated JVP, crackles, hepatomegaly, ascites, and pedal edema alongside progressive exertional dyspnea indicates biventricular heart failure.\n• Symptoms encompass both systemic and pulmonary venous congestion."
   },
   {
     "id": 14,
@@ -165,11 +165,11 @@
       "Leaky Na+ channel"
     ],
     "correctAnswer": 1,
-    "explanation": "• Multiple sclerosis is characterized by demyelination, which disrupts saltatory conduction along myelinated axons, causing conduction slowing or block."
+    "explanation": "• In multiple sclerosis, demyelination (loss of the myelin sheath) disrupts saltatory conduction.\n• This leads to conduction slowing or complete conduction block along the nerve axons."
   },
   {
     "id": 15,
-    "question": "A 15-year-old girl presented with fatigue, chronic diarrhoea, weight loss, bone pain, and abdominal distension. Investigations revealed iron deficiency anaemia and osteoporosis. Which of the following is the single best test to be done for her evaluation?",
+    "question": "A 15-year-old girl presented with fatigue, chronic diarrhoea, weight loss, bone pain, and abdominal distension. Investigations revealed iron deficiency anemia and osteoporosis. Which of the following is the single best test to be done for her evaluation?",
     "options": [
       "TSH levels",
       "C-peptide levels",
@@ -177,11 +177,11 @@
       "IgA tissue transglutaminase antibody"
     ],
     "correctAnswer": 3,
-    "explanation": "• Symptoms of chronic malabsorption along with iron-deficiency anemia and osteoporosis in a young patient strongly suggest celiac disease.\n• The single best non-invasive screening test is testing for serum IgA tissue transglutaminase (tTG) antibodies."
+    "explanation": "• The clinical picture of chronic diarrhea, weight loss, iron deficiency anemia, and osteoporosis points toward celiac disease.\n• The single best screening test is checking for serum IgA tissue transglutaminase (anti-TTG) antibodies."
   },
   {
     "id": 16,
-    "question": "A 55-year-old male presented with tachypnea and mental confusion. His blood sugar is 350mg/dl, pH- 7.2, HCO3-10, pCO2-30. What is the primarymetabolic abnormality?",
+    "question": "A 55-year-old male presented with tachypnea and mental confusion. His blood sugar is 350mg/dl, pH- 7.2, HCO3- 10, pCO2-30. What is the primary metabolic abnormality?",
     "options": [
       "Metabolic alkalosis",
       "Metabolic acidosis",
@@ -189,7 +189,7 @@
       "Respiratory acidosis"
     ],
     "correctAnswer": 1,
-    "explanation": "• Low serum bicarbonate (10 mEq/L) along with a low pH indicates a primary metabolic acidosis, likely secondary to diabetic ketoacidosis given the high blood glucose."
+    "explanation": "• Low pH (7.2) indicates acidemia.\n• Low bicarbonate (10 mEq/L) reflects a primary metabolic acidosis.\n• Hyperglycemia (350 mg/dl) is consistent with underlying diabetic ketoacidosis."
   },
   {
     "id": 17,
@@ -201,7 +201,7 @@
       "Measles"
     ],
     "correctAnswer": 0,
-    "explanation": "• Recurrent dactylitis (hand swelling) triggered by physical exertion and autosplenectomy (shrunken spleen) due to repeated infarctions are classic features of sickle cell anemia."
+    "explanation": "• Episodes of hand swelling (dactylitis) and a shrunken spleen (auto-splenectomy) following physical exertion point to sickle cell anemia.\n• Dehydration, infection, and acidosis precipitate vaso-occlusive crisis."
   },
   {
     "id": 18,
@@ -213,7 +213,7 @@
       "Cannot comment without d-dimer values"
     ],
     "correctAnswer": 1,
-    "explanation": "• Calculating Wells score: DVT signs (+3), no alternative diagnosis (+3), recent surgery within 4 weeks (+1.5), resulting in a total score of 7.5.\n• A score >6.0 indicates a high risk for pulmonary embolism."
+    "explanation": "• Calculating the Wells score: clinical signs of DVT (3 points), no alternative diagnosis (3 points), recent surgery within 4 weeks (1.5 points).\n• Total score is 7.5 points, placing the patient in the high-risk category (> 6.0)."
   },
   {
     "id": 19,
@@ -225,7 +225,7 @@
       "30 degree C"
     ],
     "correctAnswer": 0,
-    "explanation": "• Rapid rewarming of frostbitten tissue should be performed using a circulating warm water bath maintained between 37°C and 40°C."
+    "explanation": "• Rapid rewarming in a circulating water bath maintained between 37°C and 40°C is the standard treatment for frostbite injury."
   },
   {
     "id": 20,
@@ -237,7 +237,7 @@
       "Bartter syndrome"
     ],
     "correctAnswer": 1,
-    "explanation": "• Mutations in the gene encoding the aquaporin-2 water channel impair the kidney's ability to concentrate urine in response to vasopressin, resulting in nephrogenic diabetes insipidus."
+    "explanation": "• Mutations in the aquaporin-2 (AQP2) gene lead to nephrogenic diabetes insipidus due to renal insensitivity to ADH in the collecting ducts."
   },
   {
     "id": 21,
@@ -249,7 +249,7 @@
       "Change in upper lobe circulation"
     ],
     "correctAnswer": 1,
-    "explanation": "• Focal oligemia (Westermark's sign) is a radiological sign of pulmonary embolism, not left heart failure.\n• Kerley B lines, cephalization, and interstitial edema are typical of left heart failure."
+    "explanation": "• Focal oligemia (Westermark's sign) is seen in pulmonary embolism, not left heart failure.\n• Findings of left heart failure include cardiomegaly, Kerley B lines, cephalization of pulmonary vessels, and interstitial edema."
   },
   {
     "id": 22,
@@ -261,7 +261,7 @@
       "Vestibular neuritis is a possible condition that can cause these symptoms"
     ],
     "correctAnswer": 0,
-    "explanation": "• Transient loss of consciousness with spontaneous recovery points toward syncope, necessitating an ECG to rule out cardiac arrhythmias or structural abnormalities."
+    "explanation": "• Transient loss of consciousness of short duration suggests syncope, requiring an initial resting ECG to rule out arrhythmias like atrial fibrillation.\n• Routine CT scan is unnecessary without focal neurological deficits or suspected seizure."
   },
   {
     "id": 23,
@@ -273,6 +273,6 @@
       "Insulin bolus of 0.1 units/kg given IV"
     ],
     "correctAnswer": 2,
-    "explanation": "• In suspected diabetic ketoacidosis (DKA), the immediate priority prior to initiating corrective fluid and insulin therapy is to assess baseline acid-base status with an arterial blood gas (ABG) analysis and electrolyte check."
+    "explanation": "• The presentation is characteristic of diabetic ketoacidosis (DKA).\n• The initial step prior to fluid resuscitation or insulin therapy is to assess arterial blood gas (ABG) and baseline electrolytes to establish baseline status and severity."
   }
 ]

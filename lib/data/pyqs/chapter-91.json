@@ -9,8 +9,8 @@
       "Sharp waste"
     ],
     "correctAnswer": 0,
-    "explanation": "• The red coloured bag is used to dispose contaminated recyclable wastes such as tubing, bottles, intravenous tubes and sets, catheters, urine bags, syringes without needles, and gloves.\n• Anatomical and soiled wastes go into yellow non-chlorinated plastic bags.\n• Sharp wastes go into white puncture proof, leak proof, and tamper proof containers.",
-    "image": "/images/pyqs/ch91_fig1.png"
+    "explanation": "â€¢ The above picture shows a red coloured bag which is used to dispose contaminated wastes (recyclable) such as tubing, bottles, intravenous tubes and sets, catheters, urine bags, syringes (without needles) and gloves.\nâ€¢ Option B: Anatomical wastes go into yellow non-chlorinated plastic bags.\nâ€¢ Option C: Soiled wastes go into yellow coloured non-chlorinated plastic bags.\nâ€¢ Option D: Sharp wastes go into white puncture proof, leak proof, tamper proof containers.",
+    "image": "/images/pyqs/ch91_q1.png"
   },
   {
     "id": 2,
@@ -22,7 +22,7 @@
       "90% of test results could have occurred by chance"
     ],
     "correctAnswer": 0,
-    "explanation": "• A p value <0.10 indicates that not more than 10% of the people benefitted by the drug could be due to chance.\n• It means that if the test is repeated 100 times, the difference will be statistically non-significant only 10 times and significant 90 times.\n• The probability of a false positive conclusion that the drug is beneficial when in reality it is not, is 10%."
+    "explanation": "â€¢ P value <0.10 indicates that not more than 10% of people benefitted by the drug could be due to chance.\nâ€¢ It can also be interpreted as: If the test is repeated 100 times, the difference will be statistically non significant only 10 times and difference will be statistically significant 90 times.\nâ€¢ Probability of false positive conclusion that drug is beneficial which in reality is not, is 10%.\nâ€¢ It arises in case of statistical studies to accept or reject a null hypothesis.\nâ€¢ P value is compared with a predetermined value Î±; P value < Î± means the test is statistically significant and null hypothesis is rejected."
   },
   {
     "id": 3,
@@ -34,8 +34,8 @@
       "Above 350"
     ],
     "correctAnswer": 0,
-    "explanation": "• To find the mean from grouped interval data, the midpoint of each interval is calculated and multiplied by the frequency of that interval.\n• Mean = Sum of all (midpoint x frequency) / Total number of observations.\n• Calculating with the given data yields a mean of 345, making 300-400 the most suitable answer.",
-    "image": "/images/pyqs/ch91_fig2.png"
+    "explanation": "â€¢ The given data should be converted into numerical table. Small approximations can be made while converting into numerical form.\nâ€¢ Since intervals are given, midpoint of each interval has to be calculated.\nâ€¢ It should then be multiplied with frequency of that particular interval.\nâ€¢ Mean is given by the formula: Mean = Sum of all observations / number of observations.\nâ€¢ Mean = 34500/100 = 345.\nâ€¢ Between 300 -400 is the most suitable answer.",
+    "image": "/images/pyqs/ch91_q3.png"
   },
   {
     "id": 4,
@@ -47,7 +47,7 @@
       "Blue – ambulatory"
     ],
     "correctAnswer": 2,
-    "explanation": "• In triage, green signifies low priority or ambulatory patients and those with minor illnesses.\n• An internationally accepted four-color coded system is typically used, with red having the highest priority."
+    "explanation": "â€¢ In triage, green signifies low priority or ambulatory patients and those with minor illnesses.\nâ€¢ An internationally accepted four-color coded system, with red having the highest priority is used commonly here."
   },
   {
     "id": 5,
@@ -55,11 +55,11 @@
     "options": [
       "Alpha error",
       "Beta error",
-      "1 – α",
-      "1 – β"
+      "1 – Î±",
+      "1 – Î²"
     ],
     "correctAnswer": 0,
-    "explanation": "• When the null hypothesis is true in reality (drugs do not differ at all) but the statistical test yields a significant p value (<0.005) leading to rejection of the null hypothesis, a Type I error (alpha error) occurs.\n• Type I error is a false positive error."
+    "explanation": "â€¢ In this scenario, let’s take the null hypothesis as the two drugs being the same, which the questions states, is true in reality.\nâ€¢ The alternative hypothesis will then be that both drugs are different.\nâ€¢ The questions states that p value was found to be < 0.005, which is statistically significant and so the null hypothesis is rejected.\nâ€¢ But we already know that the null hypothesis is true and we are forced to accept the alternative hypothesis even though it is false.\nâ€¢ This is a type I error or alpha error.\nâ€¢ When an alternative hypothesis is accepted even when it is false and the null hypothesis is true, it is a type I error or false positive error."
   },
   {
     "id": 6,
@@ -71,8 +71,8 @@
       "All vials can be used"
     ],
     "correctAnswer": 1,
-    "explanation": "• Vials 1 and 2 can be used as their inner squares are lighter than the outer circles.\n• Vial 3 has reached the discard point as the inner square matches the outer circle.\n• Vial 4 has a darker inner square compared to the outer circle and cannot be used.",
-    "image": "/images/pyqs/ch91_fig3.png"
+    "explanation": "â€¢ From the above image, only vials 1 and 2 can be used as the inner squares of the VVMs are lighter than the outer circles.\nâ€¢ Vial 3 has crossed the discard point as the inner square and outer circle are the same color and thus cannot be used. Vial 4 cannot be used as the VVM shows a darker inner square compared to the outer circle.",
+    "image": "/images/pyqs/ch91_q6.png"
   },
   {
     "id": 7,
@@ -84,7 +84,7 @@
       "½ of the total protein requirement + 2/3 of total energy requirement"
     ],
     "correctAnswer": 2,
-    "explanation": "• Under the Mid-Day Meal (MDM) scheme, supplementary nutrition provided must cover at least ½ of the total protein requirement and 1/3 of the total energy requirement to school children.\n• The MDM scheme is also known as the School Lunch Programme."
+    "explanation": "â€¢ Under the Mid-Day Meal (MDM) scheme, supplementary nutrition provided must cover at least ½ of the total protein requirement and 1/3 of total energy requirement to children in schools.\nâ€¢ The MDM scheme is also called School Lunch Programme and has been operational since 1961 in India. Currently, it functions under the broad coverage of the Minimum Needs Programme.\nâ€¢ Some other principles of the MDM are: The meal provided under the MDM should only be a supplement and not a substitute to home diets. The cost of the meals should be reasonably low. The meal should be easy to cook in schools. Locally available foods must be used, for as far as possible. The menu should be regularly changed to avoid monotony."
   },
   {
     "id": 8,
@@ -96,7 +96,7 @@
       "110"
     ],
     "correctAnswer": 0,
-    "explanation": "• A subcentre in plains serves a population of 5000.\n• With a CBR of 20, total expected pregnancies = (20 x 5000) / 1000 = 100, adding 10% for wastage gives 110 total pregnancies.\n• Since an ANM registers about 50% of expected pregnancies, total ANC registrations = 110 / 2 = 55, making 60 the closest answer."
+    "explanation": "â€¢ According to the Indian Public Health Standards (IPHS) laid down by the Government of India, a subcentre is to serve a population of 5000 in plains.\nâ€¢ In this scenario, the CBR is 20.\nâ€¢ Probable number of pregnancies (Y) = Birth rate x population of the area / 1000 = 20 x 5000/1000 = 100.\nâ€¢ But, we add a correction factor of 10% to adjust for pregnancy wastage in the form of abortions or stillbirths.\nâ€¢ Thus, total number of expected pregnancies= Y + 10% of Y= 110\nâ€¢ As all the pregnancies are not registered, and at any given time an ANM should have atleast half the expected pregnancies registered with her, the number of ANC registrations is taken as 50% of the expected pregnancies.\nâ€¢ Therefore, Total ANC registrations = total number of expected pregnancies/2 = 55\nâ€¢ Hence, the closest answer is 60."
   },
   {
     "id": 9,
@@ -108,7 +108,7 @@
       "Doxycycline + Cefixime"
     ],
     "correctAnswer": 1,
-    "explanation": "• As per the syndromic approach for STIs/RTIs, the treatment of choice for gonococcal and non-gonococcal urethritis is a combination of cefixime and azithromycin."
+    "explanation": "â€¢ As per the syndromic approach to STIs/RTIs, the treatment of choice of for gonococcal and non-gonoccocal urethritis is azithromycin + cefixime."
   },
   {
     "id": 10,
@@ -120,7 +120,7 @@
       "9.7/1 lakh population"
     ],
     "correctAnswer": 3,
-    "explanation": "• For the year 2015-2016, the annual new case detection rate (ANCDR) of leprosy in India was 9.7 per 100,000 population (1 lakh population)."
+    "explanation": "â€¢ For the year 2015 – 2016, the annual new case detection rate (ANCDR) of leprosy in India was 9.7/100,000 population."
   },
   {
     "id": 11,
@@ -132,19 +132,20 @@
       "350 kcal/day"
     ],
     "correctAnswer": 3,
-    "explanation": "• The recommended additional calorie intake for a pregnant woman in the second trimester who is a sedentary worker is approximately 350 kcal/day."
+    "explanation": "â€¢ The recommended calorie intake for a pregnant woman who is a sedentary worker would increase by ~ 350 kcal/day."
   },
   {
     "id": 12,
     "question": "Match the following declarations to their significance.",
     "options": [
-      "I - A, II - B, III - C, IV - D",
+      "I – A, II – B, III – C, IV – D",
       "I - C, II - D, III - A, IV - B",
-      "I - D, II - C, III - A, IV - B",
-      "I - B, II - A, III - D, IV - C"
+      "I – D, II – C, III – A, IV - B",
+      "I – B, II – A, III – D, IV - C"
     ],
     "correctAnswer": 1,
-    "explanation": "• Geneva declaration relates to a physician's dedication to the humanitarian goals of medicine.\n• Oslo declaration contains the statement on therapeutic abortion.\n• Tokyo declaration provides guidelines for physicians concerning torture and cruel, inhuman, or degrading treatment in relation to detention or imprisonment.\n• Helsinki declaration provides a set of ethical principles directed to the medical community for human experimentation."
+    "explanation": "â€¢ Geneva: Physician’s dedication to the humanitarian goals of medicine.\nâ€¢ Oslo: Statement on therapeutic abortion.\nâ€¢ Tokyo: Guidelines for physicians concerning torture and other cruel, inhuman or degrading treatment or punishment in relation to detainment or imprisonment.\nâ€¢ Helsinki: Set of ethical principles directed to the medical community for human experimentation.",
+    "image": "/images/pyqs/ch91_q12.png"
   },
   {
     "id": 13,
@@ -156,7 +157,7 @@
       "Metric"
     ],
     "correctAnswer": 1,
-    "explanation": "• The Child-Pugh score utilizes ranked categories representing disease severity and prognosis (Class A having better survival than Classes B and C).\n• It represents ordinal scale data because there is a clear rank order, but without regular mathematical intervals between the classes."
+    "explanation": "â€¢ The Child-Pugh score is an ordinal scale of data as: There is a rank order (Class A having a better prognosis than classes B and C) but no regular interval between each class. The final division of prognosis is based on class and not the numerical values arrived at by the summation of a set of variables.\nâ€¢ Option A: The Child-Pugh score cannot be a nominal scale of data as there is a rank order with class A having better survival statistics than B or C. Nominal data do not have a rank order.\nâ€¢ Option C: This is also not merely a qualitative scale as there are scores given to each variable to arrive at the final class.\nâ€¢ Option D: The data used in the Child-Pugh score cannot be merely metric as the final division of prognosis is based on class and not the numerical values. Also, there is no definite interval between the classes."
   },
   {
     "id": 14,
@@ -164,11 +165,11 @@
     "options": [
       "DPT -1, OPV-1 only",
       "BCG, DPT-1, OPV-1",
-      "BCG, DPT-1, OPV-1, Measles - 1, Vit. A - 1",
-      "DPT-1, OPV-1, Measles - 1, Vit. A - 1"
+      "BCG, DPT-1, OPV-1, Measles – 1, Vit. A -1",
+      "DPT-1, OPV-1, Measles – 1, Vit. A – 1"
     ],
     "correctAnswer": 3,
-    "explanation": "• An unimmunized 18-month-old child should receive initial catch-up doses for DPT-1, OPV-1, Measles-1, and Vitamin A-1 according to the National Immunization Schedule in India.\n• BCG can only be administered up to one year of age and is therefore omitted."
+    "explanation": "â€¢ An 18 month old, completely un-immunized child should receive first doses of DPT, OPV, measles vaccine and vitamin A, according to the National Immunization Schedule (NIS), India.\nâ€¢ BCG can be given only up to one year of age."
   },
   {
     "id": 15,
@@ -180,7 +181,7 @@
       "Rejecting a null hypothesis when it is false"
     ],
     "correctAnswer": 1,
-    "explanation": "• The p-value indicates the probability of rejecting a null hypothesis given that it is actually true.\n• This represents a Type I error or false positive error in statistical testing."
+    "explanation": "â€¢ p-value is the probability of rejecting a null hypothesis when it is true.\nâ€¢ The p-value is the criterion or significance level (Î±), below which an outcome can be said to be statistically significant. From this, we can also deduce that the p-value is the probability that a null hypothesis will be rejected even when it is true, thereby making a type I error."
   },
   {
     "id": 16,
@@ -192,7 +193,7 @@
       "Absolute risk reduction (ARR) is 10% and relative risk reduction (RRR) is 9"
     ],
     "correctAnswer": 0,
-    "explanation": "• Absolute Risk (AR) for the new drug group = 1603 / 15225 = 10.5% (~11%).\n• Absolute Risk (AR) for the placebo group = 1804 / 15225 = 11.8% (~12%).\n• Absolute Risk Reduction (ARR) = Placebo risk - Drug risk = 12% - 11% = 1%.\n• Relative Risk (RR) = 0.90, therefore Relative Risk Reduction (RRR) = 1 - 0.90 = 0.1 (or 10%)."
+    "explanation": "â€¢ In the given scenario, absolute risk reduction (ARR) is 1% and relative risk reduction (RRR) is 0.1.\nâ€¢ Relative risk (RR) is given as a/(a+b) ÷ c/(c+d) = 1603/15225 ÷ 1804/15225 = 0.89 ≈ 0.90.\nâ€¢ Relative risk reduction (RRR) = 1 – Relative risk = 1 – 0.9 = 0.1 or 10%.\nâ€¢ Absolute risk rate of the group using new drug = a/(a+b) = 1603/15225 = 0.106 or 10.6% ≈ 11%.\nâ€¢ Absolute risk rate of the group using placebo = c/(c+d) = 1804/15225 = 0.118 or 11.8% ≈ 12%.\nâ€¢ Absolute risk reduction (ARR) = 12% - 11% = 1%."
   },
   {
     "id": 17,
@@ -204,7 +205,7 @@
       "Incidence reduces and prevalence increases"
     ],
     "correctAnswer": 2,
-    "explanation": "• Incidence represents the number of new cases, which remains unaffected because the treatment only prolongs survival rather than preventing new disease onset.\n• Prevalence represents existing and new cases; since patients live longer with the disease, overall prevalence increases."
+    "explanation": "â€¢ By the new drug combination, the survival of the patient has increased, hence incidence remains the same while prevalence increases.\nâ€¢ Incidence: Number of new cases in a defined population in a specified period of time.\nâ€¢ Prevalence: Number of old and new cases at a given point of time over a period of time.\nâ€¢ Options A, B, D: The treatment only prolongs the disease, it has nothing to do with the occurrence of cases thereby nothing to do with incidence."
   },
   {
     "id": 18,
@@ -216,12 +217,12 @@
       "Sensitivity decreases while specificity increases"
     ],
     "correctAnswer": 0,
-    "explanation": "• Test B (pink) shows an increased number of true positives and true negatives, along with a decreased number of false positives and false negatives compared to Test A (green).\n• This results in an increase in both sensitivity and specificity for the test represented by the pink curve.",
-    "image": "/images/pyqs/ch91_fig4.png"
+    "explanation": "â€¢ Both sensitivity and specificity are higher in the test represented in pink (Test B) compared to the test represented in green (Test A).\nâ€¢ Sensitivity is the proportion of all people with the disease who test positive. Sensitivity = TP / (TP + FN).\nâ€¢ Specificity is the proportion of all people without the disease who test negative. Specificity = TN / (TN + FP).\nâ€¢ Test B has an increased number of true positives and true negatives and decreased number of false positives and negatives, compared to Test A, leading to increased sensitivity and specificity.",
+    "image": "/images/pyqs/ch91_q18.png"
   },
   {
     "id": 19,
-    "question": "A study was conducted to compare the incidence of postpartum depression in mothers, categorized by whether they had a male or female baby, using the Edinburgh Depression Scaled Score (EDSS). Which of the following statistical tests will be used to determine the association?",
+    "question": "A study was conducted to compare the incidence of postpartum depression in mothers as compared to the sex of the child. For assessment, Edinburg Depression scaled score (EDSS) was used. The study was divided into mothers with male babies as one group to be compared with mothers with female babies. Which of the following statistical test will be used to determine the association?",
     "options": [
       "Students t test",
       "Paired t test",
@@ -229,7 +230,7 @@
       "Chi square test"
     ],
     "correctAnswer": 3,
-    "explanation": "• The Chi-square test is used to compare qualitative data across independent groups, such as the presence or absence of postpartum depression between two independent groups of mothers.\n• Student's t-test and ANOVA are used for quantitative data, while paired t-test is used for paired or pre-post data from the same group."
+    "explanation": "â€¢ The Chi-square test is used to compare qualitative data and compares 2 groups with independent measures. The variables used here are yes/no signifying the presence/absence of postpartum depression. Hence it is the most appropriate test here.\nâ€¢ Option A: Student’s t-test is for quantitative data. Here the data is qualitative, hence it can't be used.\nâ€¢ Option B: Paired t-test compares paired data or pre-intervention and post-intervention data of the same group.\nâ€¢ Option C: ANOVA is used to compare more than 2 groups."
   },
   {
     "id": 20,
@@ -241,7 +242,7 @@
       "No need of treatment only home remedies"
     ],
     "correctAnswer": 2,
-    "explanation": "• The child's clinical presentation and respiratory rate of 46/min indicate pneumonia without severe signs (no chest retractions).\n• According to IMNCI guidelines, children aged 2 months to 5 years with pneumonia without chest indrawing should be managed at home with oral antibiotics (such as amoxicillin) along with home care advice and danger sign education."
+    "explanation": "â€¢ From the given clinical scenario, it can be easily inferred that the child has pneumonia. The treatment for pneumonia for a child between 2 months and 5 years of age is oral amoxicillin and home care advice."
   },
   {
     "id": 21,
@@ -253,7 +254,7 @@
       "Endemic, sporadic, epidemic"
     ],
     "correctAnswer": 2,
-    "explanation": "• Disease 1 with a nearly constant number of cases represents an endemic disease.\n• Disease 2 showing an alarming increase in cases indicates an epidemic.\n• Disease 3 showing a decreasing number of cases without external explanation represents sporadic occurrences."
+    "explanation": "â€¢ Disease 1- the cases have been almost the same so it has to be endemic.\nâ€¢ Disease 2- there is an alarming increase in the number of cases. It has to be an epidemic.\nâ€¢ Disease 3- the number of cases has decreased without any explanation so it has to be sporadic.\nâ€¢ Epidemic refers to the occurrence of a disease in excess of expected frequency. Pandemic affects a large population over a large geographical area. Endemic disease is regularly occurring in expected frequency. Sporadic presents as scattered cases."
   },
   {
     "id": 22,
@@ -265,8 +266,8 @@
       "Point D"
     ],
     "correctAnswer": 2,
-    "explanation": "• Point A marks the entry of the infectious agent into the host.\n• Point B represents the subclinical phase with early pathological changes.\n• Point C marks the onset of clinical signs and symptoms.\n• Point D marks the usual time of clinical diagnosis.",
-    "image": "/images/pyqs/ch91_fig5.png"
+    "explanation": "â€¢ Point C represents a point where signs and symptoms appear.\nâ€¢ Point A: Entry of infectious agent into the host.\nâ€¢ Point B: Pathological and physiological changes occur in the stage of the subclinical phase.\nâ€¢ Point C: Marks onset of clinical signs and symptoms.\nâ€¢ Point D: Usual time of diagnosis at which clinical signs and symptoms are well evident.",
+    "image": "/images/pyqs/ch91_q22.png"
   },
   {
     "id": 23,
@@ -278,6 +279,6 @@
       "It is an expected finding in case the disease is prevalent"
     ],
     "correctAnswer": 2,
-    "explanation": "• A highly sensitive test has few false negatives, meaning a negative result effectively rules out the disease (SnNout).\n• Conversely, a positive result from a sensitive test is particularly useful for confirming the diagnosis when the disease has a high pre-test probability or is common in the population."
+    "explanation": "â€¢ A sensitive test, if it is positive it confirms that the person has the disease if the disease is common.\nâ€¢ The sensitivity of a screening test is the ability of the test to identify correctly those who have the disease. Sensitivity = TP / (TP + FN)."
   }
 ]

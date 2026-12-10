@@ -9,7 +9,7 @@
       "1, 3, 4"
     ],
     "correctAnswer": 2,
-    "explanation": "• A baby born through meconium-stained liquor is classified as vigorous or non-vigorous.\n• A vigorous baby has good breathing and normal tone, requiring gentle suction of the nose and mouth (Statement 3) and staying with the mother.\n• A non-vigorous baby has poor or no breathing with decreased tone, requiring the initial steps of resuscitation followed by positive pressure ventilation (PPV) (Statement 4).\n• Routine tracheal suctioning is not recommended (Statement 2).\n• Intrapartum suction of the nose and mouth before delivery of the shoulder is not recommended (Statement 1)."
+    "explanation": "• In a baby born with meconium-stained liquor, gentle suction of the nose and mouth is done in the case of a vigorous baby (Statement 3), and positive pressure ventilation (PPV) is done in the case of a non-vigorous baby after early steps (Statement 4).\n• A baby born through meconium-stained liquor is classified as either a vigorous baby or a non-vigorous baby.\n• Routine tracheal suctioning is not recommended (Statement 2).\n• For any baby, intrapartum suction of nose and mouth before delivery of shoulder is not recommended (Statement 1)."
   },
   {
     "id": 2,
@@ -21,7 +21,7 @@
       "Hepatitis B"
     ],
     "correctAnswer": 2,
-    "explanation": "• Rubella has the lowest risk of perinatal transmission among the given choices.\n• Rubella causes serious intrauterine infections leading to abortions or severe fetal defects (such as deafness, cataracts, and congenital heart disease) primarily if infection occurs during the first trimester.\n• Herpes simplex, CMV, and Hepatitis B carry significantly higher rates of perinatal/intrapartum transmission."
+    "explanation": "• Rubella has the least risk of perinatal transmission.\n• Rubella or German measles causes intrauterine infection resulting in abortions or severe fetal defects if infection occurs in the first trimester.\n• Classical triad of congenital rubella syndrome includes deafness, cataract, and congenital heart disease."
   },
   {
     "id": 3,
@@ -33,7 +33,7 @@
       "Erenumab"
     ],
     "correctAnswer": 2,
-    "explanation": "• Trofinetide is the newly FDA-approved drug for the treatment of Rett syndrome.\n• It is a synthetic analog of the amino-terminal tripeptide of insulin-like growth factor 1 (IGF-1).\n• Olcegepant, Lasmiditan, and Erenumab are used or studied for the treatment of migraine."
+    "explanation": "• Trofinetide is the newly FDA-approved drug for the treatment of Rett syndrome.\n• It is a synthetic analog of the amino-terminal tripeptide of insulin-like growth factor (IGF-1) designed to treat the core symptoms of Rett syndrome.\n• Adverse effects include diarrhea, vomiting, fever, seizure, anxiety, decreased appetite, fatigue, and nasopharyngitis."
   },
   {
     "id": 4,
@@ -45,7 +45,7 @@
       "K+"
     ],
     "correctAnswer": 2,
-    "explanation": "• The clinical scenario describes cystic fibrosis, an autosomal recessive disorder caused by a mutation in the CFTR gene on chromosome 7q.\n• The CFTR gene codes for ATP-gated chloride channels located on the apical membranes of epithelial cells.\n• Defects lead to high sweat salt concentrations and viscous luminal secretions, predisposing patients to salt-depletion, hypochloremic alkalosis, and progressive pulmonary and pancreatic disease."
+    "explanation": "• The clinical scenario is suggestive of cystic fibrosis, caused by mutations in the CFTR gene on chromosome 7q.\n• CFTR gene encodes for ATP-gated chloride channels in the apical membranes of epithelial cells.\n• Defect leads to high salt concentrations in sweat and viscous luminal secretions in respiratory and gastrointestinal tracts."
   },
   {
     "id": 5,
@@ -57,7 +57,8 @@
       "Toxoplasma gondii"
     ],
     "correctAnswer": 2,
-    "explanation": "• The clinical presentation of severe anemia, myocarditis, high-output cardiac failure, ascites, and non-immune hydrops fetalis is characteristic of Parvovirus B19 infection.\n• Parvovirus B19 infects fetal erythroid progenitor cells, causing profound anemia and affecting the fetal liver involved in early hematopoiesis."
+    "explanation": "• Parvovirus B19 infects fetal erythroid progenitor cells and causes severe anemia.\n• Severe anemia leads to high-output cardiac failure and hydrops fetalis.\n• Liver involvement during early fetal life erythropoiesis causes ascites.",
+    "image": "/images/pyqs/ch268_q5.png"
   },
   {
     "id": 6,
@@ -68,8 +69,8 @@
       "1 and 3",
       "2 and 3"
     ],
-    "correctAnswer": 1,
-    "explanation": "• Live vaccination is generally not contraindicated in complement deficiencies.\n• In conditions involving impaired T-cell immunity (such as DiGeorge syndrome, Wiskott-Aldrich syndrome, and ataxia telangiectasia), live vaccines are contraindicated due to the high risk of severe or fatal infections.\n• Complement deficiencies affect the innate immune system while preserving T-cell and B-cell responses, leaving adaptive immunity intact for safe live vaccination."
+    "correctAnswer": 0,
+    "explanation": "• Live vaccination is not contraindicated in complement deficiency.\n• In DiGeorge syndrome, Wiskott-Aldrich Syndrome, and Ataxia telangiectasia, live vaccines are contraindicated due to impaired T-cell immunity.\n• Patients with complement deficiency have an intact T-cell and B-cell immunity crucial for live vaccines."
   },
   {
     "id": 7,
@@ -81,7 +82,7 @@
       "2, 3 and 4"
     ],
     "correctAnswer": 0,
-    "explanation": "• Nada's criteria are used for the clinical diagnosis of congenital heart disease in children based on major and minor criteria.\n• Major criteria include systolic murmur grade 3 or more, any diastolic murmur, cyanosis, and congestive heart failure.\n• Minor criteria include systolic murmur < grade 3, abnormal second sound (S2), abnormal ECG, abnormal chest X-ray findings, and abnormal blood pressure (BP)."
+    "explanation": "• Nada's Minor Criteria includes abnormal second heart sound and abnormal BP.\n• Nada's criteria is used to diagnose congenital heart disease in children.\n• The presence of 1 major or 2 minor criteria indicates congenital heart disease."
   },
   {
     "id": 8,
@@ -93,7 +94,7 @@
       "2, 3, 4"
     ],
     "correctAnswer": 2,
-    "explanation": "• The differential diagnoses for an infant presenting with watery diarrhea and altered sensorium include severe dehydration, cerebral venous thrombosis, and hyponatremia.\n• Hemolytic Uremic Syndrome (HUS) typically features bloody diarrhea (dysentery) rather than acute watery diarrhea, making HUS less likely in this specific presentation."
+    "explanation": "• Differential diagnoses in a child presenting with altered sensorium or seizures with diarrhea include severe dehydration, cerebral venous thrombosis, and hyponatremia.\n• The lack of dysentery and short interval help rule out Hemolytic Uremic Syndrome (HUS).\n• Other differential diagnoses include hypoglycemia, encephalitis or meningitis, and febrile seizures."
   },
   {
     "id": 9,
@@ -105,8 +106,8 @@
       "Kaposi sarcoma"
     ],
     "correctAnswer": 1,
-    "explanation": "• The image and scenario indicate Parvovirus B19 infection (Erythema infectiosum / fifth disease), characterized by the classic \"slapped cheek\" facial rash and lacy reticular body rash.\n• Parvovirus B19 targets erythrocyte P blood group antigen receptors and is strongly associated with transient aplastic crisis, non-immune hydrops fetalis, and pure red cell aplasia in immunocompromised patients.",
-    "image": "/images/pyqs/ch268_fig1.png"
+    "explanation": "• Persistent Parvovirus B19 infection in immunocompromised patients can cause chronic suppression of bone marrow and chronic anemia leading to pure red cell aplasia.\n• Parvovirus B19 is also associated with erythema infectiosum, transient aplastic crisis, and non-immune fetal hydrops.",
+    "image": "/images/pyqs/ch268_q9.png"
   },
   {
     "id": 10,
@@ -118,8 +119,8 @@
       "LMWH"
     ],
     "correctAnswer": 1,
-    "explanation": "• The clinical features of high spiking fever, bilateral non-exudative conjunctivitis, strawberry tongue, and skin desquamation combined with a coronary aneurysm are diagnostic of Kawasaki disease.\n• The first-line medical therapy to reduce the risk of coronary artery abnormalities is IVIG (intravenous immunoglobulin) combined with high-dose aspirin.",
-    "image": "/images/pyqs/ch268_fig2.png"
+    "explanation": "• The clinical features and coronary aneurysm indicate Kawasaki disease.\n• The first line of treatment for Kawasaki disease is IVIG (intravenous immunoglobulin) administered within 10 days of onset.\n• Moderate to high-dose aspirin should also be administered until the patient is afebrile.",
+    "image": "/images/pyqs/ch268_q10.png"
   },
   {
     "id": 11,
@@ -131,7 +132,7 @@
       "Caudal regression"
     ],
     "correctAnswer": 3,
-    "explanation": "• Caudal regression syndrome is not associated with Down's syndrome; instead, it occurs more frequently in infants of diabetic mothers.\n• Down's syndrome (Trisomy 21) is classically associated with short stature, mental retardation, conductive hearing loss due to chronic serous otitis media, congenital heart defects, and hypothyroidism."
+    "explanation": "• Caudal regression is not associated with Down's syndrome; it occurs more frequently in infants of diabetic mothers.\n• Down's syndrome is associated with short stature, conductive hearing loss, hypothyroidism, congenital heart disease, and gastrointestinal anomalies."
   },
   {
     "id": 12,
@@ -143,7 +144,7 @@
       "Most common congenital infection after congenital syphilis"
     ],
     "correctAnswer": 1,
-    "explanation": "• CMV is the most common congenital infection overall (superseding congenital syphilis).\n• Only about 10% of infected infants are symptomatic at birth.\n• The investigation of choice is PCR or viral culture using urine, saliva, or blood collected within the first 2-3 weeks of life."
+    "explanation": "• Optimum sample for PCR or viral culture is blood/urine/saliva sample within 2-3 weeks of birth.\n• Only about 10% of infected babies are symptomatic at birth.\n• CMV is the most common congenital infection overall."
   },
   {
     "id": 13,
@@ -155,7 +156,7 @@
       "Hypotonia"
     ],
     "correctAnswer": 3,
-    "explanation": "• Essential criteria for diagnosing perinatal asphyxia include: umbilical arterial blood sample showing profound metabolic or mixed acidemia (pH < 7.0), Apgar score of 0-3 persisting for > 5 minutes, early neurological manifestations (seizures, coma, hypotonia, or HIE), and multi-organ dysfunction.\n• Hypotonia is a key early neurological criterion among the options provided."
+    "explanation": "• Essential criteria for perinatal asphyxia include hypotonia, seizures, or coma in the immediate neonatal period.\n• Other criteria include umbilical arterial blood sample indicating prolonged metabolic or mixed acidemia (pH < 7.0) and Apgar score of 0-3 persisting for > 5 minutes."
   },
   {
     "id": 14,
@@ -167,7 +168,7 @@
       "ii and iv"
     ],
     "correctAnswer": 2,
-    "explanation": "• In cystic fibrosis, mutations in the CFTR gene lead to defective chloride ion transport, causing increased chloride levels in sweat (sweat chloride > 60 mmol/L is diagnostic) and decreased chloride/fluid secretion in pancreatic ducts.\n• This results in elevated sweat test values and hypochloremic metabolic alkalosis from excessive salt loss."
+    "explanation": "• In cystic fibrosis, there are increased chloride levels in sweat and decreased chloride levels in pancreatic juice.\n• A sweat chloride level of > 60 mmol/L is diagnostic of CF.\n• Excessive loss of salt in sweat predisposes children to salt-depletion episodes and hypochloremic alkalosis."
   },
   {
     "id": 15,
@@ -179,7 +180,7 @@
       "Oxygen suplementation"
     ],
     "correctAnswer": 2,
-    "explanation": "• The clinical presentation of respiratory distress, tachypnea, hypoxia, and a scaphoid abdomen is characteristic of congenital diaphragmatic hernia (CDH).\n• Bag and mask ventilation must be avoided during neonatal resuscitation for CDH because it can cause gastric and bowel distension within the thoracic cavity, worsening lung hypoplasia and respiratory compromise."
+    "explanation": "• Clinical presentation suggests congenital diaphragmatic hernia (CDH).\n• Bag and mask ventilation must be avoided as it increases abdominal distension and limits hypoplastic lung expansion.\n• Management includes immediate nasogastric tube decompression and endotracheal intubation."
   },
   {
     "id": 16,
@@ -191,7 +192,7 @@
       "Normal saline and insulin infusion immediately"
     ],
     "correctAnswer": 2,
-    "explanation": "• Management of diabetic ketoacidosis (DKA) in children involves initial fluid resuscitation to restore intravascular volume before initiating insulin therapy.\n• Fluid replacement with 0.9% normal saline should always begin first, and continuous IV insulin infusion (0.05-0.1 U/kg/hr) must start at least 1 hour after starting fluid replacement."
+    "explanation": "• Presentation is suggestive of diabetic ketoacidosis (DKA).\n• Fluid replacement with normal saline should always begin before starting insulin therapy.\n• Insulin therapy must begin at least 1 hour after starting fluid replacement therapy."
   },
   {
     "id": 17,
@@ -203,6 +204,6 @@
       "Refer as the child has severe pneumonia"
     ],
     "correctAnswer": 0,
-    "explanation": "• According to IMNCI guidelines, fast breathing for an infant aged 2 to 12 months is defined as a respiratory rate of >= 50 breaths/min.\n• Since this 9-month-old infant has a respiratory rate of 48 breaths/min (which is normal (< 50/min)) and no lower chest indrawing or danger signs, the child does not have pneumonia.\n• The appropriate management step is to counsel the parents on home care, explain danger signs, and send the child home."
+    "explanation": "• For infants aged 2 months to 12 months, fast breathing is defined as a respiratory rate > 50 breaths/min.\n• Since the child's respiratory rate is 48 breaths/min with no chest indrawing, the child does not have pneumonia.\n• The next step is to explain danger signs and send home."
   }
 ]

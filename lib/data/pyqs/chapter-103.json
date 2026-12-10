@@ -1,0 +1,267 @@
+[
+  {
+    "id": 1,
+    "question": "All of the following statements are true for descriptors of central tendency except:",
+    "options": [
+      "Mode is affected by extreme values",
+      "Mean is affected by extreme values",
+      "Median is calculated by overall observation",
+      "Mode can be used as a qualitative data descriptor"
+    ],
+    "correctAnswer": 0,
+    "explanation": "â€¢ Mode is not affected by extreme values in a given set of data.\nâ€¢ The mean is maximally affected by extreme values and is responsive to each value in the distribution.\nâ€¢ Median requires values to be arranged in order, making an overall observation necessary for its calculation.\nâ€¢ Mode is the most frequently occurring value and can be used to describe qualitative data."
+  },
+  {
+    "id": 2,
+    "question": "The formula given below corresponds to:",
+    "options": [
+      "Standard deviation",
+      "Variance",
+      "Mean",
+      "Median"
+    ],
+    "correctAnswer": 0,
+    "explanation": "â€¢ Standard deviation measures how dispersed the data is in relation to the mean.\nâ€¢ Variance is the mean of the squares of all the deviation scores and is equal to the square of the standard deviation.\nâ€¢ Mean is obtained by adding individual observations and dividing by the total number.\nâ€¢ Median divides the frequency distribution in half when scores are listed in order.",
+    "image": "/images/pyqs/ch103_q2.png"
+  },
+  {
+    "id": 3,
+    "question": "All of the following may be used to find the normalcy of data except:",
+    "options": [
+      "Plot histogram",
+      "Mantel-Haenszel test",
+      "Box whisker",
+      "Shapiro Wilk test"
+    ],
+    "correctAnswer": 1,
+    "explanation": "â€¢ Mantel-Haenszel method is used to calculate adjusted odds ratios during stratified analysis, not to detect normalcy.\nâ€¢ Histogram and box whisker plots are visual methods to assess if data is distributed normally.\nâ€¢ Shapiro-Wilk test examines how closely a given set of data fits a normal distribution."
+  },
+  {
+    "id": 4,
+    "question": "In Kaplan Meier survival curve, the bands used for the confidence interval is?",
+    "options": [
+      "Unequal precision band",
+      "Hirshberg band",
+      "Holmes band",
+      "Hall-Wellner Band"
+    ],
+    "correctAnswer": 3,
+    "explanation": "â€¢ Hall-Wellner bands are used for confidence intervals in Kaplan-Meier survival curves.\nâ€¢ Other bands used for this purpose include Gill bands and Nair's Equal Precision confidence bands.\nâ€¢ Kaplan-Meier plot represents the number of people surviving during a given length of time."
+  },
+  {
+    "id": 5,
+    "question": "30,000 women were followed up for 10 years for the development of breast cancer. 1200 women developed cancer and were given a questionnaire to assess possible risk factors. Additionally, 2000 women from the same study were used as controls and were also given the questionnaire. What is this type of study called?",
+    "options": [
+      "Case cohort",
+      "Retrospective cohort",
+      "Nested case control",
+      "Cross control cohort"
+    ],
+    "correctAnswer": 2,
+    "explanation": "â€¢ A nested case-control study is a case-control study present inside a cohort study.\nâ€¢ Cases are all cohort members who developed the disease, and controls are selected from those who did not develop the disease within the same cohort.\nâ€¢ Case-cohort studies involve selecting a sub-cohort at the beginning to act as controls for multiple outcomes."
+  },
+  {
+    "id": 6,
+    "question": "A person had a dog bite. Vaccination is up to date for both the dog and the man. The person's history is significant for having undergone splenectomy five years ago. What is the best management in this case?",
+    "options": [
+      "Observation",
+      "Amoxiclav",
+      "Metronidazole",
+      "Ciprofloxacin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "â€¢ Antibiotic prophylaxis is indicated in high-risk animal bites and high-risk patients such as those without a functional spleen.\nâ€¢ Patients without a functional spleen are at increased risk for overwhelming sepsis from organisms like Capnocytophaga.\nâ€¢ Amoxicillin-clavulanate is the first-line drug of choice for prophylaxis in animal bites."
+  },
+  {
+    "id": 7,
+    "question": "A child came for DPT vaccination at 10 weeks. He has a history of fever of more than 40Â°C and an inconsolable cry at 6 weeks of age following vaccination. What should be done next?",
+    "options": [
+      "Avoid DPT vaccination",
+      "Give DT vaccine",
+      "Give DPT vaccine",
+      "Defer by 4 weeks"
+    ],
+    "correctAnswer": 2,
+    "explanation": "â€¢ Persistent inconsolable crying or hyperpyrexia following DTwP administration are considered precautions, not absolute contraindications.\nâ€¢ These events typically do not recur with the subsequent dose and have no permanent sequelae.\nâ€¢ Absolute contraindications to pertussis vaccination include anaphylaxis or encephalopathy within 7 days of previous vaccination."
+  },
+  {
+    "id": 8,
+    "question": "High fat intake according to FDA is?",
+    "options": [
+      "Diet should contain 400 kcal from carbohydrates",
+      "Diet should contain total 1000 kcal",
+      "Diet should contain 800 kcal from fat",
+      "Diet should contain 80% fats"
+    ],
+    "correctAnswer": 1,
+    "explanation": "â€¢ High fat intake according to the FDA corresponds to a diet containing a total of 1000 kcal.\nâ€¢ High fat diets have low carbohydrates (<50 grams/day) and >50% of total calories coming from fats."
+  },
+  {
+    "id": 9,
+    "question": "The slogan coined by WHO 'Do it Right' in the first aid of a snake bite includes all of the following except?",
+    "options": [
+      "Reassurance",
+      "Tell sequence of events in detail after the bite",
+      "Go to hospital",
+      "Incisions"
+    ],
+    "correctAnswer": 3,
+    "explanation": "â€¢ First aid following a snake bite follows the mnemonic carry no right (reassurance, immobilization, get to hospital, tell doctor).\nâ€¢ Incisions, tourniquets, and suction at the bite site are strictly contraindicated as they can worsen local injury or systemic absorption."
+  },
+  {
+    "id": 10,
+    "question": "Calculate the kappa statistics for the following data set comparing IGRA and Mantoux test.",
+    "options": [
+      "0.4",
+      "0.6",
+      "0.8",
+      "0.5"
+    ],
+    "correctAnswer": 0,
+    "explanation": "â€¢ Kappa statistic is used to evaluate the agreement between two tests.\nâ€¢ Calculated using observed agreement minus expected agreement divided by 1 minus expected agreement.\nâ€¢ Yields a kappa value of 0.4 which indicates moderate agreement."
+  },
+  {
+    "id": 11,
+    "question": "Which of the following is not correctly matched?",
+    "options": [
+      "Observational study — MOOSE",
+      "Systematic review — PRISMA",
+      "Diagnostic Study - CONSORT",
+      "Case report — CARE"
+    ],
+    "correctAnswer": 2,
+    "explanation": "â€¢ The guidelines used for reporting randomized controlled trials are CONSORT.\nâ€¢ Diagnostic accuracy studies use STARD guidelines.\nâ€¢ Systematic reviews use PRISMA and case reports use CARE guidelines."
+  },
+  {
+    "id": 12,
+    "question": "Which of the following best represents the definition of culture?",
+    "options": [
+      "It is static and not related to health and disease",
+      "A set of beliefs which are static",
+      "Socially acquired learned behaviour",
+      "Rules set according to religion which are dynamic"
+    ],
+    "correctAnswer": 2,
+    "explanation": "â€¢ Culture is defined as socially acquired learned behaviour passed across generations through learning.\nâ€¢ It encompasses customs, beliefs, laws, arts, and moral values of a society.\nâ€¢ Cultural factors significantly influence health and disease patterns."
+  },
+  {
+    "id": 13,
+    "question": "According to National Programme for Control of Blindness and Visual Impairment which of the following is incorrect about the reach in approach?",
+    "options": [
+      "People with cataract are treated in a makeshift operation centre",
+      "IOL placement by small incision cataract surgery is preferred",
+      "Reach in approach has lesser post operative complications",
+      "People with cataract are identified and sent to higher centre"
+    ],
+    "correctAnswer": 0,
+    "explanation": "â€¢ In the reach-in approach, patients are identified in screening camps and conveyed to base hospitals rather than being operated in makeshift centers.\nâ€¢ Base hospitals provide superior post-operative visual acuity and safety compared to peripheral eye camps.\nâ€¢ Manual small incision cataract surgery with posterior chamber IOL is the preferred method."
+  },
+  {
+    "id": 14,
+    "question": "A 68-year-old lady was brought to the hospital by her daughter, with episodes of falls, confusion, chronic diarrhea, and cough. The intern decided to conduct a geriatric assessment. Which of the following factors indicated such an examination?",
+    "options": [
+      "Age, sex, falls",
+      "Age, cough, chronic diarrhoea",
+      "Age, fall, confusion",
+      "Age, sex, cough, chronic diarrhea"
+    ],
+    "correctAnswer": 2,
+    "explanation": "â€¢ Comprehensive geriatric assessment is indicated by advanced age and geriatric syndromes such as cognitive decline, confusion, and falls.\nâ€¢ Other triggers include functional decline, polypharmacy, and mobility impairment."
+  },
+  {
+    "id": 15,
+    "question": "Which of the following best helps assess the quality of healthcare provided?",
+    "options": [
+      "Multiple logistic regression model",
+      "Bar graph",
+      "Scattergram",
+      "Ishikawa diagram/ Fish bone diagram"
+    ],
+    "correctAnswer": 3,
+    "explanation": "â€¢ The Ishikawa or fishbone diagram helps identify and sketch potential root causes affecting healthcare quality in a community.\nâ€¢ It assists quality improvement teams in root cause analysis by categorizing causes into groups like the 5 Ps, 6 Ms, and 4 Ss."
+  },
+  {
+    "id": 16,
+    "question": "A mother brought her 6 month old infant baby to an Anganwadi worker Lata for advice regarding the vaccination of her child. The last vaccines he had received were OPV3, PENTA 3, IPV2, and ROTA3 at 14 weeks of age. BCG and Hep B were given at birth. When is the next vaccination due?",
+    "options": [
+      "MR vaccine at left arm intramuscularly and Vitamin A drops at the end of 9 months",
+      "MR vaccine at right arm subcutaneously and Vitamin A drops at the end of 8 months",
+      "MR vaccine at left arm intramuscularly and Vitamin A drops at the end of 8 months",
+      "MR vaccine at right arm subcutaneously and Vitamin A drops at the end of 9 months"
+    ],
+    "correctAnswer": 3,
+    "explanation": "â€¢ Measles-Rubella vaccine is administered at 9 completed months subcutaneously in the right upper arm.\nâ€¢ Vitamin A first dose (1 lakh IU) is given at 9 completed months along with the MR vaccine."
+  },
+  {
+    "id": 17,
+    "question": "Which of the following statements is true about palliative care?",
+    "options": [
+      "A,B,C,D",
+      "C,E,F",
+      "B,D",
+      "A,B,E,F"
+    ],
+    "correctAnswer": 2,
+    "explanation": "â€¢ Palliative care focuses on improving the quality of life for patients and families facing life-threatening illnesses.\nâ€¢ It treats physical, psychosocial, and spiritual suffering and affirms that the patient is sovereign."
+  },
+  {
+    "id": 18,
+    "question": "Which of the following is the highest level of community participation?",
+    "options": [
+      "Considering their ideas",
+      "Felt needs of community considered",
+      "Contribution of resources",
+      "Involving in planning of health related campaigns"
+    ],
+    "correctAnswer": 3,
+    "explanation": "â€¢ Involving the community in the strategic planning of health-related campaigns represents the highest level of participation.\nâ€¢ It requires proactive cooperation and decision-making rather than mere contribution of resources or passive consultation."
+  },
+  {
+    "id": 19,
+    "question": "A patient hailing from an area infested with mosquitoes presents with fever, chills, and myalgias. WBC count was 4000 cells/cu.mm, RBC was normal, and platelets were 90000 cells/cu.mm. He also had a maculopapular rash. What is the likely diagnosis?",
+    "options": [
+      "Dengue",
+      "Typhoid",
+      "Ebola haemorrhagic fever",
+      "Rift valley fever"
+    ],
+    "correctAnswer": 0,
+    "explanation": "â€¢ Presentation of high fever, myalgias, leukopenia, thrombocytopenia (<100,000/uL), and maculopapular rash in a mosquito-infested area points to dengue.\nâ€¢ Confirmed using NS1 antigen detection and IgM antibody assays."
+  },
+  {
+    "id": 20,
+    "question": "Which of the following statements are correctly matched?",
+    "options": [
+      "Statement 1,2",
+      "Statement 3,4",
+      "Statement 2,3",
+      "Statement 1,2,3"
+    ],
+    "correctAnswer": 2,
+    "explanation": "â€¢ Contemplation phase involves a smoker recognizing their problem and thinking about bringing about change.\nâ€¢ Maintenance phase involves a person sustaining abstinence from smoking for an extended period."
+  },
+  {
+    "id": 21,
+    "question": "Two doctors examined 100 chest X - Rays of patients. The kappa statistic was found to be 0.71. What does it mean?",
+    "options": [
+      "Good agreement",
+      "Perfect agreement",
+      "Poor agreement",
+      "No agreement"
+    ],
+    "correctAnswer": 0,
+    "explanation": "â€¢ A kappa coefficient between 0.61 and 0.80 indicates substantial or good agreement between observers.\nâ€¢ It quantitatively assesses the reliability and reproducibility of measurements or findings across observers."
+  },
+  {
+    "id": 22,
+    "question": "Which of the following is an example of a longitudinal observational and analytical study?",
+    "options": [
+      "Case control Study",
+      "Cohort Study",
+      "Randomized Controlled Trial",
+      "Ecological Study"
+    ],
+    "correctAnswer": 1,
+    "explanation": "â€¢ A cohort study is a longitudinal, observational, and analytical study that progresses from cause to effect.\nâ€¢ Case-control studies are analytical but not longitudinal, and randomized controlled trials are experimental."
+  }
+]

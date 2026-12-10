@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "question": "A kinyoun positive oocyst (25 um) was isolated from an HIV patient with diarrhea. Identify the organism.",
+    "question": "A kinyoun positive oocyst (25 µm) was isolated from an HIV patient with diarrhea. Identify the organism.",
     "options": [
       "Cystoisospora",
       "Cyclospora",
@@ -9,8 +9,8 @@
       "Microspora"
     ],
     "correctAnswer": 0,
-    "explanation": "• Diarrhea in an HIV-positive patient points to a coccidian parasite.\n• Kinyoun-positive long oval oocysts measuring 20-36 um containing two sporocysts are characteristic of Cystoisospora.\n• Cryptosporidium oocysts are smaller (4-6 um) and uniformly acid-fast.\n• Cyclospora oocysts are 8-12 um with variable acid-fastness.",
-    "image": "/images/pyqs/ch62_fig1.png"
+    "explanation": "â€¢ Diarrhea in an HIV patient is suggestive of a coccidean parasitic infestation.\nâ€¢ Kinyoun stain positive oocysts in the image are identified as Cystoisospora.\nâ€¢ HIV patient with diarrhea\nâ€¢ Oocysts are long and oval-shaped, which stain pink to red with Kinyoun staining.",
+    "image": "/images/pyqs/ch62_q1.png"
   },
   {
     "id": 2,
@@ -22,8 +22,8 @@
       "Bacillus"
     ],
     "correctAnswer": 1,
-    "explanation": "• The bacitracin disk susceptibility test demonstrates a zone of inhibition around Group A beta-hemolytic streptococci.\n• Streptococcus pyogenes is sensitive to bacitracin, which helps in its presumptive identification.",
-    "image": "/images/pyqs/ch62_fig2.png"
+    "explanation": "â€¢ The given image shows blood agar culture with bacitracin disk with a zone of inhibition around the disk, which means that the organism is sensitive to bacitracin.\nâ€¢ Among the options given, Streptococcus pyogenes is susceptible to bacitracin.\nâ€¢ Streptococci belonging to group A are identified (presumptively) by inhibition of growth by bacitracin.",
+    "image": "/images/pyqs/ch62_q2.png"
   },
   {
     "id": 3,
@@ -35,7 +35,7 @@
       "30-60 days"
     ],
     "correctAnswer": 2,
-    "explanation": "• Lymphogranuloma venereum (LGV) is caused by Chlamydia trachomatis serovars L1, L2, and L3.\n• The incubation period typically ranges from 10 to 30 days.\n• It is classically characterized by painful inguinal lymphadenopathy."
+    "explanation": "â€¢ The incubation period of Lymphogranuloma venereum ranges from 10-30 days.\nâ€¢ Chlamydia trachomatis serovars L1, L2, and L3 cause lymphogranuloma venereum (LGV).\nâ€¢ The most common presentation is the inguinal syndrome, which is characterized by painful inguinal lymphadenopathy."
   },
   {
     "id": 4,
@@ -47,20 +47,20 @@
       "Diethylcarbamazine"
     ],
     "correctAnswer": 0,
-    "explanation": "• The egg shown is of Hymenolepis nana (dwarf tapeworm), which is the most common cestode infection.\n• The drug of choice for treatment is praziquantel (5-10 mg/kg once).\n• Eggs are oval, colorless, and non-bile stained with polar filaments.",
-    "image": "/images/pyqs/ch62_fig3.png"
+    "explanation": "â€¢ The egg in the image is of Hymenolepis nana (dwarf tapeworm) and it is treated by praziquantel (5â€“10 mg/kg once).\nâ€¢ The egg is oval, colorless, non-bile stained, and has a single shell with two distinct membranes.\nâ€¢ Inner membrane has two small knobs or poles from which 4 to 8 polar filaments arise and spread out between the two membranes.",
+    "image": "/images/pyqs/ch62_q4.png"
   },
   {
     "id": 5,
     "question": "Human herpesvirus 8 is associated with all except ______.",
     "options": [
       "Kaposi sarcoma",
-      "Castleman's disease",
+      "Castleman’s disease",
       "Adult T-cell leukemia",
       "Primary effusion lymphoma"
     ],
     "correctAnswer": 2,
-    "explanation": "• Human Herpesvirus 8 (HHV-8) is also known as Kaposi sarcoma-associated herpesvirus (KSHV).\n• It is associated with Kaposi sarcoma, multicentric Castleman's disease, and primary effusion lymphoma in AIDS patients.\n• Adult T-cell leukemia is caused by HTLV-1, not HHV-8."
+    "explanation": "â€¢ Adult T-cell leukemia is caused by HTLV-1 (and not HHV8).\nâ€¢ Human Herpesvirus 8 (HHV8), also known as Kaposi sarcoma-associated herpesvirus (KSHV), is lymphotropic virus and is closely related to Ebstein–Barr virus (EBV).\nâ€¢ Diseases caused by HHV include Kaposi sarcomas, Vascular tumors, Primary effusion lymphoma, and Multicentric Castleman disease."
   },
   {
     "id": 6,
@@ -72,8 +72,8 @@
       "Above the objective lenses"
     ],
     "correctAnswer": 1,
-    "explanation": "• In a modern compound microscope, the condenser is located below the stage.\n• Its primary function is to focus light from the illuminator onto the specimen for a sharper image.",
-    "image": "/images/pyqs/ch62_fig4.png"
+    "explanation": "â€¢ This is a modern compound microscope, and the condenser is located below the stage.\nâ€¢ The purpose of the condenser lens is to focus the light from the illuminator onto the specimen.\nâ€¢ Microscopes with a stage condenser lens render a sharper image than those with no condenser lens.",
+    "image": "/images/pyqs/ch62_q6.png"
   },
   {
     "id": 7,
@@ -85,7 +85,8 @@
       "Candida tropicalis"
     ],
     "correctAnswer": 0,
-    "explanation": "• The image demonstrates the germ tube test (Reynolds-Brande phenomenon).\n• It is positive for Candida albicans and Candida dubliniensis when incubated in serum at 37°C for 90 minutes."
+    "explanation": "â€¢ The image shows the germ tube test used for identifying Candida albicans.\nâ€¢ Candida species, when cultured, grow as oval, budding yeast cells with pseudohyphae.\nâ€¢ Unlike other species of candida, Candida albicans can also produce true hyphae or germ tubes after incubation in serum maintained at 37°C for about 90 minutes.",
+    "image": "/images/pyqs/ch62_q7.png"
   },
   {
     "id": 8,
@@ -97,7 +98,7 @@
       "UL54 mutated CMV strains do not show cross resistance to foscarnet"
     ],
     "correctAnswer": 0,
-    "explanation": "• Ganciclovir resistance in cytomegalovirus (CMV) most commonly occurs due to mutations in the UL97 phosphotransferase gene.\n• CMV replicates in vitro exclusively in human fibroblasts.\n• In immunocompromised hosts, tissue manifestations often include pneumonitis and colitis."
+    "explanation": "â€¢ Resistance to ganciclovir most commonly occurs due to mutations in the UL97 phosphotransferase gene.\nâ€¢ Cytomegalovirus (CMV) is a beta-herpes virus and the most common congenital infection.\nâ€¢ Human CMV replicates in vitro only in human fibroblasts and can thus be cultured in them.\nâ€¢ UL54 gene mutations can confer CMV resistance to ganciclovir, cidofovir and foscarnet."
   },
   {
     "id": 9,
@@ -109,7 +110,7 @@
       "Hepatitis C Virus (HCV)"
     ],
     "correctAnswer": 1,
-    "explanation": "• Solvent/detergent treatment destroys lipid-enveloped viruses (such as HIV, HBV, and HCV).\n• Hepatitis A Virus (HAV) is a non-enveloped virus and is resistant to solvent/detergent treatment, making transmission possible."
+    "explanation": "â€¢ Solvent detergent plasma is a form of blood plasma processed with solvents to get rid of viruses.\nâ€¢ HAV is a non-enveloped virus, and hence it’s not affected by solvent/detergent (SD) plasma.\nâ€¢ Only the viruses with an envelope are susceptible to SD plasma destruction.\nâ€¢ Hepatitis B, C, and HIV are enveloped."
   },
   {
     "id": 10,
@@ -121,7 +122,7 @@
       "UV rays"
     ],
     "correctAnswer": 0,
-    "explanation": "• Plasma sterilization utilizes hydrogen peroxide gas-based processes where plasma is generated to assist in the breakdown of residual peroxide.\n• The primary antimicrobial action is driven by hydrogen peroxide gas."
+    "explanation": "â€¢ A variety of hydrogen peroxide gas–based processes that use plasma as part of the sterilization process are known as plasma sterilization.\nâ€¢ The mechanisms of antimicrobial action are primarily due to hydrogen peroxide gas and not plasma.\nâ€¢ The plasma generation phase assists in the breakdown of residual peroxide in the chamber load."
   },
   {
     "id": 11,
@@ -133,7 +134,8 @@
       "EAEC"
     ],
     "correctAnswer": 2,
-    "explanation": "• Enteropathogenic Escherichia coli (EPEC) causes attachment and effacement (A/E) lesions on intestinal cells.\n• It causes watery diarrhea in pediatric populations and features bundle-forming pili and LEE pathogenicity islands."
+    "explanation": "â€¢ Attachment and effacement lesions on intestinal cells are caused by enteropathogenic Escherichia coli (EPEC).\nâ€¢ EPEC causes watery diarrhea which is self-limiting and adheres to mucosal cells of the small bowel causing loss of microvilli.\nâ€¢ Pathogenicity requires bundle-forming pilus and chromosomal locus of enterocyte effacement (LEE) pathogenicity island.",
+    "image": "/images/pyqs/ch62_q11.png"
   },
   {
     "id": 12,
@@ -145,7 +147,8 @@
       "Herpes virus"
     ],
     "correctAnswer": 1,
-    "explanation": "• The given replication schema shows mRNA production from negative-sense RNA within the nucleus.\n• Orthomyxoviruses (influenza virus) contain segmented negative-sense ssRNA that replicates in the nucleus."
+    "explanation": "â€¢ The given image shows generation of mRNA from negative sense RNA within the nucleus, which occurs during the replication of influenza virus.\nâ€¢ Orthomyxoviruses contain segmented negative sense ssRNA that is replicated in the nucleus.\nâ€¢ Viral RNA is replicated by the same virus-encoded polymerase involved in transcription.",
+    "image": "/images/pyqs/ch62_q12.png"
   },
   {
     "id": 13,
@@ -157,7 +160,8 @@
       "Electron microscopy"
     ],
     "correctAnswer": 0,
-    "explanation": "• The image demonstrates darkfield microscopy, characterized by a dark background and brightly lit, refractile organisms.\n• It is the specific and sensitive technique used to diagnose syphilis by visualizing Treponema pallidum."
+    "explanation": "â€¢ The given image is of darkfield microscopy as it has a dark background with a refractile organism.\nâ€¢ The dark ground microscope has an optical system that enhances the contrast of unstained bodies.\nâ€¢ It is the most specific and sensitive technique to diagnose syphilis when an active chancre or condyloma lata is present to visualize Treponema pallidum.",
+    "image": "/images/pyqs/ch62_q13.png"
   },
   {
     "id": 14,
@@ -169,7 +173,8 @@
       "Enterobius vermicularis"
     ],
     "correctAnswer": 1,
-    "explanation": "• Strongyloides stercoralis is an ovoviviparous nematode where eggs hatch immediately in the intestinal mucosa, releasing rhabditiform larvae.\n• It possesses both free-living and parasitic life cycles and causes internal reinfection."
+    "explanation": "â€¢ The image shows the life cycle of Strongyloides stercoralis.\nâ€¢ Strongyloides stercoralis is the smallest nematode known to cause human infection and has both free-living and parasitic life cycles.\nâ€¢ The infective form to man is the filariform larva, and infection occurs through skin penetration.",
+    "image": "/images/pyqs/ch62_q14.png"
   },
   {
     "id": 15,
@@ -181,7 +186,7 @@
       "None"
     ],
     "correctAnswer": 1,
-    "explanation": "• Northern blotting is specifically used for the detection and analysis of RNA molecules.\n• Southern blotting is used for DNA, and Western blotting is used for proteins."
+    "explanation": "â€¢ Northern blotting is used for the detection of RNA.\nâ€¢ Southern blotting is used for the detection of DNA.\nâ€¢ Western blotting is used for the detection of protein."
   },
   {
     "id": 16,
@@ -193,7 +198,7 @@
       "Staphylococcus aureus"
     ],
     "correctAnswer": 3,
-    "explanation": "• Food poisoning presenting with a short incubation period of 4-6 hours is typically toxin-mediated and caused by Staphylococcus aureus or Bacillus cereus.\n• The cook frequently acts as a carrier for Staphylococcus aureus."
+    "explanation": "â€¢ The cook is most likely to be carrier of Staph. aureus.\nâ€¢ The onset of food poisoning within 4-6 hrs of food is mainly due to Staphylococcus aureus and Bacillus cereus (which has no carriers)."
   },
   {
     "id": 17,
@@ -205,7 +210,8 @@
       "Process of genetic engineering"
     ],
     "correctAnswer": 0,
-    "explanation": "• The image illustrates hybridoma technology used for the production of monoclonal antibodies.\n• It involves fusing antibody-producing spleen cells with immortal myeloma cells and selecting them using HAT medium."
+    "explanation": "â€¢ The image depicts the production of monoclonal antibodies by hybridoma technology.\nâ€¢ Fusing antibody-producing spleen cells with myeloma cells results in a hybridoma capable of unlimited growth.\nâ€¢ Cells are cultured in a medium containing hypoxanthine, aminopterin, and thymidine (HAT medium) allowing only fused cells to survive.",
+    "image": "/images/pyqs/ch62_q17.png"
   },
   {
     "id": 18,
@@ -217,7 +223,7 @@
       "Toluidine and methylene blue"
     ],
     "correctAnswer": 2,
-    "explanation": "• The clinical presentation points toward diphtheria caused by Corynebacterium diphtheriae.\n• Albert's stain uses toluidine blue 'O' and malachite green to demonstrate metachromatic (Volutin/Babes Ernst) granules."
+    "explanation": "â€¢ The given scenario is suggestive of diphtheria caused by Corynebacterium diphtheria.\nâ€¢ This organism is stained using Albert's stain which contains toluidine blue 'O' and malachite green.\nâ€¢ Both these dyes have an affinity for acidic cytoplasm as they are basic dyes to demonstrate metachromatic granules."
   },
   {
     "id": 19,
@@ -229,11 +235,11 @@
       "Staphylococcus aureus"
     ],
     "correctAnswer": 1,
-    "explanation": "• Intestinal amebiasis caused by Entamoeba histolytica commonly presents as dysentery with lower abdominal discomfort, flatulence, and stools containing blood and mucus."
+    "explanation": "â€¢ Stools with mucus and abdominal pain are seen in infection due to Entamoeba.\nâ€¢ Acute intestinal amebiasis presents as dysentery accompanied by lower abdominal discomfort and flatulence, with blood and mucus in stools.\nâ€¢ Chronic amebiasis presents with low-grade symptoms such as occasional diarrhea, weight loss, and fatigue."
   },
   {
     "id": 20,
-    "question": "A patient's plasma has high levels of interferon beta. He most likely has an infection due to _____",
+    "question": "A patient's plasma has high levels of interferon beta. He most likely has an infection due to _____.",
     "options": [
       "Virus",
       "Bacteria",
@@ -241,7 +247,7 @@
       "Mycoplasma"
     ],
     "correctAnswer": 0,
-    "explanation": "• Interferon-beta is a type I interferon produced by fibroblasts and epithelial cells during viral infections.\n• It plays a crucial role in antiviral defense by enhancing MHC class I expression and NK cell activity."
+    "explanation": "â€¢ Interferon-beta is secreted during infection due to viruses.\nâ€¢ Interferon-beta or fibroblast interferon is produced by fibroblasts and epithelial cells and has antiviral activity.\nâ€¢ It enhances MHC class 1 and NK cell activity and is thus increased in viral infections."
   },
   {
     "id": 21,
@@ -253,7 +259,7 @@
       "NK cells"
     ],
     "correctAnswer": 0,
-    "explanation": "• Mature dendritic cells are professional antigen-presenting cells that act as the most potent stimulators of naive T cells.\n• They express high levels of MHC molecules and costimulatory proteins necessary for T-cell activation."
+    "explanation": "â€¢ Mature dendritic cells are the most potent stimulator of naive T cells.\nâ€¢ Naive CD4+ T cells are activated when they come in contact with MHC class II and a costimulatory membrane protein on antigen-presenting cells.\nâ€¢ Follicular dendritic cells are not antigen-presenting cells and do not activate naive T cells."
   },
   {
     "id": 22,
@@ -265,7 +271,7 @@
       "Loop of Henle"
     ],
     "correctAnswer": 0,
-    "explanation": "• Immunologically privileged sites include the seminiferous tubules, anterior chamber of the eye, cornea, and brain.\n• They can tolerate foreign antigens without eliciting a strong immune response due to blood-tissue barriers and lack of effective lymphatic drainage."
+    "explanation": "â€¢ The seminiferous tubules are an immunologically privileged site.\nâ€¢ Immunologically privileged sites can tolerate the introduction of antigens without eliciting an immune response due to lack of effective lymphatic drainage and blood-tissue barriers.\nâ€¢ Examples include the anterior chamber of the eye, cornea, testes, and brain."
   },
   {
     "id": 23,
@@ -274,10 +280,11 @@
       "Buffy coat is used to diagnose the parasite",
       "It is an obligate extracellular parasite",
       "It is transmitted from sheep",
-      "Stibogluconate is the first line of treatment in India"
+      "Stibogluconate is the first line of treatment in India."
     ],
     "correctAnswer": 0,
-    "explanation": "• The bone marrow aspirate shows Leishmania amastigotes (LD bodies) inside macrophages.\n• Diagnosis can be confirmed via buffy coat smears.\n• Liposomal amphotericin B is the first-line treatment in India, while sodium stibogluconate is no longer first-line due to resistance."
+    "explanation": "â€¢ The bone marrow aspirate shows the amastigote form of leishmaniasis located intracellularly in macrophages.\nâ€¢ Buffy coat smear demonstration of LD bodies is used to diagnose the parasite.\nâ€¢ Visceral leishmaniasis is transmitted by the bite of an infected female Phlebotomus sandfly.",
+    "image": "/images/pyqs/ch62_q23.png"
   },
   {
     "id": 24,
@@ -289,6 +296,6 @@
       "Amikacin"
     ],
     "correctAnswer": 3,
-    "explanation": "• Amikacin is an aminoglycoside which, despite in vitro activity against Salmonella, is ineffective in clinical cases of typhoid fever.\n• Standard treatments include ceftriaxone, azithromycin, and fluoroquinolones."
+    "explanation": "â€¢ Amikacin is not used in the treatment of typhoid fever.\nâ€¢ Amikacin is an aminoglycoside which, despite showing efficient in vitro killing, has proven to be ineffective in actual clinical cases of Salmonella.\nâ€¢ Recommended agents include Ceftriaxone, Azithromycin, and Ciprofloxacin."
   }
 ]

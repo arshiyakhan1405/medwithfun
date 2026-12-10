@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "question": "A 30-year-old female presents to the outpatient department with back pain. On examination, the Schober test is positive, and her eyes and nose show hyperpigmentation. What is the most probable diagnosis?",
+    "question": "A 30-year-old female came to OPD with complaints of backache. On examination, Schober test was positive and her eyes and nose were hyperpigmented. Probable diagnosis is",
     "options": [
       "Hypoparathyroidism",
       "Fluorosis",
@@ -9,11 +9,12 @@
       "Ankylosing spondylitis"
     ],
     "correctAnswer": 2,
-    "explanation": "• Ochronosis (alkaptonuria) is an autosomal recessive disorder caused by homogentisic acid oxidase deficiency, leading to homogentisic acid accumulation.\n• Clinical triad includes homogentisic aciduria (dark urine upon standing), eumelanin-like pigmentation of skin, sclera, and cartilage, and degenerative chronic arthropathies of the spine, hips, and knees."
+    "explanation": "• Given X-ray shows intervertebral disc calcification and hyperpigmentation of nose and eyes are present. Both features are indicative of ochronosis as diagnosis.\n• Ochronosis also known as alkaptonuria is an autosomal recessive disorder.\n• It is due to deficiency of homogentisic acid oxidase leading to accumulation of homogentisic acid.\n• Clinical features: Triad of\n• Homogentisic aciduria (urine turns dark color on standing due to oxidation or alkalinisation)\n• Eumelanin like pigmentation of skin, sclera, cartilages etc.\n• Degenerative chronic arthropathies especially of spine, hip, knees.",
+    "image": "/images/pyqs/ch196_q1.png"
   },
   {
     "id": 2,
-    "question": "A 30-year-old woman presents with bone pain, abdominal cramps, and a family history of abnormal behavior. Based on the clinical features, which investigation is the best choice to reach a definitive diagnosis?",
+    "question": "A 30-year-old woman presented with complaints of bone pain and abdominal cramps. Her family says she has a history of abnormal behavior. The consultant doctor arrived at a provisional diagnosis based on the clinical features. Which of the following would be the best investigation to arrive at a definitive diagnosis?",
     "options": [
       "MRI",
       "Ultrasonogram",
@@ -21,11 +22,11 @@
       "CT scan"
     ],
     "correctAnswer": 2,
-    "explanation": "• The clinical presentation of bones, stones, groans, and moans is characteristic of primary hyperparathyroidism.\n• Sestamibi scan is the best localization investigation to identify parathyroid adenoma, which is the most common cause of primary hyperparathyroidism."
+    "explanation": "• The given clinical features are suggestive of primary hyperparathyroidism. Sestamibi scan is the best investigation to arrive at a definitive diagnosis. Parathyroid adenoma is the most common cause of primary hyperparathyroidism.\n• Clinical features of hyperparathyroidism:\n• Bones- bone pain, pathological fractures\n• Stones- nephrocalcinosis\n• Groans- abdominal pain\n• Moans- psychotic symptoms\n• Fatigue overtones- fatigue, malaise"
   },
   {
     "id": 3,
-    "question": "Based on the given angiographic image, what is the most likely diagnosis?",
+    "question": "Based on the given image, what is the most likely diagnosis?",
     "options": [
       "Carotico-cavernous fistula",
       "Pseudoaneurysm of internal carotid artery",
@@ -33,12 +34,12 @@
       "Extensive head and neck hemangioma"
     ],
     "correctAnswer": 1,
-    "explanation": "• The digital subtraction angiogram demonstrates a pseudoaneurysm arising from the cavernous segment of the internal carotid artery.\n• Angiography clearly outlines the neck of the pseudoaneurysm originating from the internal carotid artery.",
-    "image": "/images/pyqs/ch196_fig1.png"
+    "explanation": "• The given image is a digital subtraction angiogram(DSA) and it shows a pseudoaneurysm of the internal carotid artery.\n• The right ICA injection anteroposterior view shows the neck of the pseudoaneurysm originating from the transverse segment of the cavernous portion of the ICA.",
+    "image": "/images/pyqs/ch196_q3.png"
   },
   {
     "id": 4,
-    "question": "Which of the following neuroendocrine tumors typically exhibits reduced uptake on an FDG PET scan?",
+    "question": "Which of the following will have reduced uptake on FDG PET scan?",
     "options": [
       "Typical carcinoid",
       "Small cell carcinoma",
@@ -46,11 +47,11 @@
       "Large cell neuroendocrine carcinoma"
     ],
     "correctAnswer": 0,
-    "explanation": "• Low metabolic rate tumors like typical carcinoids and bronchioloalveolar carcinoma typically show reduced uptake (are PET-negative) on FDG PET scans compared to higher-grade neuroendocrine malignancies."
+    "explanation": "• Typical carcinoid is more likely to have reduced uptake on FDG PET scan than an atypical carcinoid.\n• The low metabolic rate of tumors makes the tumor negative (show reduced uptake) on an FDG PET scan."
   },
   {
     "id": 5,
-    "question": "A thin, 34-year-old male presents with sharp chest pain and sudden onset dyspnea. Chest X-ray is performed. What is the most probable diagnosis?",
+    "question": "A thin, 34-year-old male, presents with sharp pain and sudden onset dyspnea. Chest X-ray was performed and is shown below. What is the most probable diagnosis?",
     "options": [
       "Pulmonary embolism",
       "Pneumothorax",
@@ -58,12 +59,12 @@
       "Pleural effusion"
     ],
     "correctAnswer": 1,
-    "explanation": "• The chest radiograph shows unilateral hyperlucency (blackening) in the hemithorax, absence of lung markings, visible visceral pleural edge, and a contralateral mediastinal shift.\n• These imaging findings are classic for a pneumothorax, particularly tension pneumothorax.",
-    "image": "/images/pyqs/ch196_fig2.png"
+    "explanation": "• The given chest radiograph clearly depicts the presence of pneumothorax, which represents air in the pleural space.\n• The right hemithorax shows blackening (depicts area of low density) due to the presence of air.\n• The visceral pleural line has separated from the chest wall by a transradiant zone devoid of vessels.\n• The collapsed lung can be seen with a clear border.\n• There is a mediastinal shift to the left side (contralateral), which is typically seen with cases of tension pneumothorax.",
+    "image": "/images/pyqs/ch196_q5.png"
   },
   {
     "id": 6,
-    "question": "A 45-year-old woman presents to the emergency department with severe back pain, vomiting, and hypotension. CT findings reveal well-circumscribed lesions with low attenuation representing fat density in the kidney. What is the diagnosis?",
+    "question": "A 45-year-old woman comes to the emergency department with severe back pain, vomiting, and hypotension. CT findings are given below. What is the diagnosis?",
     "options": [
       "Renal cyst",
       "Renal cell carcinoma",
@@ -71,12 +72,12 @@
       "Renal angiomyolipoma"
     ],
     "correctAnswer": 3,
-    "explanation": "• Renal angiomyolipomas (AMLs) are benign mesenchymal tumors composed of fat, smooth muscle, and blood vessels.\n• CT characteristically demonstrates macroscopic fat attenuation (low attenuation, black areas) within the lesion.",
-    "image": "/images/pyqs/ch196_fig3.png"
+    "explanation": "• The given CT image shows well-circumscribed lesions with low attenuation (black in colour) that indicate fatty tissue. This is suggestive of renal angiomyolipomas.\n• Angiomyolipomas (AMLs) are benign tumours that occur sporadically or in association with tuberous sclerosis.\n• Histologically, angiomyolipomas consist of perivascular epitheloid cells with varying proportions of vascular, immature smooth muscle cells, and fat cells.\n• Larger tumours increase the risk of complications, such as spontaneous retroperitoneal hemorrhage, which can manifest as sudden-onset abdominal or flank pain, along with symptoms like nausea, vomiting, and hypotension.",
+    "image": "/images/pyqs/ch196_q6.png"
   },
   {
     "id": 7,
-    "question": "A 25-year-old male presents with acute abdominal pain. A plain X-ray of the abdomen in the erect position is performed. What is your diagnosis?",
+    "question": "A 25-year-old male came with complaints of acute abdominal pain. A plain X-ray abdomen erect was taken which is shown below. What is your diagnosis?",
     "options": [
       "Subdiaphragmatic abscess",
       "Pneumoperitoneum",
@@ -84,6 +85,7 @@
       "Intestinal obstruction"
     ],
     "correctAnswer": 1,
-    "explanation": "• The erect abdominal X-ray clearly demonstrates subdiaphragmatic free gas in the right upper quadrant under the diaphragm.\n• This finding is diagnostic of pneumoperitoneum, most commonly caused by bowel perforation or peptic ulcer disease."
+    "explanation": "• The above X-ray clearly shows the presence of subdiaphragmatic free gas in the right upper quadrant. This indicates pneumoperitoneum.\n• Causes of pneumoperitoneum include bowel perforation, peptic ulcer, ischemic bowel, necrotizing enterocolitis, small bowel perforation, trauma, penetrating injuries, and during surgery / laparoscopy.",
+    "image": "/images/pyqs/ch196_q7.png"
   }
 ]

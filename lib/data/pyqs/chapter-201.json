@@ -3,13 +3,14 @@
     "id": 1,
     "question": "Match the following intracranial bleed:",
     "options": [
-      "A-i B-ii C-iii D-iv",
-      "A-ii B-iv C-i D-iii",
-      "A-iv B-iii C-ii D-i",
-      "A-iv B-ii C-iii D-i"
+      "A -i B-ii C- iii D- iv",
+      "A -ii B-iv C-i D-iii",
+      "A-iv B-iii C -ii D-i",
+      "A -iv B-ii C-iii D-i"
     ],
     "correctAnswer": 1,
-    "explanation": "• Epidural hematoma typically occurs in the groove of the middle meningeal artery and does not cross suture lines.\n• Subdural hematomas can cross suture lines but do not cross the tentorium or falx.\n• Subarachnoid hemorrhage presents with a characteristic Texaco star pattern near the base of the brain.\n• Intracerebral hemorrhage shows a large area of hyperdense fresh blood that settles dependently."
+    "explanation": "• Epidural hematoma typically occurs in the groove of the middle meningeal artery associated with temporal bone fractures, and tends not to cross suture lines.\n• Subdural hematoma can cross suture lines but does not cross the tentorium or falx, and can be acute or chronic.\n• Subarachnoid haemorrhage shows blood in a star pattern and is most often accompanied by severe sudden onset headache.\n• Intracereberal haemorrhage shows blood denser than CSF that settles dependently.",
+    "image": "/images/pyqs/ch201_q1.png"
   },
   {
     "id": 2,
@@ -21,7 +22,8 @@
       "Posterior urethral valve"
     ],
     "correctAnswer": 1,
-    "explanation": "• The intravenous pyelography (IVP) depicts the 'cobra head', 'adder head', or 'spring onion sign' seen in bilateral ureterocoele.\n• This refers to a dilated, contrast-filled distal ureter surrounded by a thin rim of ureteric wall and bladder mucosa.\n• Ureterocoele is a cystic enlargement of the intramural portion of the ureter."
+    "explanation": "• The given intravenous pyelography (IVP) depicts the cobra head or adder head deformity or spring onion sign seen in bilateral ureterocele.\n• These signs refer to a dilated, contrast-filled distal ureter surrounded by a thin rim of the ureteric wall and bladder mucosa.\n• Ureterocoele is a cystic enlargement of the intramural portion of the ureter, more commonly seen in females than males.\n• Clinically, ureteroceles often manifest with urinary tract infections (UTIs) in children, while in adults, they present with stones in the lower ureter.",
+    "image": "/images/pyqs/ch201_q2.png"
   },
   {
     "id": 3,
@@ -33,8 +35,8 @@
       "Barium enema"
     ],
     "correctAnswer": 1,
-    "explanation": "• The given image is a double-contrast radiograph of a barium meal.\n• Barium meal uses 95% BaSO4 and is used to examine the lower half of the esophagus, stomach, and entire duodenum.\n• It helps in identifying ulcers, polyps, and tumours.",
-    "image": "/images/pyqs/ch201_fig1.png"
+    "explanation": "• The given image is a double-contrast radiograph of a barium meal.\n• It is used to examine the lower half of the esophagus, stomach, and entire duodenum, and in identifying ulcers, polyps, and tumours.\n• Barium meal uses 95% BaSO4 for the stomach and duodenum.\n• Barium swallow uses barium paste for the esophagus.",
+    "image": "/images/pyqs/ch201_q3.png"
   },
   {
     "id": 4,
@@ -46,7 +48,7 @@
       "Diffusion weighted MRI"
     ],
     "correctAnswer": 3,
-    "explanation": "• Diffusion-weighted MRI (DWI) is the best imaging modality for the earliest diagnosis of cerebral infarction, detecting infarcts as early as 30 minutes of onset.\n• Non-contrast CT remains the initial investigation in suspected stroke to quickly rule out hemorrhage."
+    "explanation": "• The best imaging modality for the early diagnosis of cerebral infarction is diffusion-weighted MRI (DWI).\n• DWI can detect infarcts as early as 30 minutes of onset and identify cytotoxic oedema within a few hours of ischemic stroke.\n• Non-contrast CT is the initial investigation in suspected stroke cases due to its rapid acquisition time and availability to quickly rule out hemorrhage."
   },
   {
     "id": 5,
@@ -58,8 +60,8 @@
       "Tuberculoma"
     ],
     "correctAnswer": 0,
-    "explanation": "• The chest radiography shows miliary tuberculosis, characterized by widespread dissemination of Mycobacterium tuberculosis via hematogenous spread.\n• It features millet-like (1-5 mm) seeding of TB bacilli with uniform size and distribution in the lung, known as the miliary shadow.",
-    "image": "/images/pyqs/ch201_fig2.png"
+    "explanation": "• The given chest radiography image shows miliary tuberculosis.\n• It is the widespread dissemination of Mycobacterium tuberculosis via hematogenous spread.\n• Classic miliary TB is defined as millet-like (mean, 2 mm; range, 1-5 mm) seeding of TB bacilli with uniform size and distribution in the lung.\n• The miliary shadow is also seen in sarcoidosis and histoplasmosis.",
+    "image": "/images/pyqs/ch201_q5.png"
   },
   {
     "id": 6,
@@ -71,7 +73,8 @@
       "Cerebrum"
     ],
     "correctAnswer": 1,
-    "explanation": "• The given image shows an MRI of the sagittal section of the brain.\n• The area marked with the red arrow corresponds to the cerebellum."
+    "explanation": "• The given image shows an MRI of the sagittal section of the brain.\n• The area marked with a red arrow is the cerebellum.",
+    "image": "/images/pyqs/ch201_q6.png"
   },
   {
     "id": 7,
@@ -83,7 +86,7 @@
       "Calcium"
     ],
     "correctAnswer": 0,
-    "explanation": "• Iohexol is a nonionic, water-soluble radiographic contrast medium.\n• It is used to visualize arteries, veins, ventricles of the brain, the urinary system, and joints during CT scans or fluoroscopy."
+    "explanation": "• Iohexol is a nonionic, water-soluble radiographic contrast medium.\n• It is used to visualize arteries, veins, ventricles of the brain, the urinary system, and joints.\n• It can be used during computer tomography (CT scan) as well as given orally, intravenously, or injected into body cavities."
   },
   {
     "id": 8,
@@ -95,6 +98,7 @@
       "Acute intestinal obstruction"
     ],
     "correctAnswer": 3,
-    "explanation": "• The X-ray shows air under the diaphragm (pneumoperitoneum).\n• Causes include bowel perforation, post-surgery/laparoscopy, Chilaiditi syndrome, and sub-phrenic abscess.\n• Acute intestinal obstruction typically shows multiple dilated loops with air-fluid levels and does not directly cause pneumoperitoneum unless a late perforation occurs."
+    "explanation": "• The given X-ray shows air under the diaphragm, indicative of pneumoperitoneum, which is not caused directly by uncomplicated acute intestinal obstruction.\n• Causes of pneumoperitoneum include bowel perforation (gastric and posterior duodenal ulcers), small bowel perforation, and post-surgery/laparoscopy.\n• Chilaiditi syndrome gives a false impression of free air as the intestine is seen between the liver and diaphragm.\n• An intestinal obstruction shows multiple dilated loops on X-ray with possible air-fluid levels.",
+    "image": "/images/pyqs/ch201_q8.png"
   }
 ]

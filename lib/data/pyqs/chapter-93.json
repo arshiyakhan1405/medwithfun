@@ -9,7 +9,7 @@
       "Providing adoption services"
     ],
     "correctAnswer": 2,
-    "explanation": "• Screening for HIV infection is not included under the scope of family planning services.\n• Modern concepts of family planning include proper spacing and limitation of birth, advice on sterility, sex education, screening for cervical cancer, genetic counselling, premarital consultation, pregnancy tests, marriage counselling, and providing services to unmarried mothers."
+    "explanation": "• Screening for HIV infection does not come under the purview of family planning.\nâ€¢ The modern concepts of family planning services include proper spacing and limitation of birth, advice on sterility, education for parenthood, sex education, screening for pathological conditions related to the reproductive system (e.g. cervical cancer), genetic counseling, premarital consultation and examination, pregnancy tests, marriage counseling, preparation of couples for the first child, providing services to unmarried mothers, teaching home economics and nutrition, and providing adoption services."
   },
   {
     "id": 2,
@@ -21,7 +21,7 @@
       "Trench fever"
     ],
     "correctAnswer": 3,
-    "explanation": "• Trench fever is transmitted by body lice and caused by Bartonella quintana.\n• Sandflies transmit Kala-azar, Oriental sore, and Oraya fever (bartonellosis)."
+    "explanation": "• Trench fever is not transmitted by sandflies.\nâ€¢ It is transmitted by lice and caused by Bartonella quintana."
   },
   {
     "id": 3,
@@ -33,7 +33,7 @@
       "ANOVA"
     ],
     "correctAnswer": 0,
-    "explanation": "• Chi-square test is used to test the significance of the difference between two or more proportions or qualitative/nominal variables.\n• The seasonal data expressed as proportions of affected children represents categorical/nominal variables, making the Chi-square test appropriate."
+    "explanation": "• Chi-square test is used to test the significance of the difference between two proportions.\nâ€¢ Analysis of seasonal or cyclic variation of a disease provides the data, which is expressed as proportion of children affected by the disease in various months.\nâ€¢ The chi-square test can be used to compare two or more groups."
   },
   {
     "id": 4,
@@ -45,8 +45,8 @@
       "Variation in variables is more with A than B"
     ],
     "correctAnswer": 1,
-    "explanation": "• Graph A shows data points closer to the line of best fit, indicating a strong positive correlation.\n• Graph B shows scattered data points further away from the line, representing a weaker correlation.",
-    "image": "/images/pyqs/ch93_fig1.png"
+    "explanation": "• The strength of the correlation is more in graph A than in graph B.\nâ€¢ Graphs A and B show a positive correlation between bone marrow density and gestational age.\nâ€¢ In graph A, data points are closer to the line of best fit, indicating strong correlation.\nâ€¢ In graph B, data points are scattered farther away, indicating weak correlation.",
+    "image": "/images/pyqs/ch93_q4.png"
   },
   {
     "id": 5,
@@ -58,7 +58,7 @@
       "If all (A, B, C and D) are correct"
     ],
     "correctAnswer": 1,
-    "explanation": "• Both p-values (0.02 and 0.001) are less than 0.05, meaning both studies are statistically significant and reject the null hypothesis.\n• Study B has a lower p-value, showing greater significance and precision."
+    "explanation": "• Statements A and C are correct.\nâ€¢ The p-values are 0.02 and 0.001, both less than 0.05, rejecting the null hypothesis.\nâ€¢ Study B has a lower p-value, suggesting intervention Y is more significant and precise than intervention X."
   },
   {
     "id": 6,
@@ -70,7 +70,7 @@
       "160"
     ],
     "correctAnswer": 1,
-    "explanation": "• Absolute risk in group A = (36/120) * 100 = 30%\n• Absolute risk in group B = (26/130) * 100 = 20%\n• Absolute Risk Reduction (ARR) = 30% - 20% = 10%\n• Number Needed to Treat (NNT) = 100 / ARR = 100 / 10 = 10."
+    "explanation": "• 10 patients need to be treated with the new drug to avert 1 death.\nâ€¢ Absolute risk rate in group A = (36/120) * 100 = 30%\nâ€¢ Absolute risk rate in group B = (26/130) * 100 = 20%\nâ€¢ Absolute risk reduction (ARR) = 30 - 20 = 10%\nâ€¢ Number needed to treat (NNT) = 100 / ARR = 100 / 10 = 10."
   },
   {
     "id": 7,
@@ -82,7 +82,7 @@
       "Spread awareness about contraception"
     ],
     "correctAnswer": 0,
-    "explanation": "• Preparation of malaria slides is the responsibility of the Health Worker Male (HWM), not an ASHA worker.\n• ASHA duties include health education, facilitating maternal and child health services, accompanying pregnant women to hospitals, and acting as a depot holder for essential supplies."
+    "explanation": "• Preparation of malaria slides is the responsibility of health worker male (HWM), not ASHA.\nâ€¢ ASHA roles include health education, facilitating maternal and child health services, providing primary care for minor ailments, and working with village health committees."
   },
   {
     "id": 8,
@@ -94,7 +94,7 @@
       "It cannot be ascertained from information provided"
     ],
     "correctAnswer": 1,
-    "explanation": "• CV = (SD / Mean) * 100\n• CV of DBP = (11 / 110) * 100 = 10%\n• CV of Vitamin D = (3 / 18) * 100 = 16.67%\n• Therefore, the CV of Vitamin D is greater than the CV of DBP."
+    "explanation": "• The coefficient of variation of vitamin D is more than that of diastolic blood pressure.\nâ€¢ CV of DBP = 100 * (11 / 110) = 10%\nâ€¢ CV of Vitamin D = 100 * (3 / 18) = 16.67%\nâ€¢ Therefore, CV of Vitamin D is higher than DBP."
   },
   {
     "id": 9,
@@ -106,7 +106,7 @@
       "Cross sectional"
     ],
     "correctAnswer": 0,
-    "explanation": "• A prospective cohort study follows groups forward in time from exposure/baseline characteristics to monitor outcomes or variations.\n• Breast milk samples are collected at specific time intervals over several days and analyzed prospectively."
+    "explanation": "• The study of choice is a prospective study.\nâ€¢ Mothers of preterm babies would be followed up and milk samples taken at specific time intervals every day and analyzed prospectively."
   },
   {
     "id": 10,
@@ -118,7 +118,7 @@
       "Measles"
     ],
     "correctAnswer": 2,
-    "explanation": "• Mass immunization/vaccination response is the standard protocol for controlling a poliomyelitis outbreak as per WHO guidelines.\n• Rapid response and supplementary immunization activities are critical components to interrupt poliovirus transmission."
+    "explanation": "• Mass immunization is effective in case of an outbreak of poliomyelitis.\nâ€¢ Rapid response vaccination campaigns and supplementary immunization activities are core components of WHO's polio outbreak response."
   },
   {
     "id": 11,
@@ -130,7 +130,7 @@
       "Pradhan Mantri Surakshit Matritva Abhiyan"
     ],
     "correctAnswer": 0,
-    "explanation": "• The LaQshya initiative was launched by the Government of India specifically for labor room and maternity operation theatre quality improvement."
+    "explanation": "• The Laqshya initiative launched by the government of India refers to labor room quality improvement.\nâ€¢ It aims to improve quality of care in labor rooms and maternity operation theatres to reduce preventable maternal and newborn mortality."
   },
   {
     "id": 12,
@@ -142,8 +142,8 @@
       "x=11+2y"
     ],
     "correctAnswer": 2,
-    "explanation": "• Linear regression follows the equation y = alpha + beta * x, where alpha is the intercept and beta is the slope.\n• The correct equation corresponding to the provided positive correlation graph is y = 11 + 2x.",
-    "image": "/images/pyqs/ch93_fig2.png"
+    "explanation": "• The equation y=11+2x corresponds to the linear regression equation of the form y=alpha + beta * x.\nâ€¢ Here, intercept = 11 and slope = 2, indicating a positive correlation.",
+    "image": "/images/pyqs/ch93_q12.png"
   },
   {
     "id": 13,
@@ -155,7 +155,7 @@
       "Matching"
     ],
     "correctAnswer": 1,
-    "explanation": "• Blinding is used to eliminate bias (such as subject, observer, or investigator bias), not confounding factors.\n• Confounders are removed or controlled using techniques such as randomization, matching, restriction, and stratified randomization."
+    "explanation": "• Blinding does not eliminate confounding factors; it is done to eliminate biases such as subject, observer, or investigator bias.\nâ€¢ Confounders can be removed using randomization, matching, stratification, or restriction."
   },
   {
     "id": 14,
@@ -167,7 +167,8 @@
       "6"
     ],
     "correctAnswer": 0,
-    "explanation": "• A factor is considered a significant risk factor if its Odds Ratio > 1 and the 95% confidence interval does not include 1.0.\n• Early menarche, BRCA mutation, and obesity meet these criteria, totaling 3 risk factors."
+    "explanation": "• 3 risk factors can be ascertained: early menarche, BRCA mutation, and obesity.\nâ€¢ These factors show a positive association with both lower and upper confidence limits > 1, making them statistically significant risk factors.",
+    "image": "/images/pyqs/ch93_q14.png"
   },
   {
     "id": 15,
@@ -179,7 +180,7 @@
       "344"
     ],
     "correctAnswer": 2,
-    "explanation": "• Total live births = Total births - Stillbirths = 456 - 56 = 400.\n• Total infant deaths (under 1 year) = Early neonatal deaths + Post-neonatal/infant deaths = 56 + 34 = 90.\n• IMR = (Number of infant deaths / Total live births) * 1000 = (90 / 400) * 1000 = 225 per 1000 live births."
+    "explanation": "• Infant mortality rate is 225 per 1000 live births.\nâ€¢ Total live births = 456 - 56 = 400.\nâ€¢ Total infant deaths under 1 year = 56 + 34 = 90.\nâ€¢ IMR = (90 * 1000) / 400 = 225."
   },
   {
     "id": 16,
@@ -191,7 +192,7 @@
       "Measure viral markers after 6 weeks"
     ],
     "correctAnswer": 1,
-    "explanation": "• Post-exposure prophylaxis (PEP) for HIV requires triple drug therapy (e.g., tenofovir, lamivudine, and dolutegravir), not monotherapy."
+    "explanation": "• Triple therapy (tenofovir + lamivudine + dolutegravir) is recommended for HIV post-exposure prophylaxis, not monotherapy.\nâ€¢ Washing wounds, baseline testing, and follow-up are correct post-exposure steps."
   },
   {
     "id": 17,
@@ -203,7 +204,7 @@
       "Low volume, low calories"
     ],
     "correctAnswer": 0,
-    "explanation": "• A low-volume feed prevents fluid overload, hyperkalemia, and hyperphosphatemia.\n• A high-calorie feed is essential to combat the risk of malnutrition and wasting seen in end-stage renal disease."
+    "explanation": "• Renal feed in end-stage renal disease should be low volume, high calories.\nâ€¢ Low volume avoids sodium and volume overload, hyperkalemia, and hyperphosphatemia.\nâ€¢ High calories combat malnutrition and wasting."
   },
   {
     "id": 18,
@@ -215,7 +216,7 @@
       "In-depth interview with the healthcare provider"
     ],
     "correctAnswer": 0,
-    "explanation": "• Direct observation using a structured checklist is the most objective and accurate method to evaluate actual injection practices and safety compliance among healthcare workers."
+    "explanation": "• Direct observation with a structured checklist is the best method to evaluate injection practices.\nâ€¢ It allows real-time assessment of sterile single-use devices, correct medications, and safe sharps disposal."
   },
   {
     "id": 19,
@@ -227,7 +228,7 @@
       "A patient with recurrent otitis media"
     ],
     "correctAnswer": 1,
-    "explanation": "• Patients with sickle cell disease suffer from functional hyposplenism due to splenic infarction, increasing their susceptibility to encapsulated organisms like Streptococcus pneumoniae.\n• Pneumococcal polysaccharide vaccine (PPSV-23) is highly beneficial for them."
+    "explanation": "• PPSV-23 vaccine is most beneficial for patients with sickle cell disease.\nâ€¢ Splenic infarction and hyposplenism in sickle cell disease increase risk of encapsulated organism infections like S. pneumoniae."
   },
   {
     "id": 20,
@@ -239,7 +240,7 @@
       "5 doses of vaccine"
     ],
     "correctAnswer": 1,
-    "explanation": "• For a previously immunized individual presenting with a new Category II or III bite > 3 months later, the recommended treatment is 2 doses of anti-rabies vaccine on Days 0 and 3, without rabies immunoglobulin."
+    "explanation": "• He should receive 2 doses of vaccine on days 0 and 3 as he has received prior PEP > 3 months ago.\nâ€¢ Category III bite requires wound washing and 2 doses of intradermal/intramuscular anti-rabies vaccine on days 0 and 3 without immunoglobulins."
   },
   {
     "id": 21,
@@ -251,11 +252,11 @@
       "Filariasis"
     ],
     "correctAnswer": 1,
-    "explanation": "• Vitamin A prophylaxis is administered under the National Immunization Schedule exclusively to children under 5 years, rather than as a community-wide Mass Drug Administration (MDA).\n• MDA is utilized for worm infestation, scabies, and filariasis."
+    "explanation": "• Mass drug administration is not done for vitamin A deficiency.\nâ€¢ Vitamin A is given as mass prophylaxis to children up to 5 years under NIS, whereas treatment doses are given only to deficient individuals.\nâ€¢ MDA is used for scabies, worm infestations, and filariasis."
   },
   {
     "id": 22,
-    "question": "Primary level of prevention for specific protection includes all of the following except:",
+    "question": "Primary level of prevention for specific protection includes all of the following except?",
     "options": [
       "Meningitis prophylaxis in exposed contacts/relatives",
       "Hand washing",
@@ -263,7 +264,7 @@
       "Adding iron to wheat flour"
     ],
     "correctAnswer": 1,
-    "explanation": "• Hand washing is a general health promotion measure rather than a specific protection measure under primary prevention."
+    "explanation": "• Hand washing is a general health measure, not a specific protection measure under primary prevention.\nâ€¢ Vaccination, chemoprophylaxis, and nutrient fortification represent specific protection."
   },
   {
     "id": 23,
@@ -275,7 +276,7 @@
       "3 drug therapy for 6 months"
     ],
     "correctAnswer": 3,
-    "explanation": "• The WHO and updated national guidelines recommend a uniform 3-drug therapy (rifampicin, dapsone, and clofazimine) for 6 months to treat paucibacillary (PB) leprosy."
+    "explanation": "• The latest recommendation is 3 drug therapy for 6 months to treat paucibacillary leprosy.\nâ€¢ The regimen consists of rifampicin, dapsone, and clofazimine."
   },
   {
     "id": 24,
@@ -287,8 +288,8 @@
       "Anaplasma phagocytophilia"
     ],
     "correctAnswer": 1,
-    "explanation": "• The vector shown is a Trombiculid mite, which transmits Orientia tsutsugamushi, the causative agent of scrub typhus.",
-    "image": "/images/pyqs/ch93_fig3.png"
+    "explanation": "• The vector shown (trombiculid mite) transmits Orientia tsutsugamushi.\nâ€¢ Orientia tsutsugamushi is an obligate intracellular bacterium causing scrub typhus.",
+    "image": "/images/pyqs/ch93_q24.png"
   },
   {
     "id": 25,
@@ -300,7 +301,7 @@
       "Abortion after 16 weeks"
     ],
     "correctAnswer": 1,
-    "explanation": "• Perinatal mortality rate includes late fetal deaths (stillbirths) and early neonatal deaths weighing over 1000 grams at birth."
+    "explanation": "• Perinatal mortality rate numerator includes late fetal and early neonatal deaths weighing over 1000 grams at birth.\nâ€¢ It is expressed as a ratio per 1000 live births weighing over 1000 grams."
   },
   {
     "id": 26,
@@ -312,7 +313,7 @@
       "FFP"
     ],
     "correctAnswer": 0,
-    "explanation": "• The primary pathology in dengue is plasma leakage leading to intravascular volume depletion and shock.\n• IV crystalloid fluids are the mainstay and cornerstone of treatment."
+    "explanation": "• IV crystalloids are the mainstay of treatment for dengue with warning signs.\nâ€¢ The primary pathology is plasma leakage causing intravascular volume depletion and shock."
   },
   {
     "id": 27,
@@ -324,6 +325,6 @@
       "After 24hrs from recovery of shock"
     ],
     "correctAnswer": 1,
-    "explanation": "• Criteria for discharge in recovering dengue patients include absence of fever for 24 hours without antipyretics, platelet count > 50,000/cu.mm, return of appetite, adequate urine output, and clinical improvement."
+    "explanation": "• Criteria for discharge include return of appetite, absence of fever for 24 hours without antipyretics, stable platelet count, and adequate urine output.\nâ€¢ Minimum of 2-3 days must pass after recovery from shock."
   }
 ]

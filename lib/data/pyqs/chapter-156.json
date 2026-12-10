@@ -6,10 +6,10 @@
       "Persistently depolarizing at neuromuscular junction",
       "Competitively blocking the binding of ACh to its receptors",
       "Repetitive stimulation of ACh receptors on muscle endplate",
-      "Inhibiting the calcium channels on presynaptic membrane"
+      "Ininhibiting the calcium channels on presynaptic membrane"
     ],
     "correctAnswer": 1,
-    "explanation": "• The curare group of drugs consists of non-depolarizing neuromuscular blocking agents.\n• They act by competitively blocking the binding of acetylcholine (ACh) to its receptors on the postsynaptic membrane.\n• This decreases the effect of ACh, preventing neuronal transmission to the muscle."
+    "explanation": "• The curare group of drugs includes non-depolarizing neuromuscular blocking agents that act by competitively blocking the binding of acetylcholine to its receptors.\n• This leads to a decrease in the effect of acetylcholine and thus, neuronal transmission to the muscle does not occur."
   },
   {
     "id": 2,
@@ -21,7 +21,7 @@
       "Ketamine"
     ],
     "correctAnswer": 0,
-    "explanation": "• Etomidate is a short-acting intravenous anesthetic that does not cause myocardial depression.\n• It is the most cardiac-stable intravenous agent due to its lack of effect on the sympathetic nervous system and baroreceptors.\n• It is the agent of choice in patients with coronary artery disease, cardiomyopathy, and cerebrovascular disease."
+    "explanation": "• Etomidate, a short-acting I.V. anesthetic agent doesn’t cause myocardial depression.\n• Etomidate is the most cardiac stable intravenous agent due to its lack of effect on the sympathetic nervous system and on the function of the baroreceptor.\n• Side effects of Etomidate include highest incidence of nausea and vomiting, superficial thrombophlebitis, pain on injection, and adrenocortical suppression."
   },
   {
     "id": 3,
@@ -33,7 +33,7 @@
       "Nitrous oxide"
     ],
     "correctAnswer": 2,
-    "explanation": "• Desflurane is a highly pungent gas that can cause severe laryngospasm and coughing when used for inhalational induction (incidence up to 50%).\n• It is therefore not used as an induction agent and is reserved for maintenance of anesthesia.\n• Sevoflurane is the preferred inhalational agent for pediatric induction due to its pleasant odor and non-pungent nature."
+    "explanation": "• Desflurane is a highly pungent gas and can produce laryngospasm if used for inhalational induction, with an incidence of almost 50%.\n• Sevoflurane is the preferred inhalational agent for induction in the pediatric age group due to less frequent cardiovascular depression."
   },
   {
     "id": 4,
@@ -45,7 +45,7 @@
       "Thiopentone"
     ],
     "correctAnswer": 0,
-    "explanation": "• Ketamine does not elicit pain on injection and instead provides profound analgesia.\n• Propofol (lipid emulsion), etomidate, and thiopentone (at concentrations > 2.5%) are commonly associated with varying degrees of pain on injection and venous irritation."
+    "explanation": "• Ketamine does not elicit pain on injection, instead produces profound analgesia.\n• Propofol is formulated as a lipid emulsion which causes pain on injection.\n• Thiopentone at a concentration greater than 2.5% can produce pain on injection and venous thrombosis."
   },
   {
     "id": 5,
@@ -57,7 +57,7 @@
       "Bispectral index"
     ],
     "correctAnswer": 3,
-    "explanation": "• The bispectral index (BIS) is the most commonly used processed EEG parameter to monitor the depth of anesthesia.\n• Middle latency auditory evoked potential is noted to be the most sensitive indicator for evaluating anesthetic depth."
+    "explanation": "• The bispectral index is the most commonly used method to monitor the depth of anesthesia.\n• Middle latency auditory evoked potential is the most sensitive indicator to evaluate the depth of anesthesia."
   },
   {
     "id": 6,
@@ -69,7 +69,7 @@
       "Amount of inspired oxygen"
     ],
     "correctAnswer": 0,
-    "explanation": "• The image depicts a pulse oximeter, which is used for non-invasive monitoring of pulse rate and oxygen saturation (SpO2) of arterial blood.\n• It works by measuring the relative light absorption of oxyhemoglobin and deoxyhemoglobin using red and infrared wavelengths.",
-    "image": "/images/pyqs/ch156_fig1.png"
+    "explanation": "• The given image depicts a pulse oximeter used for monitoring pulse rate and oxygen saturation.\n• It assesses the relative absorption of red and infrared light by oxyhemoglobin and deoxyhemoglobin.\n• It does not measure absolute content or partial pressures of oxygen or carbon dioxide.",
+    "image": "/images/pyqs/ch156_q6.png"
   }
 ]

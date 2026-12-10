@@ -9,7 +9,7 @@
       "To rehabilitate following a disaster"
     ],
     "correctAnswer": 2,
-    "explanation": "• Triage is carried out at the site of a disaster to determine the priority for immediate medical attention, transportation, and hospital admission.\n• Its objective is to provide maximum benefit to the largest number of injured individuals in a disaster situation.\n• It involves rapid classification into four color-coded categories: Red (high priority), Yellow (medium priority), Green (ambulatory/low priority), and Black (dead/moribund)."
+    "explanation": "• Triage is used to classify the priority of treatment.\n• It is carried out at the site of a disaster to determine priority for immediate medical attention, transportation, and hospital admission.\n• Commonly uses a four-colour code: Red (High priority), Yellow (Medium priority), Green (Ambulatory), and Black (Dead or moribund)."
   },
   {
     "id": 2,
@@ -21,7 +21,7 @@
       "1-D,2-C,3-A,4-B"
     ],
     "correctAnswer": 2,
-    "explanation": "• Hirschsprung's disease is diagnosed using rectal biopsy.\n• Posterior urethral valve is investigated using micturition cystourethrogram (MCUG).\n• Choledochal cyst is evaluated using MRCP.\n• Intussusception is diagnosed using a CT scan."
+    "explanation": "• Hirschsprung's disease corresponds to Rectal biopsy (1-C).\n• Posterior urethral valve corresponds to Micturating cystourethrogram (2-D).\n• Choledochal cyst corresponds to MRCP (3-A).\n• Intussusception corresponds to CT scan (4-B)."
   },
   {
     "id": 3,
@@ -33,7 +33,7 @@
       "1, 2, 3 and 4"
     ],
     "correctAnswer": 2,
-    "explanation": "• The clinical presentation of hematuria and a ballotable mass in a young child strongly suggests Wilms tumor (nephroblastoma).\n• CECT abdomen and USG with Doppler are essential to delineate tumor extent, renal vein thrombosis, and metastasis.\n• VMA (vanillylmandelic acid) is measured to rule out neuroblastoma, an important differential diagnosis.\n• Biopsy is generally discouraged to avoid tumor upstaging and seeding."
+    "explanation": "• Clinical features of hematuria and ballotable renal mass suggest Wilms tumor in a 3-year-old child.\n• CECT abdomen is used to identify tumor extent, contralateral kidney integrity, and metastasis.\n• PET/CT is helpful to identify regional spread.\n• Biopsy is discouraged due to risk of disease upstaging.\n• 24-hour urinary vanillyl mandelic acid is measured to exclude neuroblastoma."
   },
   {
     "id": 4,
@@ -45,7 +45,7 @@
       "Repeat tumor markers"
     ],
     "correctAnswer": 2,
-    "explanation": "• The presentation and high AFP strongly suggest a non-seminomatous germ cell tumor (NSGCT).\n• High inguinal orchidectomy is the standard treatment and next best step; scrotal biopsy or FNAC are contraindicated due to the risk of tumor spillage and scrotal upstaging.\n• Preoperative USG of the testis is mandatory, but when not available among options, high inguinal orchidectomy is correct."
+    "explanation": "• Clinical features and elevated AFP suggest a non-seminomatous germ cell tumor (NSGCT).\n• High inguinal orchidectomy is the gold standard primary treatment.\n• FNAC and trucut biopsy are strictly contraindicated due to the risk of scrotal seeding and upstaging."
   },
   {
     "id": 5,
@@ -57,7 +57,7 @@
       "ERCP and T-tube placement"
     ],
     "correctAnswer": 1,
-    "explanation": "• A fluid collection in the right sub-hepatic space following cholecystectomy suggests a bile leak or biloma.\n• Since the patient presents more than 48 hours post-op, the first line of management is USG-guided pigtail catheter drainage along with broad-spectrum antibiotics."
+    "explanation": "• Presentation with abdominal pain and sub-hepatic fluid collection post-cholecystectomy indicates a bile duct injury or bile leak.\n• For patients presenting >48 hours post-op, percutaneous drainage of periportal collections using a USG-guided pigtail catheter is the next best step.\n• ERCP is both diagnostic and therapeutic, especially if a cystic-duct leak is suspected."
   },
   {
     "id": 6,
@@ -69,8 +69,8 @@
       "Mathew needle"
     ],
     "correctAnswer": 0,
-    "explanation": "• The Veress needle is a spring-loaded instrument used to safely puncture the peritoneum and insufflate the abdomen with carbon dioxide for laparoscopy.",
-    "image": "/images/pyqs/ch233_fig1.png"
+    "explanation": "• The instrument shown is the Veress needle used for peritoneal insufflation during laparoscopy.\n• Introduced via the umbilicus, it features a spring-loaded blunt inner stylet that retracts when passing through the abdominal wall.",
+    "image": "/images/pyqs/ch233_q6.png"
   },
   {
     "id": 7,
@@ -82,7 +82,7 @@
       "Wait for bladder to fill and urge to urinate"
     ],
     "correctAnswer": 3,
-    "explanation": "• Blood at the meatus and perineal bruising following a straddle injury indicate a bulbar urethral injury.\n• Catheterization is contraindicated when urethral injury is suspected. When the bladder is not palpable initially, management is to wait for the bladder to fill and then drain urine via a suprapubic catheter."
+    "explanation": "• Findings indicate a bulbar urethral injury (straddle injury).\n• Since the bladder is not palpable, the best approach is to wait for the bladder to fill and the urge to urinate to occur.\n• Once full, urine should be drained using a suprapubic catheter; instrumentation via Foley's catheter is contraindicated."
   },
   {
     "id": 8,
@@ -94,7 +94,7 @@
       "Eyes-3, Verbal-NT, Motor-6"
     ],
     "correctAnswer": 3,
-    "explanation": "• Eye opening to verbal command scores 3.\n• Verbal response cannot be tested (NT) due to mechanical ventilation/endotracheal intubation.\n• Spontaneous movement of all limbs scores 6 for motor response.\n• Total GCS score is not recorded as one component is non-testable (recorded as E3, NT, M6)."
+    "explanation": "• Eye opening to verbal command scores 3.\n• Verbal response is non-testable (NT) due to endotracheal intubation/mechanical ventilation.\n• Spontaneous movement of all four limbs scores 6 for motor response."
   },
   {
     "id": 9,
@@ -106,8 +106,8 @@
       "20"
     ],
     "correctAnswer": 2,
-    "explanation": "• Standard color-coding for IV cannulas defines green as an 18-gauge (18G) cannula.",
-    "image": "/images/pyqs/ch233_fig2.png"
+    "explanation": "• The green intravenous cannula corresponds to an 18G size.",
+    "image": "/images/pyqs/ch233_q9.png"
   },
   {
     "id": 10,
@@ -119,7 +119,7 @@
       "Trastuzumab therapy"
     ],
     "correctAnswer": 0,
-    "explanation": "• Using the USC/VNPI (Van Nuys Prognostic Index) scoring system for DCIS: Tumor size (4cm = score 2), margin clearance (10mm = score 1), high nuclear grade with necrosis (score 3), and age (55 years = score 2).\n• Total score is 8, which indicates that adjuvant radiotherapy is required following breast conservation surgery."
+    "explanation": "• Assessed using the USC/Van Nuys Prognostic Index (USC/VNPI).\n• Tumor size 4 cm = score 2; margin clearance 10 mm = score 1; high nuclear grade with necrosis = score 3; age 55 = score 2.\n• Total score is 8, indicating that adjuvant radiotherapy is required after breast conservation surgery."
   },
   {
     "id": 11,
@@ -131,7 +131,7 @@
       "Laparoscopic cholecystectomy"
     ],
     "correctAnswer": 0,
-    "explanation": "• A dilated CBD (>8 mm) combined with gallstones and elevated cholestatic enzymes (ALP, GGT) suggests choledocholithiasis.\n• MRCP is the non-invasive investigation of choice to confirm CBD stones before therapeutic intervention."
+    "explanation": "• Dilated CBD (>8 mm) with gallstones and elevated ALP strongly indicates choledocholithiasis.\n• MRCP is the preferred non-invasive imaging modality of choice to confirm CBD stones when bilirubin is normal and anatomy needs precise visualization.\n• ERCP is reserved for therapeutic intervention."
   },
   {
     "id": 12,
@@ -143,7 +143,7 @@
       "90 degrees"
     ],
     "correctAnswer": 3,
-    "explanation": "• In the interrupted suturing technique, the needle must enter and exit the skin perpendicularly at an angle of 90 degrees (right angles) to ensure optimal tissue apposition and prevent tissue strangulation."
+    "explanation": "• In the interrupted suture technique, the needle must enter and exit the skin at a 90-degree angle (right angles) to the tissue surface."
   },
   {
     "id": 13,
@@ -155,8 +155,8 @@
       "Intestinal obstruction"
     ],
     "correctAnswer": 1,
-    "explanation": "• The history of penetrating abdominal trauma and clinical signs of peritonitis along with free gas under the diaphragm on erect abdominal radiography indicates a hollow viscus perforation.",
-    "image": "/images/pyqs/ch233_fig3.png"
+    "explanation": "• History of penetrating trauma with abdominal pain and an erect abdominal radiograph showing free gas under the diaphragm confirms hollow viscus perforation.\n• Requires emergency exploratory laparotomy.",
+    "image": "/images/pyqs/ch233_q13.png"
   },
   {
     "id": 14,
@@ -168,7 +168,7 @@
       "Repair with saphenous vein patch"
     ],
     "correctAnswer": 1,
-    "explanation": "• For a long tear or segmental defect in an extremity artery where primary end-to-end anastomosis cannot be performed without tension, an interposition graft using the great saphenous vein is the treatment of choice."
+    "explanation": "• A 3.5 cm long tear requires an interposition graft due to tension limitations for direct end-to-end anastomosis.\n• The great saphenous vein is the most desirable graft due to comparable elasticity, matched caliber, and low thrombogenicity."
   },
   {
     "id": 15,
@@ -180,12 +180,12 @@
       "Epidural anaesthesia"
     ],
     "correctAnswer": 1,
-    "explanation": "• The chest X-ray shows herniation of bowel loops into the chest cavity, indicative of a traumatic diaphragmatic hernia.\n• Chest tube insertion is strictly contraindicated in diaphragmatic hernia due to the high risk of puncturing the herniated abdominal viscera.",
-    "image": "/images/pyqs/ch233_fig4.png"
+    "explanation": "• Radiograph shows diaphragmatic hernia following blunt trauma.\n• Chest tube insertion is strictly contraindicated because it can directly injure herniated bowel loops present in the thoracic cavity.",
+    "image": "/images/pyqs/ch233_q15.png"
   },
   {
     "id": 16,
-    "question": "A patient was received in the casualty following a road traffic accident. His BP was 90/60 mmHg and his pulse rate was 120/min. The emergency room physician asked you to replace the fluid loss in this patient. What is the maximum flow rate of fluid with the IV cannula given in the image?",
+    "question": "A patient was received in the casualty following a road traffic accident. His BP was 90/60 mmHg and his pulse rate was 120/min. The emergency room physician asked you to replace the fluid loss in this patient. What is the maximum flow rate of fluid with the IV canula given in the image?",
     "options": [
       "86ml/ min",
       "96ml/ min",
@@ -193,8 +193,8 @@
       "63 ml/ min"
     ],
     "correctAnswer": 2,
-    "explanation": "• The green IV cannula shown corresponds to an 18G cannula.\n• An 18G cannula has a maximum flow rate of approximately 103 ml/min.",
-    "image": "/images/pyqs/ch233_fig5.png"
+    "explanation": "• The green IV cannula shown is an 18G cannula.\n• An 18G peripheral intravenous cannula has a maximum flow rate of approximately 103 ml/min.",
+    "image": "/images/pyqs/ch233_q16.png"
   },
   {
     "id": 17,
@@ -206,7 +206,7 @@
       "Ureterocele"
     ],
     "correctAnswer": 0,
-    "explanation": "• Posterior urethral valve (PUV) is the most common cause of congenital bladder outlet obstruction in newborn male infants."
+    "explanation": "• Posterior urethral valve (PUV) is a congenital membranous fold in the posterior urethra and the most common cause of bladder outlet obstruction in newborn males.\n• Diagnosed via micturating cystourethrography showing a dilated posterior urethra."
   },
   {
     "id": 18,
@@ -218,7 +218,7 @@
       "1, 2, 3 and 4"
     ],
     "correctAnswer": 3,
-    "explanation": "• Right and left colon cancers present differently (right side presents with anemia/mass, left side presents with obstruction/changes in bowel habits).\n• Both sporadic and hereditary forms exist, and genetic testing aids early diagnosis.\n• Metformin reduces cancer risk via inhibition of aerobic glycolysis.\n• The liver is the most common site of distant metastasis via the portal system."
+    "explanation": "• Right and left colon cancers present differently (obstruction vs anemia/mass).\n• Most are sporadic, but familial genetic testing helps early diagnosis.\n• Metformin reduces colorectal cancer risk by inhibiting aerobic glycolysis.\n• Liver is the most frequent site of distant metastasis via the portal venous system."
   },
   {
     "id": 19,
@@ -230,7 +230,7 @@
       "To confirm definitive diagnosis immediately in all cases"
     ],
     "correctAnswer": 3,
-    "explanation": "• Frozen section is useful for intraoperative evaluation of sentinel lymph nodes, margin positivity, and identifying nodal metastasis.\n• It is not suitable for giving a definitive diagnosis in all cases due to potential processing and technical limitations."
+    "explanation": "• Frozen section helps assess sentinel lymph nodes and margin status during breast-conserving surgery.\n• It is not suitable or reliable for providing a definitive final diagnosis in all breast cancer cases due to technical processing limitations."
   },
   {
     "id": 20,
@@ -242,7 +242,7 @@
       "1,2,4,5"
     ],
     "correctAnswer": 0,
-    "explanation": "• Reynold's pentad consists of Charcot's triad (fever, RUQ abdominal pain, jaundice) plus hypotension and altered mental status.\n• Items 1, 2, 3, and 4 alongside abdominal pain make up the pentad."
+    "explanation": "• Charcot's triad includes fever, right upper quadrant abdominal pain, and jaundice.\n• Reynold's pentad adds hypotension and altered mental status to Charcot's triad to indicate severe suppurative cholangitis."
   },
   {
     "id": 21,
@@ -254,8 +254,8 @@
       "Semi closed"
     ],
     "correctAnswer": 1,
-    "explanation": "• The Romo Vac drain depicted is a closed suction drain commonly used after modified radical mastectomy to prevent seroma formation by applying continuous negative suction.",
-    "image": "/images/pyqs/ch233_fig6.png"
+    "explanation": "• The Romo Vac drain shown is a closed negative-suction drain.\n• Commonly used following modified radical mastectomy to prevent seroma formation in the subcutaneous dead space.",
+    "image": "/images/pyqs/ch233_q21.png"
   },
   {
     "id": 22,
@@ -267,7 +267,7 @@
       "1 and 2 only"
     ],
     "correctAnswer": 2,
-    "explanation": "• HCC incidence is rising globally due to viral hepatitis and metabolic disorders like NAFLD/NASH.\n• Transarterial chemoembolization (TACE) is used for multinodular intermediate-stage HCC.\n• Lenvatinib and sorafenib are approved first-line systemic therapies for advanced HCC."
+    "explanation": "• Transarterial chemoembolization (TACE) is used for multinodular intermediate-stage HCC.\n• The global incidence of HCC is increasing.\n• NASH and NAFLD associated with obesity are recognized risk factors for HCC."
   },
   {
     "id": 23,
@@ -279,7 +279,7 @@
       "Endoscopic retrograde cholangiopancreatography"
     ],
     "correctAnswer": 0,
-    "explanation": "• Magnetic resonance cholangiopancreatography (MRCP) is a non-invasive, highly sensitive and specific imaging modality of choice to visualize the biliary tree and determine the exact site and cause of biliary obstruction."
+    "explanation": "• MRI/MRCP is highly sensitive and non-invasive for localizing biliary obstruction and evaluating CBD stones or strictures.\n• ERCP is primarily reserved for therapeutic interventions when stone extraction or sphincterotomy is planned."
   },
   {
     "id": 24,
@@ -291,7 +291,7 @@
       "Incontinence during intercourse"
     ],
     "correctAnswer": 3,
-    "explanation": "• Lower urinary tract symptoms (LUTS) include storage, voiding, and post-micturitional symptoms.\n• Incontinence during intercourse is a sexual dysfunction symptom, not a standard lower urinary tract symptom."
+    "explanation": "• Lower urinary tract symptoms (LUTS) include storage, voiding, and post-micturitional symptoms.\n• Sudden urge (urgency), nocturnal enuresis (sleep incontinence), and stress incontinence (coughing) are recognized LUTS.\n• Incontinence during intercourse is not classified as a lower urinary tract symptom."
   },
   {
     "id": 25,
@@ -303,7 +303,7 @@
       "All of the above"
     ],
     "correctAnswer": 1,
-    "explanation": "• An immunohistochemistry (IHC) score of 2+ for Her2/neu is considered equivocal.\n• Reflex testing with Fluorescence in-situ hybridization (FISH) is mandatory to confirm gene amplification and clarify HER2 status in 2+ equivocal cases."
+    "explanation": "• HER2/neu IHC score of 0 to 1+ is negative, and 3+ is positive.\n• An IHC score of 2+ is equivocal, necessitating reflex testing using Fluorescence In Situ Hybridization (FISH) to confirm gene amplification."
   },
   {
     "id": 26,
@@ -315,7 +315,7 @@
       "Neo-adjuvant chemotherapy"
     ],
     "correctAnswer": 0,
-    "explanation": "• Low-grade, small non-muscle-invasive bladder cancers (NMIBC) are primarily managed with Transurethral Resection of the Bladder Tumor (TURBT) for diagnosis, staging, and initial treatment."
+    "explanation": "• Low-grade non-muscle invasive bladder cancer (NMIBC) is ideally managed initially with transurethral resection of the bladder tumor (TURBT) for staging and treatment.\n• Intravesical therapy may follow depending on risk stratification."
   },
   {
     "id": 27,
@@ -327,7 +327,7 @@
       "1, 3, 4"
     ],
     "correctAnswer": 3,
-    "explanation": "• Mammography lowers breast cancer mortality (Statement 1).\n• Visual inspection is widely used for oral cancer screening in target tobacco/alcohol users (Statement 3).\n• Pap smear and HPV co-testing are established cervical cancer screening methods (Statement 4).\n• Regular colorectal screening guidelines vary, making statement 2 inconsistent with standard single-answer choices."
+    "explanation": "• Mammography screening lowers breast cancer mortality.\n• Visual inspection of the oral cavity is a cost-effective screening tool for oral cancer.\n• Pap smear is an established screening test for cervical cancer."
   },
   {
     "id": 28,
@@ -339,7 +339,7 @@
       "Angle of mouth to ear lobule to umbilicus"
     ],
     "correctAnswer": 0,
-    "explanation": "• The correct and standard NEX (Nose-Ear-Xiphisternum) method measures from the tip of the nose to the ear lobule and then down to the xiphisternum."
+    "explanation": "• The NEX method is the standard approach for measuring a nasogastric tube (Ryle's tube).\n• Measured from the tip of the nose to the ear lobule, and then down to the xiphisternum."
   },
   {
     "id": 29,
@@ -351,6 +351,6 @@
       "1, 2, 4"
     ],
     "correctAnswer": 2,
-    "explanation": "• Converting a gridiron (McBurney's) incision to a Rutherford Morrison incision involves cutting the muscle fibers of the anterior abdominal wall.\n• The muscles cut are the external oblique, internal oblique, and transversus abdominis muscles."
+    "explanation": "• Converting a gridiron (McBurney's) incision to a Rutherford Morrison incision involves extending it upward and laterally.\n• This requires dividing the external oblique, internal oblique, and transversus abdominis muscle layers."
   }
 ]

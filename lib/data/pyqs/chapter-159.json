@@ -9,7 +9,7 @@
       "Rocuronium"
     ],
     "correctAnswer": 1,
-    "explanation": "• The clinical scenario describes malignant hyperthermia triggered by volatile anesthetics (halothane) and depolarizing muscle relaxants.\n• Suxamethonium (succinylcholine) is a depolarizing muscle relaxant known to trigger malignant hyperthermia in susceptible individuals.\n• It causes unregulated calcium release from the sarcoplasmic reticulum via mutated ryanodine receptors (RYR1), leading to hypermetabolism, sustained muscle contraction, lactic acidosis, and hyperthermia.\n• Non-depolarizing muscle relaxants like D-curare, cis-atracurium, and rocuronium are not implicated."
+    "explanation": "• The given clinical scenario of a patient being operated under halothane, developing hyperthermia and muscle rigidity is suggestive of an episode of malignant hyperthermia.\n• The drug most likely implicating/causing this condition is suxamethonium (succinylcholine).\n• Suxamethonium is a peripherally acting depolarizing muscle relaxant, commonly administered during the induction of anesthesia to relax muscles of the jaw, neck, and airway and thereby facilitate laryngoscopy and endotracheal intubation.\n• Malignant hyperthermia is a rare genetic hypermetabolic muscle disease occurring due to mutation of the ryanodine receptor (Ryr 1) gene located on chromosome 19.\n• Dantrolene sodium is the drug of choice for treatment, given at a dose of 2.5 mg/kg intravenously."
   },
   {
     "id": 2,
@@ -21,7 +21,7 @@
       "Chest rise"
     ],
     "correctAnswer": 2,
-    "explanation": "• End-tidal CO2 concentration assessed by capnography is the most sensitive, reliable, and gold standard method to confirm proper endotracheal tube placement.\n• A normal CO2 waveform for at least three consecutive breaths ensures tracheal rather than esophageal intubation.\n• While auscultation, chest rise, and chest X-ray are supportive, capnography provides immediate real-time verification."
+    "explanation": "• The best method to confirm the position of the endotracheal tube is the end-tidal CO2 concentration assessed by capnography.\n• Capnography is a non-invasive method of measurement and graphical display of partial pressure of carbon dioxide (CO2) in exhaled breath.\n• It is the most reliable and sensitive indicator of endotracheal tube placement, indicated by a normal CO2 waveform for at least three breaths.\n• Other supportive signs include symmetrical chest rise and equal bilateral breath sounds.\n• The most sensitive and earliest indicator of malignant hyperthermia is a persistent increase in ETCO2."
   },
   {
     "id": 3,
@@ -33,8 +33,8 @@
       "In line manual stabilisation"
     ],
     "correctAnswer": 0,
-    "explanation": "• The image depicts the head-tilt chin-lift maneuver, which is fundamental in emergency airway management to relieve upper airway obstruction caused by the tongue or epiglottis falling backward.\n• It is performed by applying posterior pressure on the forehead while lifting the anterior mandible.\n• This maneuver is strictly contraindicated in patients with suspected cervical spine trauma, where jaw-thrust or manual in-line stabilization must be used instead.",
-    "image": "/images/pyqs/ch159_fig1.png"
+    "explanation": "• The maneuver being performed in the given image is that of head-tilt chin-lift, an important technique in emergency airway management to open up the airway.\n• One hand is placed on the patient’s forehead applying pressure to tilt the head back, while the chin is lifted with the fingers of the opposite hand.\n• This causes cervical flexion with an atlantooccipital extension (sniffing position) to lift the tongue from the back of the throat.\n• Head-tilt chin-lift should not be performed in a patient with suspected cervical injury.\n• Jaw thrust can be safely performed in patients with cervical injury.",
+    "image": "/images/pyqs/ch159_q3.png"
   },
   {
     "id": 4,
@@ -46,7 +46,7 @@
       "Pia mater"
     ],
     "correctAnswer": 2,
-    "explanation": "• During a lumbar puncture, the spinal needle successively pierces the skin, subcutaneous tissue, supraspinous ligament, interspinous ligament, ligamentum flavum, epidural space, dura mater, and finally the arachnoid membrane.\n• Piercing the arachnoid membrane enters the subarachnoid space (lumbar cistern), allowing cerebrospinal fluid (CSF) collection.\n• Therefore, the arachnoid membrane is the final structure pierced before entering the CSF-filled cistern."
+    "explanation": "• The arachnoid membrane is the last structure you will pierce while performing a lumbar puncture, just before entering the lumbar cistern (subarachnoid space).\n• The sequence of structures pierced during a lumbar puncture to reach the subarachnoid space includes skin, subcutaneous tissue, supraspinous ligament, interspinous ligament, ligamentum flavum, dura mater, and arachnoid membrane.\n• Lumbar puncture is usually performed at the L3-L4 space in adults to avoid trauma to the spinal cord.\n• Post-dural puncture headache (PDPH) is a common complication occurring due to loss of CSF through the dura."
   },
   {
     "id": 5,
@@ -58,6 +58,6 @@
       "CPR with calcium"
     ],
     "correctAnswer": 0,
-    "explanation": "• Sudden unresponsiveness and loss of pulse following regional bupivacaine injection indicate severe bupivacaine-induced cardiotoxicity from accidental intravascular injection.\n• Bupivacaine is highly cardiotoxic, depressing cardiac sodium channels and leading to arrhythmias or asystole.\n• Immediate management requires standard cardiopulmonary resuscitation (CPR) combined with a rapid intravenous bolus of 20% lipid emulsion (lipid sink theory), which absorbs the lipophilic local anesthetic from tissues."
+    "explanation": "• The clinical picture of an unresponsive patient with an absent pulse following bupivacaine administration is due to bupivacaine-induced cardiotoxicity from accidental intravascular injection.\n• Bupivacaine is the most cardiotoxic long-acting local anesthetic, depressing myocardial contractility and rapid depolarization in Purkinje fibers.\n• Initial management includes immediate cardiopulmonary resuscitation (CPR) and ACLS protocol.\n• Intralipid therapy (20% lipid emulsion) should be promptly initiated following CPR based on the lipid sink theory, which removes lipophilic drugs from affected tissues.\n• A rapid bolus of 20% intralipid IV (1.5 mL/kg) is administered without delay, followed by an infusion."
   }
 ]

@@ -9,8 +9,8 @@
       "Cellulitis"
     ],
     "correctAnswer": 0,
-    "explanation": "• Generalized swelling of the arm following breast carcinoma surgery indicates post-mastectomy lymphedema caused by impaired lymphatic drainage from axillary lymph node dissection and radiotherapy.\n• Clinical signs include limb swelling, heaviness, tightness, numbness, and reduced mobility.\n• The difference in arm girth >2 cm compared to the normal limb is a diagnostic criterion.\n• Management includes limb elevation, compression stockings, pneumatic devices, and manual lymphatic drainage.",
-    "image": "/images/pyqs/ch234_fig1.png"
+    "explanation": "• The generalized swelling of the left arm of the patient post-surgery for breast carcinoma is suggestive of post-mastectomy lymphedema.\n• Lymphoedema occurs when interstitial fluid accumulates due to defective lymphatic drainage, a common complication of breast cancer treatment involving axillary lymph node dissection and radiotherapy.\n• Diagnosis is predominantly clinical; girth of the affected arm >2 centimetres than the normal limb, a 200-mL or more increase in limb volume, or a 5% or greater limb volume change are diagnostic criteria.\n• Management includes limb elevation, elastic arm stockings, pneumatic compression devices, manual lymphatic drainage (MLD), and surgical options like lymphaticovenular anastomosis or liposuction.\n• Stewart-Treves syndrome refers to lymphangiosarcoma seen in chronic long-standing lymphedema following mastectomy (>10 years).",
+    "image": "/images/pyqs/ch234_q1.png"
   },
   {
     "id": 2,
@@ -22,8 +22,8 @@
       "Compulsory urinary diversion is performed"
     ],
     "correctAnswer": 1,
-    "explanation": "• The clinical picture of extensive perineal soft tissue destruction with intact testes is Fournier's gangrene, a necrotizing fasciitis of the perineal, genital, and perianal regions.\n• It is typically a polymicrobial infection involving both aerobic and anaerobic flora.\n• Pathogenesis involves obliterative endarteritis of subcutaneous arterioles.\n• Management is an emergency requiring aggressive surgical debridement and broad-spectrum antibiotics, while the testes are usually spared.",
-    "image": "/images/pyqs/ch234_fig2.png"
+    "explanation": "• The given image of extensive perineal soft tissue destruction with intact testis is suggestive of Fournier's gangrene, which is a mixed flora aerobic and anaerobic infection.\n• Fournier's gangrene is a type of necrotizing fasciitis of the perineum, external genitalia, and perianal region.\n• Pathogenesis is due to the obliteration of arterioles supplying the scrotal skin caused by fulminating subcutaneous polybacterial infection; the testis is usually not affected.\n• Management is a surgical emergency requiring urgent surgical debridement, skin grafting in later stages, and broad-spectrum antibiotics.",
+    "image": "/images/pyqs/ch234_q2.png"
   },
   {
     "id": 3,
@@ -35,7 +35,8 @@
       "Soft tissue calcification in the neck"
     ],
     "correctAnswer": 1,
-    "explanation": "• A circular homogeneous opacity in the neck region on AP and lateral X-rays with dysphagia points to an esophageal foreign body (coin).\n• Coins in the esophagus lie in the coronal plane, showing the flat surface on AP view and the edge on the lateral view.\n• Management requires endoscopic removal, which should be done urgently for symptomatic obstructions or disc batteries."
+    "explanation": "• The clinical picture of the child presenting with difficulty in swallowing and chest X-rays showing a circular homogenous opacity in the neck region suggests a foreign body (coin) lodged in the esophagus.\n• The flat surface of a coin is seen on the AP view and the edge on the lateral view, indicating orientation in the coronal plane which occurs when lodged in the esophagus.\n• Initial symptoms include choking, gagging, coughing, excessive salivation, and dysphagia.\n• Endoscopic removal is the procedure of choice, performed immediately for esophageal obstruction, disk batteries, and sharp objects.",
+    "image": "/images/pyqs/ch234_q3.png"
   },
   {
     "id": 4,
@@ -47,7 +48,7 @@
       "Active surveillance"
     ],
     "correctAnswer": 3,
-    "explanation": "• Low-risk prostate carcinoma is defined by a Gleason score of 6, early-stage disease (T1c), small tumor volume on biopsy, and PSA <10 ng/mL.\n• The management of choice for low-risk prostate cancer in elderly patients is active surveillance.\n• Active surveillance protocol includes digital rectal examination and PSA monitoring every 3-6 months along with periodic repeat prostate biopsies."
+    "explanation": "• A 75-year-old man with low PSA (<10 ng/ml), Gleason score of 6, and a small tumor focus has low-risk prostatic carcinoma.\n• Active surveillance is indicated for low-risk prostate cancer in patients older than 70 years.\n• Active surveillance protocols include digital rectal examination and PSA monitoring every 3 to 6 months, with TRUS-guided prostate biopsies every 1 to 3 years."
   },
   {
     "id": 5,
@@ -59,7 +60,8 @@
       "Schistosomiasis"
     ],
     "correctAnswer": 1,
-    "explanation": "• The cystoprostatectomy gross specimen shows a large, fungating tumor involving the entire urinary bladder wall with unaffected prostate lobes, characteristic of bladder carcinoma.\n• The most common symptom of bladder carcinoma is painless gross hematuria.\n• Non-muscle-invasive bladder cancer is managed by TURBT and intravesical chemotherapy/immunotherapy, whereas muscle-invasive cancer requires radical cystectomy."
+    "explanation": "• The cystoprostatectomy specimen shows a large, fungating growth from the bladder wall involving the entire bladder, characteristic of bladder carcinoma.\n• Clinical features include painless gross hematuria, increased frequency, and discomfort during urination.\n• Management depends on muscle invasion status, involving TURBT with intravesical chemotherapy/BCG for non-muscle invasive cancer, and radical cystectomy with urinary diversion for muscle-invasive cancer.",
+    "image": "/images/pyqs/ch234_q5.png"
   },
   {
     "id": 6,
@@ -71,19 +73,20 @@
       "Emergency laparotomy"
     ],
     "correctAnswer": 0,
-    "explanation": "• Abdominal pain and tenderness in the lumbar region following blunt trauma suggests renal trauma.\n• Contrast-enhanced CT (CECT) scan is the investigation of choice for staging and evaluating renal injuries in a hemodynamically stable patient.\n• Blunt trauma is largely managed conservatively unless there are absolute indications like massive hemorrhage, renal pedicle avulsion, or expanding hematoma."
+    "explanation": "• Abdominal pain and left lumbar region tenderness following a road traffic accident suggest blunt renal trauma in a hemodynamically stable child.\n• Contrast-enhanced CT (CECT) scan is the investigation of choice to assess the extent of injury, lacerations, extravasation, and surrounding hemorrhage.\n• Conservative treatment is successful in most blunt trauma cases, whereas absolute surgical indications include massive hemorrhage, renal pedicle avulsion, and expanding retroperitoneal hematoma."
   },
   {
     "id": 7,
     "question": "A patient with rectal prolapse underwent surgery. The postoperative image is given below. Identify the procedure.",
     "options": [
-      "Stapled hemorrhoidopexy",
+      "Stapled hemorroidopexy",
       "Well's procedure",
       "Thiersch wiring",
       "Altemeier repair"
     ],
     "correctAnswer": 2,
-    "explanation": "• The postoperative image shows a purse-string suture around the anal canal, which is characteristic of Thiersch wiring for rectal prolapse.\n• Thiersch wiring involves placing a steel wire, nylon, or silicone tape around the anal canal to mechanically narrow it.\n• It is rarely performed currently due to complications like chronic perineal sepsis, anal stenosis, and obstructed defecation."
+    "explanation": "• The postoperative image showing a purse-string suture is suggestive of Thiersch wiring for rectal prolapse.\n• In Thiersch's wiring, a steel wire or a silastic/nylon tape is placed around the anal canal.\n• It is rarely done now due to postoperative complications like chronic perineal sepsis, anal stenosis, and obstructed defecation.",
+    "image": "/images/pyqs/ch234_q7.png"
   },
   {
     "id": 8,
@@ -95,7 +98,7 @@
       "Suprapubic cystostomy"
     ],
     "correctAnswer": 1,
-    "explanation": "• Blood at the urethral meatus following a road traffic accident is a hallmark of urethral injury.\n• Initial management includes observation (wait and watch) alongside analgesia and antibiotics, avoiding routine catheterization which can convert a partial tear into a complete tear.\n• Retrograde urethrography using water-soluble contrast is used to localize the site of injury."
+    "explanation": "• Blood at the tip of the urethral meatus following an RTA indicates a urethral injury.\n• When the bladder is non-palpable, the standard initial management step is to wait for the bladder to fill before proceeding with further interventions like a suprapubic cystostomy.\n• Foley catheterization is contraindicated as it may convert a partial tear into a complete tear."
   },
   {
     "id": 9,
@@ -107,7 +110,7 @@
       "Indirect hernia and Lichtenstein mesh repair"
     ],
     "correctAnswer": 1,
-    "explanation": "• A hernia located medial to the inferior epigastric artery protrudes through Hesselbach's triangle and is diagnosed as a direct inguinal hernia.\n• Lichtenstein mesh repair is an anterior tension-free repair using a synthetic mesh to reinforce the posterior wall/floor and is the standard approach.\n• Direct hernias do not pass through the deep inguinal ring into the scrotum like indirect hernias do."
+    "explanation": "• A hernia medial to the inferior epigastric artery is a direct hernia, which protrudes through Hesselbach's triangle.\n• Lichtenstein mesh repair is an anterior tension-free mesh repair that uses a prosthetic nonabsorbable mesh to bridge the defect and is the standard management.\n• Bassini repair does not use mesh and has a higher recurrence rate."
   },
   {
     "id": 10,
@@ -119,7 +122,7 @@
       "eFAST"
     ],
     "correctAnswer": 0,
-    "explanation": "• Absence of air entry on one side combined with hemodynamic instability and subcutaneous emphysema following trauma indicates tension pneumothorax.\n• Tension pneumothorax is a life-threatening emergency requiring immediate needle decompression in the 5th intercostal space (anterior axillary line).\n• Definitive management follows needle decompression via chest tube insertion."
+    "explanation": "• Absence of breath sounds on the right side with hemodynamic instability and subcutaneous emphysema points to a tension pneumothorax.\n• Tension pneumothorax is a surgical emergency and must be immediately relieved by needle decompression in the 5th intercostal space (ICS), followed by chest tube insertion.\n• Fluid resuscitation alone has minimal effect as the shock is obstructive in nature."
   },
   {
     "id": 11,
@@ -131,7 +134,7 @@
       "Diverticulitis"
     ],
     "correctAnswer": 0,
-    "explanation": "• Small bowel obstruction combined with pneumobilia (air within the biliary tree) forms part of Rigler's triad, diagnostic of gallstone ileus.\n• Gallstone ileus occurs when a gallstone erodes from the gallbladder through a cholecystoduodenal fistula and impacts usually in the terminal ileum.\n• Treatment involves exploratory laparotomy and enterolithotomy to relieve the obstruction."
+    "explanation": "• Abdominal pain, bilious vomiting, high-pitched bowel sounds, and air within the biliary tree (pneumobilia) constitute Rigler's triad, diagnostic of gallstone ileus.\n• Gallstone ileus occurs secondary to cholecystoduodenal fistula formation, allowing a gallstone to pass into the gut and impact usually in the distal ileum.\n• Management involves exploratory laparotomy to relieve the bowel obstruction by milking and removing or crushing the stone."
   },
   {
     "id": 12,
@@ -143,7 +146,8 @@
       "Psoas calcification"
     ],
     "correctAnswer": 0,
-    "explanation": "• Abdominal pain with sterile pyuria and homogenous ground glass-like renal calcification is characteristic of a putty kidney seen in genitourinary tuberculosis (GUTB).\n• GUTB represents secondary hematogenous dissemination from a primary pulmonary focus.\n• CT of the abdomen is the most sensitive modality to detect renal calcifications and characteristic parenchymal destruction."
+    "explanation": "• Abdominal pain with sterile pyuria and homogenous ground glass-like renal calcification is characteristic of a putty kidney.\n• Putty kidney is a classic finding of genitourinary tuberculosis (GUTB), a secondary tuberculosis manifestation.\n• Diagnosis is confirmed by early-morning urine samples showing acid-fast bacilli and positive mycobacterial culture.\n• Treatment involves anti-tubercular therapy (ATT) and reconstructive procedures or nephrectomy for a poorly functioning kidney.",
+    "image": "/images/pyqs/ch234_q12.png"
   },
   {
     "id": 13,
@@ -155,7 +159,7 @@
       "Gastrectomy with right hepatectomy"
     ],
     "correctAnswer": 0,
-    "explanation": "• A gastric antrum tumor with local invasion of the pancreatic head and distant liver metastasis represents stage IV gastric carcinoma.\n• Curative resections like Whipple's procedure or radical gastrectomy are not indicated in the presence of hepatic metastasis.\n• Management is primarily palliative, utilizing palliative gastrojejunostomy to relieve gastric outlet obstruction followed by systemic chemotherapy."
+    "explanation": "• Gastric carcinoma arising from the antrum involving the pancreas and with liver metastasis represents advanced metastatic gastric cancer.\n• Given distant liver metastasis, curative resections like Whipple's or radical surgery are not indicated.\n• Management is palliative, consisting of palliative gastrojejunostomy followed by systemic chemotherapy."
   },
   {
     "id": 14,
@@ -167,7 +171,7 @@
       "Retained"
     ],
     "correctAnswer": 0,
-    "explanation": "• Common bile duct stones found more than 2 years after a cholecystectomy are classified as primary common bile duct stones.\n• Primary CBD stones form de novo within the bile duct (usually brown pigment stones) due to stasis and infection.\n• Secondary stones originate in the gallbladder, retained stones are discovered within 2 years of cholecystectomy, and recurrent stones form after prolonged periods."
+    "explanation": "• Common bile duct stones presenting more than 2 years after cholecystectomy are classified as recurrent or primary stones.\n• Primary stones are brown pigment stones that form de novo within the bile duct.\n• Secondary stones originate in the gallbladder and migrate into the CBD, while retained stones are discovered within 2 years of cholecystectomy."
   },
   {
     "id": 15,
@@ -179,7 +183,8 @@
       "Aorto-iliac bypass"
     ],
     "correctAnswer": 2,
-    "explanation": "• Buttock and thigh claudication during walking accompanied by aortoiliac occlusion on angiography points to peripheral vascular disease.\n• Aortofemoral bypass is the preferred and most effective surgical revascularization procedure for extensive aortoiliac occlusive disease.\n• Percutaneous transluminal angioplasty (PTA) with stenting is typically reserved for shorter, isolated stenotic segments."
+    "explanation": "• Pain in the thigh while walking (intermittent claudication) with common iliac artery obstruction indicates aortoiliac occlusive disease.\n• Aortofemoral bypass is the procedure of choice for extensive aortoiliac disease to restore distal perfusion.\n• Dacron grafts are typically used for the proximal aortic anastomosis in aortofemoral bypass procedures.",
+    "image": "/images/pyqs/ch234_q15.png"
   },
   {
     "id": 16,
@@ -191,7 +196,8 @@
       "C1"
     ],
     "correctAnswer": 0,
-    "explanation": "• The clinical image demonstrating dilated, tortuous superficial veins of the lower limb corresponds to varicose veins, classified as stage C2.\n• The suffix 'A' denotes that the patient is symptomatic (experiencing aching, heaviness, or pain).\n• CEAP classification standardizes the reporting of chronic venous disorders based on Clinical, Etiological, Anatomical, and Pathophysiological parameters."
+    "explanation": "• Asymptomatic patients presenting with visible tortuous dilated subcutaneous veins are classified as stage C2 according to the CEAP classification.\n• The suffix 'A' denotes asymptomatic presentation, whereas 'S' denotes symptomatic.\n• Diagnosis is established using duplex ultrasound, and treatment ranges from compression stockings to ablation techniques and open surgery.",
+    "image": "/images/pyqs/ch234_q16.png"
   },
   {
     "id": 17,
@@ -203,7 +209,7 @@
       "Serum bilirubin"
     ],
     "correctAnswer": 2,
-    "explanation": "• The clinical presentation and CT findings point toward acute pancreatitis, commonly caused by gallstones or heavy alcohol consumption.\n• Serum lipase is the most sensitive and specific enzyme marker for acute pancreatitis compared to serum amylase.\n• Lipase levels remain elevated longer than amylase, making it more reliable for delayed clinical presentations."
+    "explanation": "• In an alcoholic patient with acute pancreatitis, serum lipase is the enzyme most likely to be elevated.\n• Serum lipase is preferred over serum amylase because it offers higher sensitivity and specificity for acute pancreatitis.\n• Management is conservative, involving fluid resuscitation, pain control, and frequent monitoring."
   },
   {
     "id": 18,
@@ -215,6 +221,7 @@
       "Empyema thoracis"
     ],
     "correctAnswer": 1,
-    "explanation": "• The erect chest X-ray showing free air under the right hemidiaphragm (pneumoperitoneum) is the classic sign of hollow viscus perforation.\n• The most common cause is peptic ulcer disease leading to gastroduodenal perforation, resulting in acute peritonitis.\n• CECT abdomen is the most sensitive diagnostic tool used to confirm the site and etiology of the visceral perforation."
+    "explanation": "• Acute abdominal pain and fever with an erect chest X-ray showing air under the diaphragm (pneumoperitoneum) indicate hollow viscus perforation.\n• Bowel perforation accounts for >90% of pneumoperitoneum cases, frequently resulting from peptic ulcer disease, ischemia, inflammation, or malignancy.\n• Perforation leads to enteric content leakage and acute bacterial peritonitis, presenting with guarding, rigidity, and rebound tenderness.",
+    "image": "/images/pyqs/ch234_q18.png"
   }
 ]

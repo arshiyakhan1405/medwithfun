@@ -9,7 +9,7 @@
       "6.25 mg"
     ],
     "correctAnswer": 1,
-    "explanation": "• In first-order kinetics, a constant fraction of the drug is excreted in a given time.\n• Since 75 mg of 200 mg is excreted in 90 minutes, the fraction remaining per 90 min is 5/8.\n• Six hours equals 360 minutes, which gives 4 cycles of 90 minutes.\n• Remaining drug = 200 * (5/8)^4 = 30.5 mg."
+    "explanation": "â€¢ In first order kinetics, a constant fraction of the drug is excreted in a given time.\nâ€¢ Since 75 mg of 200 mg is excreted in 90 minutes, the fraction of drug excreted in each 90 mins is 75/200, which is 3/8. Thus, the fraction of the drug that remains in the body is 5/8.\nâ€¢ There will be 4 cycles of excretion of the drug (6 hours = 360 mins, and 360/90 = 4). Thus, with a starting dose of 200mg, the drug remaining in the body after 4 hours will be: 200 x 5/8 x 5/8 x 5/8 x 5/8 = 30.5mg"
   },
   {
     "id": 2,
@@ -21,7 +21,7 @@
       "Erythromycin"
     ],
     "correctAnswer": 2,
-    "explanation": "• Ofloxacin is the most bactericidal anti-leprotic drug among the choices provided and is used in alternative multidrug therapy (MDT).\n• Rifampicin remains the most potent bactericidal anti-leprotic drug overall."
+    "explanation": "â€¢ Ofloxacin is the most bactericidal anti leprotic drug amongst the given drugs.\nâ€¢ It exhibits high activity against M. leprae, and it is being used in alternative multidrug therapy (MDT) regimens in rifampicin-resistant cases.\nâ€¢ Note: Rifampicin is the most potent bactericidal anti leprotic drug."
   },
   {
     "id": 3,
@@ -33,7 +33,7 @@
       "Also known as MDR2"
     ],
     "correctAnswer": 3,
-    "explanation": "• P-glycoprotein is also known as multidrug resistance protein 1 or MDR1, not MDR2.\n• It is designated as CD243 and belongs to the ABCB1 ATP-binding cassette transporter family."
+    "explanation": "â€¢ P-glycoprotein is also known as multidrug resistance protein 1 or MDR1 (not MDR2).\nâ€¢ It is also denoted by cluster of differentiation 243 (CD243).\nâ€¢ Increased P-gp expression reduces the absorption of drugs that are substrates for P-gp, whereas decreased P-gp expression leads to supratherapeutic plasma concentrations and drug toxicity."
   },
   {
     "id": 4,
@@ -45,7 +45,7 @@
       "Aspirin"
     ],
     "correctAnswer": 0,
-    "explanation": "• Fatty meals increase the bioavailability and absorption of lipophilic drugs like griseofulvin."
+    "explanation": "â€¢ The absorption of griseofulvin is increased after a fatty meal.\nâ€¢ Note: Fatty meals increase the rate of absorption of efavirenz to such an extent as to cause toxicity. Hence, efavirenz is recommended to be taken on an empty stomach."
   },
   {
     "id": 5,
@@ -57,7 +57,7 @@
       "Decreased diastolic perfusion pressure"
     ],
     "correctAnswer": 0,
-    "explanation": "• Prinzmetal angina is caused by coronary vasospasm.\n• Nitrates act via endothelium-independent coronary vasodilation to relax epicardial coronary arteries and relieve vasospasm."
+    "explanation": "â€¢ The mechanism of action of nitrates in prinzmetal angina is endothelium-independent coronary vasodilatation.\nâ€¢ Prinzmetal angina occurs due to vasospasm of the coronary arteries. Nitrates relax the smooth muscles of epicardial coronary arteries and relieve coronary artery spasm."
   },
   {
     "id": 6,
@@ -66,10 +66,10 @@
       "Adrenaline 0.5 mg 1/1000 IM",
       "Adrenaline 1 mg 1/10000 IV",
       "Atropine 3 mg",
-      "Adrenaline 6 mg followed by 12 mg IV"
+      "Adenosine 6 mg followed by 12 mg IV"
     ],
     "correctAnswer": 0,
-    "explanation": "• Adrenaline 0.5 mg (1:1000) administered via the intramuscular route is the drug of choice for anaphylactic shock."
+    "explanation": "â€¢ Adrenaline 0.5 mg 1/1000 by intramuscular route (IM) is the drug of choice for treatment of anaphylactic shock.\nâ€¢ As vasodilatation is the main pathological change early in anaphylaxis, intramuscular administration is rapid and effective."
   },
   {
     "id": 7,
@@ -81,7 +81,7 @@
       "To feed just before the next dose, when the plasma concentration of the drug would be the least"
     ],
     "correctAnswer": 3,
-    "explanation": "• Breastfeeding mothers should ideally feed just before the next dose when maternal plasma and breast milk concentrations are at their lowest."
+    "explanation": "â€¢ Ideally, the mother should feed just before the next dose, when the plasma concentration of the drug would be the least.\nâ€¢ Breastfeeding is advised at least 3-4 hours after drug intake so that plasma concentration is lesser and hence the concentration in the breast milk is also less."
   },
   {
     "id": 8,
@@ -93,7 +93,7 @@
       "Corticosteroids increase mucociliary clearance"
     ],
     "correctAnswer": 0,
-    "explanation": "• Corticosteroids upregulate the transcription of beta-2 adrenergic receptor genes, thereby increasing bronchial responsiveness to beta-2 agonists like salbutamol."
+    "explanation": "â€¢ Corticosteroids improved the condition by increasing the airway responsiveness to salbutamol.\nâ€¢ Steroids increase the transcription of beta-2 receptor genes and hence increase responsiveness to beta-2 agonists."
   },
   {
     "id": 9,
@@ -105,7 +105,7 @@
       "Fentanyl"
     ],
     "correctAnswer": 0,
-    "explanation": "• Pentazocine acts as a partial agonist or weak antagonist at mu receptors and a full agonist at kappa receptors."
+    "explanation": "â€¢ Pentazocine is a partial agonist at mu and a full agonist at kappa receptors.\nâ€¢ Analgesia produced by pentazocine is predominantly mediated by the kappa receptor."
   },
   {
     "id": 10,
@@ -117,7 +117,7 @@
       "Ramelteon"
     ],
     "correctAnswer": 2,
-    "explanation": "• Tasimelteon is a melatonin receptor agonist approved for non-24-hour sleep-wake disorder, making it the drug of choice for insomnia in completely blind individuals."
+    "explanation": "â€¢ The drug of choice for insomnia in blind people is tasimelteon.\nâ€¢ Tasimelteon acts on melatonin receptors to treat non-24-hour sleep-wake disorder in completely blind individuals."
   },
   {
     "id": 11,
@@ -129,7 +129,7 @@
       "Class IV"
     ],
     "correctAnswer": 2,
-    "explanation": "• Dofetilide is a potassium channel blocker that belongs to Class III antiarrhythmic drugs."
+    "explanation": "â€¢ Dofetilide belongs to class III of anti-arrhythmic drugs.\nâ€¢ Class III anti-arrhythmic agents potassium channel blockers prolong repolarization and action potential duration."
   },
   {
     "id": 12,
@@ -141,19 +141,20 @@
       "50s ribosome inhibition"
     ],
     "correctAnswer": 0,
-    "explanation": "• Vancomycin is a glycopeptide antibiotic that binds to the D-alanyl-D-alanine terminus of cell wall peptidoglycan precursors, inhibiting transglycosylase and peptidoglycan cell wall synthesis."
+    "explanation": "â€¢ The mechanism of action of vancomycin is cell wall synthesis inhibition.\nâ€¢ Vancomycin binds to the D-alanyl-D-alanine terminus of the synthesized peptidoglycan, inhibiting transglycosylase and preventing cross-linking."
   },
   {
     "id": 13,
-    "question": "The following table gives BP values before and after administration of drug 'X'. What would be the probable mechanism of action of drug 'X'?",
+    "question": "The following table gives BP values before and after administration of drug ‘X’. What would be the probable mechanism of action of drug ‘X’?",
     "options": [
-      "alpha 1 agonist and beta 1 agonist",
+      "alpha1 agonist and beta1 agonist",
       "M2 agonist and M3 agonist",
-      "alpha 1 antagonist and beta 2 agonist",
-      "beta 1 agonist and beta 2 agonist"
+      "alpha1 antagonist and beta2 agonist",
+      "beta1 agonist and beta2 agonist"
     ],
     "correctAnswer": 3,
-    "explanation": "• Beta-1 agonism increases heart rate and systolic blood pressure, while beta-2 agonism causes vasodilation and decreases diastolic blood pressure."
+    "explanation": "â€¢ The probable mechanism of action of drug ‘X’ is beta1 and beta2 agonism.\nâ€¢ Systolic BP and heart rate are increased due to beta1 agonistic effect, and diastolic BP is decreased by vasodilatation due to beta2 action.",
+    "image": "/images/pyqs/ch46_q13.png"
   },
   {
     "id": 14,
@@ -165,7 +166,7 @@
       "2"
     ],
     "correctAnswer": 0,
-    "explanation": "• The vial concentration is 100 mg/ml (500 mg / 5 ml).\n• For 180 mg, the required volume is 1.8 ml.\n• With 10 divisions per ml, 1.8 ml corresponds to 18 divisions."
+    "explanation": "â€¢ 500 mg of drug is in 5 ml and hence 100 mg in 1 ml, thus 180 mg is in 1.8 ml.\nâ€¢ Since 1 ml has 10 divisions, 1.8 ml corresponds to 10 * 1.8 = 18 divisions."
   },
   {
     "id": 15,
@@ -177,7 +178,7 @@
       "Flutamide"
     ],
     "correctAnswer": 2,
-    "explanation": "• Finasteride is a 5-alpha-reductase inhibitor that reduces the size of the prostate over long-term use."
+    "explanation": "â€¢ Finasteride reduces prostatic size by competitively inhibiting the 5-alpha-reductase enzyme, blocking the conversion of testosterone to DHT.\nâ€¢ Tamsulosin provides immediate symptom relief by relaxing smooth muscle but does not reduce the prostate size."
   },
   {
     "id": 16,
@@ -189,7 +190,7 @@
       "Cognitive behavioural therapy"
     ],
     "correctAnswer": 2,
-    "explanation": "• Sham surgery is a recognized placebo procedure used in clinical trials to mimic surgical interventions without the active therapeutic component."
+    "explanation": "â€¢ Sham surgery (placebo surgery) is a faked surgical intervention that omits the step thought to be therapeutically necessary.\nâ€¢ Sham surgery is widely recognized and used as an effective surgical placebo control."
   },
   {
     "id": 17,
@@ -201,7 +202,7 @@
       "Ciprofloxacin, tinidazole and ORS"
     ],
     "correctAnswer": 2,
-    "explanation": "• Acute watery diarrhea with mild dehydration in an afebrile patient is primarily managed with oral rehydration solution (ORS) alone, without empirical antibiotics."
+    "explanation": "â€¢ It is a case of acute diarrhea in an afebrile, stable patient which can be managed with ORS alone.\nâ€¢ Antibiotics are generally not indicated in afebrile patients with acute watery diarrhea where viral or toxin-mediated etiology is suspected."
   },
   {
     "id": 18,
@@ -213,7 +214,7 @@
       "Endrin"
     ],
     "correctAnswer": 3,
-    "explanation": "• Endrin is an organochlorine pesticide causing neurotoxicity for which there is no specific antidote, whereas atropine is used for organophosphate and carbamate poisonings."
+    "explanation": "â€¢ Endrin is an organochloride pesticide that causes neurotoxicity, for which there is no specific antidote available and only symptomatic treatment is done.\nâ€¢ Parathion, TIK20, and Baygon are organophosphates/carbamates where atropine is the drug of choice."
   },
   {
     "id": 19,
@@ -225,7 +226,7 @@
       "PID"
     ],
     "correctAnswer": 0,
-    "explanation": "• Hyperprolactinemia inhibits GnRH secretion, leading to reduced LH and FSH levels and consequent infertility; bromocriptine acts as a dopamine D2 agonist to lower prolactin levels."
+    "explanation": "â€¢ The patient is likely to be suffering from hyperprolactinemia.\nâ€¢ Prolactin inhibits the secretion of GnRH, leading to decreased LH and FSH resulting in infertility; bromocriptine acts on dopamine D2 receptors to reduce prolactin."
   },
   {
     "id": 20,
@@ -237,7 +238,7 @@
       "Valproate"
     ],
     "correctAnswer": 2,
-    "explanation": "• Lithium is well-established as a mood stabilizer that significantly reduces the rate of suicide and suicidal behavior in affective disorders."
+    "explanation": "â€¢ Lithium is a mood stabilizer with a well-documented anti-suicidal role.\nâ€¢ Maintenance treatment with lithium significantly decreases the rate of suicide and suicide attempts in mood disorders compared to other mood stabilizers."
   },
   {
     "id": 21,
@@ -249,7 +250,7 @@
       "Steven Johnson Syndrome"
     ],
     "correctAnswer": 0,
-    "explanation": "• Blurred vision is a common, dose-related toxic effect of carbamazepine, whereas agranulocytosis, rash, and Stevens-Johnson syndrome are idiosyncratic reactions."
+    "explanation": "â€¢ Blurred vision is a dose-related adverse effect of carbamazepine, not an idiosyncratic reaction.\nâ€¢ Agranulocytosis, skin rash, and Stevens-Johnson syndrome are well-known idiosyncratic reactions."
   },
   {
     "id": 22,
@@ -261,7 +262,7 @@
       "Sitagliptin"
     ],
     "correctAnswer": 1,
-    "explanation": "• Linagliptin is primarily eliminated via the hepatobiliary route, requiring no dosage adjustment even in severe renal impairment."
+    "explanation": "â€¢ Linagliptin can be given safely without altering the dose in renal failure because it is eliminated primarily via the hepatobiliary route.\nâ€¢ Other DPP-4 inhibitors like sitagliptin, vildagliptin, and saxagliptin require dosage adjustments in renal impairment."
   },
   {
     "id": 23,
@@ -273,19 +274,19 @@
       "epsilon-Aminocaproic acid"
     ],
     "correctAnswer": 3,
-    "explanation": "• epsilon-Aminocaproic acid is a lysine analog that inhibits plasminogen activation and can serve as an antidote for fibrinolytic therapy bleeding complications."
+    "explanation": "â€¢ epsilon-Aminocaproic acid is a lysine analog that competitively binds to plasminogen, inhibiting its activation to plasmin and acting as an antidote for fibrinolytic therapy.\nâ€¢ It should be used cautiously as it can precipitate disseminated intravascular coagulation (DIC)."
   },
   {
     "id": 24,
     "question": "A known epileptic patient on levetiracetam has been seizure-free for 2 years. But he develops agitation and anger issues interfering with his day-to-day activities as a result of the drug intake. Which of the following measures is to be taken next?",
     "options": [
       "Slowly taper the drug over next 6 months",
-      "Continue levetiracetam since a 5 year seizure free interval is needed",
+      "Continue levetriacetam since a 5 year seizure free interval is needed",
       "Stop levetiracetam and start on a different anti-epileptic",
       "Discontinue the drug as he is seizure free"
     ],
     "correctAnswer": 0,
-    "explanation": "• Behavioral adverse effects from levetiracetam warrant tapering, but abrupt cessation can cause status epilepticus or rebound seizures, so it should be slowly tapered."
+    "explanation": "â€¢ Behavioral changes are adverse effects of levetiracetam, and abrupt cessation can cause rebound seizures.\nâ€¢ The appropriate management is to slowly taper the drug over the next 6 months while transitioning or discontinuing."
   },
   {
     "id": 25,
@@ -297,7 +298,7 @@
       "0.002mg/ml"
     ],
     "correctAnswer": 3,
-    "explanation": "• Steady-state concentration (Css) = Infusion rate / Clearance = 1.6 mg/min / 640 ml/min = 0.002 mg/ml."
+    "explanation": "â€¢ At steady state, the rate of drug administration equals the rate of elimination (Clearance x Concentration).\nâ€¢ Concentration = Rate of infusion / Clearance = 1.6 mg/min / 640 ml/min = 0.002 mg/ml."
   },
   {
     "id": 26,
@@ -309,7 +310,7 @@
       "Hydroxychloroquine"
     ],
     "correctAnswer": 0,
-    "explanation": "• Methotrexate inhibits AICAR transformylase, leading to intracellular accumulation of AMP which is released extracellularly as adenosine, a potent anti-inflammatory mediator."
+    "explanation": "â€¢ Methotrexate increases extracellular adenosine by inhibiting AICAR transformylase, leading to intracellular accumulation of AMP which is converted extracellularly to adenosine.\nâ€¢ Extracellular adenosine is a potent endogenous anti-inflammatory mediator."
   },
   {
     "id": 27,
@@ -321,7 +322,7 @@
       "Other name of NPH insulin"
     ],
     "correctAnswer": 1,
-    "explanation": "• Lente insulin is an intermediate-acting insulin preparation consisting of a 70:30 mixture of crystalline ultralente and amorphous semilente zinc insulin suspensions."
+    "explanation": "â€¢ Lente insulin is an intermediate-acting insulin composed of a mixture of 70% crystalline ultralente and 30% amorphous semilente insulin zinc suspensions.\nâ€¢ The crystalline component provides prolonged action while the amorphous component provides quicker onset."
   },
   {
     "id": 28,
@@ -333,7 +334,7 @@
       "Apoptosis of infected cells"
     ],
     "correctAnswer": 1,
-    "explanation": "• Oseltamivir is a viral neuraminidase inhibitor that prevents the release of progeny virions from infected host cells."
+    "explanation": "â€¢ Oseltamivir is a neuraminidase inhibitor that competitively and reversibly inhibits viral neuraminidase activity.\nâ€¢ This prevents the release of progeny virions from infected host cells and halts the spread of infection."
   },
   {
     "id": 29,
@@ -345,7 +346,7 @@
       "Enalapril"
     ],
     "correctAnswer": 0,
-    "explanation": "• Tricyclic antidepressants like amitriptyline block cardiac sodium and potassium channels, leading to QRS widening, prolonged QT intervals, arrhythmias like torsades de pointes, and metabolic acidosis in toxicity."
+    "explanation": "â€¢ Amitriptyline (a tricyclic antidepressant) toxicity manifests with widened QRS complex, prolonged QT interval, and metabolic acidosis, predisposing to arrhythmias like torsades de pointes.\nâ€¢ The clinical scenario is characteristic of TCA overdose."
   },
   {
     "id": 30,
@@ -357,7 +358,7 @@
       "Omeprazole the night before and before start of trip"
     ],
     "correctAnswer": 2,
-    "explanation": "• A transdermal scopolamine patch applied at least 4 hours before travel (or the night before) is the most effective preventative measure for motion sickness."
+    "explanation": "â€¢ A transdermal scopolamine patch applied behind the ear is the most effective prophylactic treatment for motion sickness.\nâ€¢ It should be applied at least 4 hours before travel."
   },
   {
     "id": 31,
@@ -369,7 +370,7 @@
       "Increases mean arterial blood pressure"
     ],
     "correctAnswer": 3,
-    "explanation": "• Norepinephrine is a potent peripheral vasoconstrictor and inotrope that elevates mean arterial pressure to restore vital organ perfusion in septic shock."
+    "explanation": "• The benefit of using noradrenaline in septicemia is that it increases the mean arterial blood pressure.\n• It acts as a powerful peripheral vasoconstrictor and inotrope, causing a rise in both systolic BP and diastolic BP.\n• This increases the organ perfusion in patients in septic shock or cardiogenic shock without causing excessive tachycardia."
   },
   {
     "id": 32,
@@ -381,6 +382,6 @@
       "Small volume of distribution"
     ],
     "correctAnswer": 2,
-    "explanation": "• A large volume of distribution indicates extensive partitioning and storage of lipophilic drugs into extravascular peripheral tissues such as fat and muscle."
+    "explanation": "• Storage of drug in tissue suggests large volume of distribution.\n• Drugs with small volume of distribution are confined to the vascular component.\n• Drugs with large volume of distribution are distributed into compartments like adipose tissue, muscle, and bone, depending on lipid solubility and plasma protein binding."
   }
 ]

@@ -9,7 +9,7 @@
       "Pancoast tumor"
     ],
     "correctAnswer": 3,
-    "explanation": "• MRI is specifically useful in Pancoast tumors (superior sulcus tumors) to evaluate the extent of soft tissue infiltration, brachial plexus involvement, and vascular or neural spread.\n• Pancoast syndrome results from local extension of a tumor in the lung apex involving C8, T1, and T2 nerve roots, typically presenting with shoulder/arm pain and Horner syndrome."
+    "explanation": "• MRI is useful in Pancoast tumor because of the associated soft tissue infiltration, extent of which can be best visualised using an MRI\n• Pancoast syndrome/superior sulcus tumor results from a local extension of a tumor growing in the apex of the lung, with the involvement of C8, T1, and T2 nerve roots.\n• It presents with pain that radiates to the ulnar distribution of the arm, often with the destruction of the 1st and 2nd ribs."
   },
   {
     "id": 2,
@@ -21,8 +21,8 @@
       "Pneumoperitoneum"
     ],
     "correctAnswer": 0,
-    "explanation": "• The FAST scan image shows an anechoic fluid collection between the liver and the right kidney, which is suggestive of free fluid in Morison's pouch (positive FAST scan).\n• FAST stands for Focused Assessment with Sonography for Trauma and is a rapid diagnostic test used to detect hemoperitoneum, hemothorax, or pericardial effusion.",
-    "image": "/images/pyqs/ch198_fig1.png"
+    "explanation": "• The image of FAST in a trauma patient suggests Positive FAST as there is a fluid collection in the abdominal cavity.\n• The thin anechoic area located between the liver and the Kidney is a collection of fluid visualized in this RUQ Sonogram image.\n• FAST stands for Focused assessment with sonography for trauma and is a rapid diagnostic examination performed within 2-4 minutes.",
+    "image": "/images/pyqs/ch198_q2.png"
   },
   {
     "id": 3,
@@ -34,8 +34,8 @@
       "Mirror image artifact"
     ],
     "correctAnswer": 1,
-    "explanation": "• M-mode lung ultrasound demonstrating the seashore sign confirms normal lung sliding.\n• The stationary chest wall above the pleural line creates horizontal waves while the lung sliding below creates a granular 'sand' pattern, resembling crashing waves on sand.",
-    "image": "/images/pyqs/ch198_fig2.png"
+    "explanation": "• The given image shows the seashore sign seen in M-mode imaging of the normal lung.\n• The motionless portion of the chest above the pleural line creates horizontal waves, and the sliding below the pleural line creates a granular pattern, resembling waves crashing onto sand.\n• Stratosphere sign or barcode sign is seen in pneumothorax.",
+    "image": "/images/pyqs/ch198_q3.png"
   },
   {
     "id": 4,
@@ -47,6 +47,7 @@
       "Thoracic duct malformation"
     ],
     "correctAnswer": 1,
-    "explanation": "• The chest X-ray shows opacities in the right middle lobe associated with fever, cough, and haemoptysis, pointing towards consolidation secondary to lobar pneumonia.\n• Lobar pneumonia in children classically presents with focal opacification on chest radiography and clinical symptoms of acute infection."
+    "explanation": "• The given X-ray shows opacities in the right middle lobe.\n• History of fever, cough and haemoptysis suggests consolidation due to lobar pneumonia.",
+    "image": "/images/pyqs/ch198_q4.png"
   }
 ]

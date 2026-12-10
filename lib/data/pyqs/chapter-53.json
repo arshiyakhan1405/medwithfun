@@ -9,7 +9,7 @@
       "Disease prevalence is considered"
     ],
     "correctAnswer": 2,
-    "explanation": "• Essential drugs should preferably be single compounds rather than fixed drug combinations.\n• Fixed combinations are used only when the dosage of each component meets specific population requirements and offers advantages in safety, efficacy, adherence, or prevention of resistance.\n• Criteria for essential medicines include adequate data on safety and efficacy, cost-benefit ratio, prevalent diseases, and local storage/manufacturing facilities."
+    "explanation": "â€¢ Fixed drug combinations are not preferred over single drugs while selecting essential drugs.\nâ€¢ There should be adequate data on the safety and efficacy of the drug.\nâ€¢ The choice of the drug depends on the pattern of prevalent diseases, financial resources, availability of trained personnel and facilities, genetic, demographic, and environmental factors.\nâ€¢ The cost-benefit ratio is an important factor.\nâ€¢ Essential drugs should preferably be single compounds."
   },
   {
     "id": 2,
@@ -21,7 +21,7 @@
       "Hydrochlorothiazide"
     ],
     "correctAnswer": 2,
-    "explanation": "• Standard thiazide diuretics are typically ineffective when eGFR is <30 mL/min in chronic kidney disease.\n• Metolazone is an exception as it is a thiazide-like diuretic that remains effective even in severe renal failure (eGFR ~15 mL/min).\n• It has both proximal and distal tubular actions and shows an additive effect when combined with loop diuretics like furosemide."
+    "explanation": "â€¢ The thiazide diuretic that can be used as an antihypertensive in this patient with chronic kidney disease is metolazone.\nâ€¢ In patients with chronic renal failure, thiazide diuretics are ineffective, but metolazone is effective as antihypertensives even in severe renal failure.\nâ€¢ Metolazone has an additive action when combined with loop diuretics like furosemide.\nâ€¢ It also has an additional proximal tubular action (thiazides mainly act on DCT)."
   },
   {
     "id": 3,
@@ -33,7 +33,7 @@
       "Stop retigabine and start on carbamazepine"
     ],
     "correctAnswer": 0,
-    "explanation": "• Phenytoin induces the metabolism of retigabine, leading to reduced plasma concentrations of retigabine when given together.\n• Therefore, the dose of retigabine should be increased to maintain therapeutic levels when co-administered with enzyme inducers like phenytoin or carbamazepine."
+    "explanation": "â€¢ The dose of retigabine should be increased when phenytoin is added because phenytoin can decrease the plasma concentration of retigabine when given together.\nâ€¢ When retigabine is administered with phenytoin or carbamazepine there is a reduction in its plasma concentration.\nâ€¢ Retigabine is a potassium channel opener that enhances transmembrane potassium currents."
   },
   {
     "id": 4,
@@ -45,7 +45,7 @@
       "Downregulation of CYP2E1"
     ],
     "correctAnswer": 0,
-    "explanation": "• Clopidogrel is a prodrug that requires bioactivation by the hepatic cytochrome P450 enzyme CYP2C19.\n• Downregulation or inhibition of CYP2C19 (such as via proton pump inhibitors or genetic variations) decreases the active metabolite formation, reducing antiplatelet efficacy and predisposing to thrombotic events like stroke."
+    "explanation": "â€¢ Downregulation of CYP2C19 is responsible for the failure of clopidogrel in this patient.\nâ€¢ Clopidogrel is a prodrug and its metabolic activation into its active form is bioactivated by the CYP2C19 enzyme in the liver.\nâ€¢ Downregulation or inhibition of this enzyme causes a decrease in the efficacy of clopidogrel and can lead to thrombotic events like stroke."
   },
   {
     "id": 5,
@@ -57,7 +57,7 @@
       "Fenfluramine"
     ],
     "correctAnswer": 0,
-    "explanation": "• Liraglutide is a GLP-1 receptor agonist administered subcutaneously that is approved for long-term weight management and obesity alongside type 2 diabetes treatment.\n• Sibutramine and fenfluramine were withdrawn from the market due to severe adverse cardiovascular and psychiatric side effects.\n• Metformin is primarily used for glycemic control in type 2 diabetes and is not an FDA-approved primary agent for chronic obesity management."
+    "explanation": "â€¢ Liraglutide is a GLP-1 analog used as a parenteral hypoglycemic agent and anti-obesity drug.\nâ€¢ It decreases feeding by stimulating GLP-1 receptors in the arcuate nucleus of the hypothalamus.\nâ€¢ It is found to decrease the risk of cardiovascular death, nonfatal myocardial infarction, and stroke in patients with type 2 diabetes and cardiovascular disease."
   },
   {
     "id": 6,
@@ -69,8 +69,8 @@
       "Herniated disc"
     ],
     "correctAnswer": 1,
-    "explanation": "• The clinical presentation of numbness, cold extremities, and angiography showing diffuse symmetrical luminal narrowing of lower limb vessels in a patient on ART suggests ergotism.\n• HIV protease inhibitors (e.g., ritonavir, lopinavir) are potent CYP3A4 inhibitors, which severely impair the metabolism of ergotamine, leading to toxic accumulation and severe sustained vasoconstriction.",
-    "image": "/images/pyqs/ch53_fig1.png"
+    "explanation": "â€¢ The clinical features and angiography showing diffuse symmetrical luminal narrowing are suggestive of ergotism.\nâ€¢ HIV protease inhibitors in ART (like ritonavir, lopinavir) are potent inhibitors of CYP3A4, which is responsible for the metabolism of ergot compounds.\nâ€¢ Inhibition of this enzyme leads to the accumulation of toxic levels of ergotamine, precipitating ergotism.",
+    "image": "/images/pyqs/ch53_q6.png"
   },
   {
     "id": 7,
@@ -82,7 +82,7 @@
       "Treatment of dementia"
     ],
     "correctAnswer": 1,
-    "explanation": "• Topiramate is FDA-approved for the treatment of tonic-clonic seizures in patients with Lennox-Gastaut syndrome, as well as for monotherapy or adjunctive therapy in focal and generalized epilepsy.\n• It is also used in the prophylaxis (not acute treatment) of migraine."
+    "explanation": "â€¢ Topiramate is used in the treatment of tonic-clonic seizures in patients with Lennox-Gastaut syndrome.\nâ€¢ It is also used in newly diagnosed focal and primary generalized epilepsy and as monotherapy for refractory focal epilepsy.\nâ€¢ Topiramate is used for the prophylaxis of migraine, not for its treatment."
   },
   {
     "id": 8,
@@ -94,7 +94,7 @@
       "Ciraparantag: Fondaparinux"
     ],
     "correctAnswer": 3,
-    "explanation": "• Ciraparantag is a broad-spectrum reversal agent for direct oral anticoagulants and direct thrombin inhibitors, but it is not useful for fondaparinux, which is an indirect factor Xa inhibitor.\n• Andexanet alfa reverses direct factor Xa inhibitors (rivaroxaban, apixaban, edoxaban), and idarucizumab specifically reverses dabigatran."
+    "explanation": "â€¢ Ciraparantag is a reversal agent for direct oral anticoagulants but is not useful with fondaparinux, which is an indirect factor Xa inhibitor.\nâ€¢ Andexanet alfa is a recombinant analog of factor Xa used for reversal of oral factor Xa inhibitors like rivaroxaban and apixaban.\nâ€¢ Idarucizumab is a monoclonal antibody that specifically acts as a reversal agent for dabigatran."
   },
   {
     "id": 9,
@@ -106,7 +106,7 @@
       "Resistant Parkinson's disease"
     ],
     "correctAnswer": 1,
-    "explanation": "• Inhaled nitric oxide (NO) is FDA-approved for the treatment of persistent pulmonary hypertension of the newborn, providing selective pulmonary vasodilation via activation of soluble guanylyl cyclase.\n• It is also used diagnostically and as rescue therapy to lower pulmonary vascular resistance."
+    "explanation": "â€¢ The only FDA-approved therapeutic indication of inhaled nitric oxide is in persistent pulmonary hypertension of the newborn.\nâ€¢ It has the ability to selectively dilate pulmonary vasculature, hence used in conditions with increased pulmonary vascular resistance.\nâ€¢ It activates soluble guanylyl cyclase to produce cGMP, leading to vasodilation in precapillary resistance arterioles."
   },
   {
     "id": 10,
@@ -118,7 +118,7 @@
       "Hodgkin's lymphoma"
     ],
     "correctAnswer": 3,
-    "explanation": "• Nivolumab is a fully human IgG4 monoclonal antibody checkpoint inhibitor targeting PD-1.\n• It is FDA-approved for the treatment of refractory or relapsed classical Hodgkin's lymphoma, advanced melanoma, advanced non-small cell lung cancer, renal cell carcinoma, and head/neck cancers."
+    "explanation": "â€¢ Nivolumab is a checkpoint inhibitor that blocks the interaction between PD-1 and its ligands.\nâ€¢ FDA approved uses of nivolumab include advanced melanoma, advanced non-small cell lung cancer, renal cell carcinoma, and refractory/relapsed classical Hodgkin's lymphoma.\nâ€¢ It is a fully human monoclonal IgG4 antibody."
   },
   {
     "id": 11,
@@ -130,7 +130,7 @@
       "Prejunctional M2 receptor blockade"
     ],
     "correctAnswer": 0,
-    "explanation": "• Paradoxical bronchoconstriction with ipratropium bromide can be triggered by hypotonic nebulizer solutions, antibacterial additives like benzalkonium chloride and EDTA, or prejunctional M2 receptor blockade.\n• Hypertonic saline does not cause this specific paradoxical reaction associated with ipratropium delivery systems."
+    "explanation": "â€¢ Paradoxical bronchoconstriction with ipratropium bromide is seen with a hypotonic nebulizer solution and not hypertonic saline.\nâ€¢ Other factors causing it include antibacterial additives like benzalkonium chloride and EDTA.\nâ€¢ Prejunctional M2 receptor blockade on cholinergic nerves in the airway can also cause increased acetylcholine release and bronchoconstriction."
   },
   {
     "id": 12,
@@ -142,7 +142,7 @@
       "Malaria"
     ],
     "correctAnswer": 0,
-    "explanation": "• According to current CDC guidelines, uncomplicated gonorrhea is treated with single-agent therapy using intramuscular ceftriaxone monotherapy.\n• Tuberculosis, complex intra-abdominal infections, and malaria rely on multi-drug antimicrobial combinations to prevent resistance and target multiple life-cycle stages."
+    "explanation": "â€¢ Gonorrhea is managed by single-agent therapy; according to CDC guidelines, single-dose intramuscular ceftriaxone is preferred.\nâ€¢ Tuberculosis requires multidrug therapy to ensure cure and prevent selection of drug-resistant mutants.\nâ€¢ Intraabdominal infections and malaria are typically managed using antimicrobial combination therapies."
   },
   {
     "id": 13,
@@ -154,8 +154,8 @@
       "4"
     ],
     "correctAnswer": 3,
-    "explanation": "• Vancomycin acts by binding to the D-Ala-D-Ala terminus of cell wall peptidoglycan pentapeptide precursors and inhibits the transglycosylase enzyme (step 4 in standard cell wall synthesis schematics).\n• This prevents elongation and cross-linking of the peptidoglycan cell wall.",
-    "image": "/images/pyqs/ch53_fig2.png"
+    "explanation": "â€¢ Vancomycin acts on step 4 in cell wall synthesis by binding to the D-Ala-D-Ala terminus of newly formed peptidoglycan pentapeptide.\nâ€¢ It inhibits the transglycosylase enzyme, preventing further elongation of peptidoglycan and its cross-linking.\nâ€¢ Fosfomycin inhibits step 1, cycloserine inhibits step 2, and bacitracin inhibits step 3.",
+    "image": "/images/pyqs/ch53_q13.png"
   },
   {
     "id": 14,
@@ -167,7 +167,7 @@
       "Half life and plasma concentration doubles"
     ],
     "correctAnswer": 1,
-    "explanation": "• For drugs following first-order kinetics, a constant fraction of the drug is eliminated per unit time, making the elimination half-life independent of the dose.\n• When the dose is doubled, the resulting plasma concentration doubles proportionally while the half-life remains unchanged."
+    "explanation": "â€¢ For drugs following first-order kinetics, half-life remains constant irrespective of the dose because a constant fraction of the drug is eliminated per unit time.\nâ€¢ When the dose given is increased, the plasma concentration of the drug increases proportionally (doubles in this case)."
   },
   {
     "id": 15,
@@ -179,7 +179,7 @@
       "Bipolar disorder"
     ],
     "correctAnswer": 3,
-    "explanation": "• Risperidone is an atypical antipsychotic that is fully FDA-approved for the treatment of schizophrenia, maintenance/acute treatment of bipolar affective disorder, and irritability associated with autism.\n• Off-label uses include behavioral symptoms in dementia, obsessive-compulsive disorder (OCD), and post-traumatic stress disorder (PTSD)."
+    "explanation": "â€¢ Risperidone is FDA approved for the treatment of schizophrenia and maintenance therapy in bipolar affective disorders.\nâ€¢ Off-label uses of risperidone include management of psychotic symptoms in delirium and dementia, obsessive-compulsive disorders, and post-traumatic stress disorders."
   },
   {
     "id": 16,
@@ -191,7 +191,7 @@
       "9.8 hours"
     ],
     "correctAnswer": 2,
-    "explanation": "• The half-life (t1/2) is related to the elimination rate constant (k) by the formula: t1/2 = 0.693 / k.\n• Substituting the given value: t1/2 = 0.693 / 0.05 = 13.8 hours."
+    "explanation": "â€¢ The half-life (t1/2) and elimination rate constant (k) are inversely proportional and related by the equation: t1/2 = 0.693 / k.\nâ€¢ Substituting the given elimination rate constant k = 0.05/hr into the equation gives t1/2 = 0.693 / 0.05 = 13.8 hours."
   },
   {
     "id": 17,
@@ -203,7 +203,7 @@
       "120 minutes"
     ],
     "correctAnswer": 3,
-    "explanation": "• Sucralfate forms a viscous, sticky polymer barrier in acidic environments that binds to and significantly inhibits the gastrointestinal absorption of concurrently administered drugs like phenytoin, digoxin, and fluoroquinolones.\n• A minimum time gap of at least 2 hours (120 minutes) must be maintained between taking phenytoin and sucralfate."
+    "explanation": "â€¢ Sucralfate binds to other drugs in the gastrointestinal tract, inhibiting their absorption.\nâ€¢ It can decrease the absorption of phenytoin, digoxin, cimetidine, ketoconazole, and fluoroquinolones.\nâ€¢ Sucralfate should be taken at least 2 hours (120 minutes) apart from the administration of phenytoin."
   },
   {
     "id": 18,
@@ -215,7 +215,7 @@
       "As per safety or therapeutic index"
     ],
     "correctAnswer": 0,
-    "explanation": "• The US FDA pregnancy risk categories (A, B, C, D, X) quantify the potential teratogenic risk and fetal safety profile of pharmacological agents during pregnancy, ranging from safe (A) to absolute contraindication (X)."
+    "explanation": "â€¢ Categories A, B, C, D, and X in drug classification indicate their safety profile and teratogenic risk during pregnancy.\nâ€¢ Category A represents remote possibility of fetal harm, while Category X indicates definite human teratogenic risk and is contraindicated during pregnancy."
   },
   {
     "id": 19,
@@ -227,7 +227,7 @@
       "The inhibitor forms a product with the enzyme and the product inhibits it"
     ],
     "correctAnswer": 0,
-    "explanation": "• Suicide inhibitors (mechanism-based inhibitors) must bind specifically to the active site of an enzyme, not 'any site', where they are converted into reactive intermediates that irreversibly inactivate the enzyme through covalent binding.\n• Statements concerning enzyme specificity, covalent adduct formation, and irreversible inhibition are correct characteristics of suicide inhibition."
+    "explanation": "â€¢ The false statement is that the inhibitor can bind with any site; suicide inhibitors can only bind with the active site of an enzyme.\nâ€¢ They are specialized substrate analogues that undergo a chemical reaction catalyzed by the target enzyme to form a reactive intermediate that irreversibly inactivates it.\nâ€¢ They are enzyme-specific and act via covalent binding."
   },
   {
     "id": 20,
@@ -239,7 +239,7 @@
       ">20 mcg/kg/min"
     ],
     "correctAnswer": 0,
-    "explanation": "• Dopamine exhibits dose-dependent receptor specificity: low doses (<2 mcg/kg/min) activate D1/D2 receptors for renal vasodilation; intermediate doses (2-10 mcg/kg/min) stimulate myocardial beta-1 receptors to increase cardiac contractility; and high doses (>10-20 mcg/kg/min) trigger alpha-1 receptors causing vasoconstriction."
+    "explanation": "â€¢ At an infusion rate of 2-10 mcg/kg/min (or 2-5 mcg/kg/min), dopamine directly stimulates cardiac beta-1 receptors to enhance myocardial contractility.\nâ€¢ At doses <2 mcg/kg/min, it stimulates dopaminergic (D1 and D2) receptors to increase renal blood flow.\nâ€¢ At doses >10-15 mcg/kg/min, it stimulates alpha-adrenergic receptors causing vasoconstriction."
   },
   {
     "id": 21,
@@ -251,7 +251,7 @@
       "Can be used with gonadotropin"
     ],
     "correctAnswer": 0,
-    "explanation": "• Clomiphene citrate causes multifollicular development (not monofollicular development) due to persistent stimulation of gonadotropin-releasing hormone (GnRH) and elevated gonadotropin levels.\n• It acts as an estrogen receptor antagonist at the hypothalamus, blocks negative feedback, thins the endometrium/cervical mucus, and can be combined with exogenous gonadotropins."
+    "explanation": "â€¢ Clomiphene citrate does not cause monofollicular development; rather, it causes multifollicular development.\nâ€¢ It blocks negative inhibitory feedback of estrogens on the hypothalamus, causing a surge of gonadotropins (FSH, LH).\nâ€¢ Being an anti-estrogen, it causes thickening of cervical mucus and thinning of the endometrium."
   },
   {
     "id": 22,
@@ -263,7 +263,7 @@
       "Entry inhibition"
     ],
     "correctAnswer": 1,
-    "explanation": "• Remdesivir is an adenosine nucleotide analog prodrug whose active triphosphate form inhibits viral RNA-dependent RNA polymerase (RdRp), causing premature termination of viral RNA transcription."
+    "explanation": "â€¢ Remdesivir is an adenosine nucleotide prodrug metabolized intracellularly to form remdesivir triphosphate.\nâ€¢ It binds to the viral RNA-dependent RNA polymerase and inhibits viral replication by prematurely terminating RNA transcription."
   },
   {
     "id": 23,
@@ -275,11 +275,11 @@
       "Ganciclovir"
     ],
     "correctAnswer": 0,
-    "explanation": "• Saquinavir is an HIV protease inhibitor primarily metabolized by hepatic CYP3A4.\n• Ritonavir is a potent CYP3A4 inhibitor; co-administration inhibits first-pass metabolism and systemic clearance, boosting plasma concentrations and bioavailability of saquinavir."
+    "explanation": "â€¢ Saquinavir is an HIV protease inhibitor primarily metabolized by the hepatic enzyme CYP3A4.\nâ€¢ Ritonavir is a potent inhibitor of CYP3A4; co-administration inhibits saquinavir's first-pass metabolism and systemic clearance, boosting its bioavailability and half-life."
   },
   {
     "id": 24,
-    "question": "The table below gives the AUC of drug B alone and that of drug B when combined with another drug A. If the ■ value is <0.01, then which of the following statements is true?",
+    "question": "The table below gives the AUC of drug B alone and that of drug B when combined with another drug A. If the I value is <0.01, then which of the following statements is true?",
     "options": [
       "Drug A decreases intestinal absorption of Drug B",
       "Drug A reduces first pass metabolism of Drug B",
@@ -287,7 +287,7 @@
       "Drug A increases renal elimination of Drug B"
     ],
     "correctAnswer": 1,
-    "explanation": "• A statistically significant increase in the Area Under the Curve (AUC) of Drug B when co-administered with Drug A indicates enhanced bioavailability.\n• This increase typically results from reduced first-pass hepatic/intestinal metabolism or increased gastrointestinal absorption."
+    "explanation": "â€¢ An increased area under the curve (AUC) when drug B is combined with drug A indicates increased bioavailability of drug B.\nâ€¢ A significant p-value (<0.01) means drug A has significantly increased drug B's bioavailability by either increasing intestinal absorption or reducing first-pass metabolism."
   },
   {
     "id": 25,
@@ -299,7 +299,7 @@
       "Dihydro-orotate dehydrogenase inhibition"
     ],
     "correctAnswer": 0,
-    "explanation": "• Cyclosporine binds to cyclophilin, forming a complex that specifically inhibits calcineurin, a calcium-dependent phosphatase required for NF-AT translocation and transcription of IL-2 and other cytokines necessary for T-cell proliferation."
+    "explanation": "â€¢ Cyclosporine binds to cyclophilin to form a complex that competitively inhibits calcineurin, a calcium/calmodulin-dependent phosphatase.\nâ€¢ This inhibits the translocation of transcription factor NF-AT, reducing the transcriptional activation of cytokine genes like IL-2 and suppressing T lymphocyte proliferation."
   },
   {
     "id": 26,
@@ -311,7 +311,7 @@
       "Alpha-1 glycoprotein"
     ],
     "correctAnswer": 0,
-    "explanation": "• Plasma protein binding depends on drug physicochemical properties; anionic and weakly acidic drugs (e.g., phenytoin, NSAIDs, warfarin) preferentially bind to albumin.\n• Basic drugs bind primarily to alpha-1-acid glycoprotein."
+    "explanation": "â€¢ Serum albumin is a major plasma carrier protein that predominantly binds to acidic and anionic drugs (such as phenytoin and NSAIDs).\nâ€¢ Conversely, alpha-1 acid glycoprotein binds basic drugs (such as lignocaine, propranolol, and quinidine)."
   },
   {
     "id": 27,
@@ -323,7 +323,7 @@
       "Hemophilus produces beta lactamase, hence resistant to ampicillin"
     ],
     "correctAnswer": 3,
-    "explanation": "• A significant percentage of Haemophilus influenzae strains produce beta-lactamase, conferring resistance to ampicillin.\n• Third-generation cephalosporins like ceftriaxone are stable against beta-lactamases and represent the preferred empirical treatment for bacterial meningitis outside the neonatal period."
+    "explanation": "â€¢ A significant percentage of Haemophilus influenzae isolates produce beta-lactamase, rendering them resistant to ampicillin.\nâ€¢ Third-generation cephalosporins like ceftriaxone are effective against Haemophilus influenzae and remain resistant to bacterial beta-lactamase."
   },
   {
     "id": 28,
@@ -335,7 +335,7 @@
       "Furosemide"
     ],
     "correctAnswer": 1,
-    "explanation": "• Ascites and edema associated with liver cirrhosis are driven by secondary hyperaldosteronism due to effective arterial underfilling.\n• Mineralocorticoid receptor antagonists (such as spironolactone or eplerenone) target the underlying pathophysiological mechanism by promoting natriuresis in the late distal tubule and collecting ducts."
+    "explanation": "â€¢ Eplerenone is a mineralocorticoid receptor antagonist that decreases total body sodium in cirrhotic patients with ascites driven by hyperaldosteronism.\nâ€¢ Mineralocorticoid receptor antagonists are the primary choice for managing cirrhotic ascites and edema compared to loop or thiazide diuretics."
   },
   {
     "id": 29,
@@ -347,7 +347,7 @@
       "Rimonabant"
     ],
     "correctAnswer": 0,
-    "explanation": "• Varenicline is a partial agonist at alpha-4 beta-2 nicotinic acetylcholine receptors and is clinically established as one of the most effective single-agent pharmacotherapies for smoking cessation."
+    "explanation": "â€¢ Varenicline is a partial agonist at alpha-4 beta-2 nicotinic acetylcholine receptors and is the most effective pharmacotherapy for smoking cessation.\nâ€¢ It reduces craving and withdrawal symptoms while blocking the rewarding dopaminergic effects of smoking."
   },
   {
     "id": 30,
@@ -359,7 +359,7 @@
       "Ceftazidime"
     ],
     "correctAnswer": 1,
-    "explanation": "• Cephalosporins containing a N-methylthiotetrazole (NMTT) side chain (such as cefoperazone, cefamandole, and cefotetan) inhibit vitamin K epoxide reductase, leading to hypoprothrombinemia and bleeding risks in patients on anticoagulants."
+    "explanation": "â€¢ Cephalosporins containing a methylthiotetrazole (NMTT) group, such as cefoperazone, inhibit vitamin K epoxide reductase and can prolong prothrombin time, precipitating bleeding complications when combined with warfarin.\nâ€¢ Oral administration of vitamin K can counteract this effect."
   },
   {
     "id": 31,
@@ -371,7 +371,7 @@
       "Blonanserin"
     ],
     "correctAnswer": 1,
-    "explanation": "• Vilazodone is a serotonin partial agonist-reuptake inhibitor (SPARI) that combines selective serotonin reuptake inhibition (SSRI) with 5-HT1A receptor partial agonist activity."
+    "explanation": "â€¢ Vilazodone is a novel antidepressant.\nâ€¢ It offers a novel combination of selective serotonin reuptake inhibition (SSRI) and serotonergic (5-HT1A) receptor partial agonist activity, termed a serotonin partial agonist–reuptake inhibitor (SPARI)."
   },
   {
     "id": 32,
@@ -383,8 +383,8 @@
       "Verapamil"
     ],
     "correctAnswer": 0,
-    "explanation": "• Long-term administration of amiodarone can cause a characteristic slate-blue or grey-blue skin pigmentation in sun-exposed areas due to UV-induced deposition of amiodarone and its metabolites in dermal lysosomes.",
-    "image": "/images/pyqs/ch53_fig3.png"
+    "explanation": "â€¢ Long-term treatment with amiodarone is responsible for grey-blue skin pigmentation.\nâ€¢ Ultraviolet light reacts with amiodarone and its metabolites to cause local vasodilatation and tissue deposition in sun-exposed areas.",
+    "image": "/images/pyqs/ch53_q32.png"
   },
   {
     "id": 33,
@@ -396,7 +396,7 @@
       "Levorphanol"
     ],
     "correctAnswer": 2,
-    "explanation": "• Levopropoxyphene is a centrally acting opioid isomer derivative that acts as a partial mu-receptor agonist to suppress the cough reflex without significant analgesic activity."
+    "explanation": "â€¢ Levopropoxyphene is an opioid derivative that acts as a strong and partial µ receptor agonist to reduce the cough reflex.\nâ€¢ It is used as a centrally acting opioid antitussive for acute debilitating cough and has no analgesic activity."
   },
   {
     "id": 34,
@@ -408,7 +408,7 @@
       "2 and 4 only"
     ],
     "correctAnswer": 1,
-    "explanation": "• Gabapentinoids (gabapentin and pregabalin) and carbamazepine are well-established anti-epileptics utilized extensively in the management of various neuropathic pain syndromes."
+    "explanation": "â€¢ Pregabalin (1), carbamazepine (2), and gabapentin (4) are anti-epileptic drugs used in the management of neuropathic pain.\nâ€¢ Pregabalin and gabapentin bind to the α2δ subunit of voltage-gated calcium channels, while carbamazepine blocks voltage-activated sodium channels."
   },
   {
     "id": 35,
@@ -420,6 +420,6 @@
       "Meropenem"
     ],
     "correctAnswer": 2,
-    "explanation": "• Linezolid causes notable bone marrow suppression (myelosuppression), manifesting as thrombocytopenia, anemia, and leukopenia.\n• Therefore, it is avoided in post-chemotherapy neutropenic/leukopenic patients where bone marrow recovery is already compromised, whereas antipseudomonal beta-lactams and carbapenems are standard empirical choices."
+    "explanation": "â€¢ Linezolid cannot be used in this patient because bone marrow suppression is a known adverse effect of this drug.\nâ€¢ Using linezolid can worsen the post-chemotherapy bone marrow suppression, presenting as anemia, thrombocytopenia, and leukopenia."
   }
 ]

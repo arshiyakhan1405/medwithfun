@@ -5,11 +5,11 @@
     "options": [
       "Albinism",
       "G6PD deficiency",
-      "Marfan's syndrome",
+      "Marfan’s syndrome",
       "Lesch-Nyhan syndrome"
     ],
     "correctAnswer": 0,
-    "explanation": "• Albinism is inherited in an autosomal recessive pattern.\n• G6PD deficiency and Lesch-Nyhan syndrome are X-linked recessive disorders.\n• Marfan's syndrome is an autosomal dominant disorder."
+    "explanation": "â€¢ Albinism is inherited in an autosomal recessive pattern."
   },
   {
     "id": 2,
@@ -21,7 +21,7 @@
       "Arginase"
     ],
     "correctAnswer": 2,
-    "explanation": "• Ornithine transcarbamoylase deficiency leads to the accumulation of carbamoyl phosphate, which is shunted to pyrimidine biosynthesis, causing hyperammonemia type 2.\n• As a compensatory mechanism, excess ammonia combines with glutamate to form glutamine via glutamine synthetase, elevating glutamine levels in the blood, cerebrospinal fluid, and urine."
+    "explanation": "â€¢ Deficiency ornithine transcarbamoylase causes increased glutamine in blood\nâ€¢ Ornithine transcarbamoylase catalyzes the condensation of carbamoyl phosphate with ornithine to form citrulline in the urea cycle. Its deficiency leads to the accumulation of carbamoyl phosphate. The carbamoyl phosphate is then shunted to pyrimidine biosynthesis, resulting in high ammonia and orotic acid levels in the blood. This condition is thus called hyperammonemia type 2.\nâ€¢ As a compensatory mechanism, ammonia is then combined with glutamate to form glutamine (by the enzyme glutamine synthetase). The levels of glutamine are elevated in the blood, cerebrospinal fluid, and urine, probably as a result of this dysregulated glutamine synthesis.\nâ€¢ Other options:\nâ€¢ Option A: Deficiency of argininosuccinate lyase leads to argininosuccinic aciduria\nâ€¢ Option C: Deficiency of alpha-galactosidase-A leads to Fabry’s disease and an accumulation of globotriaosylceramide.\nâ€¢ Option D: Deficiency of arginase leads to hyperargininemia"
   },
   {
     "id": 3,
@@ -33,7 +33,7 @@
       "Methionine"
     ],
     "correctAnswer": 3,
-    "explanation": "• Methionine (in the form of S-adenosylmethionine or SAM) is necessary as a methyl donor for the conversion of norepinephrine to epinephrine by the enzyme phenylethanolamine N-methyltransferase."
+    "explanation": "â€¢ Methionine is necessary for the conversion of nor-epinephrine to epinephrine."
   },
   {
     "id": 4,
@@ -45,7 +45,7 @@
       "Triglycerides"
     ],
     "correctAnswer": 1,
-    "explanation": "• Cerebrohepatorenal syndrome (Zellweger syndrome) is caused by the absence of functional peroxisomes due to peroxin gene mutations.\n• It is characterized by the accumulation of very-long-chain fatty acids (C26-C38 polyenoic acids) in brain and other tissues, leading to severe neurological symptoms."
+    "explanation": "â€¢ Cerebrohepatorenal syndrome or Zellweger's syndrome is characterized by the accumulation of very-long-chain fatty acid, abnormalities of synthesis of bile acids and a marked reduction of plasmalogens.\nâ€¢ It occurs in individuals with a rare inherited absence of peroxisomes. It is due to mutations in genes encoding certain proteins called peroxins (involved in various steps of peroxisome biogenesis) in all tissues. They accumulate C26-C38 polyenoic acids in brain tissues and also exhibit a generalized loss of peroxisomal functions. It causes severe neurological symptoms and most patients die in the first year of life."
   },
   {
     "id": 5,
@@ -57,23 +57,23 @@
       "Alpha ketoglutarate"
     ],
     "correctAnswer": 3,
-    "explanation": "• Excess ammonia reacts with alpha-ketoglutarate to form glutamate via glutamate dehydrogenase, primarily in the central nervous system.\n• This reaction depletes the intracellular pool of alpha-ketoglutarate, thereby inhibiting the Krebs cycle."
+    "explanation": "â€¢ Excess ammonia results in depletion of levels of alpha-ketoglutarate.\nâ€¢ This happens because excess ammonia reacts with alpha-ketoglutarate to form glutamate, mainly in the CNS."
   },
   {
     "id": 6,
     "question": "Which of the following is autosomal dominant?",
     "options": [
       "Cystic fibrosis",
-      "Duchenne muscular dystrophy",
+      "Duchene muscular dystrophy",
       "Sickle cell anemia",
       "Achondroplasia"
     ],
     "correctAnswer": 3,
-    "explanation": "• Achondroplasia is an autosomal dominant disorder caused by a mutation in the fibroblast growth factor receptor-3 (FGFR-3) gene.\n• Cystic fibrosis and sickle cell anemia are autosomal recessive, while Duchenne muscular dystrophy is X-linked recessive."
+    "explanation": "â€¢ Achondroplasia is an autosomal dominant disorder.\nâ€¢ It is caused by a mutation of the fibroblast growth factor receptor-3 (FGFR-3) gene.\nâ€¢ The primary defect is abnormal chondrocyte proliferation at the growth plate that causes development of short and thick bones.\nâ€¢ Clinical features:\nâ€¢ Short limbs\nâ€¢ Normal trunk\nâ€¢ Large head\nâ€¢ Saddle nose\nâ€¢ Exaggerated lumbar lordosis\nâ€¢ Severe spinal deformity may lead to cord compression"
   },
   {
     "id": 7,
-    "question": "In Menke's disease, which of the following enzymes would be affected?",
+    "question": "In Menke’s disease, which of the following enzymes would be affected?",
     "options": [
       "Lysyl hydroxylase",
       "Lysyl oxidase",
@@ -81,11 +81,11 @@
       "Prolyl hydroxylase"
     ],
     "correctAnswer": 1,
-    "explanation": "• Menkes disease is an X-linked recessive disorder caused by mutations in ATP7A, which encodes a copper-transporting ATPase.\n• Copper is an essential cofactor for lysyl oxidase, an enzyme required for the cross-linking of collagen and elastin."
+    "explanation": "â€¢ Menke’s disease is due to defective lysyl oxidase.\nâ€¢ It is an X-linked recessive disorder caused by a mutation in ATP7A, which encodes for a copper-transporting ATPaseIâ¡ polypeptide."
   },
   {
     "id": 8,
-    "question": "Common precursor amino acid for urea, creatine and nitric oxide is_____.",
+    "question": "Common precursor amino acid for urea, creatine and nitric oxide is____.",
     "options": [
       "Glycine",
       "Arginine",
@@ -93,7 +93,7 @@
       "Alanine"
     ],
     "correctAnswer": 1,
-    "explanation": "• Arginine serves as the common precursor amino acid for urea (via the urea cycle), creatine (via guanidinoacetate synthesis), and nitric oxide (via nitric oxide synthase)."
+    "explanation": "â€¢ Arginine is the common precursor for urea, creatine and nitric oxide."
   },
   {
     "id": 9,
@@ -105,7 +105,7 @@
       "Paternal inheritance"
     ],
     "correctAnswer": 0,
-    "explanation": "• The mitochondrial genome is circular double-stranded DNA that exhibits strict maternal inheritance because sperm mitochondria are typically degraded or shed upon fertilization.\n• It has a higher mutation rate compared to the nuclear genome."
+    "explanation": "â€¢ Mitochondrial genome is maternally inherited.\nâ€¢ Mitochondrial inheritance:\nâ€¢ Inherited exclusively from the affected mother (ovum) as an individual’s mitochondrial genome is entirely derived from the mother because sperms contain few mitochondria, which are typically shed upon fertilization.\nâ€¢ Both male and female children born to an affected mother will inherit the disease.\nâ€¢ Pedigree shows mitochondrial inheritance."
   },
   {
     "id": 10,
@@ -117,7 +117,7 @@
       "Apo A"
     ],
     "correctAnswer": 0,
-    "explanation": "• Lipoprotein lipase (activated by Apo C-II) hydrolyzes triglycerides in chylomicrons and VLDL.\n• Deficiency of lipoprotein lipase or Apo C-II results in Type I hyperlipoproteinemia, characterized by marked accumulation of chylomicrons in the blood following a fatty meal."
+    "explanation": "â€¢ After a fatty meal, chylomicrons are elevated in lipoprotein lipase deficiency.\nâ€¢ Chylomicrons transport dietary lipids from the intestine to the peripheral tissues. They are synthesized in the intestine by assembling apo B-48 with lipids (mainly triacylglycerols). This is called a nascent chylomicron, which upon receiving apo C-II and apo E from HDL is remodelled into mature chylomicron.\nâ€¢ Apo C-II activates lipoprotein lipase present on the endothelium. Lipoprotein lipase hydrolyzes the triacylglycerols into fatty acids and glycerol which are either used for storage or energy.\nâ€¢ Therefore, patients who are deficient in lipoprotein lipase or apo C-II (type I hyperlipoproteinemia) show increased levels of chylomicrons in the plasma after a fatty meal."
   },
   {
     "id": 11,
@@ -129,7 +129,7 @@
       "3-methylhistidine"
     ],
     "correctAnswer": 3,
-    "explanation": "• Wilson's disease is an autosomal recessive disorder caused by ATP7B mutations leading to impaired copper excretion.\n• Urinary levels of free amino acids like 3-methylhistidine are abnormally decreased because conjugated amino acid excretion predominates and free amino acid pools are altered."
+    "explanation": "â€¢ Urinary levels of 3-methylhistidine are decreased in patients with Wilson disease.\nâ€¢ Amino acids in urine exist either in conjugated form (most) or in free form. In Wilson's disease the amount of conjugated amino acids far exceeds the amount of free amino acids. Methyl Histidine largely exists in free form and does not increase in amount on hydrolysis of acids in urine. Hence low amounts is seen in Wilson's disease.\nâ€¢ Wilson disease is an autosomal-recessive disorder caused by mutation of the ATP7B gene located on chromosome 13. The ATP7B gene, encodes a transmembrane copper-transporting ATPase, expressed on the hepatocyte canalicular membrane.\nâ€¢ Deficiency in the ATP7B protein causes a decrease in copper excretion into the bile, impairs its incorporation into ceruloplasmin, and inhibits ceruloplasmin secretion into the blood, leading to the accumulation of toxic levels of copper in the liver, brain, and eye."
   },
   {
     "id": 12,
@@ -141,6 +141,6 @@
       "Glycolysis"
     ],
     "correctAnswer": 0,
-    "explanation": "• NADPH acts as a source of reducing equivalents primarily required for reductive biosynthetic pathways such as fatty acid synthesis, cholesterol synthesis, and steroidogenesis.\n• The major source of NADPH is the HMP shunt pathway."
+    "explanation": "â€¢ NADPH is the source of reducing equivalent for fatty acid synthesis.\nâ€¢ This NADPH is derived from 3 sources:\nâ€¢ HMP shunt pathway (main source)\nâ€¢ Extramitochondrial isocitrate dehydrogenase (minor source)\nâ€¢ Malic enzyme"
   }
 ]

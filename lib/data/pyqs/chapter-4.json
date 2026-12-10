@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "question": "Given is a model of embryological development of the heart. Which structure develops from the area marked as \"A\" ?",
+    "question": "Given is a model of embryological development of the heart. Which structure develops from the area marked as \"A\"?",
     "options": [
       "Atria",
       "Left Ventricle",
@@ -9,8 +9,8 @@
       "Interventricular septum"
     ],
     "correctAnswer": 2,
-    "explanation": "• The area marked A represents the conus cordis (middle part of the bulbus cordis).\n• The infundibulum (outflow tract) of the heart develops from this structure.\n• This stage corresponds to around day 23 of intrauterine life during dextro-looping of the heart tubes.",
-    "image": "/images/pyqs/ch4_fig1.png"
+    "explanation": "â€¢ The structure marked is conus cordis (middle part of bulbus cordis).\nâ€¢ The infundibulum of the heart develops from this structure.\nâ€¢ The model shows the embryologic stage of the heart at which both the heart tubes have fused and are undergoing dextro-looping or bending (around day 23 of intrauterine life).",
+    "image": "/images/pyqs/ch4_q1.png"
   },
   {
     "id": 2,
@@ -22,8 +22,8 @@
       "Extension and lateral rotation"
     ],
     "correctAnswer": 3,
-    "explanation": "• The marked area is the gluteal tuberosity of the femur.\n• The gluteus maximus muscle inserts here and acts as the chief extensor of the lower limb at the hip joint, along with causing lateral rotation.",
-    "image": "/images/pyqs/ch4_fig2.png"
+    "explanation": "â€¢ The area marked in the given image is the gluteal tuberosity.\nâ€¢ The muscle that is inserted here is the gluteus maximus, which causes extension and lateral rotation of the hip joint.\nâ€¢ Gluteus maximus is the chief extensor of the lower limb at the hip joint and is supplied by the inferior gluteal nerve.",
+    "image": "/images/pyqs/ch4_q2.png"
   },
   {
     "id": 3,
@@ -35,7 +35,8 @@
       "Noradrenaline"
     ],
     "correctAnswer": 1,
-    "explanation": "• The marked area corresponds to the substantia nigra.\n• Neurons in the substantia nigra secrete dopamine as part of the nigrostriatal pathway.\n• Degeneration of these dopaminergic neurons is implicated in Parkinson's disease."
+    "explanation": "â€¢ The area marked in the given image is substantia nigra (meaning dark substance).\nâ€¢ The neurotransmitter secreted by this area is dopamine.\nâ€¢ Substantia nigra is part of the nigrostriatal pathway, and degeneration of dopaminergic neurons here is implicated in Parkinson's disease.",
+    "image": "/images/pyqs/ch4_q3.png"
   },
   {
     "id": 4,
@@ -47,7 +48,8 @@
       "Deep temporal artery"
     ],
     "correctAnswer": 1,
-    "explanation": "• The arrow points to the pterion, an H-shaped sutural junction.\n• The anterior branch of the middle meningeal artery lies in close proximity and deep to the pterion, making it vulnerable to rupture and epidural hematoma in skull fractures."
+    "explanation": "â€¢ The area marked by an arrow in the given image is the pterion.\nâ€¢ The artery that passes in close proximity to this area is the middle meningeal artery.\nâ€¢ The pterion overlies the anterior branch of the middle meningeal artery; injury here can lead to its rupture and cause an extradural hematoma.",
+    "image": "/images/pyqs/ch4_q4.png"
   },
   {
     "id": 5,
@@ -59,7 +61,7 @@
       "Bile canaliculi"
     ],
     "correctAnswer": 0,
-    "explanation": "• Ito cells (hepatic stellate cells) are located in the space of Disse, which lies between hepatocytes and liver sinusoids.\n• They store vitamin A and secrete type III collagen upon activation during liver injury."
+    "explanation": "â€¢ Ito cells (hepatic stellate cells) are located in the space of Disse and are mesenchymal in origin.\nâ€¢ They store fat-soluble vitamin A in their lipid droplets and are a significant source of growth factors.\nâ€¢ Upon liver injury, Ito cells get activated, differentiate into myofibroblasts, and secrete collagen type III fibres leading to hepatic fibrosis."
   },
   {
     "id": 6,
@@ -71,7 +73,7 @@
       "Presence of apical acinar villi"
     ],
     "correctAnswer": 1,
-    "explanation": "• The exocrine pancreas lacks striated ducts, whereas the parotid gland possesses prominent striated and intercalated intralobular ducts.\n• Both consist of serous acini."
+    "explanation": "â€¢ The exocrine pancreas is comprised entirely of serous acini, similar to the parotid gland.\nâ€¢ They are easily distinguished by the absence of striated ducts in the exocrine pancreas (parotid has striated and intercalated intralobular ducts, whereas pancreas has only intercalated ducts)."
   },
   {
     "id": 7,
@@ -83,7 +85,7 @@
       "Fasciculus gracilis"
     ],
     "correctAnswer": 3,
-    "explanation": "• The medial lemniscus is formed by the internal arcuate fibers, which are axons of second-order neurons originating from nucleus gracilis and nucleus cuneatus in the medulla.\n• Fasciculus gracilis is a direct continuation of this pathway."
+    "explanation": "â€¢ Medial lemniscus is a continuation of fasciculus gracilis and fasciculus cuneatus after they synapse in the medulla.\nâ€¢ Second-order neurons cross over as internal arcuate fibres to form the medial lemniscus in the contralateral medulla."
   },
   {
     "id": 8,
@@ -95,7 +97,7 @@
       "Association fibers"
     ],
     "correctAnswer": 0,
-    "explanation": "• The fornix mainly contains association fibers connecting parts of the limbic system, along with commissural fibers in the hippocampal commissure of the fornix."
+    "explanation": "â€¢ The fornix predominantly contains association fibres, along with commissural fibres specifically in the hippocampal commissure of the fornix.\nâ€¢ Association fibres connect various cortical regions within the same hemisphere, while commissural fibres connect corresponding regions of two hemispheres."
   },
   {
     "id": 9,
@@ -107,7 +109,7 @@
       "Medulla"
     ],
     "correctAnswer": 1,
-    "explanation": "• The decussation of the superior cerebellar peduncles takes place in the midbrain at the level of the inferior colliculus."
+    "explanation": "â€¢ The decussation of the superior cerebellar peduncle occurs in the midbrain at the level of the inferior colliculus.\nâ€¢ The midbrain contains four major decussations distributed across the levels of the superior and inferior colliculi."
   },
   {
     "id": 10,
@@ -119,11 +121,11 @@
       "Thyroid gland"
     ],
     "correctAnswer": 1,
-    "explanation": "• The sternocleidomastoid muscle is enclosed by the investing layer of the deep cervical fascia, not the pretracheal layer.\n• The pretracheal layer encloses the visceral structures including the trachea, esophagus, and thyroid gland, as well as strap muscles."
+    "explanation": "â€¢ The sternocleidomastoid muscle is enclosed by the investing layer of deep cervical fascia, not the pretracheal layer.\nâ€¢ The pretracheal layer encloses the viscera of the neck including the trachea, oesophagus, thyroid gland, and strap muscles."
   },
   {
     "id": 11,
-    "question": "All of the following are the contents of the carotid sheath except:",
+    "question": "All of the following are the contents of the carotid sheath except?",
     "options": [
       "Sympathetic chain",
       "Carotid artery",
@@ -131,7 +133,7 @@
       "10th cranial nerve"
     ],
     "correctAnswer": 0,
-    "explanation": "• The sympathetic chain is located posterior to the carotid sheath on the prevertebral fascia, not inside the carotid sheath.\n• The carotid sheath contains the common/internal carotid arteries, internal jugular vein, vagus nerve, and ansa cervicalis."
+    "explanation": "â€¢ The sympathetic chain is not a content of the carotid sheath; it lies posterior to the carotid sheath and anterior to the transverse processes of the cervical vertebrae.\nâ€¢ The main contents of the carotid sheath include the common and internal carotid arteries, internal jugular vein, vagus nerve (10th CN), and ansa cervicalis."
   },
   {
     "id": 12,
@@ -143,7 +145,8 @@
       "D"
     ],
     "correctAnswer": 3,
-    "explanation": "• Paradoxical movement of the diaphragm (paralysis/respiration issues) occurs due to damage to the phrenic nerve, which is marked as D in the reference image.\n• Phrenic nerve injury leads to upward movement of the diaphragm during inspiration."
+    "explanation": "â€¢ Paradoxical respiration and paradoxical movement of the diaphragm occur due to damage of the phrenic nerve, marked as 'D'.\nâ€¢ In phrenic nerve palsy, the affected side of the diaphragm moves upward during inspiration due to diaphragmatic paralysis.",
+    "image": "/images/pyqs/ch4_q12.png"
   },
   {
     "id": 13,
@@ -155,7 +158,8 @@
       "Flexor pollicis brevis"
     ],
     "correctAnswer": 2,
-    "explanation": "• The marked site on the palmar aspect of the first metacarpal serves as the insertion site for the opponens pollicis muscle."
+    "explanation": "â€¢ The area marked in the image is the palmar aspect of the first metacarpal.\nâ€¢ The opponens pollicis muscle is inserted at this site, originating from the tubercle of the trapezium and flexor retinaculum to flex the metacarpal bone of the thumb.",
+    "image": "/images/pyqs/ch4_q13.png"
   },
   {
     "id": 14,
@@ -167,7 +171,8 @@
       "D"
     ],
     "correctAnswer": 0,
-    "explanation": "• The structure marked as A corresponds to the hyoid bone, which is a skeletal element of the neck but does not form part of the laryngeal cartilaginous skeleton."
+    "explanation": "â€¢ The structure marked as 'A' is the hyoid bone, which does not form a direct structural part of the laryngeal skeleton.\nâ€¢ The laryngeal skeleton consists of cartilages such as the thyroid, cricoid, epiglottis, and arytenoid cartilages connected by ligaments and membranes.",
+    "image": "/images/pyqs/ch4_q14.png"
   },
   {
     "id": 15,
@@ -179,7 +184,8 @@
       "Foramen spinosum"
     ],
     "correctAnswer": 0,
-    "explanation": "• The sphenoid bone diagram highlights the foramen rotundum, through which the maxillary nerve (V2) passes."
+    "explanation": "â€¢ The image shows the sphenoid bone with the foramen marked as foramen rotundum.\nâ€¢ The maxillary branch of the trigeminal nerve passes through the foramen rotundum.",
+    "image": "/images/pyqs/ch4_q15.png"
   },
   {
     "id": 16,
@@ -191,7 +197,7 @@
       "Spleen"
     ],
     "correctAnswer": 0,
-    "explanation": "• The thymus lacks reticular fibers; its framework is composed of epithelial reticular cells.\n• Other lymphoid organs like lymph nodes, spleen, and bone marrow contain true type III collagen reticular fibers."
+    "explanation": "â€¢ Reticular fibres are fine, type III collagen fibres that form supportive networks in lymphoid organs like the spleen, lymph nodes, and bone marrow.\nâ€¢ They are characteristically absent in the thymus."
   },
   {
     "id": 17,
@@ -203,7 +209,7 @@
       "Pectoralis major"
     ],
     "correctAnswer": 3,
-    "explanation": "• Pectoralis major is a powerful adductor and medial rotator of the arm, and is not involved in arm abduction."
+    "explanation": "â€¢ Pectoralis major is mainly involved in adduction and medial rotation of the arm, not in abduction.\nâ€¢ Overhead abduction involves the supraspinatus (initial 15 degrees), middle fibers of the deltoid (15 to 90 degrees), and the trapezius and serratus anterior (beyond 90 degrees)."
   },
   {
     "id": 18,
@@ -215,7 +221,8 @@
       "Ependyma"
     ],
     "correctAnswer": 1,
-    "explanation": "• The image shows cilia.\n• The epididymis is lined by pseudostratified columnar epithelium with stereocilia, not true motile cilia."
+    "explanation": "â€¢ The image points towards cilia; ciliated epithelium is found in the oviduct, bronchi, and ependyma.\nâ€¢ The epididymis is lined by pseudostratified columnar epithelium with stereocilia, which are very long microvilli rather than true motile cilia.",
+    "image": "/images/pyqs/ch4_q18.png"
   },
   {
     "id": 19,
@@ -227,7 +234,8 @@
       "Carotid canal"
     ],
     "correctAnswer": 1,
-    "explanation": "• The marked area corresponds to the pterion on the skull.\n• Directly behind and deep to the pterion lies the lesser wing of the sphenoid bone and the anterior pole of the temporal lobe/lateral fissure."
+    "explanation": "â€¢ The structure marked is the pterion.\nâ€¢ The lesser wing of the sphenoid is the bony structure situated directly behind the region of the pterion.",
+    "image": "/images/pyqs/ch4_q19.png"
   },
   {
     "id": 20,
@@ -239,7 +247,8 @@
       "D"
     ],
     "correctAnswer": 0,
-    "explanation": "• The nerve marked as A is the optic nerve (II CN), which carries special sensory information for vision and is not involved in extraocular muscle control for eye movements."
+    "explanation": "â€¢ The nerve marked as 'A' is the optic nerve (II CN), which is purely sensory and responsible for vision, not for the movement of the eyeball.\nâ€¢ Extraocular movements are mediated by the oculomotor (III CN), trochlear (IV CN), and abducens (VI CN) nerves.",
+    "image": "/images/pyqs/ch4_q20.png"
   },
   {
     "id": 21,
@@ -251,7 +260,7 @@
       "Fibrous joint"
     ],
     "correctAnswer": 3,
-    "explanation": "• The middle radioulnar joint is a fibrous joint (syndesmosis) connected by the interosseous membrane and oblique cord."
+    "explanation": "â€¢ The middle radioulnar joint is an example of a fibrous joint (syndesmosis).\nâ€¢ The radius and ulna in the middle are connected by the oblique cord and the interosseous membrane."
   },
   {
     "id": 22,
@@ -263,7 +272,8 @@
       "Flexion and abduction"
     ],
     "correctAnswer": 1,
-    "explanation": "• The gluteus maximus is attached to the gluteal tuberosity (marked area on the posterior femur) and acts to extend and laterally rotate the hip joint."
+    "explanation": "â€¢ The marked area on the posterior surface of the femur is the gluteal tuberosity, where the gluteus maximus is attached.\nâ€¢ Gluteus maximus is the major extensor and lateral rotator of the hip joint.",
+    "image": "/images/pyqs/ch4_q22.png"
   },
   {
     "id": 23,
@@ -275,7 +285,8 @@
       "T4 - T5"
     ],
     "correctAnswer": 2,
-    "explanation": "• The cross-section shows the arch of the aorta along with three major branches (brachiocephalic trunk, left common carotid, left subclavian), which corresponds to the T3-T4 vertebral level."
+    "explanation": "â€¢ The cross-section shows a large vascular opening of the arch of the aorta along with three small branch openings (brachiocephalic trunk, left common carotid artery, and left subclavian artery).\nâ€¢ This unique vascular pattern places the section at the level between T3 and T4.",
+    "image": "/images/pyqs/ch4_q23.png"
   },
   {
     "id": 24,
@@ -287,6 +298,6 @@
       "C7"
     ],
     "correctAnswer": 1,
-    "explanation": "• Inability to abduct the arm is typically due to deltoid muscle paralysis supplied by the axillary nerve, originating primarily from the C5 root."
+    "explanation": "â€¢ The inability to abduct the arm is typically due to a lesion affecting the deltoid muscle or the axillary nerve.\nâ€¢ The deltoid muscle is innervated by the axillary nerve with a root value of C5, meaning a C5 root lesion leads to an inability to abduct the arm."
   }
 ]

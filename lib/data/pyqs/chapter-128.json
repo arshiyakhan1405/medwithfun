@@ -9,7 +9,7 @@
       "Prostaglandin analogs"
     ],
     "correctAnswer": 3,
-    "explanation": "• The clinical presentation is suggestive of anterior uveitis with secondary raised intraocular pressure.\n• Prostaglandin analogs (such as latanoprost) increase uveoscleral outflow but can worsen intraocular inflammation and lead to cystoid macular edema, making them contraindicated in uveitis."
+    "explanation": "• The given clinical vignette is suggestive of anterior uveitis with a raised intraocular pressure.\n• Among the given options, latanoprost is the least suited for use in this patient as it can result in worsening of the anterior uveitis.\n• Latanoprost is a PGF 2 alpha analog that acts by increasing the uveoscleral outflow and thereby lowers the intraocular pressure.\n• It should be used with caution in those with uveitis, iritis, cystoid macular edema, and herpes simplex keratitis."
   },
   {
     "id": 2,
@@ -21,8 +21,8 @@
       "Oculomotor nerve palsy"
     ],
     "correctAnswer": 3,
-    "explanation": "• The clinical image and associated findings demonstrate features typical of oculomotor (3rd) nerve palsy.\n• Common causes include microvascular disease (diabetes, hypertension), posterior communicating artery aneurysm, trauma, and inflammation.",
-    "image": "/images/pyqs/ch128_fig1.png"
+    "explanation": "• The image is suggestive of oculomotor nerve palsy.\n• Microvascular disease such as hypertension and diabetes is the most common cause of third nerve palsy.\n• Aneurysm of the posterior communicating artery is another important etiology.\n• Trauma and inflammatory diseases can also lead to isolated third nerve palsy.",
+    "image": "/images/pyqs/ch128_q2.png"
   },
   {
     "id": 3,
@@ -34,8 +34,8 @@
       "Optic chiasma"
     ],
     "correctAnswer": 0,
-    "explanation": "• The visual field defect described or shown is right homonymous hemianopia with macular-sparing.\n• This is classically caused by a lesion of the contralateral (left) occipital lobe, frequently due to posterior cerebral artery occlusion.",
-    "image": "/images/pyqs/ch128_fig2.png"
+    "explanation": "• The visual field defect shows right homonymous hemianopia with macular-sparing, which is caused by lesions of the left occipital lobe (contralateral/crossing of fibers).\n• Such lesions are generally due to the occlusion of the posterior cerebral artery.\n• These are commonly seen in head injury and may be associated with visual hallucinations, denial of blindness (Anton syndrome), and the Riddoch phenomenon.",
+    "image": "/images/pyqs/ch128_q3.png"
   },
   {
     "id": 4,
@@ -47,7 +47,7 @@
       "Lymphatic spread"
     ],
     "correctAnswer": 2,
-    "explanation": "• Retinoblastoma is the most common primary intraocular malignancy in children.\n• Direct invasion is the most common mode of tumor spread, followed by optic nerve extension and hematogenous dissemination."
+    "explanation": "• Direct invasion is the most common mode of spread of retinoblastoma.\n• Retinoblastoma arises from the neurosensory retina and is the most common primary intraocular malignancy in children.\n• It is characterized by small basophilic cells with large hyperchromatic nuclei.\n• Spread occurs predominantly via direct invasion into surrounding structures."
   },
   {
     "id": 5,
@@ -59,7 +59,7 @@
       "Mucoepidermoid carcinoma"
     ],
     "correctAnswer": 2,
-    "explanation": "• Pleomorphic adenoma (benign mixed tumor) is the most common epithelial tumor of the lacrimal gland.\n• Adenoid cystic carcinoma is the most common malignant epithelial tumor of the lacrimal gland."
+    "explanation": "• Pleomorphic adenoma is the most common tumor of the lacrimal gland overall.\n• Adenoid cystic carcinoma is the most common malignant epithelial tumor (carcinoma) of the lacrimal gland.\n• Pleomorphic adenoma typically presents with painless, slowly progressive proptosis and superotemporal orbital displacement."
   },
   {
     "id": 6,
@@ -71,7 +71,7 @@
       "Evaluation of control program"
     ],
     "correctAnswer": 3,
-    "explanation": "• The SAFE strategy recommended by the WHO for trachoma elimination comprises Surgery for trichiasis, Antibiotics for infection, Facial cleanliness, and Environmental improvement.\n• Evaluation of control program is not one of the core four letter acronym components."
+    "explanation": "• S stands for Surgery for trichiasis.\n• A stands for Antibiotics to treat infection.\n• F stands for Facial cleanliness.\n• E stands for Environmental improvement with better hygiene and sanitation."
   },
   {
     "id": 7,
@@ -83,8 +83,8 @@
       "Lens aspiration"
     ],
     "correctAnswer": 0,
-    "explanation": "• Continuous curvilinear capsulorrhexis (CCC) is the technique shown where an opening is created in the anterior lens capsule.\n• It is a crucial step in modern cataract surgeries like extracapsular cataract extraction and phacoemulsification.",
-    "image": "/images/pyqs/ch128_fig3.png"
+    "explanation": "• Capsulorrhexis is the step shown in the given image.\n• Capsulorrhexis is a method of anterior capsulotomy, where an opening is made in the anterior capsule of the lens.\n• Continuous curvilinear capsulorrhexis (CCC) is considered superior because it does not leave any edges or tears.\n• Trypan blue dye can be used to stain the lens capsule for better visibility.",
+    "image": "/images/pyqs/ch128_q7.png"
   },
   {
     "id": 8,
@@ -92,10 +92,11 @@
     "options": [
       "Retinal vein thrombosis",
       "Viral keratouveitis",
-      "Follicular conjunctivitis"
+      "Follicular conjunctivitis",
+      "Pseudomembranous conjunctivitis"
     ],
     "correctAnswer": 2,
-    "explanation": "• Mild follicular conjunctivitis is the most prevalent ocular complication and manifestation of SARS-CoV-2 infection.\n• It often presents with redness, watering, foreign body sensation, and discharge due to viral tropism via conjunctival ACE-2 receptors."
+    "explanation": "• The most common ocular complication of COVID-19 is mild follicular conjunctivitis.\n• SARS-CoV-2 utilizes ACE-2 receptors for cell invasion, which are found in the cornea and conjunctiva.\n• The most prevalent ocular symptoms include dry eye sensation, redness, tearing, itching, eye pain, and discharge.\n• Conjunctivitis may occasionally appear as the only sign and symptom of COVID-19."
   },
   {
     "id": 9,
@@ -107,7 +108,7 @@
       "Fluvoxamine"
     ],
     "correctAnswer": 0,
-    "explanation": "• Amitriptyline is a tricyclic antidepressant with strong anticholinergic properties that block muscarinic receptors.\n• This causes papillary dilation and relaxation of the ciliary muscle, obstructing aqueous humor outflow and potentially precipitating an acute angle-closure glaucoma attack."
+    "explanation": "• Amitriptyline is a tricyclic antidepressant that has marked anticholinergic activity due to high affinity for muscarinic acetylcholine receptors.\n• Blocking these receptors results in decreased outflow of aqueous humour, which ultimately leads to an increase in intraocular pressure.\n• Amitriptyline can therefore exacerbate pre-existing angle-closure glaucoma.\n• SSRIs like sertraline and fluvoxamine have no activity at muscarinic receptors and are safer alternatives."
   },
   {
     "id": 10,
@@ -119,8 +120,8 @@
       "Optic radiation"
     ],
     "correctAnswer": 0,
-    "explanation": "• Inability to see lateral fields corresponds to bitemporal hemianopia.\n• This visual field defect is classically caused by lesions affecting the optic chiasma, most commonly pituitary adenomas.",
-    "image": "/images/pyqs/ch128_fig4.png"
+    "explanation": "• The visual field defect in the image is indicative of bitemporal hemianopia, so the probable site of the lesion is the optic chiasma.\n• Bitemporal hemianopia refers to loss of sight in the temporal halves of the visual field.\n• The most common cause of this lesion is pituitary gland tumors.\n• Damage to the middle part of the optic chiasm affects fibers crossing at the nasal retina of each eye.",
+    "image": "/images/pyqs/ch128_q10.png"
   },
   {
     "id": 11,
@@ -132,8 +133,8 @@
       "Kayser Fleischer ring"
     ],
     "correctAnswer": 0,
-    "explanation": "• A Vossius ring is a circular pigmentation imprint of the pupillary margin on the anterior lens capsule, typically resulting from blunt ocular trauma.\n• It consists of pigmented granules from the iris epithelium deposited onto the lens.",
-    "image": "/images/pyqs/ch128_fig5.png"
+    "explanation": "• Vossius ring is a circular ring of faint or stippled opacity seen on the anterior surface of the lens.\n• It is composed of brown amorphous granules of pigment derived from the iris pigment epithelium.\n• It is usually seen after blunt trauma to the eye and orbit due to the impact driving the iris against the lens capsule.\n• It typically has about the same diameter as the contracted pupil.",
+    "image": "/images/pyqs/ch128_q11.png"
   },
   {
     "id": 12,
@@ -145,7 +146,8 @@
       "ETDRS chart"
     ],
     "correctAnswer": 0,
-    "explanation": "• The Hess chart is a specialized visual chart used to diagnose and monitor incomitant strabismus by assessing the binocular single vision field.\n• It helps identify underacting (paretic) and overacting extraocular muscles."
+    "explanation": "• Hess chart is used to diagnose and monitor patients with incomitant strabismus by assessing the field of binocular single vision.\n• A smaller chart indicates the eye with the paretic muscle.\n• A larger chart indicates the eye with an overacting muscle.\n• Incomitant strabismus involves limitation of eye movement associated with paralytic or mechanical etiologies.",
+    "image": "/images/pyqs/ch128_q12.png"
   },
   {
     "id": 13,
@@ -157,6 +159,6 @@
       "Mycoplasma"
     ],
     "correctAnswer": 0,
-    "explanation": "• Chlamydia trachomatis inclusion conjunctivitis typically manifests 5 to 14 days after birth and can be associated with chlamydial pneumonia.\n• It is vertically transmitted from an infected mother during passage through the birth canal."
+    "explanation": "• Chlamydia trachomatis inclusion conjunctivitis typically manifests 5 to 14 days after birth.\n• It is a venereal infection acquired from the cervix or urethra of the mother during delivery.\n• Giemsa staining of conjunctival scrapings shows characteristic intracellular inclusion bodies.\n• If left untreated, associated systemic diseases such as chlamydial pneumonia with lung infiltrates may develop."
   }
 ]

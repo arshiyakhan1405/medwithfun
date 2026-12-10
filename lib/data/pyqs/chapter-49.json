@@ -9,7 +9,7 @@
       "Deliver drugs distal to stomach"
     ],
     "correctAnswer": 2,
-    "explanation": "• Enteric coating does not prolong the half-life of a drug.\n• Half-life is determined by volume of distribution and clearance.\n• Enteric coating protects acid-labile drugs, prevents gastric irritation, and delivers drugs to the small intestine."
+    "explanation": "• Enteric coating of the drug does not prolong the half-life of the drug.\n• The half-life of a drug depends on the volume of distribution and rate of clearance from the blood.\n• Protection of active pharmaceutical ingredients from the acidic environment of the stomach.\n• To prevent gastric distress or nausea from a drug due to irritation.\n• For the delivery of drugs that are optimally absorbed in the small intestine."
   },
   {
     "id": 2,
@@ -21,7 +21,7 @@
       "Levetiracetam"
     ],
     "correctAnswer": 1,
-    "explanation": "• Vigabatrin is an antiepileptic drug known to cause visual field constriction as a prominent and potentially irreversible adverse effect."
+    "explanation": "• The given patient has developed a contraction of the visual field which is a side effect of vigabatrin."
   },
   {
     "id": 3,
@@ -33,7 +33,7 @@
       "Ventricular fibrillation"
     ],
     "correctAnswer": 0,
-    "explanation": "• Both beta-blockers and non-dihydropyridine calcium channel blockers (like verapamil) slow down SA node function and AV conduction.\n• Combining them significantly increases the risk of severe bradycardia and AV block."
+    "explanation": "• The patient will be prone to developing bradycardia and AV block.\n• Both beta-blockers and non-dihydropyridine calcium blockers have a propensity to slow down SA Node function and AV conduction.\n• A combination of these drugs increases the risk further and is contraindicated."
   },
   {
     "id": 4,
@@ -45,7 +45,7 @@
       "Increased myocardial contractility"
     ],
     "correctAnswer": 0,
-    "explanation": "• Erection is mediated by parasympathetic action via muscarinic/nicotinic receptors.\n• Sympathetic action mediates ejaculation, whereas adrenergic receptors mediate increased contractility."
+    "explanation": "• Erection is mediated by muscarinic receptors.\n• Erection results from parasympathetic action which is mediated via muscarinic/nicotinic receptors, whereas sympathetic action is mediated by adrenergic receptors."
   },
   {
     "id": 5,
@@ -54,10 +54,10 @@
       "Oxycodon",
       "Clarithromycin",
       "Adalimumab",
-      "Rivaroxaban"
+      "Rivoraxaban"
     ],
     "correctAnswer": 1,
-    "explanation": "• Clarithromycin inhibits OATP1B1 and OATP1B3 transporters involved in statin excretion.\n• Combining statins like rosuvastatin with clarithromycin increases the risk of acute kidney injury, hyperkalemia, and myopathy."
+    "explanation": "• Rosuvastatin should not be combined with clarithromycin.\n• Clarithromycin can cause drug interactions because of its ability to inhibit organic anion-transporting polypeptides 1B1 and 1B3 (OATP1B1 and OATP1B3) involved in the excretion of statins.\n• Increased risk of hospitalization for acute kidney injury, hyperkalemia, and all-cause mortality."
   },
   {
     "id": 6,
@@ -69,7 +69,7 @@
       "Flurouracil"
     ],
     "correctAnswer": 2,
-    "explanation": "• Primidone is an active antiepileptic drug (though it is partially metabolized to phenobarbital, it is active itself).\n• Proguanil, sulindac, and 5-fluorouracil are classic prodrugs requiring metabolic conversion."
+    "explanation": "• Among the given options primidone is not a prodrug.\n• Prodrugs are drugs that are in their pharmacologically inactive form and are converted to active forms by metabolism.\n• Sulindac, Proguanil, and Fluro-uracil are examples of prodrugs."
   },
   {
     "id": 7,
@@ -81,7 +81,7 @@
       "Terbinafine"
     ],
     "correctAnswer": 1,
-    "explanation": "• Sertaconazole uniquely possesses both potent antifungal activity and intrinsic anti-inflammatory and anti-pruritic properties by inhibiting pro-inflammatory cytokine release."
+    "explanation": "• Sertaconazole has both anti-inflammatory effects and anti-pruritic action.\n• Sertaconazole inhibits the release of pro-inflammatory cytokines from activated immune cells."
   },
   {
     "id": 8,
@@ -93,7 +93,7 @@
       "Breathlessness"
     ],
     "correctAnswer": 1,
-    "explanation": "• Common side effects and early signs of lithium toxicity include gastrointestinal disturbances like diarrhea, as well as vertigo, hand tremors, and polyuria."
+    "explanation": "• Vertigo and diarrhoea are known side-effects of lithium therapy.\n• Lithium therapy can cause side effects at both therapeutic and toxic levels including polyuria, tremors, confusion, and vertigo."
   },
   {
     "id": 9,
@@ -105,7 +105,7 @@
       "Immediately after taking tablets"
     ],
     "correctAnswer": 1,
-    "explanation": "• Therapeutic drug monitoring for lithium requires measuring trough serum levels exactly 12 hours after the previous dose."
+    "explanation": "• The blood sample for serum lithium estimation is to be collected after a time interval of 10-12 hours from the previous dose of lithium.\n• Therapeutic drug monitoring is done by measuring trough lithium levels 12 hours after the previous dose."
   },
   {
     "id": 10,
@@ -117,7 +117,7 @@
       "Vancomycin"
     ],
     "correctAnswer": 1,
-    "explanation": "• Ethionamide is classified as a second-line anti-tubercular agent, whereas streptomycin was historically considered a first-line injectable agent."
+    "explanation": "• Ethionamide is a second line anti-tubercular drug.\n• The first line anti-tubercular drugs include Isoniazid, Rifampicin, Pyrazinamide, and Ethambutol.\n• The second line drugs include fluoroquinolones, ethionamide, capreomycin, kanamycin, amikacin, cycloserine, and thioacetazone."
   },
   {
     "id": 11,
@@ -129,7 +129,7 @@
       "Kanamycin"
     ],
     "correctAnswer": 2,
-    "explanation": "• Thioacetazone is a bacteriostatic anti-tubercular drug used mainly in combination to prevent drug resistance, unlike bactericidal agents like isoniazid and rifapentin."
+    "explanation": "• Thioacetazone is not a bactericidal drug, it is bacteriostatic.\n• It is used primarily to prevent the development of bacteria that are resistant to first-line drugs.\n• Isoniazid, Rifapentin, and Kanamycin are bactericidal."
   },
   {
     "id": 12,
@@ -141,7 +141,7 @@
       "Linagliptin"
     ],
     "correctAnswer": 3,
-    "explanation": "• Linagliptin is eliminated primarily via the hepatobiliary system and does not require dose reduction in renal impairment."
+    "explanation": "• Linagliptin does not require dose adjustment in patients with renal failure.\n• It binds extensively to plasma proteins and is cleared primarily by the hepatobiliary system.\n• Other DPP-4 inhibitors show renal elimination and require dose reduction in renal failure."
   },
   {
     "id": 13,
@@ -150,10 +150,10 @@
       "Urokinase",
       "Dalteparin",
       "Tranexamic acid",
-      "Alteplase"
+      "Alteptase"
     ],
     "correctAnswer": 2,
-    "explanation": "• Tranexamic acid is a lysine analog that competitively blocks plasminogen activation, serving as the antidote/reversal agent for fibrinolytic therapy."
+    "explanation": "• The antidote for fibrinolytic therapy is tranexamic acid.\n• Tranexamic acid is a lysine analogue that competitively binds to lysine binding sites on plasminogen and plasmin, blocking interactions with fibrin and inhibiting fibrinolysis."
   },
   {
     "id": 14,
@@ -165,7 +165,7 @@
       "Steroids"
     ],
     "correctAnswer": 2,
-    "explanation": "• Favipiravir is approved only for mild to moderate COVID-19 and is not recommended or useful in severe COVID-19 cases."
+    "explanation": "• Favipiravir was approved for mild to moderate COVID-19 patients and was not approved for severe COVID-19."
   },
   {
     "id": 15,
@@ -177,7 +177,7 @@
       "Can be used to treat cough effectively"
     ],
     "correctAnswer": 2,
-    "explanation": "• Combining two centrally acting antitussives (codeine and dextromethorphan) offers no added therapeutic benefit and makes the fixed-dose combination irrational."
+    "explanation": "• It is an irrational drug combination and should not be given.\n• Both are centrally acting antitussives, and combining them does not provide any added advantage compared to using one drug alone."
   },
   {
     "id": 16,
@@ -189,7 +189,7 @@
       "4 times"
     ],
     "correctAnswer": 2,
-    "explanation": "• Normality equals Molarity multiplied by valence (replaceable protons). For 2M HCl (valence 1), normality is 2N. For 1M H2SO4 (valence 2), normality is also 2N."
+    "explanation": "• The normality of 2M HCl is the same as 1M H2SO4.\n• Normality = Molarity x Valence.\n• Valence of HCl is 1 (Normality = 2 x 1 = 2N) and valence of H2SO4 is 2 (Normality = 1 x 2 = 2N)."
   },
   {
     "id": 17,
@@ -201,7 +201,7 @@
       "Nitric oxide mediated vasodilation"
     ],
     "correctAnswer": 1,
-    "explanation": "• Triptans are 5-HT1B/1D agonists used in migraines that cause vasoconstriction, which can precipitate coronary vasospasm and worsen angina in patients with ischemic heart disease."
+    "explanation": "• The patient may have been given sumatriptan, a 5-HT1b/1d receptor agonist which causes vasoconstriction.\n• Sumatriptan will worsen angina by causing coronary vasoconstriction."
   },
   {
     "id": 18,
@@ -213,7 +213,7 @@
       "Pulmonary embolism"
     ],
     "correctAnswer": 1,
-    "explanation": "• Morphine causes respiratory depression and CO2 retention, which further increases intracranial pressure, making opioids dangerous in head trauma."
+    "explanation": "• The most likely cause of respiratory difficulty is CO2 retention due to opioid use.\n• Morphine retains CO2, increases intracranial pressure (ICP), and causes marked respiratory depression, making it contraindicated in head injuries."
   },
   {
     "id": 19,
@@ -225,7 +225,7 @@
       "Imipramine"
     ],
     "correctAnswer": 2,
-    "explanation": "• Mirtazapine blocks alpha-2 and specific serotonin receptors (5-HT2/5-HT3) and is notably free from treatment-emergent sexual dysfunction."
+    "explanation": "• Among the given options mirtazapine causes the least sexual dysfunction.\n• Mirtazapine blocks histamine H1 receptors and has high antagonistic activity against 5HT2A, 5HT2C, and 5HT3 receptors."
   },
   {
     "id": 20,
@@ -237,7 +237,7 @@
       "Its action persists up to 2-3 days after stopping the drug"
     ],
     "correctAnswer": 0,
-    "explanation": "• Disulfiram inhibits aldehyde dehydrogenase, causing acetaldehyde accumulation when alcohol is ingested, leading to flushing, headache, nausea, chest discomfort, and respiratory distress."
+    "explanation": "• Disulfiram is an irreversible inhibitor of aldehyde dehydrogenase.\n• Ethanol consumption leads to increased concentrations of acetaldehyde causing flushing, headache, nausea, vomiting, respiratory difficulties, and chest pain."
   },
   {
     "id": 21,
@@ -249,7 +249,7 @@
       "Teriparatide"
     ],
     "correctAnswer": 3,
-    "explanation": "• Teriparatide (recombinant PTH) stimulates osteoblast activity and uniquely promotes bone formation when administered intermittently in low doses."
+    "explanation": "• Teriparatide increases bone formation especially when given in low doses and intermittently.\n• Teriparatide is a recombinant preparation of parathyroid hormone that stimulates osteoblast function."
   },
   {
     "id": 22,
@@ -261,7 +261,7 @@
       "Amoxicillin"
     ],
     "correctAnswer": 3,
-    "explanation": "• Aminopenicillins like amoxicillin and ampicillin frequently cause a non-allergic maculopapular rash, especially in patients with viral infections like infectious mononucleosis."
+    "explanation": "• Skin rashes of all types may be caused by allergy to penicillin such as amoxicillin and ampicillin."
   },
   {
     "id": 23,
@@ -273,8 +273,8 @@
       "Not portable"
     ],
     "correctAnswer": 2,
-    "explanation": "• The given device is a metered-dose inhaler (MDI), and its primary drawback is high drug deposition in the oropharynx, which can be minimized using a spacer.",
-    "image": "/images/pyqs/ch49_fig1.png"
+    "explanation": "• The device shown is a metered-dose inhaler (MDI).\n• The most common side effect is drug deposition in the oropharynx.",
+    "image": "/images/pyqs/ch49_q23.png"
   },
   {
     "id": 24,
@@ -286,7 +286,7 @@
       "Both drugs do not need monitoring"
     ],
     "correctAnswer": 1,
-    "explanation": "• Gentamicin has a narrow therapeutic index and is both nephrotoxic and ototoxic, requiring therapeutic drug monitoring (TDM)."
+    "explanation": "• Gentamicin is an aminoglycoside antibiotic that requires therapeutic drug monitoring (TDM) as it has a narrow therapeutic index and is nephrotoxic and ototoxic."
   },
   {
     "id": 25,
@@ -298,8 +298,8 @@
       "Vincristine"
     ],
     "correctAnswer": 3,
-    "explanation": "• The clinical picture and skull X-ray findings (punched-out lytic lesions, bevelled edges) indicate Langerhans Cell Histiocytosis, for which vincristine is not part of standard therapy regimens.",
-    "image": "/images/pyqs/ch49_fig2.png"
+    "explanation": "• The clinical scenario and X-ray suggest Langerhans Cell Histiocytosis.\n• Vincristine is not used in the management of this condition.",
+    "image": "/images/pyqs/ch49_q25.png"
   },
   {
     "id": 26,
@@ -311,7 +311,7 @@
       "Sedation being the side effect"
     ],
     "correctAnswer": 2,
-    "explanation": "• Tricyclic antidepressants (TCAs) carry a significant risk of suicidal ideation and toxicity upon overdose, making suicidal risk a primary concern at discharge."
+    "explanation": "• Suicidal thoughts or behavior are a side effect of TCAs.\n• The attendants of the patient should be warned regarding this when discharging a patient treated with TCAs for a major depressive episode."
   },
   {
     "id": 27,
@@ -323,7 +323,7 @@
       "1 only"
     ],
     "correctAnswer": 0,
-    "explanation": "• Lidocaine (local anesthetic) and magnesium-containing antacids (Digene) can impair neuromuscular transmission and exacerbate myasthenia gravis."
+    "explanation": "• Lidocaine can exacerbate myasthenia gravis and should be avoided.\n• Digene is an antacid containing magnesium hydroxide, which may also exacerbate myasthenia."
   },
   {
     "id": 28,
@@ -335,7 +335,7 @@
       "A, B and D"
     ],
     "correctAnswer": 1,
-    "explanation": "• Ethosuximide (first-line) and valproate are the primary drugs effective in the treatment of absence seizures."
+    "explanation": "• Ethosuximide and Valproate are effective for the treatment of absence seizures.\n• Ethosuximide is a first-line treatment choice for uncomplicated typical absence seizures followed by valproate."
   },
   {
     "id": 29,
@@ -347,7 +347,7 @@
       "A-1 B-3 C-2"
     ],
     "correctAnswer": 1,
-    "explanation": "• 1:1000 adrenaline is used for anaphylaxis (IM), 1:10000 is used for IV resuscitation in cardiac arrest, and 1:50,000 to 1:200,000 is mixed with local anesthetics."
+    "explanation": "• Epinephrine 1:1000 solution is preferred in the treatment of anaphylactic shock.\n• In cardiac arrest, 1:1000 adrenaline must be diluted to 1:10,000 for IV use.\n• Adrenaline in a concentration of 1:100,000 is added to local anesthetics."
   },
   {
     "id": 30,
@@ -359,19 +359,19 @@
       "A-4, B-1, C-2, D-3"
     ],
     "correctAnswer": 1,
-    "explanation": "• Matching respective bacterial infections to their drugs of choice yields correct associations based on standard antimicrobial guidelines."
+    "explanation": "• Vancomycin is the drug of choice for Methicillin-Resistant Staphylococcus aureus (MRSA).\n• Metronidazole is the drug of choice for anaerobic infections caused by Bacteroides.\n• Meropenem is used in infections caused by ESBL producing bacteria like Klebsiella."
   },
   {
     "id": 31,
-    "question": "Which of the following drug reduces mortality in COVID-19 patients? A. Dexamethasone B. Remdesivir C. Favipiravir",
+    "question": "Which of the following drug reduces mortality in COVID-19 patients? A. Dexamethasone B. Remdesivir C. Favipravir",
     "options": [
       "B and C",
       "A and B",
       "Only A",
-      "A, B, C"
+      "A, B , C"
     ],
     "correctAnswer": 2,
-    "explanation": "• Among the choices, only dexamethasone has been proven in clinical trials to reduce mortality in severe COVID-19 patients requiring respiratory support."
+    "explanation": "• Among the given options, only dexamethasone is shown to reduce mortality in severe covid19 cases.\n• Patients with severe COVID-19 can develop a systemic inflammatory response that can lead to lung injury and multisystem organ dysfunction.\n• In severe cases, Dexamethasone is administered at doses of 6mg IV/PO once daily for 10 days or until hospital discharge.\n• There is no evidence that favipiravir reduces mortality, and WHO recommended against the use of remdesivir in hospitalized patients regardless of disease severity."
   },
   {
     "id": 32,
@@ -383,7 +383,7 @@
       "B, C and D"
     ],
     "correctAnswer": 1,
-    "explanation": "• Statements A (Morphine in pulmonary edema), B (Pethidine in biliary colic), and C (Indomethacin in headache) are clinically accurate indications."
+    "explanation": "• Statements A, B and C are true.\n• A. Morphine used in pulmonary edema\n• B. Pethidine used in biliary colic\n• C. Indomethacin is used in headache\n• Unlike Morphine, Pethidine/Mepiridine can be used for pain management in biliary colic as it has no effect on the tone of sphincter of Oddi."
   },
   {
     "id": 33,
@@ -395,6 +395,6 @@
       "C & D"
     ],
     "correctAnswer": 0,
-    "explanation": "• NSAIDs and colchicine are standard choices for acute gout attacks, though used cautiously in renal disease, and intra-articular steroids are also effective."
+    "explanation": "• Gout is a metabolic disease associated with hyperuricemia.\n• The drug of choice for an acute attack of gout is NSAIDs like indomethacin or the drug colchicine.\n• Indomethacin and other NSAIDs also inhibit urate crystal phagocytosis in addition to inhibiting prostaglandin synthase.\n• Aspirin is not used because it causes renal retention of uric acid at low doses."
   }
 ]

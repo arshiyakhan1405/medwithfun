@@ -9,7 +9,8 @@
       "HPV 11"
     ],
     "correctAnswer": 1,
-    "explanation": "• HPV types 16 and 18 are high-risk human papillomavirus types strongly linked to cervical, vaginal, and vulvar cancers.\n• The E6 viral protein binds to the p53 tumor suppressor gene, while the E7 protein inactivates pRb, leading to uncontrolled cellular proliferation.\n• Histopathologically, koilocytes (cells with hyperchromatic nuclei, perinuclear halos, and cytoplasmic condensation) are pathognomonic for HPV infection."
+    "explanation": "• Human papillomavirus (HPV) types 16 and 18 are high-risk types commonly implicated in cervical, vaginal, and vulval cancer.\n• The E6 protein binds to the p53 gene and the E7 protein inactivates the pRb gene, resulting in uncontrolled cell proliferation.\n• Condyloma acuminata (anogenital warts) are commonly caused by low-risk HPV types 6 and 11.\n• Koilocytes on histopathology are pathognomonic, showing irregular and hyperchromatic nuclei, perinuclear halo, and peripheral cytoplasmic condensation.",
+    "image": "/images/pyqs/ch176_q1.png"
   },
   {
     "id": 2,
@@ -21,8 +22,8 @@
       "Involves only superficial tissues"
     ],
     "correctAnswer": 0,
-    "explanation": "• The clinical vignette with sulfur granules points to the diagnosis of mycetoma.\n• Mycetoma is a chronic, slow-progressing subcutaneous infection commonly affecting the foot following traumatic inoculation.\n• Both bacteria (actinomycetoma) and fungi (eumycetoma) can be causative agents.\n• Eumycetoma granules are typically hard, whereas actinomycetoma granules are soft in consistency.",
-    "image": "/images/pyqs/ch176_fig1.png"
+    "explanation": "• The clinical vignette and sulfur granules are consistent with mycetoma, a chronic subcutaneous infection.\n• Both bacteria (actinomycetoma caused by Actinomyces israelii and Nocardia asteroides) and fungi (eumycetoma caused by Madurella mycetomatis) can be causative agents.\n• The mode of infection is usually traumatic, commonly affecting agricultural workers.\n• Management includes prolonged antimicrobial or antifungal therapy for 18-24 months.",
+    "image": "/images/pyqs/ch176_q2.png"
   },
   {
     "id": 3,
@@ -34,7 +35,7 @@
       "Phaeohyphomycosis"
     ],
     "correctAnswer": 0,
-    "explanation": "• The clinical presentation of a warty, cauliflower-like cutaneous nodule following trauma in a farmer points to chromoblastomycosis.\n• It is caused by pigmented dematiaceous fungi such as species of the genus Fonsecaea.\n• Microscopic examination reveals characteristic thick-walled, dark brown, septate sclerotic bodies also known as copper-penny bodies or Medlar bodies.\n• Treatment includes itraconazole or terbinafine, while small lesions can be surgically excised."
+    "explanation": "• Chromoblastomycosis is caused by pigmented dematiaceous fungi (such as Fonsecaea species) in tropical areas among agricultural workers.\n• Patients present with warty cauliflower-like cutaneous nodules on the feet and lower legs following traumatic implantation.\n• Diagnosis is made by the demonstration of sclerotic bodies (copper-penny bodies) which appear as round or irregular, dark brown bodies with septae.\n• Treatment includes itraconazole, terbinafine, or surgical excision for small lesions."
   },
   {
     "id": 4,
@@ -46,8 +47,8 @@
       "Trigeminal nerve"
     ],
     "correctAnswer": 1,
-    "explanation": "• The clinical presentation of anesthetic skin patches combined with facial lesions is indicative of leprosy.\n• Leprosy is a chronic granulomatous disease caused by Mycobacterium leprae affecting the skin and peripheral nerves.\n• The most commonly affected peripheral nerves are the posterior tibial, followed by ulnar, median, and lateral popliteal nerves.\n• The most commonly involved cranial nerve in leprosy is the facial nerve.",
-    "image": "/images/pyqs/ch176_fig2.png"
+    "explanation": "• The clinical scenario points to leprosy, a chronic granulomatous condition caused by Mycobacterium leprae.\n• The most commonly affected peripheral nerves are the posterior tibial, ulnar, median, and lateral popliteal nerves.\n• The most commonly involved cranial nerve in leprosy is the facial nerve.\n• Cardinal signs include hypopigmented or erythematous lesions with sensory impairment, nerve thickening, and detection of acid-fast bacilli.",
+    "image": "/images/pyqs/ch176_q4.png"
   },
   {
     "id": 5,
@@ -59,8 +60,8 @@
       "Hyperparathyroidism"
     ],
     "correctAnswer": 1,
-    "explanation": "• The clinical scenario and image showing velvety hyperpigmented skin folds on the neck indicate acanthosis nigricans.\n• Acanthosis nigricans is closely associated with insulin resistance and metabolic syndrome (syndrome X).\n• Metabolic syndrome clusters conditions including hypertension, central obesity, hyperglycemia, and hypertriglyceridemia, significantly increasing cardiovascular disease risk.\n• Other associations include gastrointestinal malignancies, acromegaly, and Cushing's syndrome.",
-    "image": "/images/pyqs/ch176_fig3.png"
+    "explanation": "• Metabolic syndrome is characterized by hypertension, hyperglycemia, hypertriglyceridemia, and central obesity.\n• Insulin resistance is the primary accepted hypothesis for its pathophysiology, associated with circulating fatty acids.\n• It is clinically linked with acanthosis nigricans, which are velvety hyperpigmented lesions in skin flexures like the axilla, groin, and back of the neck.\n• Management relies on lifestyle modifications, dietary changes, and addressing individual syndrome components.",
+    "image": "/images/pyqs/ch176_q5.png"
   },
   {
     "id": 6,
@@ -72,7 +73,8 @@
       "Alopecia areata"
     ],
     "correctAnswer": 1,
-    "explanation": "• Psoriasis is a chronic inflammatory skin condition frequently presenting with nail involvement.\n• Punctate pitting and subungual hyperkeratosis are classic nail manifestations of psoriasis.\n• The oil-drop sign (salmon-colored patches on the nail bed) is a highly specific nail sign for psoriasis.\n• Management includes topical treatments, phototherapy, and systemic agents like methotrexate or acitretin."
+    "explanation": "• Psoriasis is a chronic inflammatory skin condition where nail involvement frequently shows punctate pitting, subungual hyperkeratosis, and the oil-drop sign.\n• Skin lesions present as red/salmon pink, scaly, well-demarcated plaques surrounded by silvery-white scales.\n• Auspitz's sign (smooth, glossy red membrane with small bleeding points upon scraping) is characteristic.\n• Koebner phenomenon describes new lesions appearing along sites of trauma.",
+    "image": "/images/pyqs/ch176_q6.png"
   },
   {
     "id": 7,
@@ -84,6 +86,7 @@
       "Female-pattern androgenic alopecia"
     ],
     "correctAnswer": 1,
-    "explanation": "• The history of diffuse hair loss occurring 2 to 3 months following a significant physiological stressor (such as a severe viral infection like COVID-19 or high fever) is characteristic of acute telogen effluvium.\n• Telogen effluvium involves premature transition of hair follicles from the anagen phase to the telogen phase, resulting in widespread shedding of normal hair.\n• It typically leads to a diffuse reduction in hair density without causing total baldness and generally resolves spontaneously.\n• Chronic telogen effluvium lasts longer than 6 months and can be triggered by thyroid disorders or iron-deficiency anemia."
+    "explanation": "• Telogen effluvium is a nonscarring alopecia marked by diffuse shedding of normal hair due to premature termination of the anagen phase.\n• Acute telogen effluvium typically occurs 2-3 months after a major systemic stressor, high fever, surgery, or severe illness such as COVID-19.\n• It results in a diffuse reduction in hair density without leading to total baldness and generally resolves spontaneously.\n• Chronic telogen effluvium lasts over 6 months and is associated with thyroid disorders or iron-deficiency anemia.",
+    "image": "/images/pyqs/ch176_q7.png"
   }
 ]

@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "question": "A 35-year-old HIV positive patient presents with mucosal lesions in the mouth as shown in the image below. On microscopy, budding yeasts and pseudohyphae are seen. What is the likely diagnosis?",
+    "question": "A 35-year-old HIV positiveI patient presents with mucosal lesions in the mouth as shown in the image below. On microscopy, budding yeasts and pseudohyphae are seen. What is the likely diagnosis?",
     "options": [
       "Oral candidiasis",
       "Hairy leukoplakia",
@@ -9,8 +9,8 @@
       "Diphtheria"
     ],
     "correctAnswer": 0,
-    "explanation": "• Oral candidiasis or thrush presents as patchy, pseudomembranous lesions on the oral mucosa, tongue, or palate that can be scraped off.\n• It is commonly caused by Candida albicans and is frequent in immunocompromised patients such as those with HIV/AIDS.\n• Microscopy typically reveals budding yeasts and pseudohyphae.",
-    "image": "/images/pyqs/ch67_fig1.png"
+    "explanation": "â€¢ An HIV patient with white patches over the tonsils and posterior pharynx showing budding yeasts and pseudohyphae on microscopy suggests a diagnosis of oral candidiasis.\nâ€¢ Oral candidiasis or thrush is a patchy, pseudomembranous lesion that develops over the tongue, lips, gum or palate, usually caused by Candida albicans.\nâ€¢ Option B: Hairy leukoplakia is a wart-like growth on the tongue caused by Epstein-Barr virus.\nâ€¢ Option C: Lichen planus appears as lacy, white, and raised oral lesions.\nâ€¢ Option D: Diphtheria is characterized by a grey pseudomembrane and is caused by Corynebacterium diphtheriae.",
+    "image": "/images/pyqs/ch67_q1.png"
   },
   {
     "id": 2,
@@ -22,7 +22,7 @@
       "Phlebotomus papatasii"
     ],
     "correctAnswer": 0,
-    "explanation": "• Zika virus is an RNA virus belonging to the Flaviviridae family.\n• It is primarily transmitted through the bite of infected Aedes mosquitoes, specifically Aedes aegypti and Aedes albopictus.\n• Infection can cause mild symptoms such as fever, rash, joint pain, and conjunctivitis, or congenital microcephaly during pregnancy."
+    "explanation": "â€¢ Zika virus is transmitted by the bite of infected Aedes aegypti and Aedes albopictus.\nâ€¢ It is an RNA virus belonging to the Flaviviridae group.\nâ€¢ Symptoms include fever, maculopapular rash, conjunctivitis, muscle and joint pain, malaise, and headache.\nâ€¢ Severe cases can lead to Guillain-BarrÃ© syndrome, neuropathy, and myelitis, while infection during pregnancy may lead to microcephaly."
   },
   {
     "id": 3,
@@ -34,20 +34,20 @@
       "Paracoccidioides brasiliensis"
     ],
     "correctAnswer": 0,
-    "explanation": "• Sporothrix schenckii is a dimorphic fungus found in soil, plants, and rose bushes.\n• It causes sporotrichosis typically following traumatic introduction into the skin via a thorn prick or splinter.\n• The infection commonly spreads along local lymphatic channels."
+    "explanation": "â€¢ Sporothrix schenckii causes infection following traumatic inoculation into the skin.\nâ€¢ It is a dimorphic fungus that lives on vegetation and causes sporotrichosis, a chronic granulomatous infection.\nâ€¢ It spreads along the draining lymphatics and lymph nodes.\nâ€¢ Subcutaneous mycoses are classically acquired via traumatic inoculation of the causative fungus."
   },
   {
     "id": 4,
-    "question": "Identify the class of immunoglobulin shown in the image below.",
+    "question": "Identify the class of immunoglobulinI shown in the image below.",
     "options": [
-      "IgA",
-      "IgG",
-      "IgM",
-      "IgE"
+      "Ig A",
+      "Ig G",
+      "Ig M",
+      "Ig E"
     ],
     "correctAnswer": 0,
-    "explanation": "• Secretory IgA is typically structured as a dimer in mucosal secretions.\n• It is stabilized by an additional J chain and a secretory component.\n• It is the primary antibody responsible for mucosal immunity in the respiratory, gastrointestinal, and genitourinary tracts.",
-    "image": "/images/pyqs/ch67_fig2.png"
+    "explanation": "â€¢ The image shows a dimeric structure, characteristic of secretory IgA.\nâ€¢ IgA immunoglobulin is the major antibody responsible for mucosal immunity, present in secretions like milk, saliva, and tears.\nâ€¢ Secretory IgA exists as a dimer stabilized by a J chain and a secretory component.\nâ€¢ In serum, IgA exists as a monomer similar to IgG.",
+    "image": "/images/pyqs/ch67_q4.png"
   },
   {
     "id": 5,
@@ -55,11 +55,11 @@
     "options": [
       "Staphylococcus aureus",
       "Clostridium botulinum",
-      "Clostridium perfringens",
+      "Clostridium perfringes",
       "Salmonella typhi"
     ],
     "correctAnswer": 0,
-    "explanation": "• Food poisoning characterized by rapid onset vomiting (within 30 minutes to 6 hours) is typically caused by preformed enterotoxins from Staphylococcus aureus.\n• Foods involved are often high-protein or carbohydrate items left unheated or contaminated during handling.\n• The enterotoxins act as superantigens and stimulate the vagus nerve and vomiting center."
+    "explanation": "â€¢ Vomiting 2 hours after the consumption of food is likely food poisoning by Staphylococcus aureus.\nâ€¢ S. aureus produces preformed heat-stable enterotoxins (such as Type A) which are superantigens.\nâ€¢ Toxins stimulate the vagus nerve, vomiting center of the brain, and intestinal peristaltic activity.\nâ€¢ Symptoms occur within 30 minutes to 6 hours after ingesting contaminated foods like sliced meats, puddings, pastries, and sandwiches."
   },
   {
     "id": 6,
@@ -71,7 +71,7 @@
       "Vibrio cholera"
     ],
     "correctAnswer": 1,
-    "explanation": "• Streptococcus pyogenes produces streptococcal pyrogenic exotoxin (SPE), which functions as a superantigen.\n• Superantigens non-specifically cross-link class II MHC molecules and T-cell receptors, stimulating massive T-cell activation.\n• Examples include toxic shock syndrome toxin, staphylococcal enterotoxins, and streptococcal pyrogenic exotoxins."
+    "explanation": "â€¢ Streptococcus pyogenes produces streptococcal pyrogenic exotoxin (SPE), which functions as a superantigen.\nâ€¢ Superantigens are protein toxins that stimulate large numbers of T cells irrespective of antigen specificity.\nâ€¢ They bind to class II MHC molecules outside the peptide-binding groove and to the VÎ² region of the TCR.\nâ€¢ Examples include staphylococcal enterotoxins, toxic shock syndrome toxin, and group A streptococcal pyrogenic exotoxin."
   },
   {
     "id": 7,
@@ -83,20 +83,20 @@
       "ECG"
     ],
     "correctAnswer": 1,
-    "explanation": "• The clinical scenario and regional background strongly suggest lymphatic filariasis.\n• Because filarial microfilariae exhibit nocturnal periodicity (typically between 10 pm and 4 am in India), a night blood test for worms is the appropriate next diagnostic step."
+    "explanation": "â€¢ The given clinical scenario is suggestive of filariasis.\nâ€¢ The next best step is to test the night blood for worms since the filarial species is nocturnally periodic (between 10 pm and 4 am) in India."
   },
   {
     "id": 8,
-    "question": "Which of the following helminthic infections, that is commonly transmitted by soil, is characterized by the egg in stool as shown in the image below?",
+    "question": "Which of the following helminthic infections, that is commonly transmitted by soil, is characterized byI the egg in stool as shown in the image below?",
     "options": [
       "Trichuris trichiura",
-      "Ancylostoma duodenale",
+      "Ancyclostoma duodenale",
       "Necator americanus",
       "Ascaris lumbricoides"
     ],
     "correctAnswer": 0,
-    "explanation": "• The image shows the characteristic barrel-shaped egg of Trichuris trichiura (whipworm) with protruding colorless mucus plugs at both poles.\n• Transmission occurs via ingestion of embryonated eggs from contaminated soil, food, or water.\n• Adults reside in the cecum and ascending colon, and heavy infections can cause dysentery and rectal prolapse.",
-    "image": "/images/pyqs/ch67_fig3.png"
+    "explanation": "â€¢ The image shows the egg of Trichuris trichiura (whipworm).\nâ€¢ Characteristic features of whipworm eggs include being barrel-shaped, having a projecting colorless mucus plug at each pole, containing an unsegmented ovum, and possessing a triple shell with an outermost brown layer.\nâ€¢ Humans acquire infection by swallowing embryonated eggs in contaminated food or water.\nâ€¢ Treatment is mebendazole or albendazole.",
+    "image": "/images/pyqs/ch67_q8.png"
   },
   {
     "id": 9,
@@ -108,7 +108,8 @@
       "P. vivax"
     ],
     "correctAnswer": 0,
-    "explanation": "• Ring-form trophozoites in erythrocytes that are binucleate (double chromatin) and resemble stereo headphones or are margin-attached (accolé form) are characteristic of Plasmodium falciparum.\n• Multiple rings within a single red blood cell are also common in falciparum malaria."
+    "explanation": "â€¢ The image shows ring forms/early trophozoites in erythrocytes which are binucleate (double chromatin) resembling stereo headphones, characteristic of P. falciparum.\nâ€¢ Multiple rings can be present within a single erythrocyte, often attached to margins (appliquÃ© or accolÃ© form).\nâ€¢ P. falciparum causes severe and rapidly progressive malaria.",
+    "image": "/images/pyqs/ch67_q9.png"
   },
   {
     "id": 10,
@@ -116,11 +117,12 @@
     "options": [
       "ELISA",
       "Immunochromatography",
-      "Immunofluorescence",
-      "Chemiluminescence"
+      "Immunofluroscence",
+      "Chemiluminiscence"
     ],
     "correctAnswer": 1,
-    "explanation": "• Rapid diagnostic test kits such as HBsAg cards work on the principle of immunochromatography.\n• The test utilizes a nitrocellulose membrane with labeled antibodies and capillary action to detect specific antigens or antibodies, producing a colored test line."
+    "explanation": "â€¢ The image shows an HBsAg card test kit which works on the principle of immunochromatography.\nâ€¢ In immunochromatography, a nitrocellulose membrane impregnated with anti-HBsAg antibody and colloidal gold dye is used to absorb the antigen.\nâ€¢ The specimen travels through the membrane via capillary action, forming a colored band if the target antigen is present.",
+    "image": "/images/pyqs/ch67_q10.png"
   },
   {
     "id": 11,
@@ -132,7 +134,8 @@
       "E.coli"
     ],
     "correctAnswer": 0,
-    "explanation": "• High-grade fever combined with a purpuric rash in a young adult, accompanied by CSF findings of gram-negative diplococci, points to Neisseria meningitidis.\n• Meningococcemia can rapidly progress to disseminated intravascular coagulation and adrenal hemorrhage, known as Waterhouse-Friderichsen syndrome."
+    "explanation": "â€¢ The clinical features (high-grade fever in a student in crowded areas, purpuric rash, gram-negative diplococci in CSF) point to meningococcemia caused by Neisseria meningitidis.\nâ€¢ The organism enters via the nasopharynx using pili and invades the bloodstream.\nâ€¢ Fulminant meningococcemia can lead to Waterhouseâ€“Friderichsen syndrome characterized by petechial hemorrhages, DIC, and circulatory collapse.",
+    "image": "/images/pyqs/ch67_q11.png"
   },
   {
     "id": 12,
@@ -144,7 +147,7 @@
       "Epstein-Barr virus"
     ],
     "correctAnswer": 0,
-    "explanation": "• Cytomegalovirus (CMV) is the most common opportunistic viral pathogen affecting solid organ transplant recipients 1 to 4 months post-transplant.\n• Clinical manifestations include fever, leukopenia, hepatitis, and pneumonitis.\n• Prophylaxis with ganciclovir or valganciclovir is typically implemented to prevent infection."
+    "explanation": "â€¢ Cytomegalovirus (CMV) is the predominant pathogen to infect renal transplant recipients 1 to 4 months following transplantation.\nâ€¢ The maximal risk occurs during this early post-transplant window in the absence of prophylaxis.\nâ€¢ Common CMV presentations include fever, leukopenia, hepatosplenomegaly, myalgia, and arthralgia.\nâ€¢ Antiviral prophylaxis with ganciclovir or valganciclovir prevents CMV disease."
   },
   {
     "id": 13,
@@ -156,7 +159,7 @@
       "Vaccinating pigs is helpful in disease control"
     ],
     "correctAnswer": 2,
-    "explanation": "• Humans are dead-end hosts for the Japanese encephalitis virus and do not act as reservoirs.\n• Transmission occurs primarily via Culex mosquitoes (such as Culex tritaeniorhynchus and Culex vishnui).\n• Pigs serve as amplifier hosts, and ardeid birds serve as natural reservoirs."
+    "explanation": "â€¢ Humans are dead-end hosts for the Japanese encephalitis virus, meaning statement C is incorrect.\nâ€¢ Option A: The disease is transmitted by Culex tritaeniorhynchus and Culex vishnui.\nâ€¢ Option B: Herons act as reservoir hosts and pigs act as amplifier hosts.\nâ€¢ Option D: Control measures include mosquito control, locating piggeries away from dwellings, and vaccinating pigs."
   },
   {
     "id": 14,
@@ -168,7 +171,7 @@
       "Lipopolysaccharides"
     ],
     "correctAnswer": 2,
-    "explanation": "• Fimbriae (or pili) are hair-like proteinaceous surface appendages found mainly in gram-negative bacteria that mediate specific adhesion to host cells.\n• They play an important role in colonization and virulence.\n• Sex pili are separately involved in bacterial conjugation."
+    "explanation": "â€¢ Fimbriae, also called pili, help in bacterial adhesion.\nâ€¢ They are hair-like surface appendages predominantly seen in Gram-negative bacteria and are composed of pilin polymers.\nâ€¢ Functions include bacterial conjugation (sex pili), adhesion to host cells using adhesins, resistance to phagocytosis, and twitching motility."
   },
   {
     "id": 15,
@@ -180,11 +183,11 @@
       "H.ducreyi"
     ],
     "correctAnswer": 3,
-    "explanation": "• Haemophilus ducreyi does not cause urethritis; instead, it causes chancroid, which presents as a painful genital ulcer.\n• Urethritis can be gonococcal (caused by Neisseria gonorrhoeae) or non-gonococcal (commonly caused by Chlamydia trachomatis, Ureaplasma urealyticum, etc.)."
+    "explanation": "â€¢ Haemophilus ducreyi causes chancroid (soft chancre), which presents as a genital ulcer rather than urethritis.\nâ€¢ Urethritis is classified into gonococcal (caused by Neisseria gonorrhoeae) and non-gonococcal (caused by Chlamydia trachomatis, Ureaplasma urealyticum, Mycoplasma genitalium, etc.)."
   },
   {
     "id": 16,
-    "question": "A 30-year-old HIV-positive patient presented with a chronic history of watery diarrhea. Histopathology of the duodenum is shown in the image below. Which of the following is the causative organism?",
+    "question": "A 30-year-old HIV-positive patient presented with a chronic history of watery diarrhea. Histopathology of the Iduodenum is shown in the image below. Which of the following is the causative organism?",
     "options": [
       "Giardia lamblia",
       "Entamoeba histolytica",
@@ -192,7 +195,8 @@
       "Cryptosopridia"
     ],
     "correctAnswer": 0,
-    "explanation": "• Duodenal histopathology showing pear-shaped trophozoites with two equally sized nuclei confirms Giardia lamblia infection.\n• Giardiasis is transmitted via contaminated water containing cysts, leading to symptoms ranging from asymptomatic carriage to chronic malabsorptive diarrhea.\n• It is more persistent in immunocompromised individuals due to impaired secretory IgA responses."
+    "explanation": "â€¢ The histopathology shows trophozoites of Giardia lamblia (Giardia duodenalis) in the duodenal lumen.\nâ€¢ Giardia is the only common pathogenic protozoan found in the human duodenum and jejunum.\nâ€¢ It causes acute or chronic diarrhea, weight loss, and foul-smelling stools, especially in immunocompromised individuals.\nâ€¢ Duodenal biopsies reveal heart-shaped or pear-shaped trophozoites with two equally sized nuclei.",
+    "image": "/images/pyqs/ch67_q16.png"
   },
   {
     "id": 17,
@@ -204,7 +208,7 @@
       "Posaconazole"
     ],
     "correctAnswer": 1,
-    "explanation": "• Voriconazole is established as the first-line drug of choice for the treatment of invasive pulmonary aspergillosis.\n• Alternatives include liposomal amphotericin B, isavuconazole, and posaconazole if voriconazole is contraindicated or unavailable."
+    "explanation": "â€¢ Voriconazole is the drug of choice for the treatment of invasive pulmonary aspergillosis.\nâ€¢ It is also effective against Candida species, Scedosporium, and Fusarium.\nâ€¢ Itraconazole, posaconazole, and liposomal/lyophilized Amphotericin B serve as alternatives if voriconazole is unavailable."
   },
   {
     "id": 18,
@@ -216,7 +220,7 @@
       "CLED medium"
     ],
     "correctAnswer": 2,
-    "explanation": "• Sorbitol MacConkey agar is specifically used to differentiate Shiga toxin-producing E. coli O157:H7 strains from other E. coli.\n• Unlike most commensal E. coli, O157:H7 strains are unable to ferment sorbitol and therefore produce colorless colonies on this medium."
+    "explanation": "â€¢ E. coli O157:H7 can be differentiated from other E. coli species using sorbitol MacConkey agar.\nâ€¢ Unlike most other E. coli serotypes, STEC O157:H7 does not ferment sorbitol and produces clear colonies on this agar.\nâ€¢ O157:H7 strains are also negative for Î²-glucuronidase using the MUG test."
   },
   {
     "id": 19,
@@ -228,7 +232,8 @@
       "Staphylococcus aureus"
     ],
     "correctAnswer": 1,
-    "explanation": "• Croup (laryngotracheobronchitis) is characterized by a barking cough and inspiratory stridor, most commonly caused by parainfluenza virus.\n• Chest X-ray typically shows subglottic narrowing known as the 'steeple sign'.\n• Management involves supportive care, nebulized epinephrine, and corticosteroids."
+    "explanation": "â€¢ Barking cough and inspiratory stridor are features of laryngotracheobronchitis (croup), which is caused by the parainfluenza virus.\nâ€¢ The classic X-ray finding is the 'Steeple sign' due to subglottic narrowing.\nâ€¢ Management includes racemic epinephrine nebulization, dexamethasone, and oxygen for hypoxemia, while antibiotics are not indicated.",
+    "image": "/images/pyqs/ch67_q19.png"
   },
   {
     "id": 20,
@@ -240,6 +245,6 @@
       "Brucella"
     ],
     "correctAnswer": 1,
-    "explanation": "• Bacillus anthracis, the causative agent of anthrax, is classified as a Category A bioterrorism agent due to its high mortality and potential for mass dissemination.\n• Other Category A agents include smallpox, plague, and botulism toxin."
+    "explanation": "â€¢ Bacillus anthracis, which causes anthrax, is categorized as a category A bioterrorism agent.\nâ€¢ Category A agents are high-priority organisms that pose a risk to national security because they can be easily disseminated or transmitted from person to person, result in high mortality rates, and require special public health preparedness."
   }
 ]

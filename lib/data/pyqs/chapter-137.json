@@ -9,7 +9,7 @@
       "Vertical nystagmus towards the opposite side"
     ],
     "correctAnswer": 2,
-    "explanation": "• Cold water irrigation creates a temperature gradient that pulls the cupula away from the utricle.\n• This induces horizontal nystagmus directed towards the opposite ear (COWS mnemonic: Cold-Opposite, Warm-Same).\n• Most of the response originates from the horizontal semicircular canal due to its proximity to the outer ear canal."
+    "explanation": "â€¢ In caloric testing, cold water irrigation produces horizontal nystagmus towards the opposite side of irrigation (COWS mnemonic).\nâ€¢ The mechanism involves a temperature gradient pulling the cupula away from the utricle.\nâ€¢ Most of the response comes from the horizontal semicircular canal due to its proximity to the outer ear canal.\nâ€¢ The Fitzgerald-Hallpike test uses water temperatures of 30°C and 44°C to assess this phenomenon."
   },
   {
     "id": 2,
@@ -21,11 +21,11 @@
       "Otosclerosis"
     ],
     "correctAnswer": 3,
-    "explanation": "• Gelle's test evaluates bone conduction while varying air pressure in the external auditory canal using a Seigel's speculum.\n• In normal individuals and those with sensorineural hearing loss, increased pressure decreases hearing (positive Gelle's test).\n• When the ossicular chain is fixed, such as in otosclerosis, increased air pressure causes no change in hearing, making Gelle's test negative."
+    "explanation": "â€¢ Gelle's test is negative when the ossicular chain is fixed, as in cases of otosclerosis.\nâ€¢ It examines the effect of increased air pressure in the ear canal on hearing using Seigel's speculum.\nâ€¢ Normal individuals show decreased hearing due to increased intralabyrinthine pressure, whereas fixed ossicles show no change in hearing.\nâ€¢ Gelle's test is positive in normal persons and those with sensorineural hearing loss, though largely replaced by tympanometry."
   },
   {
     "id": 3,
-    "question": "What is the definitive treatment of intractable vertigo due to Meniere's disease?",
+    "question": "What is the definitive treatment of intractable vertigo due to Meniere’s disease?",
     "options": [
       "Acetazolamide",
       "Labyrinthectomy",
@@ -33,7 +33,7 @@
       "Intratympanic gentamicin"
     ],
     "correctAnswer": 1,
-    "explanation": "• Labyrinthectomy provides the highest rate of vertigo control (>95%) and is considered the single definitive treatment.\n• It involves uniform destruction of both hearing and vestibular function in non-functional hearing ears.\n• Vestibular neurectomy also offers high rates of vertigo control but carries a greater risk as an intracranial procedure."
+    "explanation": "â€¢ The definitive treatment of intractable vertigo due to Ménière’s disease is labyrinthectomy.\nâ€¢ Labyrinthectomy involves uniform destruction of hearing and vestibular function, yielding the highest rate of vertigo control (>95%).\nâ€¢ It is reserved for patients with no functional hearing who have failed conservative options like gentamicin injection.\nâ€¢ Vestibular neurectomy is a hearing-sparing surgery but carries a greater risk of complications as an intradural procedure."
   },
   {
     "id": 4,
@@ -45,7 +45,7 @@
       "Stage IV"
     ],
     "correctAnswer": 1,
-    "explanation": "• A tumor size between 2-4 cm and a depth of invasion <10 mm corresponds to T2.\n• Absence of regional lymph node involvement is designated as N0, and no distant metastasis as M0.\n• T2N0M0 classifies as Stage II according to the 8th AJCC guidelines for oral cancers."
+    "explanation": "â€¢ The maximum diameter of the ulcer is 2-4 cm and the depth of invasion is less than 10mm, classifying it as T2.\nâ€¢ There is no regional lymph node involvement (N0) and no distant metastasis (M0).\nâ€¢ A T2N0M0 tumor is classified as stage II according to the 8th AJCC guidelines.\nâ€¢ Depth of invasion (DOI) is an independent prognostic factor included in the 8th AJCC update."
   },
   {
     "id": 5,
@@ -54,10 +54,10 @@
       "Trismus",
       "Vocal cord palsy",
       "Parotid swelling",
-      "Horner's syndrome"
+      "Horner’s syndrome"
     ],
     "correctAnswer": 0,
-    "explanation": "• Post-styloid parapharyngeal space infections typically feature lower cranial nerve palsies (IX, X, XI, XII) and sympathetic chain involvement (Horner's syndrome).\n• Trismus is a classic manifestation of pre-styloid compartment abscesses due to medial pterygoid muscle spasm.\n• Therefore, trismus is not a feature of post-styloid space infections."
+    "explanation": "â€¢ Trismus is not a feature of post-styloid compartment infection; it is seen in pre-styloid abscess due to medial pterygoid muscle involvement.\nâ€¢ A post-styloid abscess involves cranial nerves IX, X (causing vocal cord paralysis), XI, XII, and the sympathetic chain.\nâ€¢ Horner's syndrome can manifest due to sympathetic chain involvement.\nâ€¢ Parotid region swelling may also accompany a post-styloid abscess."
   },
   {
     "id": 6,
@@ -69,12 +69,12 @@
       "Injection vitamin B12"
     ],
     "correctAnswer": 1,
-    "explanation": "• The clinical presentation of a wrinkled white patch in a smoker strongly suggests leukoplakia, a premalignant lesion.\n• Confirmation requires an incisional biopsy to rule out malignancy.\n• Management includes prompt smoking cessation, regular follow-up, and potential laser ablation or excision.",
-    "image": "/images/pyqs/ch137_fig1.png"
+    "explanation": "â€¢ The patient is presenting with a wrinkled white patch characteristic of leukoplakia, a premalignant lesion associated with smoking.\nâ€¢ Confirmation of diagnosis requires an incisional biopsy of the lesion.\nâ€¢ Patient counseling and cessation of smoking/alcohol consumption are imperative due to malignant potential (1 - 17.5%).\nâ€¢ Management may also involve CO2 laser ablation or regular follow-up.",
+    "image": "/images/pyqs/ch137_q6.png"
   },
   {
     "id": 7,
-    "question": "A teenager has a mass in his nasopharynx that has minimally spread into the sphenoid sinus with no lateral extension. Which stage of nasopharyngeal angiofibroma could be?",
+    "question": "A teenager has a mass in his nasopharynx that has minimally spread into the sphenoid sinus with no lateral extension. Which stage of nasopharyngeal angiofibroma could this be?",
     "options": [
       "Stage IA",
       "Stage IB",
@@ -82,7 +82,7 @@
       "Stage IIB"
     ],
     "correctAnswer": 1,
-    "explanation": "• According to the Radkowski classification system for juvenile nasopharyngeal angiofibroma, extension into one or more sinuses is classified as Stage IB.\n• Stage IA is limited to the nose and/or nasopharyngeal vault.\n• The Fisch system and Radkowski classification are the primary systems used for staging."
+    "explanation": "â€¢ Extension into one or more sinuses with a nasopharyngeal mass classifies it as Stage IB according to the Radkowski classification.\nâ€¢ Juvenile nasopharyngeal angiofibroma (JNA) is a highly vascular and locally aggressive tumor seen almost exclusively in adolescent males.\nâ€¢ Radkowski and Fisch staging systems are commonly used for staging JNA.\nâ€¢ Fisch classification is considered the more robust and practical system."
   },
   {
     "id": 8,
@@ -94,6 +94,6 @@
       "Syncope"
     ],
     "correctAnswer": 0,
-    "explanation": "• Brief episodes of spinning vertigo provoked specifically by changes in head position are classic for benign paroxysmal positional vertigo (BPPV).\n• It is caused by free-floating calcium carbonate crystals (otoliths) within the semicircular canals.\n• Diagnosis is confirmed using the Dix-Hallpike maneuver."
+    "explanation": "â€¢ The clinical scenario of brief spinning vertigo provoked by changes in head position without loss of consciousness suggests benign paroxysmal positional vertigo (BPPV).\nâ€¢ BPPV episodes are brief (<1 minute) and caused by free-floating calcium carbonate crystals in the posterior semicircular canal.\nâ€¢ The diagnosis is confirmed using a positive Dix-Hallpike maneuver showing torsional and up-beating nystagmus.\nâ€¢ Epley's maneuver can be performed to reposition the otoconia back into the macula."
   }
 ]

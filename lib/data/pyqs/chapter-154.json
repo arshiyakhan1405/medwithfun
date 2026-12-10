@@ -3,13 +3,13 @@
     "id": 1,
     "question": "A patient of blunt chest trauma has been started on mechanical ventilation. Which of the following is not correct about the initial setting?",
     "options": [
-      "Respiratory rate - 12 Breaths/min",
-      "PEEP - 5cm H2O",
+      "Respiratory rate - 12 Breaths/ min",
+      "PEEP - 5cm H20",
       "FiO2- 100%",
       "Tidal volume - 12ml/kg of actual BW"
     ],
     "correctAnswer": 3,
-    "explanation": "• Initial tidal volume should be set at 4-6 ml/kg of Ideal Body Weight (IBW), making 12 ml/kg of actual body weight incorrect.\n• Initial respiratory rate is typically 12 breaths/min.\n• FiO2 starts at 100% and is titrated down to prevent oxygen toxicity.\n• PEEP starts at 5 cm H2O and is carefully titrated, as high PEEP can impair ventricular filling in blunt chest trauma."
+    "explanation": "• The tidal volume of 12ml/kg of actual body weight is an incorrect initial setting for mechanical ventilation.\n• Tidal volume - 4-6 ml/kg of IBW (Ideal Body Weight)\n• Respiratory rate - 12 Breaths/ min\n• FiO2 - 100% to begin with and titrated to lesser values to prevent oxygen toxicity\n• PEEP - Begin with 5 cm H2O, titrate to 10 cm H2O (Carefully increased as high PEEP may impair ventricular filling in a patient with blunt chest trauma)"
   },
   {
     "id": 2,
@@ -21,7 +21,7 @@
       "Anxiolytic"
     ],
     "correctAnswer": 0,
-    "explanation": "• Glycopyrrolate is an anticholinergic drug administered to reduce upper and lower airway secretions before procedures.\n• Unlike atropine, it does not cross the blood-brain barrier and has fewer vagolytic effects at anti-secretory doses."
+    "explanation": "• Glycopyrrolate is used as a pre-anesthetic agent for reducing the secretions.\n• Anticholinergic drugs e.g. atropine, glycopyrrolate are routinely administered with anticholinesterases in order to attenuate the undesirable muscarinic effects.\n• Glycopyrrolate is usually preferred because it has less vagolytic effects than atropine at doses that inhibit secretions and does not cross the blood-brain barrier.\n• Glycopyrrolate 0.2 mg IV, is administered to dry airway secretions before flexible scope intubation of the trachea, during the bronchoscopic examination."
   },
   {
     "id": 3,
@@ -33,7 +33,7 @@
       "Echocardiography"
     ],
     "correctAnswer": 1,
-    "explanation": "• Capnography measures end-tidal CO2 to confirm tracheal intubation and assess ventilation, not cardiac output.\n• Thermal dilution, esophageal doppler, and echocardiography are established methods for measuring cardiac output."
+    "explanation": "• Capnography is a measurement of end-tidal CO2, which is used to confirm tracheal intubation and assess ventilation in the perioperative period.\n• Thermodilution\n• Dye dilution, using indocyanine green\n• Lithium dilution\n• Pulse contour devices\n• Esophageal doppler\n• Thoracic bioimpedance\n• Echocardiography"
   },
   {
     "id": 4,
@@ -45,8 +45,8 @@
       "High flow nasal cannula"
     ],
     "correctAnswer": 3,
-    "explanation": "• The equipment shown is a High Flow Nasal Cannula (HFNC).\n• HFNC delivers heated, humidified oxygen at high flow rates to assist in acute respiratory failure by decreasing work of breathing and washing out dead space.",
-    "image": "/images/pyqs/ch154_fig1.png"
+    "explanation": "• The equipment shown in the image is high flow nasal cannula.\n• High flow nasal cannula is a mode of respiratory support used in the management of acute respiratory failure.\n• HFNC can deliver oxygen at 40L/min, 37°C, and 99.9% relative humidity.\n• The benefits of HFNC include reduced work of breathing, improved gas exchange by nasopharyngeal dead-space washout, and decreased energy required to humidify and heat respiratory gases.",
+    "image": "/images/pyqs/ch154_q4.png"
   },
   {
     "id": 5,
@@ -58,7 +58,7 @@
       "Vacuum"
     ],
     "correctAnswer": 1,
-    "explanation": "• In medical gas pipeline systems, blue indicates nitrous oxide.\n• Oxygen pipelines are white, air pipelines are black, and vacuum/central suction lines are yellow."
+    "explanation": "• The blue pipeline in operation theatre is for nitrous oxide.\n• Oxygen: White\n• Air: Black\n• Vacuum/Central suction: Yellow"
   },
   {
     "id": 6,
@@ -70,8 +70,8 @@
       "Umbilical catheter insertion"
     ],
     "correctAnswer": 2,
-    "explanation": "• The set of instruments shown (laryngoscope blades, ET tubes, stylets, LMA, and exhaled CO2 detector) belong to an airway cart used for airway management.",
-    "image": "/images/pyqs/ch154_fig2.png"
+    "explanation": "• The image shows a tray in an airway cart with the instruments necessary for airway management.\n• Laryngoscope blades of various sizes, including a rigid fibreoptic.\n• Tracheal tubes of various sizes, and tracheal tube guides.\n• Masks and laryngeal mask airways of various sizes.\n• Flexible fiberoptic intubation equipment.\n• Equipment required for emergency invasive and noninvasive airway access.",
+    "image": "/images/pyqs/ch154_q6.png"
   },
   {
     "id": 7,
@@ -83,7 +83,7 @@
       "Ignore and continue to walk"
     ],
     "correctAnswer": 1,
-    "explanation": "• Scene safety and responsiveness are already established in the scenario.\n• The immediate next step in basic life support is to call for help, check for breathing and carotid pulse simultaneously for up to 10 seconds, and start CPR."
+    "explanation": "• The next best step is to Call for help, check pulse, do CPR, defibrillate If no pulse.\n• Assess safety of the surroundings.\n• Assess for responsiveness.\n• Shout for help if the patient is unresponsive, then assess breathing and carotid pulse simultaneously for no more than 10 seconds."
   },
   {
     "id": 8,
@@ -95,6 +95,6 @@
       "1 and 2 only"
     ],
     "correctAnswer": 2,
-    "explanation": "• Effective adult chest compressions involve a rate of 100-120 per minute, adequate depth (5-6 cm), and full chest recoil after every compression.\n• Ideal rescue breath rate for adults is 10 breaths/min, rendering general statement 1 inaccurate depending on the assumed age context."
+    "explanation": "• Provide 100-120 compressions per minute.\n• Place your arms, one over the other in the midline, on the lower 1/3rd of the patient's sternum, and lock your arms.\n• Use both arms to press the chest to a depth of 5-6 cm (2 - 2.4 inches) or more in adults.\n• Press hard and fast and allow for full chest recoil after every compression."
   }
 ]

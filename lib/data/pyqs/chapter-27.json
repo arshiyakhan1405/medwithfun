@@ -9,8 +9,8 @@
       "Expiratory capacity"
     ],
     "correctAnswer": 0,
-    "explanation": "• The marked area in the spirometry shows the total amount of air present in the lung after normal expiration.\n• This volume is termed functional residual capacity.",
-    "image": "/images/pyqs/ch27_fig1.png"
+    "explanation": "• The marked area in the spirometry shows the total amount of air present in the lung after normal expiration.\n• This is called functional residual capacity.",
+    "image": "/images/pyqs/ch27_q1.png"
   },
   {
     "id": 2,
@@ -22,7 +22,7 @@
       "Red hot skin"
     ],
     "correctAnswer": 2,
-    "explanation": "• The clinical presentation of unconsciousness, high fever (105°F), and signs of dehydration strongly indicates heatstroke.\n• Heatstroke involves the failure of the hypothalamic heat regulation center, leading to an absence of sweating (anhidrosis).\n• Other signs such as tachypnea, hypotension, and hot, flushed skin are characteristically seen."
+    "explanation": "• The clinical vignette in a patient with signs of dehydration and a body temperature of 105 degrees Fahrenheit is highly suggestive of heatstroke.\n• Sweating would not be seen in a patient with heatstroke due to the failure of the heat regulation center of the hypothalamus.\n• On examination, the skin is dry, hot, and flushed, with a complete absence of sweating (anhidrosis).\n• Other signs include tachycardia, tachypnea, hypotension, cardiac failure, dizziness, muscle cramping, confusion, and seizures."
   },
   {
     "id": 3,
@@ -34,8 +34,8 @@
       "A - Inulin, B - Glucose, C - Bicarbonate and D - PAH"
     ],
     "correctAnswer": 1,
-    "explanation": "• PAH is filtered and secreted, increasing in concentration (Curve D).\n• Inulin is freely filtered without reabsorption or secretion, remaining constant (Curve C).\n• Bicarbonate reabsorption occurs along most tubules except the loop of Henle (Curve B).\n• Glucose and amino acids are reabsorbed in the early proximal tubule, sloping downward (Curve A).",
-    "image": "/images/pyqs/ch27_fig2.png"
+    "explanation": "• PAH is filtered by glomeruli and secreted by tubular cells, represented by curve D.\n• Inulin is freely filtered without reabsorption or secretion, represented by curve C.\n• Bicarbonate reabsorption occurs in most tubular parts except descending and ascending thin limbs of loop of Henle, represented by curve B.\n• Glucose is reabsorbed in the early portion of the proximal tubule, represented by curve A.",
+    "image": "/images/pyqs/ch27_q3.png"
   },
   {
     "id": 4,
@@ -47,7 +47,8 @@
       "Point B to D is refractory period"
     ],
     "correctAnswer": 3,
-    "explanation": "• Point A represents the resting state.\n• Point B is the threshold potential where Na+ channels open.\n• Point C to D involves repolarization due to K+ efflux.\n• Point B to D encompasses the refractory period during which a new action potential cannot be easily elicited."
+    "explanation": "• Point A represents the resting state.\n• Point B represents the threshold potential where Na+ channels open.\n• Point C represents repolarization phase start where Na+ channels close and K+ channels open.\n• Point B to D is a part of the refractory period during which an action potential cannot be elicited.",
+    "image": "/images/pyqs/ch27_q4.png"
   },
   {
     "id": 5,
@@ -59,7 +60,8 @@
       "Secondary active transport"
     ],
     "correctAnswer": 1,
-    "explanation": "• The image illustrates the transport of molecules across the cell membrane using a carrier protein down their concentration or electrochemical gradient.\n• This passive carrier-mediated transport is known as facilitated diffusion, such as glucose transport via GLUT transporters."
+    "explanation": "• The transport of a molecule across a membrane with the help of a carrier protein down its gradient without energy input is called facilitated diffusion.\n• Glucose transporters (GLUTs) are examples of transport proteins utilizing facilitated diffusion.",
+    "image": "/images/pyqs/ch27_q5.png"
   },
   {
     "id": 6,
@@ -71,7 +73,7 @@
       "Both surface tension and compliance increased"
     ],
     "correctAnswer": 1,
-    "explanation": "• Preterm babies with respiratory distress syndrome suffer from surfactant deficiency.\n• Surfactant normally reduces surface tension; its absence leads to increased surface tension within the alveoli.\n• Increased surface tension increases the pressure required to keep alveoli open, thereby reducing lung compliance."
+    "explanation": "• Surfactant deficiency leads to increased surface tension inside the alveoli.\n• Increased surface tension increases the pressure required to keep alveoli open, thereby reducing lung compliance."
   },
   {
     "id": 7,
@@ -83,7 +85,7 @@
       "First becomes more positive then negative"
     ],
     "correctAnswer": 2,
-    "explanation": "• An elevated serum potassium level indicates hyperkalemia.\n• Increased extracellular potassium concentration shifts the resting membrane potential closer to the threshold potential.\n• Consequently, the resting membrane potential becomes less negative (more positive), making the nerve and muscle tissues more excitable."
+    "explanation": "• The patient has hyperkalemia with elevated extracellular potassium levels.\n• In hyperkalemia, the resting membrane potential moves closer to the threshold to elicit an action potential, meaning it becomes more positive."
   },
   {
     "id": 8,
@@ -95,7 +97,7 @@
       "Absence of contralateral lower limb proprioception"
     ],
     "correctAnswer": 2,
-    "explanation": "• The dorsal columns are organized somatotopically with the fasciculus gracilis carrying lower limb sensations medially and the fasciculus cuneatus carrying upper limb sensations laterally.\n• A lesion in the lateral aspect of the cervical dorsal column affects the fasciculus cuneatus, resulting in the loss of ipsilateral arm proprioception, touch, and vibration."
+    "explanation": "• The fasciculus cuneatus is positioned laterally in the dorsal column and carries sensations from the ipsilateral upper limb.\n• Transection of the lateral aspect of the dorsal column affects the fasciculus cuneatus, resulting in loss of touch, vibration, and proprioception in the ipsilateral arm."
   },
   {
     "id": 9,
@@ -107,6 +109,7 @@
       "Due to Na+/K+ ATPase"
     ],
     "correctAnswer": 1,
-    "explanation": "• The marked point on the myocardial action potential curve represents the plateau phase (Phase 2).\n• This phase is primarily caused by the slow and prolonged opening of voltage-gated L-type calcium channels, which allows calcium influx that balances potassium efflux."
+    "explanation": "• The marked myocardial action potential curve represents the plateau phase (Phase 2).\n• This phase is due to the slower and prolonged opening of voltage-gated L-type Ca2+ channels leading to calcium influx.",
+    "image": "/images/pyqs/ch27_q9.png"
   }
 ]

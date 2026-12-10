@@ -9,7 +9,7 @@
       "Nile blue test showing >50% of blue cells"
     ],
     "correctAnswer": 3,
-    "explanation": "• Nile blue test showing >50% orange (lipid-positive) cells indicates fetal lung maturity, not blue cells.\n• Lecithin-sphingomyelin ratio ≥ 2, positive shake/bubble test, and the presence of phosphatidylglycerol or lamellar bodies (>50,000/mcL) are standard indicators of fetal lung maturity."
+    "explanation": "• Nile blue test showing >50% orange cells is a sign of fetal lung maturity, not blue cells.\n• Lecithin/sphingomyelin ratio ≥2 indicates lung maturity.\n• Positive shake test or bubble test indicates lung maturity.\n• Presence of phosphatidylglycerol indicates lung maturity."
   },
   {
     "id": 2,
@@ -21,7 +21,7 @@
       "Till 12 hours after admission"
     ],
     "correctAnswer": 0,
-    "explanation": "• Droplet precautions and isolation are recommended for 24 hours after the initiation of effective antibiotic therapy in patients with bacterial meningitis due to Neisseria meningitidis or Haemophilus influenzae type b."
+    "explanation": "• Isolation of the child is recommended until 24 hrs after the initiation of effective therapy to prevent further transmission.\n• Droplet precautions are recommended for Neisseria meningitides and Haemophilus influenzae type b (Hib) meningitis until they have received 24 hours of effective therapy."
   },
   {
     "id": 3,
@@ -33,7 +33,7 @@
       "Trachea-nose-mouth"
     ],
     "correctAnswer": 0,
-    "explanation": "• During neonatal resuscitation, the mouth is suctioned first and then the nares to minimize the risk and reflex of aspiration.\n• Routine suctioning of the trachea, esophagus, or stomach is avoided unless specifically indicated to prevent vagal responses causing apnea or bradycardia."
+    "explanation": "• During neonatal resuscitation, the mouth is suctioned first and then the nares in order to decrease the risk of aspiration.\n• Routine suctioning of the trachea during neonatal resuscitation is not recommended.\n• Suctioning of the esophagus and stomach is avoided if not indicated specifically to prevent a vagal response."
   },
   {
     "id": 4,
@@ -45,11 +45,11 @@
       "Centrotemporal spikes"
     ],
     "correctAnswer": 0,
-    "explanation": "• The presentation of morning myoclonic jerks leading to dropping objects in an adolescent with normal consciousness and generalized polyspike and slow-wave EEG findings strongly points toward Juvenile Myoclonic Epilepsy (JME / Janz syndrome).\n• Treatment primarily involves lifelong sodium valproate, levetiracetam, or topiramate."
+    "explanation": "• The clinical scenario describes bilateral myoclonic jerks in the morning causing patients to drop things with preserved consciousness, highly suggestive of juvenile myoclonic epilepsy.\n• EEG shows 4 to 5Hz polyspike and slow wave discharges.\n• Treatment options include sodium valproate, levetiracetam, and topiramate."
   },
   {
     "id": 5,
-    "question": "A newborn female presents with continuous dribbling of urine. The image below shows the pathology from which the patient is suffering. The most probable diagnosis is:",
+    "question": "A newborn female presents with continuous dribbling of urine. The image below shows the pathology from which the patient is suffering. The most likely diagnosis is:",
     "options": [
       "Gastroschisis",
       "Bladder exstrophy",
@@ -57,8 +57,8 @@
       "Anterior ectopic anus"
     ],
     "correctAnswer": 1,
-    "explanation": "• Continuous urine dribbling combined with an exposed protruding bladder mucosa and separation of the pubic bones defines bladder exstrophy.\n• It results from failure of mesoderm to invade the cloacal membrane and requires staged surgical reconstruction.",
-    "image": "/images/pyqs/ch257_fig1.png"
+    "explanation": "• Continuous urine dribbling and a protruding bladder with exposed mucosa suggests bladder exstrophy.\n• The umbilicus is displaced downwards and pubic rami are widely separated.\n• Management involves staged surgical reconstruction.",
+    "image": "/images/pyqs/ch257_q5.png"
   },
   {
     "id": 6,
@@ -70,7 +70,7 @@
       "Passing a ball to someone"
     ],
     "correctAnswer": 2,
-    "explanation": "• Feeding by spoon is a social milestone typically attained by 18 months of age.\n• Hopping on one leg, drawing a square, and passing a ball typically appear around 48 months (4 years) of age."
+    "explanation": "• Feeding by spoon is a social milestone that typically appears by 18 months; its absence at 3 years indicates developmental delay.\n• Hopping on one leg, drawing a square, and passing a ball to someone typically appear by 48 months of age."
   },
   {
     "id": 7,
@@ -82,7 +82,7 @@
       "Chronic abscess"
     ],
     "correctAnswer": 1,
-    "explanation": "• A painful and progressively growing skull swelling following a previous skull fracture with dural tear in a young child indicates a growing skull fracture (traumatic encephalocele or leptomeningeal cyst).\n• The herniated brain or cyst enlarges the fracture line over time."
+    "explanation": "• Skull fractures associated with a dural tear may fail to heal properly and enlarge over time, termed growing skull fractures or leptomeningeal cysts.\n• They are usually seen in children < 3 years of age and present as a localized swelling or palpable skull defect."
   },
   {
     "id": 8,
@@ -94,7 +94,7 @@
       "Serum calcium"
     ],
     "correctAnswer": 3,
-    "explanation": "• Infants of diabetic mothers with normal blood glucose remain at high risk for hypocalcemia and hypomagnesemia due to delayed parathyroid hormone response.\n• Serum calcium levels should therefore be evaluated."
+    "explanation": "• In an infant of a diabetic mother with normal blood glucose levels, the next investigation to consider is serum calcium due to the high risk of developing hypocalcemia.\n• Hypocalcemia in these infants is attributed to the delayed response of the parathyroid hormone system."
   },
   {
     "id": 9,
@@ -106,7 +106,7 @@
       "Decorticate and decerebrate posturing"
     ],
     "correctAnswer": 3,
-    "explanation": "• Decorticate or decerebrate posturing originates from the cortex and midbrain, which are non-functional in brain death.\n• Spinal reflexes, sweating/tachycardia reflexes, and occasional normal systolic blood pressures can persist in brain death."
+    "explanation": "• Decerebrate or decorticate posturing are motor responses to noxious stimuli originating from the midbrain and cortex, hence not seen in brain death.\n• Normal systolic blood pressure, spinal reflexes, and sweating or tachycardia can occasionally be seen and should not be misinterpreted as brainstem function."
   },
   {
     "id": 10,
@@ -118,7 +118,7 @@
       "Thorax only"
     ],
     "correctAnswer": 1,
-    "explanation": "• Craniopagus refers to conjoined twins who are fused at the head or cranium.\n• The foramen magnum and skull base do not fuse, but the skulls and meninges share attachments."
+    "explanation": "• Craniopagus is a type of conjoined twin where there is fusion of the head or cranium only.\n• Foramen magnum or skull base never fuses in craniopagus twins."
   },
   {
     "id": 11,
@@ -130,7 +130,7 @@
       "Progesterone"
     ],
     "correctAnswer": 0,
-    "explanation": "• The fetal adrenal glands predominantly synthesize and secrete dehydroepiandrosterone (DHEA) and DHEA-S, which serve as essential precursors for placental estrogen synthesis."
+    "explanation": "• The major steroid products of the fetal adrenal gland are DHEA (dehydroepiandrosterone) and DHEA-S.\n• They serve as important substrates for estrogen synthesis in the placenta."
   },
   {
     "id": 12,
@@ -142,12 +142,12 @@
       "Subtle seizure"
     ],
     "correctAnswer": 1,
-    "explanation": "• Repetitive, rhythmic, unifocal or multifocal muscle contractions of the limbs presenting as jerky movements characterize focal clonic seizures in neonates.\n• They cannot be suppressed by restraint.",
-    "image": "/images/pyqs/ch257_fig2.png"
+    "explanation": "• Repetitive, rhythmic movement in unilateral upper and lower limbs suggests a neonatal seizure of the focal clonic type.\n• Focal clonic seizures involve multiple, repetitive, rhythmic contractions of muscle groups that cannot be suppressed by restraint.",
+    "image": "/images/pyqs/ch257_q12.png"
   },
   {
     "id": 13,
-    "question": "A male child with coarse facies, macroglossia, thick lips with hepatosplenomegaly presents with copious mucous discharge from the nose. The most probable underlying diagnosis is",
+    "question": "A male child with coarse facies, macroglossia, thick lips with hepatosplenomegaly presents with copious mucous discharge from the nose. The most probable underlying diagnosis is ________",
     "options": [
       "Hurler disease",
       "Beckwith-Wiedemann syndrome",
@@ -155,7 +155,7 @@
       "Hypothyroidism"
     ],
     "correctAnswer": 0,
-    "explanation": "• Hurler disease (Mucopolysaccharidosis type I) is characterized by coarse facies, macroglossia, hepatosplenomegaly, skeletal dysplasia, and persistent copious nasal discharge due to alpha-L-iduronidase deficiency."
+    "explanation": "• Coarse facies, macroglossia, hepatosplenomegaly, and copious nasal discharge are suggestive of Hurler's disease (MPS type 1).\n• It is an autosomal recessive disorder caused by a defect in α-L iduronidase."
   },
   {
     "id": 14,
@@ -167,8 +167,8 @@
       "X- linked recessive disorder"
     ],
     "correctAnswer": 2,
-    "explanation": "• In autosomal recessive inheritance, both males and females are affected equally as carriers, parents are typically unaffected heterozygotes, and approximately 25% of offspring show the affected phenotype.",
-    "image": "/images/pyqs/ch257_fig3.png"
+    "explanation": "• Both males and females are affected equally (indicating an autosomal pattern).\n• Unaffected parents with no affected members in other generations indicate a recessive pattern (Autosomal-recessive disorder).",
+    "image": "/images/pyqs/ch257_q14.png"
   },
   {
     "id": 15,
@@ -180,7 +180,7 @@
       "9"
     ],
     "correctAnswer": 2,
-    "explanation": "• Calculation of the Silverman-Andersen score based on the clinical signs yields: Expiratory grunt = 2 (audible with naked ear), Nasal flaring = 2 (marked), Xiphoid retraction = 2 (marked), Intercostal retraction = 1 (minimal), Chest movement = 1 (lag).\n• Total score = 8, indicating severe respiratory failure."
+    "explanation": "• Audible expiratory grunt scores 2.\n• Marked nasal flaring scores 2.\n• Marked xiphoid retraction scores 2.\n• Minimal intercostal retraction scores 1.\n• Inspiratory chest lag scores 1, bringing the total Silverman-Anderson score to 8."
   },
   {
     "id": 16,
@@ -192,6 +192,6 @@
       "Dysrhythmias are most often due to respiratory insufficiency in children"
     ],
     "correctAnswer": 3,
-    "explanation": "• Unlike adults where primary cardiac arrhythmias are frequent, pediatric cardiac arrests are predominantly secondary to progressive hypoxia, hypercapnia, and respiratory insufficiency/failure."
+    "explanation": "• Dysrhythmias in the pediatric age group are most often the result of respiratory insufficiency or hypoxia rather than primary cardiac causes.\n• Hypoxia, hypercapnia, and acidosis lead to secondary cardiac arrest in children.\n• Ventricular dysrhythmia is an uncommon initial rhythm in pediatric cardiac arrest."
   }
 ]

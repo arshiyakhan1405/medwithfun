@@ -9,8 +9,8 @@
       "Full body MDCT"
     ],
     "correctAnswer": 1,
-    "explanation": "• The provided imaging represents a PET-CT scan, which is a hybrid technique combining PET and CT for targeted imaging of tumor physiology and biology.\n• It relies on the principle that tumor cells generally possess high metabolic activity compared to normal tissues.\n• A small dose of the radiopharmaceutical agent 18F-fluorodeoxyglucose (FDG) is used, which enters cells and becomes trapped as FDG 6-phosphate due to high polarity and inability to be metabolized further.\n• The main advantage of PET-CT is the identification of distant metastatic disease not visible on CT alone.",
-    "image": "/images/pyqs/ch206_fig1.png"
+    "explanation": "• The above imaging modality is a PET CT scan.\n• PET (positron-emission tomography) CT scan is a hybrid technique that combines PET and CT scan that is used for targeted imaging of tumor physiology and biology.\n• It is based on the principle that tumor cells generally have high metabolic activity compared with normal tissues.\n• A small dose of the radiopharmaceutical agent 18F-fluorodeoxyglucose (FDG) is used, which enters cells and is phosphorylated to FDG 6-phosphate.\n• The main advantage of PET-CT is the identification of distant metastatic disease not seen on CT alone.",
+    "image": "/images/pyqs/ch206_q1.png"
   },
   {
     "id": 2,
@@ -22,7 +22,7 @@
       "Pleurodesis"
     ],
     "correctAnswer": 0,
-    "explanation": "• The X-ray features show a well-demarcated area devoid of lung markings on the left side with tracheal deviation and mediastinal shift to the right, suggestive of a tension pneumothorax.\n• Tension pneumothorax is a clinical diagnosis, and immediate treatment should never be delayed while waiting for radiological confirmation.\n• The next best step in management is immediate chest tube insertion (tube thoracostomy) or needle decompression.\n• Clinical characteristics include tachypnea, acute dyspnea, sudden hemodynamic compromise, neck vein distention, and decreased breath sounds on the affected side.",
-    "image": "/images/pyqs/ch206_fig2.png"
+    "explanation": "• The given X-ray features showing a well-demarcated area devoid of lung markings on the left side with tracheal deviation and mediastinal shift are suggestive of tension pneumothorax.\n• Tension pneumothorax is a clinical diagnosis and the next best step in definitive management is chest tube insertion.\n• It develops when a tear acts as a one-way valve, allowing air to enter during inspiration without a way to escape, leading to lung collapse and hemodynamic compromise.\n• Immediate management is needle decompression in the 5th ICS, followed by definitive tube thoracostomy in the triangle of safety.\n• Pericardiocentesis is reserved for cardiac tamponade characterized by Beck's triad.",
+    "image": "/images/pyqs/ch206_q2.png"
   }
 ]

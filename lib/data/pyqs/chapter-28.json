@@ -9,8 +9,8 @@
       "Aldosterone"
     ],
     "correctAnswer": 0,
-    "explanation": "• The given image illustrates the JAK-STAT signaling pathway associated with tyrosine kinase receptors.\n• Leptin binds to its receptor, causing phosphorylation and activation of JAK2, which subsequently phosphorylates and activates STAT transcription factors.\n• Other hormones using receptor tyrosine kinase/JAK-STAT signaling include growth hormone, prolactin, insulin, and insulin-like growth factor-1.\n• Adrenal and gonadal steroid hormones, thyroid hormones, and retinoids bind to intracellular or nuclear receptors instead.",
-    "image": "/images/pyqs/ch28_fig1.png"
+    "explanation": "â€¢ The given image shows the JAK-STAT signaling pathway, which is associated with tyrosine kinase receptors.\nâ€¢ Among the given hormones leptin acts via this pathway.\nâ€¢ Hormones that use receptor tyrosine kinase/ JAK-STAT signaling include Growth hormone, Fibroblast growth factor, Hepatocyte growth factor, Insulin, Insulin-like growth factor-1, Leptin, Prolactin, and Vascular endothelial growth factor.\nâ€¢ Leptin is a hormone secreted by fat cells that regulates appetite and energy balance, acting via the JAK2 receptor family.\nâ€¢ Steroid hormones, thyroid hormones, retinoid hormones, and vitamin D bind with protein receptors inside the cell.\nâ€¢ Vasopressin in epithelial cells acts via V2 receptors (adenylyl cyclase second messenger) and in vascular smooth muscles via V1 receptors (phospholipase C second messenger).",
+    "image": "/images/pyqs/ch28_q1.png"
   },
   {
     "id": 2,
@@ -22,7 +22,7 @@
       "Rectal temperature is higher than oral temperature."
     ],
     "correctAnswer": 1,
-    "explanation": "• Rectal temperature accurately represents core body temperature and remains relatively constant, making it ideal for measurement.\n• Oral temperature is typically about 0.5°C lower than rectal temperature.\n• Tympanic membrane readings are about 0.8°C lower than rectal temperature.\n• Axillary temperature is lower than rectal temperature, making statement 'b' false since it claims rectal is lower than axillary."
+    "explanation": "â€¢ Rectal temperature is higher than axillary temperature, making option b false.\nâ€¢ The conventional normal value for oral temperature is 37Â°C (98.6Â°F).\nâ€¢ Rectal temperature represents the core body temperature, remains relatively constant, and is less affected by environmental temperature changes.\nâ€¢ Oral temperature is typically 0.5Â°C lower than rectal temperature and can be influenced by hot or cold fluids, chewing gum, smoking, and mouth breathing.\nâ€¢ Tympanic membrane readings are generally 0.8Â°C (1.6Â°F) lower than rectal temperatures.\nâ€¢ Axillary temperature measured is lower than the rectal temperature."
   },
   {
     "id": 3,
@@ -34,7 +34,7 @@
       "1, 4"
     ],
     "correctAnswer": 1,
-    "explanation": "• Excitation-contraction coupling involves membrane depolarization triggering muscle contraction.\n• Action potentials propagate deeply into the muscle fiber via transverse tubules (T tubules).\n• Sarcoplasmic reticulum stores calcium ions in high concentration and releases them when an action potential occurs in the adjacent T tubule (Statement 3).\n• Dihydropyridine receptors sense the action potential and trigger opening of calcium release channels, releasing calcium into the sarcoplasm to cause contraction (Statement 4)."
+    "explanation": "â€¢ The true statement about skeletal muscle is that calcium is released from the sarcoplasmic reticulum.\nâ€¢ Excitation-contraction coupling refers to the process where membrane depolarization of the muscle fiber leads to contraction.\nâ€¢ Current penetrates deeply into the muscle fiber to myofibrils via transverse tubules (T tubules).\nâ€¢ Sarcoplasmic reticulum contains high concentrations of calcium ions, which are released when an action potential occurs in the adjacent T tubule (Statement 3).\nâ€¢ Action potentials at the T tubule are sensed by dihydropyridine receptors linked to calcium release channels, opening them to release calcium into the sarcoplasm (Statement 4).\nâ€¢ Extracellular calcium supply only partially contributes to skeletal muscle contraction maintenance (Statement 1)."
   },
   {
     "id": 4,
@@ -46,7 +46,7 @@
       "Peptide hormones"
     ],
     "correctAnswer": 1,
-    "explanation": "• The smooth endoplasmic reticulum (SER) is devoid of ribosomes and serves as the primary site for lipid and steroid synthesis.\n• Cells that synthesize and secrete steroid hormones (such as adrenal cortex and gonadal cells) possess an extensive, prolific smooth endoplasmic reticulum.\n• Rough endoplasmic reticulum is primarily involved in protein synthesis and folding.\n• Sarcoplasmic reticulum is a specialized form of ER that stores and releases calcium in muscle cells."
+    "explanation": "â€¢ Cells with prolific smooth endoplasmic reticulum secrete steroid hormones.\nâ€¢ The rough endoplasmic reticulum features ribosomes attached to its cytoplasmic side and functions in protein synthesis and initial polypeptide folding.\nâ€¢ The smooth endoplasmic reticulum lacks ribosomes and serves as the site of steroid synthesis in steroid-secreting cells and detoxification processes in other cells.\nâ€¢ The sarcoplasmic reticulum is a modified endoplasmic reticulum acting as an intracellular calcium store."
   },
   {
     "id": 5,
@@ -58,7 +58,7 @@
       "Inspiratory capacity"
     ],
     "correctAnswer": 1,
-    "explanation": "• The pressure-volume curve of the total respiratory system represents the relationship between lung and chest wall compliance.\n• Functional residual capacity (FRC) is the volume of air remaining in the lungs after a normal expiration.\n• At FRC, the respiratory system is in a relaxed state where the inward elastic recoil of the lungs equals the outward recoil of the chest wall.\n• Consequently, the pressure inside the lungs/upper airway at FRC is effectively zero."
+    "explanation": "â€¢ Pressure measured at the upper airway becomes zero at functional residual capacity.\nâ€¢ The pressure-volume curve of the total respiratory system is plotted against volume to understand lung and chest wall compliance.\nâ€¢ Functional residual capacity is the volume of air remaining in the lungs after normal expiration (normal value ~2.5 liters).\nâ€¢ At the lung volume of functional residual capacity, which represents the relaxed state of the lungs, the pressure inside is effectively zero.\nâ€¢ Residual volume is air left after maximal expiration; total lung capacity is the sum of all lung volumes; inspiratory capacity is the maximum amount of air inspired from end-expiratory level."
   },
   {
     "id": 6,
@@ -70,7 +70,7 @@
       "1,4,2,3"
     ],
     "correctAnswer": 2,
-    "explanation": "• The sarcomere is the fundamental contractile unit of striated muscle fibers.\n• Moving from the periphery (ends of the sarcomere) toward the center, the sequence of structural landmarks is: Z line, A band, H zone, and M line.\n• Z line provides attachment for actin (thin) filaments.\n• A band contains thick myosin filaments and overlapped thin filaments, with the H zone and M line located centrally."
+    "explanation": "â€¢ The correct sequence of bands in the sarcomere from the periphery to the centre is: Z line (1) â†’ A band (3) â†’ H zone (4) â†’ M line (2).\nâ€¢ The sarcomere is the contractile unit of skeletal muscle fiber bounded by Z lines.\nâ€¢ I band is isotropic to light and contains only actin filaments.\nâ€¢ A band is anisotropic to light and contains myosin plus overlapped actin.\nâ€¢ H bands are lighter areas in the center of the A band where thick filaments do not overlap thin filaments in relaxation.\nâ€¢ M line is present in the centre of the H band holding thick filaments in array."
   },
   {
     "id": 7,
@@ -79,10 +79,10 @@
       "Gastrin - G cells, Antrum",
       "Secretin - S cells, Duodenum",
       "CCK - I cells, Duodenum and jejunum",
-      "Motilin - M cells, duodenum and Jejunum"
+      "Motilin - M cells, Duodenum and Jejunum"
     ],
     "correctAnswer": 3,
-    "explanation": "• Motilin is secreted by Mo cells (not M cells) located in the stomach, small intestine, and colon.\n• M cells are microfold cells found in MALT/Peyer's patches of the small intestine, functioning in luminal antigen transport.\n• Gastrin is secreted by G cells of the gastric antrum and duodenum.\n• Secretin is secreted by S cells of the duodenum, and CCK is secreted by I cells of the upper small intestine."
+    "explanation": "â€¢ Motilin is secreted by Mo cells (not M cells) in the stomach, small intestine, and colon, making option d incorrectly paired.\nâ€¢ Motilin mediates action via G-protein-coupled receptors on enteric neurons to produce smooth muscle contractions between meals.\nâ€¢ M cells are microfold cells in the epithelium covering mucosa-associated lymphoid tissues of the small intestine (like Peyer's patches) that transport luminal antigens.\nâ€¢ Gastrin is secreted by G cells of the antrum, duodenum, and jejunum to stimulate gastric acid secretion.\nâ€¢ Secretin is secreted by S cells of the duodenum to promote bicarbonate-rich pancreatic juice secretion.\nâ€¢ Cholecystokinin (CCK) is secreted by I cells of the duodenum, jejunum, and ileum to stimulate pancreatic enzymes, gallbladder contraction, and inhibit gastric emptying."
   },
   {
     "id": 8,
@@ -94,19 +94,19 @@
       "ANP"
     ],
     "correctAnswer": 0,
-    "explanation": "• Arterial chemoreceptors in the carotid bodies and aortic arch respond to hypoxia and hypercapnia.\n• Severe hypoxemia triggers the peripheral chemoreflex, causing profound cardiovascular responses.\n• However, in instances of alleviated hypoxemia or initial detection, peripheral chemoreceptors play a permissive role in fetal heart rate acceleration and reflex modulation.\n• The autonomic brain stem processes these signals, but carotid body chemoreceptors initiate the primary peripheral reflex response."
+    "explanation": "â€¢ The best answer for the site responsible for fetal heart acceleration among the choices is carotid body chemoreceptors.\nâ€¢ Arterial chemoreceptors in the carotid and aortic bodies respond to low pH and decreased oxygen saturation, heightening parasympathetic and sympathetic activities.\nâ€¢ Parasympathetic activation leads to a decline in Fetal Heart Rate (intrapartum decelerations), while sympathetic activation prompts peripheral vasoconstriction and elevated blood pressure.\nâ€¢ Permissive action on FHR acceleration occurs during alleviated hypoxemia, which is detected by chemoreceptors in the carotid body and aortic arch, suppressing the peripheral chemoreflex and decreasing neural activities.\nâ€¢ Deactivation of the parasympathetic branch results in a swift increase in Fetal Heart Rate (intrapartum accelerations)."
   },
   {
     "id": 9,
     "question": "Our body was built to identify toxic substance by the recognition of bitter taste. Which of the following substances is responsible for the bitter taste?",
     "options": [
       "Amino acids",
-      "Alkaloids",
+      "Alkalaoids",
       "Hydrogen ions",
       "Aldehydes"
     ],
     "correctAnswer": 1,
-    "explanation": "• Bitter taste sensations are primarily elicited by two main classes of substances: long-chain organic compounds containing nitrogen and alkaloids.\n• Alkaloids (such as quinine, caffeine, nicotine, and strychnine) produce an intense bitter taste which serves as an evolutionary warning mechanism against poisonous plants and toxins.\n• Hydrogen ions mediate sour taste.\n• Sugars and certain amino acids typically mediate sweet taste."
+    "explanation": "â€¢ Alkaloids cause an intensely bitter taste, leading to the rejection of certain foods.\nâ€¢ Bitter taste sensations are caused by long-chain organic substances containing nitrogen and alkaloids.\nâ€¢ Alkaloids are found in many medicinal drugs and plant toxins (quinine, caffeine, strychnine, nicotine), helping humans and animals reject toxic food.\nâ€¢ Sweet taste is caused by sugars, glycols, alcohols, aldehydes, ketones, amides, esters, and some amino acids.\nâ€¢ Sour taste is caused by acids (Hydrogen ion concentration)."
   },
   {
     "id": 10,
@@ -118,8 +118,8 @@
       "Anemic hypoxia"
     ],
     "correctAnswer": 3,
-    "explanation": "• The oxygen-hemoglobin dissociation curve shows a 50% decrease in total blood oxygen content while the partial pressure of oxygen (PO2) remains normal.\n• This specific condition characterizes anemic hypoxia, where hemoglobin concentration is reduced.\n• In anemic hypoxia, arterial PO2 and oxygen saturation percentage relative to available hemoglobin remain normal, but total oxygen-carrying capacity drops significantly.\n• Right shifts in the curve are typically caused by factors like increased 2,3-DPG, acidosis, and hypercapnia.",
-    "image": "/images/pyqs/ch28_fig2.png"
+    "explanation": "â€¢ The graph represents the oxygen-hemoglobin dissociation curve seen in anemic hypoxia versus normal.\nâ€¢ The red line corresponds to normal arterial blood oxygen content (19 mL/dL) and venous blood (14 mL/dL), while the reduced line corresponds to arterial blood oxygen content of 9 mL/dL and venous blood of 4 mL/dL.\nâ€¢ This demonstrates a 50% decrease in oxygen saturation of hemoglobin while the partial pressure of oxygen (PO2) remains within the normal range, characterizing anemic hypoxia.\nâ€¢ In anemic hypoxia, blood oxygen content is decreased due to reduced hemoglobin levels.",
+    "image": "/images/pyqs/ch28_q10.png"
   },
   {
     "id": 11,
@@ -131,23 +131,23 @@
       "Both assertion and reason are independently true and the reason is the correct explanation for the assertion"
     ],
     "correctAnswer": 2,
-    "explanation": "• Resting membrane potential (RMP) is determined by ion concentration gradients and permeability, influenced heavily by potassium, sodium, and non-diffusible intracellular negatively charged proteins and phosphates (Assertion is true).\n• The Nernst equation calculates the diffusion potential for a single specific ion based on its concentration gradient across the membrane (Reason is true).\n• However, the Nernst equation does not explain or directly cause the contribution of intracellular proteins to RMP; thus, the reason is not the correct explanation for the assertion."
+    "explanation": "â€¢ Both assertion and reason are independently true and the reason is not the correct explanation for the assertion.\nâ€¢ Resting membrane potential (RMP) is primarily influenced by sodium and potassium ions, along with negatively charged intracellular proteins and organic phosphates.\nâ€¢ The Nernst equation establishes a connection between the diffusion potential and the ion concentration difference across a membrane, but it does not explain why RMP depends on proteins and phosphates."
   },
   {
     "id": 12,
     "question": "Windkessel effect is shown by all except ____",
     "options": [
       "Radial artery",
-      "Renal artery",
+      "Renal Artery",
       "Aorta",
       "Carotid artery"
     ],
     "correctAnswer": 0,
-    "explanation": "• The Windkessel effect is the elastic reservoir function exhibited by large elastic arteries (such as the aorta, common carotid, and renal arteries).\n• During systole, these elastic vessels stretch to store a portion of the stroke volume, and during diastole, they recoil to maintain continuous organ perfusion.\n• Medium-to-small muscular arteries, such as the radial artery, act more as conduit vessels and do not exhibit a prominent Windkessel effect."
+    "explanation": "â€¢ Windkessel effect is shown by large elastic arteries like the aorta, carotid, and renal artery, but not the radial artery.\nâ€¢ The elasticity or windkessel effect is an exclusive property of large and elastic vessels that undergo elastic recoil.\nâ€¢ The aorta stretches during systole, temporarily storing blood, and releases this buffer stock during diastole to maintain organ perfusion."
   },
   {
     "id": 13,
-    "question": "Increase in blood pressure at the beginning of Valsalva maneuver is due to________",
+    "question": "Increase in blood pressure at the beginning of Valsalva maneuver is due to_________",
     "options": [
       "Increase in intrathoracic pressure adding to left ventricular pressure",
       "Increase in intrathoracic pressure adding to aortic pressure",
@@ -155,7 +155,8 @@
       "Increase in left ventricular volume"
     ],
     "correctAnswer": 1,
-    "explanation": "• The Valsalva maneuver involves forced expiration against a closed glottis, causing a sharp elevation in intrathoracic pressure.\n• At the immediate onset of straining, the systemic blood pressure spikes because the high intrathoracic pressure is directly transmitted and added to the pressure within the aorta.\n• Following this initial mechanical spike, venous return drops due to vascular compression, leading to a subsequent fall in cardiac output and blood pressure."
+    "explanation": "â€¢ Increase in blood pressure at the beginning of the Valsalva maneuver is due to an increase in intrathoracic pressure adding to aortic pressure.\nâ€¢ Valsalva maneuver involves forced expiration against a closed glottis.\nâ€¢ At the onset of straining, blood pressure rises because the increased intrathoracic pressure adds directly to the pressure of blood in the aorta.\nâ€¢ Pressure then falls as high intrathoracic pressure compresses veins and decreases cardiac output.",
+    "image": "/images/pyqs/ch28_q13.png"
   },
   {
     "id": 14,
@@ -167,11 +168,11 @@
       "Dihydrotestosterone leads to the development of secondary sexual characters and external genitalia."
     ],
     "correctAnswer": 0,
-    "explanation": "• Human embryos remain bipotent until approximately seven weeks of gestation, not eight weeks.\n• By the seventh week, both Wolffian and Mullerian ducts are present before sexual differentiation occurs.\n• In male fetuses, testosterone promotes the development of Wolffian ducts into epididymis and vas deferens, while Mullerian-inhibiting substance (MIS) causes regression of the Mullerian ducts.\n• Dihydrotestosterone drives the development of male external genitalia and secondary sexual characteristics."
+    "explanation": "â€¢ The embryo is bipotent until seven weeks of gestation, not eight weeks, making option a false.\nâ€¢ At the seventh week, the embryo contains both male and female primordial genital ducts.\nâ€¢ In male fetuses, the wolffian duct system on each side develops into the epididymis and vas deferens.\nâ€¢ Testosterone is secreted by Leydig cells and Mullerian inhibiting substance (MIS) by Sertoli cells to induce apoptosis of Mullerian ducts.\nâ€¢ Dihydrotestosterone is responsible for forming male external genitalia and secondary sex characteristics."
   },
   {
     "id": 15,
-    "question": "The upstroke of action potential (phase o) in the sinoatrial node is due to ______________ ?",
+    "question": "The upstroke of action potential (phase 0) in the sinoatrial node is due to ______________ ?",
     "options": [
       "Sodium influx via voltage gated sodium channels",
       "Calcium currents only",
@@ -179,7 +180,7 @@
       "Influx of both sodium and calcium"
     ],
     "correctAnswer": 1,
-    "explanation": "• Unlike ventricular and atrial muscle, the upstroke (Phase 0) of the SA nodal action potential does not depend on fast voltage-gated sodium channels.\n• Phase 0 upstroke in the SA node is driven entirely by calcium currents through the opening of voltage-gated L-type calcium channels.\n• Phase 3 repolarization is caused by potassium efflux.\n• Phase 4 prepotential relies on funny (If) Na+ channels and T-type Ca2+ channels."
+    "explanation": "â€¢ The upstroke of action potential (phase 0) in the sinoatrial node is due to calcium currents only, via the opening of voltage-gated L-type channels.\nâ€¢ SA node action potentials lack a sustained plateau and feature an unstable resting membrane potential (-55 to -60 mV).\nâ€¢ Phase 3 downstroke is due to potassium efflux.\nâ€¢ Phase 4 prepotential involves funny currents (Ih/If) and T-type calcium channels."
   },
   {
     "id": 16,
@@ -191,7 +192,7 @@
       "Neuropathic stimulus"
     ],
     "correctAnswer": 0,
-    "explanation": "• The carrageenan-induced paw edema model is a widely accepted experimental model for studying acute inflammation and inflammatory pain.\n• Subcutaneous injection of carrageenan into the rat paw triggers localized inflammation accompanied by thermal and mechanical hyperalgesia.\n• The inflammatory cascade involves the release of histamine, serotonin, bradykinin, and prostaglandins via the cyclooxygenase pathway.\n• It serves as a standard model for evaluating anti-inflammatory and analgesic drugs."
+    "explanation": "â€¢ The Carrageenan-induced pain model is a well-known model of acute inflammation.\nâ€¢ Carrageenan is a non-antigenic phlogistic polysaccharide derived from red seaweed that activates the complement system and inflammatory mediators via sulphated sugars.\nâ€¢ Subcutaneous injection into the rat paw results in temporary inflammation and acute swelling peaking in 3 to 5 hours.\nâ€¢ The initial phase involves bradykinin, histamine, and serotonin, while the second phase is driven by prostaglandins via the cyclooxygenase pathway."
   },
   {
     "id": 17,
@@ -203,7 +204,7 @@
       "Pancreas"
     ],
     "correctAnswer": 1,
-    "explanation": "• Glucose uptake in skeletal muscle, cardiac muscle, and adipose tissue is mediated primarily by GLUT-4, which is strictly insulin-dependent.\n• In contrast, GLUT-1 is constitutively expressed in red blood cells and the blood-brain barrier (insulin-independent).\n• GLUT-2 is present in pancreatic beta cells, liver, and kidneys (insulin-independent).\n• GLUT-3 is expressed in neurons and the brain (insulin-independent)."
+    "explanation": "â€¢ Insulin-dependent glucose transporter (GLUT-4) is found in adipose tissue, making option b the correct exception.\nâ€¢ Glucose uptake by skeletal muscle, cardiac muscle, and adipose tissues occurs via insulin-dependent GLUT-4.\nâ€¢ Insulin-independent transporters include GLUT-1 in RBCs and brain, GLUT-2 in pancreatic beta cells, and GLUT-3 in the brain and kidneys."
   },
   {
     "id": 18,
@@ -215,8 +216,8 @@
       "K+ efflux"
     ],
     "correctAnswer": 3,
-    "explanation": "• Point C represents the peak of the action potential where voltage-gated Na+ channels close and voltage-gated K+ channels open.\n• The phase from C to D corresponds to repolarization, which is driven by the rapid efflux of potassium (K+) ions out of the cell.\n• Continued K+ efflux can result in a period of after-hyperpolarization (undershoot) before returning to the resting membrane potential.\n• The refractory period spans the duration from threshold through repolarization.",
-    "image": "/images/pyqs/ch28_fig3.png"
+    "explanation": "â€¢ The phase C to D in the nerve action potential is caused by K+ efflux resulting from the opening of K+ channels during repolarization.\nâ€¢ Point A represents the resting state; point B is the threshold potential where Na+ channels open for Na+ influx.\nâ€¢ Peak depolarization reaches point C, after which Na+ channels close and K+ channels open for repolarization.\nâ€¢ Point D represents continued repolarization and point E reflects after-hyperpolarization.",
+    "image": "/images/pyqs/ch28_q18.png"
   },
   {
     "id": 19,
@@ -228,8 +229,8 @@
       "By increasing osteoclastic activity and decreasing renal excretion of calcium"
     ],
     "correctAnswer": 3,
-    "explanation": "• Parathyroid hormone (PTH) raises plasma calcium concentration through multiple coordinated mechanisms.\n• It stimulates osteoclastic bone resorption (via RANKL signaling) to release calcium and phosphate into the extracellular fluid.\n• Simultaneously, it enhances calcium reabsorption in the renal distal tubules while inhibiting phosphate reabsorption.\n• It also promotes the renal synthesis of active vitamin D (calcitriol), boosting intestinal calcium absorption.",
-    "image": "/images/pyqs/ch28_fig4.png"
+    "explanation": "â€¢ Parathyroid hormone (PTH) increases plasma calcium levels by increasing osteoclastic activity and decreasing renal excretion of calcium.\nâ€¢ PTH increases Ca2+ reabsorption by renal tubules and decreases urinary Ca2+ excretion.\nâ€¢ It increases bone resorption, releasing Ca2+ into ECF, and decreases phosphate reabsorption to increase urinary phosphate excretion.\nâ€¢ It converts 25-hydroxycholecalciferol to 1,25-dihydroxycholecalciferol to boost intestinal Ca2+ absorption.",
+    "image": "/images/pyqs/ch28_q19.png"
   },
   {
     "id": 20,
@@ -241,7 +242,8 @@
       "Delta"
     ],
     "correctAnswer": 0,
-    "explanation": "• Muscle spindles contain specialized intrafusal muscle fibers that serve as mechanoreceptors.\n• The contractile polar ends of intrafusal fibers are innervated by small gamma (γ) motor neurons, which regulate spindle sensitivity and tone.\n• In contrast, extrafusal muscle fibers (regular contractile units) are innervated by large alpha (α) motor neurons.\n• Beta fibers are associated with touch/pressure, and delta fibers transmit pain and temperature."
+    "explanation": "â€¢ The marked structure shows intrafusal muscle fibres within the muscle spindle, which are innervated by gamma (Î³) motor neurons.\nâ€¢ Each muscle spindle contains 3 to 12 intrafusal fibers acting as sensory receptors with central non-contractile regions.\nâ€¢ Contractile end portions are excited by small gamma motor nerve fibers to help control basic muscle tone.\nâ€¢ Alpha (Î±) motor fibers supply extrafusal skeletal muscle fibers; beta fibers are for touch/pressure; delta fibers are for pain/temperature.",
+    "image": "/images/pyqs/ch28_q20.png"
   },
   {
     "id": 21,
@@ -253,7 +255,7 @@
       "Peritoneal stretching"
     ],
     "correctAnswer": 3,
-    "explanation": "• Pneumoperitoneum created by CO2 insufflation during laparoscopy can cause significant cardiovascular changes, notably severe bradycardia and arrhythmias.\n• These changes are typically mediated by vagal reflexes triggered by rapid peritoneal distension and stretching.\n• Management includes prompt desufflation of the abdomen, administration of vagolytic medications like atropine, and volume replacement.\n• Limiting intra-abdominal pressure below 12-15 mmHg helps prevent these reflex phenomena."
+    "explanation": "â€¢ Vagal stimulation due to peritoneal stretching is responsible for bradycardia following CO2 insufflation during laparoscopic surgery.\nâ€¢ Carbon dioxide pneumoperitoneum distends the abdominal cavity and carries risks of severe cardiovascular changes like bradycardia and arrhythmia.\nâ€¢ These hemodynamic alterations are vagal-mediated cardiovascular reflexes triggered by rapid peritoneal distension.\nâ€¢ Management includes desufflation, vagolytic drugs (atropine), and maintaining intra-abdominal pressure below 12-15 mmHg."
   },
   {
     "id": 22,
@@ -261,11 +263,11 @@
     "options": [
       "2,3,4",
       "2,4",
-      "1,2,3",
+      "1, 2, 3",
       "1,4"
     ],
     "correctAnswer": 2,
-    "explanation": "• Approximately 60% of filtered sodium and water is reabsorbed in the proximal convoluted tubule (PCT).\n• The primary sodium transporters and exchangers in the early PCT include the basolateral Na+-K+-ATPase (1), Na+-glucose cotransporters/SGLT (2), and Na+-H+ exchangers/NHE3 (3).\n• Sodium is actively pumped out by Na+-K+-ATPase, establishing electrochemical gradients that drive secondary active transport of glucose, amino acids, and phosphate.\n• Chloride and bicarbonate are also reabsorbed isosmotically in the PCT."
+    "explanation": "â€¢ The sodium transporters present in the early part of the PCT include Na-K-ATPase, Na+-glucose cotransporters (SGLT), and Na+-H+ antiporters.\nâ€¢ Approximately 60% of filtered sodium is reabsorbed in the PCT.\nâ€¢ Sodium is actively pumped by Na-K-ATPase in the basolateral membrane after entering via cotransporters or exchangers along tubular lumen gradients.\nâ€¢ Early PCT sodium channels include SGLT, Na+-H+ antiporters, Na+-amino acid cotransporters, and Na+-phosphate cotransporters."
   },
   {
     "id": 23,
@@ -277,6 +279,6 @@
       "They express several non-selective cation channels"
     ],
     "correctAnswer": 1,
-    "explanation": "• Carotid and aortic baroreceptors are mechanoreceptors that detect arterial stretch, located specifically within the adventitia of blood vessels, not in the deep smooth muscle layer.\n• Afferent signals from the carotid sinus travel via the carotid sinus nerve, a branch of the glossopharyngeal nerve (CN IX).\n• Mechanotransduction involves mechanosensitive ion channels like ENaCs, ASICs, and TRP channels.\n• Afferent fibers project to the nucleus tractus solitarius (NTS) to mediate reflex control of blood pressure."
+    "explanation": "â€¢ Baroreceptors are not located in the deep smooth muscle layer; they are located in the adventitia layer, making option b incorrect.\nâ€¢ Baroreceptors are mechanoreceptors located in the heart and blood vessel adventitia responding to stretch stimuli.\nâ€¢ Carotid sinus nerve afferent fibers pass via the glossopharyngeal nerve (CN IX) to the nucleus tractus solitarius.\nâ€¢ Mechanoelectrical conversion uses mechanosensitive ion channels like epithelial Na+ channels (ENaCs), acid-sensing ion channels (ASICs), and TRP channels."
   }
 ]

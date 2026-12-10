@@ -3,13 +3,13 @@
     "id": 1,
     "question": "Arrange the following anesthetic agents on the basis of their potency.",
     "options": [
-      "Methoxyflurane > Halothane > Isoflurane > Nitrous oxide",
-      "Methoxyflurane > Isoflurane > Halothane > Nitrous oxide",
-      "Methoxyflurane > Nitrous oxide > Halothane > Isoflurane",
-      "Halothane > Isoflurane > Nitrous oxide > Methoxyflurane"
+      "Methoxyflurane> Halothane> Isoflurane> Nitrous oxide",
+      "Methoxyflurane> Isoflurane> Halothane> Nitrous oxide",
+      "Methoxyflurane> Nitrous oxide> Halothane> Isoflurane",
+      "Halothane> Isoflurane> Nitrous oxide> Methoxyflurane"
     ],
     "correctAnswer": 0,
-    "explanation": "• Potency of inhaled anesthetics is measured by Minimum Alveolar Concentration (MAC); lower MAC indicates higher potency.\n• Nitrous oxide MAC is 104% (least potent), while Methoxyflurane MAC is 0.2% (most potent).\n• The correct decreasing order of potency is Methoxyflurane > Halothane > Isoflurane > Nitrous oxide."
+    "explanation": "• The potency of the inhaled anesthetics given above can be arranged as methoxyflurane> halothane> isoflurane> nitrous oxide.\n• It is due to the change in the agents' minimum alveolar concentration (MAC).\n• The minimum alveolar concentration (MAC) is the lowest concentration required to prevent movement in response to a defined noxious stimulus in 50% of subjects.\n• The lower the MAC value, the lower the concentration of anesthetic drug required, implying the drug is more potent."
   },
   {
     "id": 2,
@@ -21,7 +21,7 @@
       "Prilocaine"
     ],
     "correctAnswer": 0,
-    "explanation": "• Cocaine is unique among local anesthetics in causing vasoconstriction and hypertension at all concentrations.\n• This occurs due to the inhibition of norepinephrine reuptake at adrenergic terminals, leading to increased sympathetic stimulation.\n• All other local anesthetics typically cause vasodilation and are cardiodepressants."
+    "explanation": "• The local anesthetic that causes hypertension is cocaine.\n• This is due to the inhibition of norepinephrine at the adrenergic terminals leading to increased sympathetic stimulation.\n• All local anesthetics are mainly cardiodepressants causing reduced contractility and vasodilation, but only cocaine produces vasoconstriction and hypertension at all concentrations."
   },
   {
     "id": 3,
@@ -33,7 +33,7 @@
       "1,4"
     ],
     "correctAnswer": 1,
-    "explanation": "• Cannulation in newborns generally requires a 24G needle, a 5 mL syringe, adhesive tape, and normal saline.\n• For peripherally inserted central catheters (PICC), a 24G needle is used for >1 kg neonates and a 28G needle for <1 kg neonates.\n• Avoid using 1 mL syringes for flushing to prevent catheter rupture; use 5 or 10 mL syringes with normal saline."
+    "explanation": "• For cannulation in newborns, we would require a 24G needle, 5 mL syringe, adhesive tape, and normal saline.\n• For a peripherally inserted central catheter (PICC), we use a 24G needle for >1 kg neonate, and for <1 kg neonate, we use a 28G needle.\n• We need to avoid using 1 mL syringes for flushing as it may lead to catheter rupture; preferably, use 5 or 10 mL syringes.\n• Flushing of the cannulation is done using 0.9% sodium chloride or normal saline (NS)."
   },
   {
     "id": 4,
@@ -45,6 +45,6 @@
       "Induction agent and muscle relaxant are given simultaneously."
     ],
     "correctAnswer": 2,
-    "explanation": "• Rapid sequence intubation (RSI) is indicated for patients at high risk of gastric aspiration (e.g., full stomach, pregnancy, trauma), not as the method of choice in cardiac arrest patients.\n• RSI involves preoxygenation, rapid administration of an induction agent followed immediately by a muscle relaxant (succinylcholine or rocuronium), and intubation without bag-mask ventilation.\n• Cardiac arrest management prioritizes immediate chest compressions, defibrillation, and basic life support maneuvers rather than RSI."
+    "explanation": "• The incorrect statement regarding rapid sequence intubation (RSI) is that it is the method of choice in cardiac arrest patients.\n• RSI is a technique of anesthesia induction in patients who are at an increased risk of gastric regurgitation and pulmonary aspiration.\n• Cardiac arrest is an emergency condition with importance given to start chest compressions, defibrillation, or drugs to restore perfusion.\n• In cardiac arrest, the airway is maintained by emergency tracheal tube intubation and does not involve the procedure that is followed in RSI."
   }
 ]

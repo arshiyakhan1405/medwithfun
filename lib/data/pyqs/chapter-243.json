@@ -9,7 +9,7 @@
       "Osteomalacia"
     ],
     "correctAnswer": 0,
-    "explanation": "• Osteoporosis is the most common metabolic bone disorder characterized by abnormally low bone mass, making bones fragile and prone to pathological fractures following trivial falls such as in the elderly."
+    "explanation": "• Given the clinical history of an elderly woman experiencing a fracture following a trivial fall, which indicates a pathological fracture, the most probable predisposing condition would be osteoporosis.\n• Osteoporosis is the most common metabolic bone disorder characterized by abnormally low bone mass, which makes the bone unusually fragile and increases the risk of fractures.\n• A DEXA scan is performed in the following patients to assess bone mineral density and screen for osteoporosis, and the results are reported in terms of T-score or Z-score."
   },
   {
     "id": 2,
@@ -21,7 +21,7 @@
       "At 65 years"
     ],
     "correctAnswer": 3,
-    "explanation": "• Dual-energy X-ray absorptiometry (DEXA scan) is routinely recommended for screening osteoporosis in all women aged 65 years or older, and for men aged 70 years or older."
+    "explanation": "• Dual-energy x-ray absorptiometry (DEXA scan) is routinely done in women at 65 years of age to screen for osteoporosis.\n• Osteoporosis is the most common metabolic bone disorder characterized by abnormally low bone mass, which makes the bone unusually fragile and increases the risk of fractures.\n• The criteria to screen for osteoporosis according to the national osteoporosis foundation includes females aged 65 years or more, post-menopausal females under 65 with risk factors, and fracture after the age of 50 years."
   },
   {
     "id": 3,
@@ -33,7 +33,7 @@
       "Lumbar laxity"
     ],
     "correctAnswer": 1,
-    "explanation": "• Bilateral sacroiliitis confirmed on imaging is the most specific diagnostic feature and hallmark sign of ankylosing spondylitis.\n• HLA-B27 is sensitive but not specific, while elevated ESR and CRP are non-specific acute phase reactants."
+    "explanation": "• Bilateral sacroiliitis is the most specific sign of ankylosing spondylitis (AS).\n• While HLA-B27 is positive in up to 90% of patients with AS, it is not specific to AS.\n• Erythrocyte sedimentation rate (ESR) and C-reactive protein (CRP) are often, but not always, elevated and are not specific to AS.\n• Lumbar laxity is not a feature of AS."
   },
   {
     "id": 4,
@@ -45,8 +45,8 @@
       "Extended curettage with autograft"
     ],
     "correctAnswer": 3,
-    "explanation": "• The radiograph demonstrates a giant cell tumor (GCT) showing a typical expansile, eccentric lytic lesion with soap-bubble appearance in the epiphysis.\n• The treatment of choice for GCT is extended curettage and bone grafting/autograft.",
-    "image": "/images/pyqs/ch243_fig1.png"
+    "explanation": "• The provided radiograph of the knee joint shows an expansile, eccentric, subarticular, lytic lesion in the epiphysis of the distal femur with a soap bubble appearance, which suggests a giant cell tumor (GCT).\n• The treatment of choice for GCT is extended curettage and bone grafting (autograft).\n• GCT or osteoclastoma usually affects young adults in the age group of 20-40 years, with the distal femur being the most common location.",
+    "image": "/images/pyqs/ch243_q4.png"
   },
   {
     "id": 5,
@@ -58,7 +58,8 @@
       "Bone holding forceps"
     ],
     "correctAnswer": 0,
-    "explanation": "• The instrument shown is a bone nibbler, used to remove or shape small sections of bone by biting away bone tissue.\n• Available in straight, curved, and double-action variants for mechanical advantage during bone resection or laminectomies."
+    "explanation": "• The instrument given is a bone nibbler, which is designed to remove or shape small sections of bone by gently nibbling or biting away at the bone tissue.\n• Available in straight, curved, or double-action variations for different surgical applications.",
+    "image": "/images/pyqs/ch243_q5.png"
   },
   {
     "id": 6,
@@ -70,7 +71,8 @@
       "Wright test"
     ],
     "correctAnswer": 2,
-    "explanation": "• Roos test (elevated arm stress test) is a provocative clinical test used for diagnosing thoracic outlet syndrome.\n• The patient abducts and externally rotates shoulders to 90 degrees with flexed elbows and opens/closes hands repeatedly for 3 minutes."
+    "explanation": "• The test performed in the image is Roos test, also referred to as the elevated arm stress test (EAST).\n• It is a provocative test for the diagnosis of thoracic outlet syndrome.\n• The patient abducts shoulders to 90 degrees, flexes elbows to 90 degrees, and opens and closes hands repeatedly for three minutes.",
+    "image": "/images/pyqs/ch243_q6.png"
   },
   {
     "id": 7,
@@ -82,7 +84,8 @@
       "Wright test"
     ],
     "correctAnswer": 0,
-    "explanation": "• Allen's test assesses the adequacy of ulnar collateral circulation to the hand before procedures like radial artery cannulation or harvesting.\n• It involves occluding both radial and ulnar arteries while making a fist, then releasing the ulnar artery to observe palmar reperfusion time."
+    "explanation": "• The test performed in the given video is Allen's test.\n• Allen's test is mainly used to test the adequacy of ulnar collateral blood flow to the hand, usually done prior to radial artery cannulation.\n• The color of the open palm should normally return within 5-6 seconds after releasing the ulnar artery occlusion.",
+    "image": "/images/pyqs/ch243_q7.png"
   },
   {
     "id": 8,
@@ -94,11 +97,11 @@
       "CD1a marker"
     ],
     "correctAnswer": 3,
-    "explanation": "• Cells with grooved nuclei ('coffee-bean' appearance) and eosinophilic cytoplasm are seen in both Langerhans cell histiocytosis (LCH) and chondroblastoma.\n• A CD1a or langerin (CD207) immunohistochemical marker test is required next to definitively confirm LCH."
+    "explanation": "• Histopathologically, cells with grooved nuclei and eosinophilic cytoplasm can be observed in both Langerhans cell histiocytosis (LCH) and chondroblastoma.\n• The next step to differentiate between them would be to obtain a CD1a marker, which is typically positive in LCH.\n• Specific markers for LCH are CD1a and langerin (CD207)."
   },
   {
     "id": 9,
-    "question": "A 28-yr old man has recently finished a half-marathon. He complains of pain along the anterior and medial aspect of the tibia which increases on jogging & walking for a long time. Plain X-Ray radiograph of the leg was found to be normal. What is the probable diagnosis?",
+    "question": "A 28-yr old man has recently finished a half- marathon. He complains of pain along the anterior and medial aspect of the tibia which increases on jogging & walking for a long time. Plain X-Ray radiograph of the leg was found to be normal. What is the probable diagnosis?",
     "options": [
       "Jones fracture",
       "Shin splint",
@@ -106,7 +109,7 @@
       "Nutcracker fracture"
     ],
     "correctAnswer": 1,
-    "explanation": "• Shin splints, or medial tibial stress syndrome (MTSS), result from lower limb overuse (e.g., long-distance running).\n• It presents with pain along the medial tibial border and a normal plain radiograph, managed conservatively with rest and activity modification."
+    "explanation": "• The given clinical scenario with lower limb overuse and pain along the medial tibial border which increases with activity, along with a normal radiograph, suggests medial tibial stress syndrome (MTSS), also known as shin splints.\n• MTSS is a stress injury of the tibia which occurs due to the frequent overuse of lower limbs, commonly seen in athletes and military personnel.\n• Management is mainly conservative with rest and activity modification."
   },
   {
     "id": 10,
@@ -118,7 +121,8 @@
       "Langerhan cell histiocytosis"
     ],
     "correctAnswer": 1,
-    "explanation": "• Histology showing numerous osteoclast-like multinucleated giant cells interspersed among mononuclear stromal cells within a lytic epiphyseal lesion indicates a giant cell tumor (GCT)."
+    "explanation": "• The provided X-ray reveals a lytic lesion in the epiphysis of the distal tibia, and the biopsy showing osteoclast cells suggests a diagnosis of a giant cell tumor (GCT).\n• GCT shows a solitary lytic epiphyseal lesion with soap bubble appearance and absence of matrix calcification.\n• Histologically, GCT is characterized by a large number of osteoclast-like giant cells among mononuclear cells.",
+    "image": "/images/pyqs/ch243_q10.png"
   },
   {
     "id": 11,
@@ -130,7 +134,8 @@
       "Interlocking nail"
     ],
     "correctAnswer": 0,
-    "explanation": "• The image demonstrates a rail fixator, an external fixation system where multiple bone pins are anchored to blocks moving along an external track or rail.\n• It differs from an Ilizarov fixator which utilizes an adjustable circular ring framework."
+    "explanation": "• The image shows a rail fixator as an external fixation device.\n• Multiple pins are inserted into the bone and attached to different blocks moving over a track or rail.",
+    "image": "/images/pyqs/ch243_q11.png"
   },
   {
     "id": 12,
@@ -142,7 +147,8 @@
       "Degenerative scoliosis"
     ],
     "correctAnswer": 0,
-    "explanation": "• Congenital scoliosis is characterized by abnormal vertebral development such as hemivertebrae, block vertebrae, or unsegmented bars causing spinal curvature."
+    "explanation": "• The presence of a single hemivertebra at T9 and concavity to the right in the lower thoracic region is suggestive of congenital scoliosis.\n• Congenital scoliosis is a lateral curvature of the spine always associated with a radiologically demonstrable anomaly of the vertebral bodies (e.g., hemivertebrae, block vertebrae, unsegmented bar).",
+    "image": "/images/pyqs/ch243_q12.png"
   },
   {
     "id": 13,
@@ -154,7 +160,8 @@
       "Cutting the K- wire"
     ],
     "correctAnswer": 1,
-    "explanation": "• The instrument shown is a bone-holding forceps (Verbrugge forceps) featuring a ratcheted clamp and curved distal tips designed to firmly hold bone and internal fixation plates together."
+    "explanation": "• The image shown is of bone holding forceps (Verbrugge forceps).\n• It is used to hold the bone and plate during orthopedic surgical fixations.\n• It consists of a ratcheted clamp with a curved distal end.",
+    "image": "/images/pyqs/ch243_q13.png"
   },
   {
     "id": 14,
@@ -166,7 +173,8 @@
       "Montegia fracture"
     ],
     "correctAnswer": 2,
-    "explanation": "• Galeazzi's fracture consists of a fracture of the lower third of the radius accompanied by subluxation or dislocation of the distal radio-ulnar joint (DRUJ), typically caused by a fall on an outstretched hand."
+    "explanation": "• The history of falling on an outstretched arm and an X-ray revealing an oblique fracture in the lower third of the radius with dislocation of the distal radio-ulnar joint points to Galeazzi's fracture.\n• Patients present with pain, swelling, and deformity at the lower end of the radius along with the piano-key sign of the ulna.\n• Treatment aims to preserve supination and pronation of the forearm.",
+    "image": "/images/pyqs/ch243_q14.png"
   },
   {
     "id": 15,
@@ -178,6 +186,7 @@
       "Dynamic finger splint"
     ],
     "correctAnswer": 0,
-    "explanation": "• The device shown is a cock-up splint, utilized in the management of radial nerve palsy to prevent wrist drop by holding the wrist in slight extension or neutral position."
+    "explanation": "• The device shown in the image is a cock-up splint used to manage radial nerve palsy.\n• Radial nerve palsy manifests as wrist drop and finger drop along with sensory loss on the dorsoradial aspect of the hand.\n• The splint counteracts wrist drop by holding the wrist in a slightly extended or neutral position to prevent contractures.",
+    "image": "/images/pyqs/ch243_q15.png"
   }
 ]

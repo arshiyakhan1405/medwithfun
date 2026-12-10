@@ -9,7 +9,7 @@
       "All the above"
     ],
     "correctAnswer": 3,
-    "explanation": "• Indications for surgical intervention in abdominal aortic aneurysm (AAA) include size >5.5 cm in males and >4.5 to 5.0 cm in females, rapid expansion of >0.5 cm within 6 months or >1 cm in a year, or symptomatic aneurysms."
+    "explanation": "• All the given are indications for surgical intervention in abdominal aortic aneurysm (AAA).\n• Size >5.5 cm in males (option A)\n• Size >4.5-5 cm in females (option B)\n• Expansion of >0.5 cm within 6 months or >1 cm in one year (option C)\n• Painful, tender aneurysm\n• Thrombosed aneurysm, aneurysm with distal emboli"
   },
   {
     "id": 2,
@@ -21,8 +21,8 @@
       "Renal stone"
     ],
     "correctAnswer": 0,
-    "explanation": "• The retrograde ureteropyelogram shows a dilated and blunted pelvicalyceal system with a stricture at the pelviureteric junction, which is characteristic of hydronephrosis.",
-    "image": "/images/pyqs/ch230_fig1.png"
+    "explanation": "• The given image showing dilated clubbed calyces with stricture of the left ureteropelvic junction points to a diagnosis of hydronephrosis.\n• Hydronephrosis refers to the dilatation of the pelvicalyceal system caused by a partial or complete blockage of urinary flow.",
+    "image": "/images/pyqs/ch230_q2.png"
   },
   {
     "id": 3,
@@ -34,11 +34,11 @@
       "Calcium oxalate"
     ],
     "correctAnswer": 1,
-    "explanation": "• Laxative abuse causes potassium and sodium loss leading to intracellular acidosis, increased urinary ammonia, and reduced urinary volume, which promotes the formation of ammonium urate stones."
+    "explanation": "• Ammonium urate stones are most likely to be seen in patients with laxative abuse.\n• Loss of potassium and sodium in laxative abuse causes intracellular acidosis, which increases the production of ammonia in urine.\n• Dehydration and sodium loss further exacerbate hypokalemia and reduces the urinary volume, resulting in hyperuricemia."
   },
   {
     "id": 4,
-    "question": "A patient is confused, opens his eyes on painful stimuli, flexes one limb on painful stimuli, and can localize the stimulus with the other limb. His Glasgow Coma Score is ______",
+    "question": "A patient is confused, opens his eyes on painful stimuli, flexes one limb on painful stimuli, and can localize the stimulus with the other limb. His Glasgow Coma Score is ________",
     "options": [
       "8",
       "9",
@@ -46,7 +46,7 @@
       "11"
     ],
     "correctAnswer": 3,
-    "explanation": "• The GCS score is calculated as: Eye opening to pain = 2, Verbal response (confused) = 4, and Best motor response (localizes pain) = 5. Total GCS = 2 + 4 + 5 = 11."
+    "explanation": "• The GCS in this patient is 11.\n• The score for verbal response: 4, because he is confused.\n• The score for eye-opening: 2, because his eyes are opening to only painful stimuli.\n• The score for best motor response: 5, because he can localize pain."
   },
   {
     "id": 5,
@@ -58,12 +58,12 @@
       "Hashimoto's thyroiditis"
     ],
     "correctAnswer": 3,
-    "explanation": "• The histological findings show follicular destruction, lymphocytic infiltration, germinal centers, and Hürthle cells, which are characteristic of Hashimoto's thyroiditis.",
-    "image": "/images/pyqs/ch230_fig2.png"
+    "explanation": "• The slide shows the histopathology of Hashimoto thyroiditis, with follicular destruction, reduced colloid with increased interstitial connective tissue, small lymphocyte and plasma cell infiltration, and Hurthle cells.\n• Hashimoto's thyroiditis is the most common cause of hypothyroidism in iodine-sufficient areas.",
+    "image": "/images/pyqs/ch230_q5.png"
   },
   {
     "id": 6,
-    "question": "A 45-year-old male patient who presented with a scrotal swelling underwent an orchiectomy. The image below shows the histopathology findings. What is your diagnosis?",
+    "question": "A 45-year-old male patient who presented with a scrotal swelling underwent an orchidectomy. The image below shows the histopathology findings. What is your diagnosis?",
     "options": [
       "Seminoma",
       "Yolk-sac tumor",
@@ -71,8 +71,8 @@
       "Teratoma"
     ],
     "correctAnswer": 0,
-    "explanation": "• The gross and microscopic findings show uniform tumor cells with abundant clear cytoplasm, distinct cell borders, and a 'fried egg' appearance with a sparse lymphocytic infiltrate, characteristic of a seminoma.",
-    "image": "/images/pyqs/ch230_fig3.png"
+    "explanation": "• The gross specimen shows a well-circumscribed, pale, gray-white, fleshy, homogenous mass, with a lobulated cut surface.\n• Histopathology shows uniform tumor cells with abundant clear cytoplasm, distinct cell borders, and large central nuclei with a fried egg appearance.",
+    "image": "/images/pyqs/ch230_q6.png"
   },
   {
     "id": 7,
@@ -84,11 +84,11 @@
       "The surgeon must use the single-layer seromuscular suture technique"
     ],
     "correctAnswer": 2,
-    "explanation": "• The standard and safe technique used currently for bowel anastomosis is the single-layer extramucosal suture technique which must include the submucosa for high tensile strength."
+    "explanation": "• The standard technique used currently for resection anastomosis of the bowel is a one-layer extra mucosal suture technique since it causes the least tissue necrosis and luminal narrowing.\n• The extra mucosal suture must also include the submucosa because this layer has a high collagen content."
   },
   {
     "id": 8,
-    "question": "A lady comes with a reddish firm nodule on her chest which hasn't grown in size. Its histopathological image is shown below. What is the diagnosis?",
+    "question": "A lady comes with a reddish firm nodule on her chest which hasn't grown in size. Its histolopathological image is shown below. What is the diagnosis?",
     "options": [
       "Lipoma",
       "Fibroadenoma",
@@ -96,8 +96,8 @@
       "Hemangioma"
     ],
     "correctAnswer": 3,
-    "explanation": "• The clinical presentation and histology showing multiple dilated vascular structures lined by a single layer of epithelial cells indicate a capillary hemangioma.",
-    "image": "/images/pyqs/ch230_fig4.png"
+    "explanation": "• The given clinical scenario of a woman with reddish firm nodule on her chest and histology showing multiple dilated vascular structures with a single layer of epithelial cells is suggestive of a hemangioma.\n• Hemangioma is a benign tumor caused by the abnormal growth of blood vessels.",
+    "image": "/images/pyqs/ch230_q8.png"
   },
   {
     "id": 9,
@@ -109,7 +109,7 @@
       "E.coli"
     ],
     "correctAnswer": 3,
-    "explanation": "• Escherichia coli is the most common organism causing acute bacterial prostatitis, usually resulting from ascending urethral infection or infected urine reflux."
+    "explanation": "• The most common organism causing acute bacterial prostatitis (ABP) is Escherichia coli.\n• It is commonly caused by an ascending urethral infection or reflux of infected urine into prostatic ducts."
   },
   {
     "id": 10,
@@ -121,7 +121,7 @@
       "Ileocaecal junction"
     ],
     "correctAnswer": 1,
-    "explanation": "• The ligament of Treitz marks the duodenojejunal junction and serves as the standard anatomical landmark to differentiate between upper GI bleeding (proximal) and lower GI bleeding (distal)."
+    "explanation": "• The ligament of Treitz is used as the demarcation point to differentiate between upper gastrointestinal bleeding and lower gastrointestinal bleeding.\n• It is a part of the duodenojejunal junction."
   },
   {
     "id": 11,
@@ -133,7 +133,7 @@
       "Short saphenous vein"
     ],
     "correctAnswer": 1,
-    "explanation": "• The great saphenous vein (GSV) is the conduit of choice and best graft for femoropopliteal bypass as it demonstrates superior long-term patency compared to prosthetic grafts."
+    "explanation": "• The great saphenous vein (GSV) is the best as it lasts longer than polytetrafluoroethylene (PTFE), dacron, and human umbilical vein as a graft in a femoropopliteal bypass.\n• The GSV is the conduit of choice for arterial bypass grafts below the inguinal ligament."
   },
   {
     "id": 12,
@@ -145,7 +145,7 @@
       "Drugs"
     ],
     "correctAnswer": 1,
-    "explanation": "• Alcohol consumption is the leading cause of chronic pancreatitis, accounting for approximately 60-70% of all cases."
+    "explanation": "• Alcohol consumption is the most common cause of chronic pancreatitis, accounting for 60–70% of the cases.\n• Smoking increases the risk of alcohol-induced chronic pancreatitis."
   },
   {
     "id": 13,
@@ -157,7 +157,7 @@
       "Wide excision of the lactiferous duct."
     ],
     "correctAnswer": 1,
-    "explanation": "• Microdochectomy involves the excision of a single lactiferous duct for conditions like a duct papilloma presenting with nipple discharge."
+    "explanation": "• Microdochectomy is the excision of the entire lactiferous duct (single duct disease).\n• It is done for duct papilloma where no palpable mass is present."
   },
   {
     "id": 14,
@@ -169,7 +169,7 @@
       "It is tanned with nickel salts to improve handling and to resist degradation in tissue"
     ],
     "correctAnswer": 2,
-    "explanation": "• Chromic catgut is made from collagen of sheep or cattle intestines, treated with chromium salts, and is absorbed primarily through macrophage phagocytosis and enzymatic degradation."
+    "explanation": "• Chromic catgut is absorbed through macrophage phagocytosis and enzymatic degradation within 90 days.\n• It is made from collagen derived from healthy sheep or cattle and tanned with chromium salts."
   },
   {
     "id": 15,
@@ -181,8 +181,8 @@
       "Double hook retractor"
     ],
     "correctAnswer": 1,
-    "explanation": "• The image shows a Morris retractor, characterized by a single flat transversely curved blade and a blunt projecting ridge with a backward projection, used for deep wound and abdominal wall retraction.",
-    "image": "/images/pyqs/ch230_fig5.png"
+    "explanation": "• The given image shows a Morris retractor with a single, flat transversely curved blade and a blunt projecting ridge with backward projection.\n• It is used to retract abdominal wall incisions, loin incisions, subcostal wounds or any wounds in depth.",
+    "image": "/images/pyqs/ch230_q15.png"
   },
   {
     "id": 16,
@@ -194,7 +194,7 @@
       "Cervix"
     ],
     "correctAnswer": 0,
-    "explanation": "• Extramammary Paget's disease arises most frequently in the vulva, and other sites include the perineum, scrotum, and perianal skin."
+    "explanation": "• Extramammary Paget's disease arises most frequently on the vulva.\n• Other sites include the perineum, scrotum, perianal skin, and penis."
   },
   {
     "id": 17,
@@ -206,7 +206,7 @@
       "Percutaneous transperitoneal biopsy"
     ],
     "correctAnswer": 0,
-    "explanation": "• Transgastric or transduodenal FNAC/trucut biopsy under endoscopic ultrasound (EUS) guidance is preferred as it safely obtains tissue while avoiding peritoneal tumor seeding."
+    "explanation": "• Transgastric or transduodenal FNAC or trucut biopsy performed under endoscopic ultrasound (EUS) guidance is the best method to obtain tissue for the diagnosis of pancreatic carcinoma.\n• This avoids the spillage of tumor cells into the peritoneal cavity."
   },
   {
     "id": 18,
@@ -218,7 +218,7 @@
       "During palpation over the epigastrium"
     ],
     "correctAnswer": 0,
-    "explanation": "• In infants with congenital hypertrophic pyloric stenosis, the characteristic olive-shaped mass is best palpated or visualized in the right upper quadrant during a test feed."
+    "explanation": "• In a child with congenital hypertrophic pyloric stenosis (CHPS), the abdominal mass is best seen during test feed in the right upper quadrant.\n• Clinically, when the infant is given a test feed, an olive-shaped mass is palpable and visible peristalsis is observed."
   },
   {
     "id": 19,
@@ -230,7 +230,7 @@
       "Skin, Subcutaneous tissue, Superficial fascia, Deep fascia and a few muscular fibres"
     ],
     "correctAnswer": 2,
-    "explanation": "• A standard fasciotomy involves the sequential incision of skin, subcutaneous tissue, superficial fascia, and deep muscle fascia to relieve compartment pressure."
+    "explanation": "• The incision for a fasciotomy involves the skin, subcutaneous tissue, superficial fascia, and deep fascia.\n• Fasciotomy involves incising the deep muscle fascia via longitudinal incisions."
   },
   {
     "id": 20,
@@ -242,7 +242,7 @@
       "On endoscopic examination, continuous lesions are visualised, which are diagnostic of Crohn's disease."
     ],
     "correctAnswer": 1,
-    "explanation": "• Symptomatic relapse of Crohn's disease after surgery is unpredictable and not directly related to clear margins at the time of resection, as surgery is not curative."
+    "explanation": "• Symptomatic relapse of Crohn's disease after surgery is not related to the presence of the disease during resection.\n• The course after surgery is unpredictable since surgery does not cure Crohn's disease."
   },
   {
     "id": 21,
@@ -254,7 +254,7 @@
       "Aphthous ulcers"
     ],
     "correctAnswer": 3,
-    "explanation": "• Small, punched-out aphthous ulcers surrounded by a rim of erythematous mucosa are the earliest endoscopic lesions seen in Crohn's disease."
+    "explanation": "• Aphthous ulcers, surrounded by a rim of erythematous mucosa, are the earliest lesions seen in a patient with Crohn's disease during endoscopy.\n• Small, punched-out aphthous ulcers result from submucosal lymphoid follicle expansion."
   },
   {
     "id": 22,
@@ -266,7 +266,7 @@
       "Presence of microcalcification"
     ],
     "correctAnswer": 2,
-    "explanation": "• The Van Nuys prognostic index incorporates tumor size, margin status, pathological classification (nuclear grade and necrosis), and patient age; estrogen and progesterone receptor status are not included."
+    "explanation": "• Staining for estrogen and progesterone receptors is not part of the Van Nuys system used for grading DCIS.\n• Components include tumor size, margin extent, histological variant based on nuclear grade, necrosis, microcalcification, and patient age."
   },
   {
     "id": 23,
@@ -278,11 +278,11 @@
       "A keloid scar forms due to increase in the level of growth factors"
     ],
     "correctAnswer": 3,
-    "explanation": "• Keloids are characterized by excessive scar tissue growth extending beyond original wound boundaries due to elevated levels of growth factors, and they show high recurrence rates after simple excision."
+    "explanation": "• Keloid scars are associated with elevated levels of growth factor leading to increased proliferation of fibrous tissue.\n• A keloid scar is excessive scar tissue that extends beyond the boundaries of the original incision."
   },
   {
     "id": 24,
-    "question": "Heller's operation is done for _____.",
+    "question": "Heller’s operation is done for _____.",
     "options": [
       "Achalasia cardia",
       "Carcinoma esophagus",
@@ -290,7 +290,7 @@
       "Hypertrophic pyloric stenosis"
     ],
     "correctAnswer": 0,
-    "explanation": "• Heller's myotomy is the standard surgical procedure performed to treat achalasia cardia by disrupting the lower esophageal sphincter muscle."
+    "explanation": "• The most common surgical procedure for achalasia cardia is laproscopic Heller myotomy in conjugation with partial fundoplication."
   },
   {
     "id": 25,
@@ -302,7 +302,7 @@
       "It is a reversible cell adaptation"
     ],
     "correctAnswer": 1,
-    "explanation": "• Barrett's esophagus is characterized by intestinal metaplasia featuring mucus-secreting goblet cells rather than gastric foveolar cells."
+    "explanation": "• Mucus-secreting goblet cells (not foveolar cells) are characteristic of Barrett's esophagus, as there is intestinal metaplasia of the esophagus.\n• Foveolar cells are mucus-secreting cells in the stomach."
   },
   {
     "id": 26,
@@ -314,6 +314,6 @@
       "PR/SBP"
     ],
     "correctAnswer": 2,
-    "explanation": "• The modified shock index is calculated using Heart Rate divided by Mean Arterial Pressure (HR/MAP), serving as a sensitive indicator for tissue perfusion and shock severity."
+    "explanation": "• Modified shock index = HR/MAP.\n• Original shock index = HR/SBP.\n• The modified shock index is a more sensitive indicator of tissue perfusion than the original shock index using mean arterial pressure."
   }
 ]

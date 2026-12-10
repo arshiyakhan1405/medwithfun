@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "question": "A partogram of a woman who is in labor is shown below. Oxytocin infusion is already given. How will you manage the condition?",
+    "question": "A partogram of a woman who is in labor is shown below. Oxytocin infusion is already given.\nHow will you manage the condition?",
     "options": [
       "Forceps-assisted delivery",
       "Vacuum-assisted delivery",
@@ -9,8 +9,8 @@
       "Cesarean section"
     ],
     "correctAnswer": 3,
-    "explanation": "• The partogram shows full cervical dilation, molding 2+, station 3+, and meconium-stained liquor with a fall in fetal heart rate.\n• This indicates fetal distress and arrest of the fetal head with molding, suggestive of cephalopelvic disproportion (CPD).\n• In the presence of fetal distress or arrest of descent due to CPD with adequate contractions, the definitive management is an emergency cesarean section.",
-    "image": "/images/pyqs/ch282_fig1.png"
+    "explanation": "• Based on the above partogram, there is a cephalopelvic disproportion, and the management, in this case, would be to do an emergency cesarian section.\n• The above partogram shows that the cervix is fully dilated, molding is 2+, the station is 3+, and oxytocin infusion is already given. The patient has adequate uterine contractions, as shown. The amniotic fluid is stained with meconium, and there is a fall in fetal heart rate, which indicates that the baby is in distress. This shows that there is an arrest of the fetal head with molding, which points to cephalopelvic disproportion.\n• In case of uterine inertia or fetal distress, the management is an emergency cesarean section, not instrumental delivery or elective cesarean section.",
+    "image": "/images/pyqs/ch282_q1.png"
   },
   {
     "id": 2,
@@ -22,7 +22,7 @@
       "Fetal-maternal ascites"
     ],
     "correctAnswer": 2,
-    "explanation": "• A symphysis fundal height of 41 cm at 36 weeks, along with dyspnea, excessive abdominal distension, difficulty palpating fetal parts, and muffled heart sounds, points strongly toward polyhydramnios.\n• Polyhydramnios is defined as amniotic fluid volume exceeding 2000 mL or an AFI >25 cm / deepest vertical pocket >8 cm.\n• Abruptio placentae presents with sudden pain, bleeding, and uterine tenderness, while hydrocephalus typically does not present with massive maternal respiratory distress."
+    "explanation": "• The diagnosis in this case in which symphysis fundal height (SFH) is 41 cm at 36 weeks of gestation and the woman presents with breathlessness and excessive abdominal distension is most likely polyhydramnios.\n• Polyhydramnios can be defined as the presence of excessive amniotic fluid, which exceeds 2,000 mL.\n• The sonographic diagnosis of polyhydramnios can be given as AFI ≥25 cm, Deepest vertical pocket (DVP) measuring >8 cm.\n• Causes of polyhydramnios can be due to maternal and fetal conditions."
   },
   {
     "id": 3,
@@ -34,7 +34,7 @@
       "Subserosal fibroid"
     ],
     "correctAnswer": 1,
-    "explanation": "• Hysteroscopy is both the diagnostic gold standard and the surgical treatment of choice for Asherman syndrome (intrauterine adhesions).\n• Tubal ligation is typically performed via laparoscopy or laparotomy.\n• Endocervical polyps are usually removed using ring forceps or during speculum/colposcopic examination.\n• Subserosal fibroids are best managed via laparoscopy rather than hysteroscopy due to risks of incomplete resection and perforation."
+    "explanation": "• Of the following procedures given in the OT list, Asherman syndrome is the condition for which hysteroscopy would be most preferable. Hysteroscopy is used for the definitive diagnosis of Asherman syndrome.\n• Asherman syndrome refers to the presence of adhesion within the endometrial cavity. It is also called uterine synechiae and can be asymptomatic tiny bands or can completely or almost completely obliterate the endometrial cavity.\n• Definitive diagnosis (gold standard) and management are done by hysteroscopy. Hysteroscopic transection is the surgical treatment of choice."
   },
   {
     "id": 4,
@@ -46,7 +46,7 @@
       "After 20 weeks"
     ],
     "correctAnswer": 1,
-    "explanation": "• Anemia in pregnancy is defined as Hb <11 g/dL in the first and third trimesters.\n• If a pregnant woman is found to be anemic, iron supplementation should be started immediately upon diagnosis, regardless of gestational age.\n• For this 7-week pregnant patient with anemia, therapeutic iron should be initiated promptly between 8 to 10 weeks."
+    "explanation": "• The iron supplements for the 7-week pregnant mother presenting with anemia should be started at 8 to 10 weeks.\n• The Centers for Disease Control and Prevention defined anemia in pregnant women using a cut-off value. The pregnant mother is said to be anemic when the level of hemoglobin is less than 11 g/dL in the first and third trimesters and less than 10.5 g/dL in the second trimester.\n• Anemia in the first trimester is treated by oral iron therapy. According to the Anemia Mukt Bharat program, pregnant women with mild and moderate anemia are treated with two iron and folic acid tablets daily."
   },
   {
     "id": 5,
@@ -58,7 +58,7 @@
       "Surgery"
     ],
     "correctAnswer": 2,
-    "explanation": "• Cervical cancer with parametrial involvement corresponds to Stage IIB.\n• The primary standard management for locally advanced cervical cancer (Stage IIB) is concurrent chemoradiation therapy (external beam radiation therapy, brachytherapy, and chemotherapy such as cisplatin).\n• Surgery is not the primary treatment choice for Stage IIB disease."
+    "explanation": "• This patient with a cervical tumor involving the parametrium has stage IIB cervical carcinoma, which is treated primarily with chemoradiation.\n• Stage IIB cervical cancer refers to cancer that has extended beyond the cervix and upper vagina to the parametrial tissue. It has not spread to the pelvic sidewall or the lower third of the vagina.\n• The primary management for stage IIB cervical cancer is concurrent chemoradiation therapy involving external beam radiation therapy, brachytherapy, and chemotherapy (usually with cisplatin)."
   },
   {
     "id": 6,
@@ -70,11 +70,11 @@
       "Increased pain"
     ],
     "correctAnswer": 1,
-    "explanation": "• A major specific hazard and disadvantage in laparoscopic surgery is potential unrecognized visceral injury from diathermic thermal burns due to relative lack of instrument visibility and faulty insulation.\n• Advantages of laparoscopy include shorter recovery time, less postoperative pain, and reduced blood loss compared to open surgery."
+    "explanation": "• The disadvantage of laparoscopic over open surgery is not knowing the extent of the thermal burns.\n• Diathermy burns are a particular hazard in laparoscopic surgery due to reasons like relative lack of visibility of the entire instrument, faulty insulation of laparoscopic instruments, and inadvertent activation of the pedal.\n• The advantages of laparoscopic over open surgery include less postoperative pain, less blood loss, earlier recovery, and shorter postoperative stay."
   },
   {
     "id": 7,
-    "question": "A female presents to you with 6 weeks of amenorrhea complaining of bleeding per vagina and slight abdominal pain. The urine pregnancy test is positive and hCG level is 2800 IU/L. A mass is seen on the left adnexa measuring 3 x 2.5 cm. She is hemodynamically stable. How will you manage this patient?",
+    "question": "A female presents to you with 6 weeks of amenorrhea complaining of bleeding per vagina and slight abdominal pain. The urine pregnancy test is positive and hCG level is 2800 IU/L. A mass is seen on the left adnexa measuring 3 × 2.5 cm. She is hemodynamically stable. How will you manage this patient?",
     "options": [
       "Oral methotrexate",
       "Single-dose methotrexate injection",
@@ -82,7 +82,7 @@
       "Salpingectomy"
     ],
     "correctAnswer": 1,
-    "explanation": "• The clinical picture of low beta-hCG (<5000 IU/L), small adnexal mass (<3.5 cm), absence of fetal cardiac activity, and hemodynamic stability points toward an unruptured ectopic pregnancy suitable for medical management.\n• The standard and most popular medical protocol is intramuscular single-dose methotrexate injection (50 mg/m2 BSA)."
+    "explanation": "• The clinical scenario points to the diagnosis of unruptured ectopic pregnancy, and the most appropriate management for this patient is a single dose of methotrexate injection.\n• Medical management is preferred for low initial serum beta-hCG level (<5,000 IU/L), small ectopic pregnancy size (<3.5 cm), absent fetal cardiac activity, and hemodynamic stability.\n• Single-dose therapy is preferred over multidose protocol as it offers simplicity, lower costs, and less involved post-therapy monitoring."
   },
   {
     "id": 8,
@@ -94,8 +94,8 @@
       "Herpes infection"
     ],
     "correctAnswer": 1,
-    "explanation": "• The clinical description of a tender, erythematous swelling on the labia causing difficulty walking and sitting indicates inflammation and infection of a Bartholin gland cyst.\n• This presentation is characteristic of a Bartholin abscess, frequently caused by organisms such as E. coli or polymicrobial flora.\n• Management typically involves incision and drainage with word catheter placement or marsupialization.",
-    "image": "/images/pyqs/ch282_fig2.png"
+    "explanation": "• The given clinical vignette suggests the diagnosis of Bartholin's abscess.\n• Bartholin glands secrete mucus for lubrication during coitus. Obstruction of the duct due to infection, trauma, or mucus changes can lead to a cyst, and if infected, a Bartholin abscess.\n• Infected cysts are often erythematous and tender, causing severe vulvar pain during walking, sitting, or coitus. Management for abscess involves incision and drainage with word catheter placement or marsupialization.",
+    "image": "/images/pyqs/ch282_q8.png"
   },
   {
     "id": 9,
@@ -107,7 +107,7 @@
       "Diagnostic hysteroscopy"
     ],
     "correctAnswer": 1,
-    "explanation": "• Infertility is clinically defined as the inability to conceive after 1 year of regular unprotected intercourse.\n• Since this 23-year-old woman has attempted to conceive for only 6 months, formal evaluation is premature, and the next best step is reassurance and review after another 6 months."
+    "explanation": "• The next best step would be to reassure and review the couple after 6 months.\n• Infertility evaluation is offered to any couple that has failed to conceive after 1 year of regular unprotected intercourse. In women older than 35, evaluation may be considered after 6 months.\n• Since the woman is 23 years old and has tried conceiving for only 6 months, it is advisable to review them in another 6 months if they fail to conceive."
   },
   {
     "id": 10,
@@ -119,7 +119,7 @@
       "Neisseria gonorrhoea"
     ],
     "correctAnswer": 3,
-    "explanation": "• Infection with Neisseria gonorrhoeae can ascend from the cervix into the upper genital tract, leading to pelvic inflammatory disease, cervicitis, urethritis, and symptoms like intermenstrual bleeding and lower abdominal pain.\n• Herpes simplex typically presents with painful genital ulcers, while Candida presents with intense pruritus and thick white discharge."
+    "explanation": "• This clinical scenario indicates infection with Neisseria gonorrhoeae, which has led to pelvic inflammatory disease.\n• Gonorrhea is a sexually transmitted disease caused by N. gonorrhoeae, with an incubation period of 2-8 days.\n• Females typically present with urethritis, cervical discharge, pruritus, dysuria, and intermenstrual bleeding. The initial infection involves the cervix uteri and urethra which may extend to Bartholin glands, endometrium, and fallopian tubes."
   },
   {
     "id": 11,
@@ -131,7 +131,7 @@
       "Induction of labor"
     ],
     "correctAnswer": 1,
-    "explanation": "• For a term or near-term fetus (36+6 weeks) in a transverse lie with intact membranes, adequate liquor, and no contraindications, external cephalic version (ECV) should be offered and attempted.\n• If ECV fails or is contraindicated, a cesarean delivery is indicated."
+    "explanation": "• A pregnant woman G3P2L2 presenting at 36+6 weeks with a transverse lie without being in labor is managed with an external cephalic version (ECV), followed by vaginal delivery.\n• If the membranes are intact, it is recommended that ECV should be offered and attempted whenever possible.\n• Prerequisites for ECV include reaching 370/7 weeks of gestation, multiparity, unengaged presenting part, nonanterior placenta, nonobese patient, and abundant amnionic fluid."
   },
   {
     "id": 12,
@@ -143,8 +143,8 @@
       "Granulosa cell tumor"
     ],
     "correctAnswer": 0,
-    "explanation": "• The combination of recent ovulation induction therapy using gonadotropins, acute abdominal pain, GI symptoms, ascites/breathlessness, and ultrasound findings of markedly enlarged ovaries with multiple follicular cysts indicates ovarian hyperstimulation syndrome (OHSS).\n• OHSS results from increased capillary permeability driven by VEGF expression stimulated by hCG.",
-    "image": "/images/pyqs/ch282_fig3.png"
+    "explanation": "• The clinical scenario and sonogram showing enlarged ovaries having large cysts are suggestive of ovarian hyperstimulation syndrome (OHSS).\n• OHSS is characterized by multiple ovarian follicular cysts accompanied by increased capillary permeability, happening most often as a complication of ovulation induction therapy.\n• Patients often present with shortness of breath, abdominal pain, and gastrointestinal disturbances like nausea, vomiting, and oliguria.",
+    "image": "/images/pyqs/ch282_q12.png"
   },
   {
     "id": 13,
@@ -156,7 +156,7 @@
       "Thromboembolism"
     ],
     "correctAnswer": 2,
-    "explanation": "• A large fluid deficit (such as 2000 mL) during hysteroscopic surgery indicates significant absorption of distension fluid into the maternal bloodstream.\n• This leads to volume overload and elevated pressures in the pulmonary circulation, with immediate risk of fluid leaking into alveolar air spaces, resulting in pulmonary edema."
+    "explanation": "• The given clinical scenario suggests the diagnosis of fluid overload, and pulmonary edema is the immediate complication anticipated in this scenario.\n• A large fluid deficit indicates that a significant amount of the distension fluid has been absorbed into the patient's bloodstream, increasing blood vessel pressure.\n• Elevated pressure can cause fluid to leak from small blood vessels in the lungs into the air spaces, resulting in pulmonary edema and impaired gas exchange."
   },
   {
     "id": 14,
@@ -168,7 +168,7 @@
       "Perform cervical biopsy"
     ],
     "correctAnswer": 0,
-    "explanation": "• Cervical cancer is primarily caused by persistent infection with human papillomavirus (HPV) rather than hereditary genetic mutations like BRCA.\n• Vaccination against high-risk HPV types is recommended and protective for young adolescent girls."
+    "explanation": "• The patient's 14-year-old daughter should be advised to take the HPV vaccine.\n• Cervical cancer does not run in families; its etiology is related to human papilloma virus (HPV) infection, making immunization against the virus protective.\n• Available HPV vaccines include Cervarix, Gardasil, and Gardasil-9, which protect against high-risk strains like 16 and 18."
   },
   {
     "id": 15,
@@ -180,7 +180,7 @@
       "Polycystic ovary syndrome"
     ],
     "correctAnswer": 1,
-    "explanation": "• The clinical picture of primary amenorrhea, absent breast and pubic hair development, bilateral inguinal masses (undescended testes), and absent uterus/ovaries points to a 46,XY disorder of sex development.\n• Specifically, lack of secondary sexual characteristics combined with elevated gonadotropins points to hypergonadotropic hypogonadism such as Leydig cell hypoplasia or LH receptor mutations."
+    "explanation": "• The diagnosis based on the given clinical scenario is hypergonadotropic hypogonadism (specifically Leydig cell hypoplasia in a 46,XY disorder).\n• Inactivating mutations in the LH/hCG receptor prevent normal hormone binding, decreasing fetal testosterone production and causing failure of normal male sexual differentiation.\n• Action of anti-Mullerian hormone is normal, so Müllerian duct derivatives are absent, while impaired testosterone causes undescended testes presenting as bilateral inguinal masses and primary amenorrhea."
   },
   {
     "id": 16,
@@ -192,7 +192,7 @@
       "Cervical agenesis"
     ],
     "correctAnswer": 2,
-    "explanation": "• Cyclic pelvic pain, primary amenorrhea, a suprapubic abdominal bulge (hematocolpos), and a bulging bluish membrane at the vaginal introitus are classic for cryptomenorrhea caused by an imperforate hymen.\n• It is due to failure of canalization of the inferior vaginal plate."
+    "explanation": "• The given case scenario is suggestive of cryptomenorrhea due to an imperforate hymen.\n• Cryptomenorrhea is a condition where menstruation occurs but is not visible due to an obstruction of the outflow tract, leading to menstrual fluid collection in the reproductive tract.\n• Imperforate hymen results from failure of canalization of the inferior end of the vaginal plate, presenting with amenorrhea, cyclic abdominal pain, and a bluish bulging membrane at the vaginal opening."
   },
   {
     "id": 17,
@@ -204,7 +204,7 @@
       "G2P2"
     ],
     "correctAnswer": 2,
-    "explanation": "• Gravidity (G) counts the total number of pregnancies (current pregnancy + 1 past pregnancy resulting in twins = G2).\n• Parity (P) counts the number of past pregnancies that reached the period of viability (delivery of twins counts as 1 pregnancy passing viability = P1).\n• Therefore, her obstetric score is represented as G2P1."
+    "explanation": "• The obstetric score of a pregnant woman who previously delivered twins would be G2P1.\n• G stands for Gravidity, denoting the total number of pregnancies including the present one, irrespective of gestation period.\n• P stands for Parity, denoting the total number of previous pregnancies crossing the period of viability (28 weeks), regardless of whether single or multiple birth (twins count as 1 delivery)."
   },
   {
     "id": 18,
@@ -216,6 +216,6 @@
       "Excessive venous pooling at the feet"
     ],
     "correctAnswer": 1,
-    "explanation": "• In late pregnancy, the supine position causes the heavy gravid uterus to mechanically compress the inferior vena cava (IVC).\n• This significantly reduces venous return to the heart, leading to hypotension, dizziness, and syncope, a phenomenon known as supine hypotension syndrome."
+    "explanation": "• The most likely reason a woman at 36 weeks of gestation feels lightheaded when lying on her back is inferior vena cava (IVC) compression.\n• In late pregnancy, the supine gravid uterus exerts a compressive effect on the IVC, which can impair the heart's venous return if collateral circulation fails to open up, resulting in syncope, tachycardia, and hypotension.\n• Turning the patient rapidly to a lateral posture returns blood pressure to normal in this condition known as supine hypotension syndrome."
   }
 ]

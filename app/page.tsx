@@ -36,7 +36,7 @@ export default function Home() {
     <main className="w-full min-h-screen bg-black text-white font-sans scroll-smooth">
       
       {/* PROFESSIONAL FIXED HEADER */}
-      <nav className="fixed top-0 w-full z-50 bg-black/80 backdrop-blur-md border-b border-white/10 px-4 md:px-8 py-3 flex items-center justify-between">
+      <nav className="fixed top-0 w-full z-50 bg-black/80 backdrop-blur-md px-4 md:px-8 py-3 flex items-center justify-between">
         <div className="text-xl font-black tracking-wider text-green-400 uppercase flex items-center gap-1.5">
           Med With Fun 🩺
         </div>

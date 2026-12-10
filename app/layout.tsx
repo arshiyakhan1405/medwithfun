@@ -3,7 +3,6 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { Analytics } from"@vercel/analytics/react";
 import { ClerkProvider } from "@clerk/nextjs";
-import Link from "next/link";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -35,11 +34,6 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
-        <nav className="p-4 border-b bg-white flex items-center justify-between">
-          <Link href="/library" className="text-gray-700 hover:text-blue-600 font-medium">
-            Med With Fun
-          </Link>
-          </nav>
         {children}
         <Analytics/>
       </body>

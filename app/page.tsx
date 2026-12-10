@@ -44,8 +44,7 @@ export default function Home() {
         {/* DESKTOP NAVIGATION */}
         <div className="hidden md:flex items-center gap-7 font-semibold text-sm tracking-wide text-gray-300">
           <a href="#home" className="hover:text-green-400 transition">Home</a>
-          <a href="#qbank-section" className="text-white-400 hover:text-green-300 transition flex items-center gap-1 font-bold">
-            <Sparkles size={14} /> Q-Bank
+          <a href="#qbank-section" className="text-white-400 hover:text-green-300 transition flex items-center gap-1 font-bold">MBBS Q-Bank
           </a>
           <a href="#facts" className="hover:text-green-400 transition">MedFacts</a>
           <a href="#ebooks" className="hover:text-green-400 transition">E-Books Store</a>

@@ -121,7 +121,7 @@ export default function Home() {
           <div className="flex gap-4">
             <Link 
               href="/qbank" 
-              className="bg-green-500 hover:bg-green-600 text-black font-extrabold px-6 py-3 rounded-xl text-md transition inline-block text-center flex items-center gap-2 shadow-lg"
+              className="bg-white/10 hover:bg-white/20 text-white font-bold px-6 py-3 rounded-xl text-md border border-white/20 backdrop-blur-sm transition"
             >
               Explore Q-Bank 🚀
             </Link>

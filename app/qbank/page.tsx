@@ -32,7 +32,7 @@ const mbbsSubjects = [
   { id: 'anaesthesia', name: 'Anaesthesia', totalQ: 390, isFree: false, icon: '💉' },
   { id: 'psychiatry', name: 'Psychiatry', totalQ: 420, isFree: false, icon: '🧠' },
   { id: 'dermatology', name: 'Dermatology', totalQ: 380, isFree: false, icon: '🌿' },
-  { id: 'pyqs', name: 'High-Yield PYQs (All India)', totalQ: 5165, isFree: false, icon: '⭐' },
+  { id: 'pyqs', name: 'High-Yield PYQs (All India)', totalQ: 5140, isFree: false, icon: '⭐' },
 ];
 
 export default function QBankDashboard() {
